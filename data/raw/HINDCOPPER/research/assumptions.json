@@ -1,0 +1,198 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Hindustan Copper (consolidated, Rs crore; minorities nil, so Net Profit = profit for EPS and the engine share count is the actual 96.70 crore). Revenue growth and EBITDA margin are computed from the business-line build in `build` by HINDCOPPER.val.js (MIC tonnes x LME x USD/INR x realisation factor, royalty %, cash cost per tonne) and checked in HINDCOPPER.ctx.js. Valued on EV/EBITDA (Sep-28E), the non-ferrous house method; the multiple is derived in HINDCOPPER.ctx.js and written here by HINDCOPPER.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  29.912,
+  1.458,
+  5.705
+ ],
+ "_revenueWhy": "From the build (see build._why): MIC sold 31,000 / 35,000 / 39,000 t at LME $13,100 / 12,000 / 11,500, USD/INR 95 / 96 / 97 and 103% / 100% / 98% of LME.",
+ "ebitdaMargin": [
+  53.456,
+  49.214,
+  46.491
+ ],
+ "_marginWhy": "From the build: royalty, cess and DMF 9% of MIC revenue (FY26 9.0%); cash cost ₹4.85 / 4.85 / 4.90 lakh per tonne of MIC (FY26 ₹4.89 lakh calibrated to Screener EBITDA; Q1FY27 ~₹4.8 lakh at ~7,200 t). FY26 margin 47.5%, Q1FY27 54%: the margin falls with the LME in our numbers, not with costs.",
+ "capex": [
+  1000,
+  1600,
+  2000
+ ],
+ "_capexWhy": "Company plan (Aug-2026): ₹1,422 / 1,994 / 2,227 cr for FY27-29 (₹7,189 cr over five years). Actual capex has been ₹381-481 cr a year in FY22-26 against MoU targets, and the Malanjkhand winders, concentrators and Khetri works are still being tendered, so we assume ~70-90% of plan: ₹1,000 / 1,600 / 2,000 cr. Rakha is funded by the MDO.",
+ "depRateOnGrossBlock": 6,
+ "_depWhy": "FY26 D&A ₹200 cr = 6.9% of average gross block (₹2,907 cr incl. mining properties, Screener); ₹158 cr of it is amortisation of mine development, which grows with ore mined. The engine adds capex to gross block at once (CWIP ₹741 cr held flat), so 6% on gross block gives ~₹250-400 cr in FY27-29E as the shafts and concentrators are capitalised. Q1FY27 D&A ₹50 cr.",
+ "treasuryYield": [
+  6.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "FY26 interest on term deposits ₹17 cr on small average balances (cash rose from ₹68 cr to ₹810 cr during the year). We apply 6.5% (deposit rates after the repo cuts) to opening net treasury (cash ₹810 cr + investments ₹25 cr − borrowings ₹111 cr at Mar-26).",
+ "otherIncome": [
+  25,
+  25,
+  25
+ ],
+ "_otherIncomeWhy": "Non-treasury other income, built from AR FY26 note 33 (₹71.75 cr): interest on other financial assets ₹7 cr, other income ₹20 cr, claims ₹2 cr; write-backs of provisions (₹24 cr FY26, ₹48 cr FY25) are not forecast. With treasury interest FY27E other income is ~₹72 cr vs ₹70 cr normal in FY26 and ₹17 cr in Q1FY27.",
+ "interest": [
+  10,
+  10,
+  12
+ ],
+ "_interestLabel": "Finance cost (cash credit, unwinding, leases)",
+ "_interestWhy": "FY26 ₹4.9 cr; Q1FY27 ₹3.2 cr. Borrowings ₹111 cr at Mar-26 (₹90 cr in Jul-26).",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "FY26 25.3% (₹312 cr on PBT ₹1,233 cr), Q1FY27 25.3%; statutory 25.17%.",
+ "payout": [
+  30,
+  30,
+  30
+ ],
+ "_payoutWhy": "FY26 DPS ₹2.86 (interim ₹1.00 + final ₹1.86) = 30% of EPS, as in FY22-25 (DIPAM floor: 30% of PAT or 4% of net worth). Capex needs argue against more.",
+ "build": {
+  "_note": "Business-line build (t, $/t, Rs/t, Rs crore). FY26 base (AR FY26 note 34): MIC sold 27,369 t for ₹3,049.2 cr (₹11.14 lakh/t); other operating revenue = the rest of Screener revenue ₹3,078 cr; royalty, cess and decretal amounts ₹275.5 cr (note 39). The cash cost is calibrated so the FY26 build equals Screener EBITDA ₹1,463 cr. Checked against model revenue and EBITDA in HINDCOPPER.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "micT": 27369,
+   "micRev": 3049.2,
+   "revenue": 3078,
+   "royalty": 275.5,
+   "ebitda": 1463,
+   "lmeUsd": 10817
+  },
+  "micT": [
+   31000,
+   35000,
+   39000
+  ],
+  "lmeUsd": [
+   13100,
+   12000,
+   11500
+  ],
+  "usdInr": [
+   95,
+   96,
+   97
+  ],
+  "realPctLme": [
+   103,
+   100,
+   98
+  ],
+  "royaltyPct": [
+   9,
+   9,
+   9
+  ],
+  "cashCostRsT": [
+   485000,
+   485000,
+   490000
+  ],
+  "otherRev": [
+   25,
+   25,
+   25
+  ],
+  "_why": {
+   "micT": "FY26 27,369 t sold (27,421 t produced). Management guides ~32,000 t for FY27 (Q1 ore 0.968 Mt, +~39% MIC on Anand Rathi's estimate; Kolihan apron feeder by mid-FY27, Kendadih restarted Jan-2026); HCL reached 73% of its MIC target in FY25 and ~90% in FY26, so we use 31,000 t. FY28-29E +4,000 t a year (Kolihan, Kendadih to 0.4 Mtpa, Surda, higher ICC grades) before the Malanjkhand shaft (~FY30). Rakha (MDO) is left out. Anand Rathi: 35,429 / 42,751 t.",
+   "lmeUsd": "Q1FY27 $13,349 (World Bank); Jul $13,543, Aug $14,326; 3-month LME $14,416 on 30-Sep. FY27E $13,100 assumes Q2 ~$14,100 and H2 ~$12,500 as Cochilco expects (2026 $13,117, 2027 $11,244, 19-Aug-2026). FY28E $12,000 and FY29E $11,500: between Cochilco/World Bank ($11,000-11,250 for 2027) and Anand Rathi ($12,800 FY28E). We do not extrapolate the record.",
+   "usdInr": "Q1FY27 ~94.7 (PL, implied); RBI baseline 94 for FY27, Motilal Oswal ~96; Anand Rathi 94.9 / 96.8. We use 95 / 96 / 97.",
+   "realPctLme": "Realisation vs LME in rupees: FY26 ₹11.14 lakh/t at an average LME of $10,817 (rising through the year, so quotational-period gains added); Q1FY27 ~103% on Anand Rathi's 7,231 t estimate (₹12.95 lakh/t vs $13,349 x 94.7). Spot TC/RCs were −26 to −30 c/lb (a ~4% bonus) and the 2026 benchmark ~zero; a normal market is LME less ~$100-150 and 95-96% payable (management). We fade from 103% to 98% as concentrate supply recovers.",
+   "royaltyPct": "Royalty (4.95% of LME on contained metal), DMF and NMET, cess and decretal amounts: ₹275.5 cr = 9.0% of MIC revenue in FY26 (₹208 cr = 10.3% in FY25).",
+   "cashCostRsT": "FY26 calibrated ₹4.89 lakh per tonne of MIC sold (~$5,150 at Q1FY27's 94.7 rupee): consistent with management's ~$5,000 (Malanjkhand) to ~$6,000 (Khetri, ICC) cost of production and Anand Rathi's ~$2.8/lb. Volume growth spreads fixed costs, but the new mines (Kolihan, Kendadih, Surda) are higher-cost and wages and contract rates rise: flat in real terms."
+  }
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 10,
+  "fadeMarginTo": 40,
+  "fadeCapexPctTo": 10,
+  "depPctOfSales": 6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt, but a single commodity at a record price, small high-cost underground mines and an expansion it has not delivered before; we use the same beta as NALCO (1.1, Ke 13.1%).",
+  "_tgWhy": "5% nominal after FY37: Indian copper demand grows faster than the world's (per-capita use 0.6 kg vs 3.2 kg), reserves last beyond 2040, real prices flat over a cycle.",
+  "_fadeGrowthWhy": "10-year explicit period (FY28-37E; the engine fades linearly, PLAYBOOK §7). Revenue growth rises from ~6% (FY29E) to 10% by FY37 to credit part of the 12.2 Mtpa plan (company: ~3x ore by FY31; Anand Rathi: revenue ~₹10,000 cr by FY31E); we give it about half that pace given HCL's record, with flat nominal copper.",
+  "_fadeMarginWhy": "EBITDA margin fades from ~46% (FY29E at $11,500) to 40%, a little above HCL's FY24-26 average on Screener (38%): today's prices are near a record and the new mines are lower grade.",
+  "_fadeCapexWhy": "Capex ~47% of revenue in FY29E (expansion) fades to 10% (mine development and sustaining) by FY37."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "LME holds ~$14,000 into FY28 (concentrate stays scarce; Cochilco and the World Bank are wrong again), TC/RCs stay negative, and MIC reaches ~40 kt in FY28 as Anand Rathi expects.",
+   "revenueGrowthDelta": 8,
+   "marginDelta": 5,
+   "fadeMarginTo": 45
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "LME falls back to ~$10,000 as mine supply recovers and US tariff stockpiles unwind; TC/RCs turn positive; MIC stays near 30 kt as the Malanjkhand shaft and Kolihan slip.",
+   "revenueGrowthDelta": -8,
+   "marginDelta": -10,
+   "fadeMarginTo": 30
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 20.5,
+      "bull": 21,
+      "bear": 16.5
+     },
+     "why": "Non-ferrous house method (HINDALCO.ctx.js): EV/EBITDA on Sep-28E plus net cash. The street is thin and split (HDFC Securities 12x FY28E EV/EBITDA; Anand Rathi DCF, ~8.7x FY30E). Multiple derived in HINDCOPPER.ctx.js and written by HINDCOPPER.val.js."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 33,
+      "bull": 35,
+      "bear": 28.5
+     },
+     "why": "Own one-year-forward P/E median since Apr-2021 (house forwardMedian, trough years out) x the non-ferrous peers' P/E move vs five-year medians."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "12-year FCFF at Ke 13.7%, terminal growth 5%, plus net cash."
+    }
+   ]
+  }
+ }
+}

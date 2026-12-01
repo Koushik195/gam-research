@@ -188,7 +188,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 
 - B38 · claimed (B, 01-Dec-2026) · ADANIENT published (SELL, 1,830), JSWSTEEL published (HOLD, 1,320), HINDZINC published (HOLD, 555), TATASTEEL published (HOLD, 185), HINDALCO published (SELL, 755)
 - B39 · claimed (B, 01-Dec-2026) · VAML (built, held: Excel patch engine fix needed), JINDALSTEL published (HOLD, 1,105), LLOYDSME (built, held: Excel IFERROR engine fix needed), SAIL published (SELL, 165), NMDC published (HOLD, 73)
-- B40 · claimed (B, 01-Dec-2026) · JSL, NATIONALUM published (SELL, 280), HINDCOPPER, SARDAEN, GMDCLTD
+- B40 · claimed (B, 01-Dec-2026) · JSL, NATIONALUM published (SELL, 280), HINDCOPPER published (SELL, 425), SARDAEN, GMDCLTD
 - B41 · claimed (B, 01-Dec-2026) · NSLNISP, GRAVITA published (SELL, 1,340)
 
 ### Consumer Durables (12)

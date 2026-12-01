@@ -1,0 +1,78 @@
+{
+ "_meta": { "asOf": "2026-09-30", "note": "Industry, peers, street, ownership, governance, moat, critiques, gaps and conflicts for Hindustan Copper, as of 30-Sep-2026. Sources dated on or before the as-of date." },
+ "industry": {
+  "prices": "LME copper averaged $9,369/t in FY25 and $10,817/t in FY26 (quarters $9,515 / 9,808 / 11,112 / 12,831), then $13,349 in Apr-Jun 2026 (Q1FY27, +40% YoY), $13,543 in July and $14,326 in August (World Bank Pink Sheet, 2-Sep-2026). LME 3-month copper set a record $14,875 on 10-Sep-2026 and closed September at ~$14,416-14,487 (Hindalco research file; Reporte Minero/Cochilco 30-Sep-2026). The Jan-Sep 2026 average was ~609 c/lb ($13,434/t), +41% YoY.",
+  "forecasts": "Cochilco (19-Aug-2026): $5.95/lb ($13,117/t) for 2026 and $5.10/lb ($11,244/t) for 2027, i.e. it expects prices to fall from the record as supply recovers. World Bank (Apr-2026 outlook): $12,000 for 2026, $11,000 for 2027. Anand Rathi (17-Aug-2026): $13,517 FY27E and $12,800 FY28E. ICSG (via AR FY26 MD&A): a refined surplus of ~96 kt in 2026 vs a 150 kt deficit forecast earlier.",
+  "concentrate": "Mined supply is the bottleneck: Grasberg and Kamoa-Kakula disruptions in 2025, the DRC's ban on concentrate exports and lower Chilean output kept concentrate scarce. Spot TC/RCs (the fee a miner pays a smelter) were negative (−26 to −30 c/lb) in Q1FY27 and the 2026 benchmark near zero, so miners such as HCL were paid close to or above the full LME value of their copper (Hindalco research file; Anand Rathi 17-Aug-2026 exhibit 12).",
+  "india": "India mines almost no copper: ore output was 3.67 Mt in FY26, all of it HCL's (0.2% of world mine production), while custom smelters (Hindalco 5.0 lakh t, Vedanta 2.16 lakh t, Adani's Kutch Copper 5.0 lakh t) have 12.85 lakh t of refining capacity and produced ~7.04 lakh t in FY26 from imported concentrate. HCL's ~27,400 t of metal in concentrate covers ~4% of that feed. Per-capita use is 0.6 kg vs a 3.2 kg world average; the Ministry of Mines' Vision Document (2025) sees demand doubling by 2030.",
+  "src": "World Bank Pink Sheet (May and Sep-2026); Cochilco via ScrapMonster (19-Aug-2026); AR FY26 MD&A pp58-60; Aug-2026 deck pp8-16; Anand Rathi (17-Aug-2026)"
+ },
+ "competition": "There is no other Indian copper miner; HCL holds all operating copper mining leases. Its customers are the three custom smelters, which can import concentrate at the same LME-linked terms, so HCL is a pure price-taker. New entrants hold exploration or composite licences (auctioned blocks) but none is producing. Globally HCL is a tiny, high-cost underground producer (~27 kt vs 23 Mt world mine output).",
+ "peers": {
+  "_note": "Non-ferrous peer set and method as set at the top of HINDALCO.ctx.js (NATIONALUM and HINDZINC follow it): HINDALCO, HINDZINC, VAML, NATIONALUM, HINDCOPPER; each report excludes itself. Sector move = median of trailing EV/EBITDA at the 30-Sep-2026 close vs each name's own five-year median (Screener, 30-Sep-2021 to 30-Sep-2026, positive values).",
+  "set": ["HINDALCO", "HINDZINC", "VAML", "NATIONALUM"],
+  "excluded": { "VAML": "Vedanta Aluminium Metal listed in Jun-2026 (Vedanta demerger): no five-year history." },
+  "notInSet": { "VEDL": "Vedanta Ltd after the 2026 demerger: its five-year history is the old multi-metal Vedanta, so its move (+45% EV/EBITDA) is distorted; sensitivity row only." },
+  "widened": ["JSWSTEEL", "TATASTEEL", "JINDALSTEL", "SAIL", "JSL", "LLOYDSME", "NMDC", "COALINDIA"],
+  "_widenedNote": "Three usable names (HINDALCO, HINDZINC, NATIONALUM) is the minimum, so no widening in the base; the metals-and-mining widening (steel set + NMDC, COALINDIA) is a sensitivity row. Global copper miners (First Quantum 14.6x, Ivanhoe 13x, Southern Copper 14.4x forward EV/EBITDA per Anand Rathi) are context only: no Screener history."
+ },
+ "street": {
+  "_note": "Coverage is thin. Standing on 30-Sep-2026: Anand Rathi (post-Q1FY27), SBI Securities (May-2026) and BP Wealth (Apr-2026). HDFC Securities' Nov-2025 note (2-3 quarter horizon, target long passed) is listed for its method but excluded from the median.",
+  "brokers": [
+   { "broker": "Anand Rathi", "date": "2026-08-17", "rating": "Buy", "tp": 715, "method": "DCF", "multiple": "DCF (FY27-36E FCFF; ~8.7x FY30E EV/EBITDA implied)", "on": "12-month", "eps": { "FY27E": 18.8, "FY28E": 20.7 }, "ebitda": { "FY27E": 2571.1, "FY28E": 2896.8 }, "sales": { "FY27E": 4872.5, "FY28E": 5660.3 }, "micT": { "FY27E": 35429, "FY28E": 42751 }, "lme": { "FY27E": 13517, "FY28E": 12800 }, "fx": { "FY27E": 94.9, "FY28E": 96.8 }, "capex": { "FY27E": 1421.7, "FY28E": 1993.7 }, "thesis": "Record copper prices and inventory drawdown; MIC 35.4 kt / 42.8 kt FY27-28E (above management's ~32 kt); multi-decade mine life; cash cost ~$2.8/lb; global miners at 10-year multiple peaks.", "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/20260818071814_Hindustan-Copper-1807026-anand.pdf" },
+   { "broker": "SBI Securities", "date": "2026-05-19", "rating": "Buy", "tp": 636, "method": "n.d.", "multiple": "n.d.", "on": "n.d.", "thesis": "Ore capacity 4 → 12.2 Mtpa by FY30E on ₹7,189 cr capex; PAT ₹1,568 cr by FY30E; critical-minerals diversification.", "src": "https://www.businesstoday.in/markets/stocks/story/brokerages-bullish-on-this-psu-metal-stock-after-155-rally-amid-expansion-plans-targets-532243-2026-05-19" },
+   { "broker": "BP Wealth", "date": "2026-04-03", "rating": "Buy", "tp": 587, "method": "n.d.", "multiple": "n.d.", "on": "n.d.", "thesis": "Multi-year growth phase from capacity expansion; near term tied to copper prices and execution. Target reached in May-2026 (Trendlyne).", "src": "https://trendlyne.com/research-reports/stock/551/HINDCOPPER/hindustan-copper-ltd/" }
+  ],
+  "stale": [
+   { "broker": "HDFC Securities (retail)", "date": "2025-11-26", "rating": "Buy", "tp": 352, "method": "EV/EBITDA", "multiple": "12x", "on": "FY28E", "eps": { "FY27E": 10.6, "FY28E": 18.7 }, "ebitda": { "FY27E": 1562, "FY28E": 2586 }, "thesis": "Base-case fair value ₹352 (bull ₹368 at 12.7x) over 2-3 quarters; triple ore capacity by FY31.", "src": "https://static.hdfcsec.com/research/reports/019abe049d79799aab3c8362c1700ec6.pdf" },
+   { "broker": "Anand Rathi (earlier)", "date": "2026-03-13", "rating": "Buy", "tp": 650, "method": "DCF", "ebitda": { "FY27E": 2723.5, "FY28E": 3926.9 }, "thesis": "Cut estimates for slower ramp-up; TP 650 (later raised to 715 on 17-May-2026).", "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/HCP_CU_130326.pdf" }
+  ]
+ },
+ "ownership": {
+  "date": "2026-06-30", "shareholders": 1305636,
+  "categories": { "promoters": 66.14, "fii": 5.96, "dii": 4.84, "public": 23.05 },
+  "trend": "Domestic institutions sold steadily (13.7% in Dec-2023 to 4.84% in Jun-2026) while retail holders multiplied (3.6 lakh to 13 lakh) and foreign funds rose (2.1% to ~6%). After the quarter, the Government sold up to 6% in an OFS at a ₹514 floor (25-26 Aug-2026; institutional book 3.4x covered, green shoe exercised), which would take it to ~60.14%. The AGM of 23-Sep-2026 was asked to approve a QIP of up to 9.70 cr new shares (~10%).",
+  "src": "Screener.in (BSE shareholding pattern, Jun-2026); Business Today and Upstox (24-26 Aug-2026); AR FY26 AGM notice item 12"
+ },
+ "governance": {
+  "score": [
+   ["Board independence", "RED", "Independent directors below half the board all of FY26; exchange fines every year since FY24 (₹38.9 lakh each from BSE and NSE for FY26)"],
+   ["Government control", "AMBER", "66.14% (Jun-2026), ~60% after the Aug-2026 OFS; CMD and functional directors appointed by the Ministry; a new CMD from Jul-2026 with a marketing, not mining, background"],
+   ["Execution record", "RED", "FY25 MIC 73% of target; FY26 ~27.4 kt vs ~30 kt expected; capex ₹381-481 cr a year in FY22-26 against a ₹2,000+ cr-a-year plan; Malanjkhand winder tenders failed once"],
+   ["Disclosure", "AMBER", "No quarterly MIC or realisation disclosure; no regular earnings calls (one analyst meet in Sep-2025); annual report is detailed"],
+   ["Accounting", "GREEN", "Unqualified accounts; one exceptional item (₹95.75 cr post-retirement medical provision, FY26) clearly shown"]
+  ],
+  "src": "AR FY26 corporate governance report and Board's report; AR FY25; analyst meet 18-Sep-2025"
+ },
+ "moat": [
+  ["Resource position", "Strong", "All of India's operating copper leases; 767 Mt of ore resources (~45% of India's); existing leases valid to 2040-41"],
+  ["Cost position", "Weak", "Underground mines at 0.75-0.85% grade; cost ~$5,000-6,000/t of MIC vs LME ~$14,000 today but ~$8,000-9,000 in FY23-24"],
+  ["Pricing power", "None", "Sold at LME less TC/RC to three smelters that can import the same concentrate"],
+  ["Scale", "Weak", "~27 kt of copper a year, ~0.1% of world mine supply"],
+  ["Policy support", "Moderate", "Critical-mineral push: faster clearances since 2025; but also OFS and dividend demands from the owner"]
+ ],
+ "critiques": [
+  ["Bull: scarcity asset", "India's only copper miner, in a world short of concentrate, at record LME; volume can triple by FY31 (Anand Rathi, SBI Securities)."],
+  ["Bear: a price trade dressed as growth", "FY26-27 earnings doubled on the LME and negative TC/RCs, not on volume (MIC +12% in FY26); Cochilco and the World Bank expect copper to fall in 2027."],
+  ["Bear: execution", "HCL has missed its own ore and MIC targets most years; capex has run at a fifth of plan; the 5 Mtpa Malanjkhand ramp depends on imported winders not yet ordered in Sep-2025."],
+  ["Bear: supply of paper", "The Government sold ~6% in Aug-2026 and the 23-Sep AGM was asked to approve a QIP of up to ~10% of capital: more stock is coming."],
+  ["Valuation", "At ~24x trailing EV/EBITDA the stock already prices the 12.2 Mtpa plan; the street's ₹587-715 targets assume LME ~$12,800-13,500 and ~43 kt of MIC by FY28."]
+ ],
+ "gaps": [
+  "FY26 average USD/INR not sourced (rupee ended FY26 at ~₹94.8, −9.9% on the year); we do not state FY26 realisation as a % of LME in dollars.",
+  "MIC sold in Q1FY27 and quarterly realisations are not disclosed; Anand Rathi's 7,231 t is an estimate.",
+  "No earnings-call transcript for Q4FY26 or Q1FY27 found; latest management commentary is the Sep-2025 analyst meet and the Aug-2026 deck.",
+  "SBI Securities and BP Wealth valuation methods and estimates not available in our sources.",
+  "Named shareholders above 1% (other than the President of India) not sourced for Jun-2026.",
+  "Final OFS allotment (whether the full 6% was sold) not confirmed by 30-Sep-2026 in our sources; Screener's Sep-2026 pattern (filed in October) is not used.",
+  "Rakha MDO start date and its MIC volumes not disclosed; not in our forecasts.",
+  "FY21-23 MIC volumes not collected (FY24-26 from annual reports)."
+ ],
+ "conflicts": [
+  ["Q1FY27 PAT", "₹352.37 cr (consolidated, PSUWatch) vs ₹352.61 cr (standalone, other press); we use Screener consolidated."],
+  ["FY26 MIC sold", "27,369 t (AR FY26 note 34) vs 27,367 t (SBI Securities); we use the annual report."],
+  ["FY27 MIC", "Management ~32,000 t vs Anand Rathi 35,429 t; we use 31,000 t (track record)."],
+  ["LME on 30-Sep-2026", "3-month $14,416 vs cash close ~$14,487 (Reporte Minero) vs $14,457 (SMM, intraday); we quote the range."],
+  ["FY26 capex", "Plan ₹450.51 cr (PSUWatch) vs actual ₹464.53 cr (AR FY26 MD&A)."]
+ ]
+}
