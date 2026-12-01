@@ -1,0 +1,216 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Radico Khaitan (consolidated; FY = April-March; Rs crore). Revenue is built in businessLines from Prestige & Above (P&A) and Regular IMFL (volume in million 9-litre cases x net revenue per case), other IMFL income (royalty, no volume), Non-IMFL (bulk spirits/ENA, animal feed, PET, scrap) and a fixed reconciliation to Screener's consolidated revenue line; RADICO.val.js turns the build into the engine's revenueGrowth and the IMFL / Non-IMFL margin build into ebitdaMargin, and RADICO.ctx.js checks both against the model. FY26 base: company standalone net revenue Rs6,050.4 cr = P&A Rs3,063.7 cr + Regular Rs1,262.5 cr + other IMFL Rs29.4 cr + Non-IMFL Rs1,694.9 cr (Q4FY26 earnings presentation); Screener's consolidated FY26 revenue is Rs6,037 cr (difference -Rs13.4 cr held flat). History adjustments: RADICO.patch.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  13.0221,
+  13.7519,
+  12.7595
+ ],
+ "_revenueWhy": "Set by RADICO.val.js from businessLines (sum of the lines; growth on Screener's FY26 Rs6,037 cr).",
+ "businessLines": {
+  "_note": "Standalone volumes and revenue from the earnings presentations (FY26: P&A 16.70 mn cases / Rs3,063.7 cr = Rs1,834 a case; Regular & Others 19.92 mn / Rs1,262.5 cr = Rs634 a case; royalty-brand volumes 1.72 mn earn only royalty income, inside other IMFL). Revenue line = volume x realisation; other lines grow on their own.",
+  "pa": {
+   "baseVolumeMn": 16.7,
+   "baseRevenue": 3063.7,
+   "volumeGrowth": [
+    26,
+    18,
+    15
+   ],
+   "realisationGrowth": [
+    1.5,
+    2,
+    2.5
+   ],
+   "_why": "FY27E volume +26%: Q1FY27 +35.8% (5.22 mn cases; Magic Moments 3.25 mn, +43%; Karnataka P&A +83% after the duty reform); guidance raised on 29-Jul-2026 from 20% to 'over 25%'; the rest of the year needs +23% on a base that rose 22-28% a quarter. FY28E +18% and FY29E +15%: Jefferies models an 18% P&A volume CAGR FY26-29; Euromonitor sees white spirits +9.5% a year to CY2030 and Radico has outgrown P&A peers for five years (21% CAGR since FY21), but the base gets large and vodka competition is rising. Realisation +1.5% / +2.0% / +2.5%: Q1FY27 P&A revenue per case was flat (Rs1,858 vs Rs1,857) because fast-growing Magic Moments dilutes the mix even as luxury (Rs475 cr in FY26, guided +25% in value) and ~75bp of price increases lift it; FY26 +1.8%."
+  },
+  "reg": {
+   "baseVolumeMn": 19.92,
+   "baseRevenue": 1262.5,
+   "volumeGrowth": [
+    -6,
+    3,
+    3
+   ],
+   "realisationGrowth": [
+    -1,
+    1.5,
+    1.5
+   ],
+   "_why": "FY27E volume -6%: Q1 -15.1% (4.61 mn cases) on a base inflated by Andhra Pradesh's route-to-market change (FY26 regular +31%) and hurt by Maharashtra's MML category and Karnataka's new slabs; Q2-Q4 FY26 averaged 4.83 mn a quarter, so flat quarters from here give ~-6%. Management sells regular brands 'only in those states where we make money' and guided +3-5% for a steady state (7-May-2026 call), which we use from FY28E. Realisation -1% then +1.5%: Q1 Rs628 a case vs Rs646."
+  },
+  "otherImfl": {
+   "baseRevenue": 29.4,
+   "growth": [
+    -50,
+    5,
+    5
+   ],
+   "_why": "Royalty income and other IMFL revenue: Rs29.4 cr in FY26 (Rs45.2 cr FY25); Q1FY27 Rs3.2 cr vs Rs6.5 cr as royalty volumes fell to 0.17 mn cases (Andhra converted to own volumes; only Tamil Nadu left, per the Q1 call)."
+  },
+  "nonImfl": {
+   "baseRevenue": 1694.9,
+   "growth": [
+    2,
+    5,
+    5
+   ],
+   "_why": "Bulk spirits/ENA, malt spirit, animal feed (DDGS, Rs150 cr in FY26), PET bottles and scrap: Rs1,694.9 cr (+14.6%) in FY26; Q1FY27 Rs421.2 cr (-3.5%) on higher captive consumption and lower bulk sales. The CFO expects 7-8% natural growth but more of the spirit to be used captively for IMFL (7-May-2026), so we use +2% in FY27E and +5% after."
+  },
+  "recon": {
+   "baseRevenue": -13.4,
+   "_why": "Screener's consolidated FY26 revenue (Rs6,037 cr) is Rs13.4 cr below the company's consolidated net revenue (Rs6,050.4 cr, AR FY26 directors' report); held flat so the build ties to the model."
+  }
+ },
+ "segMargins": {
+  "imfl": [
+   23,
+   24,
+   24.7
+  ],
+  "nonImfl": [
+   10.5,
+   10.5,
+   10.5
+  ],
+  "_why": "EBITDA margin by business, applied to each line's revenue by RADICO.val.js (the reconciliation line carries none). IMFL: '23% plus' in Q1FY27 after ~Rs30 cr of West Asia packaging costs (20-21% in FY26); +1pp in FY28E and +0.7pp in FY29E as P&A rises from 77% to ~81% of IMFL revenue and luxury compounds. Non-IMFL: 11-11.5% in Q1FY27, ~9% in FY26, historically 8-11% and 6-7% in the FY23-24 inflation; we use 10.5%."
+ },
+ "ebitdaMargin": [
+  19.878,
+  20.8841,
+  21.6453
+ ],
+ "_marginWhy": "Set by RADICO.val.js from the segment margin build: IMFL EBITDA margin 23.0% / 24.0% / 24.7% and Non-IMFL 10.5% on each line's revenue. Company data: IMFL margin '23% plus' and Non-IMFL '11 to 11.5%' in Q1FY27 (CFO, 29-Jul-2026); 20-21% and ~9% for FY26 (7-May-2026). Consolidated EBITDA margin 16.9% in FY26 (Screener; company 16.8%), 20.7% in Q1FY27 after ~Rs30 cr of West Asia packaging costs; FY27 guidance 'around 20%' (raised from FY26 +125bp). IMFL margin rises with mix (P&A 77% of IMFL revenue in Q1FY27, 70% in FY26; luxury growing 25%), operating leverage on staff and overheads, and ~75bp of state price increases, offset by A&SP held at 6-8% of IMFL sales (6.9% in Q1) and glass inflation (+15% in Apr-2026). Each 1pp of FY28E margin is ~Rs78 cr of EBITDA, ~Rs4.3 of EPS.",
+ "capex": [
+  170,
+  170,
+  180
+ ],
+ "_capexWhy": "Cash capex Rs245 cr in FY26, Rs181 cr FY25, Rs239 cr FY24 and Rs734 cr FY23 (the Sitapur 350 KLPD grain distillery and Rampur dual-feed expansion; Screener cash flow). The CFO guides Rs150-175 cr a year of maintenance, efficiency and malt/bottling optimisation (7-May and 29-Jul-2026) and says no new distillery is needed (ENA need 28-30 cr litres vs 33 cr litres made at Rampur, Sitapur and the RNV JV). Capital commitments Rs102 cr at Mar-26.",
+ "depRateOnGrossBlock": 6.1,
+ "_depWhy": "FY26 depreciation Rs153 cr (owned Rs130.7 cr, right-of-use Rs20.8 cr, intangibles Rs1.5 cr; AR FY26 note 37) on an average gross block of Rs2,500 cr (Screener: Rs2,385 cr Mar-25, Rs2,615 cr Mar-26) = 6.1%; Q1FY27 Rs41.2 cr, ~Rs165 cr annualised.",
+ "otherTreasury": {
+  "base": -300,
+  "_why": "Acceptances of Rs300.4 cr (Mar-26; Rs352.1 cr Mar-25): unsecured, interest-bearing supplier credit from banks at 6.62-7.30% for 30-180 days, shown as a separate financial liability, not in borrowings (AR FY26 note 24); Screener puts them in other liabilities. We treat them as debt (as ICICI Securities' Rs798.8 cr total debt does): -Rs300 cr of treasury and out of working capital. Opening net debt = cash Rs88 cr - borrowings Rs498 cr (term loans Rs130 cr, working-capital loans Rs201.5 cr, leases Rs166.6 cr) - acceptances Rs300 cr = -Rs710 cr; the company's own net debt (Rs244 cr at Mar-26, Rs106 cr at Jun-26) excludes leases and acceptances. JV stakes (Rs240 cr) are moved out of treasury by RADICO.patch.js."
+ },
+ "treasuryYield": [
+  6,
+  6,
+  6
+ ],
+ "_treasuryWhy": "Applied to opening net cash once it turns positive (the engine earns nothing on net debt; interest on debt is in the interest line). 6.0% = bank deposits and liquid funds after the RBI's 100bp of repo cuts in 2025 to 5.25% (AR FY26 MD&A cites the RBI's April-2026 policy); Radico's own deposit income (Rs1.2 cr in FY26 on Rs18 cr of deposits) is too small to infer a yield.",
+ "otherIncome": [
+  26,
+  26,
+  28
+ ],
+ "_otherIncomeLabel": "Other income not earned on net cash: JV profit share + Sitapur grant + recurring interest and miscellaneous income",
+ "_otherIncomeWhy": "Built, not plugged (RADICO.ctx.js). FY26 consolidated other income Rs11.8 cr (interest on ICDs Rs1.2 cr, bank deposits Rs1.2 cr, other financial assets Rs1.4 cr, Sitapur government grant Rs3.9 cr, gain on asset sales Rs2.7 cr, write-backs Rs0.5 cr, tax-refund interest Rs0.3 cr, misc Rs0.7 cr; AR FY26 consolidated note 31) + share of JV profit Rs5.5 cr = Rs17.4 cr before Rs16.6 cr of exceptional charges (Screener's 'other income' Rs1 cr nets all three). Forecast: JV share Rs18 / 18 / 20 cr (Q1FY27 Rs7.2 cr as the RNV JV's Maharashtra Made Liquor brand ramps up; D'YAVOL, 47.5% since Oct/Dec-2025, is a start-up and may lose money) + Sitapur grant Rs4 cr a year (Rs82.7 cr receivable in 12 annual instalments, credited to income over the asset's life; Rs50.8 cr deferred at Mar-26) + recurring interest and misc ~Rs4 cr. Not forecast: asset-sale gains, tax-refund interest, write-backs. TTM to Jun-26 Rs24.6 cr before exceptional items.",
+ "interest": [
+  38,
+  32,
+  32
+ ],
+ "_interestLabel": "Finance cost (term and working-capital loans until repaid, leases, acceptances)",
+ "_interestWhy": "FY26 Rs64.0 cr (interest Rs53.6 cr incl. acceptances, lease interest Rs10.0 cr; AR FY26 note 36), Q1FY27 Rs11.7 cr (-27%). Term loans Rs72 cr at Jun-26 repay by Aug-2027 and working-capital loans as the company turns net-debt-free in Q2FY27; what remains is lease interest (~Rs11-12 cr on Rs167 cr) and acceptances (~Rs20 cr on Rs300 cr at ~7%). FY27E Rs38 cr, then Rs32 cr.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "Section 115BAA 25.17%; FY26 consolidated 24.9% (Rs200.8 cr on Rs805.2 cr; the JV share is after tax), Q1FY27 25.3%.",
+ "payout": [
+  20,
+  20,
+  20
+ ],
+ "_payoutWhy": "Board policy of a minimum 20% payout (announced with Q4FY26); FY26 dividend Rs9 a share = 20% of EPS (FY25 Rs4, 15%). Management will decide on higher payouts or acquisitions once debt-free; we assume the minimum.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 23,
+  "fadeCapexPctTo": 2,
+  "depPctOfSales": 2.1,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Beta 1.0 (cost of equity 12.5%): a debt-free-to-be consumer business, but smaller and more exposed than United Spirits (0.9) to state excise and route-to-market changes, ENA/grain cycles and a narrower brand set.",
+  "_tgWhy": "6%: India's per-capita IMFL consumption is ~2.5 litres and premiumisation and white spirits have a long runway (Euromonitor: IMFL value +6.9% a year to CY2030); top of the house 5-6% range.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~12% to 9% by year fifteen.",
+  "_fadeMarginWhy": "From 21.6% to 23%: P&A and luxury keep rising in the mix, partly reinvested in A&SP; Non-IMFL caps the group margin.",
+  "_fadeCapexWhy": "Capex ~2% of revenue (maintenance plus malt, bottling and maturation stock); depreciation 2.1% of revenue (FY29E)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Vodka's structural shift and Karnataka-style reforms in more states (Tamil Nadu opening its state-run retail, Bihar lifting prohibition) keep P&A volumes growing 25%+ into FY28; luxury doubles to Rs1,000 cr; glass and grain stay benign.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1,
+   "fadeMarginTo": 24.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Magic Moments meets a wave of flavoured-vodka competition, Maharashtra-style protection spreads, the UK FTA makes imported Scotch and malts cheaper against Rampur and Royal Ranthambore, and grain and glass costs rise: P&A growth halves and margins slip back towards 18-19%.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -1.5,
+   "fadeMarginTo": 21
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 35,
+      "bull": 39,
+      "bear": 31
+     },
+     "why": "How most brokers that disclose a method value Radico: P/E on one-year-forward EPS (Motilal Oswal and ICICI Securities 60x FY28E, Jefferies 60x Jun-28E, Antique 55x H1FY29E, Systematix P/E on Sep-27E at initiation; Choice uses a DCF). 35x = Radico's own 48.5x median one-year-forward P/E since Apr-2021 (house forwardMedian: every 5th weekly close, 58 points; reported EPS, exceptional items immaterial; no trough years) x (1 - 28.3%), the FMCG set's median move against its five-year medians at 30-Sep-2026 (the alcobev set excluding Radico is only UNITDSPR and UBL, below three, so the FMCG factor for names outside the set applies), nearest half-turn. Bull 39x / bear 31x = 75th / 25th percentile (54.3x / 42.9x) x the same factor. Set by RADICO.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 20.5,
+      "bull": 24,
+      "bear": 18
+     },
+     "why": "Cross-check. 20.5x = Radico's own 28.7x median one-year-forward EV/EBITDA since Apr-2021 (RADICO.mult.js) x (1 - 27.9%), nearest half-turn (bull/bear: 75th/25th percentile x factor), on Sep-28E EBITDA plus Sep-28E net cash (after leases and acceptances). Set by RADICO.val.js."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "15-year FCFF at a 12.5% cost of equity (beta 1.0), 6% terminal growth, plus Mar-27 net cash (after leases and acceptances)."
+    }
+   ]
+  }
+ }
+}
