@@ -1,0 +1,332 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Dabur India (consolidated, ₹ crore; FY = April-March). Segment model on Dabur's reported Ind AS 108 segments: Consumer Care (HPC + Healthcare, India and international), Food (beverages, culinary, Badshah, international foods) and Retail & others (H&B stores, guar gum, pharma, unallocated other operating revenue). Each segment earns an EBITDA margin (segment result + segment depreciation, AR FY26 note 51); unallocated corporate costs (net of unallocated income other than other income) are the `unallocated` line, so the segments sum to Screener EBITDA (FY26: ₹3,034.77 cr of segment EBITDA less ₹584.7 cr = ₹2,450 cr). Segment growth is built bottom-up from the management verticals in `businessLines` (India HPC, India Healthcare, India F&B ex-Badshah, Badshah, International, other); DABUR.ctx.js checks the build against the engine. Net profit is attributable to owners (DABUR.patch.js); the tax line also carries the minorities, which ADD to owners' profit (Badshah's loss after acquired-brand amortisation). Other income = treasury yield on opening gross earning treasury + recurring non-treasury income. Valued on P/E, as the street does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "FY26 bases: India HPC ₹4,591 cr, India Healthcare ₹2,635 cr, India F&B ₹1,860 cr incl. Badshah ₹323.68 cr (AR FY26 MD&A and note 54); International ₹3,558 cr (27% of revenue; sum of quarterly deck figures) split into consumer care ₹3,402.45 cr and foods ₹155.55 cr (Food segment ₹2,015.55 cr less India F&B and Badshah); other Consumer Care revenue not in the verticals ₹235.62 cr; Retail + Other segments + unallocated operating revenue ₹312.95 cr. Mapping: Consumer Care = HPC + Healthcare + international CC + other CC; Food = F&B + Badshah + international foods; Retail & others = oth.",
+  "base": {
+   "hpc": 4591,
+   "hc": 2635,
+   "intlCcb": 3402.45,
+   "ccbOther": 235.62,
+   "fnb": 1536.32,
+   "badshah": 323.68,
+   "intlFood": 155.55,
+   "oth": 312.95
+  },
+  "growth": {
+   "hpc": [
+    11,
+    9,
+    9
+   ],
+   "hc": [
+    7,
+    8,
+    8
+   ],
+   "intlCcb": [
+    12,
+    8,
+    8
+   ],
+   "ccbOther": [
+    5,
+    5,
+    5
+   ],
+   "fnb": [
+    8,
+    9,
+    9
+   ],
+   "badshah": [
+    13,
+    12,
+    11
+   ],
+   "intlFood": [
+    12,
+    8,
+    8
+   ],
+   "oth": [
+    5,
+    5,
+    5
+   ]
+  },
+  "map": {
+   "ccb": [
+    "hpc",
+    "hc",
+    "intlCcb",
+    "ccbOther"
+   ],
+   "food": [
+    "fnb",
+    "badshah",
+    "intlFood"
+   ],
+   "oth": [
+    "oth"
+   ]
+  },
+  "_hpcWhy": "FY27E +11%: Q1FY27 +12.3% (hair oils +18% of which ~8% volume and ~10% price on crude-linked LLP; shampoo +23%; toothpaste near double digit; home care mid single digit); the H2 base is tougher (Q3FY26 +10.6%, Q4FY26 +16.8%). FY28-29E +9%: ~5-6% volume (hair-oil share gains, herbal toothpaste, quick commerce) + 3-4% price/mix.",
+  "_hcWhy": "FY27E +7%: Q1FY27 +5.5% (glucose hit by April rain; ex-glucose ~+7%); GST on branded and classical Ayurveda cut from 12% to 5%; FY26 base weak (Q2-Q4 +1.3%/+3.3%/+3.2%). Chyawanprash (winter) and honey (+HSD, share gains) drive H2. FY28-29E +8%.",
+  "_fnbWhy": "FY27E +8%: Q1FY27 +7.2% after a rain-hit April (May-June beverages mid-to-high teens; Activ juices +40%, coconut water +70%; culinary high-20s); FY26 base weak (Q2 +1.7%, Q3 −1.1%, Q4 +3.6%). Low-price colas cap nectar growth. FY28-29E +9%.",
+  "_badshahWhy": "Q1FY27 +13.3% (volume ~11%, no price: spices deflationary); run-rate ~₹400 cr vs ₹220 cr at acquisition; expansion beyond Gujarat/Maharashtra. +13% / 12% / 11%.",
+  "_intlWhy": "FY27E +12% in rupees: Q1FY27 +15.5% INR but +7.2% in constant currency (MENA −5.4% CC in the war; Turkey +33.5%, Egypt +21.7%, Bangladesh +21.5% CC); we assume ~7% CC plus ~5% from a weaker rupee (₹95.6/US$ in late July 2026). FY28-29E +8% (CC ~7%, little currency help).",
+  "_othWhy": "Retail (H&B stores), guar gum, pharma and other operating revenue: +5% a year (FY26 ₹312.95 cr vs ₹302.38 cr in FY25)."
+ },
+ "segments": [
+  {
+   "key": "ccb",
+   "name": "Consumer Care (HPC + Healthcare, India and international)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 10864.07,
+   "growth": [
+    10.21,
+    8.36,
+    8.37
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    24.7,
+    25,
+    25.3
+   ],
+   "hist": {
+    "driver": "ccbRev",
+    "revenue": "ccbRev",
+    "adjEbitda": "ccbEbitda"
+   },
+   "_why": "Weighted from businessLines: FY27E +10.2% (HPC +11%, Healthcare +7%, international +12% INR, other +5%); FY28-29E ~+8.4%.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Segment EBITDA margin 24.89% (FY24), 24.24% (FY25), 24.76% (FY26) = EBIT 22.79% + D&A 1.97%. Q1FY27 segment EBIT margin 24.1%, −36bp YoY (PL), with ~8-10% input inflation only partly priced. FY27E 24.7% (flat: price increases and Project Samriddhi savings offset inflation; management targets a higher margin), FY28E 25.0% and FY29E 25.3% as prices catch up and the premium portfolio (growing ~3x the core in FY26, AGM deck) gains mix."
+  },
+  {
+   "key": "food",
+   "name": "Food (beverages, culinary, Badshah spices; India and international)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2015.55,
+   "growth": [
+    9.11,
+    9.42,
+    9.26
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    16.3,
+    16.5,
+    16.7
+   ],
+   "hist": {
+    "driver": "foodRev",
+    "revenue": "foodRev",
+    "adjEbitda": "foodEbitda"
+   },
+   "_why": "Weighted from businessLines: FY27E +9.1% (F&B +8%, Badshah +13%, international foods +12%); FY28-29E ~+9.3%.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Segment EBITDA margin 16.82% (FY24), 16.52% (FY25), 15.71% (FY26): nectars lost to rain and low-price colas while D&A rose. Q1FY27 segment EBIT margin 14.0%, +326bp YoY (PL) on the May-June beverage recovery, culinary scale and better Badshah margins. 16.3% / 16.5% / 16.7%. The amortisation of the Badshah brand (₹87.48 cr) sits below EBITDA."
+  },
+  {
+   "key": "oth",
+   "name": "Retail & others (H&B stores, guar gum, pharma, other operating revenue)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 312.95,
+   "growth": [
+    5,
+    5,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    9,
+    9,
+    9
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbitda"
+   },
+   "_why": "+5% a year.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "FY24 9.6%, FY25 10.0%, FY26 9.1% (retail loss-making at EBIT, guar gum and pharma profitable). 9%."
+  }
+ ],
+ "unallocated": [
+  640,
+  690,
+  750
+ ],
+ "_unallocLabel": "Unallocated corporate costs (net of unallocated income other than other income)",
+ "_unallocWhy": "Screener EBITDA less segment EBITDA: −₹468.7 cr (FY24, 3.8% of revenue), −₹524.3 cr (FY25, 4.2%), −₹584.7 cr (FY26, 4.4%): corporate overheads, central marketing and IT outside the segments. Held at ~4.4% of revenue: ₹640 / 690 / 750 cr.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  550,
+  500,
+  450
+ ],
+ "_capexWhy": "Segment capex ₹577 cr (FY25) and ₹389 cr (FY26); Screener CFO less FCF ₹399 cr in FY26. The Tindivanam (Tamil Nadu) plant (MoU Phase 1 ₹135 cr, up to ₹400 cr over five years; CFO in Jul-2026: ₹400-500 cr) starts operations by end-FY27. ₹550 / 500 / 450 cr (3.8% / 3.2% / 2.6% of revenue).",
+ "depRateOnGrossBlock": 6.6,
+ "_depWhy": "FY26 D&A ₹468.93 cr (owned PP&E ₹318.29 cr, leased ₹43.59 cr, intangibles ₹106.06 cr incl. ₹87.48 cr amortisation of the Badshah brand) on an average Screener gross block of ₹6,958 cr = 6.74%; Q1FY27 ₹121 cr (₹484 cr annualised). 6.6% gives ~₹491 cr in FY27E on the engine gross block (CWIP held flat).",
+ "otherTreasury": {
+  "base": -76.6,
+  "_why": "Takes non-earning items out of Screener cash + investments and adds treasury held in other assets: −₹20.63 cr Forum I Aviation JV, −₹53.55 cr unquoted equity and preference stakes (incl. Sesa Care), −₹7.71 cr unpaid-dividend balances, +₹5.31 cr bank deposits over 12 months (AR FY26 notes 8A, 8B, 9, 16). Engine opening net treasury = earning treasury ₹9,432.75 cr less borrowings ₹1,062.68 cr and leases ₹224.64 cr = ₹8,145.43 cr (DABUR.ctx.js checks it)."
+ },
+ "treasuryYield": [
+  6.5,
+  6.4,
+  6.4
+ ],
+ "_treasuryWhy": "Applied (with the otherIncome add-back) to opening GROSS earning treasury. FY26 treasury income ₹551.82 cr (interest ₹366.22 cr + gains on sale ₹56.90 cr + fair-value gains on mutual funds ₹128.70 cr; AR FY26 note 35) = 6.88% of opening earning treasury (₹8,021 cr) or 6.32% of the average (₹8,727 cr); FY26 was flattered by mark-to-market gains as bond yields fell. Repo 5.25% (held in Aug-2026); a weaker rupee and the war lift yields, which cuts fund gains. 6.5% / 6.4% / 6.4%.",
+ "otherIncome": [
+  109,
+  107,
+  107
+ ],
+ "_otherIncomeWhy": "(a) Add-back so that the yield applies to gross treasury: the engine applies it to NET treasury, so we add yield x ₹1,287.32 cr (borrowings ₹1,062.68 cr + leases ₹224.64 cr, held flat) = ₹84 / 82 / 82 cr; (b) recurring non-treasury income ₹25 cr (rent ₹10.92 cr, miscellaneous ₹10.84 cr, small FX gains; AR note 35). Not forecast: the FY26 ₹16.38 cr gain on sale of property. FY27E total ~₹638 cr vs ₹600 cr in FY26 (₹583 cr excluding the property gain) and ₹629 cr in the twelve months to Jun-26 (Screener, before the exceptional item). The ₹250 cr 7.35% NCD due in FY27 lowers gross treasury income and finance cost by similar amounts (~₹16-18 cr), so we hold debt flat.",
+ "interest": [
+  145,
+  140,
+  140
+ ],
+ "_interestLabel": "Finance cost (interest on NCDs and working-capital loans, leases, other borrowing cost)",
+ "_interestWhy": "FY26 ₹145.40 cr: interest ₹109.62 cr, lease interest ₹15.85 cr, other borrowing cost ₹19.93 cr (note 39); Q1FY27 ₹37 cr. The ₹250 cr 7.35% NCD redeems in FY27.",
+ "taxRate": [
+  22,
+  22.3,
+  22.5
+ ],
+ "_taxWhy": "Tax plus minorities (no minority line in the engine; here minorities ADD to owners' profit). Tax: 22.9% (FY25), 22.65% (FY26, before exceptional), 22.4% (Q1FY27); we use 22.8% (lower-tax subsidiaries in Nepal, the UAE and Egypt). Minorities: −₹27.21 cr (FY25), −₹26.34 cr (FY26) and −₹5 cr in Q1FY27 as Badshah's profits grow against a fixed brand amortisation; we assume a ₹20 / 15 / 10 cr add-back (~0.75 / 0.5 / 0.3pp of PBT): 22.0% / 22.3% / 22.5%.",
+ "payout": [
+  78,
+  78,
+  78
+ ],
+ "_payoutWhy": "DPS ÷ EPS: 53% (FY22-FY24), 80% (FY25, ₹8.00), 77% (FY26, ₹8.25 = interim ₹2.75 + final ₹5.50). Management: 100% of India (standalone) profit is paid out; overseas cash is retained. 78%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 20,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-light consumer staple with net cash: 0.8 (Ke 11.3%), the house setting for FMCG (HUL, Britannia).",
+  "_tgWhy": "6%: Indian FMCG grows ~8-10% in value; 6% long-run nominal growth.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~8.4% to 8%: Ayurveda and premiumisation offset by competition and a seasonal portfolio.",
+  "_fadeMarginWhy": "EBITDA margin drifts from 19.2% (FY29E) to 20%, near the FY21-22 peak of ~21% (Screener).",
+  "_fadeCapexWhy": "Capex 3% of revenue (FY25-26 average ~3.8%); depreciation 3% of revenue as the Badshah brand amortisation ends."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The GST cut and Ayurveda tailwind lift volumes back to high single digits, hair oils and herbal toothpaste keep gaining share, the war ends and crude falls so price increases stick: margins move above 20% by FY29.",
+   "fadeMarginTo": 21,
+   "segments": {
+    "ccb": {
+     "growthDelta": 2,
+     "marginDelta": 0.7
+    },
+    "food": {
+     "growthDelta": 2,
+     "marginDelta": 0.7
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Inflation persists and volumes stall (price-led growth only), the monsoon deficit and El Nino hit rural demand, beverages lose another summer to rain and low-price colas, and the Middle East and currency hurt international: growth slips to mid single digits and margins fall back to the FY25 level.",
+   "fadeMarginTo": 19,
+   "segments": {
+    "ccb": {
+     "growthDelta": -3,
+     "marginDelta": -1.2
+    },
+    "food": {
+     "growthDelta": -3,
+     "marginDelta": -1.2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 38.5,
+      "bull": 40.5,
+      "bear": 31.5
+     },
+     "why": "How the street values Dabur: P/E (Anand Rathi 42x FY28E, PL 37x FY28E and BOBCAPS 40x Jun-28E, 29-Jul-2026; MNCL 36x FY28E and Emkay 35x Jun-28E, 30-Jul-2026; Motilal Oswal 35x Mar-28E, 7-May-2026). 38.5x = Dabur's 52.7x median one-year-forward P/E since Apr-2021 (house forwardMedian, every 5th weekly close, 58 points; reported EPS, because the only exceptional item inside the forward window, FY26's ₹15.05 cr labour-code charge, is 0.8% of profit; EPS before exceptional items gives 52.7x; no trough years: forward EPS never fell below 96% of its prior three-year peak) times the FMCG sector factor for Dabur, set excluding itself (median of the other ten set names' trailing P/E at the 30-Sep close vs their five-year medians: -27.4%, PLAYBOOK §7c; our reproduction −27.40%) = 38.3x, rounded to the nearest half-turn. No blend with Dabur's own de-rating (−36.1% on Screener's trailing series) and no growth adjustment (sensitivity rows only). Bull 40.5x (75th percentile 56.0x x factor); bear 31.5x (25th percentile 43.6x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 29,
+      "bull": 31.5,
+      "bear": 26.5
+     },
+     "why": "Counts net treasury at face value. Dabur's own trailing EV/EBITDA since Apr-2021 (market value less net treasury at the last March balance sheet, over trailing Screener EBITDA, each counted from its release) has a median of 39.7x (Screener's own series 35.5x); times the EV/EBITDA analogue of the sector factor (-26.4%, same ten peers; reproduction −26.40%) = 29.2x, rounded to 29x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) plus net treasury at Sep-2027. Bull 31.5x / bear 26.5x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at an 11.3% cost of equity, terminal growth 6%, plus net treasury."
+    }
+   ]
+  }
+ }
+}
