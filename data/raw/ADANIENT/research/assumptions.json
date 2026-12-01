@@ -1,0 +1,590 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Adani Enterprises (consolidated, Rs crore). Seven reported businesses on statutory segment revenue (AR FY26 note 47) with EBITDA on the company definition (results presentations; includes other income), plus a zero-margin elimination line so revenue ties to Screener. Company EBITDA includes other income (carried in the \"oth\" line); `unallocated` removes it so model EBITDA is on Screener's basis, and `otherIncome` adds it back below EBITDA together with the share of JV profit (data centres). History is attributable to AEL shareholders (ADANIENT.patch.js), FY26 EPS pro forma on 135.37 cr post-QIP shares; the tax line also carries minorities.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "apt",
+   "name": "Airports (AAHL)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (company definition)",
+   "base": 13215,
+   "growth": [
+    28,
+    20,
+    15
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    42.5,
+    43.5,
+    44.5
+   ],
+   "hist": {
+    "driver": "aptRev",
+    "revenue": "aptRev",
+    "adjEbitda": "aptEbitda"
+   },
+   "_why": "FY26 revenue +32% (tariff resets, non-aero +31%); Q1FY27 total income +39% with Navi Mumbai (opened 25-Dec-2025, international flights from 15-Jul-2026). Management: Navi Mumbai fills in 12-18 months; FY27E +28%, then +20% / +15% as it ramps.",
+   "_marginWhy": "FY26 EBITDA margin 40.8% on segment revenue (₹5,394 cr); Q1FY27 43.4% (₹1,633 cr). Non-aero (53% growth in Q1) and Navi Mumbai scale lift it 1 point a year; management sees Navi Mumbai alone at ~₹3,000 cr EBITDA over time."
+  },
+  {
+   "key": "anil",
+   "name": "New energy ecosystem (ANIL)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (company definition)",
+   "base": 15399,
+   "growth": [
+    8,
+    25,
+    15
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    26,
+    25,
+    24
+   ],
+   "hist": {
+    "driver": "anilRev",
+    "revenue": "anilRev",
+    "adjEbitda": "anilEbitda"
+   },
+   "_why": "FY26 revenue +10% (module sales 4.9 GW, WTG 231 sets); Q1FY27 total income −2%. Module lines go from 5.7 GW (Jun-2026) to 10 GW and cells from 4 to 10 GW in H2FY27, so FY28E +25%, FY29E +15%.",
+   "_marginWhy": "FY26 margin 29.4% (₹4,532 cr; solar ~₹3,700 cr, wind ~₹760 cr); Q1FY27 24.7% incl. an ₹89 cr one-off duty. Exports stopped (US tariffs) and domestic module prices fall as capacity floods in: 26% / 25% / 24%."
+  },
+  {
+   "key": "ms",
+   "name": "Mining services (MDO)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (company definition)",
+   "base": 4446,
+   "growth": [
+    18,
+    20,
+    15
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    40,
+    42,
+    43
+   ],
+   "hist": {
+    "driver": "msRev",
+    "revenue": "msRev",
+    "adjEbitda": "msEbitda"
+   },
+   "_why": "Dispatch 49.4 MMT in FY26 (+14%) from contracts with 86.6-93.1 MMTPA peak capacity; management guides close to +20% volume in FY27; 18 contracts and 145.4 MMTPA peak in all.",
+   "_marginWhy": "FY26 margin 44.7% (₹1,986 cr); Q1FY27 35.9% on higher diesel prices. 40% in FY27E, recovering to 43% as fuel normalises and new mines ramp."
+  },
+  {
+   "key": "irm",
+   "name": "Integrated resources management (coal trading)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (company definition)",
+   "base": 28362,
+   "growth": [
+    2,
+    -8,
+    -5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    10.5,
+    9.5,
+    9.5
+   ],
+   "hist": {
+    "driver": "irmRev",
+    "revenue": "irmRev",
+    "adjEbitda": "irmEbitda"
+   },
+   "_why": "Volumes fell 82 → 56.5 → 44.6 MMT in FY24-26 and −35% in Q1FY27 as Indian power plants use more domestic coal; Q1FY27 revenue −8% only because seaborne coal prices jumped with the Middle East war. FY27E +2%, then −8% / −5%.",
+   "_marginWhy": "FY26 margin 9.8% (₹2,767 cr); Q1FY27 12.0% on price gains. 10.5% in FY27E, 9.5% after as prices normalise."
+  },
+  {
+   "key": "cu",
+   "name": "Copper (Kutch Copper)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (company definition)",
+   "base": 15284,
+   "growth": [
+    210,
+    20,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    5.3,
+    4.4,
+    4.1
+   ],
+   "hist": {
+    "driver": "cuRev",
+    "revenue": "cuRev",
+    "adjEbitda": "cuEbitda"
+   },
+   "_why": "500 KTPA smelter; ran at ~45% in Q4FY26 and ~52% in Q1FY27 (64.7 KT sold, total income ₹10,922 cr). FY27E revenue ~3.1x FY26 at ~65% average utilisation; +20% / +5% as it reaches ~85%.",
+   "_marginWhy": "Q1FY27 EBITDA ₹749 cr (6.9%) at high copper and by-product prices; FY26 EBITDA not disclosed (segment EBIT −₹403 cr). Management: \"just over ₹2,000 cr\" at peak. 5.3% / 4.4% / 4.1% gives ~₹2,450-2,500 cr a year."
+  },
+  {
+   "key": "road",
+   "name": "Roads (ARTL)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (company definition)",
+   "base": 6347,
+   "growth": [
+    5,
+    10,
+    8
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    25,
+    28,
+    30
+   ],
+   "hist": {
+    "driver": "roadRev",
+    "revenue": "roadRev",
+    "adjEbitda": "roadEbitda"
+   },
+   "_why": "FY26 revenue −35% as HAM construction slowed (1,452 lane-km vs 2,410); 14 projects operational, Ganga Expressway toll from 15-May-2026 (BOT, 27 years) and a new 620-lane-km TOT. +5% / +10% / +8%.",
+   "_marginWhy": "FY26 EBITDA not disclosed (segment EBIT ₹679 cr). Toll income has far higher margins than HAM construction: 25% / 28% / 30%. Management puts Ganga Expressway, Navi Mumbai and copper together at ₹6,000-6,800 cr EBITDA at peak (end-FY28)."
+  },
+  {
+   "key": "oth",
+   "name": "Commercial mining, PVC, defence, water, Cemindia, media and other income",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (company definition)",
+   "base": 19932,
+   "growth": [
+    0,
+    5,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    12.5,
+    12.9,
+    13.65
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbitda"
+   },
+   "_why": "Commercial mining (Carmichael, Australia; FY26 revenue ₹5,642 cr) plus Others (₹14,290 cr: Cemindia EPC, defence, water, media, airports-adjacent services). Flat in FY27E, +5% after (PVC not in revenue until it is commissioned).",
+   "_marginWhy": "This line carries the other income inside company EBITDA (₹2,500 / 2,400 / 2,400 cr, removed again in `unallocated`) plus operating EBITDA of ~₹0 / 300 / 600 cr as Carmichael recovers from the FY26 floods (segment EBIT −₹2,080 cr incl. ~₹600 cr FX mark-to-market)."
+  },
+  {
+   "key": "elim",
+   "name": "Inter-segment eliminations",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (company definition)",
+   "base": -2516,
+   "growth": [
+    37.59,
+    12.29,
+    6.44
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elimRev",
+    "revenue": "elimRev",
+    "adjEbitda": "elimEbitda"
+   },
+   "_why": "Held at FY26's share of gross segment revenue (2.4%), PLAYBOOK §7 zero-margin line; ties FY26 revenue to Screener (₹1,00,469 cr).",
+   "_marginWhy": "Zero margin."
+  }
+ ],
+ "unallocated": [
+  2500,
+  2400,
+  2400
+ ],
+ "_unallocLabel": "Other income inside company EBITDA (removed to reach Screener EBITDA, added back in otherIncome)",
+ "_unallocWhy": "Company EBITDA = Screener operating profit + other income before exceptional items + small items (FY26: 13,991 + 2,121 + 352 = 16,464). Q1FY27 other income ₹622 cr (run-rate ~₹2,500 cr).",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "No separate share-based cost; zero (keeps the Excel segment model working).",
+ "capex": [
+  40000,
+  36000,
+  32000
+ ],
+ "_capexWhy": "FY26 capex ₹35,900 cr (segment note: airports ₹13,059 cr, others incl. PVC ₹9,371 cr, roads ₹6,604 cr). FY27 guidance ~₹40,000 cr (airports ~₹17,000 cr, PVC ~₹9,000 cr, metals and mining ~₹4,000 cr, ANIL and the rest ~₹10,000 cr; Q4FY26 call). Easing to ₹36,000 / 32,000 cr as Navi Mumbai phase 1, Ganga Expressway and copper are done.",
+ "depRateOnGrossBlock": 5,
+ "_depWhy": "placeholder, set after the first build",
+ "treasuryYield": 0,
+ "_treasuryWhy": "Net debt on the engine's basis, so no yield on treasury; other income is built in otherIncome.",
+ "otherIncome": [
+  2900,
+  2850,
+  2900
+ ],
+ "_otherIncomeWhy": "Built: other income inside company EBITDA (interest on ~₹12,000 cr of cash and bank balances, ~₹5,500 cr of loans and deposits; FY26 ₹2,121 cr before exceptional items; Q1FY27 ₹622 cr) ₹2,500 / 2,400 / 2,400 cr, plus the share of JV and associate profit (FY26 ₹257 cr, Q1FY27 ₹107 cr; AdaniConneX ramps) ₹400 / 450 / 500 cr. Exceptional items (FY26 ₹9,215 cr AWL and cement gains; Q1FY27 −₹2,644 cr OFAC settlement) are not forecast.",
+ "interest": [
+  8600,
+  9200,
+  9700
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 ₹6,019 cr; Q1FY27 ₹2,421 cr (run-rate ~₹9,700 cr) as Navi Mumbai, Ganga Expressway and copper interest stopped being capitalised. The ₹15,000 cr QIP (Jul-2026) repays ~₹1,300 cr a year of interest; new debt for ₹36-40K cr of capex adds it back.",
+ "taxRate": [
+  32,
+  33,
+  34
+ ],
+ "_taxWhy": "Tax plus minorities as % of PBT (no minority line in the engine; profit is attributable). Tax ~27% (FY26 28%; Q1FY27 distorted by the non-deductible OFAC settlement). Minorities 7% / 8% / 10% of PAT: FY26 ₹611 cr (6%), rising as AAI's 26% of Mumbai and Navi Mumbai and the new outside investors in Adani Airport Holdings share airport profits. Combined: 1 − 0.73 × (1 − m).",
+ "payout": [
+  2,
+  2,
+  2
+ ],
+ "_payoutWhy": "FY26 dividend ₹1.30 a share (~2% of EPS; Screener payout 2%).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.65,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 21,
+  "fadeCapexPctTo": 9,
+  "depPctOfSales": 5.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at one rate; beta 0.65 gives 10.4%, our WACC (cost of equity ~12.5% at beta 1.0 on ~75% equity at market value, after-tax cost of debt ~6.6% on ~25%).",
+  "_tgWhy": "Nominal India growth for regulated airports, toll roads and contracted services: 5.5%.",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% as copper and Navi Mumbai mature.",
+  "_fadeMarginWhy": "Screener-basis margin rises from ~16% in FY29E to 21% as airports and contracted services outgrow coal trading and copper.",
+  "_fadeCapexWhy": "Capex ~17% of revenue in FY29E fades to 9% (still building airports, data centres and green hydrogen)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Navi Mumbai fills in 12 months and non-aero keeps compounding; ANIL's 10 GW lines run full at today's prices; copper stays near Q1FY27 margins; airports are listed or sold down at a premium.",
+   "fadeMarginTo": 23,
+   "segments": {
+    "apt": {
+     "growthDelta": 4,
+     "marginDelta": 2
+    },
+    "anil": {
+     "growthDelta": 5,
+     "marginDelta": 2
+    },
+    "cu": {
+     "marginDelta": 1
+    },
+    "ms": {
+     "growthDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Navi Mumbai ramps slowly and tariff orders disappoint; module prices collapse as Indian capacity floods the market; copper margins fall to custom-smelter norms; coal trading keeps shrinking.",
+   "fadeMarginTo": 18,
+   "segments": {
+    "apt": {
+     "growthDelta": -5,
+     "marginDelta": -2
+    },
+    "anil": {
+     "growthDelta": -8,
+     "marginDelta": -4
+    },
+    "cu": {
+     "marginDelta": -1.5
+    },
+    "irm": {
+     "growthDelta": -5,
+     "marginDelta": -1
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Airports (AAHL, 100%)",
+    "seg": "apt",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 14,
+     "bull": 15,
+     "bear": 12.5
+    },
+    "note": "Transport-infrastructure set (GMR Airports, Adani Ports, JSW Infrastructure, IRB): median forward EV/EBITDA since Apr-2021 14.9x, x the set's EV/EBITDA move at 30-Sep-2026 (-4.6%)."
+   },
+   {
+    "name": "Less: outside shareholders' share of the airports",
+    "seg": "apt",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "−20.3% x (airports EV less airport debt ₹32,843 cr)",
+    "multiple": {
+     "base": -2.8386,
+     "bull": -3.0414,
+     "bear": -2.5345
+    },
+    "note": "AAI and CIDCO own 26% of Mumbai (MIAL) and, through it, of Navi Mumbai (~60% of airport EBITDA by passengers); Alpha Wave, Premji Invest, Temasek and BlackRock funds take 5.54% of AAHL for ₹9,825 cr (signed 9-Sep-2026).",
+    "adj": {
+     "base": 6659,
+     "bull": 6659,
+     "bear": 6659
+    }
+   },
+   {
+    "name": "New energy ecosystem (ANIL)",
+    "seg": "anil",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 9.5,
+     "bull": 18,
+     "bear": 7.5
+    },
+    "note": "Solar and wind equipment set (Suzlon, Inox Wind, Waaree, Premier): median forward EV/EBITDA 17.9x, x the set's move (-46.9%)."
+   },
+   {
+    "name": "Mining services (MDO)",
+    "seg": "ms",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 12,
+     "bull": 12,
+     "bear": 12
+    },
+    "note": "Broker-anchored: no listed MDO operator. Motilal Oswal (the only house that discloses) uses 12x for IRM and mining."
+   },
+   {
+    "name": "Integrated resources management (coal trading)",
+    "seg": "irm",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 12,
+     "bull": 12,
+     "bear": 3.5
+    },
+    "note": "Broker-anchored (Motilal Oswal 12x). Bear: the coal-mining set (Coal India, NMDC) at 3.5x."
+   },
+   {
+    "name": "Copper (Kutch Copper)",
+    "seg": "cu",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 6,
+     "bull": 6.5,
+     "bear": 5.5
+    },
+    "note": "Non-ferrous set (Hindalco, Hindustan Zinc, NALCO, Hindustan Copper): median forward EV/EBITDA 6.4x, x the set's move (-5.9%)."
+   },
+   {
+    "name": "Roads (ARTL)",
+    "seg": "road",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 14,
+     "bull": 15,
+     "bear": 12.5
+    },
+    "note": "Transport-infrastructure set, as for airports (IRB alone would give 7x: sensitivity)."
+   },
+   {
+    "name": "Data centres: 50% of AdaniConneX at invested value",
+    "adj": {
+     "base": 5964,
+     "bull": 5964,
+     "bear": 5964
+    },
+    "metricLabel": "AEL's share of AdaniConneX net assets, Mar-26 (AR FY26)",
+    "note": "Joint venture with EdgeConneX, equity-accounted: 65.4 MW live, 960+ MW contracted. Valued at what AEL has put in; Motilal Oswal uses 30x attributable EBITDA."
+   },
+   {
+    "name": "Commercial mining, PVC, defence, water and other businesses at book",
+    "adj": {
+     "base": 72198.06,
+     "bull": 72198.06,
+     "bear": 36099
+    },
+    "metricLabel": "Segment assets, Mar-26: commercial mining ₹39,819 cr + others ₹32,379 cr (bear 0.5x)",
+    "note": "Carmichael (Australia), Indian commercial coal blocks, the 2 MTPA PVC project, defence, water, media: little or negative EBITDA, so at capital employed (debt deducted below). The street gives them nothing."
+   },
+   {
+    "name": "Add: PVC capex in FY27E at cost",
+    "adj": {
+     "base": 9000,
+     "bull": 9000,
+     "bear": 9000
+    },
+    "metricLabel": "FY27 guidance (Q4FY26 call)",
+    "note": "Inside our Sep-27E net debt but not yet in the book value above."
+   },
+   {
+    "name": "Jaiprakash Associates at cost",
+    "adj": {
+     "base": 14535,
+     "bull": 14535,
+     "bear": 14535
+    },
+    "metricLabel": "Resolution plan ₹14,535 cr (NCLT 17-Mar-2026)",
+    "note": "Cement, real estate, hotels; ₹6,000 cr paid May-2026 (inside net debt), the rest deducted below."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (company basis incl. shareholder loans)",
+    "adj": {
+     "base": -102650,
+     "bull": -102650,
+     "bear": -102650
+    },
+    "metricLabel": "Half Mar-27E + half Mar-28E from our cash-flow bridge (ADANIENT.sync.js)",
+    "note": "Mar-26: net external debt ₹64,051 cr + shareholder loans ₹10,842 cr; Jun-26 ₹73,998 cr + ₹13,640 cr. Bridge adds the QIP (₹15,000 cr), the airport raise, the Jaiprakash payment and the OFAC penalty."
+   },
+   {
+    "name": "Less: lease liabilities",
+    "adj": {
+     "base": -19920,
+     "bull": -19920,
+     "bear": -19920
+    },
+    "metricLabel": "Mar-26 (EBITDA is before rent)",
+    "note": "Ind AS 116 leases, mostly airport concession and land leases."
+   },
+   {
+    "name": "Less: Jaiprakash deferred consideration and NCDs",
+    "adj": {
+     "base": -7526,
+     "bull": -7526,
+     "bear": -7526
+    },
+    "metricLabel": "₹6,026 cr due Mar-2028 + ₹1,500 cr NCDs",
+    "note": "Debt-like; not in the company's net debt at Jun-26."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values AEL: each business on Sep-28E EV/EBITDA, data centres and other businesses at invested value, less net debt and minorities."
+    },
+    {
+     "key": "pe",
+     "name": "P/E (own history)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 61.5,
+      "bull": 61.5,
+      "bear": 61.5
+     },
+     "why": "AEL's own one-year-forward P/E median since Apr-2021 on reported EPS (61.4x, no trough years), nearest half-turn. Rough: reported EPS carries large one-off gains (AWL, cement units) and airport start-up depreciation."
+    }
+   ]
+  }
+ }
+}
