@@ -1,0 +1,370 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Patanjali Foods (consolidated; FY = April-March; ₹ crore). Segment model on the three reported segments (AR FY26 note 34): Edible oils (refined oils, vanaspati, crushing, oil palm plantation, oleochemicals; gross of inter-segment sales), FMCG (foods, biscuits, Nutrela textured soya, nutraceuticals and home & personal care, merged into one segment in FY26) and Wind power, plus inter-segment eliminations as a negative segment at zero margin. Segment EBITDA = segment result + segment depreciation/amortisation/impairment; unallocated corporate cost closes the gap to Screener EBITDA (FY26: segments ₹1,974 cr less ₹212 cr = ₹1,762 cr). FMCG growth and margin come from the business-line build in fmcgBuild (checked in PATANJALI.ctx.js). History before FY25 is standalone (PATANJALI.patch.js). Other income is built from sourced recurring items (treasury yield is zero because the company is in net debt and interest is modelled on gross borrowings). Valued on P/E, the method of the brokers that disclose one (Systematix; Jefferies uses a SOTP).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "fmcgBuild": {
+  "_note": "Business lines inside the FMCG segment (AR FY26 MD&A: food ₹6,034.80 cr incl. staples ₹3,658 cr and ghee ₹1,424 cr; biscuits ₹1,907.81 cr, EBITDA ₹230 cr; textured soya ₹527 cr; nutraceuticals ₹58 cr; HPC ₹2,660.83 cr; total = segment ₹11,188.25 cr). Line margins are GAM estimates anchored on the disclosed FY26 food and biscuit EBITDA and the Q1FY27 call (HPC ₹122 cr on ₹629 cr; biscuits 15.35%; textured soya 18%+; staples -₹59 cr, ethnic foods +₹9 cr).",
+  "lines": [
+   {
+    "key": "food",
+    "name": "Food (staples, ghee, honey, dry fruits, spices, beverages)",
+    "base": 6034.8,
+    "growth": [
+     9,
+     9,
+     9
+    ],
+    "margin": [
+     3,
+     5,
+     6
+    ],
+    "_why": "Guidance +8-10% (Q1FY27 volume +5%, price +12% across foods). Margin: FY26 7.6% (₹459 cr, down from ₹808 cr in FY25); Q1FY27 roughly -3% (staples -₹59 cr after a pulses inventory markdown and input inflation). We assume a slow recovery: 3% / 5% / 6%."
+   },
+   {
+    "key": "bisc",
+    "name": "Biscuits (Doodh, Nariyal, cookies)",
+    "base": 1907.81,
+    "growth": [
+     15,
+     12,
+     12
+    ],
+    "margin": [
+     14,
+     14,
+     14
+    ],
+    "_why": "FY26 +15.9%; Q1FY27 +27% with a 15.35% EBITDA margin (9.35% a year earlier); FY26 12.1%. Doodh biscuits ₹1,300 cr at ₹5/₹10 price points. 14% held: competitors' odd-price-point packs have exited but wheat, milk and sugar are firm."
+   },
+   {
+    "key": "tsp",
+    "name": "Nutrela textured soya",
+    "base": 527,
+    "growth": [
+     10,
+     10,
+     10
+    ],
+    "margin": [
+     17,
+     17,
+     17
+    ],
+    "_why": "~40% market share; Q1FY27 ₹160 cr (+14%) at 18%+; guidance 16-18%."
+   },
+   {
+    "key": "nutra",
+    "name": "Nutraceuticals",
+    "base": 58,
+    "growth": [
+     25,
+     25,
+     25
+    ],
+    "margin": [
+     0,
+     3,
+     5
+    ],
+    "_why": "Small; turned marginally positive in Q1FY27 after a portfolio reset."
+   },
+   {
+    "key": "hpc",
+    "name": "Home & personal care (Dant Kanti, Kesh Kanti, soaps, dishwash)",
+    "base": 2660.83,
+    "growth": [
+     15,
+     14,
+     13
+    ],
+    "margin": [
+     18,
+     18.5,
+     19
+    ],
+    "_why": "Guidance ~15% growth at 18%+ margin; Q1FY27 ₹629 cr (dental ₹325 cr, skin ₹165 cr) with EBITDA ₹122 cr (19.4%). Includes the 3% licence fee to Patanjali Ayurved where applicable."
+   }
+  ]
+ },
+ "segments": [
+  {
+   "key": "eo",
+   "name": "Edible oils (incl. oil palm plantation)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 29313.54,
+   "growth": [
+    14,
+    5,
+    6
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    3.5,
+    3.3,
+    3.5
+   ],
+   "hist": {
+    "driver": "eoRev",
+    "revenue": "eoRev",
+    "adjEbitda": "eoEbitda"
+   },
+   "_why": "Q1FY27 +27% (₹8,505 cr), mostly price: mustard and soya oil inflation after the West Asia conflict and a weak monsoon. Volumes guided +3-5%. The 24-Sep-2026 duty cut (crude palm/soy all-in ~16.5% to ~11%) lowers landed costs and selling prices from Q3. FY27E +14% (Q1 actual, Q2 flat on Q1, H2 ~4% lower prices), then +5% (volume +4%, price +1%) and +6% (plantation volumes rising).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Segment EBITDA margin 5.9% FY22, 0.9% FY23, 0.5% FY24 (price crash, inventory losses), 4.6% FY25 (Sep-2024 duty hike lifted inventory values), 2.6% FY26; Q1FY27 5.22% (long positions gained from inflation). Guidance 'a little below 4%' for FY27 within a 2-4% band. FY27E 3.5%: Q1's 5.2%, then an inventory hit from the duty cut in Q3; 3.3% in FY28E (middle of the band plus ~0.3pp from the maturing plantations) and 3.5% in FY29E."
+  },
+  {
+   "key": "fmcg",
+   "name": "FMCG (foods, biscuits, textured soya, nutraceuticals, HPC)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 11188.25,
+   "growth": [
+    11.59,
+    10.88,
+    10.71
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    9.24,
+    10.54,
+    11.27
+   ],
+   "hist": {
+    "driver": "fmcgRev",
+    "revenue": "fmcgRev",
+    "adjEbitda": "fmcgEbitda"
+   },
+   "_why": "Sum of the fmcgBuild lines: +11.6% / +10.9% / +10.7% (management: ~₹12,500 cr in FY27, +12%). FY26 +20% (HPC's first full year), Q1FY27 +35% on a weak base.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Weighted fmcgBuild margin: 9.2% / 10.5% / 11.3%. FY26 10.8% (Q4 10.1%), Q1FY27 6.45%. Below guidance (FMCG EBITDA +12-15% in FY27) because foods start the year loss-making; HPC and biscuits carry the margin."
+  },
+  {
+   "key": "wind",
+   "name": "Wind power",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 33.99,
+   "growth": [
+    3,
+    3,
+    3
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    40,
+    40,
+    40
+   ],
+   "hist": {
+    "driver": "windRev",
+    "revenue": "windRev",
+    "adjEbitda": "windEbitda"
+   },
+   "_why": "Captive wind mills (mostly sold to the edible-oil plants); some damaged by theft and impaired in FY26. Flat-ish.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "EBITDA margin 42% in FY26, 53% FY25; 40%."
+  },
+  {
+   "key": "el",
+   "name": "Inter-segment eliminations",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": -366.21,
+   "growth": [
+    14,
+    5,
+    6
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elRev",
+    "revenue": "elRev",
+    "adjEbitda": "elEbitda"
+   },
+   "_why": "Inter-segment sales (oil palm and crushing output into refining, wind power) ₹366 cr in FY26; grows with edible oils. No elimination line in the engine: negative segment at zero margin (PLAYBOOK §7).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Zero: eliminations carry no margin."
+  }
+ ],
+ "unallocated": [
+  300,
+  290,
+  310
+ ],
+ "_unallocLabel": "Unallocated corporate cost (ESOP charge, CSR, corporate overheads)",
+ "_unallocWhy": "Segment EBITDA less Screener EBITDA: ₹76 cr FY22, ₹105 cr FY23, ₹113 cr FY24, ₹98 cr FY25, ₹212 cr FY26 and ~₹97 cr in Q1FY27 alone (unallocable expenses net ₹93 cr). We take ₹300 / 290 / 310 cr: between FY26 and the Q1 run-rate, easing a little as the ESOP 2023 charge (₹89 cr in FY26, ₹124 cr in FY25) tapers.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  450,
+  350,
+  350
+ ],
+ "_capexWhy": "Segment capex ₹159 cr FY25 (incl. ₹122 cr edible oils), ₹242 cr FY26; capital commitments ₹299 cr at Mar-26, of which ₹150 cr is the balance owed to Patanjali Ayurved for the YEIDA biscuit plant (₹600 cr advance already paid in FY26, moved to CWIP by the patch). FY27E ₹450 cr (₹150 cr plant + ₹300 cr regular, incl. oil palm mills), then ₹350 cr.",
+ "depRateOnGrossBlock": 2.8,
+ "_depWhy": "FY26 D&A ₹248 cr incl. ~₹20 cr more on the wind mills later impaired; Q1FY27 ₹53 cr (₹213 cr a year) on Screener gross block of ₹7,632 cr (incl. ₹1,527 cr of brands that are not amortised) = 2.8%.",
+ "otherTreasury": {
+  "base": 133.7,
+  "_why": "Fixed deposits under lien (margin money for letters of credit) inside other non-current financial assets (AR FY26 note 5(b)), counted as treasury. Opening net debt = borrowings ₹2,783.58 cr + leases ₹5.25 cr - cash ₹616.30 cr - other bank balances ₹161.10 cr - investments ₹24.49 cr - FDs ₹133.70 cr = ₹1,853.24 cr."
+ },
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero: the company is in net debt and finance cost is modelled on gross borrowings; interest on deposits is in otherIncome.",
+ "otherIncome": [
+  30,
+  35,
+  40
+ ],
+ "_otherIncomeWhy": "Built from AR FY26 note 21 (FY26 ₹178.2 cr): recurring = interest on fixed deposits and margin money ₹20.7 cr + other interest ₹7.8 cr + lease rent ₹2.9 cr + misc ₹3.2 cr = ₹34.6 cr. Not forecast: interest on income-tax refunds ₹64.6 cr (linked to the one-off FY26 assessments), mutual-fund gains ₹39.9 cr (the fund book fell from ₹138 cr to ₹11 cr to fund the YEIDA advance and working capital), foreign-exchange gains ₹27.0 cr (a ₹17.4 cr loss in FY25) and write-backs ₹12.1 cr. Q1FY27 other income was ₹4.4 cr. FY27E ₹30 cr (lower deposits), rising with margin money.",
+ "interest": [
+  170,
+  170,
+  165
+ ],
+ "_interestLabel": "Finance cost (working-capital loans for edible-oil imports, LC charges, leases)",
+ "_interestWhy": "FY26 ₹130 cr (interest ₹118 cr + LC/upfront fees ₹12 cr) on borrowings that rose from ₹781 cr to ₹2,784 cr during the year; Q1FY27 ₹41 cr. ₹170 cr a year as working capital grows with revenue.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Statutory 25.17% plus small disallowances; Q1FY27 25.9%. FY26's ₹788 cr credit for earlier years (assessments after the insolvency process) is not repeated.",
+ "payout": [
+  40,
+  40,
+  40
+ ],
+ "_payoutWhy": "FY26 dividend ₹5.00 (₹1.75 + ₹1.75 + ₹1.50): 30% of reported EPS, 47% of EPS before one-offs; FY25 ₹3.33 post-bonus (28%). FY27 first interim ₹0.80. 40%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 5.5,
+  "fadeCapexPctTo": 0.8,
+  "depPctOfSales": 0.6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "1.0 (cost of equity 12.5%): a commodity-heavy business with modest net debt (net debt/market value ~5%, so cost of equity ≈ WACC), promoter-group dealings and edible-oil price cycles; higher than the 0.8 used for net-cash FMCG names.",
+  "_tgWhy": "5.5%: edible-oil demand grows with population and income (~3-5% volume), FMCG faster.",
+  "_fadeGrowthWhy": "Growth fades to 7% as FMCG becomes a bigger share.",
+  "_fadeMarginWhy": "EBITDA margin drifts to 5.5% (FY29E 5.3%) as FMCG reaches ~30% of revenue; edible oils stay at 3-4%.",
+  "_fadeCapexWhy": "Capex ~0.8% of revenue, D&A ~0.6%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Edible-oil margins hold near Q1's 5% as plantations mature and branded share rises, foods recover to ~8% margin and HPC compounds at 15%+ with margins above 19%.",
+   "fadeMarginTo": 6.5,
+   "segments": {
+    "eo": {
+     "growthDelta": 2,
+     "marginDelta": 0.7
+    },
+    "fmcg": {
+     "growthDelta": 2,
+     "marginDelta": 1
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The duty cut and falling vegetable-oil prices bring inventory losses and a 2.5% edible-oil margin, staples stay loss-making and HPC growth slows to ~10% amid competition and Patanjali-brand controversies.",
+   "fadeMarginTo": 4.5,
+   "segments": {
+    "eo": {
+     "growthDelta": -2,
+     "marginDelta": -1
+    },
+    "fmcg": {
+     "growthDelta": -3,
+     "marginDelta": -1.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 32.5,
+      "bull": 37.5,
+      "bear": 26.5
+     },
+     "why": "How the street values Patanjali Foods: P/E is the method of the dated note that discloses one (Systematix 36x Dec-27E EPS, 18-Mar-2026; an unnamed Jan-2026 Buy also used 38x Sep-27E EPS); Jefferies (Buy ₹560, 3-Jun-2026) uses a SOTP. 32.5x = Patanjali's 45.6x median one-year-forward P/E since Apr-2021 (every 5th weekly close, 58 points; Screener prices and EPS, both on the post-bonus basis (2:1, Sep-2025); EPS before one-offs, i.e. FY26 without the ₹199 cr exceptional items and the ₹788 cr tax credit for earlier years; no trough years) times the FMCG sector factor for names outside the set (median of the eleven set names' trailing P/E at the 30-Sep close vs their five-year medians: −28.30%, PLAYBOOK §7c; our reproduction −28.30%) = 32.7x, rounded to the nearest half-turn. The reported-EPS median (41.5x) and the post-FPO (47.8x), post-HPC (49.3x) and last-12-month (34.6x) windows with the peers' same-window moves are sensitivity rows. No blend with the stock's own de-rating (−41.2% on our forward basis) and no growth adjustment. Bull 37.5x (75th percentile 52.3x x factor); bear 26.5x (25th percentile 37.1x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21,
+      "bull": 25.5,
+      "bear": 18.5
+     },
+     "why": "Counts net debt at face value and ignores other income. Screener's trailing EV/EBITDA for Patanjali since Apr-2021 (standalone series; the consolidated one is blank for FY20-24) has a median of 29.4x; times the FMCG EV/EBITDA factor for names outside the set (−27.9%, PLAYBOOK §7c; our reproduction −27.90%) = 21.2x, rounded to 21x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) less net debt. Bull 25.5x / bear 18.5x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at a 12.5% cost of equity (≈ WACC; net debt is ~5% of market value), terminal growth 5.5%, less net debt; the ₹387 cr of income-tax assets (mostly refunds due) and the ₹600 cr YEIDA advance are memo items."
+    }
+   ]
+  }
+ }
+}
