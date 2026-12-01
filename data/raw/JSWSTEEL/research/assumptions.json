@@ -1,0 +1,290 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for JSW Steel (consolidated, Rs crore). One segment: steel operations (India plants incl. JVML, Raigarh, Salem, coated products; US and Italy), consolidated. BPSL left the group on 27-Mar-2026 (now the 50:50 JSW JFE Steel JV, equity-accounted), so FY26 revenue (Rs1,85,470 cr) includes ~11 months of BPSL while FY27E onward does not; growth in FY27E is measured against that reported base. Segment revenue = consolidated steel sales volume x revenue per tonne and adjusted EBITDA = volume x adjusted EBITDA per tonne (the build in `steelBuild`, checked against the model in JSWSTEEL.ctx.js); 'unallocated' bridges the company's adjusted EBITDA to Screener's operating profit (FX and other items). Net Profit and EPS are attributable to owners (JSWSTEEL.patch.js); the tax line also carries minorities (small after BPSL). Investments (JSW Energy shares at fair value, JVs and associates at equity value) stay inside treasury (net debt), with the Rs7,875 cr JFE CCD receivable (cashed 30-Jun-2026) added as other treasury; the SOTP marks JSW Energy to the 30-Sep-2026 close less 20% and adds JSW's 41.3% look-through of the JSW JFE JV at JFE's price less 20% in separate lines. Valued on a sum of the parts: EV/EBITDA on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "steel",
+   "name": "Steel operations (consolidated, ex-JV)",
+   "driverLabel": "Revenue",
+   "marginLabel": "adjusted EBITDA",
+   "base": 185470,
+   "growth": [
+    17.1942,
+    5.7922,
+    8.4736
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    18.4211,
+    17.1233,
+    16.5975
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "adjEbitda"
+   },
+   "_why": "Revenue = consolidated steel sales volume x revenue per tonne (see steelBuild). FY27E Rs2,17,360 cr (+17% on the reported FY26 base that included BPSL; +28% on the pro forma Rs1,70,186 cr): sales 28.6 MT (guidance) at Rs76,000/t (Q1FY27 Rs75,782/t). FY28E Rs2,29,950 cr: 31.5 MT at Rs73,000/t. FY29E Rs2,49,435 cr: 34.5 MT at Rs72,300/t.",
+   "_marginWhy": "Adjusted EBITDA per tonne (company basis, excl. unrealised FX): Rs7,968 (FY20), 13,356 (FY21), 21,456 (FY22 peak), 8,284 (FY23), 11,395 (FY24), 8,682 (FY25), 10,834 (FY26; 10,881 pro forma ex-BPSL); Q1FY27 Rs14,997. FY27E Rs14,000: Q1 plus ~Rs13,700/t for Q2-Q4 (HRC at ~Rs58,000-62,000/t in Aug-Sep 2026, a multi-year high, against coking coal +US$12-15/t in Q2 and lower from Q3). FY28E Rs12,500 and FY29E Rs12,000: spreads ease from the 2026 high as the safeguard duty steps down (11.5% to Apr-2027, 11% to Apr-2028) and industry capacity is added, but stay above the FY23-FY26 average (~Rs9,800) on mix (VASP 61%), JVML's lower costs and incentives, captive ore and the new Dolvi capacity. Street FY28E EBITDA is ~Rs44,000 cr (~Rs14,000/t); ours is ~11% lower."
+  }
+ ],
+ "steelBuild": {
+  "_note": "Steel build: volume = consolidated steel sales (MT; India incl. BMM Ispat from FY27 per guidance, plus US; excludes the JSW JFE JV); revenue per tonne = consolidated revenue / sales volume (includes non-steel revenue: JSW One, power, by-products); adjusted EBITDA per tonne = company adjusted EBITDA / volume. Checked against the segment growth and margin in JSWSTEEL.ctx.js.",
+  "base": {
+   "fy": "FY26PF",
+   "salesMt": 26.55,
+   "revenue": 170186,
+   "adjEbitda": 28888
+  },
+  "volume": [
+   28.6,
+   31.5,
+   34.5
+  ],
+  "nsr": [
+   76000,
+   73000,
+   72300
+  ],
+  "ebitdaPerTonne": [
+   14000,
+   12500,
+   12000
+  ],
+  "revenue": [
+   217360,
+   229950,
+   249435
+  ],
+  "adjEbitda": [
+   40040,
+   39375,
+   41400
+  ],
+  "_volWhy": "FY27E 28.6 MT = company guidance (India 27.6 MT incl. BMM Ispat 0.70 MT; US 1.0 MT; excl. the JFE JV); Q1 6.25 MT, with Vijayanagar BF-3 (3 -> 4.5 MTPA) lit end-June and Ohio back after its caster upgrade. FY28E 31.5 MT (+10%): Dolvi Phase-III (10 -> 15 MTPA) commissioned by Sep-2027 ramps in H2, BF-3 and BMM for a full year (~7 MT of capacity added between May-2026 and Sep-2027 per management). FY29E 34.5 MT (+10%): Dolvi for a full year; Kadapa EAF (1 MTPA) in FY29; JVML Phase-II and Utkal (5 MTPA each) only from FY30.",
+  "_nsrWhy": "Revenue per tonne Rs62,701 in FY26 (Rs64,100 pro forma), Rs64,621 in Q4FY26, Rs75,782 in Q1FY27 (HRC +9% QoQ, part of Q4's price rises realised in Q1). FY27E Rs76,000: HRC ~Rs58,000 (mid-Aug) to ~Rs62,000/t (early Sep), a multi-year high, offsets weaker longs (TMT -Rs7,000-8,000/t in Q1, ~10% of JSW's volume). FY28E -4% (Rs73,000) as prices ease from the high; FY29E -1%.",
+  "_eptWhy": "See _marginWhy on the segment: Rs14,000 / 12,500 / 12,000 per tonne (company adjusted basis)."
+ },
+ "unallocated": [
+  400,
+  400,
+  400
+ ],
+ "_unallocLabel": "FX and other items (adjusted EBITDA to Screener operating profit)",
+ "_unallocWhy": "The company's adjusted EBITDA excludes unrealised FX on long-term borrowings (net of intercompany receivables); Screener's operating profit includes it and nets other small items. Difference: Rs2,584 cr in FY26 (rupee fell ~11%), Rs239 cr in FY25, Rs88 cr in Q1FY27. We assume Rs400 cr a year (gradual rupee depreciation on foreign-currency borrowings).",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  23000,
+  30000,
+  30000
+ ],
+ "_capexWhy": "Rs22,000-24,000 cr guided for FY27 (Q1 Rs4,869 cr); Rs1,30,528 cr of approved capex to be spent over 4-5 years (Dolvi Phase-III, JVML Phase-II Rs26,000 cr, Utkal, Kadapa, downstream, mining), and management sees a Rs20,000-35,000 cr annual run-rate (Q4FY26 call). We model Rs23,000 / 30,000 / 30,000 cr. JV equity (JFE, POSCO) and mine acquisitions are on top and not modelled.",
+ "depRateOnGrossBlock": 5,
+ "_depWhy": "Q1FY27 depreciation Rs2,137 cr (Rs8,548 cr annualised) on a gross block of Rs1,69,075 cr after BPSL left (Mar-26): ~5.0-5.1%. The engine depreciates capex at once and holds CWIP (Rs22,315 cr at Mar-26) flat, roughly standing in for Dolvi and BF-3 being capitalised. 5.0% of average gross block gives ~Rs9,000 / 10,400 / 11,900 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "JSW Steel is a net borrower (borrowings incl. leases Rs99,310 cr at Mar-26), so interest income is in the other-income line, not a yield on net cash.",
+ "otherTreasury": {
+  "base": 7875,
+  "_why": "CCDs of the JFE joint venture (Rs7,875 cr) held by a JSW subsidiary at Mar-26 in other current financial assets, sold to JFE for Rs7,875 cr on 30-Jun-2026 (second tranche). Cash-like, so counted in net debt (AR FY26 consolidated note on other financial assets; Q1FY27 presentation)."
+ },
+ "otherIncome": [
+  2600,
+  2000,
+  2200
+ ],
+ "_otherIncomeWhy": "Screener other income before exceptional items: Rs1,004 cr FY24, Rs694 cr FY25, Rs1,248 cr FY26 (Rs1,700 cr pro forma ex-BPSL), Rs724 cr in Q1FY27 (interest on cash of Rs41,000 cr at Mar-26 falling to Rs21,630 cr at Jun-26). FY27E Rs2,600 cr (Q1 run-rate as cash is spent on capex), FY28E Rs2,000 cr and FY29E Rs2,200 cr (lower cash; JV profits and the release of the Rs2,301 cr deferred gain partly offset).",
+ "interest": [
+  6900,
+  7000,
+  7400
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs9,102 cr in FY26 (Rs8,486 cr pro forma), Rs1,712 cr in Q1FY27 (-17% YoY on lower debt and rates; ratings upgraded to investment grade by Moody's in Jul-2026). FY27E Rs6,900 cr; FY28E Rs7,000 cr and FY29E Rs7,400 cr as borrowing for Dolvi/Utkal rises and interest stops being capitalised on Dolvi Phase-III.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "Tax line includes minorities (engine workaround). Q1FY27 tax Rs1,464 cr = 23.8% of PBT (lower YoY because JVML is in the concessional regime) plus minorities Rs45 cr (0.7%). We use 25%.",
+ "payout": [
+  20,
+  20,
+  20
+ ],
+ "_payoutWhy": "FY26 dividend Rs7.10/share = ~20% of normalised EPS (Rs8,698 cr normalised profit / 244.5 cr shares); Rs2.80 on FY25 EPS of Rs14.3 (20%), Rs7.30 on FY24 EPS of Rs36 (20%). We assume 20%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.87,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 16,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 4.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP; JSW carries ~Rs46,000 cr of net debt, so we set beta so that the rate equals our WACC: cost of equity 12.5% (beta 1.0 for a cyclical), post-tax cost of debt ~6.9% (FY26 finance cost Rs9,102 cr on ~Rs99,000 cr of borrowings incl. leases = ~9.2%, x (1-25%)), debt ~14% of capital at the 30-Sep-2026 market value -> WACC ~11.7%; beta 0.87 gives 11.72%.",
+  "_tgWhy": "5%: Indian steel demand is growing 7-9% a year (management, Q1FY27 call) and should slow as the economy matures; steel prices are flat in real terms over a cycle, so long-run nominal growth of ~5% is a conservative anchor.",
+  "_fadeGrowthWhy": "Revenue growth fades to 7% (volume ~5% plus ~2% price) as the 50-62 MTPA programme slows after FY32.",
+  "_fadeMarginWhy": "EBITDA margin fades to 16%: the median of FY20-FY26 Screener-basis margins (16, 25, 27, 11, 16, 13, 16%).",
+  "_fadeCapexWhy": "Capex 10-13% of revenue during the build-out fades to 6% (depreciation ~4.5% of revenue plus growth capex for ~5% volume growth)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Safeguard-protected prices hold near the Sep-2026 high (HRC ~Rs62,000/t), coking coal eases with Mozambique and BCCL linkages ramping, Dolvi Phase-III ramps on time: adjusted EBITDA per tonne ~Rs13,700-14,000 in FY28-29E (close to the street) and the market keeps paying the stock's own forward multiple.",
+   "fadeMarginTo": 18,
+   "segments": {
+    "steel": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Imports from China, Japan and Russia return as the safeguard duty steps down, coking coal stays high, new industry capacity floods flats: EBITDA per tonne back to the FY23/FY25 trough (~Rs8,000-9,000) and the stock trades at its lower-quartile multiple.",
+   "fadeMarginTo": 14,
+   "segments": {
+    "steel": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Steel operations (consolidated, ex-JV)",
+    "seg": "steel",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E adjusted EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 9,
+     "bull": 9,
+     "bear": 8
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV less investments at book and, from 27-Mar-2026, the JFE JV stake; forward consolidated EBITDA, with BPSL added back before the JV; FY23 left out as a trough): median 8.8x, × the steel move vs five-year medians (Tata Steel −13.7%, SAIL +2.9%, Jindal Stainless +3.8%; median +2.9%; Jindal Steel and Lloyds Metals excluded as distorted) = 9.1x → 9x (bull 9x; bear 8x = 25th percentile 7.9x × move)."
+   },
+   {
+    "name": "Less: FX and other items (unallocated)",
+    "unalloc": true,
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E unallocated items × the same multiple",
+    "multiple": {
+     "base": 9,
+     "bull": 9,
+     "bear": 8
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV less investments at book and, from 27-Mar-2026, the JFE JV stake; forward consolidated EBITDA, with BPSL added back before the JV; FY23 left out as a trough): median 8.8x, × the steel move vs five-year medians (Tata Steel −13.7%, SAIL +2.9%, Jindal Stainless +3.8%; median +2.9%; Jindal Steel and Lloyds Metals excluded as distorted) = 9.1x → 9x (bull 9x; bear 8x = 25th percentile 7.9x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash, investments at book and the ₹7,875 cr JFE CCD receivable (cashed 30-Jun-2026)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "JSW JFE Steel JV: 41.3% look-through at JFE's price less 20%",
+    "adj": {
+     "base": 10414,
+     "bull": 13017,
+     "bear": 6519
+    },
+    "metricLabel": "JFE paid ₹7,875 cr for 25% (Mar-2026) and ₹7,875 cr for another 25% (Jun-2026): ₹15,750 cr for 50%, ₹31,500 cr for 100%. JSW owns 82.65% of Piombino Steel, which holds the other 50%: look-through 41.3% = ₹13,017 cr; less 20% (bull at the price; bear at 41.3% of the JV's Mar-26 book net assets, ₹15,774 cr). Carried at nil in JSW's books",
+    "note": "Unconsolidated since 27-Mar-2026, so neither its EBITDA nor its ~₹25,000 cr of debt is in our consolidated numbers. PLAYBOOK §7c holding discount of 20% for a stake in an operating company."
+   },
+   {
+    "name": "Listed stake: JSW Energy at market less 20%, minus book",
+    "adj": {
+     "base": -771,
+     "bull": 234,
+     "bear": -1274
+    },
+    "metricLabel": "10.2 cr JSW Energy shares × ₹494.70 = ₹5,026 cr at the 30-Sep-2026 close; less 20% (bull 0%, bear 30%), minus Mar-26 fair value ₹4,792 cr already inside net debt",
+    "note": "PLAYBOOK §7c: listed stakes in an operating company at the 30-Sep-2026 market value less 20% (BAJAJ-AUTO / M&M precedent)."
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -5422,
+     "bull": -5422,
+     "bear": -5422
+    },
+    "metricLabel": "Non-controlling interests ₹5,422 cr at 31-Mar-2026 (AR FY26 consolidated balance sheet)",
+    "note": "Consolidated EBITDA includes 100% of subsidiaries with outside shareholders (JSW One Platforms 68.4%, BPSL ~83%); deducted at book (PLAYBOOK §7c: deduct minorities only in parts valued at 100%)."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (EV/EBITDA)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian steel (EV/EBITDA on FY28E). Consolidated adjusted EBITDA on Sep-28E × 9x, less net debt at Sep-27E and minorities, plus 50% of the JSW JFE JV at JFE's price less 20% and the JSW Energy stake at market less 20%. Own one-year-forward EV/EBITDA since Apr-2021 (EV less investments at book and, from 27-Mar-2026, the JFE JV stake; forward consolidated EBITDA, with BPSL added back before the JV; FY23 left out as a trough): median 8.8x, × the steel move vs five-year medians (Tata Steel −13.7%, SAIL +2.9%, Jindal Stainless +3.8%; median +2.9%; Jindal Steel and Lloyds Metals excluded as distorted) = 9.1x → 9x (bull 9x; bear 8x = 25th percentile 7.9x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 18,
+      "bull": 18,
+      "bear": 14.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on EPS to owners (FY26 before the BPSL gain; FY23, FY24, FY25 left out as trough years): median 17.6x, × the steel P/E move vs five-year medians (+1.3%): 18x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at an 11.7% WACC, terminal growth 5%, EBITDA margin fading to the 16% FY20-26 median, capex fading to 6% of revenue; less net debt (investments at book)."
+    }
+   ]
+  }
+ }
+}
