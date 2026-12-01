@@ -1,0 +1,160 @@
+{
+ "_meta": {
+  "asOf": "2026-09-30",
+  "note": "Industry, peers, street, ownership (Jun-2026), moat, critiques, gaps and conflicts for Godfrey Phillips India. Facts published after 30-Sep-2026 are in updates/later-facts.json only."
+ },
+ "industry": {
+  "structure": "Legal cigarettes are a small part of Indian tobacco use (about 10% of consumption) but carry about 80% of tobacco tax; bidis and chewing tobacco dominate (Tobacco Fact Sheet India 2026, quoted in AR FY26). Three listed makers: ITC (the clear leader), Godfrey Phillips (~19% of volume, CRISIL 31-Jul-2026) and VST Industries; Godfrey is strongest in the north and west (~90% of its cigarette sales). Illicit cigarettes are estimated at ~26% of the total market, about a third of legal volume, costing ~₹23,000 cr of tax a year.",
+  "tax": "Same facts as our ITC report: from 1-Feb-2026 the GST compensation cess was abolished, GST moved from 28% of transaction value to 40% of the retail price and a specific central excise per 1,000 sticks was added (filter ≤65mm ₹2,100; 65-70mm ₹4,000; 70-75mm ₹5,400; other, which includes king size, ₹8,500); brokers put the rise in tax incidence at ~35% (ICICI Direct, for ITC). Industry retail prices rose 15-20% across most brands in February (Business Today, 18-Feb-2026), with more increases in May.",
+  "leaf": "India is the world's second-largest tobacco producer (~1,037 mn kg) and exporter (after Brazil). Unmanufactured tobacco and products exported ₹16,728 cr in FY25 (IBEF via AR FY26). Godfrey buys non-FCV (burley and other) leaf from contracted farmers in Andhra Pradesh and Karnataka and processes it at Ongole; PMI-group companies bought ₹1,362 cr of its leaf in FY26.",
+  "src": "ar26 MD&A pp.5-6; crisil; data/raw/ITC/research/company.json (tax)"
+ },
+ "peers": {
+  "set": [
+   "HINDUNILVR",
+   "ITC",
+   "BRITANNIA",
+   "DABUR",
+   "MARICO",
+   "GODREJCP",
+   "COLPAL",
+   "TATACONSUM",
+   "EMAMILTD",
+   "PGHH",
+   "GILLETTE"
+  ],
+  "cigSet": [
+   "ITC",
+   "VSTIND"
+  ],
+  "factorSet": -28.3,
+  "factorEvSet": -27.9,
+  "cigFactor": -29.75,
+  "cigFactorEv": -35.35,
+  "excluded": {
+   "NESTLEIND": "Not in the PLAYBOOK §7c FMCG set: Screener's P/E series is negative or missing before Apr-2025, so no five-year median",
+   "VSTIND": "Cigarette peer; with ITC the natural set is only two names (below the minimum of three), so it is a sensitivity row only"
+  },
+  "rule": "PLAYBOOK §7c (thin-peer-set rule, FMCG set of 1-Dec-2026): the natural cigarette set excluding Godfrey is ITC and VSTIND, two names, below three, so the base uses the FMCG factor for names outside the set: −28.3% (P/E) and −27.9% (EV/EBITDA), five-year. The cigarette move (ITC and VSTIND: −29.75% P/E, −35.35% EV/EBITDA) is a sensitivity row."
+ },
+ "street": {
+  "_note": "No broker note on Godfrey Phillips dated up to 30-Sep-2026 with a rating, target or method was found. Searched: Trendlyne research-reports and analyst-call pages (no rows captured), press roundups of the Q1FY27 results (27-28 Jul-2026; none quote a broker target), aggregator consensus pages, Business Standard (blocked automated access: recorded as a gap). Aggregators show at most one analyst; one undated snapshot quotes a single SELL at ₹5,340 (pre-bonus, ~₹1,780 post-bonus). The last institutional initiation we could read (HDFC Securities retail research, 22-Feb-2021) valued Godfrey on P/E (10.1x FY23E EPS). So the 'street method' is taken as P/E: the method of the only Godfrey initiation on record, and the method the street uses for the cigarette segment of ITC (five of six ITC brokers use an SOTP with cigarettes on P/E; see our ITC report).",
+  "brokers": [],
+  "historical": [
+   {
+    "broker": "HDFC Securities (retail research)",
+    "date": "2021-02-22",
+    "rating": "Buy on dips",
+    "tp": null,
+    "tpPreBonus": 965,
+    "method": "P/E",
+    "multiple": "10.1x FY23E EPS (bull 11.2x)",
+    "standing": false,
+    "src": "https://www.hdfcsec.com/hsl.research.pdf/Initiating Coverage - Godfrey Philips India Ltd.pdf",
+    "conf": "note"
+   },
+   {
+    "broker": "Centrum Broking",
+    "date": "2022-02-02",
+    "rating": "Buy",
+    "tp": null,
+    "method": "n.d.",
+    "standing": false,
+    "src": "https://www.business-standard.com/amp/article/markets/centrum-broking-gives-buy-call-for-godfrey-phillips-india-upl-122020201448_1.html (headline only; site blocks automated access)",
+    "conf": "press"
+   }
+  ],
+  "consensus": {
+   "analysts": "0-1",
+   "note": "indmoney / goodreturns snapshot: one analyst, SELL, average target ₹5,340 (pre-bonus); undated and not standing on 30-Sep-2026",
+   "conf": "low"
+  }
+ },
+ "ownership": {
+  "jun26": {
+   "promoters": 72.58,
+   "fii": 7.8,
+   "dii": 3.66,
+   "government": 0.02,
+   "public": 15.93,
+   "shareholders": 156601
+  },
+  "promoterDetail": "Mar-26 (unchanged in Jun-26): K K Modi Investment & Financial Services 29.85%, Philip Morris Global Brands Inc 25.10% (classified as a promoter), Good Investment (India) 8.29%, Quick Investment (India) 4.30%, Super Investment (India) 1.01%, K K Modi & Bina Modi as trustees of the Indofil employee welfare and benefit trusts 3.37%, other Modi-family entities and individuals 0.66%. The KK Modi group holds 47.48% (CRISIL). No pledge disclosed.",
+  "trend": "Foreign investors fell from 10.8% (Jun-2024) to 7.8%; domestic institutions rose from 1.9% to 3.7%; the number of shareholders went from ~39,000 (Jun-2024) to ~1.57 lakh (Jun-2026) around the bonus issue.",
+  "src": "ar26 note 17; Screener shareholding (BSE) to Jun-2026; crisil"
+ },
+ "moat": [
+  [
+   "Brands and portfolio",
+   "Marlboro (made and sold in India under exclusive agreements with PMI), Four Square, Red & White, Stellar, Cavanders, North Pole; domestic volume grew ~20% a year FY22-26, faster than the industry, so the brands took share",
+   "Moderate"
+  ],
+  [
+   "Regulatory barrier",
+   "No new cigarette capacity can be licensed easily and advertising is banned (COTPA): incumbents are protected, but so is ITC's dominance",
+   "Strong"
+  ],
+  [
+   "Scale and distribution",
+   "~19% of legal volume (CRISIL) against a dominant ITC; direct reach ~10 lakh outlets (Mar-26), total reach >15 lakh; ~90% of cigarette sales in the north and west",
+   "Weak to moderate"
+  ],
+  [
+   "Partner dependence",
+   "Marlboro economics are shared: Godfrey earns a manufacturing margin plus 24.8% of Philip Morris India Trading's profit (₹283 cr in FY26); PMI owns the brand and 25.1% of Godfrey, and the trading company carries its name",
+   "A risk as well as a moat"
+  ],
+  [
+   "Leaf integration",
+   "Contract farming and processing of non-FCV leaf supply Godfrey's plants and an export business (₹1,945 cr in FY26), two-thirds of it to PMI-group companies",
+   "Moderate; cyclical"
+  ],
+  [
+   "Pricing power",
+   "Q1FY27: net realisation per stick fell ~8% as Godfrey absorbed part of the Feb-2026 tax; segment result fell 54%. Pricing power exists but against ITC's pace and illicit trade",
+   "Moderate"
+  ]
+ ],
+ "critiques": [
+  [
+   "The 3.5x EPS rise in FY22-26 rested on things Godfrey does not fully control: Marlboro (PMI's brand, sold through PMI's trading company), leaf exports to PMI affiliates, and stable taxes until Feb-2026",
+   "GAM; AR FY26 related-party note"
+  ],
+  [
+   "The Feb-2026 tax change hit Godfrey harder than ITC: Q1FY27 segment result −54% vs ITC cigarette EBIT −35%; Godfrey protected volume (−2%) at the expense of price",
+   "q1res; ITC report (Emkay)"
+  ],
+  [
+   "A fifth of FY26 profit (₹283 cr) is an equity-accounted share in a PMI-controlled company; Godfrey receives it as dividends (₹258 cr in FY26) but has no control over that payout",
+   "ar26 AOC-1 and cash flow"
+  ],
+  [
+   "Cash conversion is weak: operating cash flow was 57% of EBITDA in FY26 and 32% in FY25 as receivables (52 days) and inventory (233 days) rose",
+   "Screener.in ratios and cash flow"
+  ],
+  [
+   "Family dispute: the promoter family has litigated over the 2014 trust deed since 2019; the company holds ₹759 cr of shares in the promoter's holding company (KKMIFS)",
+   "ar26 notes 6, 9.2; press"
+  ],
+  [
+   "Almost no sell-side coverage: there is no broker anchor for the valuation, and liquidity is thin (free float ~27% after the promoters, incl. PMI)",
+   "GAM search; Screener shareholding"
+  ]
+ ],
+ "gaps": [
+  "No broker note standing on 30-Sep-2026 found (Trendlyne tables load dynamically; Business Standard refused automated access); the street table is empty and P/E is taken from the method of record (HDFC Securities 2021) and ITC's cigarette valuation.",
+  "No earnings call transcript: Godfrey does not hold analyst calls; commentary comes from the quarterly decks and the AR.",
+  "BSE announcements API refused our tool's identity (Access Denied); the Q1FY27 results were read from the NSE archive copy instead.",
+  "Brand-wise or length-wise volume mix, Marlboro's share of volume and the terms of the PMI agreements (price, tenure) are not disclosed.",
+  "Philip Morris India Trading's revenue and balance sheet are not disclosed beyond its FY26 profit (₹1,141.56 cr) and Godfrey's share.",
+  "Quarterly split of other income vs associates for Q2-Q3FY26 and quarterly leaf exports for Q2-Q3FY26 separately (only H1 and 9M totals).",
+  "What the ₹168 cr of capital work-in-progress at Mar-26 is for (no capex guidance).",
+  "Named non-promoter holders above 1% at Jun-2026 (BSE shareholding pattern not reachable)."
+ ],
+ "conflicts": [
+  "Screener labels the share of associates' profit as 'exceptional items' in annual other income (e.g. ₹155 cr in FY26) and the 24Seven discontinued losses as quarterly exceptional items; the AR shows no exceptional items. We use the AR: associates ₹283.12 cr (FY26), discontinued profit ₹0.70 cr.",
+  "Screener FY22-FY23 revenue includes the 24Seven retail business; FY24 onward excludes it (company restatement). Growth across FY23-FY24 is not like for like.",
+  "The 'net sales' figures in Godfrey's decks are gross revenue including excise (e.g. ₹3,806 cr in Q1FY27); we use revenue net of excise (₹1,206 cr).",
+  "CRISIL's FY26 operating income (₹6,399 cr) and PAT (₹1,507 cr) are standalone-based; consolidated figures are ₹6,391 cr and ₹1,526 cr."
+ ]
+}

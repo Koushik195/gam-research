@@ -1,0 +1,187 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Godfrey Phillips India (consolidated, ₹ crore; FY = April-March). One reportable segment in practice (cigarettes, tobacco and related products: 99% of revenue; 'Others' = confectionery and Ferrero distribution), so the engine runs one revenue-growth path and one EBITDA-margin path. Revenue is net of excise duty and NCCD (Screener 'Sales' = revenue from operations less excise). The business-line build (domestic cigarettes = volume x net realisation per stick; leaf tobacco and exports; confectionery and others) sits in `businessLines`, and GODFRYPHLP.ctx.js checks it sums to model revenue. Net profit is attributable profit and includes the 24.80% share of Philip Morris India Trading (an associate, post-tax) inside other income; the tax line is set so that tax falls only on profit before the associates' share. No patch is needed: Screener's Net Profit equals profit for EPS (owners) and every per-share figure is already on the post-bonus basis (2:1 bonus, record date 16-Sep-2025; 15.598 cr shares). Valued on P/E.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  -10.68,
+  9.712,
+  9.044
+ ],
+ "_revenueWhy": "Built by business line (businessLines; GODFRYPHLP.ctx.js checks the sum against model revenue): domestic cigarettes = volume x net realisation per stick; leaf tobacco and exports; confectionery, Ferrero distribution and other operating revenue. FY27E −10.7%: domestic cigarettes −7.1% (volume −4.5%, realisation −2.7%), leaf −20%, others +20%. FY28E +9.7%, FY29E +9.0%. No broker estimates were standing on 30-Sep-2026 to compare.",
+ "businessLines": {
+  "base": {
+   "domCig": 4149,
+   "leaf": 2093.2,
+   "other": 148.9
+  },
+  "volumeGrowth": [
+   -4.5,
+   3,
+   4
+  ],
+  "realisationGrowth": [
+   -2.7,
+   7,
+   5
+  ],
+  "growth": {
+   "leaf": [
+    -20,
+    8,
+    8
+   ],
+   "other": [
+    20,
+    15,
+    15
+   ]
+  },
+  "_why": "FY26 base from the AR FY26 revenue note (₹ crore): cigarettes ₹6,928.80 cr less excise ₹2,729.83 cr less cigarette exports ₹50 cr = domestic cigarettes ₹4,149.0 cr; unmanufactured tobacco ₹2,023.91 cr (exports ₹1,945 cr + domestic leaf) + cigarette exports ₹50 cr + cut tobacco ₹19.31 cr = leaf and exports ₹2,093.2 cr; confectionery ₹106.09 cr + others ₹4.35 cr + other operating revenue ₹38.48 cr = ₹148.9 cr. Sum ₹6,391.1 cr = Screener FY26 sales.",
+  "_volumeWhy": "Domestic volume (company, million sticks a month): FY22 930, FY23 1,163, FY24 1,295, FY25 1,671, FY26 2,001 (+20%); Q4FY26 1,928 (+6%), Q1FY27 1,866 (−1.9%) after the 1-Feb-2026 tax change. FY27E −4.5% (~1,911): further price rounds from May (pocket Marlboro ₹70 → ₹85) cost more volume, against a high Q3FY26 base (2,190); illicit trade gains (AR FY26). FY28E +3% on the lower base; FY29E +4%: we do not assume the FY22-26 share gains (~20% a year) continue.",
+  "_realisationWhy": "Domestic cigarette revenue net of excise ÷ sticks: ₹1.502 (FY22), 1.507, 1.640, 1.663, 1.728 (FY26); ~₹1.58 in Q1FY27 (−8% YoY: net revenue ₹1,205.5 cr less international ₹264 cr, others ₹39.75 cr and ~₹20 cr domestic leaf, over 5,598 mn sticks), as Godfrey phased price increases (\"balanced pricing strategy\", Q1FY27 deck) and absorbed part of the ~35% rise in tax incidence. FY27E −2.7%: ~₹1.64 / 1.72 / 1.78 in Q2-Q4 as increases land. FY28E +7%: a full year of FY27 increases (ICICI Direct estimated ITC needed a further 12-13% after Q1). FY29E +5%: normal pricing plus mix.",
+  "_leafWhy": "Leaf and exports: ₹593 cr FY22, ₹992 cr FY23, ₹1,378 cr FY24, ₹2,175 cr FY25, ₹2,093 cr FY26 (H1FY26 leaf −15%). Q1FY27 leaf exports ₹248 cr vs ₹427 cr (−42%; \"various geopolitical factors\", CEO); PMI-group companies bought ₹1,362 cr in FY26 incl. ₹345 cr by the Russian unit. FY27E −20% (weak H1FY26 base helps later quarters), then +8% a year.",
+  "_otherWhy": "Confectionery ₹67 cr → ₹106 cr in FY26 (volume +26%); Ferrero distribution ₹22 cr → ₹51 cr gross; consolidated \"others\" segment revenue Q1FY27 ₹39.75 cr vs ₹31.90 cr (+25%). +20% FY27E, +15% after."
+ },
+ "ebitdaMargin": [
+  18.6,
+  22.5,
+  23.5
+ ],
+ "capex": [
+  250,
+  200,
+  200
+ ],
+ "depRateOnGrossBlock": 7.5,
+ "otherTreasury": {
+  "base": 0,
+  "_why": "None: Screener's cash (₹33 cr) and investments (₹3,299 cr) already hold all treasury. Engine opening net cash = ₹33 cr + ₹3,299 cr − borrowings incl. leases ₹234 cr = ₹3,098 cr; it includes ₹931 cr of non-earning investments (KKMIFS ₹758.74 cr, associates at book ₹117.01 cr, quoted equity ₹52.16 cr, other ₹3.52 cr), handled in otherIncome. KKMIFS stays in net cash as in Screener's history (like for like for the EV/EBITDA cross-check); it is flagged as illiquid in the report."
+ },
+ "treasuryYield": [
+  6.75,
+  6.5,
+  6.5
+ ],
+ "otherIncome": [
+  151.3,
+  203.1,
+  233.1
+ ],
+ "interest": [
+  12,
+  12,
+  12
+ ],
+ "taxRate": [
+  21.5,
+  21.65,
+  21.69
+ ],
+ "payout": [
+  55,
+  55,
+  55
+ ],
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 23,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 2.1,
+  "rollForwardMonths": 6,
+  "_betaWhy": "0.9 (Ke 11.9%): above the 0.8 house setting for ITC and the FMCG set, because Godfrey is smaller, single-category, thinly traded, fell ~45% in a year and has a promoter dispute.",
+  "_tgWhy": "5% nominal, as in our ITC report: flat-to-low legal cigarette volumes with pricing.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~9% (FY29E) to 7% by year ten.",
+  "_fadeMarginWhy": "EBITDA margin drifts from 23.5% to 23%: FY22-26 ranged 21-25%.",
+  "_fadeCapexWhy": "Capex ~3% of revenue (FY26 4.9% incl. CWIP; FY22-25 2-3%); depreciation ~2.1% of revenue (FY26 1.9%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Godfrey restores per-stick profit faster than ITC (as its FY22-26 record suggests), volumes return to growth in FY28 and leaf exports rebound with the new crop; the associate recovers to its FY26 level.",
+   "revenueGrowthDelta": 2,
+   "marginDelta": 1.5,
+   "fadeMarginTo": 24.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Prices catch up with the tax and volumes fall harder as smokers trade down or switch to illicit packs; leaf exports stay depressed; another tobacco tax increase in Budget FY28.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -2.5,
+   "fadeMarginTo": 20.5
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7.5,
+      "bull": 18,
+      "bear": 5.5
+     },
+     "why": "No broker note on Godfrey with a disclosed method was standing on 30-Sep-2026 (deep.json gaps). We use P/E, the method of the last institutional initiation we could read (HDFC Securities, 22-Feb-2021: 10.1x FY23E EPS) and the method the street uses for cigarettes inside ITC's SOTPs (PL 12x, ICICI Direct 16x, Emkay 9x P/E, Jul-Aug 2026). 7.5x = Godfrey's 10.6x median one-year-forward P/E since Apr-2021 (every 5th week, 58 points) on EPS from continuing operations, i.e. before the losses of the 24Seven retail business it closed in FY25 (₹5.2 of FY25 EPS, up to 14.1% of a year's EPS; the reported-EPS house forwardMedian 11.1x is a sensitivity row), times the FMCG sector factor of 0.717 (PLAYBOOK §7c thin-peer-set rule: the cigarette set excluding Godfrey is only ITC and VST, so the factor for names outside the FMCG set applies, -28.3%; our reproduction −28.29%) = 7.6x, rounded to the nearest half-turn. No trough years (forward EPS never below 65% of its prior three-year peak; FY27E is 65%). The turnaround rule does not apply: EPS rose ~3.5x in FY22-26 but from ₹32.1, not from a loss or near zero, so the base stays on the window as written (house rule for regime breaks); the post-break window since 2024-04 (26.3x x the FMCG same-window move −29.0% = 18.5x) is a sensitivity row. No blend with Godfrey's own move (+9.6% vs its five-year median) and no growth uplift. Bull 18x (75th percentile 25.0x x factor); bear 5.5x (25th percentile 7.5x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 8,
+      "bull": 17.5,
+      "bear": 6
+     },
+     "why": "Counts net cash at book (incl. ₹759 cr of KKMIFS shares and the associates at carrying value, as in the history). Godfrey's own trailing EV/EBITDA since Apr-2021 (market value less net cash at the last March balance sheet, over trailing Screener EBITDA, each counted from its release) has a median of 11.2x (Screener's own series 11.7x); times the EV/EBITDA analogue of the factor (-27.9%; reproduction −27.91%) = 8.1x, rounded to 8x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) plus net cash at Sep-2027. Bull 17.5x / bear 6x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: ten-year FCFF at an 11.9% cost of equity (beta 0.9), terminal growth 5%, plus net cash at Mar-27 (incl. KKMIFS shares and the associates at book, so the associate stream is under-counted)."
+    }
+   ]
+  }
+ },
+ "associates": [
+  185,
+  235,
+  265
+ ],
+ "_otherIncomeWhy": "Built, not plugged (GODFRYPHLP.ctx.js). (1) Treasury income = yield x opening gross earning treasury (mutual funds ₹2,292 cr + bonds and deposits ₹75 cr + cash ₹33 cr = ₹2,401 cr at Mar-26; CRISIL: ~₹2,383 cr of cash and liquid investments), then engine net cash + ₹697 cr: ₹2,401 / 2,967 / 3,332 cr. (2) Recurring receipts ₹13.4 cr (rent ₹3.5 cr + miscellaneous ₹9.9 cr in FY26). (3) Share of Philip Morris India Trading (24.80%, post-tax): ₹185 / 235 / 265 cr (assumptions 'associates'). Because the engine applies the yield to net cash, which also holds ₹931 cr of non-earning investments (KKMIFS ₹759 cr, associates ₹117 cr, equity ₹56 cr) less ₹234 cr of debt and leases, the add-back = treasury income + ₹13.4 cr + associates − yield x max(engine net cash, 0) = ₹151.3 / 203.1 / 233.1 cr. Total ₹360 / 441 / 495 cr; excluding associates ₹175 / 206 / 230 cr vs ₹205 cr in FY26 (incl. ₹23 cr FX gains we leave out) and ₹206 cr in the twelve months to Jun-26.",
+ "_taxWhy": "Tax falls on profit before the associates' share (which is booked after its own tax): 25.168% (the rate Godfrey uses in its tax reconciliation, AR FY26 note 11) x (PBT − associates) ÷ PBT = 21.50 / 21.65 / 21.69%. FY26 actual: ₹414.5 cr on PBT of ₹1,939.9 cr incl. associates = 21.37%; Q1FY27 ₹52.7 cr on ₹251.1 cr = 21.0%.",
+ "_marginWhy": "EBITDA ÷ revenue net of excise: 23.6% FY22, 22.6% FY23, 22.5% FY24, 21.0% FY25, 24.8% FY26 (incl. a 31% Q4 we treat as a one-off peak); Q1FY27 15.1% (EBITDA ₹182 cr, cigarette segment result −54%). FY27E 18.6%: ~17% / 20% / 21% in Q2-Q4 as price increases restore per-stick profit. FY28E 22.5%: most of pre-tax per-stick profit back, lower leaf exports. FY29E 23.5%, still below FY26.",
+ "_capexWhy": "Cash capex ₹83 cr FY22, ₹87 cr FY23, ₹100 cr FY24, ₹168 cr FY25, ₹312 cr FY26 (segment note: ₹312.20 cr incl. capital work in progress); CWIP ₹168 cr at Mar-26 (₹157 cr of it under a year old; purpose not disclosed). No guidance: ₹250 cr in FY27E to finish it, ₹200 cr a year after (~3% of revenue).",
+ "_depWhy": "FY26 depreciation ₹121 cr on average gross block ₹1,652 cr (Screener) = 7.3%; Q1FY27 ₹34 cr (₹137 cr annualised). 7.5% gives ₹140 cr in FY27E on the engine's gross block (CWIP held flat).",
+ "_treasuryWhy": "FY26 treasury income ₹166.92 cr (interest on bonds ₹8.59 cr + fair-value gains on mutual funds ₹126.34 cr + ₹27.31 cr + interest on deposits ₹4.68 cr, AR FY26 note 28) on average earning treasury ~₹2,355 cr (₹2,310 cr Mar-25, ₹2,400 cr Mar-26) = 7.1%; FY25 ₹177.78 cr. Repo at 5.25% after the RBI's cuts: 6.75% FY27E, 6.5% after.",
+ "_associatesWhy": "Godfrey's 24.80% share of Philip Morris India Trading (post-tax): −₹0.04 cr FY22, ₹83.61 cr FY23, ₹160.68 cr FY24, ₹208.97 cr FY25, ₹283.12 cr FY26 (associate profit ₹1,141.56 cr, AOC-1); Q1FY26 ₹64.70 cr, Q4FY26 ₹104.95 cr, Q1FY27 ₹28.27 cr (−56%). FY27E ₹185 cr = Q1 ₹28 cr + ~₹45 / 55 / 60 cr as Marlboro prices rise; FY28E ₹235 cr, FY29E ₹265 cr, still below FY26. Dividends received ₹176 / 193 / 258 cr in FY24-26.",
+ "_interestLabel": "Finance cost (mostly lease interest; small working-capital borrowings)",
+ "_interestWhy": "FY26 ₹11.74 cr; Q1FY27 ₹2.59 cr (₹10 cr annualised). Borrowings ₹94.72 cr and leases ₹138.96 cr held flat: ₹12 cr a year.",
+ "_payoutWhy": "Dividend ÷ consolidated EPS: 33% FY24 (₹18.67 post-bonus), 46% FY25 (₹31.67), 51% FY26 (₹50 = ₹17 interim + ₹33 final). The dividend policy sets no ratio. With EPS down ~35% in FY27E we assume 55% (DPS ~₹35), i.e. a lower dividend per share; 55% after."
+}
