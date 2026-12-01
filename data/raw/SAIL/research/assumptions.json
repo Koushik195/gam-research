@@ -1,0 +1,239 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for SAIL (consolidated, Rs crore; the group is ~99% the standalone company). One segment: steel (five integrated plants, three special-steel plants, captive mines; iron-ore sales inside). Segment revenue = steel sales volume x revenue per tonne and EBITDA = volume x EBITDA per tonne on Screener's basis (operating profit before other income), the build in `steelBuild`, checked against the model in SAIL.ctx.js. No unallocated items and no minorities (non-controlling interest is nil). Borrowings include Rs10,258 cr of lease liabilities (Mar-26); investments (JVs at equity, Rs4,339 cr) stay inside treasury (net debt). Valued on EV/EBITDA (Sep-28E EBITDA x derived multiple, less net debt at Sep-27E), as JSWSTEEL.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "steel",
+   "name": "Steel (plants, mines and marketing)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 110811,
+   "growth": [
+    12.4708,
+    1.3079,
+    1.9325
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    13.719,
+    13.0508,
+    13.3333
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = sales volume x revenue per tonne (steelBuild). FY27E Rs1,24,630 cr: 20.6 MT at Rs60,500/t (Q1FY27 Rs63,046/t of revenue incl. iron-ore and by-product sales; NSR Rs57,100 in Q1, Rs55,600 in July). FY28E Rs1,26,260 cr: 21.4 MT at Rs59,000/t. FY29E Rs1,28,700 cr: 22 MT at Rs58,500/t.",
+   "_marginWhy": "EBITDA per tonne on Screener's basis (operating profit / sales volume): Rs7,228 (FY20), 8,574, 13,187 (FY22 peak), 4,962, 6,558, 5,972, 6,081 (FY26; company basis incl. other income Rs6,595); Q1FY27 Rs9,976. FY27E Rs8,300: Q1 plus ~Rs7,800 for Q2-Q4 (NSR guided Rs1,000-2,000/t lower in Q2 against coking coal Rs1,000-1,500/t lower; HRC at a multi-year high in Aug-Sep 2026 while rebar fell ~20% in Jun-Jul and SAIL is ~35% longs; cost savings of Rs2,000-3,000/t targeted; a Q4 provision for the pay revision due from 1-Jan-2027). FY28E Rs7,700: the pay revision for a full year (~Rs1,700 cr at the historical ~15% on Rs11,400 cr of employee cost, less ~Rs700 cr from ~3,400 fewer staff a year: ~Rs500/t net) and the safeguard duty stepping down (11.5% to Apr-2027, 11% to Apr-2028) as industry capacity arrives, partly offset by cost savings and captive coal (Tasra). FY29E Rs7,800. Street FY28E: Emkay Rs7,343, Motilal Oswal Rs7,544, BOB Rs7,680, ICICI Rs9,118; India Ratings ~Rs8,500 for FY27-28."
+  }
+ ],
+ "steelBuild": {
+  "_note": "Steel build: volume = SAIL steel sales (MT; incl. RINL product marketed by SAIL, 0.6-0.7 MT guided for FY27; NMDC Steel no longer marketed); revenue per tonne = consolidated revenue / sales volume (includes iron-ore, by-product and other operating revenue); EBITDA per tonne = Screener operating profit / sales volume. Checked against the segment growth and margin in SAIL.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "salesMt": 19.93,
+   "revenue": 110811,
+   "ebitda": 12119
+  },
+  "volume": [
+   20.6,
+   21.4,
+   22
+  ],
+  "nsr": [
+   60500,
+   59000,
+   58500
+  ],
+  "ebitdaPerTonne": [
+   8300,
+   7700,
+   7800
+  ],
+  "revenue": [
+   124630,
+   126260,
+   128700
+  ],
+  "ebitda": [
+   17098,
+   16478,
+   17160
+  ],
+  "_volWhy": "FY27E 20.6 MT (+3%): Q1 4.16 MT (-8.5% YoY; capital repairs advanced; nil NMDC Steel volume vs 0.37 MT a year earlier) and ~5.5 MT a quarter for Q2-Q4 (FY26 Q2-Q4: 4.91 / 5.15 / 5.32 MT incl. ~0.75 MT of NMDC Steel), helped by inventory liquidation in H2 and 0.6-0.7 MT of RINL product. Below guidance (22 MT own + RINL), close to PL (20.65 MT); Emkay 19.9 MT, BOB 21.7 MT. FY28E 21.4 MT and FY29E 22.0 MT: debottlenecking towards ~22.5 MT of crude (management) and the Durgapur TMT mill (0.8-0.9 MTPA, Sep-Dec 2027) converting semis; the IISCO, Bokaro and Bhilai expansions add volume mainly from FY30-31 (management, 16-May-2026: new capacity 'from 30-31').",
+  "_nsrWhy": "Revenue per tonne Rs55,600 in FY26, Rs57,919 in Q4FY26, Rs63,046 in Q1FY27 (NSR Rs57,100 plus iron-ore sales of Rs574 cr and by-products). FY27E Rs60,500: July NSR Rs55,600 and Q2 guided Rs1,000-2,000 below Q1, with flats firm into Sep-2026 and iron-ore sales rising. FY28E Rs59,000 and FY29E Rs58,500 as prices ease from the 2026 level.",
+  "_eptWhy": "See _marginWhy on the segment: Rs8,300 / 7,700 / 7,800 per tonne (Screener basis)."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None (segment EBITDA is Screener's operating profit)",
+ "_unallocWhy": "The build is on Screener's basis, so no bridge is needed.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  14000,
+  19000,
+  24000
+ ],
+ "_capexWhy": "Guidance: Rs15,000 cr in FY27 (Q1 Rs2,575 cr), more than Rs20,000 cr in FY28 (Rs18,000-19,000 cr said on 16-May), Rs20,000-26,000 cr a year after; ~Rs1 lakh cr over FY27-FY31 for the 35 MTPA plan (India Ratings). SAIL spent Rs9,100 cr in FY26 against a Rs10,000 cr target and has a record of underspending (Ind-Ra), so we take ~93-95% of guidance: Rs14,000 / 19,000 / 24,000 cr.",
+ "depRateOnGrossBlock": 4,
+ "_depWhy": "FY26 depreciation Rs5,988 cr on an average gross block of Rs1,41,698 cr (Screener) = 4.2%; Q1FY27 Rs1,560 cr (Rs6,240 cr annualised). The engine depreciates capex at once and holds CWIP (Rs10,552 cr at Mar-26) flat, although most expansion capex (IISCO, Bokaro) will sit in CWIP until FY30-31; we therefore use 4.0% of average gross block: ~Rs6,100 / 6,800 / 7,600 cr, a little high for FY28-29E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "SAIL is a net borrower (borrowings incl. leases Rs31,928 cr at Mar-26 vs cash Rs733 cr), so other income is built from its parts, not a yield on net cash.",
+ "otherIncome": [
+  1150,
+  1150,
+  1150
+ ],
+ "_otherIncomeWhy": "Screener other income before exceptional items: Rs1,376 cr FY24, Rs1,362 cr FY25, Rs1,319 cr FY26 (TTM to Jun-26 Rs1,315 cr; Q1FY27 Rs231 cr). Built from AR FY26 note 36 (standalone Rs894 cr: interest on customer dues, deposits and other Rs373 cr; write-backs of provisions and liabilities Rs258 cr; liquidated damages Rs92 cr; other Rs171 cr), the share of JV profits (NTPC-SAIL Power, Bokaro Power Supply, mjunction: consolidated profit Rs3,373 cr less standalone Rs3,233 cr = ~Rs140 cr) and other consolidated items (Screener total Rs1,319 cr). We use Rs1,150 cr a year: write-backs and liquidated damages are not recurring by nature, so we assume less of them than in FY25-26.",
+ "interest": [
+  2050,
+  2350,
+  2750
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs2,793 cr FY25, Rs2,158 cr FY26 (company borrowings cut by Rs8,150 cr; cost of debt 6.2%), Rs493 cr in Q1FY27 (6.24%). FY27E Rs2,050 cr; FY28E Rs2,350 cr and FY29E Rs2,750 cr as capex is 55-65% debt-funded (Ind-Ra) and net debt rises; part of the interest on expansion loans is capitalised during construction.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Effective tax 25.4% in FY26 (Rs1,100 cr on Rs4,334 cr, standalone) and 24.2% in Q1FY27; new-regime rate 25.17% plus non-deductible items. We use 25.5%.",
+ "payout": [
+  30,
+  30,
+  30
+ ],
+ "_payoutWhy": "SAIL pays ~30% of standalone profit (DPE guideline for CPSEs; payout 30.0% FY26, 30.8% FY25, 30.2% FY24; Rs2.35/share for FY26).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.67,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 12,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 5.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP; SAIL carries ~Rs27,000 cr of net debt incl. leases, so we set beta so that the rate equals our WACC: cost of equity 13% (beta ~1.08 for a state-owned cyclical), post-tax cost of debt ~4.7% (FY26 finance cost Rs2,158 cr on ~Rs34,400 cr of average borrowings incl. leases = 6.3%, x (1-25.5%)), debt ~30% of capital at the 30-Sep-2026 market value -> WACC ~10.5%; beta 0.67 gives 10.52%.",
+  "_tgWhy": "5%: steel demand grows 7-9% a year now and slows as India matures; real steel prices are flat over a cycle; 5% nominal is a conservative anchor (as JSWSTEEL).",
+  "_fadeGrowthWhy": "Revenue growth fades to 7% (volume ~5% as the 35 MTPA plan fills, plus ~2% price).",
+  "_fadeMarginWhy": "EBITDA margin fades to 12%: the median of FY20-FY26 Screener-basis margins (17, 18, 21, 8, 11, 10, 11%) is 11%; the expansion should cut variable cost by ~Rs2,000/t net (management).",
+  "_fadeCapexWhy": "Capex of 11-19% of revenue during the build-out fades to 6% (depreciation ~5.5% of revenue plus modest growth capex)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Prices hold near the Sep-2026 level with the safeguard or anti-dumping duties in place, coking coal eases and Tasra coal arrives on time, volumes reach ~22 MT and the pay revision is modest: EBITDA per tonne ~₹8,600-9,600 in FY28-29E and the market keeps paying the stock's own forward multiple.",
+   "fadeMarginTo": 14,
+   "segments": {
+    "steel": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Imports return as the safeguard duty steps down, longs stay weak, coking coal stays high and the pay revision costs the full ~₹1,700 cr a year: EBITDA per tonne back to the FY25-26 level (~₹5,900-6,000) while capex keeps debt rising, and the stock trades at its lower-quartile multiple.",
+   "fadeMarginTo": 10,
+   "segments": {
+    "steel": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Steel operations (EBITDA, Screener basis)",
+    "seg": "steel",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 6,
+     "bull": 6,
+     "bear": 4.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV incl. lease liabilities, less cash and investments at book; forward consolidated EBITDA; FY23 left out as a trough): median 5.8x, × the steel move vs five-year medians (JSW Steel −0.9%, Tata Steel −13.7%, Jindal Stainless +3.8%; median −0.9%; SAIL itself, Jindal Steel and Lloyds Metals excluded) = 5.8x → 6x (bull 6x; bear 4.5x = 25th percentile 4.7x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (leases in, JV investments at book)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. lease liabilities less cash and investments at book (JVs)",
+    "note": "Model forecast"
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values SAIL (EV/EBITDA, 5.5-7.5x FY28E / Jun-28E). Consolidated EBITDA on Sep-28E × 6x, less net debt at Sep-27E including lease liabilities. Own one-year-forward EV/EBITDA since Apr-2021 (EV incl. lease liabilities, less cash and investments at book; forward consolidated EBITDA; FY23 left out as a trough): median 5.8x, × the steel move vs five-year medians (JSW Steel −0.9%, Tata Steel −13.7%, Jindal Stainless +3.8%; median −0.9%; SAIL itself, Jindal Steel and Lloyds Metals excluded) = 5.8x → 6x (bull 6x; bear 4.5x = 25th percentile 4.7x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10.5,
+      "bull": 11.5,
+      "bear": 6.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on reported EPS (FY23, FY24, FY25 left out as trough years): median 11.6x, × the steel P/E move vs five-year medians (−11.0%; JSW Steel left out because its trailing EPS includes the BPSL gain): 10.5x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "10-year FCFF at a 10.5% WACC, terminal growth 5%, EBITDA margin fading to 12% and capex to 6% of revenue; less net debt incl. leases (JVs at book)."
+    }
+   ]
+  }
+ }
+}

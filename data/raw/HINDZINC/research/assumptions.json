@@ -1,0 +1,217 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Hindustan Zinc (consolidated, Rs crore). Base year FY26 from Screener (consolidated; no minorities, 422.53 cr shares). Revenue and EBITDA come from the business-line build in `build` (tonnes x LME/LBMA x premium x INR/USD, less royalty and a net cash cost per tonne; tools/authoring/HINDZINC.build.js); HINDZINC.val.js writes the resulting revenue growth and EBITDA margin here, and HINDZINC.ctx.js checks the engine against the build. Valued on EV/EBITDA (Sep-28E), as most of the street does; the multiple is derived in HINDZINC.ctx.js and written here by HINDZINC.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  37.364,
+  -7.354,
+  2.447
+ ],
+ "_revenueWhy": "From the build: FY27E revenue ~Rs56,000 cr (+37%) on 880 kt zinc at LME US$3,725 (Q1 US$3,466; 30-Sep-2026 cash US$3,954, three-month US$3,842), 670 t silver at US$64/oz (Q1 US$73.2; ~US$61 on 30-Sep) and INR/USD 94.5; FY28E falls with our zinc (US$3,300) and silver (US$60) decks; FY29E grows with volume (Debari smelter from 2QFY29, tailings plant from 4QFY28).",
+ "ebitdaMargin": [
+  58.816,
+  56.608,
+  55.416
+ ],
+ "_marginWhy": "From the build: royalty (zinc 14.5%, lead 21%, silver 10.2% of LME value: statutory 10% / 14.5% / 7% of the metal price on mined metal plus DMF and NMET, calibrated on FY26 and Q1FY27) and a net cash cost (all costs except royalty, less by-product revenue) of US$1,100 / 1,120 / 1,140 per tonne of zinc and lead (FY25 US$1,204, FY26 US$1,132, Q1FY27 US$1,083).",
+ "capex": [
+  8000,
+  11000,
+  12000
+ ],
+ "_capexWhy": "FY26 Rs5,262 cr (Screener; growth Rs1,971 cr, renewables Rs278 cr, sustaining ~Rs3,000 cr). FY27E: growth capex guided at US$500-600 m (~Rs5,200 cr at 94.5) plus ~Rs2,800 cr sustaining; Rs800 cr of growth capex spent in Q1. FY28-29E: Debari 250 ktpa smelter (~Rs12,000 cr, 2QFY29), tailings plant (Rs3,823 cr, 4QFY28), fertiliser and the start of the ~650 ktpa smelter (Rs24,000-25,000 cr, board approval targeted 3QFY27): management's five-year growth capex is Rs40,000-50,000 cr.",
+ "depRateOnGrossBlock": 7,
+ "_depWhy": "FY26 D&A Rs3,877 cr (Screener) = 8.0% of average gross block (Rs48,160 cr). The engine adds capex to gross block at once (CWIP Rs3,409 cr held flat) while much of FY28-29E capex is construction, so we use 7%; Q1FY27 D&A Rs920 cr (Rs3,680 cr annualised).",
+ "treasuryYield": [
+  7,
+  7,
+  7
+ ],
+ "_treasuryWhy": "Applied by the engine to net treasury (investments Rs14,468 cr + cash Rs319 cr - borrowings Rs8,728 cr = Rs6,059 cr at Mar-26). FY26 other income Rs1,099 cr on average gross cash and investments of ~Rs12,500 cr (8.8%, incl. fair-value gains as rates fell); 7% after the 2025-26 rate cuts.",
+ "otherIncome": [
+  650,
+  550,
+  500
+ ],
+ "_otherIncomeWhy": "Non-treasury other income, built: 7% on the gross-up (gross cash funded by borrowings: Rs8,728 cr at Mar-26, Rs6,655 cr at Sep-26, falling as term loans are repaid) about Rs550 / 450 / 400 cr, plus ~Rs100 cr of other items. With treasury interest FY27E other income is ~Rs1,100 cr vs Rs1,099 cr in FY26 and Rs1,152 cr in the year to Jun-26.",
+ "interest": [
+  550,
+  450,
+  450
+ ],
+ "_interestLabel": "Finance cost (term loans, commercial paper, leases)",
+ "_interestWhy": "FY26 Rs881 cr; year to Jun-26 Rs602 cr (Screener); borrowings Rs8,728 cr at Mar-26 and Rs6,655 cr at Sep-26.",
+ "taxRate": [
+  25.3,
+  25.3,
+  25.3
+ ],
+ "_taxWhy": "FY26 25.3% (Rs4,676 cr on Rs18,508 cr); Q1FY27 25.2%; new regime 25.17%.",
+ "payout": [
+  60,
+  60,
+  60
+ ],
+ "_payoutWhy": "Policy floor: 30% of PAT or 5% of opening net worth. Paid 79% / 303% / 71% / 118% / 31% of EPS in FY22-26 (median 79%); Rs11 a share (Rs4,648 cr) already paid in Q1FY27. We take 60%: the Rs40,000-50,000 cr growth plan argues for less than history, Vedanta's cash needs for more. JM and IIFL assume Rs20 a share.",
+ "build": {
+  "_note": "Volumes: refined metal sold (kt, silver t). Prices: LME zinc and lead US$/t, LBMA silver US$/oz, INR/USD. prem: realisation over LME (%): zinc 6.4% FY26, 5.6% Q1FY27, 8.9% FY25; lead 14.7% / 25% (incl. concentrate) / 8.6%; silver 4.0% / 15.7% / 8.0% (Indian import parity incl. customs duty; quarters swing with pricing lags). roy: effective royalty on LME value (%). netCostUsd: US$ per tonne of zinc + lead.",
+  "base": {
+   "fy": "FY26",
+   "zincKt": 851,
+   "leadKt": 197,
+   "silverT": 627,
+   "zincUsd": 2970,
+   "leadUsd": 1954,
+   "silverUsd": 53.1,
+   "fx": 88.36,
+   "otherRev": 3331,
+   "royalty": 4948,
+   "revenue": 40844,
+   "ebitdaScreener": 22080
+  },
+  "zincKt": [
+   880,
+   895,
+   950
+  ],
+  "leadKt": [
+   220,
+   225,
+   230
+  ],
+  "silverT": [
+   670,
+   690,
+   720
+  ],
+  "zincUsd": [
+   3725,
+   3300,
+   3150
+  ],
+  "leadUsd": [
+   1950,
+   1950,
+   1950
+  ],
+  "silverUsd": [
+   64,
+   60,
+   60
+  ],
+  "fx": [
+   94.5,
+   94.5,
+   94.5
+  ],
+  "prem": {
+   "zinc": 6,
+   "lead": 10,
+   "silver": 6
+  },
+  "roy": {
+   "zinc": 14.5,
+   "lead": 21,
+   "silver": 10.2
+  },
+  "netCostUsd": [
+   1100,
+   1120,
+   1140
+  ],
+  "otherRev": [
+   5000,
+   4500,
+   4700
+  ],
+  "_why": "FY27E: guidance 1,100 (±10) kt refined metal and 680 (±10) t silver; Q1 211 kt zinc, 47 kt lead, 149 t silver; Q4 typically 280-290 kt. FY28E: debottlenecking and hot acid leaching (+27 tpa silver). FY29E: Debari 250 ktpa smelter from 2QFY29 (half-year ramp, +55 kt) and the tailings plant (30-35 kt zinc at full rate). Prices: FY27E = Q1 actual, Q2 ~US$3,800 zinc / ~US$62 silver (July average zinc US$3,596; zinc reached US$4,037 on 9-Sep; silver fell ~8% in September to below US$61), H2 at the 30-Sep levels (zinc three-month US$3,842, silver ~US$61). FY28-29E: zinc fades to US$3,300 / 3,150 as mine supply returns (Wood Mackenzie in the company deck: CY27e ~US$3,180, CY28e ~US$3,040; street decks US$3,000-3,050); silver held at ~US$60 (spot; IIFL US$60); lead flat at US$1,950 (US$1,930-1,970 for two years); INR/USD held at 94.5 (Q1FY27 94.58; HINDALCO uses the same). Other revenue (acid, by-products, concentrate, wind): Rs1,518 cr in Q1 (Rs315 cr of old concentrate); acid prices normalise."
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 5,
+  "fadeMarginTo": 50,
+  "fadeCapexPctTo": 10,
+  "depPctOfSales": 8,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net cash, lowest-quartile cost, but earnings swing with zinc and silver prices and the controlling shareholder's cash needs: beta 1.0, Ke 12.5%.",
+  "_tgWhy": "5% nominal after FY41: 25+ years of reserves, Indian zinc demand growing with steel (galvanising), prices follow cost inflation over the cycle.",
+  "_fadeGrowthWhy": "Revenue growth fades to 5% as the 2 Mtpa expansion is built out.",
+  "_fadeMarginWhy": "EBITDA margin fades from ~55% (FY29E) to 50%, the FY22-FY26 average (47-54%), as silver prices normalise.",
+  "_fadeCapexWhy": "Capex ~21-23% of revenue in FY28-29E (expansion) falls to 10% (sustaining ~6% plus growth)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Zinc holds the 30-Sep-2026 level (~US$3,850) and silver recovers to ~US$70 (its Q1FY27-to-September range); volumes as in the base.",
+   "revenueGrowthDelta": 7,
+   "marginDelta": 3.5,
+   "fadeMarginTo": 53
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Zinc falls to the street decks (~US$3,000) and silver to ~US$50 as the supply squeeze eases and rate hikes bite; net cost US$1,200/t.",
+   "revenueGrowthDelta": -5,
+   "marginDelta": -5,
+   "fadeMarginTo": 45
+  },
+  "_why": "Deltas calibrated so the engine roughly reproduces the build under each price deck (HINDZINC.build.js): bull zinc US$3,800 / 3,850 / 3,850 and silver US$66 / 70 / 70 give FY28E EBITDA ~Rs35,700 cr (engine ~Rs35,300 cr); bear zinc US$3,650 / 3,000 / 3,000, silver US$62 / 50 / 50 and net cost US$1,120 / 1,200 / 1,200 give ~Rs24,200 cr (engine ~Rs24,500 cr)."
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7.5,
+      "bull": 7.5,
+      "bear": 6.5
+     },
+     "why": "How most of the street values Hindustan Zinc: EV/EBITDA on FY28E (MOSL 7.5x, Jefferies 7.5x one-year forward, Antique 9x, IIFL 10x). Multiple derived in HINDZINC.ctx.js and written by HINDZINC.val.js."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12,
+      "bull": 13,
+      "bear": 11.5
+     },
+     "why": "Own one-year-forward P/E median since Apr-2021 (house function), moved with the non-ferrous peers' P/E change (JM uses 16x FY28E)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "12-year FCFF at Ke 12.5%, terminal growth 5%, plus net cash."
+    }
+   ]
+  }
+ }
+}

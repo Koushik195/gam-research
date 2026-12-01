@@ -1,0 +1,48 @@
+{
+ "_meta": { "symbol": "SAIL", "asOf": "2026-09-30", "basis": "consolidated (Screener); company volumes and EBITDA are standalone, which is ~99% of the group", "note": "Fact base built only from sources published on or before 30-Sep-2026. Short source keys are defined in `sources`." },
+ "sources": {
+  "ar26": { "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7b61f123-3ca7-4727-b61e-4ded4d17c848.pdf", "published": "2026-09 (chairman's letter 31-Aug-2026; AGM 24-Sep-2026)", "what": "Annual Report FY2025-26 (ten years at a glance p.11, board's report, notes 36, 41a, 47.1, 49.13-49.14; consolidated statements)" },
+  "q1ppt": { "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=09c93913-8b36-45d8-9b76-18c33f4c8726.pdf", "published": "2026-07-28", "what": "Q1FY27 results presentation (snapshot p.2, production/sales p.13-17, financials p.19-22)" },
+  "q1call": { "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8405b0e7-090e-42cb-9099-f038641c5f1a.pdf", "published": "2026-08-01", "what": "Q1FY27 earnings call transcript (call held 28-Jul-2026, hosted by Nuvama)" },
+  "q4ppt": { "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8d616382-b6bb-4dc1-8a9f-81561333f637.pdf", "published": "2026-05-16", "what": "Q4FY26 results presentation (FY26 P&L p.19, EBITDA bridge p.21)" },
+  "q4call": { "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4e1b983a-7460-42e0-9689-4383677da1ff.pdf", "published": "2026-05-16", "what": "Q4FY26 earnings call transcript (FY27 guidance)" },
+  "sepppt": { "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=016e71ab-7e8e-40d4-a7e9-ff8cb83bb316.pdf", "published": "2026-09", "what": "Presentation to investors (Sep-2026): same figures as the Q1FY27 deck" },
+  "indra": { "url": "https://www.businesstoday.in/markets/stocks/story/sail-gets-credit-rating-upgrade-stock-reaction-and-what-led-to-the-upgrade-553342-2026-09-04", "published": "2026-09-04", "what": "India Ratings upgrade to IND AA+/Stable (rating dated 2-Sep-2026), as reported by Business Today; the Ind-Ra page does not render to automated tools" },
+  "fpo": { "url": "https://www.kotakneo.com/news/stocks/steel-authority-of-india-sail-5-percent-fpo-fy27/", "published": "2026-08-10", "what": "Report (people familiar) that SAIL sought DIPAM approval for a 5% FPO in FY27; SAIL said it is exploring an FPO or QIP (sahi.com, 10-Aug-2026)" },
+  "screener": { "url": "https://www.screener.in/company/SAIL/consolidated/", "published": "fetched 2026-11-25; frozen at 30-Sep-2026 by the model", "what": "Consolidated financials, prices, shareholding" }
+ },
+ "business": {
+  "what": "India's largest state-owned steelmaker: five integrated plants (Bhilai, Bokaro, Rourkela, Durgapur, IISCO Burnpur) and three special-steel plants (Alloy Steels Durgapur, Salem stainless, Visvesvaraya Bhadravati); ~21 MTPA of crude steel capacity; captive iron ore (38 MT mined in FY26, 100% of needs) from Odisha, Jharkhand and Chhattisgarh; imports ~85% of its coking coal. Product mix in Q1FY27 production: flats 52.7%, longs 34.8%, semis 12.5%. Rails for Indian Railways are made only at Bhilai.",
+  "capacity": "Crude steel capacity 21 MTPA (management); FY26 crude steel 19.43 MT (best ever), saleable 19.18 MT; FY27 target 22.5 MT crude (q4call).",
+  "plan": "Phase-1 expansion to ~35 MTPA by FY2030-31: IISCO Burnpur +4.5 MTPA (~₹35,000-36,000 cr; all 14 technological packages awarded), Bokaro +3 MTPA (~₹18,000 cr; Stage-I approved, tendering), Bhilai +3.5 MTPA (~₹30,000 cr; under consideration), Durgapur augmentation (6 packages awarded), Rourkela. Iron ore from ~40 to 100 MTPA by 2031.",
+  "src": "ar26 p.4 (chairman), board's report p.25-30; q4call (16-May-2026); q1call"
+ },
+ "volumes": {
+  "annual": "Sales (MT): FY20 14.2, FY21 14.9, FY22 16.2, FY23 16.2, FY24 17.0, FY25 17.9, FY26 19.93 (incl. ~1.12 MT of NMDC Steel (NSL) product marketed by SAIL and ~0.05 MT of RINL). Saleable steel production FY26 19.18 MT; crude 19.43 MT.",
+  "q1fy27": "Crude steel 4.757 MT, saleable 4.516 MT (capital repairs advanced at IISCO, Durgapur and Bokaro), sales 4.163 MT (−8.5% YoY; domestic 4.106, exports 0.057; includes ~0.093-0.096 MT of RINL semis, nil NSL vs 0.373 MT a year earlier); finished-goods inventory +0.2 MT.",
+  "guidance": "FY27: 22 MT of own sales plus 0.6-0.7 MT of RINL (22.5 MT); 22.5 MT crude (q4call); maintained on 28-Jul-2026 as 'growth over FY26' (q1call).",
+  "src": "q1ppt p.2, 13, 17; q4call; q1call; ar26 p.11"
+ },
+ "q1fy27": {
+  "standalone": { "revenue": 26246, "turnover": 26010, "ebitda": 4356, "dep": 1560, "financeCost": 493, "pbtPreExc": 2303, "exceptional": -144, "pbt": 2159, "tax": 523, "pat": 1636, "eps": 3.96, "q1fy26": { "turnover": 25731, "ebitda": 2925, "pbt": 890, "pat": 685 }, "q4fy26": { "turnover": 30541, "ebitda": 4762, "pbt": 2324, "pat": 1680 } },
+  "consolidated": { "revenue": 26246, "opProfit": 4153, "pat": 1644, "eps": 3.98, "src": "Screener (consolidated; as reported in Jul-2026: net profit ₹1,644.05 cr vs ₹744.58 cr)" },
+  "call": {
+   "prices": "Q1 NSR ₹57,100-57,156/t (Q4FY26 ₹52,000): longs ₹57,100, flats ₹57,200. July ₹55,600 (flats ₹56,900, longs ₹54,200). Q2 NSR expected ₹1,000-2,000/t below Q1; longs could recover ₹500-1,000.",
+   "costs": "Imported coking coal ₹21,300/t in Q1 (Q4 ₹18,100); consumption cost to fall ₹1,000-1,500/t in Q2. Coal mix: imported hard 62%, imported soft 23%, indigenous 15% (own mines ~5%; Tasra from Dec-2026 at ~₹6,000/t vs ₹13,100 for bought indigenous and ₹21,200 imported). Cost reduction target ₹2,000-3,000/t in FY27; IISCO expansion to cut variable cost ₹3,000-4,000/t from FY28-29, net ~₹2,000/t after fixed costs.",
+   "volumes": "Full-year volume guidance maintained; Q2-Q4 production above last year; inventory to be cut in H2.",
+   "ironOre": "Q1 iron ore sales 1.1 MT (0.31 MT a year earlier), revenue ₹574 cr (₹157 cr), EBITDA ~₹150 cr more; ~3.5 MT sold in FY26; FY27 target up to 8 MT; 32 MT of sub-grade fines in stock, 3 MT put to auction.",
+   "employees": "Employee cost ₹2,937 cr in Q1 (₹2,944 cr); VRS on; headcount 49,752 at 1-Apr-2026 (53,159 a year earlier), falling ~3,400 a year. Pay revision due from 1-Jan-2027; provision to be considered in Q4FY27, over and above guidance (historically ~15%).",
+   "capex": "₹15,000 cr in FY27 (Q1 ₹2,575 cr), more than ₹20,000 cr in FY28, ₹25,000-26,000 cr after. Durgapur TMT bar mill (0.8-0.9 MTPA) Sep-Dec 2027.",
+   "debt": "Borrowings (company basis, excl. leases) ₹21,729 cr at 30-Jun-2026 (₹21,663 cr at Mar-26), ~₹21,400 cr at the call; cost of debt 6.24%; D/E 0.36.",
+   "rails": "Rail prices are provisional (₹74,000/t for FY27); FY25 included ₹1,800 cr of rail-price arrears for two earlier years; FY26 none. Safeguard duty 11.5% in its second year; anti-dumping probe under way.",
+   "src": "q1call (28-Jul-2026); q4call (16-May-2026)"
+  }
+ },
+ "fy26": { "revenue": 110810, "salesTurnover": 109966, "ebitdaStandalone": 13146, "ebitdaPerT": 6595, "dep": 5985, "financeCost": 2158, "exceptional": -668, "pbt": 4334, "tax": 1100, "pat": 3233, "eps": 7.83, "dps": 2.35, "employeeCost": 11392, "consolidatedPat": 3373, "consolidatedEps": 8.17, "exceptionalDetail": "Gratuity ceiling ₹20 → 25 lakh (₹451 cr) and a DVC electricity tariff petition for FY07-FY12 (₹217 cr). FY25: ₹313 cr (executive perquisites 2008-09, contract settlements, entry-tax write-back).", "src": "ar26 p.11, p.17 (board's report), notes 41a, 49.13" },
+ "capex": { "fy26": "₹9,100 cr against a ₹10,000 cr target (q4call); Screener fixed assets purchased ₹8,758 cr.", "plan": "~₹1 lakh cr over FY27-FY31, most in FY28-FY31, 55-65% debt-funded (India Ratings, Sep-2026); ₹1.2 lakh cr FY26-FY31 cited in press. Ind-Ra flags a record of underspending and project delays.", "src": "q4call; indra" },
+ "balanceSheet": { "mar26": { "borrowings": 31928, "leases": 10258, "companyDebt": 21663, "cash": 733, "investments": 4339, "inventories": 23881, "netWorthStandalone": 58195, "contingentLiabilities": 39723 }, "jun26": { "companyDebt": 21729, "indAsDebt": 31970, "netWorthStandalone": 59720 }, "src": "Screener schedules (consolidated, Mar-26); ar26 note 47.1 (contingent liabilities ₹39,723 cr, standalone); q1ppt p.2, 22" },
+ "shares": { "issued": 413.0525289, "src": "ar26 note 41b: 4,130,525,289 equity shares of ₹10" },
+ "ownership": { "mar26": "President of India 65.00%; LIC 7.85% (9.99% at Mar-25); mutual funds 8.69%; insurance companies 9.63%; FIIs 5.01%; individuals 9.80%; 15.7 lakh holders.", "src": "ar26 p.16 and note 22(v)" },
+ "dividend": "₹2.35 per share for FY26 (30% of standalone PAT); ₹1.60 FY25, ₹2.00 FY24 (ar26 p.11).",
+ "management": { "cmd": "Ashok Kumar Panda, Chairman & Managing Director, also holding additional charge as Director (Finance)", "governance": "The board's composition did not meet SEBI LODR during FY26 (too few independent directors; appointments are made by the Government). Two directors were suspended by the Ministry of Steel in Jan-2024 after a vigilance enquiry into pricing decisions and reinstated in Jun-2024 (ar26 note 49.14). The FY26 accounts are free of audit qualifications for the first time in many years (q4call).", "src": "q1call; ar26 board's report, note 49.14" }
+}
