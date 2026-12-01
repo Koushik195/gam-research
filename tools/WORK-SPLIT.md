@@ -164,7 +164,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 - B23 · published except SCHAEFFLER (B, 23-Nov-2026) · UNOMINDA published (HOLD, 1,180), SCHAEFFLER (blocked: December year-end, waits for engine support), ATHERENERG published (SELL, 1,010), MRF published (BUY, 1,46,570), SONACOMS published (SELL, 760)
 - B24 · published (B, 23-Nov-2026) · BALKRISIND published (HOLD, 2,430), TIINDIA published (BUY, 3,680), ENDURANCE published (HOLD, 2,770), EXIDEIND published (HOLD, 400), CRAFTSMAN published (SELL, 8,580)
 - B25 · published (B, 23-Nov-2026) · APOLLOTYRE published (BUY, 540), ZFCVINDIA published (HOLD, 2,590), GABRIEL published (HOLD, 1,290), MSUMI published (BUY, 54), ASAHIINDIA published (SELL, 810)
-- B26 · claimed (B, 23-Nov-2026; FORCEMOT, BELRISE, TENNIND now; OLAELEC, MINDACORP later) · FORCEMOT published (SELL, 8,810), BELRISE published (SELL, 225), TENNIND published (BUY, 620), OLAELEC (built, held: Excel MROUND engine fix needed), MINDACORP published (SELL, 650)
+- B26 · claimed (B, 23-Nov-2026; FORCEMOT, BELRISE, TENNIND now; OLAELEC, MINDACORP later) · FORCEMOT published (SELL, 8,810), BELRISE published (SELL, 225), TENNIND published (BUY, 620), OLAELEC published (SELL, 35), MINDACORP published (SELL, 650)
 - B27 · published except CIEINDIA (B, 24-Nov-2026) · CIEINDIA (blocked: December year-end, waits for engine support), ARE&M published (BUY, 1,030), CEATLTD published (HOLD, 3,340), JBMA published (BUY, 760), RKFORGE published (SELL, 330)
 - B28 · published (B, 24-Nov-2026) · OLECTRA published (BUY, 1,960)
 
@@ -188,7 +188,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 - B38 · claimed (B, 01-Dec-2026) · ADANIENT published (SELL, 1,830), JSWSTEEL published (HOLD, 1,320), HINDZINC, TATASTEEL, HINDALCO published (SELL, 755)
 - B39 · claimed (B, 01-Dec-2026) · VAML, JINDALSTEL, LLOYDSME, SAIL, NMDC published (HOLD, 73)
 - B40 · queued · JSL, NATIONALUM, HINDCOPPER, SARDAEN, GMDCLTD
-- B41 · claimed (B, 01-Dec-2026) · NSLNISP, GRAVITA
+- B41 · claimed (B, 01-Dec-2026) · NSLNISP, GRAVITA published (SELL, 1,340)
 
 ### Consumer Durables (12)
 

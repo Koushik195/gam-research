@@ -1,0 +1,183 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Ola Electric (consolidated, Rs crore). Revenue = vehicles delivered x revenue per delivery (all operating revenue: scooters and motorcycles net of discounts, PLI-Auto incentive booked as operating revenue, service and parts, and cell / energy-storage sales to outsiders). FY26 base: 173,794 deliveries, revenue Rs2,253 cr, Rs129,637 per delivery. The vehicle / service / storage split behind revenue per delivery is in `build` and is checked against model revenue in tools/authoring/OLAELEC.ctx.js. tools/authoring/OLAELEC.patch.js puts the Mar-2026 balance sheet on a pro forma basis for the Rs780 cr QIP of Q1FY27 and restates FY26 EPS on the post-QIP share count. Valued on EV/Sales on Sep-28E revenue; the multiple is derived in OLAELEC.ctx.js and written here by OLAELEC.mult.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "volume": {
+  "base": 173794,
+  "growth": [
+   3.5709,
+   22.2222,
+   18.1818
+  ],
+  "_why": "Deliveries. FY27E 180,000 (+3.6%): Q1 39,192 actual (~13,000 a month); Vahan share 7.7% in Aug-2026, so Q2 ~42k; Q3-Q4 ~48-50k a quarter as the first dealers (live from early Sep-2026) add reach in the festive season. Management gives no volume guidance ('steady growth'); its May-2026 aim of a 15-20% share 'in six months' has not been met (8.4% in Q1FY27). FY28E 220,000 (+22%): ~8% of an e-2W market of ~2.75 mn (FY27E ~2.2 mn after +70% in Apr-Aug 2026, then +25%), helped by dealers and Roadster motorcycles. FY29E 260,000 (+18%): ~8% of a market growing ~20%. Breakeven needs 20,000-25,000 a month (240,000-300,000 a year, company): we reach that range only in FY29E. Emkay (9-Aug-2026) has FY28E revenue of Rs2,680 cr, below ours. Capacity (1 mn a year at the Futurefactory) is not a constraint."
+ },
+ "revPerUnitGrowth": [
+  -8.12,
+  7.996,
+  5.725
+ ],
+ "_revPerUnitWhy": "Revenue per delivery Rs129,637 in FY26 (incl. Rs96 cr PLI, ~Rs130 cr service), Rs116,095 in Q1FY27 (mix: 90% of the drop per management; ASP guided ~Rs1.25 lakh +/-5%). Build (Rs '000 per vehicle; service and storage in Rs cr): vehicles Rs108k / 110k / 111k (Roadster and premium mix up; dealer margins and LFP-led price points down); service Rs180 / 260 / 350 cr (management target Rs400-500 cr by FY28; we are slower); cell and energy-storage sales to outsiders Rs20 / 150 / 300 cr (Shakti Gen-2 and Mahashakti from Q3FY27, ~0.1-0.25 GWh a year; the 20 GWh Axis Energy MoU is non-binding and not in our base). Blended Rs119.1k / 128.6k / 136.0k per delivery.",
+ "build": {
+  "_note": "Revenue build (units; vehicle revenue per unit in Rs '000; service and storage in Rs crore). Checked against model revenue in OLAELEC.ctx.js.",
+  "units": [
+   180000,
+   220000,
+   260000
+  ],
+  "vehicleRpu": [
+   108,
+   110,
+   111
+  ],
+  "service": [
+   180,
+   260,
+   350
+  ],
+  "storage": [
+   20,
+   150,
+   300
+  ]
+ },
+ "ebitdaMargin": [
+  -25,
+  -11.7,
+  -4.4
+ ],
+ "_marginWhy": "EBITDA before other income (Screener basis = the company's 'operating EBITDA', before lease rent): -38% FY25, -43% FY26, -36% Q1FY27. Gross margin 30.5% in Q1FY27 (target 30-32%); opex is ~85-90% fixed (company). FY27E -25.0%: gross profit ~Rs677 cr (vehicles 30%, service ~50%, storage ~20%) less opex excl. lease rent of ~Rs1,215 cr (Q1 Rs304 cr incl. the one-off Rs55 cr ACC-PLI penalty reversal; then ~Rs320 / 300 / 290 cr as the store network shrinks and dealers take over). FY28E -11.7%: gross profit ~Rs910 cr on revenue +32%, opex ~Rs1,240 cr. FY29E -4.4%: gross profit ~Rs1,145 cr, opex ~Rs1,300 cr. Emkay (9-Aug-2026): EBITDA -Rs600 cr FY27E, -Rs530 cr FY28E. Breakeven on our numbers around FY30. Management's own math (20-25k units a month at Rs300-350 cr quarterly opex incl. leases) has moved twice: 15,000 a month at Rs250-300 cr in Feb-2026.",
+ "capex": [
+  350,
+  200,
+  220
+ ],
+ "_capexWhy": "FY26 capex Rs718 cr incl. Rs191 cr of capitalised development (AR cash flow). FY27E Rs350 cr: Q1 Rs136 cr (FCF less CFO), the tail of the 6 GWh cell plant in Q2 (capital commitments Rs630 cr at Mar-26, partly debt-funded), Rs30-50 cr in the vehicle business (management) and capitalised R&D. FY28E-29E Rs200-220 cr: R&D capitalisation and maintenance. The 6 -> 20 GWh cell expansion is to be funded with separate equity in the cell subsidiary and is not in our numbers (it would dilute Ola's ownership of the cell business).",
+ "depRateOnGrossBlock": 11.5,
+ "_depWhy": "FY26 depreciation Rs684 cr = 15.6% of average gross block (Rs4,329 cr FY25, Rs4,467 cr FY26, excl. Rs1,067 cr of CWIP and intangibles under development). From Q1FY27 the useful lives of some assets were lengthened to industry norms (Rs10-20 cr a quarter less): Q1 Rs127 cr (~Rs510 cr a year). The engine holds CWIP flat, so the 6 GWh cell line (in CWIP) never reaches the block; 11.5% on the growing block gives ~Rs535 / 565 / 590 cr, allowing for the cell line's depreciation from H2FY27.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Ola has net debt (Mar-26: gross cash Rs1,554 cr vs borrowings and leases Rs2,763 cr; pro forma for the QIP net debt ~Rs430 cr), so the engine's yield on net treasury is zero; interest income on the remaining gross cash is in otherIncome.",
+ "otherIncome": [
+  100,
+  60,
+  50
+ ],
+ "_otherIncomeWhy": "FY26 Rs207 cr (AR: deposit interest Rs151 cr on unspent IPO money, government incentives Rs30 cr, lease derecognition gains Rs17 cr); Screener Rs193 cr. Q1FY27 Rs29 cr. Gross cash after the QIP ~Rs2,000 cr falls as losses continue: FY27E Rs100 cr, FY28E Rs60 cr, FY29E Rs50 cr.",
+ "otherTreasury": {
+  "base": 12,
+  "_why": "Bank deposits inside 'other financial assets' (Rs6 cr current + Rs6 cr non-current, AR FY26 note 8)."
+ },
+ "interest": [
+  280,
+  270,
+  270
+ ],
+ "_interestLabel": "Interest cost (term loans, NCDs, working-capital lines, leases)",
+ "_interestWhy": "FY26 Rs360 cr; Q1FY27 Rs73 cr. Borrowings Rs2,476 cr + leases Rs287 cr at Mar-26; ~Rs400 cr of repayments due in FY27 (management), but continuing cash burn needs new debt: we hold interest at Rs270-280 cr.",
+ "taxRate": [
+  0,
+  0,
+  0
+ ],
+ "_taxWhy": "No tax while losses run (accumulated losses exceed Rs8,000 cr since FY19).",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividends while loss-making.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.4,
+  "terminalGrowth": 6,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 10,
+  "fadeCapexPctTo": 4,
+  "depPctOfSales": 4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Loss-making, cash-burning, net-indebted and policy-sensitive, with a falling market share and regulatory overhangs: beta 1.4, cost of capital 14.9% (the DCF discounts at the cost of equity; with debt at ~10-11% pre-tax and no tax shield while losses run, 14.9% is our WACC for the business).",
+  "_tgWhy": "6%, the top of the house range: e-2W penetration is still low (~11% of two-wheelers in mid-2026).",
+  "_fadeGrowthWhy": "Revenue growth fades from ~25% (FY29E) to 8% by FY37E.",
+  "_fadeMarginWhy": "10% long-term EBITDA margin: below TVS (12.9%) and Hero (14.9%) because Ola lacks a profitable ICE business, but its gross margin (30%+) and vertical integration (motors, packs, cells) allow it if volumes recover.",
+  "_fadeCapexWhy": "Capex 4% of revenue in the long run (cell plant and Futurefactory already built).",
+  "_yearsWhy": "10 years (FY28E-FY37E): long horizons with years of losses turn the DCF more negative (PLAYBOOK §7); over ten years the EBITDA margin fades from FY29E's level to 10% by FY37E.",
+  "_wcWhy": "Engine: working capital is held at FY26's 31.6% of revenue (Screener basis: other assets less cash less other liabilities), so every rupee of extra revenue ties up ~32 paise. Much of it is GST input credit, government incentives receivable and capital advances, which may not grow with sales; the report shows the DCF without that working-capital build as a sensitivity."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The dealer pivot works and the brand recovers: share climbs back to 12-15% so deliveries grow ~15pp a year faster; Mahashakti and Shakti turn the cell plant into a real storage business and LFP cells cut battery costs, so revenue per delivery grows ~4pp faster and EBITDA margin runs ~6pp above our base, with 13% in the long run.",
+   "volumeGrowthDelta": 15,
+   "revPerUnitDelta": 4,
+   "marginDelta": 6,
+   "fadeMarginTo": 13
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Share stays near 6-7% as TVS, Bajaj, Ather and Hero take the boom; storage revenue does not arrive; regulatory and service overhangs persist and losses run longer, so deliveries grow ~10pp a year slower and EBITDA margin stays ~6pp below our base, with only 7% in the long run; more equity is needed.",
+   "volumeGrowthDelta": -10,
+   "revPerUnitDelta": -3,
+   "marginDelta": -6,
+   "fadeMarginTo": 7
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "evs",
+     "name": "EV/Sales",
+     "method": "evSales",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 6,
+      "bull": 7,
+      "bear": 5.5
+     },
+     "why": "How the street values Ola Electric: loss-making, so brokers use EV/Sales or DCF. Multiple derived in tools/authoring/OLAELEC.ctx.js (recently listed: own one-year-forward EV/Sales median over the 12 months to 30-Sep-2026, times the auto-OEM sector's move against the same-window medians, nearest half-turn); written by OLAELEC.mult.js."
+    },
+    {
+     "key": "ath",
+     "name": "EV/Sales at Ather multiple",
+     "method": "evSales",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 3.5,
+      "bull": 4,
+      "bear": 3
+     },
+     "why": "Relative cross-check: Ola valued at the EV/Sales multiple our house rule gives Ather Energy, the only other listed pure EV two-wheeler maker (published 23-Nov-2026 report: 3.5x Sep-28E, bull 4x, bear 3x). EV/EBITDA cannot be used: Ola's EBITDA is negative in every forecast year. Written by OLAELEC.mult.js from ATHERENERG's assumptions."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "10-year FCFF from FY28E, cost of capital 14.9%, terminal growth 6%, less net debt."
+    }
+   ]
+  }
+ }
+}
