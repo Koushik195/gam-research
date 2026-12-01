@@ -1,0 +1,331 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Tata Consumer Products (consolidated; FY = April-March; ₹ crore). Segment model on the three reported segments (AR FY26 note 38): India Business (branded tea, coffee, water/RTD, salt, Sampann, Soulfull, Capital Foods, Organic India in India), International Business (UK, US, Canada and other branded tea/coffee, plus Capital Foods/Organic India exports) and Non-branded (plantations, coffee extraction/solubles), plus Others less inter-segment revenue at zero margin. Each segment earns an EBITDA margin (segment result + segment depreciation and amortisation); unallocated corporate cost closes the gap to Screener EBITDA (FY26: segments ₹3,037 cr less ₹245 cr = ₹2,792 cr). India growth comes from the business-line build in indiaBuild (checked in TATACONSUM.ctx.js). History is attributable profit (TATACONSUM.patch.js); the tax line also carries the equity-accounted Tata Starbucks JV and associates and minorities (no such lines in the engine). Other income = treasury yield on opening net cash (company net cash less leases: ₹2,278 cr at Mar-26) + recurring non-treasury income. Valued on P/E, as most brokers that disclose a method do.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "indiaBuild": {
+  "_note": "Revenue lines inside the India Business segment, on the Q1FY27 deck classification (India tea & coffee + India salt + growth businesses = India segment: Q1FY27 ₹1,234 + 1,090 + 1,216 cr domestic = ₹3,540 cr). FY26 bases are derived from rounded disclosures and are approximate: India Packaged Beverages 'crossed ₹5,000 cr' (+6%), Salt 'crossed ₹4,000 cr' (+14%), growth businesses 31% of the India business (~₹4,050 cr incl. ~₹280 cr of Capital Foods/Organic India exports booked in the International segment); the domestic growth-business line is the residual to the reported segment revenue.",
+  "lines": [
+   {
+    "key": "tea",
+    "name": "India tea & coffee (packaged)",
+    "base": 5000,
+    "growth": [
+     5,
+     6,
+     6
+    ],
+    "_why": "Q1FY27 −4% (volume +2%, lower tea costs passed on; coffee +24%). Tea costs now rising 7-10%: small price increases in June, more if the trend holds; mid-single-digit volume guidance. FY27E +5% (H1 flat, H2 ~+10% with price), then +6%."
+   },
+   {
+    "key": "salt",
+    "name": "India salt",
+    "base": 4010,
+    "growth": [
+     9,
+     7,
+     7
+    ],
+    "_why": "Q1FY27 +7% (volume +7%); Tata Salt MRP ₹30 to ₹32 (+6.7%) from 1-Jun-2026 adds price for ten months of FY27; value-added salts +13% volume. Guidance 5-7% growth; FY27E +9%, then +7%."
+   },
+   {
+    "key": "growth",
+    "name": "Growth businesses, domestic (Sampann, RTD/water, Soulfull, vending, Capital Foods, Organic India)",
+    "base": 3768.88,
+    "growth": [
+     30,
+     24,
+     20
+    ],
+    "_why": "Q1FY27 +47% (Sampann +58%, RTD +41%, Capital Foods +40%, Organic India +27%); FY26 +24%. Guidance ~30% a year, Capital Foods/Organic India 25-30%. We take 30% in FY27E and fade to 24% and 20% as the base doubles and new categories (dry fruits, cold-pressed oils) mature."
+   }
+  ]
+ },
+ "segments": [
+  {
+   "key": "in",
+   "name": "India Business (branded)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 12778.88,
+   "growth": [
+    13.6,
+    12.4,
+    11.5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    15.8,
+    16.3,
+    16.8
+   ],
+   "hist": {
+    "driver": "inRev",
+    "revenue": "inRev",
+    "adjEbitda": "inEbitda"
+   },
+   "_why": "Sum of the indiaBuild lines (tea & coffee +5/6/6%, salt +9/7/7%, growth businesses +30/24/20%): +13.6% / +12.4% / +11.5%. FY26 +13.7%, Q1FY27 +13.2% (13% underlying volume growth).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Segment EBITDA margin (result + D&A, which includes ~₹250 cr a year of Capital Foods/Organic India brand amortisation) 15.7% FY23, 16.2% FY24, 12.8% FY25 (tea-cost spike), 15.2% FY26; Q1FY27 ~14.3% vs ~12.6% a year earlier. FY27E 15.8%: tea inflation of 7-10% offset by June price increases, salt pricing and mix (Capital Foods/Organic India gross margin ~49%); management guides 50-70bp group margin expansion and a 17-20% medium-term margin for the foods business. +0.5pp a year after on mix and operating leverage (flat headcount)."
+  },
+  {
+   "key": "intl",
+   "name": "International Business (UK, US, Canada, others)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 5250.67,
+   "growth": [
+    11,
+    6,
+    6
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    15.3,
+    15.5,
+    15.5
+   ],
+   "hist": {
+    "driver": "intlRev",
+    "revenue": "intlRev",
+    "adjEbitda": "intlEbitda"
+   },
+   "_why": "Q1FY27 +17% in rupees but +3% in constant currency (US +7%, UK −2%, Canada flat); FY26 +15% (+9% CC). FY27E +11%: ~4% constant currency plus a currency gain that fades through the year as the rupee's 2026 fall enters the base (Q1 ~13 points); FY28-29E +6% (CC 4-5% plus Capital Foods/Organic India exports at ~25%); no further currency move assumed.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Segment EBITDA margin 12.6% FY23, 14.6% FY24, 17.3% FY25, 14.3% FY26 (US coffee-cost squeeze); Q1FY27 ~15.5%. Coffee prices have fallen (Robusta −26% YoY in Q1), which management says lifts US margins. FY27E 15.3%, then 15.5%."
+  },
+  {
+   "key": "nb",
+   "name": "Non-branded (plantations, coffee solubles)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2387,
+   "growth": [
+    -5,
+    4,
+    4
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    13.5,
+    14,
+    14
+   ],
+   "hist": {
+    "driver": "nbRev",
+    "revenue": "nbRev",
+    "adjEbitda": "nbEbitda"
+   },
+   "_why": "FY26 +25% on record coffee prices; Q1FY27 −7% (−10% CC) as Robusta fell 26%. Solubles are largely made-to-order pass-through. FY27E −5%, then +4%.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Segment EBITDA margin 11.9% FY23, 19.7% FY24, 24.7% FY25 (fair-value gains), 14.6% FY26; Q1FY27 ~13.3% (coffee correction, FX losses). 13.5% / 14% / 14%."
+  },
+  {
+   "key": "el",
+   "name": "Others less inter-segment revenue",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": -126.12,
+   "growth": [
+    7,
+    7,
+    7
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elRev",
+    "revenue": "elRev",
+    "adjEbitda": "elEbitda"
+   },
+   "_why": "Others ₹40.6 cr less inter-segment sales ₹166.7 cr in FY26 (FY25 −₹80 cr); grows with the segments. Engine has no elimination line, so it is a negative segment at zero margin (PLAYBOOK §7).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Zero: eliminations carry no margin."
+  }
+ ],
+ "unallocated": [
+  265,
+  285,
+  305
+ ],
+ "_unallocLabel": "Unallocated corporate cost (and operating other income booked in segment results)",
+ "_unallocWhy": "Segment EBITDA less Screener EBITDA: ₹143 cr FY23, ₹174 cr FY24, ₹216 cr FY25, ₹245 cr FY26 (company unallocable items ₹222 cr + ~₹23 cr of other non-operating income that sits in segment results and that we show in other income). Grows ~₹20 cr a year.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  650,
+  700,
+  750
+ ],
+ "_capexWhy": "Cash capex ₹335 cr FY24, ₹460 cr FY25, ₹449 cr FY26 (purchase of fixed assets); additions to segment non-current assets ₹669 cr in FY26 incl. leases. The business is asset-light (Sampann and much of Capital Foods are contract-manufactured), but management is adding water/RTD capacity for next season (Q1FY27 call). ₹650 / 700 / 750 cr (~2.9% of revenue), in line with BOBCAPS (₹652 / 715 / 784 cr).",
+ "depRateOnGrossBlock": 2.45,
+ "_depWhy": "FY26 D&A ₹626.7 cr (PPE ₹187.6 cr, leases ₹96.4 cr, intangibles ₹342.7 cr of which brands ₹251.7 cr) on average Screener gross block of ₹25,666 cr = 2.44%; Q1FY27 ₹165 cr. Brand amortisation of Capital Foods and Organic India continues through the forecast (definite-life brands).",
+ "otherTreasury": {
+  "base": -3800.23,
+  "_why": "TATACONSUM.patch.js: −₹4,609.34 cr of non-operating balances taken out of working capital (NCI ₹1,401 cr, net deferred tax ₹2,025 cr, Capital Foods purchase commitment ₹1,331 cr, contingent consideration ₹60 cr, net tax balances −₹208 cr; the patch raises Investments by the same amount) + inter-corporate deposits ₹585.81 cr and loans ₹247.28 cr (in other assets; counted as cash by the company) − unclaimed-dividend balances ₹23.98 cr. Strategic and equity-accounted stakes (₹574 cr) are moved out of Investments by the patch. Opening net cash = company net cash ₹2,977.49 cr less leases ₹699.20 cr = ₹2,278.29 cr."
+ },
+ "treasuryYield": [
+  7.5,
+  7,
+  6.5
+ ],
+ "_treasuryWhy": "Applied to opening net cash. Gross treasury (cash, deposits, liquid funds, ICDs) was ₹5,098 cr at Mar-26 against ₹2,120 cr of borrowings, ₹1,595 cr of which is a cash-pooling overdraft whose interest sits in finance costs. FY26 treasury income (interest ₹89.8 cr + fund gains ₹28.6 cr = ₹118.4 cr) was 3.3% of opening gross treasury (₹3,573 cr) and 10.0% of opening net cash after leases (₹1,180 cr). On Mar-26 balances, ~3.3% on ₹5,098 cr = ~₹170 cr = 7.5% of ₹2,278 cr. The blended yield on net cash eases to 7.0% and 6.5% because new cash earns money-market rates (~6%) and the gross balances do not grow with it.",
+ "otherIncome": [
+  40,
+  40,
+  40
+ ],
+ "_otherIncomeWhy": "Recurring non-treasury other income (AR FY26 note 22): dividends on strategic stakes ₹11.8 cr, other non-operating income ₹23.0 cr, interest on tax refunds ₹11.6 cr (₹0.3 cr in FY25): ₹40 cr. Not forecast: exceptional items. FY27E total ~₹210 cr vs ₹165 cr in FY26 and ₹196 cr in the twelve months to Jun-26 (Screener, before exceptional items; Q1FY27 ₹72 cr).",
+ "interest": [
+  150,
+  150,
+  150
+ ],
+ "_interestLabel": "Finance cost (cash-pool overdraft and term loans, leases, defined-benefit interest)",
+ "_interestWhy": "FY26 ₹137 cr: borrowings ₹83.4 cr, leases ₹41.0 cr, defined benefit ₹12.7 cr (FY25 ₹290 cr incl. acquisition bridge loans repaid from the rights issue); Q1FY27 ₹39 cr. ₹150 cr a year.",
+ "taxRate": [
+  28,
+  27.3,
+  26.7
+ ],
+ "_taxWhy": "Tax plus the equity-accounted share and minorities (no such lines in the engine). Tax 24.6% of PBT in FY26, 24.8% in Q1FY27: we use 25.0%. Share of Tata Starbucks and associates −₹90.7 cr in FY26 (Starbucks −₹49.5 cr, associates −₹41.2 cr), −₹18 cr in Q1FY27: we use −₹75 / −65 / −55 cr as Starbucks' losses narrow (FY26 loss ₹99 cr at 100% vs ₹135 cr in FY25). Minorities ~₹5 cr. Checked in TATACONSUM.ctx.js.",
+ "payout": [
+  65,
+  65,
+  65
+ ],
+ "_payoutWhy": "Dividend ₹10 for FY26 (64% of EPS), ₹8.25 for FY25 (63%), ₹7.75 for FY24 (65%). 65%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 17,
+  "fadeCapexPctTo": 2.8,
+  "depPctOfSales": 2.8,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net-cash consumer staple: 0.8 (Ke 11.3%), the house setting for the FMCG batch (HUL, Nestle, Britannia).",
+  "_tgWhy": "6%: Indian packaged food and beverages can grow at nominal GDP; international tea grows ~2%.",
+  "_fadeGrowthWhy": "Growth fades to 8% as the growth businesses mature.",
+  "_fadeMarginWhy": "EBITDA margin drifts to 17%, between today's ~15% and management's 17-20% ambition for the India foods business (international earns less).",
+  "_fadeCapexWhy": "Capex ~2.8% of revenue; D&A 2.8% (FY26 3.1% incl. brand amortisation)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Growth businesses compound at 30%+ for longer, tea and coffee costs ease so pricing sticks, and US coffee margins recover: India grows mid-teens with margins heading to 18%.",
+   "fadeMarginTo": 18.5,
+   "segments": {
+    "in": {
+     "growthDelta": 2,
+     "marginDelta": 0.7
+    },
+    "intl": {
+     "growthDelta": 1,
+     "marginDelta": 0.5
+    },
+    "nb": {
+     "growthDelta": 2,
+     "marginDelta": 0.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Tea inflation runs ahead of pricing, quick-commerce and regional competition cap growth-business margins, the new GTM disrupts trade and UK tea keeps shrinking: India growth falls to ~9-10% and margins stall.",
+   "fadeMarginTo": 15.5,
+   "segments": {
+    "in": {
+     "growthDelta": -3,
+     "marginDelta": -1
+    },
+    "intl": {
+     "growthDelta": -2,
+     "marginDelta": -1
+    },
+    "nb": {
+     "growthDelta": -3,
+     "marginDelta": -1
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 43.5,
+      "bull": 48,
+      "bear": 39.5
+     },
+     "why": "How the street values Tata Consumer: P/E is the majority method among notes that disclose one (BOBCAPS 55x Jun-28E reported EPS, 26-Jul-2026; ICICI Direct 56x FY28E adjusted EPS, 27-Jul-2026; Systematix quotes 56x/48x FY27E/FY28E); Motilal Oswal alone uses a SOTP on segment EV/EBITDA. 43.5x = Tata Consumer's 60.9x median one-year-forward P/E since Apr-2021 (every 5th weekly close, 58 points; Screener prices, which are adjusted for the bonus element of the Aug-2024 rights issue, over EPS before exceptional items on the same post-rights basis, FY20-24 x 0.98772; reported EPS including Capital Foods/Organic India brand amortisation, the basis of our forecasts; no trough years) times the FMCG sector factor for TATACONSUM, set excluding itself (median of the ten other set names' trailing P/E at the 30-Sep close vs their five-year medians: −28.95%, PLAYBOOK §7c; our reproduction −28.95%) = 43.3x, rounded to the nearest half-turn. Reported-EPS (60.9x) and amortisation-adjusted (56.7x) medians are sensitivity rows. No blend with the stock's own de-rating (−31.2% on our forward basis, −24.7% on Screener's trailing series) and no growth adjustment. Bull 48x (75th percentile 67.8x x factor); bear 39.5x (25th percentile 55.6x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 27.5,
+      "bull": 30,
+      "bear": 25.5
+     },
+     "why": "Counts net cash at face value and ignores other income and the Starbucks JV. Screener's trailing EV/EBITDA for Tata Consumer since Apr-2021 has a median of 39.2x; times the FMCG EV/EBITDA factor for TATACONSUM (−30.0%, PLAYBOOK §7c; our reproduction −30.00%) = 27.4x, rounded to 27.5x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) plus net cash. Bull 30x / bear 25.5x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at an 11.3% cost of equity, terminal growth 6%, plus net cash (company basis less leases; the ₹1,391 cr Capital Foods commitment and contingent consideration are a memo)."
+    }
+   ]
+  }
+ }
+}
