@@ -1,0 +1,258 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Chennai Petroleum (consolidated, Rs crore). One segment, refining. Revenue = crude throughput x realisation per tonne; EBITDA = throughput x (GRM x barrels per tonne x Rs/US$ - cash cost per tonne) + one-offs (the build in `grmBuild`, checked against the model in CHENNPETRO.ctx.js). CBRPL (Nagapattinam JV) project assets held for transfer (Rs1,437.76 cr net at Mar-26) are taken out of working capital and carried at book inside net cash (`otherTreasury`), so the target values the JV at invested book; treasury yield is set to zero and interest income is built in otherIncome. Valued on a sum of the parts: EV/EBITDA on Sep-28E EBITDA plus net cash.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "ref",
+   "name": "Refining (Manali)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 63148,
+   "growth": [
+    46.6781,
+    -15.531,
+    1
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    5.6829,
+    5.3703,
+    4.8459
+   ],
+   "hist": {
+    "driver": "refRev",
+    "revenue": "refRev",
+    "adjEbitda": "refEbitda"
+   },
+   "_why": "Revenue net of excise = throughput x realisation (see grmBuild). Throughput 11.3 / 11.5 / 11.5 MMT (FY26 a record 11.71 MMT, 112% of capacity; FY24 11.64, FY25 10.45 with shutdowns; Q1FY27 2.848 MMT): a scheduled maintenance of one unit around Sep-Oct 2026 (Q4 call) and crude-supply disruption keep FY27E below FY26. Realisation +52% in FY27E (Q1FY27 ~Rs96,100/t on an Indian crude basket of ~US$100.7/bbl and lower excise, vs Rs53,900/t in FY26); we assume crude eases through the year, then -17% in FY28E as it normalises and +1% in FY29E.",
+   "_marginWhy": "EBITDA per tonne = GRM x 7.35 bbl/t x Rs/US$ - cash cost: Rs4,317 / 3,654 / 3,330 per tonne (FY26 actual Rs4,062, FY23 5,035, FY24 3,845, FY25 993). GRM US$9.0 / 8.0 / 7.5 per bbl vs US$8.85, 11.91, 8.64, 4.22, 9.28 in FY22-FY26 (average 8.58) and US$8.78 in Q1FY27 (after export duties). FY27E sits near Q1 because export duties and the RTP adjustment take most of the war windfall (Singapore ~US$25 in Q1); FY28E-FY29E fade towards a mid-cycle GRM a little below the FY22-26 average, which included the 2022 boom. FY27E adds the Rs385 cr retrospective price revision booked in Q1 (relates to Mar-26 supplies)."
+  }
+ ],
+ "grmBuild": {
+  "_note": "Refining build. Volume = crude throughput (MMT); realisation = net sales per tonne; EBITDA = throughput x (GRM x bbl/t x Rs/US$ - cost per tonne) / 10 + one-offs. Cost per tonne is calibrated on FY26 (GRM US$9.28, EBITDA Rs4,062/t, implying ~Rs2,000/t of cash costs, exchange losses and other items at ~Rs88/US$) and Q1FY27 (US$8.78, Rs4,108/t before the one-off, ~Rs2,050/t at ~Rs95.5/US$).",
+  "base": {
+   "fy": "FY26",
+   "vol": 11.71,
+   "rev": 63148,
+   "ebitda": 4757
+  },
+  "throughput": [
+   11.3,
+   11.5,
+   11.5
+  ],
+  "realGrowth": [
+   52,
+   -17,
+   1
+  ],
+  "grm": [
+   9,
+   8,
+   7.5
+  ],
+  "bblPerTonne": 7.35,
+  "fx": [
+   95.5,
+   97,
+   98.5
+  ],
+  "costPerTonne": [
+   2000,
+   2050,
+   2100
+  ],
+  "oneOffCr": [
+   385.21,
+   0,
+   0
+  ],
+  "_fxWhy": "Rupee 85.48 at Mar-25 -> 94.84 at Mar-26, ~95.5 in Q1FY27 (IOC Q4FY26 and Q1FY27 calls); we assume ~1.5% a year of depreciation. 7.35 bbl/t: CPCL's crude basket (API ~32.5, ppt25); the company's rupee GRM implies ~7.4 bbl/t in FY23-FY24.",
+  "_costWhy": "FY26 employee cost Rs592 cr, manufacturing Rs781 cr, other Rs1,089 cr (ten-year profile), incl. exchange loss ~Rs350-400 cr (Q4 call); Q1FY27 employees Rs141 cr and other expenses Rs485 cr. Held near Rs2,000/t, rising ~Rs50/t a year with wages and power."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated",
+ "_unallocWhy": "Single segment: none.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "otherTreasury": {
+  "base": 1437.76,
+  "_why": "CBRPL project assets classified as a disposal group held for transfer (Rs1,473.19 cr of assets less Rs35.43 cr of liabilities at Mar-26, AR FY26 note 44.1): land, licensor/EPCM fees, construction-period costs. They are not working capital and earn nothing; carried at book inside net cash so the sum of the parts values the JV at invested book (base and bull) and writes it down to land in the bear case."
+ },
+ "capex": [
+  800,
+  1200,
+  1100
+ ],
+ "_capexWhy": "Capex Rs866 cr in FY26 (Rs681 cr FY25). Q4 call: LOBS Group II/III Rs1,600 cr (Rs1,620 cr in AR) and 300 retail outlets Rs400 cr over 2-3 years, plus ~Rs500 cr a year of maintenance; ICRA expects only Rs500-700 cr in FY27; a 400 kV grid upgrade (Rs443 cr) is also under way. CBRPL equity is not in these numbers (not sanctioned).",
+ "depRateOnGrossBlock": 5.1,
+ "_depWhy": "D&A Rs610 cr in FY26 = 5.1% of average gross block (Rs11,685 -> 12,101 cr); Q1FY27 Rs155 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Set to zero because net cash includes the CBRPL project assets (no yield); interest on cash is built in otherIncome.",
+ "otherIncome": [
+  125,
+  210,
+  305
+ ],
+ "_otherIncomeWhy": "Screener other income (incl. share of JV profit) Rs62 cr FY25, Rs135 cr FY26; Q1FY27 Rs32 cr (other income Rs17.7 cr + JV share Rs14.7 cr). Build: JV share (Indian Additives) ~Rs60 cr a year + other recurring ~Rs40 cr + interest at ~6% on average cash excluding CBRPL (checked against the model's net cash in CHENNPETRO.ctx.js).",
+ "interest": [
+  170,
+  110,
+  100
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs120 cr FY26 (Rs245 cr FY25); Q1FY27 Rs52 cr as working-capital borrowing rose with crude at US$100. Borrowings Rs1,964 cr at Mar-26 (gross D/E 0.18), mostly short-term; we assume they fall as crude eases.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Statutory 25.17% plus disallowances: FY26 standalone 25.7% (Rs1,060 cr on Rs4,122 cr), Q1FY27 25.55%.",
+ "payout": [
+  30,
+  30,
+  30
+ ],
+ "_payoutWhy": "FY26 DPS Rs62 (interim Rs8, final Rs54) = 30.2% payout; FY25 42.9%, FY24 30.2%. DIPAM asks CPSEs for 30% of PAT or 4% of net worth, whichever is higher; 30% binds.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 4,
+  "years": 10,
+  "fadeGrowthTo": 4,
+  "fadeMarginTo": 5,
+  "fadeCapexPctTo": 1.4,
+  "depPctOfSales": 0.9,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Near debt-free (net cash at Mar-26 after CBRPL), so WACC is close to the cost of equity: beta 1.1 for a single-site standalone refiner whose profit swings from Rs214 cr to Rs3,532 cr -> 13.1%.",
+  "_tgWhy": "4% nominal: capacity is fixed at ~11.5 MMT without new projects, so growth is price only; EVs and ethanol cap long-run fuel demand.",
+  "_fadeGrowthWhy": "Revenue growth fades to 4% (prices only).",
+  "_fadeMarginWhy": "EBITDA margin fades to 5.0%, about our FY29E level (4.8%) and below the FY21-FY26 Screener average of 6.5% (9.1, 6.3, 7.5, 6.8, 1.8, 7.5%), which was earned at much lower crude prices; a mid-cycle GRM of ~US$7.5-8 gives ~5% at US$75-80 crude.",
+  "_fadeCapexWhy": "Maintenance capex ~Rs1,000-1,100 cr a year (~1.4% of revenue), above depreciation (~0.9%) as LOBS, retail and debottlenecking continue."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The Gulf disruption keeps diesel cracks high and the export duty is lifted: GRM ~US$9.5-10/bbl through FY29 (about the FY26 level plus a premium), throughput at 112%, CBRPL at book; the market keeps paying its own median multiple.",
+   "fadeMarginTo": 6.5,
+   "segments": {
+    "ref": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Cracks normalise fast as new Asian and African capacity starts and the duty stays: GRM ~US$6/bbl (between FY25 and FY24), a long shutdown or cyclone at the single site, and CBRPL written down to its land; the stock trades at its lower-quartile multiple.",
+   "fadeMarginTo": 4.5,
+   "segments": {
+    "ref": {
+     "marginDelta": -1.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Refining (Manali, 10.5 MMTPA)",
+    "seg": "ref",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 2,
+     "bull": 2.5,
+     "bear": 1.5
+    },
+    "note": "Own one-year-forward core EV/EBITDA since Apr-2021 (EV less cash, investments and CBRPL project assets; forward EBITDA; FY25 left out as a trough): median 2.6x, × the OMC/refiner move vs five-year medians (Indian Oil −15.7%, BPCL −5.5%, MRPL −18.1%; median −15.7%; HPCL excluded as distorted) = 2.2x → 2x (bull 2.5x = no move; bear 1.5x = 25th percentile 2.0x × move)."
+   },
+   {
+    "name": "Plus: net cash at Sep-27E (incl. CBRPL project assets at book)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: cash + investments + CBRPL assets held for transfer (Rs1,438 cr) less borrowings",
+    "note": "Model forecast"
+   },
+   {
+    "name": "CBRPL: write-down to land (bear only)",
+    "adj": {
+     "base": 0,
+     "bull": 0,
+     "bear": -1103
+    },
+    "metricLabel": "Bear: CBRPL project assets written down from book ₹1,438 cr to the ₹334.54 cr paid for ~663 acres of land",
+    "note": "If the reconfigured project is not approved, the licensor, EPCM and construction-period costs would be written off; the land keeps its value."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (EV/EBITDA)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values CPCL (Elara one-year-forward EV/EBITDA, 6.0x in its Oct-2025 note; YES Securities P/BV, 'implied 5.5x EV/EBITDA'). Refining EBITDA on Sep-28E × 2x plus net cash at Sep-27E (CBRPL project assets at book inside it). Own one-year-forward core EV/EBITDA since Apr-2021 (EV less cash, investments and CBRPL project assets; forward EBITDA; FY25 left out as a trough): median 2.6x, × the OMC/refiner move vs five-year medians (Indian Oil −15.7%, BPCL −5.5%, MRPL −18.1%; median −15.7%; HPCL excluded as distorted) = 2.2x → 2x (bull 2.5x = no move; bear 1.5x = 25th percentile 2.0x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 2.5,
+      "bull": 2.5,
+      "bear": 1
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 (FY25 left out as a trough): median 2.7x, × the OMC/refiner P/E move vs five-year medians (−1.7%): 2.5x Sep-28E EPS. Bear = 25th percentile 1.1x × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at 13.1% (near debt-free, WACC ≈ cost of equity), terminal growth 4%, plus net cash (CBRPL at book)."
+    }
+   ]
+  }
+ }
+}

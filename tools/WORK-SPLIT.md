@@ -179,7 +179,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 
 - B34 · claimed (B, 25-Nov-2026) · RELIANCE published (HOLD, 1,200), ONGC published (SELL, 205), COALINDIA published (HOLD, 430), IOC published (SELL, 110), BPCL published (HOLD, 295)
 - B35 · claimed (B, 26-Nov-2026) · GAIL (built, held: Excel patch engine fix needed), OIL published (HOLD, 470), HINDPETRO published (SELL, 305), ATGL published (BUY, 1,040), AEGISLOG published (SELL, 600)
-- B36 · claimed (B, 26-Nov-2026) · PETRONET published (SELL, 250), MRPL published (SELL, 85), AEGISVOPAK, CHENNPETRO, IGL
+- B36 · claimed (B, 26-Nov-2026) · PETRONET published (SELL, 250), MRPL published (SELL, 85), AEGISVOPAK, CHENNPETRO published (SELL, 760), IGL published (BUY, 230)
 - B37 · claimed (B, 01-Dec-2026) · CASTROLIND (blocked: December year-end), MGL
 
 ### Metals & Mining (17)
