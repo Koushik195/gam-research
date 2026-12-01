@@ -37,6 +37,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 - (B, 23-Nov) No acquisition line; and Screener back-fills restated quarters after a common-control deal (BOSCHLTD's Sep-2025 and Jun-2026 quarters show the Nov-2026 RBIC restatement), which is look-ahead. BOSCHLTD.patch.js restores the as-reported figures.
 - (B, 23-Nov) Year-end change: MRF's Screener history starts with Sep-2014 and an 18-month Mar-2016 column (MRF.patch.js drops both). Treasury yield applies to net treasury, so income on debt-funded investments must go in `otherIncome`. Small Excel/engine differences can flip the ₹10 rounding of a scenario target. `snap-ic` doesn't check for raw `{{...}}` tokens.
 - **FIXED by Team A (24-Nov): MROUND replaced with ROUND(x/n,0)*n in all Excel target formulas (identical for positive values); app restarted. Team B: re-run verify-xlsx for OLAELEC and publish.** (B, 24-Nov) **Blocks OLAELEC:** the Excel DCF sensitivity grid uses MROUND, which returns #NUM! when the DCF value is negative (25 error cells). Suggested fix in the export: `ROUND(x/10,0)*10`. OLAELEC is built (SELL, ₹35) and held unpublished until this is fixed; Team B will re-run the checks and publish.
+- (B, 01-Dec) Team B fetched `data/raw/ADANIPORTS`, `JSWINFRA` and `GPPL` `screener.json` as AEGISVOPAK peers (ADANIPORTS and JSWINFRA are in Team A's queue); refetch freely.
 - (B, 01-Dec) **Blocks GAIL:** `src/excel.js` (buildWorkbook) reads `data/raw/SYM/screener.json` without applying `tools/authoring/SYM.patch.js`, which `src/model.js` applies. GAIL's patch switches the model to standalone accounts, so its Excel targets come out ₹5 below the report (₹130/180/60 vs ₹135/185/65). Fix: apply the `patchRaw` hook in buildWorkbook as model.js does. GAIL is built (SELL, ₹135) and held; switching GAIL's screener.json to standalone instead would change peer moves in seven published reports.
 - (B, 24-Nov) **Possible look-ahead on covers (please check all reports):** the as-of filter doesn't catch an off-cycle Screener shareholding column dated after the as-of date (OLAELEC showed "Nov 2026"), and the cover's market cap used a post-as-of share count (after a later rights issue). OLAELEC.patch.js works around both.
 - (B, 24-Nov) `data/raw/ARE&M/screener.json` is now the standalone fetch (its model basis); the consolidated copy is in `data/raw/ARE&M/research/screener-consolidated.json`. EXIDEIND's peer row for Amara Raja would change if EXIDEIND is rebuilt (sector median unchanged).
@@ -179,15 +180,15 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 
 - B34 · claimed (B, 25-Nov-2026) · RELIANCE published (HOLD, 1,200), ONGC published (SELL, 205), COALINDIA published (HOLD, 430), IOC published (SELL, 110), BPCL published (HOLD, 295)
 - B35 · claimed (B, 26-Nov-2026) · GAIL (built, held: Excel patch engine fix needed), OIL published (HOLD, 470), HINDPETRO published (SELL, 305), ATGL published (BUY, 1,040), AEGISLOG published (SELL, 600)
-- B36 · claimed (B, 26-Nov-2026) · PETRONET published (SELL, 250), MRPL published (SELL, 85), AEGISVOPAK, CHENNPETRO published (SELL, 760), IGL published (BUY, 230)
-- B37 · claimed (B, 01-Dec-2026) · CASTROLIND (blocked: December year-end), MGL
+- B36 · published (B, 26-Nov-2026) · PETRONET published (SELL, 250), MRPL published (SELL, 85), AEGISVOPAK published (HOLD, 285), CHENNPETRO published (SELL, 760), IGL published (BUY, 230)
+- B37 · published except CASTROLIND (B, 01-Dec-2026) · CASTROLIND (blocked: December year-end), MGL published (HOLD, 1,110)
 
 ### Metals & Mining (17)
 
 - B38 · claimed (B, 01-Dec-2026) · ADANIENT, JSWSTEEL, HINDZINC, TATASTEEL, HINDALCO
-- B39 · queued · VAML, JINDALSTEL, LLOYDSME, SAIL, NMDC
+- B39 · claimed (B, 01-Dec-2026) · VAML, JINDALSTEL, LLOYDSME, SAIL, NMDC
 - B40 · queued · JSL, NATIONALUM, HINDCOPPER, SARDAEN, GMDCLTD
-- B41 · queued · NSLNISP, GRAVITA
+- B41 · claimed (B, 01-Dec-2026) · NSLNISP, GRAVITA
 
 ### Consumer Durables (12)
 

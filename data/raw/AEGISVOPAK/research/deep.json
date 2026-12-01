@@ -1,0 +1,78 @@
+{
+ "symbol": "AEGISVOPAK",
+ "asOf": "2026-09-30",
+ "industry": {
+  "lpg": "India consumes ~33 mn t of LPG a year and imports more than half, mostly from the Middle East through the Strait of Hormuz; demand grows ~4-5% a year (CRISIL, in the company presentation). Imports land at a handful of port terminals owned by the oil marketing companies and third parties. AVTL handled 3.9 mn t in FY26, roughly a tenth of India's demand. Its big new cryogenic terminals (Pipavav, Mangalore) can take whole very large gas carriers (VLGCs) and turn 70-100 times a year, so incremental imports flow to them first.",
+  "war": "A war in the Middle East from late February 2026 stranded LPG ships; India's LPG imports fell ~50% in March and were still 15-20% below normal in Jul-Aug 2026 (Q4 and Q1 calls). AVTL's terminals earn a fixed fee per tonne, so unlike Aegis Logistics' distribution arm they got no windfall: throughput fell from ~1.0 mn t (Q4FY26) to ~0.9 mn t (Q1FY27) and gas revenue fell 3.5% y/y.",
+  "liquids": "Third-party tank storage at ports for chemicals, petroleum products and edible oils; India's bulk chemical trade grows ~3% a year (CRISIL). Tanks are rented per cbm per year; the rate depends on port and product (JNPA ~Rs6,000 vs a blended ~Rs3,000). Competitors include IMC, JSW Infrastructure, port-owned tanks and the oil companies' own terminals.",
+  "evacuation": "Pipelines decide how much a port terminal can move: Jamnagar-Loni (live), Kandla-Gorakhpur (2,805 km, 8.25 mtpa, connecting Kandla and Pipavav in FY27), Haldia-Panagarh (HPCL, Oct-Nov 2026), Mangalore-Hassan-Cherlapally (FY28) and Uran-Chakan.",
+  "src": "Q1FY27 presentation p.18-24 (CRISIL); Q4FY26 and Q1FY27 calls"
+ },
+ "peers": {
+  "natural": ["AEGISLOG", "PETRONET", "GSPL", "CONCOR", "ADANIPORTS", "JSWINFRA", "GPPL"],
+  "set": ["PETRONET", "GAIL", "CONCOR", "IGL", "MGL", "ATGL"],
+  "excluded": {
+   "AEGISVOPAK": "Self.",
+   "AEGISLOG": "Parent and closest terminal peer, but its trailing earnings carry the 2026 war windfall in LPG distribution (margins ~Rs17,000/t vs ~Rs4,000 before; its own report calls it a windfall), so its multiple vs history is distorted. Shown as a sensitivity row.",
+   "GSPL": "Amalgamated into the GSPC-group entity (now Gujarat Energy) in May-2026; no 30-Sep-2026 price (as in GAIL.ctx.js).",
+   "GUJENERGY": "Distorted by the May-2026 GSPC-group merger (as in GAIL.ctx.js / ATGL.ctx.js)."
+  },
+  "ports": ["ADANIPORTS", "JSWINFRA", "GPPL"],
+  "subsets": { "natural": ["PETRONET", "CONCOR"], "gas": ["PETRONET", "GAIL", "IGL", "MGL", "ATGL"], "ports": ["ADANIPORTS", "JSWINFRA", "GPPL"] },
+  "note": "The brief asks us to match the terminals/gas-infrastructure set Aegis Logistics used (Petronet, GAIL, Concor, IGL, MGL, ATGL; itself widened under the 'Thin peer sets' rule because the natural set left only Petronet and Concor usable). We use that full set; Aegis Logistics is excluded as windfall-distorted. Port operators (Adani Ports, JSW Infrastructure, Gujarat Pipavav), which some investors use for AVTL, are a sensitivity row. AVTL is valued on EV/EBITDA, so the move is in EV/EBITDA (Screener's EV multiple) at the 30-Sep-2026 close vs each name's median over the same window as AVTL's own history (listing, 2-Jun-2025, to 30-Sep-2026)."
+ },
+ "street": {
+  "coverage": "Notes found dated by 30-Sep-2026: Jefferies (upgrade to Buy, Rs240, around 10-Jun-2026 after Q4; press and blog reports), JM Financial (Buy, Rs330 maintained, 11-Jun-2026; press reports). S&P Global consensus (Jul-2026 data, via StockAnalysis): 3 analysts, average target Rs306.33; the third analyst is not named in our sources. No broker note dated Aug-Sep 2026 (after Q1FY27) was found in public sources.",
+  "method": "Jefferies values AVTL on EV/EBITDA: 22x Mar-28E (blog summary of the note); its Aug-2025 initiation (Hold, Rs270) cited 34x 12-month forward EV/EBITDA as the reason for caution. JM Financial's method is not disclosed in our sources. Nobody in our sources uses P/E: depreciation and interest on a young, growing asset base keep EPS low.",
+  "brokers": [
+   { "broker": "Jefferies", "short": "JEF", "rating": "Buy", "tp": 240, "prevTp": 255, "date": "2026-06-10", "method": "EV/EBITDA", "multiple": "22x", "earningsYear": "Mar-28E", "eps": "FY27E EBITDA cut 22% (Q4 miss, Middle East); FY28E kept; ~41% EBITDA CAGR FY26-28E on ~46% LPG volume CAGR", "thesis": "Correction overdone (stock ~Rs192); volumes normalise as imports recover and Kandla-Gorakhpur links up; 52% of revenue from LPG keeps near-term risk", "standing": "Current", "src": "https://upstox.com/news/market-news/stocks/aegis-vopak-aegis-logistics-shares-jump-6-what-analysts-said-on-near-term-risk-lpg-supply-outlook/article-195103/" },
+   { "broker": "JM Financial", "short": "JM", "rating": "Buy", "tp": 330, "date": "2026-06-11", "method": null, "multiple": null, "earningsYear": null, "eps": "EBITDA estimates cut 6% (FY27E) and 4% (FY28E)", "thesis": "Hormuz disruption through H1FY27, partial resolution in Q3, normal volumes by year-end; Kandla-Gorakhpur link the key monitorable; higher-risk, higher-reward growth story vs Aegis Logistics", "standing": "Current (pre-Q1; no later note found)", "src": "https://tradebrains.in/aegis-logistics-vs-aegis-vopak-terminals-jm-financial-picks-its-favourite/" },
+   { "broker": "Jefferies (initiation)", "short": "JEF-i", "rating": "Hold", "tp": 270, "date": "2025-08-05", "method": "EV/EBITDA", "multiple": "34x 12m fwd (market, not target)", "earningsYear": null, "eps": "28% EBITDA CAGR FY25-30E", "thesis": "Play on India's import-led LPG growth; valuation full", "standing": "Superseded", "src": "https://ng.investing.com/news/analyst-ratings/jefferies-initiates-coverage-on-aegis-vopak-terminals-stock-with-hold-rating-93CH-2044251" }
+  ],
+  "medianTp": 285
+ },
+ "consensus": { "note": "S&P Global consensus (StockAnalysis, data as of 31-Jul-2026): 3 analysts, 'Strong Buy', average target Rs306.33. Later snapshots (Nov-Dec 2026) are after our as-of date and not used.", "src": "https://stockanalysis.com/quote/bom/544407/forecast/" },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "categories": { "promoters": 86.94, "fii": 5.35, "dii": 5.3, "public": 2.41 },
+  "named": [["Aegis Logistics Ltd (promoter)", 44.71], ["Vopak India BV (promoter, Royal Vopak)", 42.23]],
+  "namedNote": "Shareholders: 50,411 (Jun-2026). Free float only ~13%; the promoters must sell or dilute to 75% by 2-Jun-2028 (minimum public shareholding).",
+  "pledge": "None disclosed",
+  "src": "Screener.in shareholding (BSE pattern, quarter ended 30-Jun-2026); AR FY26"
+ },
+ "stockEvents": [
+  ["2-Jun-2025", "Listed after a Rs2,800 cr fresh issue at Rs235 (2.37x subscribed); listing-day close Rs241.95"],
+  ["Jun-Jul 2025", "Mangalore 82,000 t LPG terminal bought (Rs671 cr, IPO money); Pipavav 48,000 t cryogenic tank added"],
+  ["5-Aug-2025", "Jefferies initiates at Hold (Rs270)"],
+  ["Nov-2025 / Jan-2026", "Aegis Terminal Pipavav (ammonia) and 75% of HALPG (Haldia, Rs1,031.77 cr) bought from group companies"],
+  ["Late Feb-2026", "Middle East war; India's LPG imports fall ~50% in March; stock falls to ~Rs162 at Mar-26"],
+  ["Jun-2026", "Q4FY26: Jefferies upgrades to Buy (Rs240), JM keeps Buy (Rs330); FY26 dividend Rs0.20"],
+  ["Aug-2026", "Q1FY27: EBITDA +16%, PAT -12%; ammonia terminal commissioned; JNPA LPG tank and Kochi expansion approved"],
+  ["30-Sep-2026", "Close Rs296.80 (+26% on the issue price; 52-week range ~Rs158-321)"]
+ ],
+ "moat": {
+  "location": "Port land and berths are scarce and concession-based: six ports, 22 terminals, the largest third-party network in India; new entrants need years of approvals and land.",
+  "lpg": "Large cryogenic tanks that take a whole VLGC and turn fast, plus pipeline and rail links, make AVTL the low-cost entry point for LPG imports on the west coast; the tariff is standardised, so the edge is volume, not price.",
+  "parents": "Vopak brings global customers, safety standards and new-product know-how (ammonia); Aegis brings LPG sourcing and distribution volumes and builds the terminals.",
+  "weak": "Liquids are contestable (IMC, JSW, port tanks); throughput depends on the oil companies' import choices; the Pipavav port lease depends on the concessionaire's term (2029).",
+  "verdict": "A genuine infrastructure moat (location, permits, pipeline links, scale) with fee income that held up in a war. But it is a capital-heavy, utility-like moat: returns on capital are ~8% (ROCE) today and depend on filling new capacity."
+ },
+ "critiques": {
+  "bull": ["Throughput can grow 25-40% a year as four pipeline links, VLGC jetties and big cryogenic tanks pull imports to AVTL; the fee did not fall in the war", "JNPA earns twice the blended liquid rate from day one; liquids reach ~3 mn cbm by FY28 (management)", "US$5 bn capex plan, India's only scale third-party terminal platform, Vopak partnership, ammonia and new energies", "Fee-based, ~75% EBITDA margins, AA (positive) rating"],
+  "bear": ["At ~31x forward EV/EBITDA and ~80x forward P/E, the price already assumes much of the US$5 bn plan", "EPS fell in Q1FY27 (-7% attributable): depreciation and interest on new assets arrive before the volumes", "A mandatory equity issue by Jun-2028 (promoters 86.94%) is an overhang; Rs4,000-5,000 cr a year of capex cannot be debt-funded within the 3.5x EBITDA cap", "Group builds and sells assets to AVTL (up to Rs15,000 cr of RPT approvals sought for FY28-30): transfer prices decide returns"],
+  "src": "Jefferies and JM Financial (Jun-2026 press reports); Q1FY27 call; AR FY26; GAM Research"
+ },
+ "gaps": [
+  "No broker note dated after Q1FY27 (Aug-Sep 2026) was found; Jefferies' 22x Mar-28E basis comes from a blog summary, not the note; JM Financial's method and estimates are not public; the third analyst in the S&P consensus is not named.",
+  "Quarterly segment EBITDA is not disclosed (only revenue split); segment EBITDA is annual (FY25-FY26) from the AR.",
+  "Throughput history mixes bases: FY25 1.8 mn t as first reported vs 3.3 mn t restated with HALPG; Q1-Q3FY26 are ex-HALPG. Liquid capacity by year before FY26 is not consistently disclosed.",
+  "Project costs for Kochi, CRL-4 and the JNPA LPG tank are not disclosed; our capex is an estimate around management's gross-block guidance.",
+  "Named non-promoter holders above 1% for Jun-2026 are not in our sources (BSE pattern not read).",
+  "Ammonia volumes and margins: guidance only; no reported results by 30-Sep-2026."
+ ],
+ "conflicts": [
+  ["JNPA phase 1 timing", "Q4FY26 call (Jun-2026): most of 318,100 cbm in H1FY27, running six months in FY27. Q1FY27 call (Aug-2026): first ~100,000 cbm in Q3FY27. We use the later, slower guidance."],
+  ["Throughput growth", "Q4FY26 call: 30-40% a year; Q1FY27 call: 'at least 25%' a year. We model +10% FY27E (war still on), +30% FY28E, +20% FY29E."],
+  ["Q1FY26 gas revenue", "Original Q1FY27 presentation showed Rs67.1 cr (pre-HALPG); the errata of 7-Aug-2026 corrected it to Rs111.1 cr (restated). We use the restated figure."]
+ ]
+}

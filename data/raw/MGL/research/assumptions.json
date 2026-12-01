@@ -1,0 +1,166 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Mahanagar Gas (consolidated, ₹ crore). One segment (city gas distribution). Revenue = gas volume (MMSCM) × net realisation per scm; EBITDA = volume × EBITDA per scm. The engine runs on revenue growth and EBITDA margin; MGL.val.js derives both from the volume build below, builds interest (leases plus debt cost on any net debt the capex plan creates) and writes the derived multiples (all checked in MGL.ctx.js). Net-cash company today: treasury income is a yield on net treasury; recurring non-treasury other income (late-payment charges etc.) is in otherIncome. Valued on P/E, as the street values city gas stocks.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "base": {
+   "fy": "FY26",
+   "volume": 1673.5,
+   "revenue": 8246,
+   "ebitda": 1446
+  },
+  "volumeGrowth": [
+   7.5,
+   9,
+   8.5
+  ],
+  "realisationGrowth": [
+   9,
+   -2,
+   2
+  ],
+  "ebitdaPerScm": [
+   7.6,
+   8.4,
+   8.6
+  ],
+  "_volumeWhy": "FY26 +8.25% (4.59 mmscmd); Q1FY27 +7.0% (4.77): CNG +9.7%, domestic PNG +9.1%, I&C −7.2% because Government curtailed I&C supply to ~80%. Management guides 8-9% overall (CNG 8-9%) and record home connections (97,000 in Q1); ex-UEPL GAs grow 30%+. FY27E +7.5% (I&C curtailment for part of the year), FY28E +9% as I&C supply normalises (PL 11.2%, MOSL 9% CAGR), FY29E +8.5%.",
+  "_realisationWhy": "Net realisation (revenue net of excise ÷ volume): ₹49.3/scm in FY26 (Screener basis), ₹54.7 in Q1FY27 after ₹5/kg of CNG hikes and I&C prices tied to $95-100 Brent. FY27E +9% (₹53.7); FY28E −2% as LNG and Brent ease and I&C prices follow; FY29E +2%.",
+  "_ebitdaWhy": "EBITDA per scm (Screener consolidated): ₹13.5 FY24, ₹10.2 FY25, ₹8.6 FY26 (₹8.0 without the Q1FY26 OMC reversal), ₹6.1 Q4FY26, ₹7.9 Q1FY27. Management: Q2 'slightly worse' than Q1 (pool gas withdrawn, Henry Hub cargoes under force majeure, spot buying). FY27E ₹7.6 = Q1 ₹7.9, Q2 ~₹6.5-7, H2 ~₹8. FY28E ₹8.4 and FY29E ₹8.6: inside management's ₹8-9 range as LNG eases, but APM keeps shrinking. Street FY27E ₹8.0-8.3 (PL, MOSL), FY28E ₹8.4-9.7."
+ },
+ "revenueGrowth": [
+  17.17,
+  6.82,
+  10.67
+ ],
+ "_revenueWhy": "From the build: volume +7.5/+9/+8.5% × realisation +9/−2/+2% (synced by MGL.val.js).",
+ "ebitdaMargin": [
+  14.15,
+  15.96,
+  16.02
+ ],
+ "_marginWhy": "From the build: EBITDA per scm ₹7.6/₹8.4/₹8.6 ÷ realisation (synced by MGL.val.js). FY26 17.5%; Q1FY27 14.4%.",
+ "capex": [
+  1600,
+  1400,
+  1200
+ ],
+ "_capexWhy": "FY26 ₹1,069 cr (company) / ₹1,056 cr (Screener investing). FY27 guidance raised on 31-Jul-2026 to ₹1,500-1,800 cr (from ~₹1,200 cr) to lay pipe while permissions are easy, subject to labour and material; Q1 ₹350 cr. Management calls it 'preponing' capex, so later years fall back. We take ₹1,600 / 1,400 / 1,200 cr (the CBG plant with MCGM included).",
+ "depRateOnGrossBlock": 5.3,
+ "_depWhy": "FY26 depreciation ₹410 cr on gross block (incl. leased assets) of ₹7,544 cr at Mar-26: ~5.6% of the average. CWIP (₹1,270 cr) is held flat by the engine, so capex is depreciated from the year it is spent: 5.3%. Q1FY27 ₹109 cr (₹436 cr annualised).",
+ "treasuryYield": [
+  6.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "Applied by the engine to opening net treasury (₹1,039 cr at Mar-26 = liquid funds ₹1,150 cr + associates at book ₹112 cr − lease liabilities ₹218 cr). FY26 bank interest ₹12 cr + debt-fund gains ₹70 cr = ₹82 cr, ~6.5% of average liquid funds (₹1,268 cr); 6.5% on net treasury ≈ 5.9% on liquid funds after the repo cuts. Once capex turns treasury negative, no treasury income is earned and interest rises (below).",
+ "otherIncome": [
+  37,
+  38,
+  40
+ ],
+ "_otherIncomeWhy": "Built (MGL.ctx.js): recurring non-treasury other income ₹37 cr in FY26 (delayed-payment charges ₹25 cr and other items), growing with the customer base. Not forecast: FY25's income-tax refund interest. Treasury income is the yield above. FY26 other income ₹120 cr; twelve months to Jun-26 ₹118 cr; FY27E ~₹105 cr, lower as cash is spent on capex.",
+ "interest": [
+  24,
+  24,
+  24
+ ],
+ "_interestWhy": "Built by MGL.val.js: lease interest ~₹24 cr (FY26 ₹19 cr lease + ₹2 cr other; Q1FY27 ₹6 cr) plus 7.5% on average net debt in any year the engine's net treasury is negative (management is 'prepared to raise debt' for capex).",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Statutory 25.17% plus small disallowances: FY26 ₹294 cr on PBT ₹1,135 cr = 25.9%; Q1FY27 25.2%.",
+ "payout": [
+  40,
+  36,
+  35
+ ],
+ "_payoutWhy": "Management: the ₹30 a share dividend 'will be maintained despite higher capex' and raised gradually. 40/36/35% of our EPS ≈ ₹30/31/32 a share.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6.5,
+  "fadeMarginTo": 16,
+  "fadeCapexPctTo": 7,
+  "depPctOfSales": 4.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A licensed utility with a PSU promoter, no debt and ~₹116 a share of liquid funds, but gas-cost and policy (APM, EV) risk is real: beta 0.9, cost of equity 11.9%, used as the discount rate (debt stays small).",
+  "_tgWhy": "Mumbai CNG is maturing and EVs cap it; PNG and the ex-UEPL GAs keep growing: 5% nominal.",
+  "_fadeWhy": "Growth fades to 6.5% by FY37; EBITDA margin 16% (≈₹8.6/scm at today's realisation, the middle of management's ₹8-9 range); capex falls to 7% of sales once the 'preponed' network build is done."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "LNG normalises after the West Asia crisis, Henry Hub cargoes flow and I&C supply is restored: EBITDA per scm ~₹9.3-9.5 (top of the ₹8-9 range plus I&C upside); volumes grow 9-10%.",
+   "revenueGrowthDelta": 1,
+   "marginDelta": 1.5,
+   "fadeMarginTo": 17.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "APM is cut further, LNG stays expensive and EV adoption in taxis, 3Ws and BEST buses speeds up: EBITDA per scm stuck at ~₹7-7.5; volume growth slows to ~6%.",
+   "revenueGrowthDelta": -2,
+   "marginDelta": -2,
+   "fadeMarginTo": 14
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12,
+      "bull": 13.5,
+      "bear": 9
+     },
+     "why": "How the street values city gas stocks (one-year-forward P/E). Multiple derived by the house rule in MGL.ctx.js: the stock's own one-year-forward P/E median since Apr-2021 × the gas peers' move against their five-year medians; synced by MGL.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 5.5,
+      "bull": 7,
+      "bear": 4.5
+     },
+     "why": "Own forward EV/EBITDA median since Apr-2021 × the peers' EV/EBITDA move (MGL.ctx.js)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF, Ke 11.9%, terminal growth 5%, plus net treasury."
+    }
+   ]
+  }
+ }
+}

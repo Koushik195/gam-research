@@ -1,0 +1,40 @@
+{
+ "_note": "MGL reports one segment (city gas distribution: CNG and PNG). Volumes are average daily sales (mmscmd) from the annual reports and investor presentations, converted to MMSCM with the days in the period. EBITDA is Screener's consolidated operating EBITDA (revenue net of excise less gas, staff and other costs; excl. other income). EBITDA per scm = EBITDA ÷ volume (₹/scm). Basis: FY22-FY23 are MGL only (UEPL was bought in Feb-2023; its few weeks of FY23 volume are not disclosed); FY24 = MGL 3.61 + UEPL 0.13 mmscmd (consolidated, as in the financials); FY25-FY26 are the restated merged figures. Q1FY25 is derived from H1FY25 and Q2FY25 (marked derived). Q1FY26 EBITDA includes the one-off OMC trade-margin reversal (~₹111 cr by our derivation).",
+ "annual": [
+  { "fy": "FY22", "cng": 2.11, "dpng": 0.47, "ic": 0.42, "mmscmd": 3.00, "volume": 1095.0, "revenue": 3560, "ebitda": 924 },
+  { "fy": "FY23", "cng": 2.49, "dpng": 0.49, "ic": 0.44, "mmscmd": 3.42, "volume": 1248.3, "revenue": 6299, "ebitda": 1184 },
+  { "fy": "FY24", "cng": 2.59, "dpng": 0.52, "ic": 0.50, "uepl": 0.13, "mmscmd": 3.74, "volume": 1368.8, "revenue": 6290, "ebitda": 1844 },
+  { "fy": "FY25", "cng": 3.047, "dpng": 0.556, "ic": 0.632, "mmscmd": 4.235, "volume": 1545.8, "revenue": 7264, "ebitda": 1569 },
+  { "fy": "FY26", "cng": 3.267, "dpng": 0.591, "ic": 0.727, "mmscmd": 4.585, "volume": 1673.5, "revenue": 8246, "ebitda": 1446 }
+ ],
+ "quarterly": [
+  { "q": "Q1FY25", "mmscmd": 4.020, "volume": 365.8, "ebitda": 437, "derived": true },
+  { "q": "Q2FY25", "mmscmd": 4.207, "volume": 387.0, "ebitda": 413 },
+  { "q": "Q3FY25", "mmscmd": 4.310, "volume": 396.5, "ebitda": 325 },
+  { "q": "Q4FY25", "mmscmd": 4.402, "cng": 3.125, "dpng": 0.590, "ic": 0.686, "volume": 396.2, "ebitda": 394 },
+  { "q": "Q1FY26", "mmscmd": 4.456, "cng": 3.185, "dpng": 0.571, "ic": 0.698, "volume": 405.5, "ebitda": 500, "oneOff": 111 },
+  { "q": "Q2FY26", "mmscmd": 4.593, "volume": 422.6, "ebitda": 336 },
+  { "q": "Q3FY26", "mmscmd": 4.620, "cng": 3.281, "dpng": 0.604, "ic": 0.735, "volume": 425.0, "ebitda": 351 },
+  { "q": "Q4FY26", "mmscmd": 4.672, "cng": 3.349, "dpng": 0.605, "ic": 0.719, "volume": 420.5, "ebitda": 258 },
+  { "q": "Q1FY27", "mmscmd": 4.766, "cng": 3.496, "dpng": 0.623, "ic": 0.648, "volume": 433.7, "ebitda": 342 }
+ ],
+ "perScmCompany": {
+  "_note": "Company-reported unit economics (standalone, ₹/scm)",
+  "rows": [
+   { "p": "FY25", "realisation": 46.97, "gasCost": 30.08, "gross": 16.58, "ebitda": 10.16 },
+   { "p": "FY26", "realisation": 49.24, "gasCost": 33.55, "gross": 15.39, "ebitda": 8.67 },
+   { "p": "Q1FY26", "realisation": 51.02, "gasCost": 32.20, "gross": 18.82, "ebitda": 12.35 },
+   { "p": "Q4FY26", "realisation": 48.45, "gasCost": 35.10, "gross": 13.35, "ebitda": 6.19 },
+   { "p": "Q1FY27", "realisation": 54.35, "gasCost": 39.85, "gross": 14.50, "ebitda": 7.91 }
+  ],
+  "src": "Q4FY26 and Q1FY27 investor presentations (operational metrics). Realisation is total net revenue per scm; gross margin is gas sales less gas cost, so it is ~₹0.3 below realisation minus gas cost"
+ },
+ "src": {
+  "annual": "AR FY26 (FY22-26 CNG, D-PNG and I&C daily averages; FY26 4.59 mmscmd), AR FY25 (MGL ex-UEPL FY24 3.61 / FY25 4.05; UEPL 0.13 / 0.18), AR FY23 (FY23 3.42: CNG 2.49, PNG 0.93; FY22 CNG 2.11), Q4FY26 presentation (FY25 restated 4.235); Screener.in consolidated revenue and EBITDA",
+  "quarterly": "Investor presentations: Q2FY26 (Q2FY25 and H1FY25, MGL + erstwhile UEPL), Q3FY26 (Q3FY25, Q2-Q3FY26), Q4FY26 (Q4FY25, Q4FY26), Q1FY27 (Q1FY26, Q1FY27); Screener.in quarterly EBITDA (consolidated)"
+ },
+ "kpiBlocks": [
+  ["1   GAS VOLUMES (mmscmd)", [["mmscmd", "Total gas sales (daily average)", "mmscmd", 3], ["cng", "CNG", "mmscmd", 3], ["dpng", "Domestic PNG", "mmscmd", 3], ["ic", "Industrial & commercial PNG", "mmscmd", 3], ["volume", "Total gas sales", "MMSCM", 1]]],
+  ["2   PROFITABILITY", [["ebitda", "EBITDA (consolidated, excl. other income)", "₹ cr", 0]]]
+ ]
+}
