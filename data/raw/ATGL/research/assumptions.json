@@ -1,0 +1,168 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Adani Total Gas (consolidated, ₹ crore). One segment (city gas distribution). Revenue = gas volume (MMSCM) × net realisation per scm; EBITDA = volume × EBITDA per scm. The engine runs on revenue growth and EBITDA margin; the volume build below reproduces both (checked in ATGL.ctx.js). Net debt company: other income is built line by line (interest on cash and liquid funds, JV share, other), not as a yield on net treasury. Valued on P/E, as the street values city gas stocks.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "base": {
+   "fy": "FY26",
+   "volume": 1133.18,
+   "revenue": 5894,
+   "ebitda": 1195
+  },
+  "volumeGrowth": [
+   13,
+   12,
+   11
+  ],
+  "realisationGrowth": [
+   10,
+   -1,
+   2
+  ],
+  "ebitdaPerScm": [
+   9.4,
+   10.3,
+   10.5
+  ],
+  "_volumeWhy": "FY26 +14% (CNG +18%, PNG +6%); Q1FY27 +13% (CNG +18%, PNG +4%); management expects similar growth. New GAs (9th-11th rounds) add CNG stations and homes; industrial PNG is price-sensitive. We fade growth by a point a year as the base grows.",
+  "_realisationWhy": "Net realisation (revenue net of excise ÷ volume) was ₹52.0/scm in FY26 and ₹57.9/scm in Q1FY27 (+12% y/y) as CNG and PNG prices were raised to pass on costlier gas (Brent above $100 in the West Asia crisis, weaker rupee). FY27E +10%; FY28E −1% as LNG prices ease; FY29E +2%.",
+  "_ebitdaWhy": "EBITDA per scm (Screener basis, excl. other income): ₹12.8 FY24, ₹11.4 FY25, ₹10.5 FY26, ₹8.9 in Q1FY27 (spot LNG ~15% of supply, pool gas withdrawn, APM share falling). FY27E ₹9.4: Q2-Q4 recover only partly to ~₹9.6. FY28E ₹10.3 and FY29E ₹10.5 as mid- and long-term contracts replace spot gas, but below FY24-25 because APM allocation keeps shrinking. Management's FY27 EBITDA guidance of ~₹1,500 cr (incl. other income) needs ~₹11.1/scm; we do not assume it."
+ },
+ "revenueGrowth": [
+  24.3,
+  10.88,
+  13.22
+ ],
+ "_revenueWhy": "From the build: volume +13/+12/+11% × realisation +10/−1/+2%.",
+ "ebitdaMargin": [
+  16.429,
+  18.184,
+  18.174
+ ],
+ "_marginWhy": "From the build: EBITDA per scm ₹9.4/₹10.3/₹10.5 ÷ realisation ₹57.2/₹56.6/₹57.8. FY26 20.3%; Q1FY27 15.4%.",
+ "capex": [
+  1100,
+  1150,
+  1150
+ ],
+ "_capexWhy": "FY26 capex ₹903 cr (company) / ₹988 cr (Screener cash flow). Management: 'slightly higher budget compared to last year' (Q1FY27 call); steel pipeline +415 inch-km and 5 CNG stations in Q1. EV charging is asset-light (BOHO model).",
+ "depRateOnGrossBlock": 4.8,
+ "_depWhy": "FY26 depreciation ₹243 cr ≈ 4.9% of average gross block (₹5,001 cr); Q1FY27 ₹67 cr. CWIP (₹2,001 cr) is held flat by the engine, so capex is depreciated from the year it is spent.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Not used: the engine's net treasury is negative (net debt). Interest on gross cash and liquid funds is in otherIncome below.",
+ "otherIncome": [
+  85,
+  93,
+  103
+ ],
+ "_otherIncomeWhy": "Built: (1) interest and gains on ~₹800 cr of cash, deposits and liquid funds at ~5.5% ≈ ₹45 cr; (2) share of JV profit (IOAGPL, Smartmeters): ₹22 cr FY26, ₹30/38/48 cr as IOAGPL volume grows 20%+ a year (26% in FY26); (3) other (IGX dividend, misc) ~₹10 cr. FY26 ₹60 cr (₹37.9 cr + ₹22.0 cr JV); TTM to Jun-26 ₹71 cr; Q1FY27 ₹23 cr.",
+ "interest": [
+  160,
+  180,
+  195
+ ],
+ "_interestWhy": "FY26 ₹129 cr; Q1FY27 ₹39 cr (₹156 cr annualised). Borrowings ₹2,168 cr plus leases at Mar-26 rise with capex; the IOAGPL CCD backstop (₹580 cr, treated as debt) accretes to ₹689 cr by FY30.",
+ "taxRate": [
+  25.7,
+  25.7,
+  25.7
+ ],
+ "_taxWhy": "FY26: tax ₹226 cr on PBT incl. JV share ₹882 cr = 25.6% (the JV share is post-tax but the engine taxes total PBT; this rate reproduces FY26).",
+ "payout": [
+  4,
+  4,
+  4
+ ],
+ "_payoutWhy": "₹0.25 a share for FY26 (~4%); 4-6% since FY21.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.05,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 4.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A regulated-licence utility, but with commodity-cost and allocation risk, a promoter group with a history of governance controversy and a ~25% free float. Net debt is small (~3% of market value), so the cost of equity (12.8%) is used as the discount rate.",
+  "_tgWhy": "Gas demand in India should grow faster than GDP into the 2030s (15% energy-mix target), but EVs cap CNG in the long run: 6% nominal.",
+  "_fadeWhy": "Growth fades from ~13% to 8% by FY42 as GAs mature; EBITDA margin 18% (between FY26's 20% and Q1FY27's 15%); capex falls to 5% of sales as networks are built out."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The West Asia crisis ends, spot LNG falls and the gas pool returns: EBITDA per scm back to ~₹11.5-12 (FY24-25 levels); volumes +14-15% a year.",
+   "revenueGrowthDelta": 2,
+   "marginDelta": 2.5,
+   "volumeGrowthDelta": 0,
+   "fadeMarginTo": 20
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "APM allocation is cut further and prices cannot be raised as EVs take CNG share: EBITDA per scm stays ~₹8.5; volume growth slows to ~10%.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -2,
+   "volumeGrowthDelta": 0,
+   "fadeMarginTo": 15
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 138,
+      "bull": 145,
+      "bear": 101
+     },
+     "why": "How the street values city gas stocks (one-year-forward P/E). Multiple derived by the house rule in ATGL.ctx.js: the stock's own one-year-forward P/E median since Apr-2021 × the gas peers' move against their five-year medians; synced by ATGL.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 75.5,
+      "bull": 80,
+      "bear": 54
+     },
+     "why": "Own forward EV/EBITDA median since Apr-2021 × the peers' EV/EBITDA move (ATGL.ctx.js)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, Ke 12.8%, terminal growth 6%, less net debt."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Oil India, standalone (domestic E&P), Rs crore. One segment ('ep') whose revenue and EBITDA come from the price x volume and cost build in 'build' (checked in tools/authoring/OIL.ctx.js). Oil India is valued as the street values it: a sum of the parts of the standalone business on P/E (core profit, before dividends from the stakes), the Indian Oil stake at the 30-Sep-2026 close less a holding discount, Numaligarh Refinery (69.63%, unlisted) on the listed refiners' price-to-book, Mozambique and the other unlisted holdings. Parts are written by tools/authoring/OIL.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "ep",
+   "name": "Oil India standalone (domestic E&P)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 20480,
+   "growth": [
+    44.35,
+    -9.41,
+    11.76
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    42.79,
+    39.01,
+    42.01
+   ],
+   "hist": {
+    "driver": "rev",
+    "revenue": "rev",
+    "adjEbitda": "ebitda"
+   },
+   "_why": "Growth and margin are copied from the build below by OIL.val.js (see 'build'). FY26 revenue Rs20,480 cr on Screener's basis (crude Rs14,470 cr, gas Rs5,637 cr, pipelines, LPG and renewables Rs1,238 cr, less the Rs865 cr GST-on-royalty provision); EBITDA margin 29.6% after levies and Rs2,400 cr of exploration write-offs. Q1FY27: revenue +59% to Rs7,958 cr, margin 51% at US$98.73/bbl."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Corporate costs not in the segment",
+ "_unallocWhy": "Single business: all costs are in the segment.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "build": {
+  "base": {
+   "rev": 20480,
+   "crudeRev": 14470,
+   "gasRev": 5637,
+   "crudeSoldMmt": 3.334,
+   "gasSoldBcm": 2.632,
+   "realUsd": 69.04,
+   "gasUsd": 6.64,
+   "inrUsd": 88.31
+  },
+  "_baseWhy": "FY26 actuals (AR FY26 note 33 and five-year table): crude Rs14,470 cr on 3.334 MMT sold at a US$69.04/bbl realisation; gas Rs5,637 cr on 2,632 MMSCM sold at US$6.64/mmBtu (incl. Rs829 cr of North-East consumer-price reimbursement); INR/US$ 88.31 (PPAC average, as in our ONGC model). Each line scales with volume, price and the rupee.",
+  "crudeSoldMmt": [
+   3.78,
+   3.91,
+   4
+  ],
+  "_crudeVolWhy": "Q1FY27 production 0.95 MMT (+11% YoY) and a run-rate of ~1 MMT a quarter (record 11,017 t/day on 3-Aug-2026); management: at least 3.9 MMT in FY27, maybe 4.0, and ~4.2 MMT by FY29 from the main producing areas. We take production of 3.92 / 4.05 / 4.15 MMT and sales at 96.5% of production (FY26 96.6%). Street: PL 3.8 / 4.0, Emkay 3.9 / 4.1 / 4.2, MOSL 3.70 / 3.83.",
+  "brent": [
+   90.5,
+   69.5,
+   70
+  ],
+  "realUsd": [
+   89.1,
+   68.1,
+   68.6
+  ],
+  "_priceWhy": "Brent path as in our ONGC initiation (EIA Sep-2026 STEO: ~US$90 in 2H2026, US$77 in Q2-2027, ~US$67 in 2H2027; FY29E US$70). Oil India realises ~US$1.4 below Brent (FY26 US$69.04 vs US$70.45). Q1FY27 realisation US$98.73. The street uses US$80-85 for FY27E and US$75-80 after (BOB, Emkay, PL).",
+  "inrUsd": [
+   95,
+   96.5,
+   98
+  ],
+  "_fxWhy": "Rupee ~95.4/US$ in Aug-2026 (Emkay) vs 88.31 FY26 average; ~1.5% a year depreciation thereafter (as in our ONGC model).",
+  "gasSoldBcm": [
+   2.6,
+   3.18,
+   3.9
+  ],
+  "_gasVolWhy": "Q1FY27 gas production 0.76 BCM (-8% YoY; BCPL shutdown, NEEPCO switching to hydro, ~30 wells shut for lack of offtake). The 200-metre DNPL-IGGL link (2-3 months from Aug-2026) adds ~1.5 mmscmd; the Duliajan feeder line (~Dec-2027) another 2.5-3 mmscmd; NRL's expansion consumes ~1.5 mmscmd more. Management: FY27 ~3.35 BCM (May), FY28 3.8 BCM, a big jump from Q1FY29 towards 5 BCM. We take production 3.15 / 3.8 / 4.6 BCM and sales at 82.5% / 83.5% / 85% (FY26 82.6%).",
+  "gasUsd": [
+   7.2,
+   7.25,
+   7.5
+  ],
+  "_gasPriceWhy": "APM gas = 10% of the Indian crude basket, capped at US$7.00/mmBtu in FY27 and US$7.25 in FY28 (formula US$9.00 in Sep-2026). Q1FY27 US$7.19. New-well gas earns 120% of the formula and is uncapped; management says all incremental gas will be new-well gas. FY28-29E: formula ~US$7.0 at US$70 crude; new-well gas ~US$8.4 on the extra volumes: US$7.25 and US$7.5 on the mix.",
+  "otherOpRev": [
+   1000,
+   1000,
+   1030
+  ],
+  "_otherWhy": "Pipeline transport, LPG, condensate and renewables: FY26 Rs1,238 cr incl. Rs263 cr of back-dated NRL pipeline tariff (one-off). Rs1,000 cr a year.",
+  "royaltyPct": [
+   13.45,
+   13.35,
+   13.35
+  ],
+  "_royaltyWhy": "Royalty was 13.9% of crude and gas revenue in FY26 (Rs2,800 cr). The 8-May-2026 notification cut gas royalty from 10% to 8%; the 4-Jun-2026 gazette kept pre-NELP onland crude at 16.66% (Oil India's fields). About -0.5 point on the FY27 mix.",
+  "gstOnRoyaltyPct": [
+   18,
+   18,
+   18
+  ],
+  "_gstWhy": "GST on royalty: the Supreme Court route ended with Oil India paying ~Rs2,500 cr (principal, already provided) and paying GST as it arises (call). Provisions were Rs809-865 cr a year incl. interest; we take 18% of royalty with no interest. Screener nets it from revenue.",
+  "cessPct": [
+   17.15,
+   17.15,
+   17.15
+  ],
+  "_cessWhy": "OIDB cess (20% ad valorem on nomination crude) = 17.15% of crude revenue in FY26 (Rs2,482 cr).",
+  "otherLevies": [
+   20,
+   20,
+   20
+  ],
+  "_leviesWhy": "Other statutory levies ~Rs17 cr. No windfall tax: SAED abolished Dec-2024 and not re-imposed by 30-Sep-2026 (Oil India paid Rs0.3 cr in FY26 vs Rs781 cr in FY25); the bear case covers its return.",
+  "opex": [
+   6000,
+   6450,
+   6900
+  ],
+  "_opexWhy": "Employees, contracts, stores, fuel, insurance, CSR and other: Rs5,657 cr in FY26 (contract costs +41% on offshore G&G and more rigs). Q1FY27 employee cost Rs430 cr, contract Rs615 cr. +6% in FY27E (100 wells, offshore G&G), +7.5% / +7% after.",
+  "explorationWo": [
+   2600,
+   2800,
+   2800
+  ],
+  "_explWhy": "Dry wells written off, impairment of exploratory wells and unfinished work programmes: Rs971 cr in FY25, Rs2,400 cr in FY26 (22 exploratory wells). FY27 plans 42 exploratory wells; Vijayapuram-1 in Andaman (~Rs1,000-1,050 cr spent) was being tested in Aug-Sep 2026.",
+  "otherCosts": [
+   450,
+   400,
+   400
+  ],
+  "_otherCostsWhy": "Exchange loss (FY26 Rs915 cr on the US$1.4 bn Mozambique loan as the rupee fell to 94.8) and provisions (Rs151 cr): Rs1,066 cr in FY26. We assume the rupee moves 1.5% a year: ~Rs250-300 cr plus Rs150 cr of provisions."
+ },
+ "capex": [
+  6500,
+  7000,
+  7500
+ ],
+ "_capexWhy": "FY27 budget Rs8,600 cr incl. ~Rs1,100 cr of equity in subsidiaries and JVs (Q1FY27: Rs3,050 cr, of which surveys Rs450 cr, exploratory drilling Rs1,230 cr, development Rs700 cr, equipment Rs350 cr, investments Rs350 cr); management talks of ~Rs10,000 cr a year. The engine adds capex to the gross block while the cost build already expenses written-off wells and surveys, so we enter fixed-asset capex net of those: Rs6,500 / 7,000 / 7,500 cr.",
+ "depRateOnGrossBlock": 7.7,
+ "_depWhy": "Depreciation, depletion and amortisation Rs2,367 cr in FY26 (depletion Rs1,558 cr, right-of-use assets Rs376 cr); Q1FY27 Rs616 cr. Rate set so FY27E is ~Rs2,500-2,600 cr, rising with the bigger drilling programme.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Other income is built (below), not a yield on 'treasury', because the engine's treasury here also holds the stakes at book value.",
+ "otherIncome": [
+  2150,
+  1850,
+  2000
+ ],
+ "_otherIncomeWhy": "FY26 Rs2,693 cr = interest Rs459 cr + dividends Rs1,863 cr (subsidiaries and JVs Rs1,135 cr, Indian Oil Rs728 cr) + other Rs371 cr; TTM Jun-26 Rs3,038 cr (Q4FY26 Rs1,139 cr, Q1FY27 Rs521 cr incl. a large Russian/Singapore dividend). Dividends: FY27E Rs1,400 cr (Q1 Russian dividend, NRL's FY26 final of Rs337 cr to Oil India and an interim on its strong H1, Indian Oil ~Rs3 a share after its Q1 loss); FY28E Rs1,100 cr (NRL conserves cash after the expansion; Indian Oil ~Rs6); FY29E Rs1,250 cr. Interest ~Rs450 cr and other ~Rs300 cr a year.",
+ "dividendIncome": [
+  1400,
+  1100,
+  1250
+ ],
+ "interest": [
+  1000,
+  950,
+  950
+ ],
+ "_interestLabel": "Interest (Mozambique loan, leases)",
+ "_interestWhy": "FY26 Rs966 cr (interest on the US$1.4 bn Mozambique loan Rs668 cr, exchange loss on borrowings Rs173 cr, unwinding Rs124 cr); Q1FY27 Rs247 cr.",
+ "taxRate": [
+  22.03,
+  21.82,
+  22.02
+ ],
+ "_taxWhy": "Statutory 25.17%; dividends received are deductible under section 80M, so the effective rate is ~25.17% x (PBT - dividends) / PBT (FY26 17.8%). Set by OIL.val.js from the build.",
+ "payout": [
+  35,
+  35,
+  35
+ ],
+ "_payoutWhy": "DPS Rs11.50 in FY25 and FY26 (42% of FY26 EPS; 31% in FY24-25). DIPAM asks CPSEs for at least 30% of profit or 4% of net worth. With FY27E profit nearly double we assume 35%: DPS rises, the ratio falls.",
+ "nrl": {
+  "throughputMmt": [
+   3.2,
+   5,
+   7.2
+  ],
+  "grmUsd": [
+   22,
+   14,
+   12
+  ],
+  "opexUsd": [
+   4.5,
+   4,
+   3.5
+  ],
+  "exciseBenefitUsd": [
+   6,
+   10,
+   10
+  ],
+  "baseMmt": 3,
+  "bblPerT": 7.33,
+  "belowEbitda": [
+   700,
+   2900,
+   2900
+  ],
+  "tax": 25.17,
+  "payout": 30,
+  "bookMar26": 19110,
+  "_why": "NRL build (our estimates). Throughput: 3.11 MMT in FY26 (105% of 3 MMTPA); expansion units commission Oct-2026 to Mar-2027 and ramp to ~75% of 9 MMTPA by Q4FY28 (call): 3.2 / 5.0 / 7.2 MMT (Emkay 3.2 / 5.2 / 7.5). GRM: US$13.3 in FY26, US$35.95 in Q1FY27 (US$2 inventory gain; diesel and petrol cracks after the Hormuz crisis): FY27E US$22 (cracks normalise in 2H), US$14 and US$12 after (Emkay 37 / 29 / 23; PL EBITDA US$14/bbl). Opex US$4.5 falling to US$3.5 at scale (call). Excise benefit (North-East refinery concession, not in the reported GRM): ~US$14/bbl on FY26 volumes, cut in Q1FY27 as excise was lowered to hold retail prices; we assume US$6 in FY27 and US$10 after, on the original 3 MMTPA only. Below EBITDA: depreciation and interest on ~Rs19,000 cr of debt start once the units are capitalised (FY26 Rs505 cr net). Payout 30% (DIPAM minimum)."
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 2,
+  "years": 10,
+  "fadeGrowthTo": 2,
+  "fadeMarginTo": 38,
+  "fadeCapexPctTo": 25,
+  "depPctOfSales": 10,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A commodity producer with state ownership: market-like sensitivity; cost of equity 12.5% (as for ONGC). Standalone net debt is modest (the US$1.4 bn Mozambique loan against cash and the Indian Oil stake), so the cost of equity is used as the discount rate.",
+  "_tgWhy": "Oil India's 2P reserves (190 MMTOE domestic) are ~29 years of FY26 output and production is growing (oil 4 MMT, gas towards 5 BCM), so 2% nominal terminal growth (ONGC: 1%, flat output and 13 years of 1P); below the house 5-6% range because fields deplete.",
+  "_fadeWhy": "Margin fades to 38% (FY22-FY26 average 41% before the windfall tax, 30% in FY26 at US$69 crude); capex to 25% of revenue (FY24-26 ~30% incl. written-off wells); depreciation 10% of revenue (FY26 12%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Brent holds near US$80 (the street's deck); oil reaches 4.2 MMT and gas 5 BCM by FY29 on time; no windfall tax; NRL's new capacity earns double-digit margins; Mozambique LNG starts on schedule.",
+   "segments": {
+    "ep": {
+     "growthDelta": 5,
+     "marginDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Brent falls to ~US$60 as EIA's 2H2027 surplus deepens, or a windfall tax returns; gas stays stuck behind pipeline delays; NRL's ramp-up slips and its debt bites; the holding discount widens to 25% and Mozambique is valued at half its cost (MOSL).",
+   "segments": {
+    "ep": {
+     "growthDelta": -6,
+     "marginDelta": -5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Oil India standalone (core): P/E on Sep-28E core profit",
+    "adj": {
+     "base": 38660,
+     "bull": 80631,
+     "bear": 15577
+    },
+    "metricLabel": "Sep-28E core profit (½ FY28E + ½ FY29E, before dividends from the holdings) ₹5,948 cr × 6.5x (bull 10.5x on ₹7,679 cr, bear 4x on ₹3,894 cr)",
+    "note": "Oil India's own one-year-forward P/E on standalone EPS since Apr-2021 (median 6.7x; bull 75th, bear 25th percentile), times the −2.1% oil-and-gas sector move at 30-Sep-2026."
+   },
+   {
+    "name": "Indian Oil: 5.16% stake at market",
+    "adj": {
+     "base": 9828,
+     "bull": 9828,
+     "bear": 9828
+    },
+    "metricLabel": "72.84 cr shares × ₹134.93 (NSE close, 30-Sep-2026)",
+    "note": "Equity at fair value; AR FY26 note 6."
+   },
+   {
+    "name": "Less: holding discount on Indian Oil",
+    "adj": {
+     "base": -1966,
+     "bull": -1966,
+     "bear": -2457
+    },
+    "metricLabel": "Base 20%, bull 20%, bear 25% of the stake",
+    "note": "House rule for listed stakes inside an operating company: 20% unless the street clearly differs (BOB 20%; MOSL, PL, HSIE 25%; Emkay 30%)."
+   },
+   {
+    "name": "Numaligarh Refinery: 69.63% on price-to-book",
+    "adj": {
+     "base": 17286,
+     "bull": 17903,
+     "bear": 10996
+    },
+    "metricLabel": "Sep-27E NRL book ₹22,165 cr × 69.63% × 1.4x (bull 1.45x, bear 0.95x) less 20% (bear 25%)",
+    "note": "Listed refiners' five-year median P/B (Indian Oil, BPCL, MRPL, Chennai Petroleum: median 1.45x) × their -5.0% move at 30-Sep-2026; bear = the lowest median (Indian Oil) × the move. Unlisted, so the same holding discount as Indian Oil."
+   },
+   {
+    "name": "Mozambique Area 1 (4% through BREML)",
+    "adj": {
+     "base": 8214,
+     "bull": 10410,
+     "bear": 6018
+    },
+    "metricLabel": "₹50.5 a share: midpoint of BOB (at cost, ₹64) and MOSL (0.5x equity invested, ₹37); bull BOB, bear MOSL",
+    "note": "Cost ₹10,684 cr (equity and preference shares); LNG from end-2028."
+   },
+   {
+    "name": "Other unlisted subsidiaries, JVs and associates at cost",
+    "adj": {
+     "base": 4633,
+     "bull": 4633,
+     "bear": 4633
+    },
+    "metricLabel": "Oil India International (Russia) ₹3,580 cr; gas-grid, pipeline, petrochemical and city-gas ventures ₹1,053 cr",
+    "note": "At Oil India's cost (AR FY26 note 6)."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Oil India (PL, MOSL, HSIE): standalone earnings on P/E plus NRL, the Indian Oil stake and Mozambique."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on standalone EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 6.5,
+      "bull": 10.5,
+      "bear": 4
+     },
+     "why": "Oil India's own one-year-forward P/E on reported standalone EPS since Apr-2021: median 6.7x (no trough years), times the −2.1% sector move: 6.5x. It prices the holdings only through their dividends."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF (standalone, plus investments at book)",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Standalone free cash flow; the engine's net cash includes Oil India's investments at book value (cost for NRL, Mozambique and the unlisted holdings, fair value for Indian Oil)."
+    }
+   ]
+  }
+ }
+}
