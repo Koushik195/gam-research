@@ -1,0 +1,257 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Aegis Logistics (consolidated, Rs crore). Two segments as reported: Liquid terminals (revenue x EBITDA margin) and Gas/LPG (revenue x margin, where gas EBITDA is built from volumes: LPG terminal throughput x ~Rs1,000/t + distribution volume x distribution margin per tonne (management's method, incl. the small sourcing contribution) + ammonia). Segment EBITDA is the company's normalised basis; group EBITDA (Screener basis) = segments less an unallocated line (forex/hedging items and corporate costs). Net Profit and EPS are attributable to Aegis shareholders: the engine has no minority line, so the tax line carries tax PLUS minority interests (AVTL 55.29%, HALPG 66.47%, ATPL 61.55%, AGI 40%) - see AEGISLOG.patch.js and _taxWhy. Valued on P/E (Sep-28E), as the street does (MOSL 35x Dec-27E).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "gasBuild": {
+  "logistics": [
+   5000,
+   6000,
+   6900
+  ],
+  "logisticsMargin": [
+   1000,
+   1000,
+   1000
+  ],
+  "distribution": [
+   1000,
+   1250,
+   1500
+  ],
+  "distMargin": [
+   8900,
+   5000,
+   5000
+  ],
+  "ammonia": [
+   15,
+   50,
+   75
+  ],
+  "revenue": [
+   8600,
+   9400,
+   10600
+  ],
+  "ebitda": [
+   1405,
+   1275,
+   1515
+  ],
+  "_why": "Logistics throughput (000 t): FY26 5,152; Q1FY27 1,124 (-3% y/y) with Hormuz disruption; JM Financial expects disruption through H1FY27. FY27E 5,000 (flat-to-down), FY28E +20% (Kandla-Gorakhpur pipeline, Pipavav VLGC jetty, normal flows; management says ~25% a year is the worst case once things normalise, we haircut it), FY29E +15%. ~Rs1,000/t EBITDA (management). Distribution (000 t): FY26 754, Q1FY27 277; management aims to cross 1 mn t in FY27 and ~1.5 mn t in FY28; we take 1,000 / 1,250 / 1,500. Distribution margin (management method): FY24 ~Rs3,600/t, FY25 ~Rs4,300, 9MFY26 ~Rs3,650, Q4FY26 ~Rs18,200, Q1FY27 ~Rs17,300 (Middle East war). FY27E Rs8,900 = Q1 at ~Rs17,300 on 277 kt + Q2 ~Rs8,000 on ~240 kt (war still on at 30-Sep) + H2 ~Rs4,500 on ~480 kt. FY28-29E Rs5,000: between the pre-war Rs3,600-4,300 and management's Rs7,000+ (VLGC freight savings of ~Rs3,000/t are an aim, not yet shown); MOSL uses Rs5,000 for FY28E. Ammonia: management guided ~25% utilisation in year one at Rs2,500-3,000/t and ~200 kt distribution at up to Rs5,000/t; we take Rs15/50/75 cr EBITDA (no results yet)."
+ },
+ "segments": [
+  {
+   "key": "liq",
+   "name": "Liquid terminals",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 643.91,
+   "growth": [
+    18.0289,
+    18.4211,
+    15.5556
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    74,
+    74,
+    74
+   ],
+   "hist": {
+    "driver": "liqRev",
+    "revenue": "liqRev",
+    "adjEbitda": "liqEbitda"
+   },
+   "_why": "FY26 Rs644 cr (flat: FY25 had take-or-pay income); Q1FY27 Rs178 cr (+24%) on new Mangalore capacity, five quarters of EBITDA growth. Capacity ~2.0 mn KL grows with Mumbai 64,000 KL (H1FY27), JNPA phase 1 ~100,000 KL (Q3FY27), Kandla CRL-4 94,148 KL and Kochi 49,577 KL (FY28), rest of JNPA later: Rs760 / 900 / 1,040 cr (+18% / +18% / +16%).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "EBITDA margin 72.1% FY24, 76.6% FY25 (take-or-pay), 73.3% FY26, 76.4% Q1FY27; new tanks start below full utilisation: 74%."
+  },
+  {
+   "key": "gas",
+   "name": "Gas (LPG) division",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 7689.29,
+   "growth": [
+    11.8439,
+    9.3023,
+    12.766
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    16.3372,
+    13.5638,
+    14.2925
+   ],
+   "hist": {
+    "driver": "gasRev",
+    "revenue": "gasRev",
+    "adjEbitda": "gasEbitda"
+   },
+   "_why": "Revenue is mostly LPG sold (distribution and sourcing) and moves with LPG prices: FY26 Rs7,689 cr; Q1FY27 Rs2,179 cr. FY27E Rs8,600 cr (distribution +33%, sourcing flat, prices easing in H2), FY28E Rs9,400 cr, FY29E Rs10,600 cr with distribution volumes.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Margin is an output of the gasBuild (EBITDA ÷ revenue): EBITDA Rs1405 / 1275 / 1515 cr vs Rs1,131 cr FY26 and Rs591 cr in Q1FY27 alone."
+  }
+ ],
+ "unallocated": [
+  60,
+  60,
+  60
+ ],
+ "_unallocLabel": "Forex/hedging items and corporate costs (normalised segment EBITDA less Screener EBITDA)",
+ "_unallocWhy": "Sum of normalised segment EBITDA less Screener operating profit: FY25 Rs75 cr, FY26 Rs151 cr (Q4FY26 Rs51 cr), Q1FY27 Rs13 cr; unallocated expenses alone were Rs40 cr in FY26. We assume Rs60 cr a year.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1500,
+  1800,
+  2200
+ ],
+ "_capexWhy": "FY26 capex Rs964 cr (AR segment note; FY25 Rs1,732 cr). Management: cumulative ~US$1.2 bn by Mar-2027 and up to Rs5,000 cr more by Mar-2028 (organic and inorganic), with the bulk of a US$5 bn pipeline in FY29-31. Committed organic projects: JNPA Rs1,675 cr, CRL-4, Kochi, Mangalore gantry, JNPA LPG tank, Mumbai Rs125 cr. We model organic capex only: Rs1,500 / 1,800 / 2,200 cr (acquisitions such as the press-reported Tristar talks are not in the model).",
+ "depRateOnGrossBlock": 2.8,
+ "_depWhy": "FY26 depreciation Rs199 cr = 3.0% of average gross block (Rs6,625 cr, of which ~Rs2,380 cr is port land that is not depreciated); Q1FY27 Rs53 cr (Rs212 cr annualised). The engine depreciates capex from the year it is spent while large projects (JNPA, CRL-4) sit in CWIP for a year or more, so we use 2.8%: Rs227 cr FY27E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Not used: other income is built line by line below.",
+ "otherIncome": [
+  390,
+  350,
+  320
+ ],
+ "_otherIncomeWhy": "Built: interest on ~Rs5,940 cr of cash, deposits and liquid investments (Mar-26) at ~6.5% (FY26 interest income Rs252 cr on a lower average balance of ~Rs4,600 cr) = ~Rs340 cr in FY27E, falling as AVTL spends its IPO cash on capex (Rs300 / 270 cr); plus ~Rs50 cr of other non-operating income (FY26 Rs74 cr). FY26 Rs326 cr; Q1FY27 Rs106 cr; TTM to Jun-26 Rs370 cr.",
+ "interest": [
+  200,
+  215,
+  235
+ ],
+ "_interestLabel": "Interest (incl. lease interest)",
+ "_interestWhy": "FY26 Rs146 cr; Q1FY27 Rs48 cr; borrowings Rs2,417 cr plus Rs1,734 cr of port leases at Mar-26, rising with capex (gearing cap ~0.6).",
+ "taxRate": [
+  36.33,
+  40.15,
+  40.92
+ ],
+ "_taxWhy": "This line is tax PLUS minority interests, as % of profit before tax (engine workaround, as UPL/TIINDIA): tax at 23.5% (FY26 22.8%, Q1FY27 24.2%) plus minorities of Rs240 / 290 / 345 cr (see minorities). FY26 check: tax Rs327 cr + minorities Rs208 cr = 37.3% of PBT (Rs1,434 cr).",
+ "payout": [
+  34,
+  34,
+  34
+ ],
+ "_payoutWhy": "Rs8.70 per share for FY26 (34% of EPS); 40-44% in FY23-25.",
+ "minorities": {
+  "amount": [
+   240,
+   290,
+   345
+  ],
+  "taxOnPbt": 23.5,
+  "_why": "Minority interests (Rs cr): FY25 Rs124, FY26 Rs208 (AVTL group Rs125, HALPG Rs70, AGI Rs13), Q1FY27 Rs60. AVTL earned Rs342 cr in FY26 and Rs69 cr in Q1FY27 (LPG throughput hit by the war); 55.29% belongs to others. HALPG (66.47% others) and the Pipavav ammonia company (61.55% others, now under AVTL) add more as terminals and ammonia ramp up, while the 100%-owned distribution windfall fades: Rs240 / 290 / 345 cr (FY27E ~17% of profit after tax, rising to ~22%)."
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Port infrastructure with contracted storage (low risk) plus a commodity distribution business (high risk). Net cash on the engine basis, so the cost of equity (12.2%) is the discount rate. The tax line carries minorities, so FCFF is roughly Aegis's share; the net cash added back includes AVTL's cash, which overstates it slightly.",
+  "_tgWhy": "Port storage and gas logistics grow with India's energy demand: 5.5% nominal.",
+  "_fadeWhy": "Ten-year explicit period (PLAYBOOK §7: a 15-year horizon of capex-heavy years turns the bear-case DCF negative). Growth fades to 7% by FY37 as the capex pipeline completes; EBITDA margin 18% (FY26 17.4%; liquids at ~74% but most revenue is LPG sold at low margin); capex falls to 6% of sales."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Management is right: distribution margins settle at ~Rs7,000/t as VLGC freight savings replace the war premium, distribution reaches ~1.7 mn t by FY29 and throughput grows 25% a year.",
+   "segments": {
+    "gas": {
+     "marginDelta": 2.5
+    }
+   },
+   "fadeMarginTo": 20
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Margins fall back to the pre-war ~Rs3,500-4,000/t once Hormuz normalises, distribution growth slows as the oil companies regain share, and PNG substitution caps industrial LPG.",
+   "segments": {
+    "gas": {
+     "growthDelta": -3,
+     "marginDelta": -2
+    }
+   },
+   "fadeMarginTo": 16
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 19,
+      "bull": 21,
+      "bear": 16.5
+     },
+     "why": "How the street values Aegis (MOSL: 35x Dec-27E EPS). Multiple derived by the house rule in AEGISLOG.ctx.js: own one-year-forward P/E median since Apr-2021 x the peers' P/E move vs their five-year medians; synced by AEGISLOG.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12,
+      "bull": 14.5,
+      "bear": 10
+     },
+     "why": "Own forward EV/EBITDA median since Apr-2021 x the peers' EV/EBITDA move (AEGISLOG.ctx.js). EV on the attributable market value, as in the history, so minorities are treated the same way on both sides."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF, Ke 12.2%, terminal growth 5.5%, plus net cash less minorities at book."
+    }
+   ]
+  }
+ }
+}

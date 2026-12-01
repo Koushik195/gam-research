@@ -1,0 +1,208 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Petronet LNG (consolidated, Rs crore). One segment. EBITDA = LNG volume processed (TBTU) x EBITDA per mmBtu; revenue = long-term 'sales' volume x LNG price + regas (tolling) volume x tariff + other operating revenue. The engine runs on revenue growth and EBITDA margin; the build below reproduces both (checked in PETRONET.ctx.js). Other income is built line by line (interest on the cash pile as capex spends it, the two 26% JVs' profit, misc), not as a yield on net treasury. Valued on P/E, as most of the street does (PL, BOBCAPS; MOSL and Emkay's DCFs imply ~10-11x forward EPS).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "base": {
+   "fy": "FY26",
+   "sales": 43494.91,
+   "volume": 901.12,
+   "ebitda": 5338
+  },
+  "volume": [
+   870,
+   1010,
+   1080
+  ],
+  "salesTbtu": [
+   200,
+   430,
+   430
+  ],
+  "lngPrice": [
+   1150,
+   1000,
+   980
+  ],
+  "tariff": [
+   72,
+   76,
+   78
+  ],
+  "otherRev": [
+   150,
+   150,
+   150
+  ],
+  "ebitdaPerMmbtu": [
+   62.6,
+   61.5,
+   60.5
+  ],
+  "_volumeWhy": "FY26 901 TBTU (Dahej 91.9% of 17.5 mmtpa). FY27E 870: Q1 207 (Qatar force majeure all quarter; tolling 176 TBTU replaced two-thirds of the loss), Q2 ~215 (Emkay: Q2 better than Q1; May-June run-rate continuing), Q3 ~218, Q4 ~230 if Qatari loadings resume around the turn of the year (the FM is declared month by month; still in force in late September). FY28E 1,010 (~19.5 MMT: Dahej ~80% of 22.5 mmtpa with Qatar back plus the new Exxon and Equinor/Deepak contracts, Kochi ~30% once the Bengaluru pipeline is linked); FY29E 1,080 (Dahej ~85%, Kochi ~35%). Street FY28E: PL ~991 TBTU, MOSL 20.7 MMT, Emkay 20.8 MMT (~1,075 TBTU).",
+  "_salesWhy": "Long-term (Qatar back-to-back) sales volume fell from 428 TBTU in FY26 to 31 in Q1FY27. FY27E 200 assumes Qatar returns for about one quarter; FY28E-29E 430 (7.5 mmtpa contract ~390 TBTU plus small own purchases). LNG price Rs1,150/mmBtu in FY27E (FY26 Rs941; spot-heavy), ~Rs1,000 and Rs980 after (Brent ~US$70-75, rupee ~95). Revenue is pass-through: it moves the margin %, not EBITDA.",
+  "_ebitdaWhy": "EBITDA per mmBtu (Screener basis): Rs43 FY20, 52 FY21, 62 FY22, 65 FY23, 57 FY24, 59 FY25, 59 FY26, Rs74 in Q1FY27. Without use-or-pay items (revenue, provisions, waivers) and disclosed trading/inventory gains: ~Rs61 in FY25 and ~Rs57 in FY26 at a Dahej tariff of ~Rs64-67; ~Rs51-53 a quarter in FY26 on the reported line; Rs50 in Q1FY27 at 66% Dahej use (Rs494 cr of trading and inventory gains on top). FY27E Rs62.6 = Q1 Rs1,535 cr + Q2-Q4 at ~Rs59 (core ~Rs52 plus ~Rs150 cr a quarter of trading gains while spot stays above contract prices). FY28E Rs61.5: tariff ~10% above FY26 after two 5% escalations (PL: Dahej Rs67 FY26, Rs74 FY28E), more volume over fixed costs, less discounts on the new 5 mmtpa and recurring use-or-pay provisions; no windfall. FY29E Rs60.5: Dahej tariff on the renewed Qatar volume (from CY2028) held flat in nominal terms (management: not below the prevailing level; MOSL assumes -5%; Emkay EBITDA/mmBtu Rs63.5 FY28E, Rs59.4 FY29E). No petchem EBITDA before FY30 (commissioning mid-FY29, start-up)."
+ },
+ "revenueGrowth": [
+  -35.6844,
+  70.0079,
+  -0.4163
+ ],
+ "_revenueWhy": "From the build: Rs27,974 / 47,558 / 47,360 cr (street FY27E Rs31,900-33,960 cr, FY28E Rs44,200-56,800 cr).",
+ "ebitdaMargin": [
+  19.4688,
+  13.0609,
+  13.7965
+ ],
+ "_marginWhy": "From the build: EBITDA Rs5,446 / 6,212 / 6,534 cr (consensus Rs5,450 / 6,400 cr per HSIE; PL 5,220 / 6,300; MOSL 5,330 / 6,020; HSIE 5,874 / 5,911; Emkay 5,610 / 6,832).",
+ "otherTreasury": {
+  "base": 1308,
+  "_why": "Bank deposits with more than a year to maturity (AR FY26 note 9: Rs1,308 cr) sit in other assets; Screener's cash (Rs10,114 cr) excludes them. Gross cash and deposits Rs11,422 cr at Mar-26."
+ },
+ "capex": [
+  8500,
+  9000,
+  5500
+ ],
+ "_capexWhy": "FY27 budget Rs9,064 cr (Q1 call), FY28 'similar'; FY26 cash capex was Rs2,511 cr vs ~Rs3,000 cr guided, so we trim FY27E to Rs8,500 cr. Petchem Rs20,685 cr (~Rs7,500 cr in FY27), third jetty ~Rs600 cr, Gopalpur (Rs6,355 cr; Rs300-400 cr in FY27), Kochi small-scale LNG. FY29E Rs5,500 cr: petchem tail plus Gopalpur (HSIE FY29E Rs5,000 cr).",
+ "depRateOnGrossBlock": 3.55,
+ "_depWhy": "FY26 Rs838 cr = 5.4% of average gross block; Q1FY27 Rs201 cr. The engine depreciates capex from the year it is spent (CWIP is held flat), but the petchem plant only starts depreciating (~Rs830 cr a year over 25 years) from about Oct-2028. Our expected charge is ~Rs810 / 950 / 1,350 cr; 3.55% gives Rs718 / 1,029 / 1,287 cr, which matches on the Sep-28E basis we value (~Rs1,150 cr) but understates FY27E by ~Rs90 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Not used: interest on cash is built in otherIncome because the cash pile shrinks fast as petchem is paid for.",
+ "otherIncome": [
+  780,
+  410,
+  245
+ ],
+ "_otherIncomeWhy": "Built (PETRONET.ctx.js checks the sum): (1) interest on bank deposits: FY26 Rs746 cr on ~Rs11,000 cr (6.8%); Q1FY27 total other income Rs208 cr; gross cash falls from Rs11,422 cr to ~Rs7,000 cr by Mar-27 and ~Rs1,500 cr by Mar-28 as capex runs ahead of cash flow (we assume Petronet spends its cash before borrowing): Rs640 / 270 / 100 cr; (2) misc (treasury gains, refunds): Rs35 / 30 / 30 cr; (3) share of JV profit (Adani Petronet Dahej Port Rs69 cr, ILT4 Rs34 cr in FY26 = Rs103 cr): Rs105 / 110 / 115 cr. FY26 total incl. JVs Rs967 cr; TTM to Jun-26 ~Rs960 cr (Screener Rs856 cr + JVs).",
+ "otherIncomeBuild": {
+  "interest": [
+   640,
+   270,
+   100
+  ],
+  "misc": [
+   35,
+   30,
+   30
+  ],
+  "jv": [
+   105,
+   110,
+   115
+  ]
+ },
+ "interest": [
+  200,
+  180,
+  310
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Almost all lease interest on LNG ship charters (Ind AS 116: Rs228 cr of Rs237 cr in FY26; Q1FY27 Rs51 cr). Leases run down ~Rs300 cr a year. New borrowing (~Rs2,000 cr in FY28E, ~Rs5,000 cr by FY29E) funds petchem; its interest is capitalised until commissioning (~mid-FY29), so only half a year (~Rs150 cr) reaches FY29E.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "Statutory 25.17%. The JV share (post-tax) is carried in other income, so the rate that reproduces FY26 consolidated PAT on PBT incl. the JV share is 25.15% (Rs3,912.5 cr / Rs5,227.0 cr).",
+ "payout": [
+  38,
+  38.5,
+  40
+ ],
+ "_payoutWhy": "DPS Rs10 in FY24-FY26 (FY26: interim Rs7 + final Rs3); the CFO wants to keep the absolute dividend through the capex cycle (Q4FY26 call). ~38-40% of EPS keeps ~Rs10.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 4,
+  "years": 12,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 13,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 2.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Contracted regas income with customers who are the four state oil and gas majors, but a volatile volume year and a commodity petchem project ahead: beta 0.85, cost of equity 11.6%. Net debt stays small (peak <0.5x EBITDA), so the cost of equity is the discount rate (Emkay uses 12.1%, MOSL a WACC of 11.5%).",
+  "_tgWhy": "4%: regas tariffs escalate with inflation and India's gas use should grow, but the Dahej contracts are re-priced from 2028 and terminal capacity in India is in surplus (MOSL 2%, Emkay 0%).",
+  "_fadeWhy": "Growth fades to 6% nominal as petchem revenue arrives; EBITDA margin to 13% (FY24-FY26 9.9-12.3%; FY29E 13.5%; petchem adds revenue at a mid-teens margin); capex to 3% of sales once petchem and Gopalpur are built; depreciation 2.5% of sales."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Hormuz reopens in Q3FY27, Qatar makes up lost cargoes, Dahej runs at ~90% of 22.5 mmtpa by FY28 (Emkay-like 1,075+ TBTU) and the tariff keeps escalating 5% through the 2028 renewal; Kochi reaches 40% with the pipeline.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1.3,
+   "fadeMarginTo": 14
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The force majeure lasts through FY27, offtakers re-contract Dahej at a ~10% lower tariff from 2028, trading gains vanish and the petchem plant is late and loss-making at start-up.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -1.6,
+   "fadeMarginTo": 11
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 9.5,
+      "bull": 10,
+      "bear": 8.5
+     },
+     "why": "How the street values Petronet (PL 10x FY28E, BOBCAPS 9.5x Jun-28E; MOSL and Emkay DCFs imply ~10-11x). Multiple derived in PETRONET.ctx.js: own one-year-forward P/E median since Apr-2021 x the gas peers' P/E move vs their five-year medians; synced by PETRONET.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 5,
+      "bull": 6,
+      "bear": 4.5
+     },
+     "why": "Own forward EV/EBITDA median since Apr-2021 x the peers' EV/EBITDA move (PETRONET.ctx.js); adds Sep-28E net cash."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 12-year FCFF at an 11.6% cost of equity, terminal growth 4%, plus net cash."
+    }
+   ]
+  }
+ }
+}

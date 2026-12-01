@@ -1,0 +1,75 @@
+{
+ "symbol": "AEGISLOG",
+ "asOf": "2026-09-30",
+ "industry": {
+  "lpg": "India imports roughly half of its LPG (cooking gas, plus industrial and autogas use), mostly from the Middle East; the shipping route runs through the Strait of Hormuz. Imports land at a handful of port terminals owned by the oil marketing companies (IOC, BPCL, HPCL) and third parties (Aegis, plus SHV/Super Gas and others). US cargoes on very large gas carriers (VLGCs) have been rising, which favours terminals with large static capacity that can unload a whole VLGC (Q1FY27 call).",
+  "war": "A war in the Middle East from late February 2026 disrupted Hormuz shipments; India's LPG supply was still 15-20% below pre-war levels in Aug-2026 (Q1FY27 call). Aegis's terminal throughput stalled (Q4FY26 flat, Q1FY27 -3% y/y), but its LPG distribution business, with its own sourcing JV, ullage and network, sold record volumes at margins of ~Rs17,000-18,000 per tonne against ~Rs3,500-4,500 before. JM Financial (Jun-2026) expected Hormuz disruption through H1FY27, partial resolution in Q3 and normal volumes by the year-end.",
+  "liquids": "Third-party tank storage at ports for chemicals, petroleum products and edible oils; contracted for months to years at fixed rental, with utilisation the main driver. Aegis and Vopak (via AVTL) are the largest independent operators; competitors include IMC, JSW Infrastructure and port-owned tanks.",
+  "policy": "Government initiatives promoting piped natural gas over LPG could moderate long-term LPG demand (MOSL, Aug-2026); JM Financial (Jun-2026) saw policies restricting some industrial LPG uses as supportive of margins. Kandla-Gorakhpur LPG pipeline (expected H1FY27) and the completed Jamnagar-Loni line improve evacuation from Kandla and Pipavav.",
+  "src": "Q4FY26 and Q1FY27 calls; MOSL 15-Aug-2026; JM Financial via Trade Brains 16-Jun-2026 and Whalesbook 11-Jun-2026"
+ },
+ "peers": {
+  "natural": ["GSPL", "PETRONET", "GAIL", "CONCOR", "AEGISVOPAK"],
+  "set": ["PETRONET", "GAIL", "CONCOR", "IGL", "MGL", "ATGL"],
+  "excluded": {
+   "AEGISLOG": "Self.",
+   "GSPL": "Gujarat State Petronet was amalgamated into the GSPC-group entity (now Gujarat Energy) in May-2026; its last Screener price is from May-2026, so it has no 30-Sep-2026 multiple (as in GAIL.ctx.js).",
+   "AEGISVOPAK": "Listed 2-Jun-2025 (Aegis's own subsidiary): no five-year P/E median. Shown as a sensitivity row on its own post-listing history.",
+   "GUJENERGY": "Distorted by the May-2026 GSPC-group merger (trailing P/E mixes pre-merger quarters with the merged company): -50% vs its median is a change of company, not a de-rating (as in GAIL.ctx.js and ATGL.ctx.js)."
+  },
+  "widened": ["IGL", "MGL", "ATGL"],
+  "subsets": { "natural": ["PETRONET", "GAIL", "CONCOR"], "gas": ["PETRONET", "GAIL", "IGL", "MGL", "ATGL"] },
+  "note": "The coordinator's natural set (GSPL, Petronet, GAIL, Concor, Aegis Vopak) leaves three usable names, the bare minimum, and one of them (Concor) is a rail container business. Per the brief's 'Thin peer sets' rule we widen to the oil-and-gas gas set already used for GAIL and ATGL (adding IGL, MGL, ATGL) and keep Concor as the infrastructure-logistics name. P/E (Aegis is valued on P/E) at the 30-Sep-2026 close vs each name's five-year median (Screener weekly from 30-Sep-2021; MGL's series starts May-2023). The natural three and the gas-only five are sensitivity rows."
+ },
+ "street": {
+  "coverage": "Notes found dated by 30-Sep-2026: Motilal Oswal (15-Aug-2026 result update, PDF read), JPMorgan (19-Aug-2026, press report: rating and target only), JM Financial (Jun-2026 after Q4, press reports; no Q1 update found). No other broker note dated Aug-Sep 2026 was found in public sources.",
+  "method": "MOSL values the stock on P/E: 35x Dec-27E EPS of Rs35.1. JPMorgan's and JM Financial's methods are not disclosed in our sources. Some brokers have used a sum of the parts with the AVTL stake at market; none in our sources did so in this cycle.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "short": "MOSL", "rating": "Neutral", "tp": 1230, "prevTp": 706, "date": "2026-08-15", "method": "P/E", "multiple": "35x", "earningsYear": "Dec-27E", "eps": "FY27E 33.9 / FY28E 35.6 (EBITDA Rs18.4 bn / Rs18.7 bn)", "thesis": "Q1 beat on gas distribution; raised distribution EBITDA/t to Rs6,000 (FY27E) and Rs5,000 (FY28E); 'valuations are not inexpensive' after the run-up; monitor PNG push and the US$5 bn capex funding", "standing": "Current", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/d2014d76_MORNING_INDIA-20260817-MOFSL-MI-PG068.pdf" },
+   { "broker": "JPMorgan", "short": "JPM", "rating": "Overweight", "tp": 1670, "date": "2026-08-19", "method": null, "multiple": null, "earningsYear": null, "eps": null, "thesis": "Overweight; target implies ~22% upside (press report; reasoning not given)", "standing": "Current", "src": "https://pro.edgex.exchange/en-US/news/article/aegis-logistics-jpmorgan-overweight-tristar" },
+   { "broker": "JM Financial", "short": "JM", "rating": "Buy", "tp": 1200, "prevTp": 935, "date": "2026-06-11", "method": null, "multiple": null, "earningsYear": null, "eps": "EBITDA estimates raised 36% (FY27E) and 15% (FY28E)", "thesis": "Exceptional distribution strength (~Rs15,000/t in Q4FY26); policies restricting industrial LPG use support margins; AVTL also Buy, Rs330", "standing": "Current (pre-Q1; no later note found)", "src": "https://tradebrains.in/aegis-logistics-vs-aegis-vopak-terminals-jm-financial-picks-its-favourite/" }
+  ],
+  "medianTp": 1230
+ },
+ "consensus": { "note": "S&P Global consensus (StockAnalysis, Jun-2026 data): 5 analysts, average target Rs966.6 - stale, pre-Q1. Not used.", "src": "https://stockanalysis.com/quote/bom/500003/forecast/" },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "categories": { "promoters": 58.1, "fii": 19.54, "dii": 3.6, "public": 18.77 },
+  "named": [["Huron Holdings Ltd (promoter, Chandaria family)", 31.67], ["Trans Asia Petroleum Inc (promoter, Chandaria family)", 26.43]],
+  "namedNote": "Named promoter holdings are from the AR FY26 (31-Mar-2026); the Jun-2026 promoter total is unchanged at 58.1%. Shareholders: 77,194 (Jun-2026).",
+  "pledge": "None disclosed",
+  "src": "Screener.in shareholding (BSE pattern, quarter ended 30-Jun-2026); AR FY26 standalone note on shareholders above 5%"
+ },
+ "stockEvents": [
+  ["Jun-2025", "AVTL IPO (Rs2,800 cr fresh issue at Rs235); Aegis diluted from 50.10% to 44.71%"],
+  ["Nov-2025 / Jan-2026", "Aegis Terminal Pipavav (96%) and 75% of Hindustan Aegis LPG moved into AVTL (HALPG for Rs1,031.77 cr)"],
+  ["Late Feb-2026", "Middle East war; LPG distribution margins jump"],
+  ["9-Jun-2026", "Q4FY26: PAT +43%; FY26 dividend Rs8.70"],
+  ["Aug-2026", "Q1FY27: attributable PAT Rs484 cr (+269%); stock hit ~Rs1,498 intraday; press reports of talks to buy Tristar (18-Aug)"],
+  ["30-Sep-2026", "Close Rs1,380.10 (52-week range ~Rs576-1,529)"]
+ ],
+ "moat": {
+  "terminals": "Port land and berth access is scarce and concession-based; Aegis has terminals at seven ports, the only third-party LPG terminal with rail evacuation, cryogenic capacity that can take whole VLGCs (Mangalore, Pipavav, Kandla), and an exclusive HPCL contract at Haldia to 2038.",
+  "distribution": "Integration (sourcing JV, own ullage, bottling, franchise network) let it supply when others could not in 2026; but LPG is a commodity and the oil companies dominate; pricing power outside a crisis was ~Rs4,000/t.",
+  "liquids": "Contracted storage at ~73-77% EBITDA margins, but Vopak, IMC and JSW compete for the same customers; growth comes from capacity, not price.",
+  "verdict": "A real infrastructure moat in port terminals (location, permits, rail and pipeline links), but the earnings surge of FY26-27 came from the distribution business, which has no moat beyond logistics reliability: its margin is a crisis premium until proven otherwise."
+ },
+ "critiques": {
+  "bull": ["Distribution volumes compounding ~50% a year on new cryogenic terminals; management sees Rs7,000/t as the new normal once VLGC freight savings replace the war premium", "US$5 bn capex pipeline (JNPA, Kandla, ammonia, Vadhavan) doubles the asset base by 2030; AVTL is self-funded", "Liquidity of ~Rs5,940 cr and a 0.6x gearing cap: a 'fortress balance sheet'", "Ammonia is a new platform with a take-or-pay anchor and Itochu as partner"],
+  "bear": ["Q4FY26-Q1FY27 margins (~Rs17,000/t) are a war premium; pre-war the business earned ~Rs3,600-4,300/t (FY25 and 9MFY26 averages)", "Logistics throughput has stalled for three quarters; terminals are the moat but grew slowest", "Minorities take a rising share: the terminals sit in AVTL (44.71%), so Aegis owns less than half of the asset base it reports", "At ~40x forward earnings the stock prices the windfall as permanent; MOSL calls it 'not inexpensive'"],
+  "src": "MOSL 15-Aug-2026; JM Financial Jun-2026; Q1FY27 call; GAM Research"
+ },
+ "gaps": [
+  "No broker note with a disclosed valuation method other than MOSL; JPMorgan's and JM Financial's methods and estimates are not in public sources.",
+  "Liquid and gas segment figures for FY22-FY23 are not reliably readable from the presentations we have; segments.json starts in FY24.",
+  "Named non-promoter holders above 1% for Jun-2026 are not in our sources (BSE pattern not read); Screener categories used.",
+  "Quarterly sourcing contribution and AGI EBITDA are not disclosed; the distribution margin includes them (management's own method).",
+  "AVTL's forward earnings are not published by the company; our minority estimates are built from AVTL's FY26 and Q1FY27 profit.",
+  "Ammonia margins and volumes: guidance only (Q4 call); no reported results by 30-Sep-2026."
+ ],
+ "conflicts": [
+  ["Q1FY27 profit", "Press reports cite Rs545 cr (consolidated, before minorities) and Rs484 cr (attributable). Both are right; we use Rs484 cr (EPS Rs13.80)."],
+  ["FY26 gas EBITDA", "Presentation Rs1,131 cr (normalised, before forex/hedging) vs AR segment EBIT + depreciation Rs1,093 cr. We use the presentation basis for segments and reconcile to Screener EBITDA with an 'unallocated' line."],
+  ["Distribution margin FY26", "Management says ~Rs7,000/t; management's own method on the reported numbers gives ~Rs8,170/t (includes sourcing)."]
+ ]
+}

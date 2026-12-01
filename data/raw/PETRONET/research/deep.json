@@ -1,0 +1,69 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "role": "India imports about half its gas as LNG. Petronet handles the largest share of it: Dahej alone sent out 833 TBTU in FY26 (~16 MMT). Competing terminals (Hazira, Dabhol, Mundra, Ennore, Dhamra, Chhara, Jafrabad) belong to Shell/TotalEnergies, GAIL, GSPC/Adani, IOC/HPCL and others; most run well below capacity, so new capacity at Dahej is not scarce in India as a whole. Dahej's edge is location and pipelines: six evacuation pipelines with ~35 mmtpa capacity (Emkay 27-Sep-2026).",
+  "crisis": "QatarEnergy declared force majeure from 28-Feb-2026 after the Strait of Hormuz closed in the US-Israel-Iran war; no Qatari cargo was loaded for Petronet in Q1FY27 (one stranded cargo arrived 19-Jun-2026). The FM is declared month by month. Spot LNG spiked to ~US$25/mmBtu, then US$15-17 by May (Q4FY26 call). Offtakers (GAIL, IOC, BPCL, GSPC, Torrent) replaced about two-thirds of the lost volume with cargoes from the US, Oman, Africa and portfolio players; Indian gas demand fell only ~2% y/y in Jul-Aug-2026 (Emkay).",
+  "tariff": "Regas tariffs are contractual, not regulated: Dahej ~Rs69/mmBtu and Kochi ~Rs98/mmBtu in Q1FY27, historically escalated ~5% a year (Kochi +5% from Apr-2026). The street debates whether the 2028 Qatar renewal and offtaker re-contracting will cut the Dahej tariff: MOSL assumes -5% in FY28; management says it will not fall below the prevailing level and talks will close in 2-3 quarters; Emkay notes Petronet is open to discounted rates on new capacity.",
+  "src": "Q4FY26 call (5-May-2026), Q1FY27 call (13-Aug-2026), PL 13-Aug-2026, Emkay 27-Sep-2026, MOSL 28-Sep-2026 (via DSIJ)"
+ },
+ "peers": {
+  "set": ["GAIL", "IGL", "MGL", "ATGL", "GUJENERGY", "GSPL"],
+  "excluded": {
+   "PETRONET": "Self.",
+   "GSPL": "Gujarat State Petronet was amalgamated into Gujarat Gas (now Gujarat Energy) in May-2026; its last Screener price is in May-2026, so it has no 30-Sep-2026 multiple.",
+   "GUJENERGY": "Distorted: Gujarat Gas absorbed GSPC, GSPL and GSPC Energy in May-2026 and was renamed Gujarat Energy; its trailing multiples on 30-Sep mix pre-merger earnings with the merged company (a change of company, not a de-rating). Shown as a sensitivity row, as in GAIL.ctx.js and ATGL.ctx.js."
+  },
+  "notInSet": { "GSPLTRANS": "GSPL Transmission first traded on 30-Sep-2026: no history." },
+  "subsets": { "cgd": ["IGL", "MGL", "ATGL"], "gail": ["GAIL"] },
+  "widened": ["ONGC", "OIL", "IOC", "BPCL", "COALINDIA", "RELIANCE", "MRPL", "CHENNPETRO"],
+  "note": "The brief's gas set less Petronet itself. Four usable names (GAIL, IGL, MGL, ATGL) meets the minimum of three, so no widening in the base (same conclusion as the GAIL and ATGL initiations); the wider oil-and-gas set and the set with Gujarat Energy are sensitivity rows. P/E move = trailing P/E at the 30-Sep-2026 close vs each name's five-year median (Screener weekly, from 30-Sep-2021)."
+ },
+ "street": {
+  "coverage": "Notes dated 13-Aug to 28-Sep-2026 (Q1FY27 results, a Kochi site visit and company updates). Five brokers with targets standing at 30-Sep-2026; Nomura's Buy/Rs340 dates from Mar-2026 (pre-Q4) and is shown as stale.",
+  "method": "Split: P/E on FY28E/Jun-28E (PL 10x, BOBCAPS 9.5x) or DCF (MOSL: WACC 11.5%, g 2%, petchem at 0.5x FY29E book; Emkay: Ke 12.1%, g 0%, implied 10.9x FY28E). HSIE (REDUCE) does not state its method in the note we have. Implied range ~9.5-11x one-year-forward EPS.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "short": "MOSL", "rating": "BUY", "tp": 362, "date": "2026-09-28", "method": "DCF (WACC 11.5%, terminal growth 2%; 5% Dahej tariff cut in FY28 then +4% a year; petchem at 0.5x FY29E P/B)", "multiple": "DCF (11.6x FY27E P/E at Rs277)", "earningsYear": "DCF", "eps": "Adj. PAT FY27E Rs3,580 cr / FY28E Rs3,740 cr (EPS ~23.9 / ~24.9)", "thesis": "Third-party cargoes cushion the Qatar FM; Kochi can reach ~40% use in 2-3 years; tariff-cut fears overdone", "standing": "Current", "src": "https://insights.dsij.in/markets/reports/report-details/petronet-lng-ltd/45595" },
+   { "broker": "Emkay Global", "short": "Emkay", "rating": "BUY", "tp": 360, "date": "2026-09-27", "method": "DCF on Sep-27E (Ke 12.1%, beta 0.86, terminal growth 0%)", "multiple": "Implied 10.9x FY28E", "earningsYear": "FY28E", "eps": "FY27E 27.4 / FY28E 33.5 / FY29E 32.7", "thesis": "Kochi visit: demand steady, Q2 volumes better than Q1, volumes surge once Hormuz reopens; natural hedge via trading margins; FY28E volume 20.8 mmt", "standing": "Current", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/bc619fe5_PLNG%20Company%20Update_270926_Others.pdf" },
+   { "broker": "Prabhudas Lilladher", "short": "PL", "rating": "ACCUMULATE", "tp": 302, "prevTp": 297, "date": "2026-09-26", "method": "10x FY28E EPS (Rs30.2)", "multiple": "10.0x P/E", "earningsYear": "FY28E", "eps": "FY27E 25.7 / FY28E 30.2", "thesis": "Third-party volume offsets Qatar loss; Dahej 68%/Kochi 24% in FY27E, 73%/30% FY28E; third jetty delayed to FY28", "standing": "Current", "src": "https://plindia.com/ResReport/PLNG-26-9-26-PL.pdf" },
+   { "broker": "BOB Capital Markets", "short": "BOBCAPS", "rating": "HOLD", "tp": 297, "prevTp": 292, "date": "2026-08-13", "method": "9.5x P/E on Jun-28E EPS", "multiple": "9.5x P/E", "earningsYear": "Jun-28E", "eps": "FY27E 22.3 / FY28E 30.3", "thesis": "Normalisation of Qatar supply will take time; petchem capex intensity a near-term concern", "standing": "Current", "src": "https://www.barodaetrade.com/Reports/PetronetLNG-Q1FY27ResultReview13Aug26-Research.pdf" },
+   { "broker": "HDFC Securities", "short": "HSIE", "rating": "REDUCE", "tp": 280, "prevTp": 273, "date": "2026-09-28", "method": "Not stated in the note (implied ~11.2x FY28E EPS)", "multiple": "n.a.", "earningsYear": "FY28E", "eps": "FY27E 27.6 / FY28E 25.1 / FY29E 26.0", "thesis": "Shift from secure long-term contracts to volatile tolling; ~Rs30,000 cr capex turns net cash into net debt by FY30E; ROIC 24.7% to ~13.4%", "standing": "Current", "src": "https://www.hdfcsec.com/hsl.docs/Petronet%20LNG%20-%20Update%20-%20Sep26%20-%20HSIE-202609281558088829665.pdf" },
+   { "broker": "Nomura", "short": "Nomura", "rating": "BUY", "tp": 340, "prevTp": 370, "date": "2026-03", "method": "n.a. in our sources", "multiple": "", "earningsYear": "", "eps": "", "thesis": "Cut after the Qatar force majeure", "standing": "Stale (Mar-2026, before Q4FY26); not in the median", "src": "https://www.businesstoday.in/markets/stocks/story/petronet-lng-oncg-gail-hpcl-bpcl-ioc-oil-india-shares-target-prices-519132-2026-03-05" }
+  ],
+  "consensus": "HSIE (28-Sep-2026, Bloomberg): consensus FY27E EBITDA Rs5,450 cr / EPS 25.0; FY28E EBITDA Rs6,400 cr / EPS 28.1."
+ },
+ "ownership": {
+  "asOf": "Jun-2026 categories (Screener/BSE); named holders from the Mar-2026 shareholding pattern (company website)",
+  "promoter": 50, "fii": 26.27, "dii": 13.68, "public": 10.05,
+  "named": [["GAIL (India)", 12.5], ["ONGC", 12.5], ["Indian Oil", 12.5], ["BPCL", 12.5], ["SBI PSU Fund", 4.21], ["DSP Regular Savings Fund", 2.59], ["Kotak Nifty Midcap 150 Index Fund", 2.15], ["Government Pension Fund Global (Norway)", 1.36], ["Seafarer Overseas Growth & Income Fund", 1.13]],
+  "note": "No single controlling shareholder: four state companies hold 12.5% each and are also its main customers (they book the regas capacity and buy the Qatar gas). Screener's Jun-2026 'Public' 10.05% and 419,783 shareholders at Sep-2026 are not used (filed after the as-of date).",
+  "src": "https://www.petronetlng.in/documents/d/pertonetlng/sp31032026-pdf"
+ },
+ "stockEvents": [
+  ["2026-02-27", "Rs323.4 weekly close, near the 52-week high (Rs326) as Dahej ran above 100%", "Screener weekly"],
+  ["2026-03-04", "Shares fall ~9-12% in a day after Petronet's force majeure notice to QatarEnergy", "https://www.businesstoday.in/amp/markets/stocks/story/petronet-lng-shares-plunge-12-gail-gspl-mgl-gujarat-gas-drop-up-to-6-heres-why-519081-2026-03-04"],
+  ["2026-03-27", "Rs246.2 weekly close, the low of the year", "Screener weekly"],
+  ["2026-08-14", "Rs282.6 after the Q1FY27 beat (EBITDA +32% y/y on trading and inventory gains)", "Screener weekly"],
+  ["2026-09-30", "Rs284.50 close (as-of price)", "NSE close"]
+ ],
+ "moat": { "verdict": "Narrow", "why": "Dahej is the best-connected LNG terminal in India and has run at 90-100% for most of the decade, while rival terminals idle; its customers are also its owners and have long-term regas contracts with use-or-pay clauses. But regas tariffs are negotiated, not regulated, and the customers who book the capacity sit on its board; India has surplus terminal capacity; and the 2028 re-contracting is exactly when that bargaining power gets tested. Kochi shows what happens without pipelines: 20-26% use for a decade." },
+ "critiques": [
+  "Earnings in Q4FY26-Q1FY27 were flattered by one-offs: a Rs496 cr net use-or-pay provision reversal (Q4) and Rs494 cr of trading and inventory gains (Q1). Underlying EBITDA per mmBtu was ~Rs50 in Q1FY27, not Rs74.",
+  "The petchem project (Rs20,685 cr, more than the whole Rs15,972 cr gross block of FY26) changes the company: a regas utility becomes a commodity propylene producer, funded by the cash pile that today earns ~6.8%. Returns are undisclosed.",
+  "Use-or-pay is enforced softly: CY22 dues were collected in FY26, four years late; CY23-25 dues of Rs707 cr remain open with Rs307 cr provided.",
+  "Customers are shareholders: tariff and use-or-pay negotiations are with GAIL, IOC, BPCL and ONGC, which hold 50% and nominate directors."
+ ],
+ "gaps": [
+  "Jun-2026 named shareholders: the company's Jun-2026 pattern was not available to our tool; Mar-2026 names used.",
+  "HSIE's valuation method and Nomura's post-Q1 view are not in our sources; Kotak, ICICI Securities, Nuvama, Jefferies, Morgan Stanley post-Q1 targets not found.",
+  "Split of FY21-FY23 volumes into sales vs regas not compiled (FY24-FY26 from the annual reports).",
+  "Date of the Qatar contract renewal (to 2048, FOB to DES) not in our dated sources; HSIE (28-Sep-2026) describes it.",
+  "Petchem equity IRR, propane contracts and polypropylene offtake not disclosed by 30-Sep-2026; we include no petchem EBITDA before FY30.",
+  "Whether Hormuz traffic and Qatari loadings had resumed by 30-Sep-2026: the late-September notes (Emkay, HSIE) still describe the force majeure as in place."
+ ],
+ "conflicts": [
+  "Petchem spend to date: PL quotes Rs4.7 bn spent (13-Aug-2026, likely Q1 spend) while HSIE says Rs27-28 bn by Q1FY27 (probably commitments incl. advances). The Q1 call gives Rs472 cr for the quarter; FY26 petchem was ~Rs1,650 cr incl. advances and CWIP (Q4FY26 call).",
+  "Petchem commissioning: mid-FY29 (HSIE, Emkay, PL) vs 'on schedule' (company); we assume no contribution before FY30.",
+  "Q1FY27 PAT: standalone Rs1,133 cr (company) vs consolidated Rs1,137 cr (Screener) vs Rs1,137.1 cr reported by BOBCAPS as Rs11,371 mn."
+ ]
+}
