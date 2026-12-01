@@ -1,0 +1,616 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for ITC (consolidated, Rs crore). Segment build on reported segment results, which are PBIT (after depreciation): each segment's 'adjEbitda' field carries segment EBIT. Depreciation is added back through 'unallocated' (= corporate costs net of unallocated income LESS group depreciation), so the engine's EBITDA = sum of segment EBIT - corporate costs + depreciation, and its EBIT = sum of segment EBIT - corporate costs (checked in ITC.ctx.js). Cigarette revenue is net of excise duty/NCCD on sales. Minorities (Surya Nepal, ~1.2% of PBT) sit in the tax rate; tools/authoring/ITC.patch.js puts Net Profit on the attributable basis.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cig",
+   "name": "FMCG - Cigarettes",
+   "driverLabel": "Net revenue",
+   "marginLabel": "EBIT",
+   "base": 32103.7,
+   "growth": [
+    -13.097,
+    13.5974,
+    7.1
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    65.2,
+    69,
+    69.3
+   ],
+   "hist": {
+    "driver": "cigNet",
+    "revenue": "cigNet",
+    "adjEbitda": "cigEbit"
+   },
+   "_why": "Net revenue = volume x net realisation per stick (businessLines.cig). FY27E: volume -6% (Q1 -5%; a deeper Q2 as the remaining 12-13% price increases land, per ICICI Direct; recovery by Q4) and net realisation -7.6% (ITC absorbed part of the ~35% tax increase: Q1 consolidated net cigarette revenue -22%, standalone -25%). FY28E: volume +2% on a low base, realisation +11.4% (full-year effect of the FY27 price increases restoring pre-hike EBIT/stick, plus ~3% cost-led pricing). FY29E: volume +2%, realisation +5%. Base = FY26 on the on-sales basis (Rs32,104 cr; see company.json fy26.cigNetBasis).",
+   "_revWhy": "Driver is net revenue itself.",
+   "_marginWhy": "EBIT margin on net revenue: FY21-FY25 71-74%, FY26 69.3% (on-sales basis), Q1FY27 60.9% consolidated (62.5% standalone). FY27E 65.2% = Q1 Rs3,770 cr then ~Rs4,300 / 4,900 / 5,250 cr as staggered price increases restore EBIT/stick by Q4 (JM, ICICI Direct); FY28E 69.0% (pre-hike EBIT/stick on lower volumes); FY29E 69.3%."
+  },
+  {
+   "key": "fmcg",
+   "name": "FMCG - Others",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBIT",
+   "base": 24321.55,
+   "growth": [
+    13,
+    11,
+    11
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    7.4,
+    8,
+    8.5
+   ],
+   "hist": {
+    "driver": "fmcgRev",
+    "revenue": "fmcgRev",
+    "adjEbitda": "fmcgEbit"
+   },
+   "_why": "FY26 +10.5% (consolidated), Q1FY27 +15% consolidated (+12% standalone, +16% ex-staples), helped by Sproutlife (Yoga Bar) consolidated from 1-Apr-2026. FY27E +13%, then +11% a year (FY20-FY26 CAGR 11%, FAQ Q8).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "EBIT margin FY24 8.5%, FY25 7.2% (input inflation), FY26 7.45%, Q1FY27 7.2% consolidated; segment EBITDA margin ~10% (D&A ~2.5% of revenue). FY27E 7.4% (West Asia input inflation in Q2 per PL/MOSL), 8.0%, 8.5% as scale and premium mix help; still far below FMCG peers."
+  },
+  {
+   "key": "agri",
+   "name": "Agri Business",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBIT",
+   "base": 20787.33,
+   "growth": [
+    -6,
+    8,
+    8
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    7,
+    7.4,
+    7.5
+   ],
+   "hist": {
+    "driver": "agriRev",
+    "revenue": "agriRev",
+    "adjEbitda": "agriEbit"
+   },
+   "_why": "Includes inter-segment leaf and wheat (Rs8,301 cr FY26). Q1FY27 -16% (West Asia disruption, wheat timing, weak leaf demand); FY27E -6%, then +8% (FY20-FY26 CAGR 12%).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "EBIT margin FY24 7.9%, FY25 7.6%, FY26 7.6%, Q1FY27 4.4% (seasonally low, wheat-heavy). 7.0% / 7.4% / 7.5%."
+  },
+  {
+   "key": "paper",
+   "name": "Paperboards, Paper & Packaging",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBIT",
+   "base": 8768.58,
+   "growth": [
+    30.3,
+    14.6,
+    7
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    8.4,
+    9,
+    9.5
+   ],
+   "hist": {
+    "driver": "paperRev",
+    "revenue": "paperRev",
+    "adjEbitda": "paperEbit"
+   },
+   "_why": "Organic +7% / +6% / +7% (Q1FY27 +9%) plus Century Pulp and Paper from 1-Aug-2026 (Rs3,063 cr revenue in FY26): ~Rs2,040 cr in FY27E (8 months), ~Rs3,150 cr in FY28E.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "EBIT margin FY23 25.3% (peak), FY25 10.5%, FY26 8.6%, Q1FY27 9.5% (MIP support, softer wood). Blended 8.4% / 9.0% / 9.5% with CPP assumed at ~5% (not disclosed) and ITC's own mills recovering toward 10-11%."
+  },
+  {
+   "key": "oth",
+   "name": "Others (ITC Infotech, hotel, fresh food)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBIT",
+   "base": 5036.23,
+   "growth": [
+    10,
+    10,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    13,
+    13,
+    13
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbit"
+   },
+   "_why": "FY26 +17.4% (ITC Infotech, Fresh Food GMV doubling); 10% a year.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "FY25 15.6%, FY26 13.3% (fresh-food start-up costs); 13%."
+  },
+  {
+   "key": "elim",
+   "name": "Inter-segment eliminations",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBIT",
+   "base": -10256.48,
+   "growth": [
+    -3,
+    7,
+    7
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elimRev",
+    "revenue": "elimRev",
+    "adjEbitda": null
+   },
+   "_why": "Mainly Agri's leaf and wheat to Cigarettes and Foods, Paper's packaging to Cigarettes. -3% in FY27E with lower cigarette volumes, then +7%.",
+   "_revWhy": "Negative segment (engine has no elimination line).",
+   "_marginWhy": "Zero (FY26 elimination of results -Rs38 cr sits in corporate costs)."
+  },
+  {
+   "key": "oor",
+   "name": "Other operating revenue",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBIT",
+   "base": 655.12,
+   "growth": [
+    5,
+    5,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "oorRev",
+    "revenue": "oorRev",
+    "adjEbitda": null
+   },
+   "_why": "Revenue from operations less segment gross revenue (export incentives, scrap etc.): FY25 Rs670 cr, FY26 Rs655 cr.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Zero: its profit is inside segment results."
+  },
+  {
+   "key": "stock",
+   "name": "Excise in Q4FY26 stock build (one-off)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBIT",
+   "base": -2547.6,
+   "growth": [
+    -99.999,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "stockAdj",
+    "revenue": "stockAdj",
+    "adjEbitda": null
+   },
+   "_why": "Bridges the cigarette on-sales base to the P&L: FY26 excise expense includes ~Rs2,548 cr carried in the step-up of excise-inclusive finished-goods stock (company.json fy26.cigNetBasis). Zero in forecasts in effect: growth is set to -99.999% (Rs0.03 cr left) because the Excel model divides by the driver and a zero driver gives #DIV/0!.",
+   "_revWhy": "Reconciling item.",
+   "_marginWhy": "Zero: the matching inventory credit sits in costs, so EBITDA is unaffected."
+  }
+ ],
+ "businessLines": {
+  "_why": "Cigarette net revenue = volume x net realisation per stick (indexed; ITC does not disclose absolute volumes).",
+  "cig": {
+   "base": 32103.7,
+   "volumeGrowth": [
+    -6,
+    2,
+    2
+   ],
+   "realisationGrowth": [
+    -7.55,
+    11.37,
+    5
+   ]
+  }
+ },
+ "unallocated": [
+  -346,
+  -487,
+  -542
+ ],
+ "_unallocLabel": "Corporate costs less group depreciation (segment results are after depreciation)",
+ "_unallocWhy": "Corporate costs net of unallocated income on the Screener EBITDA basis: FY26 Rs1,471 cr (= sum of segment results Rs27,066 cr - (EBITDA Rs27,306 cr - depreciation Rs1,711 cr); includes the Rs1,282 cr unallocated line, -Rs38 cr eliminations and ~Rs151 cr of other income inside segment/unallocated results). FY27E-29E Rs1,560 / 1,650 / 1,745 cr (+6%), less depreciation Rs1,906 / 2,137 / 2,287 cr (4.9% of average gross block, as the engine computes it).",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "corporateCosts": [
+  1560,
+  1650,
+  1745
+ ],
+ "capex": [
+  6450,
+  3000,
+  3100
+ ],
+ "_capexWhy": "Organic capex FY25 Rs2,611 cr, FY26 Rs2,752 cr (segment note). FY27E Rs6,450 cr = Rs2,800 cr organic + Rs3,498 cr Century Pulp and Paper (completed 1-Aug-2026) + ~Rs150 cr FMCG stake tranches (Mother Sparsh, Ample Foods, Sproutlife); the engine has no acquisition line, so acquisitions sit in capex (cash leaves treasury either way). FY28E-29E Rs3,000-3,100 cr (ICML equipment lines, paperboard value-added capacity; no numeric guidance).",
+ "depRateOnGrossBlock": 4.9,
+ "_depWhy": "FY26 depreciation Rs1,711 cr = 4.94% of average gross block (Rs34,655 cr, Screener); Q1FY27 Rs428 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero: other income is built from parts in otherIncome (see _otherIncomeWhy and ITC.ctx.js).",
+ "otherIncome": [
+  2434,
+  2429,
+  2596
+ ],
+ "_otherIncomeWhy": "Treasury income + associates + other items. FY26: treasury income Rs2,287 cr (segment note) on ~Rs32,000 cr average interest-earning treasury = ~7.1%; other items ~Rs139 cr; associates Rs377 cr (ITC Hotels Rs336 cr). FY27E: 7.0% on ~Rs26,500 cr time-weighted net treasury (Rs10,024 cr final dividend in Jul-2026 and Rs3,498 cr for CPP on 1-Aug-2026) = Rs1,855 cr + other Rs140 cr + associates Rs439 cr (39.85% of ITC Hotels' FY27E PAT Rs989 cr from the GAM ITC Hotels model = Rs394 cr, + Rs45 cr others). FY28E: Rs1,785 + 145 + 499 cr; FY29E: Rs1,890 + 150 + 556 cr. Q1FY27 actual Rs742 cr (before the dividend and CPP outflows).",
+ "interest": [
+  150,
+  120,
+  120
+ ],
+ "_interestWhy": "FY26 Rs85 cr (leases + Rs2,100 cr working-capital demand loan taken in Q4), Q1FY27 Rs40 cr.",
+ "taxRate": [
+  26,
+  26,
+  26
+ ],
+ "_taxWhy": "Tax plus minorities (no minority line in the engine). FY26 before exceptional items: tax Rs7,015 cr on PBT Rs28,325 cr = 24.8% (associates' share is post-tax); minorities Rs329 cr = 1.2% of PBT. 26.0%.",
+ "payout": [
+  90,
+  90,
+  90
+ ],
+ "_payoutWhy": "Policy 80-85% of standalone PAT; FY26 DPS Rs14.50 = 88% of consolidated EPS (Rs16.51). 90% as EPS dips and ITC protects the dividend (JM FY27E DPS Rs13.0; MOSL 90%).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6.5,
+  "fadeMarginTo": 29,
+  "fadeCapexPctTo": 3.5,
+  "depPctOfSales": 2.3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free consumer staple with a large treasury: 0.8, cost of equity 11.3%.",
+  "_tgWhy": "5% nominal: flat-to-low cigarette volumes with pricing, FMCG growing faster.",
+  "_fadeGrowthWhy": "Revenue growth fades to 6.5%.",
+  "_fadeMarginWhy": "EBITDA margin drifts from ~30.7% (FY29E) to 29% as lower-margin FMCG gains share.",
+  "_fadeCapexWhy": "3.5% of revenue (FY26 3.5%).",
+  "_depWhy": "FY29E depreciation ~2.3% of revenue."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Illicit trade stays contained: volumes fall ~4% in FY27 and grow ~4% after, EBIT/stick is restored a quarter early; FMCG-Others compounds at ~13-15% with margins nearing 9%; paper recovers with anti-dumping duty; segment multiples at the top quartile of their peers after the same sector moves.",
+   "fadeMarginTo": 31,
+   "segments": {
+    "cig": {
+     "growthDelta": 2,
+     "marginDelta": 1
+    },
+    "fmcg": {
+     "growthDelta": 2,
+     "marginDelta": 0.5
+    },
+    "agri": {
+     "growthDelta": 2,
+     "marginDelta": 0.3
+    },
+    "paper": {
+     "growthDelta": 2,
+     "marginDelta": 0.5
+    },
+    "oth": {
+     "growthDelta": 2,
+     "marginDelta": 0
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The tax shock feeds illicit trade as after FY13-FY17: volumes fall ~10% in FY27 and barely recover, ITC keeps absorbing tax (EBIT margin 3 points lower); FMCG input inflation lingers; Century Pulp and the paper cycle disappoint; segment multiples at the bottom quartile.",
+   "fadeMarginTo": 26,
+   "segments": {
+    "cig": {
+     "growthDelta": -4,
+     "marginDelta": -3
+    },
+    "fmcg": {
+     "growthDelta": -3,
+     "marginDelta": -0.8
+    },
+    "agri": {
+     "growthDelta": -4,
+     "marginDelta": -0.5
+    },
+    "paper": {
+     "growthDelta": -4,
+     "marginDelta": -1.5
+    },
+    "oth": {
+     "growthDelta": -3,
+     "marginDelta": -1
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "taxForPe": 25.17,
+  "parts": [
+   {
+    "name": "FMCG - Cigarettes",
+    "seg": "cig",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBIT x (1 - 25.17% tax) x P/E 12.5x (bull 14.5x, bear 11x)",
+    "multiple": {
+     "base": 9.3538,
+     "bull": 10.8503,
+     "bear": 8.2313
+    },
+    "pe": {
+     "base": 12.5,
+     "bull": 14.5,
+     "bear": 11
+    },
+    "note": "P/E derived from Godfrey Phillips and VST Industries (ITC.val.js); stored multiple = P/E x 0.7483 because the metric is pre-tax EBIT."
+   },
+   {
+    "name": "FMCG - Others",
+    "seg": "fmcg",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBIT x (1 - 25.17% tax) x P/E 36x (bull 38.5x, bear 31.5x)",
+    "multiple": {
+     "base": 26.9388,
+     "bull": 28.8096,
+     "bear": 23.5715
+    },
+    "pe": {
+     "base": 36,
+     "bull": 38.5,
+     "bear": 31.5
+    },
+    "note": "P/E derived from the FMCG peer set x the -27.4% FMCG factor (ITC.val.js); stored multiple = P/E x 0.7483 because the metric is pre-tax EBIT."
+   },
+   {
+    "name": "Agri Business",
+    "seg": "agri",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBIT x (1 - 25.17% tax) x P/E 11x (bull 17x, bear 9.5x)",
+    "multiple": {
+     "base": 8.2313,
+     "bull": 12.7211,
+     "bear": 7.1089
+    },
+    "pe": {
+     "base": 11,
+     "bull": 17,
+     "bear": 9.5
+    },
+    "note": "P/E derived from LT Foods and KRBL (AWL excluded) (ITC.val.js); stored multiple = P/E x 0.7483 because the metric is pre-tax EBIT."
+   },
+   {
+    "name": "Paperboards, Paper & Packaging",
+    "seg": "paper",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBIT x (1 - 25.17% tax) x P/E 10.5x (bull 14.5x, bear 6.5x)",
+    "multiple": {
+     "base": 7.8572,
+     "bull": 10.8503,
+     "bear": 4.864
+    },
+    "pe": {
+     "base": 10.5,
+     "bull": 14.5,
+     "bear": 6.5
+    },
+    "note": "P/E derived from JK Paper, West Coast Paper and TNPL (ITC.val.js); stored multiple = P/E x 0.7483 because the metric is pre-tax EBIT."
+   },
+   {
+    "name": "Others (ITC Infotech, hotel, fresh food)",
+    "seg": "oth",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBIT x (1 - 25.17% tax) x P/E 19x (bull 21x, bear 18x)",
+    "multiple": {
+     "base": 14.2177,
+     "bull": 15.7143,
+     "bear": 13.4694
+    },
+    "pe": {
+     "base": 19,
+     "bull": 21,
+     "bear": 18
+    },
+    "note": "P/E derived from the §7c IT peer set (ITC.val.js); stored multiple = P/E x 0.7483 because the metric is pre-tax EBIT."
+   },
+   {
+    "name": "Corporate costs (net of unallocated income)",
+    "adj": {
+     "base": -18628,
+     "bull": -21622,
+     "bear": -16255
+    },
+    "metricLabel": "Sep-28E Rs1698 cr x (1 - 25.17%) x EBIT-weighted segment P/E (14.7x base)",
+    "note": "Capitalised at the blended segment multiple."
+   },
+   {
+    "name": "Minority interests (Surya Nepal and others)",
+    "adj": {
+     "base": -4318,
+     "bull": -5009,
+     "bear": -3800
+    },
+    "metricLabel": "Sep-28E minorities Rs345 cr (1.16% of PBT, FY26) x cigarette P/E",
+    "note": "Deducted because the segments are valued at 100% (§7c SOTP minorities rule); Surya Nepal is mostly cigarettes."
+   },
+   {
+    "name": "ITC Hotels: 39.85% stake at 30-Sep-2026 market value less 20%",
+    "adj": {
+     "base": 10898,
+     "bull": 10898,
+     "bear": 10898
+    },
+    "metricLabel": "83.0 cr shares x Rs164.13 x 0.8",
+    "note": "Listed-stake rule (§7c: BAJAJ-AUTO / M&M precedent)."
+   },
+   {
+    "name": "EIH and HLV stakes at 30-Sep-2026 market value less 20%",
+    "adj": {
+     "base": 2457,
+     "bull": 2457,
+     "bear": 2457
+    },
+    "metricLabel": "EIH 10.09 cr shares x Rs301.1; HLV 5.34 cr x Rs6.41; x 0.8",
+    "note": "Quoted equity held at fair value through OCI (AR FY26 note 4)."
+   },
+   {
+    "name": "Net cash and investments at Sep-28E",
+    "netCash": true,
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "1/2 Mar-28E + 1/2 Mar-29E (engine treasury: cash + investments - borrowings)",
+    "note": "Includes strategic stakes at book, removed in the next line."
+   },
+   {
+    "name": "Less: strategic stakes carried at book inside net cash",
+    "adj": {
+     "base": -9057,
+     "bull": -9057,
+     "bear": -9057
+    },
+    "metricLabel": "Mar-26 book Rs8079 cr (equity-method associates incl. ITC Hotels Rs4,645 cr; EIH, HLV at fair value) + undistributed associate profits to Sep-28E Rs978 cr",
+    "note": "Avoids counting ITC Hotels, EIH and HLV twice."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (segment P/E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values ITC: 5 of the 6 brokers that disclose a method use a SOTP (ICICI Direct, PL, Emkay, MOSL, Nomura)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E (whole company)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 17,
+      "bull": 20,
+      "bear": 12
+     },
+     "why": "Own one-year-forward P/E median since Apr-2021 (23.7x, EPS before exceptional items, consistent through the demerger) x (1 - 27.4% FMCG factor); bull/bear = own 75th/25th percentiles after the same move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Ten-year FCFF at an 11.3% cost of equity, 5% terminal growth, plus net cash."
+    }
+   ]
+  }
+ }
+}
