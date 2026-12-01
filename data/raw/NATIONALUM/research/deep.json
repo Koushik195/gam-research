@@ -1,0 +1,291 @@
+{
+ "symbol": "NATIONALUM",
+ "asOf": "2026-09-30",
+ "_meta": {
+  "note": "Only sources published on or before 30-Sep-2026. Broker notes read in full (PDF): Motilal Oswal and PL Capital (both 3-Aug-2026). Others from dated secondary sources: Antique (Business Today, 24-Jun and 17-Sep-2026), Axis Securities (AlCircle 6-May-2026; Trendlyne), ICICI Securities (Moneycontrol via TradingView; Trendlyne 2-May-2026), Emkay (Trendlyne 1-May-2026). Notes dated after 30-Sep-2026 (Q2FY27 updates of 3-4 Nov-2026) are excluded."
+ },
+ "industry": {
+  "aluminium": "Global aluminium production and consumption were 74.62 Mt and 74.46 Mt in FY26 (CRU, Jul-2026); CRU sees Q2FY27 consumption (19.14 Mt) above production (18.63 Mt). Global inventories are historically low (~0.26 Mt in NALCO's Aug-2026 deck). The 2026 Middle East war disrupted Gulf smelters: LME averaged $3,601/t in Apr-2026 and $3,670 in May, then $3,459 (Jun), $3,154 (Jul) and ~$3,250 (Aug). NALCO expects $3,000-3,200 for the rest of FY27 as Gulf smelters return by Q4FY27 (deficit ~0.88 Mt); Chinese exports (+222%) and Indonesia ease the tightness.",
+  "alumina": "Alumina is a separately traded, much more volatile product. Global production and consumption were 144.1 Mt and 143.0 Mt in 2025 and are projected at 143.6 Mt and 142.0 Mt in 2026 (CRU, May-2026): a surplus. NALCO's realisation (FOB) went from $358/t (FY24) to $595/t (FY25, Guinea bauxite disruption) and back to $376/t (FY26); Q1FY27 ~$323-330 and Q2FY27 guided ~$370 after temporary refinery curtailments in Russia (Rusal) and China (red-mud issues) and higher Guinea bauxite prices. Management sees alumina at 11-12% of LME over time (it used to be 14-15%). Indonesia's new refineries add supply.",
+  "india": "India produced 4.29 Mt of primary aluminium in FY26 and consumed 6.12 Mt including imports and scrap (FY22: 4.03 Mt and 3.9 Mt): demand has outgrown domestic primary supply every year. Electrical uses take 48% of Indian demand, transport 15%, building 13%. NITI Aayog projects 6-8% a year demand growth to 2030 (NALCO Aug-2026 deck). Primary producers are Vedanta's aluminium arm (VAML), Hindalco and NALCO.",
+  "costs": "Smelting is power-hungry (NALCO generated 6,953 MU for 472 kt of metal in FY26, ~14.7 MWh a tonne): NALCO's 1,200 MW captive plant burns ~8.7 Mt of coal a year (FY26: 4.0 Mt captive at ~Rs1,600/t landed, the rest linkage at Rs1,600-1,700 and e-auction at Rs3,500-3,600). Refining needs bauxite, caustic soda (Rs42,000/t in FY26, ~Rs49,000 in Q2FY27), coal and fuel oil (Rs46,000 -> Rs75,000/t); smelting also needs calcined petroleum coke (Rs44,000 -> Rs66-70,000/t), pitch and aluminium fluoride.",
+  "src": "NALCO Q1FY27 deck pp8-10 (3-Aug-2026, citing CRU, RBI/PIB, Ministry of Mines, NITI Aayog); Q1FY27 and Q4FY26 calls; Sep-2026 investor deck p13; AR FY26 MD&A"
+ },
+ "competition": "NALCO is the smallest of India's three primary producers by metal (0.46 Mtpa vs Hindalco ~1.3 Mt and VAML, the largest) but the only large merchant seller of alumina: it exports ~1.3 Mt a year (60-70% to the Middle East in Q1FY27). It has no downstream rolling business of scale (rolled products ~2,000 t a month) and sells most metal as ingots, billets and wire rods. Its edge is cost: owned bauxite, a high-yield refinery and captive coal. Its weakness: no growth in metal until the new smelter (end-2030) and dependence on two prices it does not control.",
+ "peers": {
+  "_note": "Non-ferrous set fixed in HINDALCO.ctx.js (Team B, Dec-2026): HINDALCO, HINDZINC, VAML, NATIONALUM, HINDCOPPER; each report excludes itself. Sector move = median of trailing EV/EBITDA at the 30-Sep-2026 close vs each name's own five-year median (Screener EV Multiple, 30-Sep-2021 to 30-Sep-2026, positive values).",
+  "set": [
+   "HINDALCO",
+   "HINDZINC",
+   "VAML",
+   "HINDCOPPER"
+  ],
+  "excluded": {
+   "VAML": "Vedanta Aluminium Metal listed in Jun-2026 after the Vedanta demerger: no five-year history (recent-listing rule) and Screener shows no meaningful EV/EBITDA for it. It is the closest business peer (an aluminium producer), so the exclusion is a data limit, not a judgement."
+  },
+  "notInSet": {
+   "VEDL": "Vedanta Ltd after the 2026 demerger: its five-year history is the old multi-metal Vedanta, so its move (+45% EV/EBITDA) is distorted; sensitivity row only (as in HINDALCO)."
+  },
+  "widened": [
+   "JSWSTEEL",
+   "TATASTEEL",
+   "JINDALSTEL",
+   "SAIL",
+   "JSL",
+   "LLOYDSME",
+   "NMDC",
+   "COALINDIA"
+  ],
+  "_widenedNote": "Three usable names (HINDALCO, HINDZINC, HINDCOPPER) is the minimum, so no widening in the base; the metals-and-mining widening (JSWSTEEL steel set + NMDC + COALINDIA) and the set with VEDL are sensitivity rows."
+ },
+ "street": {
+  "brokers": [
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-08-03",
+    "rating": "Neutral",
+    "tp": 380,
+    "method": "EV/EBITDA",
+    "multiple": "6.5x",
+    "on": "FY28E",
+    "ebitda": {
+     "FY27E": 9930,
+     "FY28E": 8288
+    },
+    "eps": {
+     "FY27E": 38.5,
+     "FY28E": 31.3
+    },
+    "sales": {
+     "FY27E": 20233,
+     "FY28E": 19619
+    },
+    "thesis": "In-line Q1 on aluminium prices; softer LME and cost inflation are headwinds; no volume growth and execution/cost-overrun risk on the FY30 expansion cap upside. Adds a ₹16,781 cr FY28E cash surplus. TP cut from ₹400 (May)",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/6888492c_NACL-20260803-MOSL-RU-PG010.pdf"
+   },
+   {
+    "broker": "PL Capital",
+    "date": "2026-08-03",
+    "rating": "Accumulate",
+    "tp": 401,
+    "method": "EV/EBITDA",
+    "multiple": "5x",
+    "on": "Mar-28E",
+    "ebitda": {
+     "FY27E": 10990,
+     "FY28E": 11434
+    },
+    "eps": {
+     "FY27E": 43.6,
+     "FY28E": 46.2
+    },
+    "sales": {
+     "FY27E": 21770,
+     "FY28E": 23200
+    },
+    "thesis": "Better alumina spot prices and a tight aluminium market support earnings despite input costs; LME $3,228/$3,100 in FY27E/28E; refinery delayed a quarter. Net cash ₹16,405 cr added. TP raised from ₹376 (May: Hold ₹413)",
+    "src": "https://plindia.com/ResReport/NACL-3-8-26-PL.pdf"
+   },
+   {
+    "broker": "Antique",
+    "date": "2026-09-17",
+    "rating": "Buy",
+    "tp": 480,
+    "method": "EV/EBITDA",
+    "multiple": "6x",
+    "on": "1HFY29E",
+    "thesis": "After meeting management: cost leadership, rising alumina volumes (5th stream, Pottangi), more captive coal and lower employee costs; LME range-bound, alumina futures 10.4% above the Q1 average. Raised from ₹463 (6x FY28E, Jun-2026)",
+    "src": "https://www.businesstoday.in/markets/stocks/story/nalco-shares-buy-hold-or-sell-target-price-after-14-rise-this-year-556213-2026-09-17"
+   },
+   {
+    "broker": "Axis Securities",
+    "date": "2026-05-04",
+    "rating": "Buy",
+    "tp": 440,
+    "method": "n.d.",
+    "multiple": "n.d.",
+    "on": "n.d.",
+    "thesis": "Upgraded from Hold after Q4: firm aluminium prices (Middle East disruption), captive coal cost edge, 5th stream; flagged rich valuations. Raised from ₹390. No post-Q1 update in our sources",
+    "src": "https://www.alcircle.com/news/axis-securities-upgrades-nalco-to-buy-flags-upside-despite-positive-valuations-118340 (6-May-2026); Trendlyne"
+   },
+   {
+    "broker": "ICICI Securities",
+    "date": "2026-05-02",
+    "rating": "Hold",
+    "tp": 395,
+    "method": "EV/EBITDA",
+    "multiple": "6.5x",
+    "on": "FY28E",
+    "thesis": "Performance may peak in Q1FY27; outcome hinges on commodity prices and the refinery; the ~₹30,000 cr capex could turn NALCO from net cash to net debt. No post-Q1 update in our sources",
+    "src": "https://www.tradingview.com/news/moneycontrol:239721c74094b:0-hold-national-aluminium-company-target-of-rs-395-icici-securities/; Trendlyne 2-May-2026"
+   },
+   {
+    "broker": "Emkay",
+    "date": "2026-05-01",
+    "rating": "Sell",
+    "tp": 370,
+    "method": "n.d.",
+    "multiple": "n.d.",
+    "on": "n.d.",
+    "thesis": "Weak Q4 (EBITDA 14.7% below consensus); alumina profitability outlook weakens. No post-Q1 update in our sources",
+    "src": "https://trendlyne.com/posts/5623924/weak-q4-print-alumina-profitability-outlook-weakens (1-May-2026)"
+   }
+  ],
+  "note": "Six brokers with a standing view on 30-Sep-2026: three updated after Q1FY27 (MOSL, PL on 3-Aug; Antique on 17-Sep), three from May-2026. All that state a method use EV/EBITDA on FY28E or later (5-6.5x) plus net cash. Trendlyne's consensus page could not be read for the as-of date.",
+  "consensus": {
+   "tpMedian": 398,
+   "ebitdaFY28E": "MOSL ₹8,288 cr to PL ₹11,434 cr"
+  }
+ },
+ "ownership": {
+  "date": "2026-06-30",
+  "categories": {
+   "promoters": 51.28,
+   "fii": 21.99,
+   "dii": 11.22,
+   "public": 15.51
+  },
+  "detail": {
+   "mutualFunds": 6.68,
+   "mutualFundSchemes": 40,
+   "insurers": 4.28,
+   "aif": 0.19,
+   "banks": 0.07,
+   "fpiCat1": 21.23,
+   "fpiCat2": 0.76
+  },
+  "shareholders": 948914,
+  "named": [
+   [
+    "President of India (Government, promoter)",
+    51.28
+   ]
+  ],
+  "trend": "Foreign funds rose from 8.99% (Mar-2024) to 22.27% (Mar-2026) and 21.99% (Jun-2026) as the stock re-rated; domestic institutions fell from 19.29% (Sep-2024) to 10.75% (Mar-2026), 11.22% in Jun-2026 (LIC and other insurers sold into the rally; insurers now 4.28%).",
+  "src": "Shareholding pattern at 30-Jun-2026 (nalcoindia.com); Screener.in quarterly shareholding; Sep-2026 investor deck p22"
+ },
+ "stockEvents": [
+  [
+   "Sep-2025",
+   "Stock ~₹200; alumina prices sliding from the FY25 spike."
+  ],
+  [
+   "Jan-2026",
+   "Re-rates to ~₹360 as LME breaks $3,100 and Q3 shows record volumes."
+  ],
+  [
+   "Mar-Apr 2026",
+   "Middle East war: LME $3,370 (Mar) to $3,601 (Apr); stock peaks near ₹439."
+  ],
+  [
+   "May-2026",
+   "Q4 results (EBITDA miss on alumina); brokers split from Sell ₹370 (Emkay) to Buy ₹440 (Axis)."
+  ],
+  [
+   "Jul-2026",
+   "LME falls to $3,154 as the war eases; stock ~₹348."
+  ],
+  [
+   "3-Aug-2026",
+   "Q1FY27: record Q1 PAT ₹2,002 cr (+88%); refinery delayed 2-3 months. Stock ~₹369."
+  ],
+  [
+   "30-Sep-2026",
+   "Close ₹340.95."
+  ]
+ ],
+ "stockEventsSrc": "Screener.in weekly prices; NALCO decks (LME); broker notes",
+ "moat": [
+  [
+   "Cost position (bauxite and alumina)",
+   "Strong",
+   "Owns Panchpatmali bauxite (~110 Mt reserve plus ~110-120 Mt in a new block; 15-20 years) next to the refinery; alumina cash cost ~₹19,000-21,000/t; described as the world's lowest-cost bauxite and alumina producer (Wood Mackenzie). Alumina still earned money at $330/t in Q1FY27."
+  ],
+  [
+   "Cost position (metal)",
+   "Average to good",
+   "Captive power on part-captive coal (4.0 Mt of ~8.7 Mt from Utkal D/E at ~₹1,600/t). Metal cost rose to ~₹170,000/t in Q1FY27 with caustic, coke and fuel oil; an old 1980s-design smelter with no scale benefit."
+  ],
+  [
+   "Pricing power",
+   "None",
+   "Metal is priced off LME (revised every ~3 days) plus a premium discovered in export tenders; alumina is sold in spot tenders. NALCO is a price-taker on both."
+  ],
+  [
+   "Growth assets",
+   "Real but slow",
+   "5th alumina stream (1 Mtpa) commissioning; Pottangi mine stalled by local protests; 0.5 Mtpa smelter only by end-2030 at ~₹24,000 cr NALCO share."
+  ],
+  [
+   "Balance sheet",
+   "Strong",
+   "No debt; ₹10,500 cr cash at Jun-2026; ~36% payout."
+  ]
+ ],
+ "moatVerdict": "NALCO has a cost advantage, not a moat: its bauxite and refinery sit at the bottom of the global cost curve, which keeps it profitable at the bottom of the cycle, but it has no pricing power and its earnings are set by LME and alumina prices. At the 30-Sep-2026 LME of ~$3,200 and alumina of ~$350-370 it is earning near-peak margins (Q1FY27 EBITDA margin 51%).",
+ "critiques": [
+  [
+   "The bull case",
+   "Tight aluminium market (deficit ~0.88 Mt, low inventories), a 1 Mt step-up in alumina from the 5th stream, captive coal savings and falling headcount lift earnings; net cash funds the smelter without debt; dividend yield ~3%. Antique (₹480), Axis (₹440), PL (₹401)."
+  ],
+  [
+   "The bear case",
+   "Q1FY27 was likely the peak: LME fell from ~$3,580 (Q1 average) to ~$3,200, input costs rose ₹15,000-16,000 a tonne of metal and pay revision lands in Jan-2027; extra alumina is sold into a surplus market; metal volume cannot grow until 2030; capex of ₹24,000 cr+ eats the cash. MOSL (₹380, FY28E EBITDA −17%), Emkay (Sell ₹370)."
+  ],
+  [
+   "What the street may be missing",
+   "Street multiples (5-6.5x FY28E EV/EBITDA) sit well above NALCO's own one-year-forward median since 2021 (~4x): commodity producers trade on low multiples at peak earnings. The street also adds all the cash, while the expansion will absorb most of it by FY31."
+  ],
+  [
+   "Our critique of the bear case",
+   "Alumina is not the FY25 boom, but at $330-370 NALCO still earns a margin; the 5th stream adds volume at a similar cash cost. If LME holds above $3,100 FY28 EBITDA is close to FY27."
+  ]
+ ],
+ "governance": {
+  "score": [
+   [
+    "Board independence",
+    "Weak",
+    "No independent directors from 1-Apr-2026 until one was appointed on 14-Aug-2026; FY26 board did not comply with the Companies Act, SEBI LODR or DPE guidelines; NSE/BSE fines for four quarters (AR FY26)."
+   ],
+   [
+    "Government control",
+    "Risk",
+    "Ministry of Mines appoints directors and sets dividend floors (DIPAM: 30% of PAT or 4% of net worth); 51.28% holding leaves room for an offer for sale (OFS) down to 51%."
+   ],
+   [
+    "Disclosure",
+    "Average",
+    "Quarterly calls, decks and transcripts; no segment volumes by product beyond the deck; cost of production only in calls."
+   ],
+   [
+    "Capital allocation",
+    "Mixed",
+    "Good: buyback in FY21, rising payouts. Questionable: JVs with low returns (Utkarsha dropped after years; AAPPL small), a ₹24,000 cr smelter decided at a cyclical high."
+   ],
+   [
+    "Accounting",
+    "Clean",
+    "No qualifications; unquantified contingent liability on Odisha's tax on mineral-bearing land flagged in auditor/C&AG comments; FY24 exceptional gain of ₹427 cr."
+   ]
+  ],
+  "src": "AR FY26 Corporate Governance Report and BRSR; Sep-2026 investor deck p21"
+ },
+ "gaps": [
+  "Named shareholders above 1% at Jun-2026 (the company's shareholding summary lists categories only; LIC's stake not found).",
+  "Valuation methods of Axis Securities and Emkay, and any post-Q1 update from Axis, ICICI Securities and Emkay (Trendlyne shows none; full PDFs need a login).",
+  "Quarterly chemical (alumina) segment EBIT for Q1FY25-Q4FY25 and Q2-Q3FY26 (only stated quarters used); quarterly results PDFs not read.",
+  "NALCO's internal alumina transfer volume by year (we take ~0.9 Mt from management's 0.9-0.95 Mt smelter need) and the split of metal cost of production between cash cost and depreciation (we estimate cash cost by deducting D&A per tonne).",
+  "The FY26 average USD/INR used for realisations (AR does not state it); we use 95.5 for FY27E (Q1 implied ~94.7; 30-Sep close 95.81) and 95.8 thereafter.",
+  "Pottangi mine and 5th-stream progress after the Aug-2026 call (mechanical completion was targeted for end-Sep-2026; not confirmed by 30-Sep).",
+  "Consolidated JV results (GNAL, KABIL, AAPPL) beyond Screener's share-of-associates line."
+ ],
+ "conflicts": [
+  "AR FY26 MD&A says the FY25 average LME was $2,202 and rose 26% to $2,767; AR FY25 gives FY25 at $2,526 and AR FY24 gives FY24 at $2,201.81. We use $2,526 for FY25 (+9.5% in FY26).",
+  "Alumina realisation Q1FY27: management $323/t; PL $330/t; MOSL $336/t (different bases). We use management's figure in text and PL's quarterly series in charts.",
+  "Captive coal Q1FY27: 8.80 lakh t (CMD on the call) vs 11.04 lakh t (PL, citing management) and ~1.1 Mt (MOSL). Not used in the model.",
+  "Capex guidance moved between calls: Apr-2026 FY27 ₹1,800-2,000 cr and FY28 ₹4,000-5,000 cr; Aug-2026 FY27 ₹1,500-1,800 cr and FY28 ~₹2,500 cr. We use the later guidance.",
+  "Smelter and power cost: ₹30,000 cr total (Apr call), ₹25,000 cr (CMD, Aug) and ₹24,000 cr NALCO share (Director Finance, Aug); power plant ₹12,000 cr then ₹10,000-11,000 cr.",
+  "Aluminium realisation Q1FY27: $3,918/t (PL) vs $4,017/t (MOSL)."
+ ]
+}

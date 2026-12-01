@@ -1,0 +1,221 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for NALCO (consolidated, Rs crore; minorities nil, so Net Profit = owners' profit and the engine share count is the actual 183.66 crore). Revenue growth and EBITDA margin are computed from the business-line build in `build` by NATIONALUM.val.js (alumina tonnes x $/t, metal tonnes x LME x premium, USD/INR, cash cost per tonne) and checked in NATIONALUM.ctx.js. Valued on EV/EBITDA (Sep-28E), as the street does; the multiple is derived in NATIONALUM.ctx.js and written here by NATIONALUM.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  21.85,
+  1.633,
+  3.839
+ ],
+ "_revenueWhy": "From the build (see build._why): FY27E alumina 1.6 Mt x $355, metal 476 kt x LME $3,250 x 1.095, USD/INR 95.5; FY28-29E alumina 1.95 / 2.2 Mt x $350, LME $3,100 x 1.09, USD/INR 95.8.",
+ "ebitdaMargin": [
+  47.55,
+  44.466,
+  43.031
+ ],
+ "_marginWhy": "From the build: alumina cash cost Rs21,500 / 21,500 / 22,000 per tonne, metal Rs1,61,000 / 1,63,000 / 1,66,000, corporate Rs300-330 cr. Q1FY27 margin 51% at LME ~$3,577; FY27E falls back as LME eases to ~$3,100 in H2 and the wage revision starts.",
+ "capex": [
+  1700,
+  2500,
+  5000
+ ],
+ "_capexWhy": "Guidance (Q1FY27 call, 3-Aug-2026): FY27 Rs1,500-1,800 cr (Q1 ~Rs350 cr; the 5th stream is mostly paid for), FY28 ~Rs2,500 cr, then Rs4,000-5,000 cr rising to Rs6,000-7,000 cr at the peak (FY29-31) for the 0.5 Mtpa smelter (Rs17,000-18,000 cr). NALCO's equity in the NLC power JV (~Rs1,750 cr over FY28-31) is an investment outside capex; we leave it out and note it.",
+ "depRateOnGrossBlock": 5.5,
+ "_depWhy": "FY26 D&A Rs745 cr (Q1FY27 Rs182 cr). The engine adds capex to gross block at once and holds CWIP (Rs6,395 cr, mostly the Rs5,600 cr 5th stream) flat, so the stream's depreciation would be missed; 5.5% on gross block lifts D&A as the stream and the smelter work are capitalised.",
+ "treasuryYield": [
+  6.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "FY26 interest on bank deposits Rs521.5 cr on average deposits of ~Rs6,780 cr (7.7%); we use 6.5% after rate cuts, applied by the engine to opening net treasury (cash Rs8,408 cr + investments Rs533 cr - lease borrowings Rs60 cr at Mar-26).",
+ "otherIncome": [
+  120,
+  120,
+  125
+ ],
+ "_otherIncomeWhy": "Non-treasury other income, built from AR FY26 note 29: dividends Rs17 cr, interest on employee loans and other financial assets Rs20 cr, write-backs Rs14 cr, guarantee income Rs6 cr, FX and others Rs45 cr (~Rs100 cr; the Rs38 cr income-tax refund interest is a one-off), plus ~Rs20 cr for interest on cash that builds within the year (the engine pays the yield only on opening cash). FY27E other income ~Rs700 cr vs Rs666 cr in FY26 and Q1FY27 Rs174 cr (~Rs700 cr annualised).",
+ "interest": [
+  40,
+  40,
+  40
+ ],
+ "_interestLabel": "Finance cost (leases, other)",
+ "_interestWhy": "FY26 Rs100 cr included interest on a litigation settlement; Q1FY27 Rs10 cr. No borrowings.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "FY26 25.1% (standalone tax Rs1,952 cr on PBT Rs7,767 cr), Q1FY27 25.5%.",
+ "payout": [
+  36,
+  36,
+  36
+ ],
+ "_payoutWhy": "FY26 DPS Rs11.5 = 36% of EPS; FY25 Rs10.5 = 36%. DIPAM floor: 30% of PAT or 4% of net worth. Rising capex argues against more.",
+ "build": {
+  "_note": "Business-line build (kt, $/t, Rs/t, Rs crore). FY26 base (AR FY26): alumina sold 1,446.132 kt at Rs33,257/t (Rs4,809.44 cr); metal 474.319 kt at Rs2,71,571/t (Rs12,889.65 cr); other operating revenue (power, export incentives, scrap) = the rest of Screener revenue Rs17,843 cr. Cash costs = management cost of production less D&A per tonne (FY26: alumina ~Rs20,000 less ~Rs1,300; metal ~Rs1,57,000 less ~Rs11,000). Corporate cost calibrated so the FY26 build equals Screener EBITDA Rs7,928 cr. Checked against model revenue and EBITDA in NATIONALUM.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "aluminaKt": 1446.132,
+   "aluminaRsT": 33257,
+   "metalKt": 474.319,
+   "metalRsT": 271571,
+   "aluminaCashCost": 18700,
+   "metalCashCost": 146000,
+   "revenue": 17843,
+   "ebitda": 7928,
+   "lmeUsd": 2767,
+   "aluminaUsd": 376
+  },
+  "aluminaKt": [
+   1600,
+   1950,
+   2200
+  ],
+  "aluminaUsd": [
+   355,
+   350,
+   350
+  ],
+  "lmeUsd": [
+   3250,
+   3100,
+   3100
+  ],
+  "metalPremiumPct": [
+   9.5,
+   9,
+   9
+  ],
+  "usdInr": [
+   95.5,
+   95.8,
+   95.8
+  ],
+  "metalKt": [
+   476,
+   476,
+   476
+  ],
+  "otherRev": [
+   140,
+   150,
+   160
+  ],
+  "aluminaCashCost": [
+   21500,
+   21500,
+   22000
+  ],
+  "metalCashCost": [
+   161000,
+   163000,
+   166000
+  ],
+  "corporate": [
+   300,
+   320,
+   330
+  ],
+  "_why": {
+   "aluminaKt": "Management targets 1.6 Mt of alumina sales in FY27 (1.446 Mt in FY26) with ~0.2 Mt from the 5th stream after a 2-3 month commissioning delay; production 2.5 Mt. FY28-29E: the 1 Mtpa stream ramps (management: 3.1-3.2 Mt production from FY28); we assume ~2.9 Mt and ~3.15 Mt of production less ~0.92-0.95 Mt used by the smelter, i.e. 1.95 / 2.2 Mt sold. Pottangi bauxite (stalled by protests) is needed for the full rate.",
+   "aluminaUsd": "Q1FY27 $323 (management; PL $330); Q2 guided ~$370 on Russian and Chinese curtailments and Guinea bauxite; management's long-run 11-12% of LME is ~$340-370 at $3,100. FY27E $355; FY28-29E $350 (a market in surplus: CRU sees 2026 production 143.6 Mt vs consumption 142.0 Mt).",
+   "lmeUsd": "Q1FY27 ~$3,577 (Apr-Jun $3,601 / 3,670 / 3,459), Jul $3,154, Aug ~$3,250, mid-Sep ~8% below the Q1 average (Antique). Management expects $3,000-3,200 for the rest of FY27 as Gulf smelters return by Q4FY27. FY27E $3,250 (implies ~$3,100 in H2); FY28-29E $3,100 (PL also $3,100 for FY28E). We hold the post-war level flat rather than forecast the cycle.",
+   "metalPremiumPct": "Realisation over LME (domestic premium from export tenders, import-duty parity, freight and handling): Q1FY27 ~9.5% ($3,918 vs ~$3,577; PL 10%); FY26 ~10-11%. Management expects the war-driven premium (~$110 vs ~$60 before) to soften: 9% from FY28.",
+   "usdInr": "Q1FY27 implied ~94.7 (Rs3,70,988/t over $3,918/t, PL); 30-Sep-2026 close 95.81 (PTI). FY27E 95.5; FY28-29E held at 95.8.",
+   "metalKt": "Capacity 0.46 Mtpa (958-959 pots); FY26 sales 474 kt; FY27 production guided at 476-477 kt. No new metal until the 0.5 Mtpa smelter (end-2030), so flat.",
+   "aluminaCashCost": "Alumina cost of production ~Rs20,000/t in FY26 and Rs22,766 in Q1FY27 (caustic soda Rs42,000 -> 45,000 -> ~49,000/t; fuel oil Rs46,000 -> 75,000/t); management guides Rs21,000-22,000. Less ~Rs1,300 of D&A: cash Rs21,500 in FY27-28E (the new stream uses 85-90 kg of caustic per tonne vs 103-105, ~Rs1,000-1,500 lower) and Rs22,000 in FY29E (wage revision, inflation).",
+   "metalCashCost": "Metal cost of production ~Rs1,57,000/t in FY26, ~Rs1,70,000 in Q1FY27 and Rs1,70,000-1,72,000 guided for Q2 (caustic, carbon, fuel oil); less ~Rs11,000 of D&A per tonne. Pay revision from 1-Jan-2027 (+~15% on ~Rs1,600 cr) adds ~Rs3,000-5,000/t a year. Cash cost Rs1,61,000 (FY27E), Rs1,63,000, Rs1,66,000. Captive coal (4.8 Mt target) is a small offset.",
+   "corporate": "Unallocated costs net of other items: FY26 calibration ~Rs285 cr (segment note: unallocated expense net of income Rs331 cr); grown ~5% a year.",
+   "otherRev": "Power sale (Rs30 cr), export incentives (RoDTEP), renewable energy credits, scrap: FY26 Rs144 cr implied; Q1FY27 other operating income Rs33 cr."
+  }
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 5,
+  "fadeMarginTo": 32,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt, but two commodity prices it does not control and a smelter build: beta 1.1, Ke 13.1%.",
+  "_tgWhy": "5% nominal after FY39: Indian aluminium demand grows 6-8% a year to 2030 (NITI Aayog) but real metal prices are flat over a cycle.",
+  "_fadeGrowthWhy": "Growth fades from FY29E (alumina volume) to 5%; the smelter (end-2030) is not separately modelled, its capex sits in the capex fade.",
+  "_fadeMarginWhy": "EBITDA margin fades from ~43% (FY29E at LME $3,100) to 32%, near NALCO's FY21-26 average on Screener (31%), because today's prices are near the top of the cycle.",
+  "_fadeCapexWhy": "Capex ~22% of revenue in FY29E (smelter) fades to 6% (maintenance) by FY39."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "LME holds ~$3,400 and alumina ~$400 (Gulf smelters slow to restart, the Chinese cap binds); the 5th stream reaches full rate in FY28; cost inflation fades.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 4,
+   "fadeMarginTo": 36
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "LME falls to ~$2,800 as Gulf smelters return and Chinese exports grow; alumina ~$320 in a surplus market; caustic and coke stay high; Pottangi and the 5th stream slip.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -5,
+   "fadeMarginTo": 28
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 3.5,
+      "bull": 4,
+      "bear": 3
+     },
+     "why": "How the street values NALCO: EV/EBITDA on FY28E or later plus net cash (MOSL 6.5x FY28E, ICICI Securities 6.5x FY28E, PL 5x Mar-28E, Antique 6x 1HFY29E). Multiple derived in NATIONALUM.ctx.js and written by NATIONALUM.val.js."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 5,
+      "bull": 6.5,
+      "bear": 3.5
+     },
+     "why": "Own one-year-forward P/E median since Apr-2021 (house forwardMedian, trough years out) x the non-ferrous peers' P/E move vs five-year medians."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "12-year FCFF at Ke 13.1%, terminal growth 5%, plus net cash."
+    }
+   ]
+  }
+ }
+}
