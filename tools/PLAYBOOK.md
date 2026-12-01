@@ -206,6 +206,15 @@ close: for short histories compute the series on all weekly closes in your ctx (
   Jul-2024): own median since 1-Jan-2025 × same-window move +16.0% P/E (+10.8% EV/EBITDA). Any own
   window shorter than five years (structural break, recent listing) pairs with the peers' move over
   that same window.
+- FMCG peer set (set 1-Dec-2026, A25): HINDUNILVR, ITC, BRITANNIA, DABUR, MARICO, GODREJCP, COLPAL,
+  TATACONSUM, EMAMILTD, PGHH, GILLETTE. Excluded: NESTLEIND (Screener's P/E series is negative/missing
+  before Apr-2025, so no five-year median from it) and JYOTHYLAB (Screener's TTM EPS stale since Aug-2025).
+  At 30-Sep-2026 the set trades well **below** its five-year medians. Factors (sector-factor.js, five-year):
+  names outside the set (NESTLEIND, VBL, and later FMCG names not in it) P/E −28.3%, EV/EBITDA −27.9%;
+  HINDUNILVR and BRITANNIA (excluding self) P/E −28.95%, EV/EBITDA −30.0%; ITC (excluding self) P/E
+  −27.4%, EV/EBITDA −26.4%. Alcobev sensitivity set (UNITDSPR, UBL, RADICO): P/E −14.4%, EV/EBITDA −12.8%.
+  Non-March year-ends (VBL reports Jan-Dec): the Sep-28E basis is the 12 months Oct-2027 to Sep-2028,
+  i.e. ¼ CY27E + ¾ CY28E; forward = the next full reporting year.
 - Turnarounds (decided 24-Nov-2026, FORCEMOT): when earnings break structurally upward inside the
   window (loss or near-zero EPS to a much higher level) and the trough rule doesn't catch it, the
   since-2021 forward median (on realised forward EPS) is dragged down by the pre-turnaround years.
