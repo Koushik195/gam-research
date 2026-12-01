@@ -82,7 +82,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 
 ### Fast Moving Consumer Goods (26)
 
-- A25 · in progress (A, 1-Dec-2026) · HINDUNILVR, ITC, NESTLEIND, VBL, BRITANNIA
+- A25 · in progress (A, 1-Dec-2026) · HINDUNILVR, ITC, NESTLEIND, VBL, BRITANNIA published (HOLD, 4,660)
 - A26 · queued · MARICO, TATACONSUM, UNITDSPR, GODREJCP, DABUR
 - A27 · queued · RADICO, COLPAL, PATANJALI, UBL, GODFRYPHLP
 - A28 · queued · GILLETTE, AWL, ABDL, EMAMILTD, ZYDUSWELL
@@ -185,7 +185,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 
 ### Metals & Mining (17)
 
-- B38 · claimed (B, 01-Dec-2026) · ADANIENT, JSWSTEEL, HINDZINC, TATASTEEL, HINDALCO
+- B38 · claimed (B, 01-Dec-2026) · ADANIENT, JSWSTEEL published (HOLD, 1,320), HINDZINC, TATASTEEL, HINDALCO
 - B39 · claimed (B, 01-Dec-2026) · VAML, JINDALSTEL, LLOYDSME, SAIL, NMDC
 - B40 · queued · JSL, NATIONALUM, HINDCOPPER, SARDAEN, GMDCLTD
 - B41 · claimed (B, 01-Dec-2026) · NSLNISP, GRAVITA

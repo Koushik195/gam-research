@@ -63,7 +63,10 @@ async function main(symbol) {
   let $ = cheerio.load(html);
   // Also fall back when the consolidated history is stale (a couple of old years only), or on --standalone.
   const plCols = $('section#profit-loss table.data-table thead th').length - 1;
-  if (process.argv.includes('--standalone') || plCols < 4 || !$('section#profit-loss table.data-table tbody tr').length || !$('[data-warehouse-id]').attr('data-warehouse-id')) {
+  // Stale = the latest consolidated year is more than three years old (e.g. COLPAL: consolidated stops at Mar 2010).
+  const lastYear = +(($('section#profit-loss table.data-table thead th').last().text().match(/(19|20)\d\d/) || [])[0] || 0);
+  const stale = lastYear && lastYear < new Date().getFullYear() - 3;
+  if (process.argv.includes('--standalone') || plCols < 4 || stale || !$('section#profit-loss table.data-table tbody tr').length || !$('[data-warehouse-id]').attr('data-warehouse-id')) {
     basis = 'standalone';
     html = await get(`${BASE}/company/${symbol}/`);
     $ = cheerio.load(html);
