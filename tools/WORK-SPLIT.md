@@ -185,8 +185,8 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 
 ### Metals & Mining (17)
 
-- B38 · claimed (B, 01-Dec-2026) · ADANIENT published (SELL, 1,830), JSWSTEEL published (HOLD, 1,320), HINDZINC, TATASTEEL, HINDALCO
-- B39 · claimed (B, 01-Dec-2026) · VAML, JINDALSTEL, LLOYDSME, SAIL, NMDC
+- B38 · claimed (B, 01-Dec-2026) · ADANIENT published (SELL, 1,830), JSWSTEEL published (HOLD, 1,320), HINDZINC, TATASTEEL, HINDALCO published (SELL, 755)
+- B39 · claimed (B, 01-Dec-2026) · VAML, JINDALSTEL, LLOYDSME, SAIL, NMDC published (HOLD, 73)
 - B40 · queued · JSL, NATIONALUM, HINDCOPPER, SARDAEN, GMDCLTD
 - B41 · claimed (B, 01-Dec-2026) · NSLNISP, GRAVITA
 

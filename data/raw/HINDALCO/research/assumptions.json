@@ -1,0 +1,518 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Hindalco Industries (consolidated, Rs crore). Five segment lines: Novelis (US GAAP adjusted EBITDA in rupees; shipments x US$ per tonne x INR/USD in novBuild), India Aluminium Upstream, Aluminium Downstream and Copper (shipments x rupee realisation; shipments x US$ EBITDA per tonne x INR/USD in indiaBuild), and the inter-segment revenue elimination (zero margin). `unallocated` bridges the sum of segment EBITDA to Screener's operating profit (eliminations of unrealised profit, corporate items and Ind AS vs US GAAP adjustments; company EBITDA also includes other income, which the model carries separately). Segment growth and margins are written from the builds by tools/authoring/HINDALCO.val.js. EPS on 221.98 cr shares net of treasury shares (HINDALCO.patch.js). Valued on a sum of the parts as the street does: Novelis and the India businesses on EV/EBITDA (Sep-28E), listed group stakes at market less 20%, less net debt at Sep-27E; multiples written by HINDALCO.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "nov",
+   "name": "Novelis (flat-rolled aluminium, US GAAP)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Adjusted EBITDA",
+   "base": 159671,
+   "growth": [
+    35.3483,
+    0.5728,
+    6.25
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    8.9256,
+    9.7391,
+    10.2609
+   ],
+   "hist": {
+    "driver": "novRev",
+    "revenue": "novRev",
+    "adjEbitda": "novEbitda"
+   },
+   "_why": "Revenue and EBITDA = shipments x US$ per tonne x INR/USD (novBuild). Adjusted EBITDA/t US$480 FY25, US$462 FY26 (Oswego fires, tariffs), US$563 Q1FY27 (US$525 excluding the net Oswego/insurance effect). FY27E US$540/t on 3,780 kt (Oswego ramping, tariffs ~US$70m a quarter fading, cost savings US$225m run-rate); FY28E US$560/t on 4,000 kt (Bay Minette first ~200 kt from Q1FY28 at start-up margins, savings to US$350-400m); FY29E US$590/t on 4,250 kt (Bay Minette ~450 kt). Long-term guidance US$600+/t. Street FY28E: MOSL 3,904 kt at US$532/t; ICICI Direct 4,208 kt at US$600/t."
+  },
+  {
+   "key": "up",
+   "name": "Aluminium Upstream (India)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 41447,
+   "growth": [
+    25.7268,
+    -3.9724,
+    11.5108
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    50.1878,
+    47.25,
+    47.25
+   ],
+   "hist": {
+    "driver": "upRev",
+    "revenue": "upRev",
+    "adjEbitda": "upEbitda"
+   },
+   "_why": "Shipments x realisation; EBITDA = shipments x US$ EBITDA/t x INR/USD (indiaBuild). EBITDA/t US$822 FY24, 1,449 FY25, 1,583 FY26, 2,331 Q1FY27 (LME ~US$3,577). FY27E US$2,050: Q2 ~US$2,000 (LME ~US$3,250, 29% hedged at US$3,004, cost +5-6% on monsoon coal), H2 ~US$1,960 at LME ~US$3,150 (3M US$3,160 on 30-Sep-2026). FY28E/FY29E US$1,800 at LME ~US$3,000 (Kotak FY28 US$3,000; 21% of FY28 hedged at US$3,160) with captive coal (Chakla, Bandha ~1.5 Mt in FY28; Meenakshi FY29) offsetting cost inflation. Volume 1,350 kt, then Aditya expansion Phase 1 (181 kt from Dec-2027) and Phase 2 (193 kt from Dec-2028): 1,390 / 1,550 kt in FY28E/FY29E. ICICI Direct US$1,902 / 1,750."
+  },
+  {
+   "key": "dn",
+   "name": "Aluminium Downstream (India)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 15938,
+   "growth": [
+    35.5252,
+    1.1111,
+    7.6923
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    5.523,
+    6.1875,
+    6.75
+   ],
+   "hist": {
+    "driver": "dnRev",
+    "revenue": "dnRev",
+    "adjEbitda": "dnEbitda"
+   },
+   "_why": "Shipments 446 kt FY26 (+11%), 104 kt Q1FY27; EBITDA/t US$248 FY26, US$303 Q1FY27. Management: ~US$250/t for the rest of FY27 while Aditya FRP ramps, US$300+ long term. FY27E 480 kt at US$263 (Q1 303, then 250); FY28E 520 kt at US$275; FY29E 560 kt at US$300 (battery foil, FRP mix)."
+  },
+  {
+   "key": "cu",
+   "name": "Copper (India)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 69838,
+   "growth": [
+    14.4076,
+    3.2541,
+    2
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    4.1524,
+    3.8945,
+    3.8945
+   ],
+   "hist": {
+    "driver": "cuRev",
+    "revenue": "cuRev",
+    "adjEbitda": "cuEbitda"
+   },
+   "_why": "Metal sales 487 kt FY26, 105 kt Q1FY27 (planned smelter shutdown). EBITDA Rs2,809 cr FY26 (US$653/t), record Rs918 cr in Q1FY27 on sulphuric acid and by-products; Q2 guided 'similar to Q1', base run-rate Rs600-700 cr a quarter; TC/RC close to zero. FY27E 470 kt, Rs918 + ~900 + 750 + 750 cr = US$747/t; FY28E-FY29E US$680/t on 500 / 510 kt (acid normalises; e-waste recycling 50 kt from Aug-2026; 300 kt smelter expansion only from FY29)."
+  },
+  {
+   "key": "elim",
+   "name": "Inter-segment sales (elimination)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": -11950,
+   "growth": [
+    25.7268,
+    -3.9724,
+    11.5108
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elimRev",
+    "revenue": "elimRev",
+    "adjEbitda": "elimEbitda"
+   },
+   "_why": "Upstream metal sold to the downstream business, eliminated on consolidation: Rs7,151 / 7,206 / 9,220 / 11,950 cr in FY23-FY26 (28.8% of upstream revenue in FY26). Moves with upstream revenue; zero margin (the unrealised-profit elimination sits in `unallocated`)."
+  }
+ ],
+ "novBuild": {
+  "base": {
+   "fy": "FY26",
+   "kt": 3557,
+   "revUsdT": 5078,
+   "ebitdaUsdT": 462,
+   "fx": 88.4
+  },
+  "kt": [
+   3780,
+   4000,
+   4250
+  ],
+  "revUsdT": [
+   6050,
+   5750,
+   5750
+  ],
+  "ebitdaUsdT": [
+   540,
+   560,
+   590
+  ],
+  "fx": [
+   94.5,
+   94.5,
+   94.5
+  ],
+  "_why": "Revenue per tonne is Novelis' external revenue in the consolidated accounts (~98% of US GAAP net sales) at the EBITDA exchange rate: US$5,078/t FY26, US$6,220/t Q1FY27 (LME and the US Midwest premium with the 50% tariff). FY27E US$6,050 (LME lower in H2), FY28E-FY29E US$5,750 (LME ~US$3,000). INR/USD held at the Q1FY27 segment rate (Novelis Rs4,875 cr / US$516 m = 94.5; upstream Rs7,390 cr / (335 kt x US$2,331) = 94.6); FY26 average 88.4. MOSL uses 95."
+ },
+ "indiaBuild": {
+  "base": {
+   "fy": "FY26",
+   "upKt": 1350,
+   "upRevK": 307,
+   "upUsdT": 1583,
+   "dnKt": 446,
+   "dnRevK": 357.4,
+   "dnUsdT": 248,
+   "cuKt": 487,
+   "cuRevK": 1434,
+   "cuUsdT": 653,
+   "fx": 88.4
+  },
+  "upKt": [
+   1350,
+   1390,
+   1550
+  ],
+  "upRevK": [
+   386,
+   360,
+   360
+  ],
+  "upUsdT": [
+   2050,
+   1800,
+   1800
+  ],
+  "dnKt": [
+   480,
+   520,
+   560
+  ],
+  "dnRevK": [
+   450,
+   420,
+   420
+  ],
+  "dnUsdT": [
+   263,
+   275,
+   300
+  ],
+  "cuKt": [
+   470,
+   500,
+   510
+  ],
+  "cuRevK": [
+   1700,
+   1650,
+   1650
+  ],
+  "cuUsdT": [
+   747,
+   680,
+   680
+  ],
+  "fx": [
+   94.5,
+   94.5,
+   94.5
+  ],
+  "_why": "Revenue per tonne in Rs '000 (segment revenue / shipments). Upstream Rs307k FY26, Rs400k Q1FY27 (includes alumina and inter-segment sales): ~US$800 above LME; FY27E LME ~US$3,280 average -> Rs386k; FY28E-29E LME ~US$3,000 -> Rs360k. Downstream Rs357k FY26, Rs470k Q1FY27 -> Rs450k / 420k. Copper Rs1,434k FY26, Rs1,641k Q1FY27 (LME copper US$14,416 3M on 30-Sep-2026, by-products incl. precious metals) -> Rs1,700k / 1,650k. Copper revenue matters little: it is a conversion business earning TC/RC, by-products and premiums."
+ },
+ "unallocated": [
+  0,
+  600,
+  700
+ ],
+ "_unallocLabel": "Eliminations, corporate items and Ind AS vs US GAAP adjustments (segment EBITDA less Screener operating profit)",
+ "_unallocWhy": "Sum of segment EBITDA less Screener operating profit: Rs1,150 / 3,159 / 3,957 / 3,357 / 2,337 cr in FY22-FY26; −Rs451 cr in Q1FY27 (unrealised-profit elimination −Rs778 cr as LME rose, offset by +Rs1,223 cr of GAAP adjustments linked to the Oswego insurance that reversed below the line as a −Rs2,299 cr exceptional item). FY27E nil (Q1 −451 plus ~Rs150 cr a quarter of elimination and corporate cost); FY28E Rs600 cr, FY29E Rs700 cr (elimination ~Rs500 cr as in FY26 plus corporate costs; GAAP adjustments assumed nil, Bay Minette start-up costs of US$100-150 m a year are excluded from Novelis adjusted EBITDA and are not modelled separately).",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based pay is inside employee costs; not separated.",
+ "capex": [
+  33500,
+  25500,
+  23500
+ ],
+ "_capexWhy": "FY26 cash capex Rs29,758 cr (Novelis Rs20,280 cr, mostly Bay Minette). FY27E: Novelis US$2.1-2.4bn (guidance; ~US$350m maintenance) = ~Rs21,300 cr + India ~Rs12,000 cr (guidance) = Rs33,500 cr. FY28E: Novelis ~US$1.0bn (Bay Minette complete; maintenance plus residual) = ~Rs9,500 cr + India Rs15,000-17,000 cr (guidance) = Rs25,500 cr. FY29E: Novelis ~US$0.9bn + India ~Rs15,000 cr (Aditya Phase 2, copper smelter, Meenakshi) = Rs23,500 cr. India plans ~Rs50,000 cr over three to four years (AR FY26).",
+ "depRateOnGrossBlock": 3.9,
+ "_depWhy": "FY26 depreciation Rs8,830 cr (plus Rs324 cr impairment) = 4.0% of average gross block (Screener Rs2.29 lakh cr at Mar-26); Q1FY27 Rs2,337 cr incl. impairment. The engine holds CWIP flat (Rs49,526 cr, of which Novelis Rs40,253 cr mostly Bay Minette) and depreciates capex at once, so the rate is set at 3.9% of gross block to give ~Rs9.6K / 10.7K / 11.7K cr in FY27-29E: Bay Minette (~US$5bn, 30-40-year assets) adds ~Rs1,200-1,500 cr a year from FY28.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is net debt in forecasts (negative), so no yield; interest income is inside otherIncome.",
+ "otherIncome": [
+  3000,
+  2700,
+  2800
+ ],
+ "_otherIncomeWhy": "AR FY26 Note 18: Rs2,889 cr = interest Rs1,148 cr + dividends Rs39 cr + net gains on treasury investments Rs503 cr + grants and carbon credits Rs276 cr + other non-operating Rs842 cr (incl. Sierre and Oswego business-interruption insurance Rs483 cr and a Rs257 cr borrowing-modification gain) + rent and asset sales Rs81 cr. Q1FY27 ~Rs1,063 cr (Screener other income −Rs1,236 cr less the −Rs2,299 cr exceptional item); TTM to Jun-26 ~Rs3,350 cr. FY27E Rs3,000 cr (Q1 plus ~Rs650 cr a quarter: interest on ~Rs26-30K cr of treasury at ~5% ~Rs1,300 cr a year, gains and dividends ~Rs500 cr, grants ~Rs280 cr, other ~Rs600 cr); FY28E-29E Rs2,700-2,800 cr without insurance one-offs.",
+ "interest": [
+  4000,
+  5200,
+  5000
+ ],
+ "_interestLabel": "Finance cost (net of capitalised interest)",
+ "_interestWhy": "FY26 Rs3,480 cr after capitalising Rs1,547 cr (mostly Bay Minette); Q1FY27 Rs966 cr. Gross debt Rs1.04 lakh cr at Jun-26; net debt to peak at Rs80,000-90,000 cr (management). FY27E Rs4,000 cr; FY28E Rs5,200 cr as Bay Minette is commissioned and its interest stops being capitalised; FY29E Rs5,000 cr as Novelis deleverages.",
+ "taxRate": [
+  26,
+  26,
+  26
+ ],
+ "_taxWhy": "Hindalco moved to the lower-rate regime (s.115BAA) from 1-Apr-2026; Q1FY27 ETR 26% and management says the new regime 'permanently lowers' the ETR to ~26%. Novelis pays ~25% (US). FY26 27.6%.",
+ "payout": [
+  8,
+  8,
+  8
+ ],
+ "_payoutWhy": "FY26 dividend Rs5 a share (~Rs1,110 cr) = 8% of profit; the Rs5 dividend has been flat since FY25 while profits rose.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.75,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 5,
+  "fadeMarginTo": 12.5,
+  "fadeCapexPctTo": 4,
+  "depPctOfSales": 3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Hindalco carries ~Rs1 lakh cr of gross debt (Novelis' US$ notes ~6%, India ~7.5%): cost of equity ~13% (beta 1.1), post-tax cost of debt ~5.5%, net debt ~30% of capital at the 30-Sep-2026 market value -> WACC ~11.0%; beta 0.75 gives 11.0%.",
+  "_tgWhy": "5% in rupees: aluminium demand grows ~3-4% a year globally and faster in India; prices follow cost inflation over the cycle; INR depreciation adds to Novelis' rupee value.",
+  "_fadeGrowthWhy": "Revenue growth fades to 5% (volume ~2-3% plus price).",
+  "_fadeMarginWhy": "Screener-basis EBITDA margin fades to 12.5%, the FY22-FY26 average (14.5%, 10.2%, 11.1%, 13.3%, 12.7%): FY27E-29E are above it on high LME prices.",
+  "_fadeCapexWhy": "Capex ~6-9% of revenue in FY27-29E (Bay Minette, Aditya, copper smelter) fading to 4%: maintenance ~2% plus continued growth spending.",
+  "_depWhy": "Depreciation ~3% of revenue (FY26 3.2%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "LME aluminium holds ~US$3,300 as Gulf smelters restart slowly and China's capacity cap binds: upstream EBITDA stays above US$2,000/t into FY28-29 even before captive coal savings. Novelis reaches its US$600+/t target a year early as Bay Minette ramps to north of US$1,000/t and tariffs fade.",
+   "fadeMarginTo": 13.5,
+   "segments": {
+    "nov": {
+     "growthDelta": 3,
+     "marginDelta": 0.5
+    },
+    "up": {
+     "growthDelta": 5,
+     "marginDelta": 5
+    },
+    "dn": {
+     "growthDelta": 0,
+     "marginDelta": 0.5
+    },
+    "cu": {
+     "growthDelta": 0,
+     "marginDelta": 0.3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "LME falls to ~US$2,700 as the Gulf smelters return and the deficit turns to surplus; coal and alumina costs stay high, so upstream EBITDA/t drops back toward US$1,400. Bay Minette ramps slowly with start-up losses and tariffs persist, keeping Novelis near US$500/t; copper by-product gains fade.",
+   "fadeMarginTo": 11.5,
+   "segments": {
+    "nov": {
+     "growthDelta": -3,
+     "marginDelta": -0.6
+    },
+    "up": {
+     "growthDelta": -5,
+     "marginDelta": -6
+    },
+    "dn": {
+     "growthDelta": 0,
+     "marginDelta": -0.5
+    },
+    "cu": {
+     "growthDelta": 0,
+     "marginDelta": -0.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Novelis",
+    "seg": "nov",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E adjusted EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6,
+     "bear": 4.5
+    },
+    "note": "Novelis multiple implied by Hindalco's own price on 288 weekly closes since Apr-2021 (India at NALCO's 3.93x): median 6.13x, × the non-ferrous move (−10.0%) = 5.51x → 5.5x (bull 6x; bear 4.5x = 25th percentile 5.10x × move)."
+   },
+   {
+    "name": "Aluminium Upstream (India)",
+    "seg": "up",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 3.5,
+     "bull": 4,
+     "bear": 3
+    },
+    "note": "NALCO's one-year-forward EV/EBITDA on 209 weekly closes, Apr-2021 to Mar-2025 (forward FY23-FY26 reported; no trough years): median 3.93x, × the non-ferrous EV/EBITDA move vs five-year medians (Hindustan Zinc −10.0%, NALCO −1.8%, Hindustan Copper −14.0%; median −10.0%) = 3.54x → 3.5x (bull 4x = no move; bear 3x = 25th percentile 3.32x × move)."
+   },
+   {
+    "name": "Aluminium Downstream (India)",
+    "seg": "dn",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 3.5,
+     "bull": 4,
+     "bear": 3
+    },
+    "note": "NALCO's one-year-forward EV/EBITDA on 209 weekly closes, Apr-2021 to Mar-2025 (forward FY23-FY26 reported; no trough years): median 3.93x, × the non-ferrous EV/EBITDA move vs five-year medians (Hindustan Zinc −10.0%, NALCO −1.8%, Hindustan Copper −14.0%; median −10.0%) = 3.54x → 3.5x (bull 4x = no move; bear 3x = 25th percentile 3.32x × move)."
+   },
+   {
+    "name": "Copper (India)",
+    "seg": "cu",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 3.5,
+     "bull": 4,
+     "bear": 3
+    },
+    "note": "NALCO's one-year-forward EV/EBITDA on 209 weekly closes, Apr-2021 to Mar-2025 (forward FY23-FY26 reported; no trough years): median 3.93x, × the non-ferrous EV/EBITDA move vs five-year medians (Hindustan Zinc −10.0%, NALCO −1.8%, Hindustan Copper −14.0%; median −10.0%) = 3.54x → 3.5x (bull 4x = no move; bear 3x = 25th percentile 3.32x × move)."
+   },
+   {
+    "name": "Less: eliminations, corporate items and GAAP adjustments",
+    "unalloc": true,
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E unallocated x the India multiple",
+    "multiple": {
+     "base": 3.5,
+     "bull": 4,
+     "bear": 3
+    },
+    "note": "NALCO's one-year-forward EV/EBITDA on 209 weekly closes, Apr-2021 to Mar-2025 (forward FY23-FY26 reported; no trough years): median 3.93x, × the non-ferrous EV/EBITDA move vs five-year medians (Hindustan Zinc −10.0%, NALCO −1.8%, Hindustan Copper −14.0%; median −10.0%) = 3.54x → 3.5x (bull 4x = no move; bear 3x = 25th percentile 3.32x × move)."
+   },
+   {
+    "name": "Listed group stakes: 30-Sep-2026 market value less 20%, minus book",
+    "adj": {
+     "base": -602,
+     "bull": 2097,
+     "bear": -1951
+    },
+    "metricLabel": "Grasim Industries 2.94 cr × ₹3061.9; UltraTech Cement 0.13 cr × ₹10956; Vodafone Idea 75.11 cr × ₹12.95; Aditya Birla Fashion & Retail 5.02 cr × ₹46.32; Aditya Birla Lifestyle Brands 5.02 cr × ₹76.52; Aditya Birla Capital 3.99 cr × ₹380.6 = ₹13,493 cr at market; less 20% (bull 0%, bear 30%), minus Mar-26 book ₹11,396 cr already inside net debt",
+    "note": "PLAYBOOK §7c: listed stakes in an operating company at the 30-Sep-2026 market value less 20% (BAJAJ-AUTO / M&M precedent). Motilal Oswal uses 10% off; JM adds them separately."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and all investments (Screener basis)",
+    "note": "Model forecast"
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Hindalco (Motilal Oswal India 7.0x / Novelis 7.5x FY28E; PL 7x / 6.5x Mar-28E; BOB 6.0x / 6.5x Jun-28E; JM aluminium 7.5x, copper 5.5x, Novelis 7.0x). Segment EBITDA on Sep-28E: Novelis × 5.5x, India (upstream, downstream, copper, unallocated) × 3.5x; plus listed group stakes at market less 20%; less net debt at Sep-27E. NALCO's one-year-forward EV/EBITDA on 209 weekly closes, Apr-2021 to Mar-2025 (forward FY23-FY26 reported; no trough years): median 3.93x, × the non-ferrous EV/EBITDA move vs five-year medians (Hindustan Zinc −10.0%, NALCO −1.8%, Hindustan Copper −14.0%; median −10.0%) = 3.54x → 3.5x (bull 4x = no move; bear 3x = 25th percentile 3.32x × move). Novelis multiple implied by Hindalco's own price on 288 weekly closes since Apr-2021 (India at NALCO's 3.93x): median 6.13x, × the non-ferrous move (−10.0%) = 5.51x → 5.5x (bull 6x; bear 4.5x = 25th percentile 5.10x × move)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA (consolidated)",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 4.5,
+      "bull": 5,
+      "bear": 4
+     },
+     "why": "Hindalco's own one-year-forward core EV/EBITDA since Apr-2021 (EV less all investments at book; Screener-basis forward EBITDA): median 5.07x × move (−10.0%) = 4.56x → 4.5x Sep-28E (bull 5x; bear 4x)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "10-year FCFF at an 11% WACC, terminal growth 5%, plus net cash at Mar-27E (Screener basis; negative = net debt)."
+    }
+   ]
+  }
+ }
+}

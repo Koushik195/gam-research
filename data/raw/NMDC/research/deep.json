@@ -1,0 +1,78 @@
+{
+ "symbol": "NMDC",
+ "asOf": "2026-09-30",
+ "industry": {
+  "supply": "India mined ~310 MT of iron ore in FY26 (+7%): Odisha 157 MT, Chhattisgarh 53 MT, Karnataka 49.5 MT; captive mines 120 MT (-3%), merchant miners 190 MT (+15%). NMDC produced 53.2 MT, the first Indian miner above 50 MT (~17% of the total, ~28% of merchant supply).",
+  "demand": "Demand is domestic steel: India's per-capita steel use is ~103 kg vs a ~215 kg world average; the National Steel Policy targets 300 MT of capacity and ~160 kg per head by 2030-31 (ICICI Direct, 17-Aug-2026). NMDC's large customers (JSW, AM/NS, JSPL, NMDC Steel, RINL) all have expansion plans; secondary steel capacity around Raipur grew fast in FY26 (q4call).",
+  "pricing": "NMDC sets its own lump and fines prices, usually monthly, looking at steel prices, seaborne iron ore, competitors (Odisha merchant miners) and logistics. In 2026: lump ₹5,300 (Apr) → ₹5,700 (Jun) → ₹5,450 (Jul) → ₹5,250 (Aug) → ₹5,400 (Sep); fines ₹4,500 → ₹4,850 → ₹4,700 → ₹4,500 → ₹4,500. Exports face a 30% duty on most grades (management: exports of ore make no sense; pellets could be exported).",
+  "levies": "Royalty is 15% of the Indian Bureau of Mines' average sale price for the state and grade; government companies whose leases were extended pay an 'additional amount' of 150% of royalty; plus DMF (30% of royalty) and NMET (2%). For NMDC these came to ₹11,082 cr in FY26 (₹2,206 a tonne sold, ~45% of iron-ore revenue) and ₹3,495 cr in Q1FY27 (+30% year on year).",
+  "src": "SteelOrbis/BigMint Apr-2026; ICICI Direct 17-Aug-2026; Q4FY26 call; AR FY26; JM Financial 1-Jun-2026"
+ },
+ "peers": {
+  "natural": ["COALINDIA", "GMDCLTD"],
+  "widenedTo": ["JSWSTEEL", "TATASTEEL", "SAIL", "JSL", "JINDALSTEL", "LLOYDSME"],
+  "set": ["COALINDIA", "JSWSTEEL", "TATASTEEL", "SAIL", "JSL"],
+  "excluded": {
+   "GMDCLTD": "Distorted: trailing EBITDA a third of its FY23 peak (₹443 cr in FY26 vs ₹1,337 cr), so 17.9x trailing EV/EBITDA vs a 10.1x median; the price also carries a rare-earth story (MoU with NMDC)",
+   "JINDALSTEL": "Distorted (as in JSWSTEEL.ctx.js): EBITDA flat at ~₹9,500-10,000 cr since FY23 while debt-funded Angul expansion sits in EV",
+   "LLOYDSME": "Distorted (as in JSWSTEEL.ctx.js): iron-ore miner whose EBITDA rose ~5x in two years; its median prices a small company's growth"
+  },
+  "metalsSensitivity": ["HINDALCO", "VEDL", "NATIONALUM", "HINDZINC"],
+  "note": "Team B brief: NMDC's natural peers are the mining PSUs COALINDIA and GMDCLTD. GMDC is distorted, leaving one usable name, so per the thin-peer rule we widen to the next-closest group brokers use for NMDC, Indian steel (NMDC's customers; brokers cover NMDC in 'metals and mining'), with the steel set and exclusions set in JSWSTEEL.ctx.js. Base set: COALINDIA, JSWSTEEL, TATASTEEL, SAIL, JSL. NMDC itself is excluded. Sub-sets (mining only, steel only, with the distorted names, the wider metals set) are sensitivity rows."
+ },
+ "street": {
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-08-14", "rating": "Buy", "tp": 98, "method": "EV/EBITDA", "multiple": "6.5x", "on": "FY28E", "volumeMt": { "FY27E": 55.7, "FY28E": 58.5 }, "ebitda": { "FY27E": 10800, "FY28E": 11949 }, "pat": { "FY27E": 8500, "FY28E": 9300 }, "thesis": "Q1 in line: higher realisation offset weak sequential volume; FY28E EBITDA/t ~₹2,004; volumes and prices to stay elevated on steel demand; 100 MT by FY30. TP cut from ₹106 (7x) after Q4", "src": "DSIJ summary of MOSL 1QFY27 note, 14-Aug-2026; Goodreturns 17-Aug-2026" },
+   { "broker": "Nuvama", "date": "2026-08-17", "rating": "Buy", "tp": 97, "method": "P/E", "multiple": "9x", "on": "FY28E", "thesis": "Upgrade from Hold despite a Q1 EBITDA miss (₹2,470 cr vs ₹2,620 cr est.): domestic iron ore prices likely bottomed; H2FY27 volumes; NSL turning profitable helps receivables. TP cut from ₹100", "src": "Business Today, 17-Aug-2026" },
+   { "broker": "ICICI Direct (retail)", "date": "2026-08-17", "rating": "Hold", "tp": 90, "method": "EV/EBITDA", "multiple": "6x", "on": "FY28E", "volumeMt": { "FY27E": 53.5, "FY28E": 57.2 }, "ebitda": { "FY27E": 10868, "FY28E": 12379 }, "pat": { "FY27E": 8760, "FY28E": 9760 }, "thesis": "Structurally placed for steel demand; near-term upside capped by range-bound ore prices and ~₹50,000 cr capex; volume estimates cut 2.8% / 4.6%", "src": "DSIJ summary of ICICI Securities company update, 17-Aug-2026" },
+   { "broker": "JM Financial", "date": "2026-06-01", "rating": "Reduce", "tp": 86, "method": "EV/EBITDA", "multiple": "6x", "on": "FY28E", "volumeMt": { "FY27E": 55.0, "FY28E": 57.5 }, "ebitda": { "FY27E": 10390, "FY28E": 11332 }, "thesis": "Volume momentum intact, but capex intensity limits upside; stock above its historical average multiple. Reduce reiterated after Q1 (Aug-2026); Q1 target not seen in our sources", "src": "JM Financial result update PDF, 1-Jun-2026 (Business Standard broker tips); Q1 rating via press" },
+   { "broker": "PL Capital", "date": "2026-06-02", "rating": "Accumulate", "tp": 97, "method": "EV/EBITDA", "multiple": "5.5x", "on": "Mar-28E", "volumeMt": { "FY27E": 55.8, "FY28E": 62.9 }, "ebitda": { "FY28E": 13685 }, "thesis": "Q4 in line; growth from volumes, pellets and coal; NSL and RINL receivables the key risk. TP raised from ₹95 (5x)", "src": "DSIJ summary of PL result update, 2-Jun-2026" },
+   { "broker": "Kotak Institutional Equities", "date": "2026-06-17", "rating": "Add", "tp": 100, "method": "n.d.", "thesis": "Sector note: Add on NMDC; method not disclosed in our source", "src": "Business Today, 17-Jun-2026" }
+  ],
+  "note": "Six brokers with a standing view on 30-Sep-2026. Three updated after Q1FY27 (14-17 Aug); JM, PL and Kotak notes are from June (no later target found). Every broker that discloses a method uses EV/EBITDA on FY28E (5.5-6.5x), except Nuvama (9x FY28E P/E)."
+ },
+ "ownership": {
+  "date": "2026-06-30",
+  "categories": { "promoters": 60.79, "fii": 13.59, "dii": 13.80, "public": 11.80 },
+  "shareholders": 1129202,
+  "named": [["President of India (Government, promoter)", 60.79], ["Life Insurance Corporation of India", 4.54], ["SBI Contra Fund", 1.75], ["SBI Life Insurance", 1.01], ["Edelweiss Business Cycle Fund", 0.86], ["Aditya Birla Sun Life Nifty PSE ETF", 0.64], ["Vanguard Total International Stock Index", 0.58], ["Vanguard Emerging Markets Stock Index", 0.54], ["ICICI Prudential S&P BSE 500 ETF", 0.50]],
+  "src": "Q1FY27 deck (top 25 shareholders at 30-Jun-2026); BSE shareholding pattern via Screener.in"
+ },
+ "stockEvents": [
+  { "date": "2024-12-27", "event": "2:1 bonus (ex-date); share count tripled to 879.18 cr" },
+  { "date": "2026-06-01", "event": "Q4FY26 call: FY27 production guidance 60 MT, capex ~₹6,000 cr; stock ~₹92 (52-week high ~₹94)" },
+  { "date": "2026-08-14", "event": "Q1FY27 results: record Q1 production (+26%) but sales +2%; EBITDA flat; stock ~₹85" },
+  { "date": "2026-08-17", "event": "MMDR Amendment Act 2026 gets assent: unpaid retrospective state mineral taxes (incl. Karnataka's ₹15,786 cr exposure) invalidated" },
+  { "date": "2026-09-28", "event": "₹5,427 cr Bacheli processing plant, 135 km slurry pipeline and 2 MTPA Nagarnar pellet plant commissioned; stock fell ~10% in September to ₹76.54 on 30-Sep" }
+ ],
+ "moat": {
+  "assets": "53 MT a year from high-grade (~64-65.5% Fe), low-phosphorus (~0.05%) Bailadila deposits plus Karnataka; leases extended under the 2021 MMDR amendment (paying the 150% additional amount); EC capacity 64.8 MT, consent to operate 55.4 MT (to 58.8 MT).",
+  "cost": "Mechanised open-cast mines; management says Bailadila cash cost fell from ~₹1,000 to ~₹800 a tonne. But levies (~₹2,200-3,000 a tonne) dwarf mining cost and are the same for every miner in the state, so the cost edge over Odisha merchant miners is in logistics and grade, not in levies.",
+  "pricing": "A price-setter in Chhattisgarh/Karnataka, but a price-taker against Odisha supply, seaborne ore (at import parity) and steel prices: realisation fell 4% in FY26.",
+  "threats": "Steelmakers' captive mines (JSW, AM/NS, JSPL, Lloyds Metals) and auctioned Odisha mines; evacuation (single rail line until the doubling, now the slurry pipeline); state taxes and levies.",
+  "verdict": "A narrow moat: a scarce, high-quality ore body with long leases and no import competition at today's prices, but no control over price and a levy bill set by the state."
+ },
+ "critiques": {
+  "bull": ["Volume growth is finally coming: production +26% in Apr-Aug 2026, rail doubling by Dec-2026, slurry pipeline commissioned, 100 MT target by FY30", "Prices likely bottomed (Nuvama); lump raised in September", "Karnataka tax risk (₹15,786 cr) removed by the MMDR Amendment Act 2026", "NSL now profitable and paying ~₹100 cr a month of its dues", "Net cash, ~4.5% dividend yield, 5-6x EV/EBITDA"],
+  "bear": ["Sales lag production (Apr-Aug +2%): stock is building and Karnataka sales fell in Q1", "Capex jumps to ₹6,000-10,000 cr a year (₹40-50k cr over 3 years) plus overseas acquisitions: free cash flow near zero and returns dilute (JM)", "₹11,160 cr owed by two state steelmakers (NSL, RINL) and bills discounted with RINL", "Levies rise with prices and grew faster than revenue in Q1", "Diversification (coal, rare earths, gold, overseas assets) is policy-led with unknown returns"]
+ },
+ "governance": {
+  "board": "Government-appointed board; CMD Amitava Mukherjee and Director (Finance) Anurag Kapil. At 31-Mar-2026: five functional directors (incl. the CMD), two Government nominees and four independent directors, so NMDC is non-compliant with SEBI LODR's board-composition rule (appointments rest with the Ministry of Steel; AR FY26 corporate governance report).",
+  "audit": "Varma & Varma (C&AG-appointed); unqualified FY26 opinion with key audit matters on revenue and contingent liabilities (₹24,442 cr consolidated, incl. the Karnataka tax).",
+  "relatedParty": "NMDC Steel (demerged Oct-2022, same promoter and until recently common management) buys ore on credit; NMDC traded ₹3,961 cr of its HR coil in FY26 to fund its working capital."
+ },
+ "gaps": [
+  "JM Financial's and PL's post-Q1FY27 targets (we use their June notes); Kotak's valuation method.",
+  "The Q1FY27 earnings-call transcript (only the deck is filed on Screener); FY27 capex spent in Q1.",
+  "A May-2026 list-price revision (implied by the June move, not found).",
+  "Whether Screener's pre-Oct-2022 price history is adjusted for the NMDC Steel demerger (we start the own-multiple window at the demerger, so it does not affect the base).",
+  "NCL (NMDC-CMDC, 51%) financials and accounting treatment for Deposit 4/13 volumes; we leave its volumes out of our sales build.",
+  "Coal mine economics beyond management's rough guide (₹500-600 cr revenue per MT, 30-40% EBITDA)."
+ ],
+ "conflicts": [
+  "Q1FY27 sales: 11.73 MT in the deck vs 11.75 MT in press reports; we use the deck.",
+  "EBITDA definition: NMDC's 'EBITDA' (₹10,737 cr FY26, 41% margin in Q1) includes other income; brokers and Screener exclude it (₹9,260 cr FY26 consolidated). Management's 42-43% margin guidance is on its own definition. We use Screener's.",
+  "Karnataka tax exposure: ₹13,975 cr (2024 estimate) vs ₹15,786 cr (Jun-2026 filing, with interest).",
+  "MOSL's Q1 note: dated 14-Aug-2026 by DSIJ and reported 17-Aug by Goodreturns; we use 14-Aug."
+ ]
+}

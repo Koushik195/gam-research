@@ -1,0 +1,210 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for NMDC (consolidated, Rs crore). Base year FY26 from Screener (consolidated; owners' profit = Profit for EPS, minorities negligible). Revenue is one growth path computed from the business-line build in `build` (iron ore tonnes sold x realisation, pellets, coal, other); EBITDA margin comes from the build's EBITDA per tonne by line. Both are checked against the model in tools/authoring/NMDC.ctx.js. We do not use the engine's volume x price path because its Excel labels are vehicle-specific (engine gap, as COALINDIA). Valued on EV/EBITDA (Sep-28E), as the street does; the multiple is derived in NMDC.ctx.js and written here by NMDC.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  0.82,
+  12.853,
+  12.853
+ ],
+ "_revenueWhy": "From the build. FY27E: iron ore sold 54 MT (FY26 50.24 MT; Apr-Aug 18.72 MT, +2%, while production rose 26% and stock built; Sep-Mar needs +11% with the rail doubling due by Dec-2026 and the slurry pipeline commissioned in late Sep-2026; guidance 60 MT production incl. ~1.5 MT at NCL; street 53.5-55.8 MT). Realisation Rs5,400/t (Q1FY27 Rs5,548; list prices cut in Jul and Aug, lump raised in Sep: Q2-Q4 about 3% below Q1). Pellets 2.8 MT at Rs9,800/t (FY26 2.87 MT, Rs9,965/t), coal 0.6 MT from Tokisud (guide 0.75-1 MT) at Rs5,500/t, other (gold curtailed, wind) Rs100 cr; no HR-coil trading (Rs3,961 cr in FY26; management: one-off). FY28-29E: 59 / 64 MT, realisation flat then +1%, pellets 3.5 / 4.0 MT (Nagarnar 2 MTPA plant), coal 2 / 4 MT (Tokisud 2.3 MT peak, Rohne from late FY27).",
+ "ebitdaMargin": [
+  33.94,
+  33.557,
+  33.463
+ ],
+ "_marginWhy": "Build EBITDA per tonne of ore Rs1,975 / Rs1,975 / Rs2,000 (FY25 Rs1,836, FY26 Rs1,843, Q1FY27 Rs2,104 at a Rs5,548 realisation). Levies are ~Rs2,200-3,000/t and follow prices with a lag, so ~45-55% of a price change reaches EBITDA. FY27E: Q2-Q4 at ~Rs2,000/t on lower prices and the monsoon quarter; wage revision provided from Jan-2026 (management). Pellets Rs750/t (FY26 ~Rs730/t), coal Rs1,650/t (30% margin, management's 30-40%). Street FY27E EBITDA Rs10,390-10,868 cr; FY28E Rs11,332-13,685 cr.",
+ "capex": [
+  6000,
+  9000,
+  10000
+ ],
+ "_capexWhy": "FY26 Rs3,384 cr (record). Management (1-Jun-2026): FY27 Rs6,000-7,000 cr ('Rs6,000 cr more realistic'), Rs7,000-10,000 cr a year for the next 2-3 years, Rs40,000-50,000 cr in total to reach 100 MT by FY30 (rail, slurry pipelines, crushing and screening, Deposit 13/4 infrastructure, Vizag blending yard Rs3,000 cr). Overseas acquisitions (Rs2,000-3,000 cr guided for FY27) are not in our numbers.",
+ "depRateOnGrossBlock": 4,
+ "_depWhy": "FY26 D&A Rs477 cr = 6.4% of average gross block (Rs7,982 cr, Screener; land Rs2,077 cr not depreciated). The engine adds capex to gross block at once (CWIP flat), while most FY27-29 capex is multi-year projects, so we use 4%: Rs463 / Rs763 / Rs1,143 cr, as the slurry pipeline (Rs5,427 cr project) and rail works are capitalised. Q1FY27 D&A Rs103 cr.",
+ "treasuryYield": [
+  6.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "FY26 interest on bank deposits Rs756 cr on average deposits of Rs10,580 cr (7.1%); we take 6.5% after the repo cut to 5.25%. The engine applies it to net treasury (cash Rs11,387 cr + investments Rs1,372 cr - borrowings Rs6,407 cr = Rs6,352 cr); interest on the gross-up (borrowings less non-interest-bearing JV/subsidiary investments, Rs5,035 cr) is added in otherIncome.",
+ "otherIncome": [
+  960,
+  980,
+  1000
+ ],
+ "_otherIncomeWhy": "Non-treasury other income, built (AR FY26 note 2.34): 6.5% on the Rs5,035 cr gross-up (Rs327 cr); interest on other financial assets Rs130 cr a year (Rs129 cr FY26: dues from NSL and RINL, RINL pays ~10% extra on discounted bills); other non-operating income Rs500 / 520 / 540 cr (Rs565 cr FY26, Rs412 cr FY25: penalties, recoveries, scrap). With treasury interest FY27E other income is ~Rs1,370 cr vs Rs1,488 cr in FY26 and Rs1,534 cr in the year to Jun-26: lower deposit rates and cash spent on capex.",
+ "interest": [
+  130,
+  150,
+  170
+ ],
+ "_interestLabel": "Finance cost (working-capital loan, bills discounted, leases)",
+ "_interestWhy": "FY26 Rs121 cr; Q1FY27 Rs22 cr. Bill discounting with RINL (Rs3,674 cr at Mar-26) and the Vizag land lease.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "FY26 27% (consolidated, Screener), Q1FY27 25.5%; statutory 25.17%.",
+ "payout": [
+  40,
+  40,
+  40
+ ],
+ "_payoutWhy": "FY26 Rs3.50 a share = 41% of EPS (FY25 43%, FY24 38%, FY23 35%). DIPAM floor: 30% of PAT or 4% of net worth. Rising capex argues against a higher payout.",
+ "build": {
+  "_note": "Business-line build (volumes MT, prices Rs/t, revenue and EBITDA Rs crore). FY26 base (AR FY26): iron ore 50.24 MT x Rs4,921 = Rs24,723 cr; pellets Rs2,860 cr (2.87 MT); HR-coil trading Rs3,961 cr (margin Rs16 cr); gold (Legacy, consolidated) Rs517 cr; wind/other Rs9 cr; consolidated revenue Rs32,071 cr; EBITDA Rs9,260 cr (Screener). Checked against model revenue and EBITDA in NMDC.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "qty": 50.24,
+   "realisation": 4921,
+   "oreRev": 24723,
+   "pelletRev": 2860,
+   "pelletMt": 2.87,
+   "hrcRev": 3961,
+   "goldRev": 517,
+   "otherRev": 9,
+   "revenue": 32071,
+   "ebitda": 9260
+  },
+  "qty": [
+   54,
+   59,
+   64
+  ],
+  "realisation": [
+   5400,
+   5400,
+   5450
+  ],
+  "pelletMt": [
+   2.8,
+   3.5,
+   4
+  ],
+  "pelletPrice": [
+   9800,
+   9800,
+   9900
+  ],
+  "coalMt": [
+   0.6,
+   2,
+   4
+  ],
+  "coalPrice": [
+   5500,
+   5500,
+   5600
+  ],
+  "otherRev": [
+   100,
+   100,
+   100
+  ],
+  "ebitdaPerT": [
+   1975,
+   1975,
+   2000
+  ],
+  "pelletEbitdaPerT": [
+   750,
+   750,
+   750
+  ],
+  "coalEbitdaPerT": [
+   1650,
+   1650,
+   1700
+  ],
+  "_why": "Iron ore is ~90% of revenue and almost all of EBITDA. NCL (NMDC-CMDC, 51%) Deposit 4/13 tonnes are left out (accounting treatment not confirmed). Coal prices from management's 'Rs500-600 cr per MT' (auction sales); Rohne coking coal (8 MT peak) needs approvals, so FY29E is only 4 MT for both mines."
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 5,
+  "fadeMarginTo": 32,
+  "fadeCapexPctTo": 9,
+  "depPctOfSales": 4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net cash, but a single commodity sold to a cyclical industry, with policy and levy risk: beta 1.0, Ke 12.5%.",
+  "_tgWhy": "5% nominal after FY39: domestic steel demand keeps growing (per-capita use half the world's), ore reserves are long-lived, real prices flat.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~12% (FY29E, volume ramp) to 5% by FY39 as the 100 MT plan matures or stalls.",
+  "_fadeMarginWhy": "EBITDA margin drifts to 32% (FY29E ~33.5%): coal and pellets dilute; levies track prices.",
+  "_fadeCapexWhy": "Capex ~24-27% of revenue in FY28-29E falls to ~9% as the expansion completes (maintenance plus sustaining growth)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Rail doubling and the slurry pipeline lift sales to ~60 MT in FY28 and ~70 MT in FY29; prices recover to the Q1FY27 level (~₹5,550/t); EBITDA per tonne ~₹2,150.",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 2,
+   "fadeMarginTo": 34
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Evacuation and approvals slip (sales ~52-58 MT); prices fall back to FY26's ₹4,900/t as Odisha supply and captive mines grow; EBITDA per tonne ~₹1,700; NSL/RINL dues stretch further.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -3.5,
+   "fadeMarginTo": 29
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 5,
+      "bull": 5.5,
+      "bear": 4
+     },
+     "why": "How the street values NMDC: EV/EBITDA on FY28E (MOSL 6.5x, ICICI Direct and JM 6x, PL 5.5x). Multiple derived in NMDC.ctx.js and written by NMDC.val.js."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7.5,
+      "bull": 7.5,
+      "bear": 6.5
+     },
+     "why": "Own one-year-forward P/E median since the Oct-2022 demerger, moved with the same peers' P/E change over that window (Nuvama uses 9x FY28E)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "12-year FCFF at Ke 12.5%, terminal growth 5%, plus net cash."
+    }
+   ]
+  }
+ }
+}
