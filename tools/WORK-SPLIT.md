@@ -84,7 +84,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 ### Fast Moving Consumer Goods (26)
 
 - A25 · published (A, 1-Dec-2026) · HINDUNILVR published (HOLD, 2,100), ITC published (HOLD, 270), NESTLEIND published (SELL, 1,150), VBL published (SELL, 380), BRITANNIA published (HOLD, 4,660)
-- A26 · in progress (A, 1-Dec-2026) · MARICO published (SELL, 630), TATACONSUM published (HOLD, 1,060), UNITDSPR, GODREJCP published (BUY, 1,050), DABUR published (BUY, 530)
+- A26 · published (A, 1-Dec-2026) · MARICO published (SELL, 630), TATACONSUM published (HOLD, 1,060), UNITDSPR published (SELL, 1,180), GODREJCP published (BUY, 1,050), DABUR published (BUY, 530)
 - A27 · queued · RADICO, COLPAL, PATANJALI, UBL, GODFRYPHLP
 - A28 · queued · GILLETTE, AWL, ABDL, EMAMILTD, ZYDUSWELL
 - A29 · queued · HONASA, BALRAMCHIN, LTFOODS, CCL, DOMS

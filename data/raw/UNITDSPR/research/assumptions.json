@@ -1,0 +1,221 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for United Spirits (consolidated, CONTINUING operations: Royal Challengers Sports Pvt Ltd (RCB) is a discontinued operation since the 24-Mar-2026 sale agreement and is not in the forecast; FY = April-March; Rs crore). Revenue = volume (cases; 1 case = 9 litres) x net revenue per case, built in businessLines from Prestige & Above (P&A), Popular and Other (no volume) and checked against the engine in UNITDSPR.ctx.js. Volumes are standalone (the subsidiaries sell no alcohol volume of note); revenue is consolidated net of excise (FY26 Rs12,467 cr = P&A Rs11,152 cr + Popular Rs1,118 cr + other Rs197 cr, AR FY26 note 21). Forecast EPS is core: no exceptional items, no RCB profit, no interest on the RCB sale proceeds. RCB is valued separately at the tax-adjusted deal value (rcb block) and added to the P/E and EV/EBITDA values through a composite multiple (UNITDSPR.val.js). History adjustments: UNITDSPR.patch.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "volume": {
+  "base": 64901000,
+  "label": "Sales volume (cases, standalone)",
+  "growth": [
+   0.8645,
+   3.8274,
+   4.3153
+  ],
+  "_why": "Sum of P&A and Popular volumes in businessLines (set by UNITDSPR.val.js). FY26 64.9 mn cases (+1.5%): P&A 54.2 mn (+2.6%), Popular 10.7 mn (-3.5%). Q1FY27 14.5 mn (-3.4%): P&A -1.3% (+6.4% excluding Maharashtra), Popular -14.1%."
+ },
+ "revPerUnitGrowth": [
+  7.2276,
+  5.3375,
+  5.1769
+ ],
+ "_revPerUnitWhy": "Net revenue per case from businessLines (set by UNITDSPR.val.js): P&A realisation (price/mix) plus the mix shift away from Popular (Rs1,049 a case in FY26 vs Rs2,056 for P&A) plus Other revenue that carries no volume.",
+ "businessLines": {
+  "_note": "Standalone volumes and net sales by segment from the company's results releases (FY26: P&A 54,240k cases / Rs11,152 cr; Popular 10,661k / Rs1,118 cr; Other Rs178 cr standalone, Rs197 cr consolidated incl. NAO Spirits, brand-franchise income, scrap). Revenue line = volume x realisation; Other grows on its own.",
+  "pa": {
+   "baseVolumeMn": 54.24,
+   "baseRevenue": 11152,
+   "volumeGrowth": [
+    3,
+    5,
+    5
+   ],
+   "realisationGrowth": [
+    7.5,
+    5,
+    5
+   ],
+   "_why": "FY27E: volume +3% = Q1 -1.3%, Q2 ~0% (Maharashtra's July-2025 excise change still in the base), Q3-Q4 +6-7% as Maharashtra laps and Karnataka's May-2026 price cuts of 10-15% lift volumes in a state that is 6-7% of P&A value; management: H2 volumes 'definitely' above H1. Realisation +7.5%: Q1 price/mix +11.4% reported (+8.4% ex-Maharashtra); the Maharashtra mix effect fades from Q3; Karnataka cuts and the 7-9% consumer price cut on imported Scotch after the 15-Jul-2026 UK FTA (passed to consumers from ~October) offset part of premiumisation. P&A NSV +10.7% (management: double-digit P&A growth in FY27). FY28-29E: volume +5% and price/mix +5% (guidance 5-6% and 6-7%; we sit below it on price: the CFO said the three-year pricing peak has passed)."
+  },
+  "pop": {
+   "baseVolumeMn": 10.661,
+   "baseRevenue": 1118,
+   "volumeGrowth": [
+    -10,
+    -3,
+    0
+   ],
+   "realisationGrowth": [
+    -3,
+    2,
+    3
+   ],
+   "_why": "FY27E: Q1 volume -14.1%, realisation -4.0% (Maharashtra Made Liquor takes the low end in Maharashtra; Karnataka's new slabs raised popular prices). We assume -10% volume and -3% realisation for the year as Maharashtra laps in H2. FY28E -3% / +2%, FY29E flat / +3%: popular is <10% of revenue and management manages it for cash, not share."
+  },
+  "other": {
+   "baseRevenue": 197,
+   "growth": [
+    -19,
+    5,
+    5
+   ],
+   "_why": "Other NSV (brand-franchise income, scrap, NAO Spirits): standalone Q1FY27 Rs19 cr vs Rs48 cr a year earlier; FY27E Rs160 cr, then +5%."
+  }
+ },
+ "ebitdaMargin": [
+  18.5,
+  19.1,
+  19.5
+ ],
+ "_marginWhy": "Consolidated EBITDA margin 18.3% in FY26 reported (Rs2,286 cr company; Rs2,279 cr on Screener after the Rs7 cr JV loss), 18.8% underlying (excluding a Rs40 cr indirect-tax item and Rs17 cr of RCB-sale fees). Q1FY27 16.0% standalone (-30bp): gross margin +212bp to 46.1% (mix, productivity) but A&P 11.5% of sales (9.3%) and ~Rs30 cr of West Asia-led glass, energy, packaging and freight inflation. FY27E 18.5%: A&P guided at 10.5-11% (10.4% in FY26), West Asia costs persist in Q2 ('more or less in the same range'), ENA stable to deflationary, UK FTA duty savings on imported Scotch and malt from ~October, Popular shrinking (mix). FY28E 19.1% and FY29E 19.5%: a full year of FTA savings and premiumisation; management aims to grow profit 'a little ahead of revenue'. Each 1pp of FY28E margin is ~Rs147 cr of EBITDA, ~Rs1.5 of EPS.",
+ "capex": [
+  220,
+  240,
+  260
+ ],
+ "_capexWhy": "Cash capex Rs181 cr in FY26, Rs162 cr in FY25, Rs98-137 cr in FY22-24 (Screener cash flow); USL is asset-light (34 units, many tie-up and franchise bottlers) and the multi-year supply-agility programme closes and sells units (Rs253 cr of asset sales in FY26). We use Rs220 / 240 / 260 cr (1.6% of revenue) for capacity in premium and malt, plus new formats; right-of-use additions (Rs75 cr in FY26) sit in depreciation through the rate.",
+ "depRateOnGrossBlock": 9.6,
+ "_depWhy": "FY26 depreciation Rs289 cr (owned Rs126 cr, right-of-use Rs145 cr, intangibles Rs18 cr; AR FY26 note 26) on an average gross block of Rs3,031 cr (Screener; Rs3,215 cr at Mar-25, Rs2,848 cr at Mar-26 after RCB assets moved to held for sale) = 9.5%; Q1FY27 Rs72 cr. 9.6% gives ~Rs285 cr in FY27E.",
+ "otherTreasury": {
+  "base": 1180,
+  "_why": "UNITDSPR.patch.js: +Rs1,260 cr of non-operating balances (current tax assets Rs1,191 cr, deferred tax assets Rs284 cr, RCSPL held-for-sale assets Rs701 cr, less current tax liabilities Rs571 cr, deferred tax liabilities Rs18 cr and RCSPL held-for-sale liabilities Rs327 cr) taken out of working capital (the patch lowers Investments by the same amount, so net cash is unchanged), less Rs80 cr that is not treasury (unpaid-dividend balances Rs19 cr, deposits under lien Rs47 cr, JV stakes Rs14 cr). Opening net cash = cash Rs859 cr + bank deposits Rs1,118 cr + debt/liquid funds Rs1,157 cr - Rs66 cr - leases Rs407 cr - borrowings Rs6 cr = Rs2,655 cr (AR FY26 notes 3.2, 4.2, 12, 13, 16). The RCB sale proceeds are NOT in the model's cash: they are valued separately (rcb block)."
+ },
+ "treasuryYield": [
+  6.75,
+  6.75,
+  6.75
+ ],
+ "_treasuryWhy": "Applied to opening net cash (excluding RCB proceeds). FY26 treasury income Rs187 cr (interest on deposits and investments Rs79 cr + gains on fund redemptions Rs77 cr + fair-value gains Rs31 cr; AR FY26 note 22) on opening net cash of Rs2,473 cr (Screener basis, Mar-25) = 7.6%, in a year when the repo rate averaged ~5.6%; the RBI cut the repo by 100bp in FY26 to 5.25%. We use 6.75% (~6.0% on gross treasury before leases).",
+ "otherIncome": [
+  20,
+  20,
+  20
+ ],
+ "_otherIncomeLabel": "Other income not earned on net cash: miscellaneous income less share of joint-venture losses",
+ "_otherIncomeWhy": "Built, not plugged (UNITDSPR.ctx.js). FY26 consolidated other income Rs478 cr = treasury Rs187 cr + interest on tax refunds Rs241 cr (Rs219 cr accrued in Q4, a one-off) + gain on sale of property Rs22 cr (supply-agility disposals) + JV loan interest Rs1 cr + miscellaneous Rs27 cr (AR FY26 note 22; FY25 Rs35 cr). We forecast miscellaneous Rs27 cr less ~Rs7 cr a year of JV losses (Sober, Pistola; FY26 -Rs7 cr) = Rs20 cr. Not forecast: tax-refund interest, asset-sale gains, the Rs150 cr dividend RCSPL paid USL in Q1FY27 (eliminated in the consolidated accounts) and any interest on the RCB proceeds.",
+ "interest": [
+  115,
+  115,
+  120
+ ],
+ "_interestLabel": "Finance cost (leases, interest on statutory dues and provisions; no debt)",
+ "_interestWhy": "FY26 Rs158 cr including one-off provisions for old litigation and Maharashtra excise interest (Q4 alone Rs44 cr); like-for-like -7.5% (company), i.e. ~Rs82 cr; lease interest Rs37 cr (AR FY26 note 28). Q1FY27 Rs30 cr ('customary non-debt related items'). We use Rs115-120 cr.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Statutory 25.17% (section 115BAA) plus disallowances (CSR, legal). FY26 continuing 23.0% (Rs510 cr on Rs2,219 cr) was flattered by deferred tax recognised on capital losses (-Rs31 cr) and an impairment (-Rs18 cr); FY25 25.9%; Q1FY27 25.7%. Minorities (NAO 2.93%) are negligible.",
+ "payout": [
+  68,
+  68,
+  68
+ ],
+ "_payoutWhy": "FY26 Rs17 a share (Rs6 interim + Rs11 final) = 67% of EPS, in line with the updated dividend policy (68% stated in the FY26 Board's report); FY25 Rs12 (55%). The expected one-off distribution of RCB proceeds (Nuvama) is not in the payout: the proceeds are valued separately.",
+ "rcb": {
+  "consideration": 16663,
+  "costOfInvestment": 42,
+  "capitalLossesUsed": 372,
+  "ltcgRatePct": 14.3,
+  "shares": 72.735,
+  "_why": "Sale of 100% of Royal Challengers Sports Pvt Ltd (RCB, IPL and WPL franchises) to Aditya Birla Group, Times Group, Bolt Ventures and Blackstone's BXPE for Rs16,663 cr in cash (SPA 24-Mar-2026, amended 11-May-2026; CCI approval received; BCCI approval pending at 30-Sep-2026; completion expected 'September, October' per the 23-Jul-2026 call). Tax: long-term capital gain on unlisted shares at 12.5% + 10% surcharge + 4% cess = 14.3%; cost Rs42 cr (standalone investment, AR FY26); Rs214 cr of recognised and Rs158 cr of unrecognised long-term capital losses set off (AR FY26 note 30). Net proceeds Rs14,339 cr = Rs197 a share on 72.735 cr shares (Rs202 on the 71.0 cr shares outside the USL Benefit Trust). Street: Nirmal Bang Rs196, JM Financial Rs180. Not deducted: deal costs (Rs17 cr booked in FY26) and SPA price adjustments (not disclosed)."
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 21,
+  "fadeCapexPctTo": 1.8,
+  "depPctOfSales": 2,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free consumer staple, but state excise policy can reset a state's market overnight (Maharashtra 2025, Andhra Pradesh 2019-24): beta 0.9, cost of equity 11.9%, above HUL's 11.3%.",
+  "_tgWhy": "6%: India's per-capita spirits consumption is low and premiumisation has a long runway; the top of the house 5-6% range.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~10% to 8% (volume 3-4%, price/mix 4-5%).",
+  "_fadeMarginWhy": "From 19.5% to 21%: P&A already ~90% of sales; scale, FTA duty savings and mix, partly reinvested in A&P.",
+  "_fadeCapexWhy": "Capex ~1.6% of revenue rising to 1.8% (malt, premium capacity); depreciation 2.0% of revenue (FY26 2.3% incl. leases).",
+  "_rcbWhy": "The DCF values the continuing business only; RCB's net proceeds (Rs197 a share) are added in the report's cross-check table, not by the engine."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The UK FTA and Karnataka's reform start a real premiumisation wave: P&A volumes grow 6-7% from FY28, the McDowell's No.1 relaunch stops share loss in lower prestige, other states copy Karnataka's alcohol-in-beverage taxation, and FTA savings drop through to margins as crude eases.",
+   "volumeGrowthDelta": 1.5,
+   "revPerUnitDelta": 1,
+   "marginDelta": 0.7,
+   "fadeMarginTo": 22.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Maharashtra-style protection for local liquor spreads to other states, the McDowell's relaunch fails against Imperial Blue and Officer's Choice, Scotch competition intensifies after the FTA (price cuts without volume), and crude-linked glass and packaging costs stay high: volumes stall and margins slip back to ~17-18%.",
+   "volumeGrowthDelta": -2,
+   "revPerUnitDelta": -1.5,
+   "marginDelta": -1,
+   "fadeMarginTo": 19.5
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E (34.5x core) + RCB",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 41.418,
+      "bull": 47.254,
+      "bear": 39.509
+     },
+     "why": "How the street values United Spirits: P/E on core (standalone, alcobev) EPS plus RCB at its tax-adjusted sale value (Nirmal Bang 48x Jun-28E + Rs196, JM Financial 45x Jun-28E + Rs180, Motilal Oswal 45x + Rs250 for RCB and other non-core, Kotak 44x Jun-28E for alcobev). Core multiple 34.5x = United Spirits' own 48.3x median one-year-forward P/E since Apr-2021 (every 5th weekly close, 58 points; EPS before exceptional items; RCB valued at the group multiple before the 24-Mar-2026 sale agreement and as cash after it; no trough years) x (1 - 28.3%), the FMCG set's median move against its five-year medians at 30-Sep-2026 (the alcobev set excluding United Spirits is only UBL and RADICO, below three, so the FMCG factor for names outside the set applies), nearest half-turn. Bull 41x / bear 31.5x = 75th / 25th percentile (57.2x / 43.8x) x the same factor. Plus RCB: Rs14,339 cr net of capital-gains tax = Rs197 a share. ENGINE WORKAROUND: the multiple shown is a composite = core multiple + Rs197.1 / Sep-28E EPS of each scenario (UNITDSPR.val.js), so EPS x composite = core value + RCB.",
+     "core": {
+      "base": 34.5,
+      "bull": 41,
+      "bear": 31.5
+     }
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA (25x core) + RCB",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 29.802,
+      "bull": 33.363,
+      "bear": 27.017
+     },
+     "why": "Cross-check. Core 25x = own 35.0x median one-year-forward EV/EBITDA since Apr-2021 (same RCB treatment) x (1 - 27.9%), nearest half-turn (bull/bear: 75th/25th percentile x factor), on Sep-28E EBITDA plus net cash, plus RCB net proceeds. Composite multiple = core + Rs14,339 cr / Sep-28E EBITDA (UNITDSPR.val.js).",
+     "core": {
+      "base": 25,
+      "bull": 29,
+      "bear": 21.5
+     }
+    },
+    {
+     "key": "dcf",
+     "name": "DCF (core; RCB added in the text)",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "15-year FCFF of the continuing business at an 11.9% cost of equity, 6% terminal growth, plus net cash excluding RCB proceeds. Add Rs197 a share for RCB."
+    }
+   ]
+  }
+ }
+}
