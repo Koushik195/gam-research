@@ -86,7 +86,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 - A25 · published (A, 1-Dec-2026) · HINDUNILVR published (HOLD, 2,100), ITC published (HOLD, 270), NESTLEIND published (SELL, 1,150), VBL published (SELL, 380), BRITANNIA published (HOLD, 4,660)
 - A26 · published (A, 1-Dec-2026) · MARICO published (SELL, 630), TATACONSUM published (HOLD, 1,060), UNITDSPR published (SELL, 1,180), GODREJCP published (BUY, 1,050), DABUR published (BUY, 530)
 - A27 · published (A, 1-Dec-2026) · RADICO published (SELL, 3,100), COLPAL published (HOLD, 1,720), PATANJALI published (BUY, 480), UBL published (BUY, 1,810), GODFRYPHLP published (SELL, 680)
-- A28 · paused (A, 1-Dec-2026; GAM Research said stop for now) · GILLETTE paused at the research stage (nothing built yet); AWL, ABDL, EMAMILTD, ZYDUSWELL not started
+- A28 · in progress (A, 2-Dec-2026) · GILLETTE, AWL, ABDL, EMAMILTD, ZYDUSWELL
 - A29 · queued · HONASA, BALRAMCHIN, LTFOODS, CCL, DOMS
 - A30 · queued · EIDPARRY
 
@@ -188,12 +188,12 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 
 - B38 · claimed (B, 01-Dec-2026) · ADANIENT published (SELL, 1,830), JSWSTEEL published (HOLD, 1,320), HINDZINC published (HOLD, 555), TATASTEEL published (HOLD, 185), HINDALCO published (SELL, 755)
 - B39 · claimed (B, 01-Dec-2026) · VAML (built, held: Excel patch engine fix needed), JINDALSTEL published (HOLD, 1,105), LLOYDSME (built, held: Excel IFERROR engine fix needed), SAIL published (SELL, 165), NMDC published (HOLD, 73)
-- B40 · claimed (B, 01-Dec-2026) · JSL, NATIONALUM published (SELL, 280), HINDCOPPER published (SELL, 425), SARDAEN, GMDCLTD
+- B40 · claimed (B, 01-Dec-2026) · JSL published (HOLD, 755), NATIONALUM published (SELL, 280), HINDCOPPER published (SELL, 425), SARDAEN, GMDCLTD
 - B41 · claimed (B, 01-Dec-2026) · NSLNISP, GRAVITA published (SELL, 1,340)
 
 ### Consumer Durables (12)
 
-- B42 · queued · TITAN, LGEINDIA, DIXON, HAVELLS, VOLTAS
+- B42 · claimed (B, 02-Dec-2026) · TITAN, LGEINDIA, DIXON, HAVELLS, VOLTAS
 - B43 · queued · BLUESTARCO, AMBER, KAJARIACER, PGEL, CROMPTON
 - B44 · queued · WHIRLPOOL, BATAINDIA
 
