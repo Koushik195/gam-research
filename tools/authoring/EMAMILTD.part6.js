@@ -1,0 +1,71 @@
+// Emami report, part 6: glossary and statement notes (keys = statement row @ year; quarterly keys use Screener labels).
+const X = require('./EMAMILTD.ctx');
+const { SET_FACTOR, PATCH, n0, pc2 } = X;
+
+const glossary = {
+  id: 'glossary', nav: 'Glossary', kicker: 'Appendix', title: 'Glossary',
+  blocks: [
+    { exhibit: { type: 'table', title: 'Terms used in this report', head: ['Term', 'What it means'], wide: [1], rows: [
+      ['Core domestic brands', 'Emami\'s older India business: Navratna, BoroPlus, Zandu, Kesh King, Dermicool, Smart And Handsome, 7 Oils in One and the healthcare range (three-quarters of FY26 revenue)'],
+      ['Strategic investments', 'The company\'s name for its start-up subsidiaries: The Man Company, Brillare, Axiom Ayurveda (AloFrut) and IncNut Digital (Vedix, SkinKraft)'],
+      ['D2C (direct to consumer)', 'Brands that sell mainly online, through their own sites, marketplaces and quick commerce, rather than through shops'],
+      ['Like-for-like (LFL) growth', 'Growth after including the acquired businesses in last year\'s base as well, so that acquisitions do not count as growth'],
+      ['Volume growth', 'Growth in units sold, excluding price changes'],
+      ['Summer / winter portfolio', 'Summer: Navratna cooling oil and talc, Dermicool prickly-heat powder. Winter: BoroPlus creams and lotions, pain balms, Chyavanprash'],
+      ['Prickly-heat powder (PHP) / cool talc', 'Medicated and cooling talcum powders used in hot weather; sales depend on how hot and dry the summer is'],
+      ['GST 2.0', 'The Sep-2025 GST overhaul: most of Emami\'s products moved from 12% or 18% to 5% (22-Sep-2025)'],
+      ['General trade / modern trade / organised channels', 'Kirana shops and wholesalers / supermarket chains / modern trade, e-commerce, quick commerce and institutional sales together'],
+      ['Quick commerce', 'Apps that deliver in minutes from local dark stores (e.g. Blinkit, Zepto, Instamart)'],
+      ['A&P', 'Advertising and promotion spending'],
+      ['Brand amortisation', 'Writing off the purchase price of an acquired brand over seven years. It lowers reported profit but is not a cash cost. Dermicool\'s runs to March 2029'],
+      ['Adjusted (cash) EPS', 'The company\'s measure: reported profit plus all amortisation of intangibles and exceptional items, less tax credits of earlier years, per share'],
+      ['Section 80-IE holiday', 'An income-tax exemption for plants in the North-East; Emami\'s Guwahati plant enjoyed it until FY26'],
+      ['MAT / MAT credit', `Minimum Alternate Tax: a minimum tax on book profit paid when exemptions push normal tax below it. MAT paid can be carried forward as a credit; Emami holds ₹${n0(PATCH.MAT_FACE)} cr, usable against up to a quarter of each year's tax in the new regime (Finance Act 2026)`],
+      ['New tax regime', 'The 25.17% corporate tax rate without exemptions (Section 115BAA), which Emami adopts from FY27'],
+      ['Promoter / pledge', 'The controlling shareholders (the Agarwal and Goenka families, 54.84%) / shares given to a lender as security for a loan to the promoters'],
+      ['Minority interest (NCI)', 'The share of a subsidiary\'s profit or loss owned by outside shareholders (40% of IncNut)'],
+      ['Earning treasury', 'Cash, deposits, mutual funds, commercial paper, debentures and AIFs that earn a return (₹1,091 cr at Mar-26)'],
+      ['EBITDA', 'Operating profit before depreciation, interest, tax and other income (Screener basis: after the share of associates\' losses)'],
+      ['Forward P/E', 'Share price ÷ next full fiscal year\'s EPS; Sep-28E EPS = half FY28E + half FY29E, the forward EPS one year from now'],
+      ['Sector factor', `How far the other ten FMCG-set companies' P/E at the 30-Sep-2026 close sits below their five-year medians (${pc2(SET_FACTOR)})`],
+      ['EV / EBITDA', 'Enterprise value (market value less net treasury) ÷ EBITDA'],
+      ['DCF / cost of equity', 'Discounted cash flow value; the cost of equity (11.3%) is the return shareholders require, used as the discount rate'],
+      ['ROE', 'Return on equity: profit ÷ shareholders\' funds'],
+      ['Gordon P/E', 'The P/E implied by return on equity, growth and the cost of equity: (1 − g/ROE) ÷ (Ke − g)'],
+    ], source: 'GAM Research' } },
+  ],
+};
+
+const statementNotes = {
+  'sales@FY16': '+14%: Kesh King bought in June 2015.',
+  'dep@FY16': '₹34 cr to ₹255 cr: Kesh King brand amortisation starts.',
+  'pat@FY16': 'Down 25% on brand amortisation and interest on acquisition debt; cash profit rose.',
+  'sales@FY18': '+2% in the year GST was launched (Jul-2017).',
+  'sales@FY20': '−1%: weak rural demand, then the Covid lockdown in March 2020.',
+  'ebitdaMargin@FY21': '30.5%: Covid-era demand for health products and lower advertising.',
+  'pat@FY21': '+51% as margins peaked.',
+  'pat@FY22': '₹839 cr includes ₹230 cr of earlier years\' MAT credit booked in the tax line; not repeatable.',
+  'capex@FY22': '₹484 cr includes Dermicool (₹432 cr, Mar-2022).',
+  'ebitdaMargin@FY23': '25.1%: input-cost inflation (gross margin 64.7%).',
+  'dep@FY23': 'Down to ₹247 cr as Kesh King amortisation ran off; ₹186 cr in FY24.',
+  'pat@FY23': 'Down 24% against FY22\'s one-off tax credit; tax 6% of profit.',
+  'sales@FY25': '+6%: a hot summer (talc +54%) and healthcare +12%.',
+  'sales@FY26': '−1%: summer range −16% (rain), GST de-stocking in Q2; domestic −1%, international +3%.',
+  'ebitda@FY26': '−5%: operating deleverage, advertising up 7%, a ₹23.65 cr write-down of the Axiom stake.',
+  'otherIncome@FY26': 'Company figure ₹85.1 cr; Screener nets the ₹10.15 cr labour-code charge.',
+  'pat@FY26': '−4%; tax only 8.4% of profit. At 26% it would have been ~₹626 cr.',
+  'sales@FY27E': '+18%: Axiom and IncNut consolidated (strategic investments ₹700 cr); core +7%.',
+  'ebitdaMargin@FY27E': '23.6%: start-ups earn no EBITDA; crude-linked costs in H1.',
+  'otherIncome@FY27E': 'Down to ~₹61 cr: ₹521 cr of treasury spent on acquisitions.',
+  'pat@FY27E': 'Down ~12% although pre-tax profit rises ~10%: tax ~26.7% vs 8.4%.',
+  'capex@FY27E': '₹80 cr of capex + ₹521 cr for Axiom and IncNut.',
+  'pat@FY28E': '+14%: margin recovery in the core, treasury rebuilding.',
+  'pat@FY29E': '+16%; Dermicool amortisation (~₹62 cr a year) ends in Mar-2029, after this year.',
+  'sales@Sep 2025': '−10%: GST de-stocking, deferred winter loading, talc −76%.',
+  'sales@Dec 2025': '+10%: winter season and trade refilling after the GST change.',
+  'sales@Mar 2026': '−4%: late summer; Gulf shipments disrupted in March.',
+  'sales@Jun 2026': '+15% with Axiom (full quarter) and IncNut (June); ~+9% like-for-like.',
+  'pat@Jun 2026': '−16%: tax 29% of profit vs 12% a year earlier.',
+};
+
+module.exports = { glossary, statementNotes };

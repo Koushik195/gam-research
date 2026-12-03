@@ -1,0 +1,195 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Emami (consolidated, ₹ crore; FY = April-March). Emami reports one segment (\"Personal and Health Care\"), so this is a single-segment model: revenue growth and an EBITDA margin, both built bottom-up in `businessLines` (core domestic brands, strategic investments = The Man Company, Brillare, Axiom/AloFrut and IncNut, and international) and checked against the engine in EMAMILTD.ctx.js. EBITDA is on Screener's basis: the company's EBITDA less the share of associates' losses. Net profit is attributable to owners (EMAMILTD.patch.js). The ₹521 cr paid in FY27 for Axiom (remaining 73.5%, up to ₹200 cr) and IncNut (60%, up to ₹321 cr) goes through the FY27E capex line because the engine has no acquisition line. The MAT credit (₹618 cr) is counted in net treasury at its present value (₹404 cr). Tax moves from ~8-10% (MAT with credit, FY23-26) to ~26% from FY27 (new regime), which is why EPS falls in FY27E. Valued on P/E, as the street does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  17.99,
+  9.8,
+  9.66
+ ],
+ "_revenueWhy": "Built in businessLines: core domestic +7% / +6.5% / +6.5%, strategic investments ₹700 cr in FY27E (from ₹241 cr: Axiom and IncNut consolidated) then +25% / +22%, international +3% / +9% / +9%. FY27E +18.0% (Q1FY27 +14.9% with IncNut for one month only; like-for-like +9%); HDFC Securities ₹4,462 cr, PL ₹4,285 cr, Motilal Oswal ₹4,266 cr.",
+ "businessLines": {
+  "_why": "FY26 bases: revenue from operations ₹3,779.51 cr = India ₹3,103.20 cr + overseas ₹676.31 cr (AR FY26 note 3.40). Strategic investments consolidated in FY26 = The Man Company (Helios Lifestyle) ₹160.88 cr + Brillare ₹79.82 cr = ₹240.70 cr (AR FY26 Board report); core domestic = India less these = ₹2,862.50 cr (includes ₹34 cr of other operating income and Zanducare).",
+  "base": {
+   "coreDom": 2862.5,
+   "strategic": 240.7,
+   "intl": 676.31
+  },
+  "growth": {
+   "coreDom": [
+    7,
+    6.5,
+    6.5
+   ],
+   "strategic": [
+    190.82,
+    25,
+    22
+   ],
+   "intl": [
+    3,
+    9,
+    9
+   ]
+  },
+  "margin": {
+   "core": [
+    28.1,
+    28.6,
+    28.9
+   ],
+   "strategic": [
+    0,
+    3,
+    6
+   ],
+   "associates": [
+    -6,
+    -5,
+    -4
+   ]
+  },
+  "_coreWhy": "FY27E +7%: Q1FY27 core categories +6% (hair and scalp +11%, skin +3%, healthcare +2%; like-for-like domestic volume +8%); Q2 has an easy base (GST de-stocking: Q2FY26 revenue −10%, volume −16%), talc is recovering towards FY25 (₹400 cr vs ₹300 cr in FY26), prices are up ~3% with more to come; Q3 has a hard base (domestic +11%) and an El Nino winter is a risk for BoroPlus. FY28-29E +6.5%: ~3-4% volume + ~3% price/mix; core domestic revenue grew only ~4-5% a year over FY21-26.",
+  "_strategicWhy": "Q1FY27 ₹160 cr (18% of domestic; like-for-like +61%) with Axiom for the full quarter and IncNut for June only. Management: ₹750-800 cr in FY27 and 30%+ growth after. We use ₹700 cr (Q1 ₹160 cr; ~₹170-190 cr a quarter after, with IncNut for full quarters and Axiom out of its summer season), then +25% and +22%.",
+  "_intlWhy": "FY26 +3% (₹676 cr, 18% of revenue; MENA 41%, SAARC and SEA 40%, CIS 12%); Q4FY26 −5% and Q1FY27 −12% as the West Asia conflict shut the Strait of Hormuz and India-made pain balms could not ship. Management expects strong growth from Q3. FY27E +3% (a weak H1, recovery and a weaker rupee in H2), then +9% a year (10% five-year CAGR to FY25).",
+  "_marginWhy": "Core (domestic core + international) EBITDA margin: FY26 ~29.6% before ~₹60 cr of start-up operating losses (their net losses were ₹69 cr) and the ₹23.65 cr Axiom impairment charged to other expenses; Q1FY27 ~25.7% vs ~26.4% (gross margin −360bp, of which 200bp crude and West Asia). FY27E 28.1% (inflation only partly priced in H1), 28.6% and 28.9% as crude-linked costs ease and prices stay. Strategic investments: about EBITDA-neutral in Q1FY27 (Axiom earns ₹40-45 cr, The Man Company and Brillare lose money); management targets a high-single-digit margin in three years: 0% / 3% / 6%. Associates (TruNative, Cannis Lupus): share of loss ₹1.6 cr in Q1FY27."
+ },
+ "ebitdaMargin": [
+  23.6,
+  23.9,
+  24.3
+ ],
+ "_marginWhy": "Screener basis (company EBITDA less share of associates' losses): 25.3% (FY23), 26.4% (FY24), 26.6% (FY25), 25.4% (FY26); Q1FY27 21.6% (−180bp). Built in businessLines.margin: core 28.1% / 28.6% / 28.9% on ~84-80% of revenue, strategic investments 0% / 3% / 6%, less associates: 23.6% / 23.9% / 24.3%. The mix shift to start-ups costs ~4.5pp against the core margin. Street FY27E: Motilal Oswal 26.0%, PL 24.8%, HDFC Securities 24.2%.",
+ "capex": [
+  601,
+  85,
+  90
+ ],
+ "_capexLabel": "Capex and acquisitions",
+ "_capexWhy": "FY27E = ₹80 cr of capex + ₹521 cr of acquisitions (IncNut 60% for up to ₹321 cr, AR FY26 note 3.64; the remaining 73.5% of Axiom for up to ₹200 cr, note 3.65), paid from treasury (Q1FY27 call: \"funded internally\"). The engine has no acquisition line; the DCF starts after FY27E, so it is not distorted. Capex itself: ₹41-45 cr a year in FY24-26 (Screener cash flow); ₹80 / 85 / 90 cr with the acquired businesses and the supply-chain and IT projects.",
+ "depRateOnGrossBlock": 4,
+ "_depWhy": "FY26 D&A ₹177.34 cr = amortisation of intangibles ₹88.45 cr (acquired brands ₹86.43 cr) + depreciation ₹70.65 cr + right-of-use ₹18.24 cr; Q1FY27 ₹42.8 cr (brands ₹18.8 cr, other ₹24.0 cr). Acquired brands had a net book value of ₹199 cr at Mar-26, almost all Dermicool (bought Mar-2022 for ₹432 cr, seven-year life: ~₹62 cr a year to Mar-2029); other brands add ~₹13 cr in FY27 and little after. Our build: ₹172 cr (FY27E), ₹170 cr (FY28E), ₹175 cr (FY29E), before any amortisation of the Axiom and IncNut brands (purchase accounting not disclosed by 30-Sep). The engine applies one rate to the average gross block (₹3,820 cr at Mar-26, +₹601 cr in FY27E): 4.0% gives ₹165 / 178 / 182 cr, ~₹7 cr light in FY27E and ~₹8 cr heavy in FY28-29E, which leaves room for the new brands.",
+ "otherTreasury": {
+  "base": 640.27,
+  "_why": "MAT credit ₹618.38 cr (in Screener's other assets; AR FY26 note 3.50) + term deposits in other financial assets ₹26.53 cr − unpaid-dividend and escrow balances ₹4.64 cr. With EMAMILTD.patch.js (non-treasury investments ₹174.85 cr and the MAT discount ₹214.38 cr moved out of Investments), engine opening net treasury = gross earning treasury ₹1,091 cr + MAT credit at present value ₹404 cr − borrowings and leases ₹162 cr = ₹1,333 cr (EMAMILTD.ctx.js checks it). This is before the ₹521 cr of FY27 acquisitions."
+ },
+ "treasuryYield": [
+  7.75,
+  7.5,
+  7.5
+ ],
+ "_treasuryWhy": "Applied (with the otherIncome line) to opening GROSS earning treasury. FY26 treasury income ₹73.2 cr (interest on deposits and loans ₹23.45 cr, commercial paper ₹7.38 cr, mutual fund and AIF gains ₹42.37 cr; AR FY26 note 3.34) = 8.4% of the opening balance (₹874 cr) and 7.5% of the average (₹983 cr); two-thirds of the treasury is in mutual funds and AIFs marked to market. The engine uses the opening balance, so 7.75% for FY27E and 7.5% after (10-year G-sec 6.8% in Jul-2026).",
+ "otherIncome": [
+  -42.16,
+  -2.76,
+  2.11
+ ],
+ "_otherIncomeLabel": "Other income: recurring items, less yield on the unused MAT credit and on FY27 acquisition cash, plus yield on debt (so the yield applies to gross treasury)",
+ "_otherIncomeWhy": "Each year = (a) recurring non-treasury income ₹10.9 cr (rent ₹6.57 cr, miscellaneous ₹2.63 cr, write-backs ₹0.39 cr, Emami Paper dividend ₹1.27 cr; AR note 3.34) + (b) yield x ₹161.92 cr of borrowings and leases, because the engine applies the yield to NET treasury (₹12.5 / 12.1 / 12.1 cr) − (c) yield x the MAT credit still unused (₹404 cr, then ₹344 cr and ₹279 cr), which sits in net treasury but earns nothing (₹31.3 / 25.8 / 20.9 cr) − (d) FY27E only: ₹34.3 cr of income lost on the ₹521 cr paid for Axiom and IncNut during Q1 (the engine takes the cash out only at year-end; ₹100 cr for 12 months, ₹100 cr for 9, ₹321 cr for 10, at 7.75%). FY27E total other income ₹61 cr vs ₹85.1 cr in FY26 and ₹82 cr in the twelve months to Jun-26: the fall is the acquisition cash (Q1FY27 ₹18.5 cr, −14%, with most of it still unpaid for part of the quarter; management: other income will be lower).",
+ "interest": [
+  20,
+  18,
+  16
+ ],
+ "_interestLabel": "Finance cost (working-capital loans, leases)",
+ "_interestWhy": "FY26 ₹11.13 cr; Q1FY27 ₹5.6 cr (+130%) with Axiom and IncNut consolidated and more working-capital debt (₹122 cr at Mar-26, ₹62 cr a year earlier). ₹20 / 18 / 16 cr.",
+ "taxRate": [
+  26.7,
+  26,
+  25.8
+ ],
+ "_taxWhy": "Tax plus minorities. Emami paid MAT until FY26 because its Guwahati plant had a Section 80-IE holiday; with the MAT credit booked each year the charge was 6-10% of PBT (FY23-26). The holiday ended in FY26 and Emami moves to the 25.17% regime from FY27 (AR FY26 note 3.50); management guides to 25-26% for FY27 (Q1FY27 28.7%, as start-up losses get no tax credit: ₹17.5 cr of unrecognised deferred tax in FY26). We use 26.5% / 26.0% / 25.8% plus ~0.2pp of minorities in FY27E (₹1.6 cr in Q1 before Axiom became wholly owned; IncNut's 40% minority shares small losses after that). Cash tax is lower: up to a quarter of each year's tax can be paid with MAT credit (₹13.5 cr used in Q1FY27); that cash is already in net treasury at present value.",
+ "payout": [
+  64,
+  62,
+  62
+ ],
+ "_payoutWhy": "DPS ₹8 (FY22-24), ₹10 (FY25, incl. a ₹2 special) and ₹10 (FY26: ₹4 + ₹6), 54-56% of EPS; the company states it as 51% of adjusted (cash) profit. With EPS down on tax we assume the ₹10 is held in FY27E (64%) and 62% after.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 25,
+  "fadeCapexPctTo": 2,
+  "depPctOfSales": 2.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net-cash consumer staple: 0.8 (cost of equity 11.3%), the house setting for FMCG (HUL, Dabur, Britannia). The promoter pledge (16% of the promoter holding) and the small-cap, seasonal portfolio argue for more; the sensitivity grid shows +1pp.",
+  "_tgWhy": "6%: Indian FMCG grows ~8-10% a year in value; 6% long-run nominal growth, as for Dabur.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~9.7% (FY29E) to 8%: core brands at 6-7% with the start-ups growing faster from a larger base.",
+  "_fadeMarginWhy": "EBITDA margin drifts from 24.3% (FY29E) to 25%: start-ups reach a high-single-digit margin, the core stays near 29%. Below the 26-27% of FY24-25 because the mix has changed for good.",
+  "_fadeCapexWhy": "Capex 2% of revenue (FY27-29E ~1.7-1.8%; an asset-light, largely outsourced start-up portfolio). Depreciation 2.5% of revenue: Dermicool's ~₹62 cr a year of brand amortisation ends in Mar-2029; depreciation of plant is ~2.4% of revenue today."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Two normal summers and winters in a row, Kesh King and the male-grooming range keep recovering, the start-ups grow 30%+ and reach profit a year early, the West Asia conflict ends so the international business and gross margin recover fully: growth two points higher and margins back above 25%.",
+   "revenueGrowthDelta": 2,
+   "marginDelta": 1.2,
+   "fadeMarginTo": 27
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Another washed-out summer and an El Nino winter hit the seasonal half of the portfolio, crude stays high and price increases cost volume, the start-ups keep burning cash (and more are bought), the Gulf stays disrupted: growth three points lower and margins near 22%.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -1.5,
+   "fadeMarginTo": 23
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 22.5,
+      "bull": 26,
+      "bear": 18
+     },
+     "why": "How the street values Emami: P/E on roughly Mar-28E to Jun-28E earnings (HDFC Securities 25x Jun-28E and PL 20x Jun-28E on reported EPS; Motilal Oswal 25x Mar-28E on EPS with brand amortisation added back; all 4/5-Aug-2026). Two of the three use reported EPS, so reported EPS (after brand amortisation, at the tax rate charged) is our basis for both the history and the forecasts. 22.5x = Emami's 31.1x median one-year-forward P/E since Apr-2021 (house forwardMedian, every 5th weekly close, 58 points; exceptional items inside the forward window are ~1% of profit, not material, so reported EPS is used (before them the median is 30.7x, 22x after the factor); no trough years: forward EPS never fell below 76% of its prior three-year peak, even with the FY27 tax reset) times the FMCG sector factor for Emami, set excluding itself (median of the other ten set names' trailing P/E at the 30-Sep close vs their five-year medians: −28.05%, PLAYBOOK §7c; our reproduction −28.05%) = 22.4x, rounded to the nearest half-turn. The history mixes years taxed at 6-10% (FY23-26) with forecasts taxed at ~26%: a regime break published on the rule as written; the post-break window (24.5x), a tax-normalised history (25.5x) and the adjusted-EPS basis (19.5x on adjusted EPS) are sensitivity rows. No blend with Emami's own de-rating (−28.3% on Screener's trailing series) and no growth adjustment. Bull 26x (75th percentile 36.0x x factor); bear 18x (25th percentile 25.2x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 15.5,
+      "bull": 17.5,
+      "bear": 14
+     },
+     "why": "Counts net treasury (with the MAT credit at present value) at face value. Screener's trailing EV/EBITDA for Emami since Apr-2021 has a median of 21.9x; times the EV/EBITDA analogue of the sector factor (−28.5%, same ten peers; reproduction −28.50%) = 15.7x, rounded to 15.5x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) plus net treasury at Sep-2027. Bull 17.5x / bear 14x (75th / 25th percentile x factor). EV/EBITDA is before tax, so it does not see the tax reset."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at an 11.3% cost of equity, terminal growth 6%, plus net treasury at Mar-2027 (after the ₹521 cr of acquisitions; MAT credit at present value). Reported EPS understates cash earnings by the brand amortisation (~₹1.2 a share after tax) and by the MAT credit used each year (~₹1.4 a share); the DCF captures both."
+    }
+   ]
+  }
+ }
+}
