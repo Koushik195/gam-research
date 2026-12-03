@@ -1,0 +1,198 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Zydus Wellness (consolidated; FY = April-March; ₹ crore; 31.816 cr shares of ₹2 after the Sep-2025 1:5 sub-division). One reported segment ('Consumer Products'), so the engine runs one revenue-growth path and one EBITDA-margin path; the two-line build (core business and Comfort Click) sits in `businessLines` and ZYDUSWELL.ctx.js checks that it sums to model revenue and EBITDA. The company is in net debt (₹3,118 cr incl. leases and deferred consideration at Mar-26), so the engine earns no treasury income: other income is built from the gross cash balance and recurring items, and the finance cost is built on the debt path (`interestBuild`, checked in ZYDUSWELL.ctx.js). EPS is reported EPS: after ~₹196 cr a year of amortisation of the acquired Comfort Click and RiteBite brands and at the full ~25-26% tax rate. Valued on P/E, the method of two of the four brokers that disclose one.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  34.92,
+  13.157,
+  11.769
+ ],
+ "_revenueWhy": "Built on two lines (businessLines; checked in ZYDUSWELL.ctx.js). FY27E +34.9%: Comfort Click is consolidated for twelve months against seven in FY26 and grows ~22% like-for-like; the core business grows 9.5%. FY28E +13.2% and FY29E +11.8%: core +11% / +10%, Comfort Click +16% / +14%. Street: Motilal Oswal ~26% revenue CAGR FY26-28E (Aug-2026; ours 23.6%); Anand Rathi ₹5,240 / 5,905 cr (Feb-2026); Sharekhan ₹5,130 / 5,833 cr (Nov-2025).",
+ "businessLines": {
+  "_why": "FY26 base: Comfort Click contributed ₹1,186.4 cr of consolidated revenue between 29-Aug-2025 and 31-Mar-2026 (AR FY26 note 45B); the core business (India plus the older international business, incl. RiteBite Max Protein and ₹21 cr of other operating revenue) is the remaining ₹2,774.6 cr (+2.4% on FY25's ₹2,708.9 cr, with RiteBite in for twelve months against four). CORE: FY26 domestic +2.4% (seasonal brands −18.8%, skin and hair care +21.9%, food and nutrition +15.5%); Q1FY27 domestic +4.6% (seasonal −12.0%, skin and hair +34.5%, food and nutrition +16.0%), core ~+6% incl. the older international business. Q2 and Q3 carry little Glucon-D and Nycil and Q2FY26 was hit by the GST change, so we model ~+13% for both; Q4 +10% on a two-year-low seasonal base: FY27E +9.5%. FY28E +11% assumes a normal summer (seasonal brands +10-12% off a low base, the rest low teens); FY29E +10%. Management targets double-digit growth; Motilal Oswal models ~11% domestic CAGR over FY26-28E. COMFORT CLICK: full-year FY26 pro forma revenue ₹1,890 cr (AR FY26 note 45B); international incl. Comfort Click grew 29.5% like-for-like in FY26, 31.4% in Q4FY26 and 24.8% in Q1FY27 (about 3 points from currency). FY27E ₹2,306 cr = pro forma +22% (a +94.4% step on the seven-month base); then +16% and +14% as the base grows (Motilal Oswal 15-20%; management 'double digits'). MARGINS (GAM estimates; the company does not split EBITDA): Comfort Click earned ₹167.4 cr of profit before tax on its ₹1,186.4 cr (14.1%; note 45B) and management guides 14%+: 14.7% / 15.0% / 15.2%. The core business therefore earned ~₹338 cr, ~12.2%, in FY26 (FY25 14.0%, FY22 17.2%); management aims for 16-18% in one to two years and has missed that aim since FY23. We take 13.5% / 14.9% / 15.7% (Motilal Oswal 14.5% / 15.2% for FY27E / FY28E).",
+  "base": {
+   "core": 2774.6,
+   "comfortClick": 1186.4
+  },
+  "growth": {
+   "core": [
+    9.5,
+    11,
+    10
+   ],
+   "comfortClick": [
+    94.37,
+    16,
+    14
+   ]
+  },
+  "marginPct": {
+   "core": [
+    13.5,
+    14.9,
+    15.7
+   ],
+   "comfortClick": [
+    14.7,
+    15,
+    15.2
+   ]
+  },
+  "fy26": {
+   "coreEbitda": 338,
+   "comfortClickEbitda": 172,
+   "comfortClickPbt": 167.4,
+   "comfortClickProForma": 1890,
+   "_note": "Comfort Click EBITDA ~₹172 cr = its ₹167.4 cr profit before tax plus ~₹5 cr of its own depreciation and interest (GAM estimate); core = ₹509.7 cr company EBITDA less that."
+  }
+ },
+ "ebitdaMargin": [
+  14.02,
+  14.94,
+  15.47
+ ],
+ "_marginWhy": "Sum of the two lines (businessLines.marginPct; checked in ZYDUSWELL.ctx.js). EBITDA margin was 17.2% (FY22), 15.0% (FY23), 13.2% (FY24), 14.0% (FY25) and 12.9% (FY26); Q1FY27 16.8% against 18.1% (Q1 and Q4 carry the summer brands; Q2 and Q3 earn 3-7%). Gross margin rose from 52.5% to 60.2% in FY26 and 65.5% in Q1FY27, mostly because Comfort Click sells at ~75-80% gross margin and spends it on Amazon fees, freight and digital advertising. Management guides a 66-67% gross margin, 14%+ for Comfort Click and 16-18% for the base business 'in the next couple of years'. We model 14.0% / 14.9% / 15.5%, below Motilal Oswal (14.5% / 15.6%, Feb-2026), Sharekhan (15.8% / 16.2%) and Anand Rathi (16.9% by FY28E), because the base-business target has been missed for three years and needs a normal summer.",
+ "capex": [
+  110,
+  120,
+  130
+ ],
+ "_capexWhy": "Capex was ₹66 cr (FY25) and ₹102 cr (FY26: ₹1,017 mn incl. capital advances, AR FY26 cash flow); capital commitments ₹27 cr at Mar-26 (₹92 cr a year earlier). Comfort Click and RiteBite are made by third parties (3 international and 15-18 domestic contract manufacturers). ₹110 / 120 / 130 cr (~2% of revenue).",
+ "depRateOnGrossBlock": 2.56,
+ "_depWhy": "Q1FY27 depreciation and amortisation ₹57.1 cr: ₹49.0 cr of amortisation of acquired brands (Comfort Click ~₹2,400 cr over 15 years; RiteBite ₹290 cr) and ~₹8 cr of depreciation. 2.56% of the average Screener gross block (₹9,004 cr at Mar-26, of which ₹8,397 cr intangibles) gives ₹232 cr in FY27E (FY26 ₹146.7 cr with Comfort Click for seven months). Brand amortisation, ~₹196 cr a year (~₹6.2 a share before tax), is non-cash and is added back in the 'adjusted EPS' the company and Motilal Oswal use; our EPS keeps it in.",
+ "otherTreasury": {
+  "base": -534.4,
+  "_why": "ZYDUSWELL.patch.js: ₹534.4 cr of non-operating balances taken out of working capital (deferred tax liabilities ₹632.0 cr less deferred tax assets ₹117.9 cr; deferred consideration for Comfort Click ₹30.3 cr; current tax ₹0.1 cr; less tax assets ₹10.1 cr). The patch raises Investments by ₹504.1 cr, so opening net debt = company net debt ₹3,071.1 cr + leases ₹16.4 cr + deferred consideration ₹30.3 cr = ₹3,118 cr."
+ },
+ "treasuryYield": [
+  6,
+  6,
+  6
+ ],
+ "_treasuryWhy": "Not used: the engine pays a yield only on positive net cash and the company is in net debt through FY29E. Income on the gross cash balance is inside `otherIncome` below.",
+ "otherIncome": [
+  10,
+  10,
+  10
+ ],
+ "_otherIncomeWhy": "Built from sourced parts (AR FY26 note 31), not plugged. FY26 other income was ₹6.4 cr: interest on deposits ₹1.4 cr, gains on liquid funds ₹3.8 cr, other non-operating income ₹1.2 cr (FY25 ₹13.6 cr, when ₹110-316 cr sat in liquid funds and deposits before the RiteBite purchase). Cash, deposits and liquid funds were ₹115 cr at Mar-26; Q1FY27 other income was ₹3.8 cr and the twelve months to Jun-26 ₹7.2 cr (Screener, before exceptional items). We assume ~₹130-150 cr of gross cash earning ~6% (₹8 cr) plus ₹2 cr of other items: ₹10 cr a year. No foreign-exchange gains are forecast (FY26 had a ₹7.4 cr gain, booked above EBITDA).",
+ "otherIncomeBuild": {
+  "grossCash": 133,
+  "yieldPct": 6,
+  "other": 2,
+  "_why": "Gross cash, deposits and liquid funds held at ~₹133 cr (₹115 cr at Mar-26; surplus cash repays the euro loan) earning ~6% = ₹8 cr, plus ₹2 cr of other non-operating income (₹1.2 cr in FY26, ₹0.7 cr in FY25)."
+ },
+ "interest": [
+  103,
+  97,
+  85
+ ],
+ "_interestLabel": "Finance cost (euro acquisition loan, working-capital loans, leases, other)",
+ "_interestWhy": "Built on the debt path (interestBuild; checked in ZYDUSWELL.ctx.js). FY26 ₹98.1 cr: term loans ₹84.1 cr (the ~GBP 240 mn bridge at ~5% from 29-Aug-2025, refinanced into a euro loan late in Q4), working-capital loans ₹9.9 cr, leases ₹1.0 cr, other ₹3.1 cr. Q1FY27 ₹26.3 cr on the euro loan (₹3,028 cr at Mar-26, EURIBOR plus a margin, repayable by FY29): ~3.0% on the term loan. Management: 'it should hover around this'. Free cash flow after dividends repays the loan.",
+ "interestBuild": {
+  "termRatePct": 3,
+  "workingCapital": 10.5,
+  "leasesAndOther": 3.5,
+  "termLoanMar26": 3036.4,
+  "_why": "Term-loan interest = 3.0% (Q1FY27: ~₹22.5 cr a quarter on ~₹3,030-3,100 cr) x the average of opening and closing term debt, where term debt falls by the year's fall in net debt; working-capital loans ₹150 cr at ~7%; leases and other finance cost ₹3.5 cr. A 1-point rise in EURIBOR costs ~₹28 cr a year (~₹0.65 of EPS, ~5%). The euro loan is unhedged against the rupee: FY26 borrowings rose ₹167 cr on currency alone."
+ },
+ "taxRate": [
+  26.5,
+  26,
+  25.5
+ ],
+ "_taxWhy": "Tax was −6.5% to +3.3% of profit before tax in FY21-FY25 (brought-forward losses and unrecognised deferred tax assets from the Heinz merger, the Sikkim section 80-IE deduction, MAT credit) and 14.4% in FY26. Q1FY27 26.6%: 25% plus interest disallowed under the UK thin-capitalisation rule. CFO (4-Aug-2026): ~25% for FY27, about half of it paid in cash (MAT credit ₹93 cr and losses ₹145 cr at Mar-26 are used up), and 25% fully in cash from FY28. We add the thin-cap effect while the loan is large: 26.5% / 26.0% / 25.5%.",
+ "payout": [
+  14,
+  12,
+  11
+ ],
+ "_payoutWhy": "Dividend per share has been held at 50-60% of face value: ₹1.0 a share (post-split) for FY22-FY24 and ₹1.2 for FY25 and FY26 (₹38 cr; 11% and 19% of profit). With ₹3,100 cr of debt to repay we assume ₹1.4 / 1.6 / 1.9 a share (11-14% of profit).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 16.5,
+  "fadeCapexPctTo": 2,
+  "depPctOfSales": 0.8,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at one rate, so beta is set to give our WACC. Cost of equity ~12.2% (beta 0.95: small-cap, seasonal, leveraged) on ~84% of capital and a post-tax cost of debt of ~5.5% in rupee terms (euro loan at ~3% plus rupee depreciation) on ~16% give ~11.1-11.3%; beta 0.8 gives 11.3%, the rate used across the FMCG batch. The company's own goodwill test uses 11.76%.",
+  "_tgWhy": "6%: the company's goodwill test uses 6-6.5%; wellness categories (protein, supplements, sugar substitutes) are under-penetrated.",
+  "_fadeGrowthWhy": "Growth fades from ~12% to 8% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin rises from 15.5% to 16.5%: the bottom of management's 16-18% aim for the base business, with Comfort Click at ~15%.",
+  "_fadeCapexWhy": "Capex ~2% of revenue. Depreciation for the tax shield is 0.8% of revenue: brand amortisation is not tax-deductible, so it is left out."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Two normal summers bring Glucon-D and Nycil back, RiteBite and Everyuth keep compounding, Comfort Click holds ~20% growth with US and Gulf launches working, and the base business reaches the 16-17% margin management targets.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1.2,
+   "fadeMarginTo": 18
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Another wet summer, Complan keeps shrinking, Amazon fee or search-rule changes slow Comfort Click to low double digits and its margin slips, and the rupee cost of the euro loan rises.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -1.5,
+   "fadeMarginTo": 14.5
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 27.5,
+      "bull": 32,
+      "bear": 23.5
+     },
+     "why": "How the street values Zydus Wellness: P/E is the yardstick of two of the four brokers that disclose a method (Anand Rathi 30x FY28E reported EPS, 4-Feb-2026; Sharekhan a one-year-forward P/E band on reported EPS, 11-Nov-2025); Motilal Oswal uses a sum of the parts on EV/EBITDA and states it as 30x FY28E P/E (4-Aug-2026); ICICI Securities uses a DCF. 27.5x = Zydus Wellness' 38.6x median one-year-forward P/E since Apr-2021 (every 5th weekly close, 58 points; Screener prices, already divided by 5 before the 18-Sep-2025 record date of the 1:5 share sub-division, over EPS before exceptional items on the same 31.816 cr post-split shares; reported EPS, after amortisation of acquired brands and at the tax rate booked, in history and forecasts alike; no trough years) times the FMCG sector factor for a name outside the eleven-name set (median of the eleven names' trailing P/E at the 30-Sep close vs their five-year medians: −28.3%, PLAYBOOK §7c; our reproduction −28.30%) = 27.7x, rounded to the nearest half-turn. Sensitivity rows, not in the base: reported EPS incl. exceptional items 28x; adjusted EPS before brand amortisation 21.5x on ₹21.5 = ₹460; EPS at a normal 25% tax rate in every year 32.5x = ₹500; both 27.5x on ₹20.1 = ₹550; the window since the Comfort Click deal 33.5x = ₹510. No blend with the stock's own move (−1.8% on our forward basis) and no growth adjustment. Bull 32x (75th percentile 44.6x x factor); bear 23.5x (25th percentile 33.0x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 24,
+      "bull": 27.5,
+      "bear": 21.5
+     },
+     "why": "The yardstick of Motilal Oswal's sum of the parts (30x India, 20x Comfort Click on FY28E EBITDA); free of the amortisation and tax-rate distortions in EPS. Screener's trailing EV/EBITDA for Zydus Wellness since Apr-2021 has a median of 33.3x; times the FMCG EV/EBITDA factor for names outside the set (−27.9%, PLAYBOOK §7c; our reproduction −27.90%) = 24.0x, rounded to 24x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) less net debt at that date (incl. leases and the Comfort Click deferred consideration). Bull 27.5x / bear 21.5x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at 11.3% (our WACC), terminal growth 6%, less net debt incl. leases and the Comfort Click deferred consideration. ICICI Securities' target is DCF-based."
+    }
+   ]
+  }
+ }
+}
