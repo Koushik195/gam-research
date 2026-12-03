@@ -87,7 +87,7 @@ Queues built 23-Nov-2026: 440 companies left (BSE-500 minus 56 published minus 4
 - A25 · published (A, 1-Dec-2026) · HINDUNILVR published (HOLD, 2,100), ITC published (HOLD, 270), NESTLEIND published (SELL, 1,150), VBL published (SELL, 380), BRITANNIA published (HOLD, 4,660)
 - A26 · published (A, 1-Dec-2026) · MARICO published (SELL, 630), TATACONSUM published (HOLD, 1,060), UNITDSPR published (SELL, 1,180), GODREJCP published (BUY, 1,050), DABUR published (BUY, 530)
 - A27 · published (A, 1-Dec-2026) · RADICO published (SELL, 3,100), COLPAL published (HOLD, 1,720), PATANJALI published (BUY, 480), UBL published (BUY, 1,810), GODFRYPHLP published (SELL, 680)
-- A28 · in progress (A, 2-Dec-2026; paused on usage limits) · GILLETTE published (HOLD, 7,340), AWL, ABDL published (SELL, 590), EMAMILTD published (HOLD, 430), ZYDUSWELL published (SELL, 420)
+- A28 · published (A, 3-Dec-2026) · GILLETTE published (HOLD, 7,340), AWL published (BUY, 225), ABDL published (SELL, 590), EMAMILTD published (HOLD, 430), ZYDUSWELL published (SELL, 420)
 - A29 · queued · HONASA, BALRAMCHIN, LTFOODS, CCL, DOMS
 - A30 · queued · EIDPARRY
 

@@ -1,0 +1,336 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for AWL Agri Business (consolidated; FY = April-March; ₹ crore). Segment model on the three reported segments (AR FY26 note 43): Edible oils, Food & FMCG, Industry essentials; segment revenues add up to group revenue (no eliminations). Segment EBITDA is the company's operational EBITDA (before other income; hedge gains and losses inside cost of materials); unallocated corporate cost closes the gap to group EBITDA (FY26: ₹2,627 cr less ₹284 cr = ₹2,343 cr; history on the same basis through AWL.patch.js). Edible oils and industry essentials are built on volume × revenue per tonne × EBITDA per tonne (volumeBuild, the way management guides); AWL.mult.js converts the build into the revenue growth and margin the engine uses, and AWL.ctx.js checks it. Trade credits from banks (acceptances, ₹7,013 cr) are counted as debt through otherTreasury. Valued on EV/EBITDA: the two brokers that disclose a method use a sum of the parts on enterprise-value multiples.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "volumeBuild": {
+  "_note": "FY26 base: edible oils 4.26 mn t at ₹1,40,346 a tonne and ₹4,423 of EBITDA a tonne; industry essentials 1.35 mn t at ₹62,740 and ₹3,173. Food & FMCG is modelled on revenue and margin (the company stopped guiding it per tonne in Q1FY27).",
+  "eo": {
+   "baseVol": 4.26,
+   "volGrowth": [
+    4.5,
+    5,
+    5
+   ],
+   "priceGrowth": [
+    8.7,
+    -3,
+    2
+   ],
+   "ebitdaPerT": [
+    4400,
+    4300,
+    4350
+   ],
+   "_volWhy": "Q1FY27 +2% (trade de-stocking after the price spike); guidance +5-6% for the remaining nine months, so ~+4.5% for FY27E; then +5% (FY22-26 CAGR 7%; refining utilisation ~60-65%).",
+   "_priceWhy": "Revenue per tonne was ₹1,57,800 in Q1FY27 (+13% YoY) after vegetable-oil prices rose ~10% in March 2026 (West Asia conflict, weak rupee). The 24-Sep-2026 duty cut (crude palm/soy effective ~16.5% to ~11%, crude sunflower to nil) lowers landed cost by ~5-6% from Q3: FY27E average ~₹1,52,600 (+8.7%), FY28E ~₹1,48,000 (−3%: full year of the lower duty), FY29E +2%.",
+   "_marginWhy": "Segment EBITDA a tonne: ₹4,714 (FY22), ₹4,036 (FY23), ₹2,937 (FY24, hedge misalignment), ₹5,888 (FY25, Sep-2024 duty hike), ₹4,423 (FY26); Q1FY27 ₹5,030. Guidance ₹4,000-4,500. FY27E ₹4,400 (Q1 actual, ~₹4,200 for the rest of the year with a duty-cut stock effect), then ₹4,300-4,350: the middle of the guided band and close to the five-year average of ~₹4,400."
+  },
+  "ie": {
+   "baseVol": 1.35,
+   "volGrowth": [
+    9,
+    8,
+    8
+   ],
+   "priceGrowth": [
+    6,
+    -1,
+    2
+   ],
+   "ebitdaPerT": [
+    3600,
+    3400,
+    3500
+   ],
+   "_volWhy": "Q1FY27 +13%; guidance +8-9%; Krishnapatnam oleochemical capacity due by Q4FY27.",
+   "_priceWhy": "Revenue per tonne ₹69,700 in Q1FY27 (+12.5% YoY) on higher oleo and castor prices; prices follow vegetable oils, so +6% for FY27E, −1% after the duty cut, then +2%.",
+   "_marginWhy": "EBITDA a tonne ₹3,242 (FY23), ₹1,061 (FY24), ₹2,634 (FY25), ₹3,173 (FY26); Q1FY27 ₹4,349. Guidance ₹3,000-3,500: FY27E ₹3,600 (Q1 carries it), then ₹3,400-3,500 as specialty chemicals grow."
+  }
+ },
+ "segments": [
+  {
+   "key": "eo",
+   "name": "Edible oils",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 59787.47,
+   "growth": [
+    13.592,
+    1.85,
+    7.1
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    2.884,
+    2.906,
+    2.882
+   ],
+   "hist": {
+    "driver": "eoRev",
+    "revenue": "eoRev",
+    "adjEbitda": "eoEbitda"
+   },
+   "_why": "From volumeBuild: volume +4.5% / +5% / +5% × revenue per tonne +8.7% / −3% / +2% (Q1FY27 revenue +15% on 2% volume).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "From volumeBuild: EBITDA of ₹4,400 / 4,300 / 4,350 a tonne (guidance ₹4,000-4,500; FY26 ₹4,423, 3.15% of revenue)."
+  },
+  {
+   "key": "food",
+   "name": "Food & FMCG",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 6473.25,
+   "growth": [
+    19,
+    14,
+    12
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    4.3,
+    4.6,
+    5
+   ],
+   "hist": {
+    "driver": "foodRev",
+    "revenue": "foodRev",
+    "adjEbitda": "foodEbitda"
+   },
+   "_why": "Q1FY27 +22% (underlying volume +18%; rice +40%, Tops +23%); guidance 18-20% (CEO) or mid-teens (CFO). Madhur sugar, licensed from Jul-2026, adds ~₹550 cr in FY27E (15,000 t a month) and ~₹250 cr more in FY28E. FY27E +19%, then +14% and +12% (FY21-26 CAGR 28%, but only +3% in FY26 after the government rice business ended).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Segment EBITDA margin 0.2% (FY22), 2.4%, 3.4%, 1.0% (FY25), 4.9% (FY26); Q1FY27 6.0%. Management guides 3-4% while it invests and says Q1 is not the run-rate; Madhur comes at the segment margin. We take 4.3% / 4.6% / 5.0%: above guidance, because the last five quarters averaged ~5%, but well below Q1."
+  },
+  {
+   "key": "ie",
+   "name": "Industry essentials",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 8469.95,
+   "growth": [
+    15.54,
+    6.92,
+    10.16
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    5.413,
+    5.164,
+    5.212
+   ],
+   "hist": {
+    "driver": "ieRev",
+    "revenue": "ieRev",
+    "adjEbitda": "ieEbitda"
+   },
+   "_why": "From volumeBuild: volume +9% / +8% / +8% × revenue per tonne +6% / −1% / +2% (Q1FY27 revenue +28% on 13% volume).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "From volumeBuild: EBITDA of ₹3,600 / 3,400 / 3,500 a tonne (guidance ₹3,000-3,500; FY26 ₹3,173, 5.1% of revenue)."
+  }
+ ],
+ "unallocated": [
+  310,
+  330,
+  350
+ ],
+ "_unallocLabel": "Unallocated corporate cost (head office, ESOP charge, CSR)",
+ "_unallocWhy": "Unallocable EBITDA −₹283 cr (FY25), −₹284 cr (FY26; standalone −₹230 to −₹326 cr over FY22-26), −₹79 cr in Q1FY27 (−₹68 cr a year earlier). ₹310 / 330 / 350 cr: the Q1 run-rate, then ~6% a year.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  700,
+  700,
+  700
+ ],
+ "_capexWhy": "Management: assume ~₹700 cr a year (Q1FY27 call): refining capacity (60-61% used) runs out in a couple of years and half of food output is still made by tollers. FY26 ₹833 cr, FY25 ₹995 cr; capital commitments ₹498 cr at Mar-26.",
+ "depRateOnGrossBlock": 4.7,
+ "_depWhy": "FY26 D&A ₹448.8 cr; Q1FY27 ₹117 cr (₹468 cr a year) on Screener gross block of ₹9,763 cr at Mar-26 = 4.8%; 4.7% on the growing block gives ₹475 cr in FY27E.",
+ "otherTreasury": {
+  "base": -5688.64,
+  "label": "Trade credits from banks (acceptances) net of earmarked and margin-money deposits",
+  "_why": "Debt-like items outside Screener's borrowings: trade credits from banks and others ₹7,013.25 cr (UPAS letters of credit ₹6,621.93 cr and TReDS ₹391.32 cr; interest-bearing, 60-120 days; AR FY26 note 22) less bank deposits held inside other financial assets: earmarked deposits ₹798.46 cr and margin-money deposits ₹511.82 cr + ₹14.33 cr (notes 6, 13). Opening net debt = borrowings ₹818.17 cr + leases ₹291.10 cr + trade credits ₹7,013.25 cr − cash and bank ₹1,719.31 cr − deposits ₹1,324.61 cr − liquid funds ₹653.28 cr − joint-venture and other investments ₹428.22 cr = ₹3,997.10 cr. Used instead of a balance-sheet patch because the Excel export reads the unpatched file."
+ },
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero: the company is in net debt once trade credits are counted; interest on deposits is in otherIncome and finance cost is modelled on the gross debt.",
+ "otherIncome": [
+  290,
+  300,
+  315
+ ],
+ "otherIncomeBuild": {
+  "depositInterest": [
+   140,
+   142,
+   145
+  ],
+  "customerInterest": [
+   50,
+   53,
+   56
+  ],
+  "liquidFundGains": [
+   35,
+   35,
+   37
+  ],
+  "other": [
+   5,
+   5,
+   5
+  ],
+  "jvShare": [
+   60,
+   65,
+   72
+  ]
+ },
+ "_otherIncomeWhy": "Built from AR FY26 note 28 and the joint-venture share (the engine has no associate line, so it sits here). FY26: interest on bank deposits ₹123.3 cr (₹172.7 cr in FY25 with IPO money still on deposit) on ~₹3,000 cr of cash, earmarked and margin deposits; interest on customer dues ₹47.6 cr; gains on liquid funds ₹12.7 cr (₹653 cr held at Mar-26); other ₹6.6 cr; joint-venture share ₹54.5 cr (₹62.6 cr in FY25; ₹20 cr in Q1FY27 vs ₹6 cr). Recurring FY26 total ₹244.6 cr; twelve months to Jun-2026 ~₹290 cr (other income before the hedge result ₹222 cr + joint ventures ~₹68 cr). Not forecast: the commodity-derivative gain (₹212.5 cr in FY26; inside segment EBITDA in our basis), profit on asset sales ₹5.6 cr, write-backs ₹7.5 cr, lease-termination gains ₹1.9 cr.",
+ "interest": [
+  760,
+  790,
+  830
+ ],
+ "_interestLabel": "Finance cost (trade credits and working-capital loans, exchange differences on them, customer deposits, leases, bank charges)",
+ "_interestWhy": "FY26 ₹706.9 cr: trade credits and working-capital loans ₹436.9 cr, exchange differences treated as borrowing cost ₹135.0 cr, bank charges ₹49.1 cr, customer deposits ₹45.7 cr, leases ₹23.1 cr, other ₹17.2 cr (FY25 ₹724.1 cr; FY24 ₹749 cr). Q1FY27 ₹187 cr. It follows the value of oil financed, so ₹760 cr in FY27E (revenue +14%, lower rates) and ~0.9% of revenue after that.",
+ "taxRate": [
+  26.5,
+  26.5,
+  26.5
+ ],
+ "_taxWhy": "Tax ÷ (profit before tax + joint-venture share): 26.5% in FY26 (₹376.6 cr on ₹1,421.5 cr), 26.3% in FY25, 26.6% in Q1FY27. The joint-venture share is already after tax and sits in other income, so this rate applied to the total reproduces the tax charge; on profit before the joint-venture share the rate is ~27.5% (statutory 25.17% plus subsidiary losses without tax relief).",
+ "payout": [
+  14,
+  15,
+  15
+ ],
+ "_payoutWhy": "First dividend ₹1 a share for FY26 (12.4% of EPS). No stated payout policy beyond the dividend distribution policy; capex and working capital take most of the cash. 14-15%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 3.3,
+  "fadeCapexPctTo": 0.7,
+  "depPctOfSales": 0.6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "0.85 gives 11.6%, our estimate of the cost of capital: cost of equity 12.5% (beta 1.0: commodity margins, a new parent, thin free cash flow) on ~85% of enterprise value and ~5.5% after tax on the ~15% that is net debt including trade credits. The engine discounts at one rate (PLAYBOOK §7), so beta is set to reproduce the blended rate.",
+  "_tgWhy": "5.5%: edible-oil and staples demand grows with population and income; packaged foods faster.",
+  "_fadeGrowthWhy": "Revenue growth fades to 7% (volume ~5%, price ~2%).",
+  "_fadeMarginWhy": "EBITDA margin drifts from 3.0% (FY29E) to 3.3% as food and specialty chemicals become a bigger share; edible oils stay near 2.9%.",
+  "_fadeCapexWhy": "Capex ~0.7% of revenue (₹700 cr on ~₹95,000 cr), D&A ~0.6%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Edible-oil EBITDA holds near ₹4,800 a tonne through the duty cut as premium oils and alternate channels grow, food revenue compounds at ~20% with margins above 5.5%, and oleochemicals keep industry essentials near ₹4,000 a tonne.",
+   "fadeMarginTo": 3.7,
+   "segments": {
+    "eo": {
+     "growthDelta": 1,
+     "marginDelta": 0.3
+    },
+    "food": {
+     "growthDelta": 3,
+     "marginDelta": 1
+    },
+    "ie": {
+     "growthDelta": 1,
+     "marginDelta": 0.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The duty cut and falling vegetable-oil prices bring stock and hedge losses as in FY24 (edible-oil EBITDA ~₹3,700 a tonne), volumes grow only 3-4%, and food growth slows to ~10% at a 3% margin as management keeps buying volume.",
+   "fadeMarginTo": 2.8,
+   "segments": {
+    "eo": {
+     "growthDelta": -1.5,
+     "marginDelta": -0.45
+    },
+    "food": {
+     "growthDelta": -4,
+     "marginDelta": -1.5
+    },
+    "ie": {
+     "growthDelta": -2,
+     "marginDelta": -0.7
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12,
+      "bull": 14,
+      "bear": 10
+     },
+     "why": "How the street values AWL: the two brokers that disclose a method use a sum of the parts (Nuvama, Buy ₹340, 30-Apr-2026; ICICI Securities, Buy ₹300, 4-Feb-2026), and the only disclosed parts are on enterprise-value multiples (Nuvama: edible oil 12x and industry essentials 10x EV/EBITDA, foods 3x EV/Sales); Jefferies (Buy ₹260, 21-May-2026) states no method in the summaries we could read. AWL's own history can only be measured for the whole company, so we apply one EV/EBITDA multiple to group EBITDA (as for other names whose street SOTP is built on EV multiples). 12x = AWL's 17.5x median one-year-forward EV/EBITDA since 1-Apr-2023 (listed 8-Feb-2022; the window starts once the listing rally had worked through: IPO ₹230, weekly closes of ₹500-810 from Apr-2022 to Jan-2023, back to ₹400-410, the level of its first six weeks, by end-March 2023; every weekly close plus the 30-Sep close, 183 points; EV = price x 129.97 cr shares + net debt including trade credits and leases, less cash, deposits, liquid funds and joint ventures at book, from the last published balance sheet; EBITDA = the next full year's operational EBITDA, i.e. with the hedge result regrouped; by forward year FY25 21.3x, FY26 20.0x, FY27E 15.3x, FY28E 10.9x; no trough years: forward EBITDA never fell below half its prior three-year peak, FY24 was 65%) times the FMCG set's EV/EBITDA move over the same window (median of the eleven names' trailing EV/EBITDA at the 30-Sep close vs their medians since 1-Apr-2023: −31.40%, sector-factor.js; our reproduction −31.40%; AWL is outside the set and Patanjali Foods alone is too thin a peer set) = 12.0x, rounded to the nearest half-turn. The reported-EBITDA median (18.1x), other window starts (Jul-2022 19.8x, Apr-2024 15.5x, last 12 months 11.5x, each with the peers' same-window move), the five-year factor and Patanjali's move are sensitivity rows. No blend with AWL's own de-rating (−41.0% on FY28E) and no growth uplift. Bull 14x (75th percentile 20.7x x factor); bear 10x (25th percentile 14.9x x factor). Net debt at Sep-28E is deducted."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 23,
+      "bull": 29,
+      "bear": 20
+     },
+     "why": "Relative cross-check on earnings after finance costs. AWL's median one-year-forward P/E since 1-Apr-2023 (same 183 weekly points; EPS before exceptional items; within this window no trough year: FY24's EPS of ₹1.14 is the forward year only for dates before the window) is 32.8x; times the FMCG set's P/E move over the same window (−29.20%; our reproduction −29.20%) = 23.2x, rounded to 23x and applied to Sep-28E EPS. Bull 29x / bear 20x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at 11.6% (blended cost of capital), terminal growth 5.5%, less net debt including trade credits and leases at Mar-27."
+    }
+   ]
+  }
+ }
+}
