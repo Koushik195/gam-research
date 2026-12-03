@@ -1,0 +1,168 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Gillette India (standalone = the whole company; Rs crore; FY = April-March from FY26). FINANCIAL-YEAR CHANGE: the company moved from July-June to April-March; its FY2024-25 was nine months (Jul-2024 to Mar-2025). GILLETTE.patch.js replaces that short P&L column with the comparable 12 months April 2024 to March 2025 (sum of four reported quarters), so growth from FY25 to FY26 and into the forecasts is like for like; June years before that stay as reported (engine labels Jun22, Jun23, Jun24). Two reported segments (Grooming, Oral Care); the engine runs one revenue-growth path and one EBITDA-margin path, the segment build sits in `businessLines`, and GILLETTE.ctx.js checks that it sums to model revenue. EBITDA margin on Screener's basis. Other income = yield on opening cash + interest on the cash that builds up between dividends + recurring items. Valued on P/E, as the brokers that disclose a method do.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  9.8974,
+  9.3724,
+  8.7837
+ ],
+ "_revenueWhy": "Built by segment in businessLines (checked in GILLETTE.ctx.js). Grooming +9% / +9% / +8.5%, Oral Care +14% / +11% / +10%. Comparable April-March growth was +10.5% in FY25 and +7.6% in FY26 (company: +8%), and +10.8% in Q1FY27. Five-year comparable CAGR FY21-26 is ~10%.",
+ "businessLines": {
+  "_why": "FY26 base = AR FY26 note 28 segment revenue: Grooming Rs2,543.15 cr (82%), Oral Care Rs556.38 cr (18%).",
+  "base": {
+   "grooming": 2543.15,
+   "oralCare": 556.38
+  },
+  "growth": {
+   "grooming": [
+    9,
+    9,
+    8.5
+   ],
+   "oralCare": [
+    14,
+    11,
+    10
+   ]
+  },
+  "_groomingWhy": "Grooming grew +14.3% in FY25 and +6.7% in FY26 on the comparable basis; FY26 was held back by the end of the Bangladesh distribution agreement (sales to P&G Bangladesh fell from Rs44.9 cr in the nine months to Mar-2025 to Rs5.2 cr) and weak exports in Q4FY26 (+1.3%). Q1FY27 grooming grew +9.0% with that base effect gone. Management (16-Jun-2026): male grooming category growing ~12%, offtake +8% in the last six months and +12% in the last twelve; Guard growing in double digits (70 mn users), premium razors in early teens, Venus 20%+; Guard 3-in-1 and trimmers launched in Apr-2026. Against that, shaving frequency is under pressure from beards and trimmers, D2C brands are active, and the company gives no guidance. 9% (FY27-28E), then 8.5%.",
+  "_oralWhy": "Oral Care fell 5.0% in FY25 (entry-level competition) and grew +12.1% in FY26 and +18.9% in Q1FY27: manual toothbrushes growing in high single digits (Sensitive Care launch), power toothbrushes doubled in three years from a small base. 14% in FY27E (Q1 run-rate fading on a tougher base from Q3), 11% and 10% after."
+ },
+ "ebitdaMargin": [
+  29.5,
+  30,
+  30.3
+ ],
+ "_marginWhy": "Screener-basis EBITDA margin: 21.4% (June-2022 year), 21.8% (June-2023), 24.2% (June-2024), 26.9% (FY25, comparable 12 months), 30.5% (FY26). The 630bp rise since June-2024 came from gross margin (58.2% to 63.4%: premium mix, more local manufacture and fewer traded goods, the exit of low-margin distribution sales to Bangladesh, pricing, Rs38 cr of FY26 productivity savings) and from other expenses (13.4% to 11.8% of revenue); advertising and promotion did not fall over the period (13.8% to 14.1% of revenue), though it was cut to 10.9% in Q4FY26 (EBITDA margin 35%) and 13.2% in Q1FY27. Q1FY27: gross margin 62.5% (69.4% a year earlier), EBITDA margin 29.1% (29.75%). On 16-Jun-2026 the CFO said crude was up ~50% and resins ~50% (West Asia conflict), with availability 'significantly challenged', and declined to comment on FY27 margins. FY27E 29.5%: ~100bp below FY26 (input inflation net of pricing and savings; the Rs15.7 cr FY26 voluntary-retirement cost does not repeat, +0.5pp; promotion spend normalises from Q4FY26's low). FY28E 30.0% and FY29E 30.3%: mix and operating leverage.",
+ "capex": [
+  55,
+  60,
+  65
+ ],
+ "_capexWhy": "Capex (cash): Rs116 cr (June-2022 year), Rs79 cr, Rs67 cr, Rs44 cr (nine months to Mar-2025), Rs43 cr (FY26, 1.4% of revenue); capital commitments Rs10.5 cr and Rs20 cr of capex payables at Mar-26; all capex is in Grooming (oral care is sourced). Rs55 / 60 / 65 cr (~1.6% of revenue) for new razor and trimmer lines. Management gave no capex number at the Aug-2026 AGM.",
+ "depRateOnGrossBlock": 7.7,
+ "_depWhy": "FY26 depreciation Rs78.5 cr on an average gross block of Rs911 cr (Screener) = 8.6%; Q1FY27 Rs18.0 cr (Rs72 cr annualised) as older plant is fully written off. 7.7% gives ~Rs74 cr in FY27E (CWIP held flat).",
+ "otherTreasury": {
+  "base": -2.44,
+  "_why": "Takes the unclaimed-dividend bank accounts (Rs2.44 cr, AR FY26 note 10(b)) out of Screener's cash of Rs269 cr. Opening net cash = Rs266.6 cr (company: current accounts Rs67.02 cr + deposits under three months Rs199.80 cr = Rs266.82 cr). No borrowings, no investments; lease liabilities Rs0.02 cr."
+ },
+ "treasuryYield": [
+  4.25,
+  4.25,
+  4.25
+ ],
+ "_treasuryWhy": "Applied by the engine to opening (March) net cash. Deposit interest was Rs25.38 cr in FY26 on an average balance of ~Rs515 cr (five quarter-ends, Mar-25 to Mar-26) = 4.9%. Q1FY27 other income was Rs5.22 cr (Rs6.68 cr a year earlier), about 4.25% a year on the quarter's average balance of ~Rs435 cr, after the RBI cut the repo rate to 5.25%. 4.25% on Rs266.6 cr = Rs11.3 cr in FY27E.",
+ "otherIncome": [
+  12,
+  12.5,
+  13
+ ],
+ "_otherIncomeWhy": "Two sourced parts. (a) Interest on cash that builds up between dividends: March is the low point of the year (the interim dividend is paid in late February); cash was ~Rs600 cr at Jun-26, Rs590 cr at Sep-25 and ~Rs700 cr at Dec-25 (unallocated assets in the quarterly segment tables; H1FY26 cash-flow statement). Average FY27E balance ~Rs490 cr less opening Rs267 cr = ~Rs223 cr x 4.25% = Rs9.5 cr. (b) Recurring non-treasury income Rs2.5 cr: interest on other financial assets Rs0.91 cr, liabilities written back Rs0.93 cr, miscellaneous Rs0.67 cr (AR FY26 note 21). Total other income FY27E ~Rs23 cr vs Rs27.9 cr in FY26 and Rs26.1 cr in the twelve months to Jun-26: lower because Q1FY27 was already 22% down on lower deposit rates and the year opened with Rs149 cr less cash after the Rs60 special dividend.",
+ "interest": [
+  12,
+  12.5,
+  13
+ ],
+ "_interestLabel": "Finance cost (interest on employee-benefit and disputed-tax provisions; no borrowings)",
+ "_interestWhy": "FY26 Rs12.06 cr: net interest on defined-benefit obligations Rs6.78 cr, interest on disputed-tax provisions Rs3.98 cr, on income tax Rs1.06 cr, on MSME payables Rs0.24 cr (AR FY26 note 25). Q1FY27 Rs1.02 cr (the charge is lumpy by quarter). No borrowings.",
+ "taxRate": [
+  25.6,
+  25.6,
+  25.6
+ ],
+ "_taxWhy": "Statutory 25.168% plus non-deductible items (CSR): 25.7% in FY26, 25.5% in Q1FY27.",
+ "payout": [
+  90,
+  90,
+  90
+ ],
+ "_payoutWhy": "DPS / EPS: 78% (June-2022 and June-2023 years), 103% (June-2024, incl. a Rs40 special), 87% (nine months to Mar-2025), 120% (FY26: Rs240 incl. a Rs60 special; 90% without it). We forecast the regular payout of 90% and no special dividends; cash then builds by ~Rs70-90 cr a year, which is what has funded a special every two to three years.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 31,
+  "fadeCapexPctTo": 2,
+  "depPctOfSales": 2.3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free consumer staple with net cash: 0.8 (Ke 11.3%), the house setting for FMCG (HUL, Colgate, Britannia, Dabur).",
+  "_tgWhy": "6%: long-run nominal growth for branded daily-use products with low per-capita spend.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~8.8% (FY29E) to 8%: razor and toothbrush volumes plus premiumisation; above Colgate's 7% because penetration of system razors, women's razors and electric toothbrushes is still low.",
+  "_fadeMarginWhy": "EBITDA margin drifts from 30.3% (FY29E) to 31%: slightly above FY26's 30.5%, well below the 35% of Q4FY26.",
+  "_fadeCapexWhy": "Capex 2% of revenue (FY26 1.4%; June-2022 year 5.2%); depreciation 2.3% of revenue (FY26 2.5%, Q1FY27 2.3%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Guard 3-in-1, trimmers, Venus and power toothbrushes keep revenue growth near 12%, resin costs ease, and the FY26 margin proves a floor: mix and productivity take the EBITDA margin to ~31-32% and the market pays closer to Gillette's own historical multiple.",
+   "revenueGrowthDelta": 2,
+   "marginDelta": 1.5,
+   "fadeMarginTo": 33
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Beards, trimmers and D2C brands slow razor volumes, growth falls to ~6%, crude-linked plastics and a weak rupee squeeze gross margin back towards 60%, and advertising has to return to ~15% of revenue: the EBITDA margin gives back half of its 2024-26 gain (~27%).",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -2.5,
+   "fadeMarginTo": 27
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 29,
+      "bull": 33.5,
+      "bear": 26.5
+     },
+     "why": "How the street values Gillette India: P/E. Coverage is thin; the two brokers that disclose a method both use it (YES Securities ~54x Mar-27E EPS, Feb-2025; Nirmal Bang 55x Sep-26E EPS, Nov-2024), and P/E is also the house default. 29x = Gillette's 39.9x median one-year-forward P/E since Apr-2021 (price ÷ EPS of the next full reporting year that applied on each date: the next July-June year before the financial-year change of 23-Jan-2025, the next April-March year after it; the June-2025 and June-2026 years, never reported as years, are rebuilt from four reported quarters at ₹172.89 and ₹205.02; FY26 ₹200.80; our FY27E-28E after that; reported EPS, because no exceptional items are shown in any year and the voluntary-retirement costs of the June-2024 year and FY26 are ~2-3% of profit; every 5th weekly close, 58 points; no trough years: forward EPS never fell below 93% of its prior three-year peak) times the FMCG sector factor for Gillette, set excluding itself (median of the other ten set names' trailing P/E at the 30-Sep close vs their five-year medians: -27.4%, PLAYBOOK §7c; our reproduction −27.40%) = 29.0x, rounded to the nearest half-turn. No blend with Gillette's own de-rating (−40.0% on Screener's trailing series) and no growth adjustment (sensitivity rows only). Regime break (margins and EPS stepped up from the Jun-2024 quarter): the base stays on the five-year rule; the post-break window (since 1-Apr-2024: 39.4x x the peers' same-window move of -28.4% = 28x) is a sensitivity row. Bull 33.5x (75th percentile 45.8x x factor); bear 26.5x (25th percentile 36.2x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 27,
+      "bull": 29,
+      "bear": 24
+     },
+     "why": "Counts net cash at face value and is unaffected by the financial-year change (it uses trailing four quarters). Gillette's own trailing EV/EBITDA since Apr-2021 (market value less cash at the last balance sheet, over trailing Screener EBITDA, each counted from its release) has a median of 37.0x (Screener's own series 35.1x); times the EV/EBITDA analogue of the sector factor (-26.4%, same ten peers; reproduction −26.40%) = 27.2x, rounded to 27x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) plus net cash at Sep-2027. No EBITDA trough years in the window. It comes out above the P/E value because trailing multiples were paid while EBITDA was growing ~20% a year; they do not carry that growth forward the way a forward P/E on realised earnings does. Bull 29x / bear 24x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at an 11.3% cost of equity, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ }
+}
