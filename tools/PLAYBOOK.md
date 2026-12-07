@@ -215,6 +215,13 @@ close: for short histories compute the series on all weekly closes in your ctx (
   −27.4%, EV/EBITDA −26.4%. Alcobev sensitivity set (UNITDSPR, UBL, RADICO): P/E −14.4%, EV/EBITDA −12.8%.
   Non-March year-ends (VBL reports Jan-Dec): the Sep-28E basis is the 12 months Oct-2027 to Sep-2028,
   i.e. ¼ CY27E + ¾ CY28E; forward = the next full reporting year.
+- Sugar peer set (set 7-Dec-2026, A29 BALRAMCHIN): TRIVENI, DALMIASUG, DHAMPURSUG. Excluded: EIDPARRY
+  (consolidated results dominated by Coromandel fertilisers), RENUKA and BAJAJHIND (losses through the
+  window). TRIVENI is kept on EV/EBITDA but excluded on P/E (FY23 Triveni Turbine stake gain distorts its
+  P/E median); the P/E set is widened to BANARISUG and AVADHSUGAR under the thin-peer rule. At 30-Sep-2026
+  sugar trades **above** its five-year medians: EV/EBITDA +33.3%, P/E +36.65% (excluding Balrampur).
+  Much of this is the earnings cycle (peers' trailing EBITDA 68-79% of peak); the peak-EBITDA view is a
+  sensitivity row and a method-review item.
 - Turnarounds (decided 24-Nov-2026, FORCEMOT): when earnings break structurally upward inside the
   window (loss or near-zero EPS to a much higher level) and the trough rule doesn't catch it, the
   since-2021 forward median (on realised forward EPS) is dragged down by the pre-turnaround years.

@@ -1,0 +1,275 @@
+{
+ "asOf": "2026-09-30",
+ "units": "₹ crore unless stated",
+ "industry": {
+  "india": "Sugarcane output ~500 MMT in 2025-26 on 58.87 lakh ha; ~5 crore farmers; India produces 300-340 LMT of sugar a year and consumes 280-290 LMT (PIB, 26-Aug-2026). SS26 production ~306 LMT vs an initial 343 LMT (red rot, top borer, waterlogging); ~9% of sugar diverted to ethanol (12% in SS23); ~three-quarters of ethanol now from grain.",
+  "up": "Uttar Pradesh is the largest cane state; mills pay the state advised price (SAP: ₹400/qtl for SS26) rather than the central FRP (₹365/qtl for SS27 at 10.25% recovery). UP output ~90 LMT a season.",
+  "prices": "Domestic sugar was range-bound at ₹38-41/kg ex-mill through FY26 with MSP stuck at ₹31/kg since 2019; then retail rose 15.6% in a month to ₹55.70/kg (20-Aug-2026) on lower output, festive demand, weather damage and a global deficit (world raw sugar $474 → $552/t, Jun-Aug 2026); the Centre imposed stock limits and allowed 10 LMT of duty-free raw imports.",
+  "ethanol": "E20 was reached in ESY25 (19.24%) and ~20% in ESY26; OMC allocation for ESY26 1,048 cr BL, 72% grain. Sugar-route ethanol prices have been frozen for three years while cane and molasses costs rose, so sugar-based distillery margins compressed. With stocks tight, the industry expected B-heavy and juice routes to be barred for ESY 2026-27.",
+  "global": "Global deficit for 2026-27 estimated at ~33 LMT (PIB); Brazil ~40 MMT with mills favouring ethanol (company).",
+  "src": "PIB backgrounder 26-Aug-2026; Q4FY26 and Q1FY27 presentations; Q1FY27 call; Business Today 20-Aug-2026"
+ },
+ "peers": {
+  "set": [
+   "TRIVENI",
+   "DALMIASUG",
+   "DHAMPURSUG",
+   "EIDPARRY",
+   "RENUKA",
+   "BAJAJHIND"
+  ],
+  "excluded": {
+   "EIDPARRY": "Not a sugar earner: consolidates Coromandel International (fertilisers), which dominates its profit and valuation",
+   "RENUKA": "Losses / negative P/E throughout the window (0 positive weekly P/E points since Sep-2021); its EV/EBITDA (23-68x) prices a heavily indebted balance sheet, not sugar earnings",
+   "BAJAJHIND": "Losses for most of the window: positive P/E only from 29-May-2026 (18 of 261 weeks); EV/EBITDA of 28-36x on thin EBITDA and heavy debt"
+  },
+  "evUsed": [
+   "TRIVENI",
+   "DALMIASUG",
+   "DHAMPURSUG"
+  ],
+  "peExcluded": {
+   "TRIVENI": "Five-year P/E median (11.4x) distorted by the FY23 one-off: the ₹1,259 cr after-tax exceptional gain on the Triveni Turbine stake sat in trailing EPS for four quarters (P/E 6.8-10x from May-2023 to early 2024); trailing EPS at Jun-26 (₹12.35) is also 32% below FY24's ₹18.05. EBITDA is not affected (the gain is below EBITDA), so Triveni stays in the EV/EBITDA set"
+  },
+  "peWidened": [
+   "DALMIASUG",
+   "DHAMPURSUG",
+   "BANARISUG",
+   "AVADHSUGAR"
+  ],
+  "widenRule": "Thin-peer rule: on P/E only two natural names remain (Dalmia Bharat Sugar, Dhampur Sugar), so the set is widened with the other listed integrated sugar millers that have a five-year positive P/E series on Screener: Bannari Amman Sugars, Avadh Sugar & Energy and Magadh Sugar & Energy. Magadh is excluded as trough-distorted (trailing EPS at Jun-26 ₹36.2 = 44% of FY24's ₹82.6); Dwarikesh (Screener P/E series missing) and Uttam Sugar (series starts May-2024) are unusable.",
+  "widenedFetch": "BANARISUG, DWARKESH, AVADHSUGAR, MAGADSUGAR, UTTAMSUGAR screener.json fetched 7-Dec-2026 for this report",
+  "factorEvFive": 33.3,
+  "factorEvFiveExTriveni": 33.1,
+  "factorPeFive": 36.65,
+  "factorEvWidened": 40.25,
+  "rule": "PLAYBOOK §7c sugar peer set (set 7-Dec-2026, BALRAMCHIN): natural set TRIVENI, DALMIASUG, DHAMPURSUG, EIDPARRY, RENUKA, BAJAJHIND; EIDPARRY, RENUKA, BAJAJHIND excluded as distorted. EV/EBITDA factor = median of TRIVENI, DALMIASUG, DHAMPURSUG (trailing EV/EBITDA at the 30-Sep-2026 close vs five-year median; sector-factor.js): +33.3%. P/E factor: TRIVENI also excluded (one-off-distorted median), so the thin-peer rule widens the set to DALMIASUG, DHAMPURSUG, BANARISUG, AVADHSUGAR (MAGADSUGAR trough-distorted): +36.65%. At 30-Sep-2026 sugar trades well above its five-year medians: the factor is a re-rating and is applied the same way.",
+  "src": "sector-factor.js --metric ev|pe --set (run 7-Dec-2026 on data to 30-Sep-2026); asof-peers.js; Screener.in"
+ },
+ "street": {
+  "brokers": [
+   {
+    "broker": "DAM Capital",
+    "date": "2026-09-01",
+    "rating": "Buy",
+    "tp": 825,
+    "method": null,
+    "multiple": null,
+    "on": null,
+    "standing": true,
+    "thesis": "'Purest sugar play in its coverage'; FY27 EBITDA +53.6%; sugar realisation raised to ₹47/kg for FY27-28 from ₹43-44; PLA from Q3FY27 adds 23.6% in FY28; expects B-heavy/juice restrictions",
+    "src": "Business Today, 1-Sep-2026: https://www.businesstoday.in/markets/stocks/story/sugar-stocks-to-buy-balrampur-chini-dalmia-bharat-triveni-engineering-targets-552442-2026-09-01"
+   },
+   {
+    "broker": "HDFC Securities (retail)",
+    "date": "2026-07-12",
+    "rating": "Buy",
+    "tp": 622,
+    "method": "EV/EBITDA",
+    "multiple": "15.8x (bull 16.3x for ₹650)",
+    "on": "FY29E",
+    "standing": false,
+    "standingNote": "base-case target achieved on 21-Jul-2026",
+    "est": {
+     "FY27E": {
+      "revenue": 6898,
+      "ebitda": 815,
+      "eps": 21.5
+     },
+     "FY28E": {
+      "revenue": 8002,
+      "ebitda": 946,
+      "eps": 25.4
+     },
+     "FY29E": {
+      "revenue": 8882,
+      "ebitda": 1050,
+      "eps": 28.5
+     }
+    },
+    "thesis": "Integrated model, ethanol and PLA diversify; buy at ₹560-579 (14.7x FY29E EV/EBITDA); PLA 35% EBITDA margin claimed without subsidies",
+    "src": "HDFC Securities Pick of the Week, 12-Jul-2026: https://static.hdfcsky.com/research/reports/019f559b411a7a22b3e02b67d8661b2b.pdf"
+   },
+   {
+    "broker": "Elara Capital",
+    "date": "2026-02-12",
+    "rating": "Buy",
+    "tp": 667,
+    "method": "SOTP",
+    "multiple": "11x EV/EBITDA sugar & distillery, 15x EV/EBITDA PLA",
+    "on": "FY28E",
+    "standing": true,
+    "thesis": "PLA the key value driver; target raised from ₹584 on a roll-forward to FY28; FY26E/FY27E EBITDA +14%/+3%; risk: steep fall in sugar prices",
+    "src": "investmentguruindia (Elara Stinger 12-Feb-2026), posted 18-Feb-2026: https://investmentguruindia.com/newsdetail/-buy-balrampur-chini-mills-ltd-for-target-rs667-by-elara-capital708838"
+   },
+   {
+    "broker": "JM Financial",
+    "date": "2025-11-12",
+    "rating": "Buy",
+    "tp": 645,
+    "method": "SOTP",
+    "multiple": "8x EV/EBITDA sugar & distillery (FY27E) + 15x FY30E EV/EBITDA PLA discounted (shape of Jun-2025 note)",
+    "on": "Dec-27E",
+    "standing": true,
+    "thesis": "Dec-26 target cut from ₹675; FY26-28E EBITDA CAGR 34%, EPS 46%; PLA by 3QFY27, optimal utilisation by Mar-27; ethanol margins muted without price revision",
+    "src": "investmentguruindia (JM 2QFY26 result update, 12-Nov-2025), posted 25-Dec-2025: https://investmentguruindia.com/newsdetail/buy-balrampur-chini-mills-ltd-for-target-rs-645-by-jm-financial-services-ltd814034; Jun-2025 note (Business Standard broker reports) for the SOTP shape"
+   }
+  ],
+  "consensus": "S&P Global consensus shown by StockAnalysis in August 2026 (price date 13-Aug-2026): 6 analysts, all Buy, average target ₹692.17, range ₹590-752; no dated consensus EPS for FY27-29E. By September the count was 4 (StockAnalysis ratings history).",
+  "src": "As cited per broker; StockAnalysis forecast page (archived snippet, Aug-2026)"
+ },
+ "ownership": {
+  "period": "Jun-2026",
+  "promoters": 42.86,
+  "fiis": 9.33,
+  "diis": 29.09,
+  "public": 18.71,
+  "shareholders": 187662,
+  "pledgedPctOfPromoter": 0,
+  "trend": [
+   [
+    "Mar-2023",
+    42.89,
+    13.52,
+    20.91
+   ],
+   [
+    "Mar-2024",
+    42.89,
+    11.27,
+    20.76
+   ],
+   [
+    "Mar-2025",
+    42.87,
+    12.01,
+    27.13
+   ],
+   [
+    "Mar-2026",
+    42.86,
+    10.43,
+    27.67
+   ],
+   [
+    "Jun-2026",
+    42.86,
+    9.33,
+    29.09
+   ]
+  ],
+  "promoterEntities": "Saraogi family: Vivek Saraogi and family members, Saraogi Family Trust, Meenakshi Mercantiles, Udaipur Cotton Mills, Novel Suppliers, Vivek Saraogi (HUF) (AR FY26 related parties)",
+  "src": "Screener.in shareholding (BSE filings) to Jun-2026; AR FY26"
+ },
+ "stockEvents": [
+  [
+   "Apr-2021",
+   "₹214: the sugar re-rating starts as ethanol makes mills less cyclical"
+  ],
+  [
+   "Mar-2022",
+   "₹479 after FY22 buyback and a record distillery year"
+  ],
+  [
+   "Mar-2023 to Mar-2024",
+   "₹366-370: FY23 earnings fall 39% (lower recovery, export curbs); PLA announced Feb-2024"
+  ],
+  [
+   "Mar-2025",
+   "₹535: SAP unchanged for SS25, exports allowed, PLA under construction"
+  ],
+  [
+   "23-Jan-2026",
+   "₹413, the 52-week low: SAP hiked ₹30 to ₹400 with ethanol prices frozen"
+  ],
+  [
+   "Jul-Aug 2026",
+   "₹567 (10-Jul) to ₹729 (21-Aug), +29% in six weeks as sugar prices spiked; Centre allows duty-free imports on 20-Aug"
+  ],
+  [
+   "30-Sep-2026",
+   "₹662.85 close, 9% below the August high"
+  ]
+ ],
+ "stockEventsSrc": "Screener.in weekly prices; NSE close file for 30-Sep-2026",
+ "critiques": [
+  [
+   "The sugar price spike is policy-capped: the Centre has already imposed stock limits and duty-free imports, and will lean against prices before UP's 2027 election while also raising cane prices. Mills keep little of the spike.",
+   "GAM Research; PIB 26-Aug-2026"
+  ],
+  [
+   "A B-heavy and juice ban moves sugar from the distillery back to the sugar bag: good for sugar volume at today's prices, bad if prices fall back and distilleries sit half idle.",
+   "Q1FY27 call (DAM Capital, Asian Market Securities questions)"
+  ],
+  [
+   "PLA is a first-of-its-kind plant in India in a market still being built, competing with imported PLA and cheap petroleum plastics; 35% margins and full utilisation are management claims, not evidence. The capital subsidy needs 40% utilisation in year one and 75% after.",
+   "GAM Research; Q4FY26-Q1FY27 presentations"
+  ],
+  [
+   "Free cash flow has been negative for four years (FY23-FY26: operating cash flow ₹1,655 cr against capex ₹2,966 cr on Screener, a ₹1,311 cr gap) as PLA capex ran ahead of cash generation; net debt rose from ₹988 cr (Mar-21) to ₹2,698 cr (Mar-26) and the company raised ₹450 cr of equity.",
+   "Screener.in; AR FY26"
+  ],
+  [
+   "Sugar multiples look high because trailing earnings are low: peers' trailing EBITDA at Jun-26 was 68-79% of their three-year peaks, so a trailing-multiple 're-rating' partly measures the cycle, not a higher price for normal earnings.",
+   "GAM Research (sector-factor diagnostics)"
+  ],
+  [
+   "The street values PLA at 15x EV/EBITDA before it has produced a tonne; Elara and JM put the core at 8-11x.",
+   "Elara Capital (Feb-2026); JM Financial (2025)"
+  ]
+ ],
+ "moat": [
+  [
+   "Cane access and catchment",
+   "10 mills across eastern and central UP with 80,000 TCD and long farmer relationships; cane is reserved to mills by area",
+   "Moderate: protects supply, not price"
+  ],
+  [
+   "Integration",
+   "Molasses, bagasse, steam and power used in-house (1,050 KLPD distillery, 175.7 MW co-gen); PLA adds a captive sugar outlet",
+   "Moderate: lowers cost, policy sets returns"
+  ],
+  [
+   "Cost position",
+   "Among the most efficient UP mills: gross recovery ~11.2-11.9%, EBITDA per kg of sugar ₹6.1-6.2 in FY25-26",
+   "Moderate"
+  ],
+  [
+   "Pricing power",
+   "None in sugar or ethanol: MSP, export/import rules, stock limits and OMC ethanol prices are set by government",
+   "None"
+  ],
+  [
+   "Balance sheet and governance",
+   "AA+ rating; buybacks and dividends for a decade; promoters participated pro rata in the 2026 issue",
+   "Supportive"
+  ],
+  [
+   "PLA first-mover",
+   "India's first industrial PLA plant (80,000 TPA) with state incentives; technology from global suppliers; market still to be built",
+   "Unproven"
+  ]
+ ],
+ "gaps": [
+  "Broker notes read in full: HDFC Securities (12-Jul-2026). Elara (12-Feb-2026), JM Financial (12-Nov-2025) and DAM Capital (1-Sep-2026) from press/aggregator summaries; DAM's method is not disclosed. Elara's 5-Nov-2026 note 'upgrades' to Buy, implying an intermediate downgrade between February and September that we could not find; JM may have updated after Feb-2026. No broker note dated after the Q1FY27 results with a method could be read.",
+  "No dated consensus EPS for FY27-29E; consensus target (₹692, 6 analysts) from an archived aggregator snippet only.",
+  "UP SAP for SS27 not announced by 30-Sep-2026 (our ₹425 is an assumption). ESY 2026-27 diversion order not issued by 30-Sep-2026 (issued in October; see updates/later-facts.json).",
+  "Ex-mill sugar prices for September 2026: no source published by 30-Sep found; we use the 12-Aug ex-mill (₹48-49) and the 20-Aug retail (₹55.70) points.",
+  "PLA: no company disclosure of sugar consumption per tonne of PLA (we use 1.4 t), price per tonne (we use ₹2.4-2.5 lakh from '~₹2,000 cr revenue at full capacity'), eligible investment for the capital subsidy, or the date the interest subvention starts.",
+  "Tax: whether Balrampur moved to the 25.17% regime from FY27 is not confirmed in the documents we read (Q1FY27 standalone rate 25.8%).",
+  "Segment depreciation (hence segment EBITDA) disclosed only for FY25-26; quarterly segment data for Q2-Q3 FY26 not collected (four quarters used).",
+  "Named shareholders above 1% at Jun-2026 not available (category totals only). The independent director appointed with the Q1FY27 results is not named in the sources we read.",
+  "FY24 consolidated exceptional item (₹140 cr pre-tax) identified from Screener as an Auxilo-related gain; AR FY24 not read to confirm its exact description.",
+  "Gross PLA loan interest rate not disclosed; we use 6.5% (FY26 capitalised interest ₹40.63 cr on ~₹650 cr average PLA loans)."
+ ],
+ "conflicts": [
+  "PLA commissioning: 'Q3FY27' (Q4FY26 presentation), 'H2FY27' (Q1FY27 presentation), lactic acid October and PLA December 2026 (CMD on the call). Elara's February summary says October 2027 (likely a typo).",
+  "Q1FY27 EPS: company ₹2.16 (11-Aug-2026); Screener ₹2.09 (later restatement). We use ₹2.16.",
+  "FY26 crush: 1,031.55 lac qtl (financial year, presentation) vs ~1,043 lac qtl (season, CMD statement)."
+ ],
+ "reviewFlags": [
+  "Sector factor +33% (a re-rating) is partly cyclical: peers' trailing EBITDA is 21-32% below their three-year peaks. On a cycle-adjusted basis the factor is small and the value falls to HOLD territory (sensitivity row).",
+  "PLA EBITDA (₹220 cr FY28E, ₹419 cr FY29E) is 18-36% of group EBITDA at Sep-28E on a single multiple derived from a sugar history.",
+  "DCF (₹~220) far below the price and the target: sugar's heavy working capital and capex leave little free cash flow."
+ ]
+}

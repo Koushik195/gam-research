@@ -1,0 +1,412 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Balrampur Chini Mills (consolidated; FY = April-March; ₹ crore). Segment model on the reported segments (AR FY26 note 38(12)): Sugar (incl. co-generation; the small 'Others' fertiliser segment folded in), Distillery, PLA, and an inter-segment elimination line (negative revenue, zero margin; PLAYBOOK §7). Unallocated corporate cost closes the gap to Screener's operating profit (FY26: ₹877.68 cr of segment EBITDA less ₹130.68 cr = ₹747 cr). Segment revenue and EBITDA come from the operating build below (sugar: cane crush, recovery, sugar sold, realisation and cane cost per kg; distillery: litres × realisation × EBITDA per litre; PLA: tonnes × price × margin); BALRAMCHIN.mult.js converts the build into the growth and margin inputs the engine uses, computes finance cost on the modelled debt path, and writes the derived multiples. Valued on EV/EBITDA (the street's method).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "sugar": {
+   "_note": "Sugar EBITDA = sugar sold (external + transfers to PLA) × (realisation − cane price ÷ gross recovery − k). k = conversion cost less by-product, power and transfer credits per kg, calibrated to FY26 (₹0.30, incl. the Others segment) and raised ₹0.20 a year. Revenue = sugar value + external by-products and power (₹42.34 per qtl of cane, FY26) + inter-segment sales to the distillery.",
+   "crush": [
+    1075,
+    1095,
+    1105
+   ],
+   "grossRec": [
+    11.3,
+    11.35,
+    11.35
+   ],
+   "sacrificePct": [
+    0.05,
+    0,
+    1
+   ],
+   "externalSales": [
+    110,
+    117,
+    110
+   ],
+   "realisation": [
+    45.5,
+    45.5,
+    44.5
+   ],
+   "caneW": [
+    412.5,
+    425,
+    435
+   ],
+   "k": [
+    0.5,
+    0.7,
+    0.9
+   ],
+   "bypPerQtl": 0.4234,
+   "interSegDist": [
+    500,
+    480,
+    700
+   ],
+   "_crushWhy": "FY26 1,031.55 lac qtl (season 2025-26: 1,043, +5.2%). Season 2026-27: area flat, yields better, crushing from 15-Oct (company, 12-Aug-2026; Govt advice): FY27E 1,075 (Q1 33.28 + season to March), then +2% and +1%.",
+   "_recWhy": "Gross (pre-diversion) recovery 11.23% in FY26, 11.32% FY25, 11.55-11.93% FY19-24; 11.75% in Q1FY27. 11.30% / 11.35%. No B-heavy or juice diversion assumed for season 2026-27 and 2027-28 (company view, 12-Aug-2026: 'reasonable to assume'); partial return (1% of cane) in FY29E.",
+   "_salesWhy": "External sales 100.56 lac qtl in FY26. With diversion barred, production rises to ~121-124 lac qtl; we assume 110 / 117 / 110 lac qtl sold outside plus sugar transferred to PLA (1.4 t per t of PLA, our estimate), leaving inventory at ~73-78 lac qtl (66.56 at Mar-26).",
+   "_realWhy": "₹40.73/kg in FY26, ₹41.55 in Q1FY27; ex-mill ₹48-49 in mid-August, retail ₹48.18 → ₹55.70 between 20-Jul and 20-Aug (PIB); duty-free imports of 10 LMT, stock limits and early crushing since then; DAM Capital uses ₹47 for FY27-28. We take ₹45.5 (Q1 actual, ~₹46.7 for the rest), ₹45.5 and ₹44.5 as supply normalises.",
+   "_caneWhy": "UP SAP ₹370 (SS24-25), ₹400 (SS26). We assume ₹425 for SS27 (election year; not announced by 30-Sep) and SS28, ₹445 for SS29. Each financial year sells half the previous season's sugar and half the new season's: FY27E ₹412.5, FY28E ₹425, FY29E ₹435."
+  },
+  "distillery": {
+   "volume": [
+    24.5,
+    21.5,
+    24.5
+   ],
+   "realisation": [
+    61.5,
+    65,
+    63
+   ],
+   "otherPerBl": 4.645,
+   "ebitdaPerBl": [
+    10.8,
+    11,
+    10.8
+   ],
+   "_volWhy": "26.56 cr BL in FY26 (B-heavy 10.39, syrup 7.49, grain 4.74, C-heavy 1.23, ENA 2.71); Q1FY27 8.38. From Nov-2026 we assume only C-heavy (~10 cr L) and grain (~9-10 cr L at Maizapur) plus ENA, as the company outlined: FY27E 24.5 (old routes to October), FY28E 21.5, FY29E 24.5 with B-heavy partly back.",
+   "_realWhy": "Blended ₹60.15/BL in FY26. OMC prices unchanged since ESY24 (C-heavy ₹57.97, B-heavy ₹60.73, juice ₹65.61, maize ₹71.86, FCI rice ₹60.32). The mix shifts to grain (₹71.86) and C-heavy: ₹61.5 / ₹65.0 / ₹63.0. No price revision assumed.",
+   "_ebitdaWhy": "EBITDA per litre ₹10.14 (FY26), ₹10.99 (FY25), ~₹14 (FY24). C-heavy molasses (transfer ₹800/qtl) is the cheapest feed; grain margins are thin: ₹10.8 / ₹11.0 / ₹10.8."
+  },
+  "pla": {
+   "tonnes": [
+    8000,
+    44000,
+    62000
+   ],
+   "price": [
+    240000,
+    245000,
+    250000
+   ],
+   "tradedRev": [
+    40,
+    20,
+    0
+   ],
+   "ebitda": [
+    -25,
+    null,
+    null
+   ],
+   "marginPct": [
+    null,
+    20,
+    27
+   ],
+   "sugarPerT": 1.4,
+   "_why": "80,000 TPA; lactic acid Oct-2026, PLA Dec-2026; ~40% utilisation in Jan-Mar 2027 (8,000 t), 55% in FY28E, 77.5% in FY29E (the capital subsidy needs 75% from year two). Price ~₹2.4-2.5 lakh a tonne (company: ~₹2,000 cr revenue at full capacity). EBITDA: start-up loss of ~₹25 cr in FY27E (Q1 PBIT −₹9.84 cr), then 20% and 27% of revenue, below the 35% management states at scale without subsidies. SGST reimbursement and the capital subsidy are not in the base."
+  }
+ },
+ "segments": [
+  {
+   "key": "sugar",
+   "name": "Sugar (incl. co-generation)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 5521.13,
+   "growth": [
+    8.875,
+    8.922,
+    -1.501
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    15.705,
+    13.835,
+    9.706
+   ],
+   "hist": {
+    "driver": "sugarRevM",
+    "revenue": "sugarRevM",
+    "adjEbitda": "sugarEbitdaM"
+   },
+   "_why": "From build.sugar: sugar sold (external + PLA transfers) × realisation + by-products and power + sales to the distillery.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "From build.sugar: EBITDA per kg = realisation − cane price ÷ gross recovery − k (FY26 ₹6.21/kg incl. Others)."
+  },
+  {
+   "key": "dist",
+   "name": "Distillery",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 1720.97,
+   "growth": [
+    -5.835,
+    -7.601,
+    10.681
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    16.328,
+    15.794,
+    15.966
+   ],
+   "hist": {
+    "driver": "distRev",
+    "revenue": "distRev",
+    "adjEbitda": "distEbitda"
+   },
+   "_why": "From build.distillery: litres × (realisation + other revenue per litre).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "From build.distillery: EBITDA per litre."
+  },
+  {
+   "key": "pla",
+   "name": "PLA (bioplastics)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 23.88,
+   "growth": [
+    871.524,
+    373.276,
+    41.166
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    -10.776,
+    20,
+    27
+   ],
+   "hist": {
+    "driver": "plaRev",
+    "revenue": "plaRev",
+    "adjEbitda": "plaEbitda"
+   },
+   "_why": "From build.pla: tonnes × price + traded PLA (FY26 base is traded imported PLA, ₹23.88 cr).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "From build.pla: start-up loss in FY27E, then 20% and 27%."
+  },
+  {
+   "key": "elim",
+   "name": "Inter-segment eliminations",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": -994.83,
+   "growth": [
+    -43.914,
+    37.515,
+    42.485
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elim",
+    "revenue": "elim",
+    "adjEbitda": null
+   },
+   "_why": "Sugar's sales to the distillery (molasses, syrup, bagasse, steam, power) and to PLA (sugar feedstock at market price), and small distillery transfers; zero margin.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Eliminations carry no margin."
+  }
+ ],
+ "unallocated": [
+  140,
+  148,
+  157
+ ],
+ "_unallocLabel": "Unallocated corporate cost (head office, CSR, business development)",
+ "_unallocWhy": "₹122.96 cr (FY25), ₹130.68 cr (FY26) against Screener's operating profit; ~6% a year: ₹140 / 148 / 157 cr.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1490,
+  388,
+  190
+ ],
+ "_capexWhy": "Cash capex. PLA: ₹3,080 cr budget less ~₹1,652 cr of net PLA capital employed at Mar-26 (segment assets ₹1,995.66 cr less liabilities ₹343.58 cr, AR FY26 note 38(12)) = ~₹1,428 cr, of which ₹1,300 cr in FY27E (incl. paying capital creditors) and ₹128 cr of retentions in FY28E. Lacto-gypsum plant ₹160 cr (₹40 / 100 / 20 cr). Maintenance and debottlenecking ₹150 / 160 / 170 cr (FY25 ₹133 cr, FY26 ₹139 cr outside PLA).",
+ "depRateOnGrossBlock": 5.8,
+ "_depWhy": "The engine holds CWIP flat (₹1,747 cr at Mar-26 is never capitalised) and depreciates FY27 capex from the start of the year. Our explicit schedule: existing assets ~₹182-192 cr, PLA ~₹140 cr a year from Dec-2026 (₹35 cr in FY27E), lacto-gypsum ₹8 cr from FY29E: ₹217 / 327 / 340 cr. 5.8% on the engine's gross block reproduces FY28-29E (the valuation years); FY27E D&A is ~₹50 cr higher than our schedule (EPS ~₹1.8 lower).",
+ "otherTreasury": {
+  "base": 450,
+  "label": "Cash from the ₹450 cr preferential issue allotted on 3-Jun-2026 (after the Mar-26 balance sheet)",
+  "_why": "93,16,771 shares at ₹483 allotted on 3-Jun-2026 (paid-up capital ₹21.13 cr). The engine has no share-issue line; the share count is handled in BALRAMCHIN.patch.js and the cash here, so opening net debt is ₹2,248 cr (₹2,698 cr at Mar-26 less ₹450 cr). Side effect: the engine reads this as other assets reclassified to treasury, so its working-capital ratio falls from 39.6% to 32.5% of sales; incremental working capital on PLA revenue is lower than on sugar, so we accept it."
+ },
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero: Balrampur is in net debt; deposit interest and the associate share sit in otherIncome; finance cost is modelled on the debt path.",
+ "otherIncome": [
+  61,
+  66.6,
+  73.2
+ ],
+ "otherIncomeBuild": {
+  "auxiloShare": [
+   30.5,
+   36.6,
+   42.7
+  ],
+  "insuranceScrapMisc": [
+   24.5,
+   25,
+   25.5
+  ],
+  "liquidFundAndDeposits": [
+   6,
+   5,
+   5
+  ]
+ },
+ "_otherIncomeWhy": "Built from AR FY26 note 28 and the associate share (no associate line in the engine). Auxilo Finserve (30.47%): share ₹36.46 cr in FY26 on its ₹116.87 cr profit; Q1FY27 ₹6.26 cr (profit ₹20.55 cr vs ₹31.97 cr); we assume Auxilo profit of ₹100 / 120 / 140 cr. Standalone recurring FY26: insurance claims ₹7.22 cr, scrap sales ₹12.27 cr, other miscellaneous ₹2.54 cr, write-backs ₹1.97 cr, liquid-fund gains ₹6.28 cr; FD interest on the issue proceeds ₹1.77 cr in Q1FY27. Not forecast: FX and derivative gains (₹4.76 cr FY26; ₹6.09 cr Q1FY27), interest on the power-tariff revision (₹1.51 cr), deemed-disposal gains on Auxilo (FY24-25 exceptional items).",
+ "interest": [
+  72.7,
+  94.4,
+  81.3
+ ],
+ "_interestLabel": "Finance cost (working-capital loans on the modelled net debt; PLA term loans net of the 5% interest subvention after commissioning; other borrowing costs)",
+ "taxRate": [
+  26,
+  26,
+  26
+ ],
+ "_taxWhy": "FY26: 32.4% consolidated (33.7% standalone, old regime at 34.944% with deductions; MAT credit fully used in FY26). Q1FY27: 25.8% standalone, 24.6% consolidated, consistent with a move to the 25.17% regime once MAT credit ran out (not confirmed in the documents we read). 26% on profit including the post-tax associate share. At 32% FY28E EPS would be ~₹2.6 lower.",
+ "payout": [
+  15,
+  15,
+  15
+ ],
+ "_payoutWhy": "Dividend ₹3.50 a share for FY26 (18.7% of EPS), ₹3.0 for FY24-25; buybacks paused since FY23 while PLA is built. 15%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 13,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 3.6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "0.8 gives 11.3%, our estimate of the cost of capital: cost of equity 12.5% (beta 1.0: a regulated, cyclical commodity with a new-product project) on ~82% of enterprise value and ~5.2% after tax on the ~18% that is net debt. The engine discounts at one rate (PLAYBOOK §7), so beta is set to reproduce the blended rate.",
+  "_tgWhy": "5%: sugar volumes grow ~1-2% a year with prices tracking cane costs; ethanol is policy-capped; PLA can grow faster but needs new capital.",
+  "_fadeGrowthWhy": "Revenue growth fades to 6%.",
+  "_fadeMarginWhy": "EBITDA margin settles at 13%: sugar at mid-cycle (₹5-6/kg), distillery ~16%, PLA ~27%; FY29E 13.5%.",
+  "_fadeCapexWhy": "Capex ~3% of revenue (maintenance plus periodic debottlenecking); D&A ~3.6%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Sugar stays near ₹47-48/kg (DAM Capital's ₹47 and above) with cane at ₹425, PLA reaches ~85% utilisation by FY29 at 30%+ margins, and ethanol prices for sugar routes are finally raised.",
+   "fadeMarginTo": 14.5,
+   "segments": {
+    "sugar": {
+     "growthDelta": 1.5,
+     "marginDelta": 2
+    },
+    "dist": {
+     "growthDelta": 1,
+     "marginDelta": 1
+    },
+    "pla": {
+     "growthDelta": 10,
+     "marginDelta": 6
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Imports, an early and large 2026-27 crush and the diversion ban push sugar back to ~₹41-42/kg by FY28 while cane rises to ₹425-445; PLA ramps slowly (35-55%) at 10-15% margins as Chinese PLA sets the price; grain ethanol margins are thin.",
+   "fadeMarginTo": 11.5,
+   "segments": {
+    "sugar": {
+     "growthDelta": -2.5,
+     "marginDelta": -3
+    },
+    "dist": {
+     "growthDelta": -2,
+     "marginDelta": -2
+    },
+    "pla": {
+     "growthDelta": -25,
+     "marginDelta": -10
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 17.5,
+      "bull": 19.5,
+      "bear": 15
+     },
+     "why": "How the street values Balrampur: of the brokers that disclose a method, Elara Capital (Buy ₹667, 12-Feb-2026: 11x FY28E EV/EBITDA for sugar and distillery, 15x for PLA) and JM Financial (Buy ₹645, 12-Nov-2025: sum of the parts on EV/EBITDA) use a sum of the parts built on EV/EBITDA, and HDFC Securities (Buy ₹622, 12-Jul-2026) uses 15.8x FY29E EV/EBITDA; DAM Capital (Buy ₹825, 1-Sep-2026) states no method in the summary we could read. Balrampur's own trading history exists only for the whole company, so we apply one EV/EBITDA multiple to group EBITDA on Sep-28E (half FY28E, half FY29E). 17.5x = Balrampur's 13.3x median one-year-forward EV/EBITDA since 1-Apr-2021 (every weekly close plus the 30-Sep close, 288 points; EV = price x shares + Screener net debt from the last March balance sheet, Auxilo at book; the June-2026 issue from 3-Jun-2026; EBITDA = next full year's operating profit; by forward year FY23 16.0x, FY24 11.0x, FY25 13.4x, FY26 15.5x, FY27E 11.7x, FY28E 11.6x; no trough years on EBITDA: FY23's ₹522 cr was 73% of the prior three-year peak; exceptional items sit below EBITDA) times the sugar set's five-year EV/EBITDA move (Triveni +69.1%, Dalmia Bharat Sugar +33.3%, Dhampur Sugar +32.9%; median +33.30%, sector-factor.js; EID Parry, Shree Renuka and Bajaj Hindusthan excluded as distorted) = 17.7x, rounded to the nearest half-turn. At 30-Sep-2026 sugar trades above its medians, so the factor is a re-rating; part of it reflects peers' trailing EBITDA at 68-79% of their three-year peaks (cycle-adjusted factor +5.4%: 14x, a sensitivity row). No blend with Balrampur's own move (+0.8%) and no growth uplift. Bull 19.5x (75th percentile 14.8x x factor); bear 15x (25th percentile 11.4x x factor). Net debt at Sep-28E is deducted."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 28.5,
+      "bull": 32.5,
+      "bear": 24.5
+     },
+     "why": "Relative cross-check on earnings. Balrampur's median one-year-forward P/E since 1-Apr-2021 on EPS before exceptional items (FY24-25 Auxilo gains removed; same 288 weekly points; no trough years: FY23 EPS was 61% of the prior peak) is 20.7x (reported EPS: 19.4x, a sensitivity); times the sugar P/E move (+36.65%: Dalmia Bharat Sugar, Dhampur Sugar, Bannari Amman, Avadh Sugar; Triveni excluded because its P/E median is distorted by the FY23 Triveni Turbine stake gain, set widened under the thin-peer rule) = 28.3x, rounded to 28.5x on Sep-28E EPS. Bull 32.5x / bear 24.5x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at 11.3% (blended cost of capital), terminal growth 5%, less net debt at Mar-27."
+    }
+   ]
+  }
+ },
+ "_interestWhy": "Built on the modelled debt path, not plugged. FY26 finance cost ₹77.22 cr: short-term (working-capital) ₹70.13 cr, long-term ₹5.54 cr (₹40.63 cr more capitalised into the PLA project), other ₹1.55 cr. Working-capital interest = 4.2% on the average of year-end net debt excluding term loans (FY26: ₹70.13 cr on ₹1,658 cr; year-end balances are the seasonal peak of sugar-inventory loans): ₹61 / 67 / 56 cr. PLA term loans (₹903 cr Mar-26, ₹1,086 cr Jun-26, ₹1,650 cr planned; repayable from Q3FY29 over 20 quarters) at ~6.5% (FY26 capitalised interest ÷ average PLA loans) less the 5% UP interest subvention, expensed only after commissioning (Jan-Mar 2027 in FY27E): ₹6 / 25 / 24 cr. Old term loans (₹97.5 cr, ₹89 cr repaid in FY27): ₹3.4 / 0.3 / 0.0 cr. Other borrowing costs ₹2 cr. Total ₹72.7 / 94.4 / 81.3 cr."
+}
