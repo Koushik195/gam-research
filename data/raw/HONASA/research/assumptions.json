@@ -1,0 +1,169 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Honasa Consumer (consolidated; FY = April-March; Rs crore). Revenue is built in brandBuild from two brand groups (Mamaearth; younger brands = The Derma Co, Aqualogica, Dr. Sheth's, BBlunt, Staze and, from 6-Jan-2026, Reginald Men), on the REPORTED basis (after the Flipkart settlement change that nets logistics cost off revenue from Q2FY26). HONASA.val.js turns the build into the engine's revenueGrowth, writes the other-income build and the derived multiples, and HONASA.ctx.js checks all three against the model. EBITDA is Screener's operating profit (before other income and before exceptional items; FY26 Rs236 cr = the company's Rs231 cr + the Rs5 cr labour-code charge it shows inside EBITDA). Leases: Screener counts lease liabilities as borrowings, so the engine's net treasury is after leases.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  22.9666,
+  16.5698,
+  15.3325
+ ],
+ "_revenueWhy": "Set by HONASA.val.js from brandBuild (sum of the two brand groups; growth on Screener's FY26 Rs2,392 cr).",
+ "brandBuild": {
+  "_note": "Honasa does not disclose revenue by brand. The FY26 split is implied by HDFC Securities' model (29-Sep-2026: Mamaearth +7.2%, other brands +27.8% in FY26, total +15.7%) applied to reported revenue: FY25 Mamaearth Rs1,212 cr + other brands Rs855 cr = Rs2,067 cr, so FY26 Mamaearth Rs1,299 cr (54%) and younger brands Rs1,093 cr (46%). Our own cross-check from management's growth words (Mamaearth 'double-digit' in FY26, younger brands ~28% organic plus Rs37 cr of Reginald Men in Q4) gives Mamaearth 50-61%; the split changes the mix, not the total.",
+  "mamaearth": {
+   "base": 1299,
+   "growth": [
+    12,
+    10,
+    10
+   ],
+   "_why": "FY27E +12%: Q1FY27 'high-teens' on a weak base (Q1FY26 lost ~2pp to an early monsoon), 'better than the double-digit CAGR this year' (Q1 call, 13-Aug-2026), less ~1pp for the Q1 settlement netting that is not in the FY26 base; HDFC Securities +13.1%. FY28-29E +10%: management's five-year 'double-digit CAGR' for the brand (Q4 call, 21-May-2026), driven by outlet expansion (~2 lakh outlets today, 'potentially 0.5 million' in 3-5 years) and share gains in face wash and shampoo; FY31 target Rs2,000+ cr (Investor Day, 10-Jun-2026) needs ~9-10% a year from our FY26 base. HDFC 9.5% a year."
+  },
+  "younger": {
+   "base": 1093,
+   "growth": [
+    36,
+    23,
+    20
+   ],
+   "_why": "FY27E +36%: Q1FY27 +40%+ including Reginald Men, 30%+ without it; Reginald Men (Rs37.1 cr in its first 85 days, ARR Rs150 cr+ by Q1FY27) adds three quarters that are not in the base (~Rs115-125 cr, ~11pp); organic ~25% as the comparison base rises (The Derma Co at Rs1,000 cr ARR in Q1FY27 after Rs750 cr+ in Q4FY26). HDFC Securities +33.2%. FY28E +23% / FY29E +20%: The Derma Co towards its Rs1,500 cr FY31 goal (~15-18% a year), Reginald Men's distribution and category expansion, Aqualogica's relaunch; HDFC 22.6% / 19.2%. The FY31 plan (younger brands Rs1,500 cr + new categories Rs250 cr, core Rs3,750 cr) implies ~18% a year for the group overall."
+  }
+ },
+ "ebitdaMargin": [
+  12,
+  12.8,
+  13.6
+ ],
+ "_marginWhy": "EBITDA before other income on reported revenue (Screener basis). FY26 9.9% (company 9.7% reported, 9.3% on like-for-like revenue). Q1FY27 14.6% reported (14.1% LFL), ~12.5% before a one-off ESOP reversal in payroll and summer seasonality (Q1 call). Guidance: +100-150bp a year to ~15% by FY31; 'at least 150-200bp' in FY27 (Q1 call). FY27E 12.0% (+210bp): A&P falls as a share of sales (Q1 31.8% vs 34.6%) on the shift to GT/MT and quick commerce (2.5-3x the contribution of own platform, Investor Day) and on scale; other expenses 14.5% of sales vs 18.7%; the ESOP reversal helps by ~0.3pp; Q2 is seasonally weaker. HDFC 12.1%, consensus 12.1%. FY28E 12.8% (+80bp) and FY29E 13.6% (+80bp): the guided pace, less some reinvestment in new categories (FIKN fragrances, nutraceuticals) that management says the plan already carries. Each 1pp of FY28E margin is ~Rs34 cr of EBITDA, ~Rs0.8 of EPS (~7%).",
+ "capex": [
+  45,
+  50,
+  55
+ ],
+ "_capexWhy": "Honasa outsources manufacturing (contract manufacturers; the small Cosmogenesis lab bought in FY25), so cash capex is small: Rs7 cr in FY26 and Rs20 cr in FY25 (Screener), Rs8.8 cr of the Rs20.6 cr IPO budget for exclusive brand outlets spent by Mar-26, Rs7.3 cr of Rs26 cr for BBlunt salons. Leases (offices, warehouses, salons; ROU assets Rs114 cr) are a real cash cost the engine cannot see separately, so we add ~Rs30 cr a year of new right-of-use assets to cash capex of ~Rs15-25 cr. HDFC Securities models Rs22.5/30/30 cr of capex only. No acquisition is assumed (Fluence Pharma, Rs135 cr for 58%, was called off in Aug-2026).",
+ "depRateOnGrossBlock": 6.7,
+ "_depWhy": "FY26 D&A Rs44.4 cr = PPE Rs10.0 cr + right-of-use assets Rs33.0 cr + intangibles Rs1.3 cr (AR FY26 note 28) on an average Screener gross block of Rs526 cr (8.4%). The block jumped to Rs637 cr at Mar-26 with Rs200 cr of goodwill and brand from Reginald Men, which is not amortised (brands carried with indefinite lives; amortisation only Rs1.3 cr). Q1FY27 D&A Rs10 cr (~Rs42 cr a year). 6.7% on the larger block gives Rs44 cr, Rs47 cr and Rs51 cr: right-of-use depreciation ~Rs33-35 cr plus PPE.",
+ "treasuryYield": [
+  7,
+  6.75,
+  6.75
+ ],
+ "_treasuryWhy": "Earned on the engine's opening net treasury (cash Rs214 cr + Screener investments Rs272 cr + fixed deposits over 12 months Rs555 cr held in other financial assets - lease liabilities Rs135 cr = Rs906 cr at Mar-26). FY26 treasury income Rs78.6 cr = interest on investments Rs42.4 cr + bank deposits Rs19.9 cr + mutual-fund gains Rs16.3 cr (AR FY26 note 24) on average gross treasury of Rs1,058 cr (Mar-25 Rs1,074 cr, Mar-26 Rs1,042 cr: AR notes 7, 8, 13, 14) = 7.4%. Repo was cut from 6.5% to 5.25% during 2025 and held at 5.25% in Aug-2026; three-year deposits roll off at lower rates. We use 7.0% for FY27E and 6.75% after.",
+ "otherIncome": [
+  18.2,
+  18.8,
+  20.1
+ ],
+ "_otherIncomeLabel": "Other income outside the engine's yield: yield on the gross treasury the engine nets against leases + yield on half the year's cash build + recurring non-treasury items",
+ "_otherIncomeWhy": "Built, not plugged (HONASA.val.js writes it; HONASA.ctx.js checks it). The engine earns its yield only on opening net treasury, so three sourced parts are added: (1) the same yield on Rs135 cr of gross treasury that the engine nets against lease liabilities; (2) the yield on half of each year's net cash build (cash accrues interest through the year; the engine counts only the opening balance); (3) recurring non-treasury items Rs4 cr = foreign-exchange gain Rs1.2 cr + unwinding of discount on security deposits Rs0.9 cr + others Rs2.0 cr (FY26, AR note 24). Not forecast: gain on lease modification Rs0.9 cr, interest on tax refunds. FY27E total ~Rs84 cr vs Rs84 cr in FY26 (Rs79 cr in FY25) and Rs82 cr in the twelve months to Jun-26 (Screener, before exceptional items); opening treasury is Rs32 cr lower than a year earlier after the Rs198 cr Reginald Men purchase and rates are lower, offset by the cash the business now generates.",
+ "interest": [
+  13,
+  14,
+  15
+ ],
+ "_interestLabel": "Finance cost: interest on lease liabilities (Ind AS 116) + bank charges",
+ "_interestWhy": "No bank debt. FY26 finance cost Rs13.1 cr = interest on lease liabilities Rs12.1 cr + overdraft Rs0.05 cr + other Rs0.1 cr + bank charges Rs0.85 cr (AR FY26 note 29) on leases of Rs135 cr; Q1FY27 Rs3 cr. Leases rise slowly with new offices, warehouses and salons.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "Statutory 25.17% (new regime). FY26 effective 22.2% (current tax Rs60.0 cr less a Rs3.0 cr deferred-tax credit on Rs257 cr) and Q4FY26 15% on deferred-tax recognition; Q1FY27 24.4%. We use 25%.",
+ "payout": [
+  50,
+  50,
+  50
+ ],
+ "_payoutWhy": "First dividend Rs3 a share for FY26 (~Rs98 cr, 49% of EPS; 51% of standalone profit), paid after the 28-Aug-2026 record date; the board's August-2026 dividend policy sets an indicative 25-75% payout. We assume 50%.",
+ "otherTreasury": {
+  "base": 555.4,
+  "_why": "Fixed deposits with maturity over 12 months (Rs555.44 cr at Mar-26; Rs438.03 cr at Mar-25) sit in non-current other financial assets (AR FY26 note 8), not in Screener's cash or investments; they are treasury. Interest accrued (Rs54.9 cr) and Rs29.5 cr of mutual funds and Rs7.0 cr of deposits under lien for bank guarantees stay as they are."
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 16,
+  "fadeCapexPctTo": 1.4,
+  "depPctOfSales": 1.25,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt (only leases), so cost of equity = WACC: 6.5% + 0.9 x 6% = 11.9%. 0.9: a consumer business, but a young, volatile stock (fell 58% from Sep-2024 to Mar-2025, doubled since) with heavy dependence on digital channels; HUL/Dabur-type staples would sit nearer 0.7.",
+  "_tgWhy": "6%: the top of the house 5-6% range. Beauty and personal care in India is a ~USD26 bn market growing faster than nominal GDP (Q1FY27 presentation), and premiumisation is long-dated.",
+  "_fadeGrowthWhy": "From ~15% in FY29E to 8% by year 15: high-teens guided to FY31, then a mature BPC company's pace.",
+  "_fadeMarginWhy": "From 13.6% (FY29E) to 16%: management's 15%+ by FY31 and its 'brand at scale ~20%' illustration, held back by competition (HUL-Minimalist, L'Oreal, D2C entrants) and the cost of new brands.",
+  "_fadeCapexWhy": "Capex including new leases ~1.4% of sales at maturity; D&A 1.25% of sales (FY29E 1.3%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Mamaearth holds mid-teens growth as offline reach doubles, The Derma Co and Reginald Men keep compounding, quick commerce and modern trade lift the mix, and the 15% margin arrives two years early.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1,
+   "fadeMarginTo": 18
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Mamaearth slips back to mid-single-digit growth (as in FY24-25), HUL's Minimalist and other actives brands take share from The Derma Co, offline needs another reset, and A&P has to rise again to defend share.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -1.5,
+   "fadeMarginTo": 13
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 26,
+      "bull": 43,
+      "bear": 23.5
+     },
+     "why": "How the street values Honasa: of the brokers whose method is in our sources, Kotak Institutional Equities (50x Sep-28E EPS; one-pager dated 30-Sep-2026) and Emkay (50x Jun-28E EPS, 14-Aug-2026) use P/E on forward EPS; HDFC Securities uses 5x Sep-27E EV/sales (and quotes the implied ~49x P/E) and JM Financial a DCF (May-2026). 26x Sep-28E EPS = Honasa's own median one-year-forward P/E since 1-Apr-2024 (listed 7-Nov-2023 at Rs324; the listing rally to Rs486 had worked through by late March 2024; 131 weekly closes on reported FY26 EPS Rs6.15, then our FY27-28E; no trough years), 36.5x, x (1 - 29.0%), the move of the 11-name FMCG set against its own medians over the same window at the 30-Sep-2026 close = 25.9x, nearest half-turn. Bull 43x / bear 23.5x = 75th / 25th percentile (60.4x / 33.0x) x the same factor. Post-break window (since 22-Nov-2024) 34.5x x (1 - 27.0%) = 25x is a sensitivity row. Set by HONASA.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 19,
+      "bull": 32.5,
+      "bear": 16.5
+     },
+     "why": "Cross-check. 19x = Honasa's own 27.3x median one-year-forward EV/EBITDA since 1-Apr-2024 (HONASA.mult.js; EV after net treasury and leases) x (1 - 31.2%), the FMCG set's EV/EBITDA move over the same window, nearest half-turn (bull/bear: 75th/25th percentile x factor), on Sep-28E EBITDA plus Sep-28E net treasury. Set by HONASA.val.js."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "15-year FCFF at 11.9% (cost of equity = WACC; no debt), 6% terminal growth, plus Mar-27 net treasury."
+    }
+   ]
+  }
+ }
+}
