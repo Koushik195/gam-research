@@ -1,0 +1,101 @@
+{
+ "symbol": "LLOYDSME",
+ "asOf": "2026-09-30",
+ "industry": {
+  "ironOre": "India needs ~525-637 MTPA of iron-ore mining capacity (EC basis) by FY30 for 255-300 MT of crude steel, against ~376 MTPA of EC in FY23 (company deck citing SteelMint). More than 80 MTPA of mining capacity is due for auction to CY30 at premiums of 110-180% of IBM prices (2023: 178.6%, 2025: 160.7%), which raises the cost curve for new miners; LMEL's Surjagarh lease runs to 2057 on a 26 MTPA EC.",
+  "pellets": "Central and southern India are short of pellets; LMEL sells ~75% domestically and ~25% for export (Kenya, South Korea, Indonesia, China). Pellet prices softened in Jul-Aug 2026 (analyst question on the Q1 call).",
+  "mdo": "Mine developer-operators (MDOs) run mines for owners (NTPC, OMC, Tata Steel) on long contracts; auctions and coal/ore ramp-ups keep demand high; margins depend on fuel pass-through.",
+  "copper": "DRC Katanga copper belt; the US-DRC critical-minerals framework (Dec-2025) backs the Chemaf deal; the DRC announced a ban on concentrate exports (Surya and Chemaf produce cathodes, so not affected, per management).",
+  "src": "q1ppt; q1call; nomura"
+ },
+ "peers": {
+  "natural": ["NMDC", "COALINDIA", "GMDCLTD"],
+  "widenedTo": ["JSWSTEEL", "TATASTEEL", "SAIL", "JSL", "JINDALSTEL"],
+  "set": ["NMDC", "COALINDIA", "JSWSTEEL", "TATASTEEL", "SAIL", "JSL"],
+  "excluded": {
+   "GMDCLTD": "Distorted (as in NMDC.ctx.js): trailing EBITDA a third of its FY23 peak, so a 17.9x trailing EV/EBITDA vs a ~10-12x median; the price also carries a rare-earth story",
+   "JINDALSTEL": "Distorted (as in JSWSTEEL.ctx.js): EBITDA flat at ~Rs9,500-10,000 cr since FY23 while debt-funded Angul expansion sits in EV"
+  },
+  "metalsSensitivity": ["HINDALCO", "VEDL", "NATIONALUM", "HINDZINC"],
+  "note": "Team B brief: LMEL's natural peers are the listed miners (NMDC, Coal India, GMDC). GMDC is distorted, leaving two usable names, so per the thin-peer rule we widen to the next-closest group brokers use for LMEL, Indian steel (LMEL is covered in 'metals & mining', sells ore and pellets to steelmakers and is commissioning a steel plant), with the steel set and exclusions set in JSWSTEEL.ctx.js. Base set: NMDC, COALINDIA, JSWSTEEL, TATASTEEL, SAIL, JSL. LMEL itself is excluded. Sub-sets (mining only, steel only, with distorted names, with non-ferrous metals) are sensitivity rows."
+ },
+ "street": {
+  "brokers": [
+   { "broker": "JM Financial", "date": "2026-08-11", "rating": "Buy", "tp": 2380, "method": "SOTP EV/EBITDA", "multiple": "9x core, 11x MDO, 12x copper (50%)", "on": "FY29E", "ebitda": { "FY27E": 10259, "FY28E": 12335, "FY29E": 14773 }, "eps": { "FY27E": 117.2, "FY28E": 136.5, "FY29E": 147.3 }, "thesis": "Pellet-led beat; volume pipeline, copper and cost savings; adds 50% of CWIP (Rs119 bn); net debt Rs134 bn. Rolled to FY29E; TP from Rs2,110", "src": "jm" },
+   { "broker": "Choice Institutional", "date": "2026-08-11", "rating": "Buy", "tp": 2390, "method": "SOTP EV/EBITDA", "multiple": "14x standalone, 8x Thriveni (less 20% minority)", "on": "FY28E", "ebitda": { "FY27E": 7903, "FY28E": 8963 }, "thesis": "Record Q1 confirms the shift to an integrated, higher-margin metals platform; copper and cobalt not valued (optionality). Standalone basis; TP from Rs2,075", "src": "choice" },
+   { "broker": "Nomura", "date": "2026-08-11", "rating": "Neutral", "tp": 1950, "method": "SOTP EV/EBITDA", "multiple": "8x core and MDO, 12x non-ferrous; 8.3x blended", "on": "Jun-28E", "ebitda": { "FY27E": 12346, "FY28E": 14915, "FY29E": 18359 }, "eps": { "FY27E": 123.0, "FY28E": 130.6, "FY29E": 158.7 }, "thesis": "Downgraded from Buy: execution on track but the growth story is priced in; adds CWIP at a 15% discount; net debt Rs246 bn at Jun-28; TP cut from Rs2,050", "src": "nomura" },
+   { "broker": "ICICI Securities", "date": "2026-08-12", "rating": "Hold", "tp": 1948, "method": "SOTP EV/EBITDA", "multiple": "8x ferrous, 10x Thriveni, 10x copper", "on": "FY28E", "ebitda": { "FY27E": 11646, "FY28E": 13234 }, "eps": { "FY27E": 177.8, "FY28E": 202.8 }, "thesis": "Multi-commodity transition largely priced in; capex ~Rs11,000 cr a year and net debt peaking in FY28; adds CWIP at 50% (Rs195/share); TP from Rs1,740", "src": "isec" },
+   { "broker": "Anand Rathi", "date": "2026-06-13", "rating": "Buy", "tp": 2030, "method": "n.d.", "multiple": "n.d.", "on": "n.d.", "thesis": "'Redefining the value chain beyond mining': integration into pellets, steel and copper (annual-report note); method not visible in our source", "src": "trendlyne" }
+  ],
+  "srcs": {
+   "choice": "https://investmentguruindia.com/editorial/uploads/news-pdf/ccb32fd4_research-report%20-%202026-08-12T103554.379.pdf",
+   "isec": "https://valoremadvisors.com/assets/admin/research_file/1786967614_ICICI_Securities_Q1_FY27-Results_Update.pdf",
+   "trendlyne": "https://trendlyne.com/research-reports/stock/2582/LLOYDSME/lloyds-metals-energy-ltd"
+  },
+  "consensus": "S&P Global (via press, 22-Jun-2026): six analysts, consensus Buy, average target ~Rs2,008.",
+  "note": "Five brokers with a standing view on 30-Sep-2026; four updated after Q1FY27 (11-12 Aug-2026). All value LMEL on EV/EBITDA, three of them as a sum of the parts on FY28-29E, and three add capital work in progress at a discount. I-Sec's EPS (Rs178 / Rs203) is far above JM's and Nomura's (~Rs117-136); we do not use it."
+ },
+ "ownership": {
+  "jun26": { "promoters": 61.63, "fii": 1.85, "dii": 2.18, "public": 34.27, "others": 0.06, "shareholders": 126658 },
+  "topHoldersMar26": "See company.json topHoldersMar26 (AR FY26 top-10 list). Promoter group: Thriveni Earthmovers (17.8%), Sky United LLP (13.1%), Crosslink Food and Farms (11.7%), Lloyds Metals & Minerals Trading LLP (6.4%), Lloyds Enterprises (4.1%), Gupta family. Sunflag Iron and Steel holds 10.7% (public category). Free float excluding Sunflag and Clover Media ~20-23% (JM, Choice: 23%).",
+  "src": "screener; ar26"
+ },
+ "stockEvents": [
+  { "date": "2026-03-31", "text": "Rs1,270.70 at FY26 close; market value ~Rs71,500 cr" },
+  { "date": "2026-02-01", "text": "52-week low ~Rs1,044-1,074 in early Feb-2026" },
+  { "date": "2026-08-07", "text": "Peak ~Rs2,100-2,127 before Q1 results; market value crossed Rs1 lakh cr in Q1FY27" },
+  { "date": "2026-08-11", "text": "Nomura downgrades to Neutral (Rs1,950); stock falls from ~Rs2,000 to ~Rs1,800-1,840 by mid-September" },
+  { "date": "2026-09-30", "text": "Rs1,884 (NSE close)" }
+ ],
+ "moat": {
+  "verdict": "Narrow, resource-based: a long-life captive ore body in the right place plus a slurry-pipeline logistics edge. No pricing power (ore, pellets, DRI and copper are commodities) and the MDO arm is a contractor business. The cost position is real; the moat around the new steel, copper and MDO businesses is unproven.",
+  "rows": [
+   ["Resource", "Surjagarh lease to 2057, 26 MTPA EC, the only large merchant ore in Maharashtra; BHQ (banded haematite quartzite) could add ~16-17 MT of concentrate", "Strong"],
+   ["Cost and logistics", "85 km slurry pipeline (Rs500-600/t freight saving), 195 km line planned (Rs800-1,000/t); captive mining via TEIPL", "Moderate-strong"],
+   ["Market access", "Central/south India pellet market served mostly by LMEL; 25% exports", "Moderate"],
+   ["Pricing power", "Prices follow NMDC and seaborne ore; 'pricing is impossible to predict' (MD)", "None"],
+   ["MDO (TEIPL)", "Largest NTPC MDO; captive work for LMEL ~40% of revenue; fuel pass-through disputes", "Weak-moderate"],
+   ["Copper", "Start-up; EP1 shut in Q1, loss-making; financing not closed", "None yet"]
+  ]
+ },
+ "critiques": {
+  "bull": [
+   "Margins are structural, not cyclical: captive ore, the slurry pipeline and a richer pellet mix lifted standalone EBITDA margin to 39% (management, Q1 call).",
+   "Volume visibility: 26 MT ore, 8 MT pellets, 825 kt DRI in FY27; BHQ and a third pellet plant add more from FY28-29.",
+   "Copper/cobalt is optionality the market does not pay for (Choice values it at nil).",
+   "Thriveni brings execution and a growing third-party MDO book (Odisha +39%, gold, Tata Steel).",
+   "Ore supply is getting scarcer and dearer for others (auction premiums 110-180%), LMEL's lease runs to 2057."
+  ],
+  "bear": [
+   "The stock went from Rs11 (Apr-2021) to Rs1,884; at ~10x our FY28E EV/EBITDA it already prices the growth (Nomura and I-Sec say so).",
+   "Capex of Rs11,000-20,000 cr a year plus copper: net debt rose from ~nil (Mar-25) to Rs17,347 cr (Mar-26) and ~Rs19,000 cr (Jun-26) and keeps rising.",
+   "Related-party web: TEIPL bought from the promoter group for Rs70 cr, Rs1,959 cr of related-party loans, large guarantees, a small audit firm.",
+   "Copper is a DRC start-up with ~US$800 m of inherited debt, an idle oxide plant and no financial closure; Panguna (PNG) is pure option with political risk.",
+   "Iron-ore and pellet prices softened in Jul-Aug 2026; EBITDA per tonne of ore sold was flat YoY despite +58% volume."
+  ]
+ },
+ "governance": {
+  "rows": [
+   ["Board and control", "Promoter group 61.6% (Gupta family and Thriveni/B. Prabhakaran); two MDs from the two promoter families", "AMBER"],
+   ["Related parties", "TEIPL (promoter-linked) acquired for Rs70 cr; Thriveni Pellets bought from promoter-group Adler partly with LMEL shares; Rs1,959 cr of related-party loans on demand; guarantees for related parties", "RED"],
+   ["Audit", "Todarwal & Todarwal LLP audits a ~Rs1 lakh cr company; emphasis of matter on TEIPL's FY25 CCPS misclassification (Rs600 cr)", "AMBER"],
+   ["Disclosure", "Detailed decks and calls; but segment data change basis (standalone vs consolidated), copper financials thin", "AMBER"],
+   ["Capital allocation", "High returns on the ore and pellet build-out; diversification into copper, PNG and a larger steel plant before the core is finished", "AMBER"],
+   ["Shareholder returns", "Rs1 dividend (~1% payout); equity raised via promoter warrants at Rs740", "AMBER"]
+  ]
+ },
+ "gaps": [
+  "Q4FY26 call transcript: BSE download failed for our tool (connection refused); we used the Q4 deck and AR FY26 instead.",
+  "Interest capitalised on CWIP in FY26 is not separated in our extract of AR FY26; FY28-29E interest is our estimate as projects commission.",
+  "Chemaf's standalone revenue, EBITDA and debt by entity are not disclosed; copper net debt (~Rs7,600-8,100 cr) is a residual of consolidated less standalone and TEIPL.",
+  "TEIPL's captive (LMEL) vs third-party revenue split is not disclosed by quarter; we model the elimination from Q1FY27 (Rs1,175 cr).",
+  "Anand Rathi's Jun-2026 note: method and multiple not visible (Trendlyne summary only).",
+  "Pellet plant 3 commissioning date: deck wording ambiguous ('fiscal 2027'); we assume a contribution only from FY29.",
+  "Screener's Jun-2026 quarter shows numbers restated after 30-Sep-2026 (revenue Rs7,150 cr vs Rs7,354 cr reported); LLOYDSME.patch.js restores the as-reported quarter."
+ ],
+ "conflicts": [
+  "FY26 consolidated EBITDA: Rs6,140 cr in the company decks (after a Rs64 cr CCPS fair-value loss) vs Rs6,205 cr on Screener (before it). We use Screener's figure for history and note the difference.",
+  "Q1FY27 PAT: Rs1,733.9 cr reported (incl. minorities); EPS Rs30.68 implies ~Rs1,727 cr to owners. Screener later shows Rs1,768 cr (restated).",
+  "Pellet sales in Q1FY27: 1.34 MT (I-Sec, deck chart) vs 1.69 MT production; we use sales for revenue."
+ ]
+}

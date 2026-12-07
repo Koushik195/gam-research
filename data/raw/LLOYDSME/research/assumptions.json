@@ -1,0 +1,411 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "Lloyds Metals and Energy, consolidated, Q1FY27 basis. Segment model: ferrous (LMEL standalone: ore, pellets, DRI, power, steel) built as volume x price and volume x EBITDA per tonne (see build); TEIPL (MDO, 100%); copper (Surya + Chemaf, 100%); inter-company elimination at zero margin. Valued as a sum of the parts on Sep-28E EBITDA x one derived EV/EBITDA multiple, less net debt at Sep-27E and minorities. Multiples and the minorities adjustment are written by tools/authoring/LLOYDSME.val.js from LLOYDSME.ctx.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "ferrous",
+   "name": "Ferrous (LMEL standalone: ore, pellets, DRI, power, steel)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 13680.6,
+   "growth": [
+    49.3887,
+    9.3311,
+    15.1137
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    38.396,
+    36.6004,
+    36.5051
+   ],
+   "_why": "Standalone revenue = external ore, pellet, DRI, steel and other sales (see build). FY26 Rs13,681 cr. FY27E Rs20,437 cr: ore 18.8 MT (26 MT production guidance + 1.5 MT opening stock, less ~8.5 MT used for 7.9 MT of pellets) at Rs6,000/t (Q1 Rs6,068); pellets 6.1 MT sold of ~7.9 MT made (guidance 7.75-8 MT; ~1.2 MT goes into 825 kt of DRI) at Rs11,500/t (Q1 Rs11,783); DRI 0.65 MT at Rs26,800/t (Q1 Rs27,376); first steel (0.05 MT) from the wire-rod mill commissioning in Q4FY27. FY28E Rs22,344 cr: ore 17 MT (more goes to pellets and steel), pellets 6.6 MT, DRI 0.45 MT, steel 0.7 MT at Rs50,000/t. FY29E Rs25,721 cr: ore 17.5 MT, pellets 8 MT (third pellet plant), steel 1.0 MT.",
+   "_marginWhy": "EBITDA per tonne: ore Rs2,230 in Q1FY27 (flat YoY on price), pellets Rs5,803 (record, export mix and the slurry pipeline), DRI Rs6,273. We use ore Rs2,200 / 2,250 / 2,250, pellets Rs5,400 / 5,200 / 5,200 (prices softened in Jul-Aug 2026), DRI Rs5,800, steel Rs2,000 (start-up) / 9,000 / 10,000. Standalone EBITDA Rs7,847 / 8,178 / 9,390 cr (FY26 Rs4,516 cr; Q1FY27 Rs2,120 cr). Street FY28E ferrous EBITDA Rs8,960-10,070 cr (Choice, I-Sec, Nomura): we are 9-19% lower because we do not assume a 12-14 MT pellet base or BHQ volumes before FY29.",
+   "hist": {
+    "driver": "ferrousDriver",
+    "revenue": "saRevenue",
+    "adjEbitda": "saEbitda"
+   }
+  },
+  {
+   "key": "mdo",
+   "name": "MDO: Thriveni Earthmovers and Infra (TEIPL, 100%)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 7871.1,
+   "growth": [
+    37.2108,
+    18,
+    15
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    27,
+    28,
+    28
+   ],
+   "_why": "TEIPL FY26 revenue Rs7,871 cr (full year; consolidated by LMEL from 1-Jul-2025). Q1FY27 Rs2,672 cr (+63%). FY27E Rs10,800 cr (Q1 x 4 plus the Dalpahar and Laserda-Pacheri iron-ore contracts and Surjagarh at 26 MT + BHQ; management: ~30% growth, Odisha volumes +39%); +18% and +15% after as the new contracts mature (NTPC/OMC contracts grow 3-5%).",
+   "_marginWhy": "EBITDA margin 24.5% in FY26 and 24.6% in Q1FY27 (fuel costs from the Gulf crisis); guidance 28-30% for FY27 as fuel pass-through is negotiated and the new >40%-margin contracts ramp. We use 27% / 28% / 28%, below the guided range for FY27.",
+   "hist": {
+    "driver": "mdoDriver",
+    "revenue": "teiplRevenue",
+    "adjEbitda": "teiplEbitda"
+   }
+  },
+  {
+   "key": "copper",
+   "name": "Copper and cobalt, DRC (Surya Mines 50%, Chemaf 49%; 100%)",
+   "driverLabel": "Revenue (base = Q1FY27 quarter)",
+   "marginLabel": "EBITDA",
+   "base": 444.3,
+   "growth": [
+    215.1024,
+    114.2857,
+    80
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    20,
+    30
+   ],
+   "_why": "Production began in Mar-2026 (FY26 revenue nil); Q1FY27 revenue US$46.8 m (Rs444 cr) on 2,754 t. FY27E Rs1,400 cr (~8.5 kt at the low end of the 8-10 kt guidance, EP1 oxide plant shut for an upgrade). FY28E Rs3,000 cr: ~25 kt (Surya 12 kt + Chemaf from Q1FY28) vs the company's 45 kt aspiration. FY29E Rs5,400 cr: ~45 kt vs 85 kt aspired. Price ~US$13,000/t copper (Nomura's Aug-2026 deck) at Rs94/US$, before treatment charges and cobalt.",
+   "_marginWhy": "Q1FY27 EBITDA -US$2.6 m (-6%). FY27E breakeven (EP1 shut, acid and diesel costs); FY28E 20% while Chemaf ramps; FY29E 30%. Nomura assumes ~Rs1,900 cr EBITDA in FY28F and ~Rs2,450 cr in FY29F; I-Sec Rs196 cr in FY28E. We are in between: financing and debt restructuring were not closed on 30-Sep-2026.",
+   "hist": {
+    "driver": "copperDriver"
+   }
+  },
+  {
+   "key": "elim",
+   "name": "Inter-company elimination (TEIPL's work for LMEL)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": -4439,
+   "growth": [
+    3.6269,
+    15.2174,
+    13.2075
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "_why": "Consolidated revenue less the parts: FY26 -Rs4,439 cr on a pro forma full-year TEIPL basis; Q1FY27 -Rs1,175 cr (7,354 - 5,413 - 2,672 - 444). FY27E -Rs4,600 cr, FY28E -5,300, FY29E -6,000, growing with LMEL's mining volumes (TEIPL mines Surjagarh). Zero EBITDA: consolidated EBITDA = the parts (Q1FY27: 2,120 + 658 - 25 = 2,753 vs 2,782 reported).",
+   "hist": {
+    "driver": "elimDriver"
+   }
+  }
+ ],
+ "build": {
+  "_note": "Ferrous business-line build; LLOYDSME.ctx.js checks it equals the ferrous segment revenue and EBITDA.",
+  "oreMt": [
+   18.8,
+   17,
+   17.5
+  ],
+  "oreReal": [
+   6000,
+   5900,
+   5900
+  ],
+  "oreEbitdaPerT": [
+   2200,
+   2250,
+   2250
+  ],
+  "pelletMt": [
+   6.1,
+   6.6,
+   8
+  ],
+  "pelletReal": [
+   11500,
+   11300,
+   11300
+  ],
+  "pelletEbitdaPerT": [
+   5400,
+   5200,
+   5200
+  ],
+  "driMt": [
+   0.65,
+   0.45,
+   0.45
+  ],
+  "driReal": [
+   26800,
+   26800,
+   26800
+  ],
+  "driEbitdaPerT": [
+   5800,
+   5800,
+   5800
+  ],
+  "steelMt": [
+   0.05,
+   0.7,
+   1
+  ],
+  "steelReal": [
+   50000,
+   50000,
+   50000
+  ],
+  "steelEbitdaPerT": [
+   2000,
+   9000,
+   10000
+  ],
+  "otherRev": [
+   150,
+   150,
+   150
+  ],
+  "otherEbitda": [
+   30,
+   30,
+   30
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None: consolidated EBITDA = sum of the parts",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  12000,
+  12000,
+  15000
+ ],
+ "_capexWhy": "Guidance (Q1 call): ~Rs8,500 cr in FY27 on ongoing projects plus ~US$300 m (~Rs2,800 cr) for the DRC copper JV; ~Rs11,000-11,500 cr a year for two years, then Rs15,000-20,000 cr in the third year. We add ~Rs700-800 cr a year of TEIPL equipment (green fleet, new contracts): Rs12,000 / 12,000 / 15,000 cr. Panguna and the larger Konsari steel plant are not included (no Board decision). Q1FY27 capex Rs3,005 cr (standalone).",
+ "depRateOnGrossBlock": 4.6,
+ "_depWhy": "4.6% of average gross block (FY26 closing gross block Rs18,902 cr, Screener): FY27E ~Rs1,150 cr (Q1FY27 Rs261.5 cr x 4 plus the steel mill from Q4), rising to ~Rs1,700 cr (FY28E) and ~Rs2,300 cr (FY29E) as the steel mill, pipelines, Chemaf and BHQ are capitalised. The engine depreciates capex at once and holds CWIP (Rs13,946 cr at Mar-26) flat, so the rate is set below a full-asset rate (FY26 Rs607 cr was part-year for TEIPL and copper).",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Net debt throughout; interest income on cash is inside other income below.",
+ "otherIncome": [
+  430,
+  440,
+  450
+ ],
+ "_otherIncomeWhy": "Built, not plugged: industrial promotion subsidy (IPS) from Maharashtra plus interest on ~Rs2,000-2,700 cr of cash (Q1 call: 'part IPS, part interest'), ~Rs300 cr a year; plus the share of associates (Thriveni Pellets 49.99%, Hexa energy SPVs), ~Rs130-150 cr a year (Q1FY27 Rs32.7 cr; Thriveni Pellets ~Rs350 cr EBITDA at 100%). FY26: other income Rs194 cr + associates Rs21 cr (part-year); TTM to Q1FY27: other income Rs316 cr + associates ~Rs80 cr; Q1FY27 alone Rs128 cr + Rs33 cr.",
+ "interest": [
+  1200,
+  1700,
+  2000
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Q1FY27 Rs275.5 cr (FY26 Rs510 cr, part-year TEIPL and copper). Gross debt ~Rs23,000 cr in mid-2026 rising to ~Rs30,000 cr; TEIPL pays 9-9.5%. Part of the interest is capitalised on CWIP while the steel mill, pipelines and Chemaf are built; as they commission it moves to the P&L. FY27E Rs1,200 cr, FY28E Rs1,700 cr, FY29E Rs2,000 cr. A Chemaf debt restructuring (management: debt down 40-50%) would lower this; not assumed.",
+ "taxRate": [
+  29.8,
+  32.3,
+  34.8
+ ],
+ "_taxWhy": "As % of profit before tax, including the minorities' share (the engine has no minority line; Net Profit = profit to LMEL's owners, UPL precedent). Tax ~28% (FY26 26.9%, Q1FY27 27.9%) plus minorities taking 2.5% / 6% / 9.5% of profit after tax: TEIPL's 24.38% outside shareholders (~Rs300-500 cr) less (FY27E) and then plus (FY28-29E) the partners' ~51% share of copper results as Chemaf turns profitable. FY26 minorities Rs148 cr; Q1FY27 ~Rs7 cr.",
+ "payout": [
+  1,
+  1,
+  1
+ ],
+ "_payoutWhy": "Rs1 a share (FY24-FY26), ~1% of profit; cash goes to capex.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 32,
+  "fadeCapexPctTo": 7,
+  "depPctOfSales": 5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity 13.1% (beta 1.1: a commodity producer with a start-up copper arm and governance discount); post-tax cost of debt ~6.8% (9% x (1-25%)); debt ~15% of capital at the 30-Sep-2026 market value (net debt ~Rs19,000 cr vs Rs1.06 lakh cr market value) -> WACC ~12.2%; beta 0.95 gives 12.2%.",
+  "_tgWhy": "5% nominal: ore, pellets and steel demand in India grow with GDP; real prices flat; the lease runs to 2057 (after which the terminal value is generous, so we keep growth low).",
+  "_fadeGrowthWhy": "Revenue growth fades from ~21% (FY29E: steel, pellets, copper ramp) to 6% by FY39.",
+  "_fadeMarginWhy": "EBITDA margin fades from ~38% (FY29E) to 32%: steel and MDO carry lower margins than ore and pellets; copper and ore prices mean-revert.",
+  "_fadeCapexWhy": "Capex ~38% of revenue in FY29E fades to 7% (maintenance plus modest growth) as the build-out ends."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Pellets keep Q1's ~Rs5,800/t, ore EBITDA ~Rs2,400/t, the steel mill ramps fast and Chemaf hits its FY28-29 copper targets: ferrous EBITDA margin +2.5 pts, copper margin +10 pts.",
+   "fadeMarginTo": 34,
+   "segments": {
+    "ferrous": {
+     "marginDelta": 2.5
+    },
+    "copper": {
+     "marginDelta": 10
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Ore and pellet prices fall back (ore EBITDA ~Rs1,900/t, pellets ~Rs4,300/t), the steel mill and BHQ slip, Chemaf stays near breakeven and TEIPL's margin stalls at FY26's 24.5%: ferrous margin -4 pts, copper -15 pts, MDO -3 pts.",
+   "fadeMarginTo": 29,
+   "segments": {
+    "ferrous": {
+     "marginDelta": -4
+    },
+    "copper": {
+     "marginDelta": -15
+    },
+    "mdo": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Ferrous: LMEL standalone (ore, pellets, DRI, steel)",
+    "seg": "ferrous",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) x EV/EBITDA",
+    "multiple": {
+     "base": 9,
+     "bull": 9.5,
+     "bear": 7.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since the Apr-2023 turnaround break (PLAYBOOK §7c; EV pro forma for the TEIPL and copper acquisitions): median 9.31x, x the move of the widened mining + steel set against its own medians over the same window (NMDC −5.0%, Coal India +5.0%, JSW Steel −8.6%, Tata Steel −18.8%, SAIL +0.0%, Jindal Stainless −6.8%; median −5.9%; GMDC and Jindal Steel excluded as distorted) = 8.76x -> 9x (bull 9.5x = own median; bear 7.5x = 25th percentile 7.80x x move). Since-2021 median 7.79x is a sensitivity row."
+   },
+   {
+    "name": "MDO: Thriveni Earthmovers and Infra (100%)",
+    "seg": "mdo",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x the same multiple",
+    "multiple": {
+     "base": 9,
+     "bull": 9.5,
+     "bear": 7.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since the Apr-2023 turnaround break (PLAYBOOK §7c; EV pro forma for the TEIPL and copper acquisitions): median 9.31x, x the move of the widened mining + steel set against its own medians over the same window (NMDC −5.0%, Coal India +5.0%, JSW Steel −8.6%, Tata Steel −18.8%, SAIL +0.0%, Jindal Stainless −6.8%; median −5.9%; GMDC and Jindal Steel excluded as distorted) = 8.76x -> 9x (bull 9.5x = own median; bear 7.5x = 25th percentile 7.80x x move). Since-2021 median 7.79x is a sensitivity row."
+   },
+   {
+    "name": "Copper and cobalt, DRC (100%)",
+    "seg": "copper",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x the same multiple",
+    "multiple": {
+     "base": 9,
+     "bull": 9.5,
+     "bear": 7.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since the Apr-2023 turnaround break (PLAYBOOK §7c; EV pro forma for the TEIPL and copper acquisitions): median 9.31x, x the move of the widened mining + steel set against its own medians over the same window (NMDC −5.0%, Coal India +5.0%, JSW Steel −8.6%, Tata Steel −18.8%, SAIL +0.0%, Jindal Stainless −6.8%; median −5.9%; GMDC and Jindal Steel excluded as distorted) = 8.76x -> 9x (bull 9.5x = own median; bear 7.5x = 25th percentile 7.80x x move). Since-2021 median 7.79x is a sensitivity row."
+   },
+   {
+    "name": "Less: net debt at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings (incl. TEIPL CCPS and leases) less cash and investments (associates at book)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities (outside shareholders' share of TEIPL and the DRC copper companies)",
+    "adj": {
+     "base": -8235,
+     "bull": -11021,
+     "bear": -2822
+    },
+    "metricLabel": "TEIPL: 24.38% x (9x MDO EBITDA - Rs5,821 cr TEIPL net debt incl. RPS at Jun-26) = Rs6,998 cr; copper: ~51% x (9x copper EBITDA - ~Rs7,564 cr copper net debt at Jun-26) = Rs1,237 cr",
+    "note": "Outside shareholders own 24.38% of TEIPL and ~51% of the DRC copper companies (Chemaf 51%, Surya 50%), which are consolidated at 100% in EBITDA and net debt. PLAYBOOK §7c: deduct minorities in parts valued at 100%, at the same multiple, net of their share of the part's own debt (book NCI was only Rs395 cr at Mar-26). A negative copper equity value (bear) means the partners carry part of the copper debt, which adds back."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (EV/EBITDA)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values LMEL (sum of the parts on EV/EBITDA, FY28-29E: JM 9-12x, Nomura 8-12x, I-Sec 8-10x, Choice 8-14x). Ferrous, MDO and copper Sep-28E EBITDA x 9x, less net debt at Sep-27E and minorities. Own one-year-forward EV/EBITDA since the Apr-2023 turnaround break (PLAYBOOK §7c; EV pro forma for the TEIPL and copper acquisitions): median 9.31x, x the move of the widened mining + steel set against its own medians over the same window (NMDC −5.0%, Coal India +5.0%, JSW Steel −8.6%, Tata Steel −18.8%, SAIL +0.0%, Jindal Stainless −6.8%; median −5.9%; GMDC and Jindal Steel excluded as distorted) = 8.76x -> 9x (bull 9.5x = own median; bear 7.5x = 25th percentile 7.80x x move). Since-2021 median 7.79x is a sensitivity row."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12.5,
+      "bull": 14,
+      "bear": 10.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2023 on EPS to owners before exceptional items: median 14.08x, x the same peers' P/E move over the window (−9.9%) = 12.68x -> 12.5x Sep-28E EPS (bull 14x, bear 10.5x)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "12-year FCFF at a 12.2% WACC (engine: beta 0.95), terminal growth 5%, EBITDA margin fading to 32%, capex to 7% of revenue; less net debt at Mar-27E."
+    }
+   ]
+  }
+ }
+}
