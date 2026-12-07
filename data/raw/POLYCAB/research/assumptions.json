@@ -1,0 +1,297 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Polycab India (consolidated, Rs crore). Segment model on the three reported segments (Wires & Cables, FMEG, EPC) plus an eliminations line. Polycab's segment revenue includes non-finance other income and its segment result is EBIT after depreciation that also includes that income (presentation definitions), so each segment margin here is an EBIT margin and EBITDA = segment EBIT + D&A - corp, where corp (mostly that income, Rs24-100 cr a year) is the gap. The engine computes EBITDA = segments - 'unallocated', so 'unallocated' = corp MINUS our depreciation forecast (negative); POLYCAB.val.js keeps it in step with the engine depreciation. FY26 base: segment EBIT Rs3,650.8 cr + D&A Rs386 cr - corp Rs23.8 cr = Screener EBITDA Rs4,013 cr. Net profit is attributable (after minorities; POLYCAB.patch.js), shares 15.06 cr. Valued on P/E on Sep-28E EPS, as the street does (40-45x FY28E / Jun-28E).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "segments": [
+  {
+   "key": "wc",
+   "name": "Wires & Cables",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBIT (after depreciation)",
+   "base": 25178.9,
+   "growth": [
+    24,
+    16,
+    15
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    13.2,
+    12.8,
+    12.6
+   ],
+   "hist": {
+    "driver": "wcRev",
+    "revenue": "wcRev",
+    "adjEbitda": "wcRes"
+   },
+   "_why": "House wires, power, control and specialty cables, OFC; 87% of FY26 revenue; ~90% sold through 3,900+ dealers and distributors, 10-14% institutional (Q4FY26 call). Revenue +18% FY23, +27% FY24, +19% FY25, +33% FY26 (volume +18% in FY26, the rest copper/aluminium pass-through and 18-19% cumulative price rises in Jan-Mar 2026); Q1FY27 +39% (domestic +43%, exports -13%) with volume only low-to-mid single digit on a base of ~26% volume growth, the rest metal prices (Q1FY27 call, 16-Jul-2026). Metal prices fell in June and Polycab cut prices 3-4% in early July (call). FY27E +24%: Q1 +39%, then a much tougher base (Q3FY26 +53%, Q4FY26 +30%) and lower metal prices; brokers' company-level FY27E revenue growth is +22-26% (PL, JM, BOB). FY28E +16% and FY29E +15%: volume ~1.5x an industry growing ~10-12% (Project Spring guidance; Q4FY26 call), EHV cables from FY28 (plant due end-2026; call), exports recovering, metal prices flat. JM: +17%/+18% company revenue FY28-29E.",
+   "_marginWhy": "Segment EBIT margin 12.3% (FY20), 12.0% (FY21), 9.7% (FY22), 13.1% (FY23), 14.7% (FY24), 13.6% (FY25), 13.6% (FY26); Q1FY27 13.3% (-140bp YoY: exports fell, cables institutional mix; +20bp QoQ). W&C D&A is ~1.3% of revenue (AR FY26 note 41: Rs338 cr), so these are EBITDA margins of ~14.5-15%, above the Project Spring 11-13% EBITDA guidance management keeps repeating. FY27E 13.2% (Q1 level, a July price cut), FY28E 12.8% and FY29E 12.6%: UltraTech's Ultravolt began commercial production of house wires and light cables on 1-Sep-2026 (1.1 mn km capacity; Angel One, 4-Sep-2026) and Adani's Praneetha Ecocables JV is being set up, so we fade the margin towards the top of guidance rather than hold FY24-26 levels. Still ~14% EBITDA in FY29E."
+  },
+  {
+   "key": "fm",
+   "name": "FMEG",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBIT (after depreciation)",
+   "base": 2069.3,
+   "growth": [
+    40,
+    22,
+    20
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    6,
+    6.5,
+    7
+   ],
+   "hist": {
+    "driver": "fmRev",
+    "revenue": "fmRev",
+    "adjEbitda": "fmRes"
+   },
+   "_why": "Fans, lights and luminaires, switches, switchgear, conduits and pipes, solar inverters and pumps. Revenue +21% FY22, flat FY23, +3% FY24, +29% FY25, +25% FY26; Q1FY27 +71% to Rs761 cr (highest ever) with solar more than doubling (now the largest category, still under half of FMEG; Q1FY27 call: solar, fans, pipes & conduits, lights, switchgear, switches in that order). Solar rides the PM Surya Ghar rooftop scheme. FY27E +40% (Q1 +71%; FY26 quarters grew 14-47%, so the base stiffens), FY28E +22%, FY29E +20%: guidance is 1.5-2x the market; solar growth slows as the scheme matures.",
+   "_marginWhy": "Segment EBIT margin 2.0% (FY20), 5.5% (FY21), 1.6% (FY22), -0.5% (FY23), -7.3% (FY24, incl. a JV impairment and aged-inventory provisions), -2.3% (FY25), 2.6% (FY26; quarters 2.1/0.5/2.9/4.1%); Q1FY27 8.0% (operating leverage, premium mix ~25% of FMEG; JM calls it 'unsustainable' as Q1 is seasonally strong). FMEG D&A ~2% of revenue (Rs42 cr in FY26), so 6-7% EBIT is ~8-9% EBITDA, inside the 8-10% FY30 Project Spring target. FY27E 6.0% (Q1 8%, then seasonally weaker quarters about 300bp above last year), FY28E 6.5%, FY29E 7.0%."
+  },
+  {
+   "key": "epc",
+   "name": "EPC",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBIT (after depreciation)",
+   "base": 1666.5,
+   "growth": [
+    15,
+    10,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    9,
+    9,
+    9
+   ],
+   "hist": {
+    "driver": "epcRev",
+    "revenue": "epcRev",
+    "adjEbitda": "epcRes"
+   },
+   "_why": "Turnkey power-distribution (RDSS) and BharatNet optical-fibre projects. Revenue Rs244 cr (FY21) to Rs1,919 cr (FY25), Rs1,666 cr in FY26 (-13%, milestone timing); Q1FY27 Rs308 cr (-11%). Order book ~Rs10,900 cr (BharatNet ~Rs8,000 cr incl. operations, RDSS the rest); management expects ~Rs800-1,000 cr from BharatNet and ~Rs800 cr from RDSS in FY27 (Q1FY27 call). FY27E +15% (Rs1,916 cr; H2-heavy, JM), FY28E +10%, FY29E flat as RDSS winds down.",
+   "_marginWhy": "Segment EBIT margin 15.2% (FY20), 16.1% (FY21), 14.9% (FY22), 12.1% (FY23), 11.5% (FY24), 9.4% (FY25), 9.9% (FY26); Q1FY27 11.0%. Management guides 'high single digit' over the mid-to-long term (every presentation); BharatNet fibre is already bought for the execution period. 9% each year."
+  },
+  {
+   "key": "elim",
+   "name": "Non-operating income in segment revenue (eliminated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "margin (nil)",
+   "base": -30.7,
+   "growth": [
+    0,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elimRev",
+    "revenue": "elimRev",
+    "adjEbitda": "elimRes"
+   },
+   "_why": "Segment revenue is 'total income (external sales) excluding finance income', so it includes miscellaneous and other non-finance income that is not revenue from operations: FY26 Rs30.9 cr (= miscellaneous income in the other-income note), FY25 Rs52.8 cr. Removed here so the segments add to revenue; held flat. The same income is inside segment EBIT and is taken out through corp (see unallocated) and added back below EBITDA as other income.",
+   "_marginWhy": "Zero: the profit effect is handled in corp/unallocated."
+  }
+ ],
+ "corpCost": [
+  30,
+  32,
+  35
+ ],
+ "_corpWhy": "Corp = segment EBIT + D&A - EBITDA: Rs54 cr (FY20), Rs67 cr (FY21), Rs42 cr (FY22), Rs48 cr (FY23), Rs100 cr (FY24), Rs49 cr (FY25), Rs24 cr (FY26). It is mostly the non-finance income included in segment results (FY26 miscellaneous income Rs30.9 cr), less small unallocated costs. Rs30 / 32 / 35 cr.",
+ "unallocated": [
+  -425,
+  -532,
+  -641
+ ],
+ "_unallocLabel": "Corp items less depreciation (segment results are after D&A)",
+ "_unallocWhy": "Corp (corpCost: Rs30 / 32 / 35 cr) minus our depreciation forecast, because Polycab charges depreciation inside segment results. Negative: adding back depreciation more than offsets corp. Kept in step with the engine depreciation by POLYCAB.val.js.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based pay (the company's employee stock option schemes) is inside employee cost and segment results; kept at zero (the Excel export needs the line).",
+ "capex": [
+  1500,
+  1600,
+  1600
+ ],
+ "_capexWhy": "Project Spring guides Rs1,200-1,600 cr a year (Rs6,000-8,000 cr over FY26-30), ~90% for W&C capacity, ~5% backward integration, 3-4% FMEG (Q4FY26 call, 6-May-2026). Capex Rs958 cr (FY25), Rs1,480 cr (FY26, incl. the EHV cable plant due end-2026), Rs317 cr in Q1FY27 (presentation). Capital commitments Rs1,230 cr at Mar-2026 (AR FY26 note 37). Rs1,500 / 1,600 / 1,600 cr, the top of the range, as utilisation stays at 75-80% (AR FY26) and EHV, house-wire and FMEG capacity are added.",
+ "depRateOnGrossBlock": 7,
+ "_depWhy": "FY26 D&A Rs386 cr on average gross block of ~Rs5,220 cr (Screener: Rs4,683 cr Mar-2025, Rs5,755 cr Mar-2026) = 7.4%; Q1FY27 Rs103 cr (Rs412 cr annualised). The engine depreciates capex at once while Rs1,139 cr sits in CWIP (Mar-2026), so we use 7.0%: ~Rs455 / 565 / 675 cr in FY27-29E (PL: Rs472 / 566 cr in FY27-28E).",
+ "treasuryYield": [
+  6.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "Finance income (interest Rs73 cr + gains on redeeming liquid and debt funds Rs133 cr) was Rs205 cr in FY26 on average cash and investments less debt of ~Rs3,190 cr (Rs2,318 cr Mar-2025, Rs4,051 cr Mar-2026; Screener) = 6.4%; FY25 Rs155 cr = 6.3% (AR FY26 note 41; presentations). Q1FY27 Rs90 cr (incl. Rs74 cr of redemption gains) is above that run-rate. 6.5% on the engine net-cash base.",
+ "otherIncome": [
+  30,
+  30,
+  30
+ ],
+ "_otherIncomeWhy": "Non-finance other income (miscellaneous income Rs30.9 cr in FY26, Rs20.9 cr in FY25; exchange gains Rs27 cr in FY25, nil in FY26; Q4FY26 presentation). It is inside segment EBIT, taken out of EBITDA through corp and added back here. Check: FY27E other income of ~Rs293 cr vs FY26 Rs229 cr (Screener) / Rs236 cr (company) and TTM to Jun-2026 Rs260 cr (Screener quarters); the rise is the larger cash pile (net cash Rs4,051 cr at Mar-2026 vs Rs2,318 cr a year earlier).",
+ "interest": [
+  330,
+  360,
+  390
+ ],
+ "_interestLabel": "Interest (mostly on letters of credit and acceptances)",
+ "_interestWhy": "Finance cost Rs169 cr (FY25), Rs243 cr (FY26), Rs80 cr in Q1FY27, of which Rs67 cr is interest on LCs, vendor bill discounting and leases (Q1FY27 presentation): the cost of paying copper and aluminium suppliers through acceptances (Rs5,141 cr at Jun-2026). Bank borrowings are tiny (Rs105 cr). Rises with metal purchases: Rs330 / 360 / 390 cr (PL: Rs337 cr FY27-28E).",
+ "taxRate": [
+  26,
+  26,
+  26
+ ],
+ "_taxWhy": "This line is tax PLUS minority interests, as % of PBT (the engine has no minority line; net profit is attributable, POLYCAB.patch.js). FY26: tax Rs905 cr (25.0%) + minorities Rs36 cr = 26.0%; Q1FY27 tax 24.7% + minorities Rs12 cr = 25.9% (Screener; presentation). 26%.",
+ "payout": [
+  28,
+  30,
+  30
+ ],
+ "_payoutWhy": "Dividend Rs35 a share for FY25 (26.3% payout), Rs47 for FY26 (27.2%); Project Spring targets a payout above 30% (Q4FY26 presentation). 28% FY27E, 30% after.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 12.5,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 1.4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net cash and the market leader, but volumes follow construction, power and government capex, prices follow copper and aluminium, and new entrants (UltraTech, Adani) are arriving: beta 0.95, cost of equity 12.2%. No debt to speak of, so the cost of equity is the discount rate.",
+  "_tgWhy": "Top of the house 5-6% range: cable demand grows with power transmission, housing, industry and data centres; nominal GDP ~10%.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~15% to 9% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin fades from ~13.2% (FY29E) to 12.5%: the top of the W&C 11-13% guidance, with FMEG at 8-10% and more competition in wires.",
+  "_fadeCapexWhy": "Capex falls from ~3.3% of revenue (FY29E) to 3%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "fadeMarginTo": 13.5,
+   "narrative": "Power transmission, data centres and private capex keep cable volumes growing at 15-18%, exports recover to over 7% of revenue, EHV adds from FY28, new entrants stay in low-end house wires, and FMEG holds Q1FY27 margins as solar keeps doubling.",
+   "segments": {
+    "wc": {
+     "growthDelta": 3,
+     "marginDelta": 0.6
+    },
+    "fm": {
+     "growthDelta": 6,
+     "marginDelta": 1.5
+    },
+    "epc": {
+     "growthDelta": 5,
+     "marginDelta": 0.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "fadeMarginTo": 11.5,
+   "narrative": "Copper and aluminium fall, cutting cable prices; Ultravolt and other entrants start a price war in house wires; institutional mix rises and exports stay weak; W&C EBIT margin drops to ~11.5%, the bottom of the FY20-FY22 range, and solar demand slows as the rooftop scheme matures.",
+   "segments": {
+    "wc": {
+     "growthDelta": -6,
+     "marginDelta": -1.3
+    },
+    "fm": {
+     "growthDelta": -10,
+     "marginDelta": -2.5
+    },
+    "epc": {
+     "growthDelta": -10,
+     "marginDelta": -1.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 27.5,
+      "bull": 31,
+      "bear": 21
+     },
+     "why": "How the street values Polycab: every broker that discloses a method after Q1FY27 uses P/E on FY28E or Jun-28E EPS (40-45x). Multiple derived in tools/authoring/POLYCAB.ctx.js (own one-year-forward P/E median since Apr-2021, no trough years, times the cables and electricals peers' move against their five-year medians, excluding Polycab; nearest half-turn); written by POLYCAB.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 18.5,
+      "bull": 20.5,
+      "bear": 16.5
+     },
+     "why": "Separates the business from the cash. Multiple derived in POLYCAB.ctx.js from the stock's own trailing EV/EBITDA median over five years and the same sector move, restated from trailing to Sep-28E EBITDA."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, cost of equity 12.2%, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ }
+}

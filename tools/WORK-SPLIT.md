@@ -163,9 +163,9 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 ### Capital Goods (63)
 
 - B01 · claimed (B, 04-Dec-2026) · HAL published (HOLD, 4,490), BEL published (SELL, 310), TMCV published (HOLD, 455), BHEL published (HOLD, 420), ABB (blocked: December year-end)
-- B02 · claimed (B, 04-Dec-2026) · CGPOWER published (HOLD, 820), CUMMINSIND published (SELL, 3,010), POWERINDIA published (SELL, 28,255), SIEMENS, POLYCAB
+- B02 · claimed (B, 04-Dec-2026) · CGPOWER published (HOLD, 820), CUMMINSIND published (SELL, 3,010), POWERINDIA published (SELL, 28,255), SIEMENS, POLYCAB published (SELL, 7,225)
 - B03 · claimed (B, 07-Dec-2026) · ENRIN (blocked: September year-end), GVT&D published (SELL, 3,265), ASHOKLEY, MAZDOCK, WAAREEENER
-- B04 · queued · WELCORP, APARINDS, APLAPOLLO, SUZLON, CPPLUS
+- B04 · claimed (B, 07-Dec-2026) · WELCORP, APARINDS, APLAPOLLO, SUZLON, CPPLUS
 - B05 · queued · SUPREMEIND, PREMIERENE, PTCIL, BDL, ASTRAL
 - B06 · queued · THERMAX, KEI, AIAENG, SHYAMMETL, COCHINSHIP
 - B07 · queued · ESCORTS, HONAUT, SYRMA, KIRLOSENG, SCHNEIDER
