@@ -1,0 +1,249 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Waaree Energies (consolidated, Rs crore, Screener basis; net profit and EPS after minorities via tools/authoring/WAAREEENER.patch.js). One-segment model (consolidated revenue growth x EBITDA margin); the segment build (solar PV modules, EPC, new energy businesses, power, inter-segment elimination) is in businessLines and is checked against model revenue by the authoring script. Waaree Renewable Technologies (74.46%) is consolidated: no separate value. Valued on EV/EBITDA, as the street does, with minorities deducted (see valuation).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Revenue by Ind AS segment (Rs crore). FY26 from AR FY26 note 46: solar PV modules Rs24,133 cr (incl. Rs697 cr inter-segment), EPC Rs3,282 cr (incl. Rs216 cr inter-segment), power Rs34 cr, elimination -Rs912 cr. 'newbiz' = BESS, inverters, transformers, electrolysers and T&D products as they scale (reported inside the PV segment today; FY26 base set to zero). Sum = model revenue (checked by the authoring script).",
+  "FY26": {
+   "pv": 24133,
+   "epc": 3282,
+   "newbiz": 0,
+   "power": 34,
+   "elim": -912
+  },
+  "FY27E": {
+   "pv": 28300,
+   "epc": 4700,
+   "newbiz": 1300,
+   "power": 40,
+   "elim": -1340
+  },
+  "FY28E": {
+   "pv": 32800,
+   "epc": 5900,
+   "newbiz": 3100,
+   "power": 45,
+   "elim": -1645
+  },
+  "FY29E": {
+   "pv": 36300,
+   "epc": 6900,
+   "newbiz": 4850,
+   "power": 50,
+   "elim": -1900
+  },
+  "_pvWhy": "Solar PV +17% / +16% / +11%. FY26 module sales ~12 GW, production 12.65 GW; Q1FY27 sold 3.6 GW (adjusted PV revenue Rs7,051 cr) at 50% India utilisation. Management: module utilisation 70-75% from Q3FY27 and 16-18 GW of module output with ~10 GW of own cells in FY28; US capacity 1.6 GW to 4.2 GW. Realisations: DCR $0.20-0.25/Wp, non-DCR $0.13-0.14, exports $0.25-0.26 (Q1 call). We assume ~14.5 / 17 / 19 GW sold and a slowly falling blended price as ALMM-II cell supply rises. Retail guided Rs9,000-10,000 cr in FY27 (FY26 Rs5,515 cr).",
+  "_epcWhy": "EPC +43% / +26% / +17%: WRTL plus ~55% of Associated Power Structures (APSPL, acquired Q1FY27 for ~Rs1,225 cr; T&D EPC); unexecuted EPC book ~Rs5,300 cr incl. Rs2,700 cr+ of APSPL; WRTL won 1,520 MWh of BESS EPC (Q1FY27 presentation). Q1FY27 EPC revenue Rs914 cr (+55%).",
+  "_newbizWhy": "BESS container line 5.15 GWh live (Rola), 3.5 GWh cells and packs in FY27, 20 GWh by FY28-29; inverters 3.05 GW (4 GW by FY27); transformers 9,530 MVA to 20,000 MVA (order book Rs295 cr); electrolysers 1 GW (order book ~Rs155 cr). We assume Rs1,300 / 3,100 / 4,850 cr: well below the capacity, because orders are only starting.",
+  "_elimWhy": "Inter-segment sales (modules to the EPC arm): 3.4% of gross revenue in FY26; we hold ~4%."
+ },
+ "segments": [
+  {
+   "key": "group",
+   "name": "Waaree Energies (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 26537,
+   "growth": [
+    24.35,
+    21.82,
+    14.93
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    20,
+    21,
+    21
+   ],
+   "hist": {
+    "driver": "rev",
+    "revenue": "rev",
+    "adjEbitda": "ebitda"
+   },
+   "_why": "Single consolidated segment (revenue = sum of the businessLines build; see _revenueWhy). Set up as a one-segment model only so the valuation can deduct minorities as a sum-of-the-parts line (ULTRACEMCO precedent); forecasts are unchanged.",
+   "_marginWhy": "Operating EBITDA margin (Screener basis, excludes other income): 18.8% FY25, 22.3% FY26 (25.5% in Q3FY26), 18.2% reported / 14.4% adjusted in Q1FY27. FY27E Rs6,600 cr (20.0%) is below guidance of Rs7,000-7,700 cr: Q1 adjusted EBITDA was Rs1,091 cr and the guidance needs ~Rs2,000 cr a quarter from Q2; we give credit for the 10 GW cell line from H2 (cell-to-module integration ~20% to ~65%), US Texas phase II and the Rs349 cr refund already booked. FY28-29E 21%: full cell integration and wafers lift margins, offset by more ALMM-II cell competition, the US trade case and start-up costs in BESS/glass. Management's long-run 'safest assumption' is 19-20% (Q4FY26 call). PL 22.1% / 22.2%; Emkay 20.3% / 21.5% / 22.0%."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated (none)",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_revenueWhy": "Sum of the segments: FY27E Rs33,000 cr (+24%), FY28E Rs40,200 cr (+22%), FY29E Rs46,200 cr (+15%). Q1FY27 revenue +79% YoY (+71% adjusted for the US tariff refund) but -6% QoQ; order book Rs61,500 cr (25.2 GW) at 28-Jul-2026. We are 3-5% below PL (Rs34,191 / 39,422 cr) and Emkay (Rs34,758 / 40,345 / 46,129 cr) in FY27-28E.",
+ "capex": [
+  7000,
+  9200,
+  7000
+ ],
+ "_capexWhy": "Announced programme Rs31,497 cr, Rs9,450 cr deployed by Jun-2026, balance Rs22,047 cr phased 30% / 40% / 30% over FY27-29 (Q1FY27 call): Rs6,600 / 8,800 / 6,600 cr plus ~Rs400 cr a year of maintenance and retail/US. Before any PLI or state capital subsidy. FY26 cash capex Rs4,882 cr.",
+ "depRateOnGrossBlock": 11.5,
+ "_depWhy": "FY26 depreciation and amortisation Rs990 cr = 13.9% of average gross block (Rs4,967 cr Mar-25, Rs9,281 cr Mar-26, incl. ROU amortisation); Q1FY27 Rs330 cr (Rs1,320 cr annualised). Cell lines depreciate fast; wafers, glass, BESS buildings and IPP assets last longer, so the blended rate falls. The engine adds capex to gross block at once (CWIP Rs3,477 cr held flat), so 11.5% gives Rs1,470 / 2,400 / 3,330 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Not used: gross cash (Rs6,728 cr at Mar-26, of which Rs4,838 cr margin money) is much larger than net cash and is mostly pledged for LCs and guarantees, so interest income is built on gross cash in otherIncome and finance cost on gross debt in interest.",
+ "otherIncome": [
+  540,
+  500,
+  500
+ ],
+ "_otherIncomeWhy": "FY26 other income Rs708 cr before exceptional items (AR note 33): interest Rs532 cr, FX gain Rs54 cr, investment gains Rs43 cr, subsidy Rs32 cr, other Rs47 cr; Q1FY27 Rs171 cr. FY27E: interest ~7% on ~Rs6,000 cr of average gross cash and deposits (Rs420 cr) + ~Rs120 cr other; FY28-29E Rs500 cr as cash is spent on capex.",
+ "interest": [
+  400,
+  560,
+  600
+ ],
+ "_interestLabel": "Finance cost (borrowings, leases, LC charges)",
+ "_interestWhy": "Finance cost Rs280 cr FY26, Rs70 cr Q1FY27; gross borrowings Rs3,213 cr at Mar-26 (incl. leases Rs721 cr). We assume borrowings rise to ~Rs5,000-7,500 cr with the capex at ~8%.",
+ "taxRate": [
+  29.5,
+  29.5,
+  29.5
+ ],
+ "_taxWhy": "Tax plus minorities' share, as a % of PBT (the engine has no minority line; UPL precedent). FY26: tax 23.1% + minorities 3.4% (Rs173 cr) = 26.5% of PBT; Q1FY27: tax 26.3% + minorities 3.5% (Rs42 cr) = 29.8%. Minorities rise with APSPL (45% outside) and outside capital in BESS; tax ~26%.",
+ "payout": [
+  2,
+  2,
+  2
+ ],
+ "_payoutWhy": "FY26 dividend Rs2 a share (~1.5% of EPS); capex absorbs cash.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.15,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 15,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 4.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Cost of equity 13.4%: a policy-dependent, cyclical manufacturer (EBITDA margin 4-5% in FY20-22, 22% in FY26), heavy capex and US trade risk.",
+  "_tgWhy": "5%: solar and storage demand grow with India's power demand, but module making commoditises.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~15% to 7% over 10 years.",
+  "_fadeMarginWhy": "EBITDA margin fades to 15%: the DCR/ALMM-II rent and US credits shrink as cell and wafer capacity is added (FY23-24 margins were 12-14%).",
+  "_fadeCapexWhy": "Capex ~5% of revenue after the current programme; depreciation 4.5% of revenue."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Cell integration reaches 65% by Dec-2026 and DCR pricing holds; FY27 guidance is met; US plants run at 75-80% with 45X credits and duty orders hurt rivals more than Waaree; BESS and T&D scale fast (EBITDA margin ~23%).",
+   "fadeMarginTo": 18,
+   "segments": {
+    "group": {
+     "growthDelta": 5,
+     "marginDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "ALMM-II cell supply catches up and DCR premiums collapse, US duty orders and the EAPA case shut most US exports, new businesses lose money while they ramp (EBITDA margin ~17-18%).",
+   "fadeMarginTo": 12,
+   "segments": {
+    "group": {
+     "growthDelta": -7,
+     "marginDelta": -3.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Operations (consolidated EBITDA)",
+    "seg": "group",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 10.5,
+     "bull": 11,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA on every weekly close since 1-Mar-2025 (listed 28-Oct-2024; IPO-premium months skipped; EV incl. leases and minorities at book, less cash and investments, Mar-24 pro forma for the IPO; forward operating EBITDA): median 10.8x, × the peers' EV/EBITDA move over the same window (Premier Energies −22.6%, CG Power −1.7%, Thermax +2.7%, Larsen & Toubro −10.6%, Cummins India +2.8%, Kalpataru Projects −8.8%, Triveni Turbine −2.4%; median −2.4%; Premier Energies plus the BHEL.ctx.js six, widened per the thin-peer rule) = 10.5x → 10.5x (bull 11x = own median, no move; bear 9.5x = 25th percentile 9.8x × move)."
+   },
+   {
+    "name": "Add: net cash at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: cash, bank balances (incl. margin money) and investments less borrowings incl. leases",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -574,
+     "bull": -574,
+     "bear": -574
+    },
+    "metricLabel": "Non-controlling interests ₹574 cr at 31-Mar-2026 (Screener balance-sheet schedule; mainly the 25.54% outside holders of WRTL)",
+    "note": "Consolidated EBITDA includes 100% of WRTL and other subsidiaries; minorities deducted at book, the house default (PLAYBOOK §7c; ULTRACEMCO/AMBUJACEM precedent), consistent with the historical EV used to derive the multiple. WRTL at market less 20% (₹1,745 cr) is a sensitivity row."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Waaree (EV/EBITDA on FY28E/Mar-28E/Jun-28E: PL 10x, Emkay 12.5x, Nomura 13x, MOSL 10-13x). Sep-28E EBITDA × 10.5x, plus net cash at Sep-27E, less minorities at Mar-26 book. Own one-year-forward EV/EBITDA on every weekly close since 1-Mar-2025 (listed 28-Oct-2024; IPO-premium months skipped; EV incl. leases and minorities at book, less cash and investments, Mar-24 pro forma for the IPO; forward operating EBITDA): median 10.8x, × the peers' EV/EBITDA move over the same window (Premier Energies −22.6%, CG Power −1.7%, Thermax +2.7%, Larsen & Toubro −10.6%, Cummins India +2.8%, Kalpataru Projects −8.8%, Triveni Turbine −2.4%; median −2.4%; Premier Energies plus the BHEL.ctx.js six, widened per the thin-peer rule) = 10.5x → 10.5x (bull 11x = own median, no move; bear 9.5x = 25th percentile 9.8x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21.5,
+      "bull": 23.5,
+      "bear": 19.5
+     },
+     "why": "Cross-check: own one-year-forward P/E median since 1-Mar-2025 x the seven peers' P/E move over the same window (WAAREEENER.ctx.js); EPS after minorities."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF, cost of equity 13.4%, terminal growth 5%, plus net treasury."
+    }
+   ]
+  }
+ }
+}
