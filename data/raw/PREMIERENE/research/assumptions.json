@@ -1,0 +1,245 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Premier Energies (consolidated, Rs crore, Screener basis; net profit and EPS after minorities via tools/authoring/PREMIERENE.patch.js). One-segment model (consolidated revenue growth x EBITDA margin); the business-line build (cells sold outside, modules, transformers, new businesses) is in businessLines and is checked against model revenue by the authoring script. Transcon (51%) is consolidated from 3-Apr-2026. Valued on EV/EBITDA, as the street does, with minorities deducted (see valuation).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Revenue by product (Rs crore). FY26 from AR FY26 note 23: solar cells Rs1,566 cr (made Rs1,417 cr + traded Rs149 cr), modules Rs6,048 cr (made Rs5,797 cr + traded Rs250 cr), EPC/power/wafers/scrap Rs211 cr; transformers nil (Transcon an associate until 3-Apr-2026). 'newbiz' = EPC (incl. HeliosAnthos), BESS, inverters and aluminium frames sold outside. Sum = model revenue (checked by the authoring script).",
+  "FY26": {
+   "cells": 1566,
+   "modules": 6048,
+   "transformers": 0,
+   "newbiz": 210
+  },
+  "FY27E": {
+   "cells": 2500,
+   "modules": 8700,
+   "transformers": 550,
+   "newbiz": 250
+  },
+  "FY28E": {
+   "cells": 2400,
+   "modules": 13000,
+   "transformers": 1000,
+   "newbiz": 1100
+  },
+  "FY29E": {
+   "cells": 2000,
+   "modules": 13800,
+   "transformers": 1350,
+   "newbiz": 2500
+  },
+  "_cellsWhy": "Cells sold to other module makers: Rs590 cr in Q1FY27 (24% of revenue, PL). Cells are 58% of the Rs15,000 cr order book (~Rs8,700 cr), much of it for FY28-29 at variable (wafer/silver-linked) prices of ~13.5-14 cents/Wp. Management wants more cells used in its own DCR modules once the 7 GW line runs, so external sales fall slowly: Rs2,500 / 2,400 / 2,000 cr.",
+  "_modulesWhy": "Modules: Rs1,740 cr in Q1FY27 (953 MW at ~Rs18.3/Wp, MOSL). FY27E ~5 GW sold (Seetharampur ramp from Jul-2026, a non-DCR rush before Dec-2026, new cells from Q3) = Rs8,700 cr. FY28E ~8.3 GW at ~Rs15.6/Wp (DCR prices ease as ALMM-II cell supply rises) = Rs13,000 cr; FY29E ~9.2 GW at ~Rs15/Wp. Module capacity is 11.1 GW; cell supply (3.6 + 7 GW) caps DCR output at ~9 GW a year.",
+  "_transformersWhy": "Transcon: Rs423 cr in FY26 (pre-consolidation), Rs106 cr in Q1FY27; management: FY27 'slightly south of' Rs600-700 cr and more than triple FY26 in three years as capacity goes from 6.75 to 16.75 GVA (Q1FY27 call).",
+  "_newbizWhy": "EPC (Rs162 cr in FY26) plus new products: BESS phase 1 (6 GWh by Mar/Jun-2027), inverters (3 GW), frames (mostly captive). We assume Rs250 / 1,100 / 2,500 cr: far below capacity, because technology partners were not chosen by 30-Sep-2026 and BESS localisation rules are not final."
+ },
+ "segments": [
+  {
+   "key": "group",
+   "name": "Premier Energies (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 7824,
+   "growth": [
+    53.37,
+    45.83,
+    12.29
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    28,
+    25.5,
+    24
+   ],
+   "hist": {
+    "driver": "rev",
+    "revenue": "rev",
+    "adjEbitda": "ebitda"
+   },
+   "_why": "Single consolidated segment (revenue = sum of the businessLines build; see _revenueWhy). Set up as a one-segment model so the valuation can deduct minorities as a sum-of-the-parts line (ULTRACEMCO / WAAREEENER precedent).",
+   "_marginWhy": "Operating EBITDA margin (Screener basis, excludes other income): 27.3% FY25, 30.4% FY26, 29.0% Q1FY27 (solar 29.2%, transformers 24.3%). Management guides 29-30% plus or minus 100-150 bps. We take 28.0% in FY27E (start-up costs of the 7 GW line, low-margin non-DCR modules before Dec-2026, transformer mix), 25.5% in FY28E and 24.0% in FY29E as rivals' ALMM-II cells compress the DCR premium and low-margin BESS/inverters grow; ingot-wafers (from Dec-2027) offset part of it. PL 28.7% / 26.8%; MOSL 26.6% / 24.3% (FY27E / FY28E)."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated (none)",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_revenueWhy": "Sum of the business lines: FY27E Rs12,000 cr (+53%), FY28E Rs17,500 cr (+46%), FY29E Rs19,650 cr (+12%). Q1FY27 revenue Rs2,463 cr (+35%); order book Rs15,000 cr with 40-45% for FY28. We are 8-9% below PL (Rs13,078 cr) and MOSL (Rs13,129 cr) in FY27E, because the new cell line ramps only from Q3; FY28E sits between PL (Rs16,725 cr) and MOSL (Rs18,650 cr).",
+ "capex": [
+  5100,
+  3900,
+  2000
+ ],
+ "_capexWhy": "Management: ~Rs12,000 cr over three years from FY26 (FY26 cash capex Rs2,997 cr) and Rs5,100 cr in FY27 (cells, ingot-wafers, batteries, inverters); Q1FY27 Rs1,500 cr. FY28E Rs3,900 cr completes the programme (wafer phase 2, BESS); FY29E Rs2,000 cr maintenance plus Transcon and a possible brownfield cell line.",
+ "depRateOnGrossBlock": 13.5,
+ "_depWhy": "FY26 depreciation Rs452 cr fell from Rs498 cr in FY25 after accelerated depreciation on old Mono PERC lines ended; new cell and module lines use five-year lives. Management: ~Rs240-250 cr a quarter from Q3FY27 (Q1FY27 call), i.e. ~Rs720 cr in FY27. The engine adds capex to gross block at once (CWIP Rs2,144 cr held flat), so 13.5% of average gross block gives ~Rs720 / 1,330 / 1,730 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Not used: Premier is in net debt from FY27 on the capex programme; interest income is put in otherIncome.",
+ "otherIncome": [
+  160,
+  140,
+  140
+ ],
+ "_otherIncomeWhy": "FY26 other income Rs201.5 cr (AR note 24): bank interest Rs75 cr, gains on investments Rs43 cr, government grants Rs43 cr, FX gain Rs33 cr, other Rs8 cr; plus Rs5 cr share of associates. Q1FY27 Rs45 cr. Cash is being spent on capex, so interest and investment gains fall; grants continue: Rs160 / 140 / 140 cr.",
+ "interest": [
+  260,
+  380,
+  400
+ ],
+ "_interestLabel": "Finance cost (borrowings, leases)",
+ "_interestWhy": "Finance cost Rs158 cr in FY26 and Rs44 cr in Q1FY27; net debt Rs1,642 cr at Jun-2026 (company) rising with capex. At ~8% on average gross debt of Rs4,500-5,500 cr less capitalised interest: Rs260 / 380 / 400 cr (MOSL FY27E Rs397 cr).",
+ "taxRate": [
+  25.5,
+  26,
+  26
+ ],
+ "_taxWhy": "Tax plus minorities' share, as a % of PBT (no minority line in the engine; UPL/WAAREEENER precedent). FY26 tax 23.5%; Q1FY27 tax 23.9% + minorities 1.4% (Rs8.8 cr, mostly Transcon's 49%) = 25.4%. Minorities rise as Transcon grows; HeliosAnthos (49%) and frames (20%) are small.",
+ "payout": [
+  3,
+  3,
+  3
+ ],
+ "_payoutWhy": "FY26 dividend Rs1 a share (~3% of EPS).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.15,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 15,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 4.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Cost of equity 13.4% (as for Waaree): a policy-dependent, cyclical manufacturer (EBITDA margin 4-5% in FY22-23, 30% in FY26) in a heavy capex phase.",
+  "_tgWhy": "5%: solar and storage demand grow with India's power demand, but cell and module making commoditise.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~12% to 7% over 10 years.",
+  "_fadeMarginWhy": "EBITDA margin fades to 15%: the DCR/ALMM-II rent shrinks as cell and wafer capacity is added (FY24 margin was 15%).",
+  "_fadeCapexWhy": "Capex ~5% of revenue after the programme; depreciation 4.5% of revenue."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The 7 GW line reaches 70% by Mar-2027 and runs near 90% in FY28; DCR prices hold as rivals' cell lines ramp slowly; transformers treble on time and BESS wins orders (EBITDA margin ~28-30%).",
+   "fadeMarginTo": 18,
+   "segments": {
+    "group": {
+     "growthDelta": 5,
+     "marginDelta": 2.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "ALMM-II cell supply catches up in FY28 and DCR premiums collapse towards non-DCR levels; the new line ramps late; BESS and inverters lose money while they scale (EBITDA margin ~21-22%).",
+   "fadeMarginTo": 12,
+   "segments": {
+    "group": {
+     "growthDelta": -7,
+     "marginDelta": -3.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Operations (consolidated EBITDA)",
+    "seg": "group",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 11.5,
+     "bull": 11.5,
+     "bear": 10.5
+    },
+    "note": "Own one-year-forward EV/EBITDA on every weekly close since 1-Mar-2025 (listed 3-Sep-2024; six IPO-premium months skipped; EV incl. leases and minorities at book, less cash and investments, Mar-24 pro forma for the IPO; forward operating EBITDA): median 11.6x, × the peers' EV/EBITDA move over the same window (Waaree Energies −48.2%, CG Power −1.7%, Thermax +2.7%, Larsen & Toubro −10.6%, Cummins India +2.8%, Kalpataru Projects −8.8%, Triveni Turbine −2.4%; median −2.4%; Waaree Energies plus the BHEL.ctx.js six, widened per the thin-peer rule) = 11.3x → 11.5x (bull 11.5x = own median, no move; bear 10.5x = 25th percentile 10.5x × move)."
+   },
+   {
+    "name": "Add: net cash at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: cash, bank balances and investments less borrowings incl. leases (negative = net debt)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities",
+    "adj": {
+     "base": -255,
+     "bull": -255,
+     "bear": -255
+    },
+    "metricLabel": "Rs3 cr at Mar-26 book plus ~Rs252 cr for Transcon's 49% outside holders (49% of Transcon's Mar-26 net worth Rs263 cr plus the Apr-2026 subscription of Rs250 cr)",
+    "note": "Consolidated EBITDA includes 100% of Transcon (51%); minorities deducted at book, the house default (ULTRACEMCO/AMBUJACEM/WAAREEENER precedent). Premier's Q1FY27 balance sheet was not published by 30-Sep, so Transcon's minority is estimated from disclosed figures; deal value (49% of the post-money implied by Premier's Rs48,069 a share) is a sensitivity row."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Premier (EV/EBITDA on FY28E/Mar-28E: PL 12x, Anand Rathi 11x, MOSL SOTP 14x modules / 10x new businesses). Sep-28E EBITDA × 11.5x, plus net cash at Sep-27E (net debt), less minorities. Own one-year-forward EV/EBITDA on every weekly close since 1-Mar-2025 (listed 3-Sep-2024; six IPO-premium months skipped; EV incl. leases and minorities at book, less cash and investments, Mar-24 pro forma for the IPO; forward operating EBITDA): median 11.6x, × the peers' EV/EBITDA move over the same window (Waaree Energies −48.2%, CG Power −1.7%, Thermax +2.7%, Larsen & Toubro −10.6%, Cummins India +2.8%, Kalpataru Projects −8.8%, Triveni Turbine −2.4%; median −2.4%; Waaree Energies plus the BHEL.ctx.js six, widened per the thin-peer rule) = 11.3x → 11.5x (bull 11.5x = own median, no move; bear 10.5x = 25th percentile 10.5x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 22,
+      "bull": 24,
+      "bear": 20.5
+     },
+     "why": "Cross-check: own one-year-forward P/E median since 1-Mar-2025 x the seven peers' P/E move over the same window (PREMIERENE.ctx.js); EPS after minorities."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF, cost of equity 13.4%, terminal growth 5%, plus net treasury."
+    }
+   ]
+  }
+ }
+}
