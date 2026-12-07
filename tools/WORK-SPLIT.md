@@ -56,6 +56,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
   - BHARTIARTL/INDUSTOWER telecom factor: −7.8%, which becomes −8.2% on a rebuild. TATACOMM is unchanged at −7.6%.
   - IRCTC five-name P/E set: not recomputed.
   - The published snapshots are unchanged. Re-check these only if those reports are rebuilt.
+- (B, 07-Dec, from APLAPOLLO) **Excel volume model is Maruti-specific.** It needs yearly volumes in company.json, otherwise hundreds of error cells appear, and its labels ("Vehicles sold", "Revenue per vehicle") show APL Apollo's tonnes under car labels. Suggested fix: take the volume unit/label from segments or assumptions. Not blocking: APLAPOLLO is published (BUY ₹3,060). Its BUY sits above every broker (median ₹2,250) because the steel-pipe peers re-rated (+30%, led by line-pipe makers MANINDS and WELCORP). Without a sector move the result is ~₹2,365 (HOLD); the tube sub-set gives ~₹2,020 (SELL). Flagged in the report: the mirror image of the HAVELLS pattern.
 - (B, 07-Dec, from ASHOKLEY) **ASHOKLEY screener.json switched to standalone (the street's basis; HLF valued separately).** The consolidated copy is in `data/raw/ASHOKLEY/research/screener-consolidated.json`, and the Financials tracker uses it via `data/financials/ASHOKLEY/`. Ashok Leyland is a peer in published auto reports; if they are rebuilt, its five-year move changes from P/E −3.8% to −5.4% and EV/EBITDA −6.0% to −3.8%. The auto-OEM P/E set median at 30-Sep is unchanged at −6.9%. Published snapshots are unchanged.
 - (B, 04-Dec, from IDEA) **Low-priced stocks: cover and DCF round to whole rupees / ₹10.** IDEA (₹12.95, target ₹14.0) shows price ₹13 and bull/bear ₹21/₹10 on the cover, and the DCF value and grid round to ₹10, so they show ₹0. Suggested fix: format prices below ~₹100 to one or two decimals, and round DCF values to a step proportional to price. Not blocking (IDEA published, HOLD ₹14; it computes its DCF grid unrounded in its own file).
 - (B, 01-Dec) **Blocks GAIL:** `src/excel.js` (buildWorkbook) reads `data/raw/SYM/screener.json` without applying `tools/authoring/SYM.patch.js`, which `src/model.js` applies. GAIL's patch switches the model to standalone accounts, so its Excel targets come out ₹5 below the report (₹130/180/60 vs ₹135/185/65). Fix: apply the `patchRaw` hook in buildWorkbook as model.js does. GAIL is built (SELL, ₹135) and held; switching GAIL's screener.json to standalone instead would change peer moves in seven published reports. **Also blocks VAML** (built, HOLD ₹455; Excel shows ₹525/670/420 vs report ₹455/595/340). VAML's agent simulated the fix outside shared code (`scratchpad\VAML\scripts\sim-excel.js`: apply SYM.patch.js before buildWorkbook) and the workbook then matches exactly with zero errors. Also: the cover's key-figures table shows an "undefined" column when a company has only one actual year (VAML).
@@ -117,7 +118,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - A26 · published (A, 1-Dec-2026) · MARICO published (SELL, 630), TATACONSUM published (HOLD, 1,060), UNITDSPR published (SELL, 1,180), GODREJCP published (BUY, 1,050), DABUR published (BUY, 530)
 - A27 · published (A, 1-Dec-2026) · RADICO published (SELL, 3,100), COLPAL published (HOLD, 1,720), PATANJALI published (BUY, 480), UBL published (BUY, 1,810), GODFRYPHLP published (SELL, 680)
 - A28 · published (A, 3-Dec-2026) · GILLETTE published (HOLD, 7,340), AWL published (BUY, 225), ABDL published (SELL, 590), EMAMILTD published (HOLD, 430), ZYDUSWELL published (SELL, 420)
-- A29 · in progress (A, 7-Dec-2026; three of five for now) · HONASA published (SELL, 310), BALRAMCHIN published (BUY, 845), LTFOODS published (SELL, 220); CCL, DOMS not started
+- A29 · in progress (A, 7-Dec-2026) · HONASA published (SELL, 310), BALRAMCHIN published (BUY, 845), LTFOODS published (SELL, 220), CCL, DOMS
 - A30 · queued · EIDPARRY
 
 ### Information Technology (18)
@@ -167,7 +168,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - B01 · claimed (B, 04-Dec-2026) · HAL published (HOLD, 4,490), BEL published (SELL, 310), TMCV published (HOLD, 455), BHEL published (HOLD, 420), ABB (blocked: December year-end)
 - B02 · claimed (B, 04-Dec-2026) · CGPOWER published (HOLD, 820), CUMMINSIND published (SELL, 3,010), POWERINDIA published (SELL, 28,255), SIEMENS published (HOLD, 4,135), POLYCAB published (SELL, 7,225)
 - B03 · claimed (B, 07-Dec-2026) · ENRIN (blocked: September year-end), GVT&D published (SELL, 3,265), ASHOKLEY published (HOLD, 155), MAZDOCK published (SELL, 890), WAAREEENER published (BUY, 3,350)
-- B04 · claimed (B, 07-Dec-2026) · WELCORP published (SELL, 1,285), APARINDS published (SELL, 7,910), APLAPOLLO, SUZLON, CPPLUS
+- B04 · claimed (B, 07-Dec-2026) · WELCORP published (SELL, 1,285), APARINDS published (SELL, 7,910), APLAPOLLO published (BUY, 3,060), SUZLON, CPPLUS published (SELL, 2,470)
 - B05 · claimed (B, 07-Dec-2026) · SUPREMEIND, PREMIERENE, PTCIL, BDL, ASTRAL
 - B06 · queued · THERMAX, KEI, AIAENG, SHYAMMETL, COCHINSHIP
 - B07 · queued · ESCORTS, HONAUT, SYRMA, KIRLOSENG, SCHNEIDER
