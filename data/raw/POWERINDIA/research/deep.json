@@ -1,0 +1,88 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "themes": [
+   ["Transmission build-out", "Up, lumpy", "CEA roadmap: Rs7.9 lakh cr of transmission investment to integrate 900+ GW of non-fossil capacity by FY35; ICICI Securities expects Rs70,000-90,000 cr of transmission bidding a year for three years (FY27 already past Rs40,000 cr by Aug-2026). Q1FY27 transmission ordering was slow on project timing (management)."],
+   ["HVDC", "Up strongly", "Hitachi powers 9 of India's 18 HVDC links; two 6 GW links won in FY25-26 with BHEL; one greenfield project under bidding (award expected within ~6 months of Aug-2026) and 3-4 projects expected over two years (Q4FY26 call)."],
+   ["Renewables and storage", "Up", "500 GW of non-fossil capacity targeted by 2030; storage now mandated with new renewables; Hitachi won its first BESS project (165 MW/330 MWh) in Q1FY27."],
+   ["Data centres", "Up, new", "India's data-centre capacity to reach 5-8 GW by 2030 (Q1FY27 presentation); developers order long-lead GIS and transformers early; multiple hyperscaler orders in Q1FY27."],
+   ["Rail and metro", "Steady, delayed", "1 in 3 Indian Railways locomotives use its transformers; rail/metro orders slipped in Q1FY27, expected to recover in H2FY27."],
+   ["Exports and the parent's global backlog", "Up", "~25% of revenue; allocated markets, global feeder factories and components for Hitachi Energy plants in the US, Europe and Asia; Rs1,700 cr of European offshore HVDC work in Q1FY27."],
+   ["Competition", "Rising", "Government allowed four Chinese players into GIS/transformers with 60-65% local content (Q1FY27 call); Siemens Energy, GE Vernova T&D, CG Power and BHEL expand capacity; management sees 'no major threat'."]
+  ],
+  "src": "Q1FY27 presentation and call (7-Aug-2026); Q4FY26 call (26-May-2026); AR FY26 MD&A; Business Today (14-Aug-2026) for ICICI Securities' bidding estimate"
+ },
+ "peers": {
+  "set": ["CGPOWER", "THERMAX", "LT", "CUMMINSIND", "KPIL", "TRITURBINE"],
+  "electrical": ["CGPOWER", "THERMAX"],
+  "excluded": { "POWERINDIA": "the company itself", "ABB": "Screener P/E series broken before Dec-2025", "SIEMENS": "demerger and an 18-month year distort the EPS series", "GVT&D": "losses in FY22-23", "SCHNEIDER": "FY21 loss; P/E up to 207x", "BHEL": "loss/trough-distorted", "KEC": "trough-distorted", "ENRIN": "listed Jun-2025" },
+  "src": "Set at the top of tools/authoring/BHEL.ctx.js (04-Dec-2026), widened from the electrical names by the thin-peer rule"
+ },
+ "street": {
+  "summary": "Eight brokers had a standing target on 30-Sep-2026, seven of them refreshed after the Q1FY27 results (7-Aug-2026). Five lean positive (three Buys: HSBC Rs40,030, ICICI Securities Rs40,000, IDBI Capital Rs37,909; two Adds: Emkay Rs35,100, HDFC Securities Rs34,667) and three are neutral (MOSL Neutral Rs36,000, Geojit Hold Rs36,007, PL Hold Rs34,026); none says Sell. Targets sit in a narrow Rs34,000-40,000 band, 11-31% above the 30-Sep price, and the disclosed methods are all P/E: 60-75x FY28E to Dec-28E earnings. MOSL's caution: at 90x/66x FY27/28E the price already 'captures large HVDC order wins every year'.",
+  "src": "MOSL 1QFY27 result update (7-Aug-2026, investmentguruindia.com); PL Q1FY27 result update (8-Aug-2026, plindia.com); Emkay Q1FY27 result update (9-Aug-2026, investmentguruindia.com); Trendlyne research-report listings and post summaries (ICICI Securities 8-Aug-2026, Geojit 12-Jun-2026); Business Today (14-Aug-2026) for HDFC Securities, IDBI Capital and HSBC; DSIJ (MOSL summary)",
+  "brokers": [
+   { "broker": "HSBC", "date": "2026-08-14", "dateNote": "initiation reported by Business Today on 14-Aug-2026; note date not shown", "rating": "Buy", "tp": 40030, "method": "n.d.", "multiple": "", "on": "", "thesis": "Initiation: sales/EBITDA/PAT CAGR 38%/48%/45% FY26-29F, backlog 1.6x by FY29F, two domestic HVDC wins FY26-29F; risks: Chinese competition, HVDC award delays, counterparty risk.", "src": "https://www.businesstoday.in/markets/stocks/story/up-40x-in-6-yrs-multibagger-stock-seen-hitting-rs-40000-mark-check-fresh-price-targets-549120-2026-08-14" },
+   { "broker": "ICICI Securities", "date": "2026-08-08", "rating": "Buy", "tp": 40000, "method": "n.d.", "multiple": "", "on": "", "thesis": "Upgraded to Buy: good quarter on earnings and order inflow (revenue +69%, EBITDA and PAT ~2.3x); transmission bidding of Rs70,000-90,000 cr a year for three years.", "src": "https://trendlyne.com/posts/5782322" },
+   { "broker": "IDBI Capital", "date": "2026-08-14", "dateNote": "reported by Business Today on 14-Aug-2026 (broker named in the paragraph above the quote; Trendlyne lists IDBI Capital Buy Rs37,909)", "rating": "Buy", "tp": 37909, "method": "P/E", "multiple": "75x", "on": "FY28E", "eps": { "FY28E": 505.5 }, "epsDerived": true, "thesis": "Upgraded to Buy: structural electrification in India and abroad; ex-HVDC orders +26%; data centres a big part of Q1 orders; exports 25% of revenue.", "src": "https://www.businesstoday.in/markets/stocks/story/up-40x-in-6-yrs-multibagger-stock-seen-hitting-rs-40000-mark-check-fresh-price-targets-549120-2026-08-14" },
+   { "broker": "Geojit BNP Paribas", "date": "2026-06-12", "rating": "Hold", "tp": 36007, "method": "n.d.", "multiple": "", "on": "", "thesis": "Post-Q4FY26 note; not refreshed after Q1FY27 by 30-Sep.", "src": "https://trendlyne.com/research-reports/stock/202203/POWERINDIA/hitachi-energy-india-ltd" },
+   { "broker": "Motilal Oswal", "date": "2026-08-07", "rating": "Neutral", "tp": 36000, "prior": 32000, "method": "P/E", "multiple": "60x", "on": "Dec-28E", "eps": { "FY27E": 363.0, "FY28E": 492.2, "FY29E": 634.0 }, "thesis": "Beat on revenue and PAT; estimates +11%/+3% for FY27/28; positives: HVDC execution, lower fees to the parent, exports; but 90x/66x FY27/28E already captures one large HVDC win every year: wait for a better entry price.", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/7853a13f_POWERIND-20260807-MOFSL-RU-PG14.pdf" },
+   { "broker": "Emkay Global", "date": "2026-08-09", "rating": "Add", "tp": 35100, "method": "P/E", "multiple": "65x", "on": "Jun-28E", "eps": { "FY27E": 308.9, "FY28E": 498.5, "FY29E": 663.3 }, "epsDerived": true, "thesis": "Assumed coverage with Add: healthy quarter and record backlog; gross margin -380bp YoY; drivers data centres, HVDC, renewables and BESS; exports 25-30% of revenue.", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/c00d6e6f_POWERIND%20Q1FY27%20Result%20Update_Others%20(1).pdf" },
+   { "broker": "HDFC Securities", "date": "2026-08-14", "dateNote": "reported by Business Today on 14-Aug-2026; note date not shown", "rating": "Add", "tp": 34667, "method": "n.d.", "multiple": "", "on": "", "thesis": "HVDC orders are growth-accretive but margin-dilutive; margin trajectory to hold with volumes; 'limited upside'.", "src": "https://www.businesstoday.in/markets/stocks/story/up-40x-in-6-yrs-multibagger-stock-seen-hitting-rs-40000-mark-check-fresh-price-targets-549120-2026-08-14" },
+   { "broker": "PL Capital", "date": "2026-08-08", "rating": "Hold", "tp": 34026, "prior": 30768, "method": "P/E", "multiple": "65x", "on": "Mar-28E", "eps": { "FY27E": 375.3, "FY28E": 523.4 }, "thesis": "Upgraded from Reduce: EPS +13.8%/+10.6% for FY27/28E on execution, orders and operating leverage; backlog 3.5x TTM revenue; trades at 86.8x/62.3x FY27/28E.", "src": "https://plindia.com/ResReport/POWERIND-8-8-26-PL.pdf" }
+  ],
+  "epsNote": "Emkay's printed EPS row uses a wrong share count; EPS here = its adjusted PAT (Rs13,766m / 22,218m / 29,563m) ÷ 44.57m shares, which reproduces its target (65 x Jun-28E Rs540 = Rs35,100). IDBI Capital's FY28E EPS = Rs37,909 ÷ 75.",
+  "older": "May-Jun 2026 (post-Q4FY26): PL Sell Rs30,768, IDBI Capital Hold Rs35,001, MOSL Neutral Rs32,000, HDFC Securities Add Rs31,414, Geojit Hold Rs36,007. A year earlier (May-2025): MOSL Sell Rs12,500, ICICI Securities Buy Rs18,000."
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": { "promoter": 71.31, "fii": 12.44, "dii": 6.32, "public": 9.91 },
+  "detailJun26": "Mutual funds 3.51%, other domestic institutions 2.83% (PL, 8-Aug-2026)",
+  "shareholders": 102826,
+  "trend": "FIIs 7.19% (Jun-25) to 12.44% (Jun-26); DIIs 10.27% to 6.32%",
+  "promoter": "Hitachi Energy Ltd, Zurich: 3,17,86,256 shares (71.31%), unchanged since the Mar-2025 QIP; no pledge",
+  "src": "BSE shareholding pattern via Screener.in (Jun-2026); AR FY26 note 16; PL Q1FY27 update"
+ },
+ "moat": [
+  ["Technology (HVDC, GIS, power quality, automation)", "Strong, but rented", "Hitachi Energy is a global leader in both LCC and VSC HVDC; India pays a royalty (Rs242 cr, 3.0% of FY26 revenue) and does no R&D of its own (CFO).", "The edge is real but belongs to the parent; India captures it only through the licence and the group's allocation of markets."],
+  ["Installed base and service", "Moderate-strong", "9 of 18 Indian HVDC links, ~80% of metro systems, 60+ GW of renewables connected; services 5% of domestic orders, 71% of the FY26 order book counted as 'Service segment' in the MD&A.", "Recurring upgrade and life-cycle work at higher margins."],
+  ["Capacity and approvals", "Moderate", "Utility approvals and type-tested 765 kV / HVDC designs take years; capacity is the bottleneck industry-wide and Hitachi is doubling transformer capacity (Karjan by end-2028).", "A barrier while supply is short; fades as Chinese, Korean and Indian capacity arrives."],
+  ["Pricing power", "Moderate, cyclical", "Margin went from 5.7% (FY23) to 15.4% (FY26) as tight supply let orders be repriced; 60-65% of orders carry commodity pass-through.", "Part of the margin gain is cycle, not moat."],
+  ["Cost position", "Weak-moderate", "Royalty, IT and group fees took 6.5-10% of revenue in CY19-FY26 (MOSL); peers without a parent licence (CG Power) earn similar or higher margins.", "Group charges cap the margin; their direction is decided in Zurich."]
+ ],
+ "critiques": [
+  ["Valuation: at 90x/66x FY27/28E the price already assumes a large HVDC win every year", "Motilal Oswal (7-Aug-2026)"],
+  ["HVDC is growth-accretive but margin-dilutive; gross margin fell ~380bp YoY in Q1FY27 on mix", "HDFC Securities (Aug-2026), Emkay (9-Aug-2026)"],
+  ["Chinese competition, HVDC award delays and counterparty risk", "HSBC initiation (Aug-2026)"],
+  ["Royalty and group charges (Rs242 cr royalty plus Rs361 cr of IT, engineering and management fees in FY26) leak value to the parent; related-party sales Rs1,928 cr and purchases Rs1,350 cr", "AR FY26 note 39; MOSL Exhibits 8-9"],
+  ["QIP money sits idle: Rs2,007 cr of Rs2,476 cr unspent at Mar-2026; the auditor notes 'certain delays in the utilization'", "AR FY26 (CARO report, note 13)"],
+  ["Order intake is lumpy: FY26 orders +1.6% after FY25's Khavda-Nagpur jump; non-HVDC domestic orders soft in FY26 (Axis Capital on the Q4FY26 call)", "Q4FY26 call (26-May-2026)"]
+ ],
+ "stockEvents": [
+  ["Mar-2020", "Listed after the demerger from ABB India; first weekly close Rs790 (3-Apr-2020)"],
+  ["Mar-2022", "Rs3,379: the market prices the grid cycle while EPS is still ~Rs39 (12-month FY22)"],
+  ["Mar-2023", "Rs3,343: FY23 EPS falls to Rs22 (margin 5.7%)"],
+  ["Mar-2024", "Rs6,972: margin recovery and the HVDC pipeline"],
+  ["25-Nov-2024", "Khavda-Nagpur HVDC award (with BHEL); stock up as much as 9% the next day (Business Standard)"],
+  ["13-Mar-2025", "QIP at Rs11,507 (Rs2,521 cr)"],
+  ["29-May-2026", "Weekly-close high Rs38,445 after Q4FY26 (52-week high Rs38,800 on 1-Jun-2026)"],
+  ["30-Sep-2026", "Rs30,630, 20% below the high"]
+ ],
+ "gaps": [
+  "Company primer (GAM NSE-750 site) shows a refresh date of 13-Oct-2026, after the as-of date: not used at all.",
+  "HVDC order values are not disclosed (consortium awards); Bhadla-Fatehpur ~Rs8,650 cr is derived from the 26.1% ex-HVDC growth quoted on the Q1FY27 call; the HVDC share of the backlog is not disclosed ('we have given enough indications for you to calculate').",
+  "No revenue, margin or order guidance; only 'double-digit EBITDA margin' commitments (FY25-26).",
+  "Q1FY25-Q2FY25 orders and operational EBITDA and Q3FY25 op EBITDA not collected; Q2FY26 values derived.",
+  "Named institutional holders beyond the parent not available (BSE shareholding pages refuse automated access); category split only.",
+  "Broker methods not disclosed for HSBC, ICICI Securities, HDFC Securities and Geojit; HDFC/IDBI/HSBC note dates only bounded by a 14-Aug-2026 press report; IDBI Capital's attribution inferred from article layout and Trendlyne.",
+  "Screener's trailing P/E chart for POWERINDIA is unreliable (394x in Jun-2026 vs ~116x on TTM EPS), so own multiples are computed from price and annual EPS.",
+  "Half-year balance sheet (Sep-2026) and Q2FY27 results are after the as-of date and are not used."
+ ],
+ "conflicts": [
+  "FY25 EPS: Screener Rs86.15 (profit ÷ year-end shares after the Mar-2025 QIP) vs AR Rs90.36 (weighted average). We use Screener's for history (consistent with the price chart).",
+  "EBITDA: Screener FY26 Rs1,268 cr (incl. FX) vs company operational EBITDA Rs1,252.5 cr; Q1FY27 Screener Rs364 cr vs company Rs399.9 cr (excl. Rs36 cr unrealised FX) vs MOSL Rs423.5 cr (before all FX).",
+  "Order backlog at Mar-2026: Rs29,555.3 cr (company) vs Rs29,553 cr (CRISIL) vs Rs295.6bn (HDFC Securities, May-2026).",
+  "FY22 is a 15-month statutory period (Jan-2021 to Mar-2022: revenue Rs4,884 cr, PAT Rs203 cr); the company's 12-month comparative (Apr-2021 to Mar-2022) is revenue Rs3,927 cr, PAT Rs163.9 cr. BHEL's peer note treats FY23 as a trough against the 15-month figure; on 12 months it is not."
+ ]
+}
