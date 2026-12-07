@@ -1,0 +1,200 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for PTC Industries (consolidated, Rs crore). PTC reports one segment (castings and components for critical applications, Ind AS 108), so the model is single-segment: revenue growth x EBITDA margin on Screener's basis (before other income). The build by entity (standalone PTC castings, Aerolloy Technologies titanium/superalloys, Trac Precision UK machining, less intra-group sales) is in businessLines; PTCIL.research.js checks that it sums to model revenue and that the line EBITDA matches model EBITDA. History starts in FY21 (PTCIL.patch.js drops Screener's broken pre-FY21 columns). Shares: 1,49,92,549 at 31-Mar-2026 (AR FY26 note 19). The Rs 1,800 cr equity raise approved by the board on 29-Jun-2026 had not been launched by 30-Sep-2026 and is NOT in the model (sensitivity in the report). Valued on P/E on Sep-28E, as the street does (ICICI Securities 50x FY28E).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "businessLines": {
+  "_why": "Revenue by entity (Rs crore). FY25/FY26 from the annual reports: standalone revenue from operations (AR FY26 MD&A: Rs 289.80 cr / Rs 242.69 cr), Aerolloy and Trac turnover from Form AOC-1 (FY26 Rs 175.27 cr / Rs 247.01 cr; FY25 Rs 56.48 cr / Rs 59.25 cr, Trac from 19-Dec-2024); intra-group = consolidated revenue less the three (mostly PTC castings and Aerolloy material sold within the group). EBITDA margins: Aerolloy ~42% of revenue in FY26 (Rs 89.5 cr EBITDA on Rs 190.4 cr total income incl. ~Rs 15 cr other income; Q1FY27 45% on total income), Trac 6.3% (Rs 15.5 cr on Rs 247 cr; Q1FY27 8.5%), standalone ~10.5% before other income (EBITDA Rs 67.62 cr incl. Rs 37.15 cr other income). Intra-group sales carry no margin in the build.",
+  "FY25": {
+   "standalone": 242.69,
+   "aerolloy": 56.48,
+   "trac": 59.25,
+   "intra": -50.35
+  },
+  "FY26": {
+   "standalone": 289.8,
+   "aerolloy": 175.27,
+   "trac": 247.01,
+   "intra": -109.3
+  },
+  "FY27E": {
+   "standalone": 330,
+   "aerolloy": 400,
+   "trac": 290,
+   "intra": -140
+  },
+  "FY28E": {
+   "standalone": 360,
+   "aerolloy": 720,
+   "trac": 330,
+   "intra": -180
+  },
+  "FY29E": {
+   "standalone": 395,
+   "aerolloy": 1150,
+   "trac": 370,
+   "intra": -215
+  },
+  "margin": {
+   "standalone": [
+    11,
+    12,
+    13
+   ],
+   "aerolloy": [
+    42,
+    42,
+    41
+   ],
+   "trac": [
+    8,
+    9,
+    10
+   ]
+  },
+  "_aerolloyWhy": "FY27E +128%: Q1FY27 total income Rs 74.3 cr (x4 = ~Rs 297 cr) plus the ramp of VAR/VIM/PAM ingots, Blue Origin BE-4 and Honeywell castings and the ISRO-VSSC titanium ingot order; EBCHR (5,000 tpa) commissioning in FY27. FY28E +80% and FY29E +60%: qualification orders (Airbus, Safran, BrahMos systems, GTRE) moving to serial supply; ICICI Securities expects the execution phase from FY29. Below the street: I-Sec has group revenue of Rs 1,054 cr in FY27E and Rs 2,187 cr in FY28E.",
+  "_tracWhy": "Rs 247 cr in FY26 (first full year); Q1FY27 Rs 71.4 cr total income; second Makino G7 installed in Q4FY26. +17% / +14% / +12%; margin recovering from 6% towards 10%.",
+  "_standaloneWhy": "Legacy castings for oil and gas, LNG, marine and industrial customers (59% exported): +19% in FY26; we assume +14% / +9% / +10%. Q1FY27 standalone profit fell 37% YoY.",
+  "_intraWhy": "Intra-group sales rose from Rs 50 cr (FY25) to Rs 109 cr (FY26) as PTC and Aerolloy supply each other and Trac; grown with Aerolloy."
+ },
+ "revenueGrowth": [
+  45.9902,
+  39.7727,
+  38.2114
+ ],
+ "_revenueWhy": "Sum of the business lines: FY27E Rs 880 cr (+46%; Q1FY27 +97% on a weak Q1FY26 base), FY28E Rs 1,230 cr (+40%), FY29E Rs 1,700 cr (+38%). ICRA (27-Apr-2026): revenue to 'more than double over FY2026 and FY2027' from Rs 308 cr in FY25. ICICI Securities (2-Jun-2026): Rs 1,054 cr / Rs 2,187 cr FY27E/FY28E.",
+ "ebitdaMargin": [
+  25.8523,
+  30.5122,
+  32.9324
+ ],
+ "_marginWhy": "Screener basis (before other income): FY24 28.4%, FY25 24.4%, FY26 22.2%, Q1FY27 25.5% (Q4FY26 32.2%). Line build: Aerolloy at ~42% margin, rising from ~56% of group EBITDA in FY26 to 74% / 81% / 84% in FY27-29E. ICRA expects OPM of 20-22% by FY27; ICICI Securities 32.9% / 38.4% FY27E/FY28E; Goldman Sachs >40% by FY29 (Oct-2025 initiation, as reported).",
+ "capex": [
+  250,
+  220,
+  250
+ ],
+ "_capexWhy": "FY26 capex Rs 317.32 cr (AR FY26 MD&A). ICRA (27-Apr-2026): the ~Rs 700 cr SMTC project had ~Rs 400 cr spent, the rest over FY27-FY28 (EBCHR, rolling mills, ceramic cores); ~Rs 300 cr to be debt-funded. ICICI Securities: Rs 250 cr / Rs 228 cr FY27E/FY28E. FY29E adds downstream capacity; the Odisha titanium-sponge plant (MoU only) is not in the model.",
+ "depRateOnGrossBlock": 6,
+ "_depWhy": "FY26 depreciation Rs 36.69 cr (AR) as the furnaces and forging press were capitalised mid-year; Q1FY27 Rs 14 cr (annualised ~Rs 56 cr). CWIP of Rs 311 cr (EBCHR, rolling mills) is held flat by the engine while capex is depreciated at once; 6% on gross block (FY26: 5.0% on the average, with assets capitalised during the year) gives ~Rs 58 cr in FY27E.",
+ "treasuryYield": [
+  6.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "Applies only when the model has net cash; PTC turned to net debt in FY26 (cash Rs 136.57 cr vs borrowings Rs 261.34 cr), so treasury income is nil in the forecast.",
+ "otherIncome": [
+  16,
+  14,
+  14
+ ],
+ "_otherIncomeWhy": "FY26 other income Rs 40.51 cr was mostly interest on the Sep-2024 QIP money (now spent on the plant) and a Rs 18.96 cr foreign-exchange gain (AR FY26 MD&A); Q1FY27 Rs 5 cr. We keep ~Rs 14-16 cr of export incentives, forex and interest on margin money.",
+ "interest": [
+  26,
+  56,
+  85
+ ],
+ "_interestLabel": "Interest cost (term loans and working-capital borrowings)",
+ "_interestWhy": "8.5% on the model's average net debt (FY26 Rs 121 cr, then Rs 495 / 823 / 1185 cr at FY27E-FY29E year-ends): working capital (~112% of revenue in FY26) and capex are funded with borrowings in the model, because the Rs 1,800 cr raise approved in Jun-2026 had not been launched by 30-Sep-2026. FY26 finance cost was Rs 8.64 cr (part capitalised); Q1FY27 Rs 4 cr. Set by PTCIL.val.js.",
+ "taxRate": [
+  20,
+  19.5,
+  19
+ ],
+ "_taxWhy": "FY26 effective rate 20.0% (Rs 25.39 cr on Rs 126.95 cr). Aerolloy (17.2% in FY26: Rs 14.12 cr on Rs 82.07 cr) is on the new-manufacturing regime; its rising share pulls the group rate down.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend for FY26 (Board's report: cash conserved for the capital programme); none assumed.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 10,
+  "fadeMarginTo": 30,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Small, volatile stock with a long qualification-led ramp and rising debt: above-market risk. Cost of equity 13.1%, used as the discount rate (debt is small against equity value).",
+  "_tgWhy": "Top of the house 5-6% range: aerospace titanium and superalloy demand grows with fleets and defence budgets.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~38% (FY29E) to 10% by year 15.",
+  "_fadeMarginWhy": "Towards 30% as Aerolloy dominates but mill products and machining dilute.",
+  "_fadeCapexWhy": "Capex ~15% of revenue now, fading to 6%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Airbus, Safran and Blue Origin parts qualify on time, EBCHR runs from FY27 and Aerolloy reaches serial supply in FY28, as the street assumes; group revenue near Rs 2,000 cr by FY28-29 and margins in the mid-30s.",
+   "revenueGrowthDelta": 12,
+   "marginDelta": 3
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Qualification stretches (as aerospace qualifications usually do), EBCHR ramps slowly, Trac stays near breakeven and working capital keeps absorbing cash; growth halves and margins stay in the low 20s.",
+   "revenueGrowthDelta": -18,
+   "marginDelta": -5
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 135,
+      "bull": 200,
+      "bear": 88
+     },
+     "why": "How the street values PTC: ICICI Securities uses 50x FY28E EPS (2-Jun-2026); Goldman Sachs does not disclose its method in public reports. Multiple derived in PTCIL.ctx.js: own one-year-forward P/E median since Apr-2021 (house forwardMedian, no trough years) x the five-year move of the defence peer set (HAL set), nearest half-turn; bull / bear = own 75th / 25th percentile x the move."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 94.5,
+      "bull": 126,
+      "bear": 47.5
+     },
+     "why": "Counts the growing debt separately from operating profit. Own one-year-forward EV/EBITDA since Apr-2021 x the same sector move (PTCIL.ctx2.js)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at 13.1%, terminal growth 6%, less net debt."
+    }
+   ]
+  }
+ }
+}
