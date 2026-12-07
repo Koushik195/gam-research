@@ -1,0 +1,176 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Bata India, consolidated, Rs crore. FY26 (Mar-2026) is the last reported year; Q1FY27 (Jun-2026, reported 11-Aug-2026) is the last quarter known on 30-Sep-2026. Bata reports one segment (footwear and accessories) but discloses revenue by channel in AR FY26 note 18: retail (company-operated stores, franchise and shop-in-shop) and non-retail (multi-brand outlets, key accounts, e-commerce marketplaces, institutional and exports). The engine runs on revenueGrowth and ebitdaMargin; BATAINDIA.ctx.js checks that the channel build below reproduces revenue exactly. Forecasts carry no exceptional items (FY26 had Rs49.0 cr of VRS and labour-code charges and a Rs22.4 cr FX loss on the Hush Puppies licence liability). Minorities are nil; 12.85 cr shares.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "_note": "Channel build (AR FY26 note 18, standalone revenue from contracts with customers; consolidated adds Rs0.1 cr): retail Rs2,745.7 cr in FY26 (Rs2,751.7 cr in FY25, -0.2%), non-retail Rs768.3 cr (Rs735.0 cr, +4.5%), other operating revenue Rs1.5 cr. Store network at Jun-2026: ~1,250 company-operated (incl. ~125 Hush Puppies stores) and 750 franchise stores (624 at Mar-25, 722 at Mar-26; Q1FY27 presentation and call, 13-Aug-2026).",
+  "base": {
+   "fy": "FY26",
+   "retail": 2745.7,
+   "nonRetail": 768.3,
+   "other": 1.5,
+   "franchise": 722
+  },
+  "retailGrowth": [
+   4.5,
+   5.5,
+   5.5
+  ],
+  "_retailWhy": "Retail = company stores (flat count; ~70-80 gross openings a year offset by closures, CEO 14-Aug-2025) + franchise (+28 stores in Q1FY27 to 750, high single-digit like-for-like, 600+ trade areas identified) + shop-in-shop (~370 doors). FY26 -0.2% (H1 weak, H2 +5% after GST 2.0 cut footwear GST to 5% below Rs2,500). Q1FY27 company revenue +3.9% (volume +2.3%, price/mix +1.6%); 5-6% price increases from September pass on raw-material inflation. FY27E +4.5% (price ~3%, franchise adds ~100 stores), FY28E-29E +5.5% as the new product range (in stores from Jan-Mar 2027) lifts like-for-like growth.",
+  "nonRetailGrowth": [
+   9,
+   9.5,
+   9
+  ],
+  "_nonRetailWhy": "Non-retail +4.5% in FY26 after a weak Q1FY26 (distribution destocking). Q1FY27: e-commerce +13% (bata.com +25%; e-commerce ~14% of turnover), multi-brand distribution 'high single digit' with double-digit secondary sales, KROs 3,400+ aiming for 4,000+ by Q2FY27, MBOs 17,000+ in 1,678 towns. FY27E +9%, FY28E +9.5%, FY29E +9%.",
+  "franchiseAdds": [
+   100,
+   100,
+   100
+  ]
+ },
+ "revenueGrowth": [
+  5.48,
+  6.4,
+  6.31
+ ],
+ "_revenueWhy": "From the channel build (checked in BATAINDIA.ctx.js). Street FY27E revenue: MOSL Rs3,665 cr (+4.3%), Elara Rs3,720 cr (+5.8%), Axis Rs3,733 cr (+6.2%); FY28E MOSL Rs3,907 cr, Elara Rs3,931 cr, Axis Rs3,964 cr.",
+ "ebitdaMargin": [
+  20.9,
+  21.3,
+  21.6
+ ],
+ "_marginWhy": "Ind AS 116 EBITDA (rent of leased stores sits in depreciation and interest). FY26 20.6% on Screener's annual figures (20.1% after the Rs22.4 cr licence FX loss in other expenses); Q1FY27 20.8% (21.1%): gross margin +130 bp (+230 bp before the shift to lower-margin franchise and e-commerce), advertising up 25% to ~3-3.5% of sales (management: elevated for the next couple of years), employee cost -2% after the VRS at Batanagar and Hosur. FY27E 20.9%, FY28E 21.3%, FY29E 21.6%: full-price sales ~89% and vendor consolidation (~200 bp of cost savings targeted over 3-5 years) partly reinvested in advertising and franchise margins. Street: Elara 20.3 / 20.9 / 21.3%; MOSL 22.2 / 22.8 / 23.0% (its own EBITDA definition).",
+ "capex": [
+  125,
+  135,
+  145
+ ],
+ "_capexWhy": "Capex in the explicit years = cash capex + principal paid on the Hush Puppies licence liability (the licence is an intangible under Ind AS 38, so its minimum royalty is paid as debt service, not opex). FY26: cash capex Rs65.8 cr (FY25 Rs72.6 cr) and licence principal Rs33.4 cr; FY27E Rs85 + 40 cr, FY28E Rs90 + 45 cr, FY29E Rs95 + 50 cr (licence payments step up with the minimum-royalty schedule; AR FY26 note 40). Store leases are NOT in this line: right-of-use additions were Rs305.8 cr in FY26 (FY25 Rs377.2 cr) against lease principal paid of Rs246.8 cr and lease interest of Rs117.4 cr (AR FY26 consolidated cash flow, note 4e). The engine depreciates every rupee of capex on the gross block and never retires expired leases, so adding ~Rs300 cr a year of right-of-use assets would inflate depreciation by Rs40-90 cr a year by FY28-29E and understate EPS. Cost of this choice (an engine limit, stated in the report): the forecast net cash (cash less lease liabilities) does not fall by the ~Rs300 cr of new leases a year, so it is overstated by that much each year; the DCF fade carries the full lease cost (dcf.fadeCapexPctTo).",
+ "depRateOnGrossBlock": 15.7,
+ "_depWhy": "15.7% of the average gross block gives FY27E depreciation of ~Rs412 cr = the Q1FY27 run-rate (Rs103.4 cr a quarter). FY26 Rs420.1 cr = PPE Rs70.1 cr + intangibles Rs58.9 cr (mostly the Hush Puppies licence) + right-of-use Rs291.1 cr (AR FY26 note 24). The gross block includes right-of-use assets; with leases outside the capex line, depreciation grows ~5% a year (Rs432 / 454 cr in FY28-29E), in line with a store network that is flat in number but renewing leases at higher rents.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is cash and investments less borrowings, which for Bata are all lease liabilities (Rs1,387 cr at Mar-26), so it is negative and earns nothing; interest on Bata's own cash is built into other income below.",
+ "otherIncome": [
+  60,
+  52,
+  55
+ ],
+ "_otherIncomeWhy": "AR FY26 note 19 (Rs78.6 cr, before exceptional items): bank interest Rs42.0 cr on ~Rs650 cr of deposits (6.4%), unwinding of security deposits Rs10.9 cr, gain on lease remeasurement (store closures) Rs15.9 cr, mutual-fund gains Rs2.3 cr, other Rs7.5 cr. Screener's FY26 figure (Rs24 cr) is net of the Rs49.0 cr exceptional charge. FY27 cash falls by Rs437 cr of dividends (Rs9 final paid Aug-2026 + Rs25 interim paid from 2-Sep-2026): bank interest ~Rs31 / 23 / 26 cr on ~Rs480 / 350 / 400 cr + unwinding ~Rs11 cr + lease gains ~Rs12 cr + other ~Rs6 cr. Q1FY27 Rs18 cr.",
+ "interest": [
+  130,
+  128,
+  128
+ ],
+ "_interestLabel": "Finance cost (lease interest and interest on the licence liability)",
+ "_interestWhy": "FY26 Rs134.6 cr = lease interest Rs117.4 cr + licence-liability interest Rs16.7 cr + other Rs0.5 cr (AR note 23); Q1FY27 Rs33 cr. Lease liabilities fell to Rs1,387 cr (Rs1,446 cr) as stores closed; the licence liability (Rs264 cr) amortises. FY27E Rs130 cr, FY28E-29E Rs128 cr. No bank debt.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Statutory 25.17% plus small disallowances: FY26 25.6% before exceptional items' tax effect; Q1FY27 25.5%.",
+ "payout": [
+  199.5,
+  60,
+  60
+ ],
+ "_payoutWhy": "FY27 cash dividends: Rs9 final for FY26 (paid after the 12-Aug-2026 AGM, Rs115.7 cr) + Rs25 interim declared 11-Aug-2026 (Rs321.3 cr, paid from 2-Sep-2026) = Rs34 a share, set as a % of FY27E EPS so the model pays Rs34 (BATAINDIA.ctx.js checks it). FY28E-29E 60%: Bata paid Rs12-13.5 a share (FY23-24) and 54-86% of profit (Screener) outside the FY25 land-sale year and the FY27 interim.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 5.5,
+  "years": 12,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 21,
+  "fadeCapexPctTo": 11,
+  "depPctOfSales": 10.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Discretionary footwear retail, mass-to-mid price points: steadier than fashion (Trent 0.95) but less than staples (DMart 0.75). No bank debt; leases are treated as operating capital (right-of-use additions in capex), so the cost of equity (11.9%) is the discount rate.",
+  "_tgWhy": "Indian footwear market ~USD 90 bn by 2030 per AR FY26, per-capita consumption below 2 pairs a year vs ~3 globally; Bata's revenue grew ~2% a year over FY16-26. 5.5% nominal (house range 5-6%).",
+  "_fadeGrowthWhy": "Revenue growth fades from ~6.3% (FY29E) to 6% by year 12: a mature brand with a long franchise runway but a flat company-store count; Bata grew ~2% a year over FY16-26, so this is not conservative.",
+  "_fadeMarginWhy": "EBITDA margin (Ind AS) held near 21%: FY23-26 20.6-23.3%.",
+  "_fadeCapexWhy": "Capex fades from ~3.5% of revenue (cash capex + licence principal, FY29E) to 11% by year 12, so that the long-run cash flows carry the full cost of stores: cash capex ~2.4% + licence ~1% + right-of-use (lease) additions ~8% of revenue (FY26: Rs65.8 + 33.4 + 305.8 cr = 11.5% of revenue). Leases are treated as debt (lease liabilities are in the net cash deducted), so new leases are capex. Depreciation incl. right-of-use 10.5% of revenue (FY26 11.9%). The explicit FY28-29E years use the lower capex line (engine limit; see capex note), which flatters the DCF by roughly Rs40-60 a share."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The new product range and the new CEO's plan lift company-store like-for-like growth to high single digits; franchise adds ~150 stores a year; gross margin gains (full-price sales, vendor consolidation) reach EBITDA.",
+   "revenueGrowthDelta": 2.5,
+   "marginDelta": 1,
+   "fadeMarginTo": 22.5,
+   "volumeGrowthDelta": 0
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Revenue stays at 2-3% growth as the sub-Rs1,000 segment loses to unorganised and value brands, raw-material inflation is not fully passed on, and advertising stays high without a payback.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -1.5,
+   "fadeMarginTo": 19,
+   "volumeGrowthDelta": 0
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 52.5,
+      "bull": 74.5,
+      "bear": 45.5
+     },
+     "why": "Primary, as the street values Bata (MOSL 30x Sep-28E, Axis 38x Jun-28E, Elara 45x FY28E): one-year-forward P/E median since Apr-2021 on EPS before exceptional items, times the retail sector move ex-Bata (BATAINDIA.ctx.js), nearest half-turn."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 13.5,
+      "bull": 19.5,
+      "bear": 12
+     },
+     "why": "Cross-check: own five-year median trailing EV/EBITDA (Ind AS 116, leases in net debt) times the same sector move, restated from trailing to Sep-28E EBITDA."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether a mature footwear brand's cash flows after rent and the licence support the price: FCFF at an 11.9% cost of capital, terminal growth 5.5%."
+    }
+   ]
+  }
+ },
+ "otherTreasury": {
+  "base": 141.4
+ },
+ "_otherTreasuryWhy": "Bank deposits with more than 12 months to maturity (Rs141.4 cr at Mar-26, AR FY26 note 5b) sit in Screener's other assets; added to the opening cash so net cash is complete (cash Rs9.3 cr + other bank balances Rs487.2 cr + long deposits Rs141.4 cr + liquid funds Rs34.6 cr = Rs672.5 cr, against lease liabilities of Rs1,386.6 cr)."
+}

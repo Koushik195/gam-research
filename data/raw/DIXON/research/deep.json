@@ -1,0 +1,72 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "text": "Electronics manufacturing in India has grown about sixfold in a decade on the mobile PLI scheme, import duties and China-plus-one sourcing. Independent estimates put the market at ~US$130 bn in 2025 and ~US$415 bn by 2030; mobiles are 44% of production and phones became India's largest export in FY26 (AR FY26). Contract manufacturers (EMS) take a thin slice of that value: Dixon earned a 3.5% operating margin on Mobile & EMS in FY25-26 with incentives, 2.6% in Q1FY27 without the mobile PLI. In FY27 domestic smartphone volumes fall ~10-12% as memory prices rise (management, 31-Jul-2026), while the government replaces PLI 1.0 with a scheme that pays on incremental production and localised components.",
+  "rivals": "Foxconn, Tata Electronics and Pegatron (Apple ecosystem); brand-owned plants (Samsung, Vivo's own until the JV); Bhagwati (Lava), Optiemus, Karbonn and others in Android assembly; listed EMS peers Kaynes, Syrma SGS, Amber and PG Electroplast in industrial, auto, appliance and component niches.",
+  "src": "AR FY26 MD&A; Q1FY27 call"
+ },
+ "peers": {
+  "_rule": "Electronics manufacturing set (BRIEF B42: DIXON, AMBER, PGEL, KAYNES, SYRMA). DIXON is the first report in the sub-sector, so this sets it; written at the top of tools/authoring/DIXON.ctx.js. Thin-peer rule: fewer than three EMS names have a usable five-year P/E history, so the set is widened to the appliances and electricals set fixed in LGEINDIA.ctx.js and the full widened set is used.",
+  "set": ["PGEL", "AMBER", "KAYNES", "SYRMA", "HAVELLS", "BLUESTARCO", "WHIRLPOOL", "POLYCAB", "VOLTAS", "CROMPTON"],
+  "used": ["PGEL", "HAVELLS", "BLUESTARCO", "WHIRLPOOL", "POLYCAB"],
+  "excluded": {
+   "AMBER": "trough earnings: trailing EPS at the as-of date (Q2FY26 to Q1FY27) is Rs27.3, below half of FY25's Rs72.0 (the house trough test), after two loss quarters; its 114x trailing P/E reflects collapsed profit",
+   "KAYNES": "listed Nov-2022: no five-year P/E history (Screener P/E series starts 25-Nov-2022)",
+   "SYRMA": "listed Aug-2022: no five-year P/E history (series starts 26-Aug-2022)",
+   "VOLTAS": "trough earnings (FY26 EPS Rs11.4 below half of FY25's Rs25.4), as in LGEINDIA.ctx.js",
+   "CROMPTON": "Rs531 cr net loss in Q4FY26: no meaningful trailing P/E, as in LGEINDIA.ctx.js"
+  },
+  "notInSet": "DIXON itself; LGEINDIA (listed Oct-2025).",
+  "note": "Trailing P/E from each peer's Screener file, scaled to the 30-Sep-2026 NSE close (tools/authoring/asof-peers.js); five-year medians from 30-Sep-2021 (tools/authoring/sector-factor.js method)."
+ },
+ "street": {
+  "_note": "Latest note per broker standing on 30-Sep-2026; 'current' = after the Q1FY27 results (31-Jul-2026). EPS are adjusted (excluding Aditya Infotech fair-value gains) unless noted.",
+  "brokers": [
+   { "broker": "Anand Rathi", "rating": "BUY", "tp": 17800, "method": "P/E", "multiple": "55x", "on": "FY28E", "date": "2026-08-02", "current": true, "thesis": "Multiple raised from 45x on Vivo approval and PLI 2.0; Vivo ~9 mn phones FY27E, ~22 mn FY28E; adjusted PAT raised 18% / 16%", "src": "https://insights.dsij.in/markets/reports/report-details/dixon-technologies-india-ltd/44912" },
+   { "broker": "Emkay", "rating": "BUY", "tp": 16700, "prevTp": 15200, "method": null, "multiple": null, "on": "Jun-27 target", "eps": { "FY27E": 185.4, "FY28E": 346.7, "FY29E": 445.1 }, "revenue": { "FY27E": 70989, "FY28E": 94404 }, "margin": { "FY27E": 3.3, "FY28E": 4.3 }, "date": "2026-08-03", "current": true, "thesis": "Resilient Q1; mobile PLI modelled at 2.25% of incremental revenue plus 0.3% component PLI; FY28E EPS +12%; stock 1 SD below its long-term one-year-forward P/E average", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/c87787f4_Dixon%20Technologies%20Q1FY27%20Result%20Update_Others.pdf" },
+   { "broker": "ICICI Direct", "rating": "BUY", "tp": 16300, "method": null, "multiple": null, "on": null, "eps": { "FY27E": 195.3, "FY28E": 296.6 }, "revenue": { "FY27E": 72499, "FY28E": 98990 }, "margin": { "FY27E": 3.5, "FY28E": 3.8 }, "date": "2026-08-04", "current": true, "thesis": "Volume scale-up (Vivo, exports, IT, telecom) to outweigh margin pressure; margin recovery from FY28E; target = ~55x FY28E EPS (implied)", "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_dixon_q1fy27.pdf" },
+   { "broker": "Aditya Birla Money", "rating": "BUY", "tp": 16300, "method": null, "multiple": null, "on": null, "date": "2026-08-02", "current": true, "thesis": "Q1FY27 result note; camera-module capacity to 180-190 mn units", "src": "https://trendlyne.com/research-reports/stock/60393/DIXON/dixon-technologies-india-ltd/" },
+   { "broker": "Keynote Capitals", "rating": "BUY", "tp": 16608, "method": null, "multiple": null, "on": null, "date": "2026-08-08", "current": true, "thesis": "Initiation", "src": "https://trendlyne.com/research-reports/stock/60393/DIXON/dixon-technologies-india-ltd/" },
+   { "broker": "Motilal Oswal", "rating": "BUY", "tp": 16100, "method": "DCF", "multiple": null, "on": "Sep-28 (two-year forward DCF)", "eps": { "FY27E": 163.5, "FY28E": 256.6 }, "revenue": { "FY27E": 69870, "FY28E": 85890 }, "margin": { "FY27E": 3.3, "FY28E": 4.1 }, "date": "2026-08-01", "current": true, "thesis": "Market-share gains (7.5 mn phones in Q1); Vivo from Q3FY27; margin recovery from Q4FY27; FY27E cut 4% after Q1 (EPS shown are from its 9-Jul-2026 note); TP includes the Aditya Infotech stake", "src": "https://insights.dsij.in/markets/reports/report-details/dixon-technologies-india-ltd/44888" },
+   { "broker": "DAM Capital", "rating": "HOLD", "tp": 15450, "method": null, "multiple": null, "on": null, "date": "2026-08-03", "current": true, "thesis": "Post-Q1 round-up (rating reported inconsistently as Buy/Hold)", "src": "https://www.business-standard.com/markets/news/dixon-tech-stock-drops-3-post-q1-brokerages-see-up-to-10-upside-126080300172_1.html" },
+   { "broker": "Nirmal Bang", "rating": "HOLD", "tp": 14671, "method": null, "multiple": null, "on": null, "date": "2026-08-03", "current": true, "thesis": "Revenue in line (+21% YoY); target revised", "src": "https://www.business-standard.com/markets/news/dixon-tech-stock-drops-3-post-q1-brokerages-see-up-to-10-upside-126080300172_1.html" },
+   { "broker": "BOB Capital Markets", "rating": "HOLD", "tp": 14000, "method": "P/E", "multiple": "45x", "on": "Jun-28E", "eps": { "FY28E": 295.0 }, "date": "2026-08-03", "current": true, "thesis": "PAT estimates raised 18% / 21% on pass-through revenue; limited upside; no margin recovery guided through FY27", "src": "https://www.barodaetrade.com/Reports/DixonTechnologies-Q1FY27ResultReview3Aug26-Research.pdf" }
+  ]
+ },
+ "ownership": {
+  "asOf": "Jun-2026", "promoter": 28.55, "fii": 17.87, "dii": 28.38, "public": 25.2, "shareholders": 470189,
+  "trend": "Promoters 33.63% (Dec-23), 32.27% (Mar-25), 28.95% (Jun-25), 28.55% (Jun-26); FIIs 23.22% (Dec-24) to 17.87%; DIIs 22.61% to 28.38%; shareholders 2.68 lakh (Dec-23) to 4.70 lakh.",
+  "src": "BSE shareholding pattern via Screener.in"
+ },
+ "moat": {
+  "verdict": "Narrow, scale-based. Dixon has no proprietary products in its core phone business: it wins on scale, speed of capacity build, government-scheme eligibility and trust with brands. That is real (it held phone volumes in Q1FY27 while the market fell 10-12%) but it does not give pricing power: margins are set by customers and incentives.",
+  "items": [["Scale and execution", "Strong"], ["Customer relationships", "Moderate (three customers 62% of revenue)"], ["Design / IP", "Weak in phones; moderate in washing machines and refrigerators (ODM)"], ["Cost position", "Moderate (depends on PLI and component localisation)"], ["Switching costs", "Low to moderate (brands keep two or more EMS partners)"]]
+ },
+ "critiques": [
+  "Earnings quality: the auditor's emphasis of matter on Rs1,110 cr of accrued PLI 'over-performance' incentive at Padget (Rs726 cr owed on to the customer) that the government has not yet determined or paid (AR FY26 note 59a). Net exposure ~Rs384 cr.",
+  "Headline P/E flatters: reported FY26 EPS Rs236.6 includes ~Rs98 a share of Aditya Infotech fair-value and lighting gains; on adjusted EPS of ~Rs139 the stock traded at ~94x trailing at the as-of date.",
+  "Incentive dependence: mobile operating margin fell from 3.4% to 2.6% in Q1FY27 once PLI 1.0 ended; PLI 2.0 terms and Dixon's retention (vs pass-through to brands) were not known on 30-Sep-2026.",
+  "Minorities take a growing slice: owners kept 61% of FY26 adjusted PBT after tax and minorities (Ismartu 49.9%, Q-Tech 49%, telecom 49%); the Vivo JV adds another 49% partner.",
+  "Customer and market concentration: three customers were 62% of FY26 revenue; Vivo has cut its CY26 global shipment target ~15% (Emkay, 3-Aug-2026); domestic smartphone volumes fall ~10-12% in FY27.",
+  "Promoter selling: the promoter group's stake fell from 32.27% (Mar-2025) to 28.55% (Jun-2026).",
+  "Working capital: Q1FY27 operating cash flow was -Rs341 cr as inventory rose to Rs6,728 cr (strategic memory stock); management calls it temporary."
+ ],
+ "gaps": [
+  "Vivo JV closing: management guided closure within ~2 months of 31-Jul-2026; we found no closing announcement dated on or before 30-Sep-2026. We model Vivo revenue from Q3FY27 as guided.",
+  "Named institutional holders at Jun-2026 not retrieved; only category totals are shown.",
+  "Broker methods: Emkay, ICICI Direct, Aditya Birla Money, Keynote, DAM Capital and Nirmal Bang do not state a method in the material we could read; ICICI's 55x FY28E is implied (target / EPS). DAM Capital and Nirmal Bang targets come from a Business Standard round-up (3-Aug-2026) that refused our tool (HTTP 403); figures are from search-result summaries of it.",
+  "Motilal Oswal's post-Q1 absolute EPS not published in the summaries; we show its 9-Jul-2026 EPS (FY27E later cut 4%).",
+  "Mobile PLI 1.0 income by year is not split from other PLI schemes; 'other incentives' (Rs314 cr FY26) mix mobile, IT hardware and telecom PLI, net of pass-through.",
+  "FY24 segment revenue sums to Rs17,059 cr vs reported Rs17,691 cr; the Rs632 cr gap is not explained in the Q4FY25 presentation. FY22-FY23 segment data not collected.",
+  "Lighting revenue and profit for FY26 and Q2FY25-Q2FY26 derived as residuals; HKC's eventual stake in Dixon Display Technologies (100% Dixon at Mar-2026) not confirmed.",
+  "A Chongqing Yuhai precision-components JV mentioned in our brief is not in AR FY26; Emkay models a 'precision components' line from FY28E. Not modelled separately.",
+  "Smartphone volumes by customer and Vivo JV economics (revenue per phone, margin) are not disclosed; Macquarie's Outperform/Rs15,000 target date not verified (excluded)."
+ ],
+ "conflicts": [
+  "Q1FY27 revenue: Rs15,548 cr (P&L) vs Rs15,557 cr in the MD's remarks (includes adjusted other income). We use Rs15,548 cr.",
+  "FY26 Aditya Infotech gain: Rs665 cr (presentation) vs Rs671 cr (cash-flow statement) vs Rs670.75 cr 'gain on disposal / fair value of investments' (AR note 37). We use the company's Rs665 cr adjusted figure.",
+  "Lighting transfer gain: Rs28 cr (presentation) vs Rs21.88 cr (AR note 37). Immaterial.",
+  "BOB Capital's 'Adj. EPS' (FY26A Rs241.6, FY27E Rs263) appears to include fair-value gains; only its FY28E (Rs295) is comparable with ours.",
+  "Emkay's FY26 adjusted EPS (Rs146.5) differs from the company's adjusted PAT (Rs845 cr, ~Rs139 a share)."
+ ]
+}

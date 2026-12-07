@@ -1,0 +1,191 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Tejas Networks (consolidated, Rs crore). Single-segment model: revenue growth + EBITDA margin, built from three revenue lines in `build` (non-BSNL business; BSNL 4G add-on supplies against the TCS LoI of 27-Aug-2026; BSNL AMC) and a contribution-margin / fixed-cost build, both checked against model revenue and EBITDA in tools/authoring/TEJASNET.ctx.js. Working capital: the engine would hold it at FY26's 410% of revenue (a year of BSNL receivables and add-on inventory on a revenue trough); we hold it at Tejas's pre-BSNL norm and treat the excess as cash-like (otherTreasury, below). Valued on EV/Sales on Sep-28E revenue; multiples derived in TEJASNET.ctx.js and written here by TEJASNET.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "revenueGrowth": [
+  134.814,
+  18.803,
+  -4.127
+ ],
+ "_revenueWhy": "FY26 revenue Rs1,103 cr (almost all non-BSNL: TCS revenue Rs28 cr). Build (Rs cr): non-BSNL 1,790 / 2,240 / 2,800 (Q1FY27 Rs402 cr, +99% YoY, half international; order book Rs1,529 cr; NEC 5G radios, South-America 5G, BharatNet III routers (~43,000 of ~60,000 still to ship), optical/DCI; +66% / +25% / +25%); BSNL add-on supplies 800 / 737 / 0 (TCS LoI Rs1,537 cr for 18,685 sites, PO awaited at 30-Sep-2026; inventory already bought, so deliveries can start in H2FY27; the APO had already slipped a year); BSNL AMC 0 / 100 / 150 (management: starts 'in the next few quarters', 8 years, size undisclosed: our assumption). Total 2,590 / 3,077 / 2,950. No new BSNL supply phase, no ITI-route supply and no D2M in the base.",
+ "build": {
+  "_note": "Revenue (Rs cr) and contribution margins (%) by line, and fixed costs (Rs cr). EBITDA = sum of line revenue x contribution margin - fixed costs. Checked in TEJASNET.ctx.js.",
+  "nonBsnl": [
+   1790,
+   2240,
+   2800
+  ],
+  "bsnl": [
+   800,
+   737,
+   0
+  ],
+  "amc": [
+   0,
+   100,
+   150
+  ],
+  "cmNonBsnl": [
+   42,
+   42,
+   43
+  ],
+  "cmBsnl": [
+   28,
+   28,
+   28
+  ],
+  "cmAmc": [
+   60,
+   60,
+   60
+  ],
+  "fixed": [
+   1100,
+   1140,
+   1180
+  ]
+ },
+ "ebitdaMargin": [
+  -4.795,
+  2.183,
+  3.864
+ ],
+ "_marginWhy": "EBITDA before other income (Screener basis): -61.8% in FY26 (incl. Rs170 cr inventory and Rs108 cr warranty provisions), -24.9% in Q1FY27. Contribution margin (revenue less materials, freight and variable service cost): ~42-43% on the non-BSNL mix (wireline-heavy; FY24 gross margin 28.4% was BSNL-heavy, FY25 22.1%); 28% on BSNL radios ('same economics' as the original order); 60% on AMC. Fixed costs ~Rs1,100 cr in FY27E (R&D net of capitalisation ~Rs280 cr, S&M ~Rs170 cr, G&A ~Rs135 cr, manufacturing and service overheads ~Rs375 cr, warranty and credit-loss provisions ~Rs140 cr; employee costs 'flat'), rising ~3.5% a year. Result -4.8% / +2.2% / +3.9%: EBITDA turns positive in FY28E, in line with management's '12 to 18 months' for positive EBITDA, but EBIT and PAT stay negative to FY29E. Breakeven at EBIT needs ~Rs3,500 cr+ of revenue.",
+ "capex": [
+  450,
+  400,
+  400
+ ],
+ "_capexWhy": "FY26 capex Rs884 cr (Screener; incl. Rs330 cr capitalised R&D and the NEC technology licence, ~Rs550 cr in total, 'large part done'); capital commitments for intangibles Rs118 cr at Mar-26. FY27E Rs450 cr (capitalised R&D ~Rs300 cr, NEC balance, test equipment), then Rs400 cr a year as R&D is 'tailored to the business outlook'.",
+ "depRateOnGrossBlock": 13.5,
+ "_depWhy": "FY26 depreciation and amortisation Rs403 cr = 17.2% of average gross block (mostly amortisation of capitalised R&D, 3-5 year lives); Q1FY27 Rs94 cr. The engine holds the Rs950 cr of intangibles under development in CWIP (never amortised) and never retires assets, so we use 13.5% on the growing block: ~Rs371 / 428 / 482 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Net debt (Rs3,531 cr at Mar-26, Rs4,277 cr at Jun-26): no yield on net treasury; interest on gross cash and deposits is in otherIncome.",
+ "otherIncome": [
+  35,
+  30,
+  30
+ ],
+ "_otherIncomeWhy": "FY26 Rs33 cr (Screener), Q1FY27 Rs9 cr: interest on ~Rs500-590 cr of cash, deposits and liquid funds and small gains. FY27E Rs35 cr, then Rs30 cr as cash is used.",
+ "otherTreasury": {
+  "base": 2991,
+  "_why": "Excess working capital treated as cash-like. FY26 operating working capital (Screener basis: other assets less cash less other liabilities) was Rs4,522 cr, 410% of revenue. Tejas's norm before and around the BSNL order (median of FY19-FY24) is 138.8% of revenue, i.e. Rs1,531 cr on FY26 revenue. The Rs2,991 cr excess matches two identifiable items: BSNL receivables from TCS net of TCS's advance (Rs2,800 cr less Rs1,336 cr = Rs1,464 cr; AR FY26 related-party note) and inventory bought ahead for the BSNL add-on (~Rs1,530 cr of the Rs2,438 cr). Management expects both to convert in FY27 as acceptances complete and the add-on ships. Engine working capital on growth is therefore 138.8% of revenue. Risk: Q1FY27 working capital rose (Rs4,478 cr) instead of falling."
+ },
+ "interest": [
+  380,
+  420,
+  430
+ ],
+ "_interestLabel": "Interest cost (working-capital lines, term loans, CP, leases)",
+ "_interestWhy": "FY26 Rs303 cr; Q1FY27 Rs85 cr on gross debt of Rs4,866 cr (~7.6% on average debt). Gross debt rises with losses and capex until the working-capital release arrives: Rs380 / 420 / 430 cr. No equity raise in the base (none proposed by 30-Sep-2026).",
+ "taxRate": [
+  0,
+  0,
+  0
+ ],
+ "_taxWhy": "No cash tax while losses run. Tejas books deferred-tax credits on its losses (Q1FY27: PBT -Rs271 cr, PAT -Rs202 cr); the engine books none, so our EPS is the pre-tax loss per share and reported losses may be ~25% smaller.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend while loss-making (Rs2.5 a share paid for FY25 only).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.3,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 12,
+  "fadeCapexPctTo": 8,
+  "depPctOfSales": 8,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Loss-making, lumpy, net-indebted (net debt > net worth), one dominant customer: beta 1.3, cost of capital 14.3% (the DCF discounts at the cost of equity; with debt at ~8% pre-tax and no tax shield while losses run, ~14% is our WACC for the business).",
+  "_tgWhy": "5.5%, inside the house 5-6% range: network traffic grows, but Tejas's share of a global equipment market is not secure.",
+  "_fadeGrowthWhy": "Revenue growth fades from FY29E (-4%, the end of the BSNL add-on) to 8% by FY38E.",
+  "_fadeMarginWhy": "12% long-run EBITDA margin: below Tejas's pre-BSNL 18-22% (FY17-19, a smaller and more optical business) and close to FY24-25 (11-14%).",
+  "_fadeCapexWhy": "Capex (mostly capitalised R&D) falls from ~13.5% of revenue to 8%; depreciation 8% of revenue.",
+  "_wcWhy": "Engine: working capital on growth at 138.8% of revenue (pre-BSNL norm, see otherTreasury). That is why the DCF is so low: every rupee of growth ties up ~Rs1.39. The report shows the DCF at lower working-capital intensity as a sensitivity."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "International 5G and optical wins scale (NEC, Europe, South America, DCI), ITI's BSNL sites also use Tejas radios and BSNL orders a further phase or a 5G upgrade: revenue grows ~10pp a year faster and the margin is ~4pp higher, 15% in the long run.",
+   "revenueGrowthDelta": 10,
+   "marginDelta": 4,
+   "fadeMarginTo": 15
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The add-on PO slips again, international orders stay small and inventory is written down: revenue grows ~10pp a year slower and the margin is ~4pp lower, 9% in the long run; an equity raise below today's price.",
+   "revenueGrowthDelta": -10,
+   "marginDelta": -4,
+   "fadeMarginTo": 9
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "evs",
+     "name": "EV/Sales",
+     "method": "evSales",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 4.5,
+      "bull": 4.5,
+      "bear": 2.5
+     },
+     "why": "Loss-making through FY29E, so P/E and EV/EBITDA cannot be used; EV/Sales is the yardstick for loss-making hardware (house OLAELEC precedent). Multiple derived in tools/authoring/TEJASNET.ctx.js: own one-year-forward EV/Sales median since Apr-2021 x the five-year move of the telecom-equipment/cables peer set (HFCL.ctx.js), nearest half-turn; written by TEJASNET.val.js."
+    },
+    {
+     "key": "peer",
+     "name": "EV/Sales at peer median",
+     "method": "evSales",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 2.5,
+      "bull": 2.5,
+      "bear": 2.5
+     },
+     "why": "Relative cross-check: the used peers' median trailing EV/Sales at the 30-Sep-2026 close (EV/EBITDA x EBITDA margin, asof-peers.js), nearest half-turn; written by TEJASNET.val.js."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "10-year FCFF from FY28E, cost of capital 14.3%, terminal growth 5.5%, less net debt at Mar-27."
+    }
+   ]
+  }
+ }
+}

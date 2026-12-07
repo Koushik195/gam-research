@@ -1,0 +1,292 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Swan Corp, consolidated, Rs crore. History is attributable to owners (Screener Net Profit replaced by Profit for EPS, see tools/authoring/SWANCORP.patch.js). Revenue is built from four blocks that sum to reported revenue: trading (Distribution & Development + Warehousing), the shipyard (SDHI), real estate and textiles. The Jafrabad LNG terminal earns nothing until an FSRU is chartered (none signed by 30-Sep-2026), so it carries no revenue; its upkeep sits in the unallocated line with corporate costs. Segment EBITDA is not disclosed, so block margins are our estimates, calibrated to FY26 consolidated EBITDA (-Rs204 cr). The stock is valued as a holding company (sum of the parts less a holding-company discount); the forecast drives only the P/B cross-check and the financial chapters.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "trade",
+   "name": "Trading (Veritas, Ignivis, Hamriyah terminal)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 3756.5,
+   "growth": [
+    -7,
+    4,
+    4
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    2.3,
+    2.5,
+    2.5
+   ],
+   "hist": {
+    "driver": "tradeRev",
+    "revenue": "tradeRev"
+   },
+   "_why": "Petroleum and petrochemical trading out of the UAE plus the Hamriyah terminal (Distribution & Development + Warehousing segments): FY24 Rs3,854 cr, FY25 Rs4,315 cr, FY26 Rs3,757 cr (-13%). Q1FY27 Rs919 cr (-19% YoY) after the move to an order-backed model with less inventory; Q4FY26 was only Rs565 cr. FY27E -7% (about the Q1 run-rate), then +4% a year.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Veritas' consolidated EBITDA margin was 4.6% in FY25, 2.7% in FY26 and 2.2% in Q1FY27 (Screener, Veritas); Ignivis earned Rs17 cr on Rs660 cr. 2.3% / 2.5% / 2.5%."
+  },
+  {
+   "key": "ship",
+   "name": "Shipyard (Swan Defence and Heavy Industries)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 282.1,
+   "growth": [
+    59.5,
+    122.2,
+    70
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    -25,
+    -6,
+    5
+   ],
+   "hist": {
+    "driver": "shipRev",
+    "revenue": "shipRev"
+   },
+   "_why": "SDHI restarted in FY25 (Rs7 cr revenue) and booked Rs282 cr in FY26 (repairs, refits and the start of new-build work; Q4FY26 Rs236 cr) and Rs31 cr in Q1FY27. Orders: six chemical tankers for Rederiet Stenersen (US$227 mn, Jan-2026), four ammonia dual-fuel bulk carriers for Energy ONE (Rs1,501-3,000 cr band, first delivery Oct-2029) and a training ship for the Royal Navy of Oman. No revenue guidance was published. Our build: Rs450 cr in FY27E, Rs1,000 cr in FY28E and Rs1,700 cr in FY29E, i.e. roughly Rs4,000 cr of the order book executed over three years.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "SDHI's own EBITDA was -Rs108 cr in FY25, -Rs309 cr in FY26 (-110%, incl. a Rs250 cr Q4 loss as first contracts were booked) and -Rs21 cr in Q1FY27. First-of-class ships at a yard restarting after a decade usually lose money; we assume -25% in FY27E, -6% in FY28E and +5% in FY29E as volumes cover the yard's fixed costs (Indian shipbuilders earn 11-17%)."
+  },
+  {
+   "key": "re",
+   "name": "Real estate (Construction/Others)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 125.8,
+   "growth": [
+    5,
+    5,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    10,
+    10,
+    10
+   ],
+   "hist": {
+    "driver": "reRev",
+    "revenue": "reRev"
+   },
+   "_why": "Leasing of IT/business parks and Mumbai commercial space plus residential sales (Cardinal One; 'Bodhi', Jayanagar, Bengaluru under construction): FY24 Rs315 cr, FY25 Rs121 cr, FY26 Rs126 cr, Q1FY27 Rs17 cr. +5% a year; Bodhi sales are not forecast until launch details are public.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Segment results are swollen by investment gains (FY26 Rs521 cr); the two real-estate subsidiaries lost Rs29.5 cr before tax in FY26 after interest. 10% EBITDA margin (rent less upkeep) is our estimate."
+  },
+  {
+   "key": "tex",
+   "name": "Textiles (Swan Mills division, standalone)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 206.8,
+   "growth": [
+    3,
+    5,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    5,
+    5,
+    5
+   ],
+   "hist": {
+    "driver": "texRev",
+    "revenue": "texRev"
+   },
+   "_why": "Cotton and polyester fabrics, Ankleshwar: FY24 Rs216 cr, FY25 Rs113 cr, FY26 Rs207 cr, Q1FY27 Rs48 cr (+2%). +3%, then +5%.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Textile segment result Rs6 cr in FY26 (3.0%) after ~Rs7.5 cr of standalone depreciation, i.e. ~6-7% before depreciation including some other income. 5%."
+  }
+ ],
+ "unallocated": [
+  40,
+  40,
+  40
+ ],
+ "_unallocLabel": "LNG terminal upkeep and corporate costs",
+ "_unallocWhy": "Blocks at our FY26 margins sum to about -Rs180 cr against reported consolidated EBITDA of -Rs204 cr; the gap is head-office cost and the upkeep of the idle Jafrabad terminal (Swan LNG lost Rs96.5 cr in FY26 including interest). Rs40 cr a year; no LNG revenue until an FSRU is chartered.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  500,
+  500,
+  400
+ ],
+ "_capexWhy": "SDHI yard upgrades for the new-build programme (a 25% capital subsidy is available for brownfield expansion) and completion of the Jafrabad breakwater (Rs3,500 cr spent of ~Rs4,500 cr committed). FY26 cash used in investing was positive (asset and investment sales), so there is no clean run-rate. Rs500 / 500 / 400 cr.",
+ "depRateOnGrossBlock": 2,
+ "_depWhy": "FY26 depreciation Rs124 cr = 2.1% of average gross block (Rs5,910 cr); Q1FY27 Rs31 cr (Rs122 cr annualised). Most of the block is the shipyard dry dock and Veritas' terminal (long lives), and the Rs4,000 cr of CWIP (mainly the LNG terminal) is not depreciated. 2.0% gives ~Rs125 cr in FY27E, rising with capex.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Net-debt group (borrowings Rs2,103 cr at Mar-26); other income is entered separately.",
+ "otherIncome": [
+  130,
+  110,
+  110
+ ],
+ "_otherIncomeWhy": "FY26 other income Rs772 cr = interest Rs80 cr (incl. ROU), FX gain Rs26 cr, scrap Rs21 cr, misc Rs9 cr, plus one-offs: Rs513 cr profit on sale/revaluation of investments and a Rs124 cr loan-prepayment discount. Recurring ~Rs135 cr; Q1FY27 Rs34 cr. FY27E Rs130 cr, then Rs110 cr as group cash is spent on the yard and the terminal. No one-offs forecast.",
+ "interest": [
+  140,
+  150,
+  150
+ ],
+ "_interestLabel": "Interest",
+ "_interestWhy": "FY26 Rs81 cr (FY25 Rs186 cr) fell as SDHI's CIRP debt was prepaid; Q1FY27 Rs34.5 cr with SDHI's Rs1,020 cr NaBFID term loan (NaBFID rate + 1.25%) now in place. Rs140 cr in FY27E, Rs150 cr after as SDHI draws working capital for new builds.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "Consolidated losses in all forecast years, so no tax is booked (the engine books none on losses); minorities' share of losses (about 10% of SDHI's, 37% of Swan LNG's) is not credited, which slightly overstates the loss attributable to owners.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "Rs0.15 a share for FY26 (Rs4.7 cr); nothing assumed while the group reports losses.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "SDHI keeps its 30-Sep-2026 price and the market starts to treat Swan as an operating group: the holding-company discount narrows to 20%, the house convention for listed stakes inside an operating company. SDHI's ramp-up is faster.",
+   "segments": {
+    "ship": {
+     "growthDelta": 10,
+     "marginDelta": 5
+    },
+    "trade": {
+     "marginDelta": 0.3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The discount stays where it was on 30-Sep-2026 (52%: the market keeps refusing to credit SDHI's thinly traded price) and the Jafrabad terminal is written down to half of Swan's share of its book value as the FSRU search drags on. SDHI's ramp-up is slower and losses last longer.",
+   "segments": {
+    "ship": {
+     "growthDelta": -15,
+     "marginDelta": -8
+    },
+    "trade": {
+     "marginDelta": -0.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Swan Defence and Heavy Industries: 89.0% at market",
+    "adj": {
+     "base": 12925,
+     "bull": 12925,
+     "bear": 12925
+    },
+    "metricLabel": "5.27 cr SDHI shares x 89.90% (Hazel Infra) x 99% (Swan's share of Hazel) x Rs2756.6 (NSE close, 30-Sep-2026)",
+    "note": "Listed subsidiary at its 30-Sep-2026 close (house rule for listed stakes). SDHI free float ~10%."
+   },
+   {
+    "name": "Hazel Infra's interest-free loan to SDHI (Swan's 99%)",
+    "adj": {
+     "base": 1693.6,
+     "bull": 1693.6,
+     "bear": 1693.6
+    },
+    "metricLabel": "Rs1,711 cr at Mar-26 (SDHI AR FY26 note 14.3) x 99%",
+    "note": "A claim on SDHI that sits outside SDHI's equity value; carried at book."
+   },
+   {
+    "name": "Veritas (India): 55.01% at market",
+    "adj": {
+     "base": 226.8,
+     "bull": 226.8,
+     "bear": 226.8
+    },
+    "metricLabel": "1.47 cr shares x Rs153.8 (BSE, last weekly close 25-Sep-2026)",
+    "note": "Listed subsidiary (BSE only)."
+   },
+   {
+    "name": "Other businesses at attributable book (Mar-26)",
+    "adj": {
+     "base": 3540.3,
+     "bull": 3540.3,
+     "bear": 2892.9
+    },
+    "metricLabel": "Owners' equity Rs7,536 cr - Swan's share of the shipyard's net assets Rs2,420 cr - 55.01% of Veritas' book Rs1,576 cr; bear: Jafrabad LNG terminal at half of Swan's 63% of Swan LNG's book (-Rs647 cr)",
+    "note": "Jafrabad LNG terminal and the former FSRU company (now SDHI preference shares), real estate, textiles, Ignivis trading, net of the group debt and tax provisions that sit in these businesses."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -5883.5,
+     "bull": -3677.2,
+     "bear": -9223.9
+    },
+    "metricLabel": "Discount x look-through value (base 32%, bull 20%, bear 52%)",
+    "note": "Base: median of Swan's own discount at the quarter-ends since SDHI's Mar-2026 OFS; bull: the 20% house convention for an operating group; bear: the 30-Sep-2026 level."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Swan is a holding company in substance: on 30-Sep-2026 its 89% of SDHI alone was worth more than Swan's whole market value, and the standalone company is a small textile business. Valued as the house values holding companies (GODREJIND, GRASIM): stakes at market, other businesses at book, less a discount derived from the stock's own history."
+    },
+    {
+     "key": "pb",
+     "name": "P/B on consolidated book",
+     "method": "pb",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.6,
+      "bull": 2,
+      "bear": 1.4
+     },
+     "why": "Cross-check only: own one-year-forward P/B since Apr-2021: median 1.6x (25th/75th percentile 1.4x / 2x), 58 points; bull/bear at the 75th/25th percentiles."
+    }
+   ]
+  }
+ }
+}

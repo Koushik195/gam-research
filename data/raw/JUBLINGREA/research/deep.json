@@ -1,0 +1,91 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "pyridine": "Jubilant is the largest seller of pyridine and picolines in the world (~50,000 t, run at 90-95%+); China has ~2.5-3 lakh t and has kept base-pyridine prices under pressure since FY23. Jubilant's answer is to consume more internally (beta-picoline into vitamin B3, derivatives, CDMO) and sell more derivatives, where prices hold (Q4FY26 and Q1FY27 calls).",
+  "nutrition": "Vitamin B3 is a global commodity with few producers (Jubilant global top-2); prices swing with feed demand and Chinese supply (avian and swine flu cut FY23 segment EBITDA by 72%). Choline (B4) gained in Europe after anti-dumping duties on China (Q4FY26 presentation).",
+  "acetyls": "Acetic anhydride and ethyl acetate prices follow acetic acid, i.e. methanol, gas and crude. The 2026 Middle East conflict lifted acetic acid and gave the segment its best quarter in years (Q1FY27); European force-majeure events and plant closures helped share (Q4FY26).",
+  "cdmo": "Agro and pharma innovators are diversifying supply away from China; Indian CDMOs with multi-step chemistry win long contracts (Jubilant's US$300 mn agro contract, Oct-2024). The agro cycle was still weak in 2025-26 ('agro is going through downturn', Q1FY27 call).",
+  "src": "Q4FY23, Q4FY26, Q1FY27 presentations and calls (company.json srcs)"
+ },
+ "peers": {
+  "set": ["SRF", "NAVINFLUOR", "PIIND", "DEEPAKNTR", "VINATIORGA", "CLEAN"],
+  "used": ["SRF", "NAVINFLUOR", "PIIND", "DEEPAKNTR", "VINATIORGA", "CLEAN"],
+  "candidates": ["SRF", "NAVINFLUOR", "PIIND", "AARTIIND", "DEEPAKNTR", "ATUL", "VINATIORGA", "CLEAN", "FLUOROCHEM"],
+  "excluded": {
+   "JUBLINGREA": "The company itself.",
+   "AARTIIND": "Trough-distorted: EPS Rs32.7 (FY22) then Rs15.0 / 11.5 / 9.1 (FY23-FY25), all below half the prior three-year peak (house trough rule); its five-year median and its 33x trailing P/E sit on depressed earnings.",
+   "FLUOROCHEM": "Trough-distorted: EPS Rs121 (FY23) then Rs39.6 / 49.7 / 52.6 (FY24-FY26), below half the peak in all three years; 17 negative or missing P/E points in the window and a 78x trailing P/E.",
+   "ATUL": "Trough year inside the window under the house rule (FY24 EPS Rs109.7 vs half of FY21's Rs221.6 = Rs110.8). Marginal: including it moves the factor from -30.1% to -30.4% (sensitivity row)."
+  },
+  "subsets": {
+   "withAtul": ["SRF", "NAVINFLUOR", "PIIND", "DEEPAKNTR", "VINATIORGA", "CLEAN", "ATUL"],
+   "allNine": ["SRF", "NAVINFLUOR", "PIIND", "AARTIIND", "DEEPAKNTR", "ATUL", "VINATIORGA", "CLEAN", "FLUOROCHEM"],
+   "cdmoAgro": ["PIIND", "NAVINFLUOR", "SRF"]
+  },
+  "context": ["AARTIIND", "ATUL", "FLUOROCHEM", "LXCHEM", "ALKYLAMINE", "HSCL"],
+  "notes": "BRIEF B50 base: the usable names among SRF, NAVINFLUOR, PIIND, AARTIIND, DEEPAKNTR, ATUL, VINATIORGA, CLEAN, FLUOROCHEM (five-year P/E history). No listed Indian pure play in pyridine or B3; brokers (PL, Anand Rathi, Axis) value the segments on their own multiples rather than on a named peer group, so no closer sub-set with three usable names exists. The CDMO/agro-intermediates names (PI, Navin, SRF) are a sensitivity row; Laxmi Organic (LXCHEM, acetyls) is shown for context only. Published sets: NAVINFLUOR, AARTIIND and DEEPAKNTR reports (data/raw/ACUTAAS/research/deep.json peers.chemSetsByReport)."
+ },
+ "street": {
+  "_note": "Latest fundamental note per broker standing on 30-Sep-2026 (Trendlyne research-report list, 4-Dec-2026, filtered to dates on or before 30-Sep-2026). Axis Securities also published a 3-6 month 'Axis Punch' trading idea on 24-Sep-2026 (BUY, Rs705, CMP Rs640) which it says 'may differ from our long-term company recommendations'; shown, not in the median.",
+  "brokers": [
+   { "broker": "Anand Rathi", "date": "2026-07-24", "rating": "BUY", "tp": 980, "method": "SOTP (EV/EBITDA, one-year forward on FY28E)", "multiple": "18x Specialty, 12x Nutrition, 8x Chemical Intermediates (17.5x blended; 30.5x P/E)", "on": "FY28E", "current": true,
+     "eps": { "FY27E": 26.4, "FY28E": 32.1 }, "ebitda": { "FY27E": 790 }, "revenue": { "FY27E": 5681 },
+     "thesis": "FY27 an inflection year as new assets bring operating leverage; Fine Chemicals + CDMO ~66% of Specialty revenue by FY28 with ~Rs1,100 cr of CDMO revenue visibility; risk = CDMO ramp-up delay. FY27E PAT Rs421 cr (EPS derived on 15.93 cr shares); FY28E EPS implied by Rs980 / 30.5x.",
+     "src": "https://insights.dsij.in/markets/reports/report-details/jubilant-ingrevia-ltd/44647" },
+   { "broker": "Axis Securities", "date": "2026-08-24", "rating": "BUY", "tp": 835, "method": "SOTP", "multiple": null, "on": null, "current": true,
+     "eps": { "FY27E": 23.9, "FY28E": 29.7 }, "ebitda": { "FY27E": 772, "FY28E": 921 }, "revenue": { "FY27E": 5441, "FY28E": 6307 },
+     "thesis": "Structural shift from product-led intermediates to a customer-centric specialty and CDMO partner; FY26 net debt -11%, FCF +58%. Risks: price deflation in intermediates, feedstock costs, ramp-up of new capacity, funnel conversion.",
+     "src": "https://insights.dsij.in/markets/reports/report-details/jubilant-ingrevia-ltd/45356" },
+   { "broker": "Prabhudas Lilladher", "date": "2026-07-24", "rating": "HOLD", "tp": 711, "method": "SOTP (EV/EBITDA on FY28E)", "multiple": "16x Specialty, 9x Nutrition, 5x Chemical Intermediates, 6x unallocated (27x FY28E P/E)", "on": "FY28E", "current": true,
+     "eps": { "FY27E": 22.8, "FY28E": 26.2 }, "ebitda": { "FY27E": 700, "FY28E": 794 }, "revenue": { "FY27E": 5132, "FY28E": 5479 },
+     "thesis": "Q1 in line; acetyl prices a near-term tailwind that could reverse; limited visibility on incremental agro-CDMO orders; pyridine prices under Chinese pressure. Trades at 28x FY28E.",
+     "src": "https://plindia.com/ResReport/JUBLINGR-24-7-26-PL.pdf" },
+   { "broker": "Axis Securities (Axis Punch)", "date": "2026-09-24", "rating": "BUY", "tp": 705, "method": "SOTP", "multiple": null, "on": null, "current": false,
+     "eps": { "FY27E": 23.9, "FY28E": 29.7 }, "thesis": "3-6 month trading idea at Rs640 (10% upside): broad-based recovery, CDMO scale-up, MPP commissioning.",
+     "src": "https://simplehai.axisdirect.in/images/2024/Jubilant-Ingrevia-Ltd---Axis-Punch---24092026.pdf" },
+   { "broker": "Prabhudas Lilladher", "date": "2026-05-27", "rating": "REDUCE", "tp": 647, "method": "SOTP", "current": false, "thesis": "Post-Q4FY26; superseded on 24-Jul-2026.", "src": "https://plindia.com/ResReport/JUBLINGR-27-5-26-PL.pdf" },
+   { "broker": "Anand Rathi", "date": "2026-07-01", "rating": "BUY", "tp": 975, "method": "SOTP", "current": false, "thesis": "After the 30-Jun-2026 Bharuch analyst day; superseded on 24-Jul-2026.", "src": "https://trendlyne.com/research-reports/stock/450809/JUBLINGREA/jubilant-ingrevia-ltd" }
+  ]
+ },
+ "ownership": {
+  "asOf": "Jun-2026", "promoter": 45.22, "fii": 6.49, "dii": 24.98, "mf": 22.39, "public": 22.3, "others": 0.98, "shareholders": 110949,
+  "named": [["Rekha Jhunjhunwala", 2.97, "Mar-2026 (47.36 lakh shares; DSIJ, 2-Jul-2026)"]],
+  "pledge": "Promoter shares pledged: 7.64% of the promoter holding at Mar-2026, 9.30% at Jun-2026 (Trendlyne shareholding page, from the BSE pattern).",
+  "trend": "Promoters flat at 45.22% since listing (Bhartia family, mostly through trusts). Domestic institutions rose from 21.81% (Jun-25) to 24.98% (Jun-26), mutual funds 22.39%; foreign funds 5.96-6.96%. Shareholders fell from 1.26 lakh (Sep-25) to 1.11 lakh (Jun-26).",
+  "src": "BSE shareholding pattern via Screener.in (quarterly to Jun-2026); AR FY26 (category-wise, Mar-2026); Trendlyne (pledge, MF total); DSIJ (Rekha Jhunjhunwala)"
+ },
+ "moat": {
+  "verdict": "Narrow, and only in parts: global scale and backward integration in pyridine/picolines (into B3) and a strong Indian share in acetic anhydride are real cost advantages, but both sell commodity-like products whose prices are set by Chinese capacity and acetic acid. The CDMO business has customer stickiness (multi-year contracts, qualified plants) but is young. Returns (ROE 9-11% in FY24-26) are below the cost of equity, which says the moat has not yet shown up in the numbers.",
+  "src": "GAM Research"
+ },
+ "critiques": [
+  "Targets keep moving: Pinnacle 345 (May-2024) promised 3x revenue and 4x EBITDA in five years; two years in, EBITDA is +33% (FY24-26) and management now says 'by FY30 ... organically to the ranges' with pricing 'the big assumption'.",
+  "The CDMO showcase is lumpy: the innovator paused part of the first quarter's volume after raw-material prices rose; the 'full protection' clause covers EBITDA, not revenue, and its terms are not disclosed.",
+  "Q1FY27's jump came mostly from Chemical Intermediates (+Rs40 cr of the Rs56 cr YoY EBITDA gain), a price shock from the Gulf conflict, while Specialty margin slipped to 26%.",
+  "Other income (~Rs39 cr) is mostly cross-charges to Bhartia-group companies: recurring but related-party.",
+  "Promoter pledges rose from 7.64% to 9.30% of the promoter holding in Mar-Jun 2026."
+ ],
+ "stockEvents": [
+  ["2021-03-19", "Listed after the demerger at Rs268.7 (weekly close)"],
+  ["2021-10-14", "Post-listing peak Rs793 in the 2021 chemicals boom"],
+  ["2023-03-31", "Low Rs360 as FY23-24 earnings halved"],
+  ["2024-12-13", "Rs833 after the agro-CDMO contract and Pinnacle"],
+  ["2026-03-27", "52-week low Rs558 (Gulf conflict, chemicals sell-off)"],
+  ["2026-05-08", "52-week high Rs743 (weekly close)"],
+  ["2026-09-30", "As-of close Rs653.2"]
+ ],
+ "gaps": [
+  "Named shareholders at Jun-2026 (promoter trusts, mutual-fund schemes) not retrieved from a dated filing; only Mar-2026 Rekha Jhunjhunwala (2.97%) is cited.",
+  "Anand Rathi 24-Jul-2026 note read through DSIJ's summary (PDF behind a login): FY28E EPS (~Rs32) is derived from Rs980 / 30.5x; FY28E revenue/EBITDA not given.",
+  "Axis Securities 24-Aug-2026 note read through DSIJ's summary: segment multiples not available.",
+  "No disclosure of CDMO revenue, the agro contract's annual volumes or the 'full protection' terms; pyridine captive share not disclosed.",
+  "Five-year term of the US$300 mn contract appears only in secondary sources; the Oct-2024 filing says 'over a period of next few years'.",
+  "GAM Research primer for JUBLINGREA was refreshed on 13-Oct-2026 (after the as-of date) and was not used."
+ ],
+ "conflicts": [
+  "Other income FY26: company Rs40.5 cr vs Screener Rs27 cr (Screener nets the Rs13 cr exceptional labour-code charge). We use the company figure for forecasts.",
+  "Q3FY26 unallocated: -Rs17 cr in the Q3FY26 deck, -Rs30 cr in the Q4FY26 deck (the latter includes the exceptional). We use -Rs17 cr.",
+  "EBITDA definitions: the company's (and guidance's) EBITDA includes other income (FY26 Rs607 cr); Screener's and ours exclude it (Rs568 cr).",
+  "Axis has two live targets in Sep-2026: Rs835 (fundamental, 24-Aug) and Rs705 (Axis Punch, 24-Sep)."
+ ]
+}

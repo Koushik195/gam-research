@@ -1,0 +1,254 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for NMDC Steel (standalone, Rs crore; no subsidiaries). One segment: iron and steel (HR coil, pig iron, by-products). Revenue = HR coil sales volume x revenue per tonne of HR coil (pig iron and by-products inside) and EBITDA = volume x EBITDA per tonne on Screener's basis (operating profit before other income): the build in `steelBuild`, checked against the model in NSLNISP.ctx.js. `otherTreasury` moves the Rs6,360 cr owed to NMDC (ore dues and the demerger liability) out of working capital into net debt and counts the deferred tax asset (Rs1,581 cr) as a cash-like asset because the model charges full cash tax. Valued on EV/EBITDA (Sep-28E EBITDA x derived multiple, less adjusted net debt at Sep-27E), as the steel set in JSWSTEEL.ctx.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "steel",
+   "name": "Iron and steel (Nagarnar plant)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 13642,
+   "growth": [
+    11.0174,
+    1.5929,
+    2.1545
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    12.0172,
+    13.0474,
+    13.5993
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = HR coil sales x revenue per tonne of HR coil (steelBuild). FY27E Rs15,145 cr: 2.60 MT of coil at ~Rs51,000/t (FY26 Rs47,291; HR coil at a multi-year high in Aug-Sep 2026), ~0.45 MT of pig iron at ~Rs33,000/t and ~Rs400 cr of by-products. FY28E Rs15,386 cr and FY29E Rs15,718 cr: more coil (2.75 / 2.85 MT), less pig iron (0.38 / 0.33 MT), coil at ~Rs50,000/t as prices ease.",
+   "_marginWhy": "EBITDA per tonne of HR coil sold (Screener basis): Rs6,184 in FY26 (9MFY26 ~Rs4,100; Q4FY26 ~Rs11,200 on 0.72 MT, unexplained), a loss in FY24-25. Q1FY27 EBITDA Rs400 cr on undisclosed volume. FY27E Rs7,000: Q1 plus ~Rs473 cr a quarter for Q2-Q4 (coil prices up in Aug-Sep, coking coal easing from the Q1 spike). FY28E Rs7,300 and FY29E Rs7,500: more hot metal goes to coil instead of pig iron, energy and coke rates improve and fixed costs spread, while steel prices ease as the safeguard duty steps down and new flat capacity arrives. Crisil (20-Aug-2026) expects interest cover of 3-4x, i.e. EBITDA of roughly Rs1,500-2,000 cr a year; we are at the top of that range by FY28E."
+  }
+ ],
+ "steelBuild": {
+  "_note": "Volume = HR coil sales (MT); revenue per tonne = total revenue / HR coil tonnes (pig iron and by-products inside); EBITDA per tonne = Screener operating profit / HR coil tonnes. Checked against the segment in NSLNISP.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "salesMt": 2.4547,
+   "revenue": 13642,
+   "ebitda": 1518
+  },
+  "volume": [
+   2.6,
+   2.75,
+   2.85
+  ],
+  "nsr": [
+   58250,
+   55950,
+   55150
+  ],
+  "ebitdaPerTonne": [
+   7000,
+   7300,
+   7500
+  ],
+  "revenue": [
+   15145,
+   15386,
+   15718
+  ],
+  "ebitda": [
+   1820,
+   2008,
+   2138
+  ],
+  "pigIronMt": [
+   0.45,
+   0.38,
+   0.33
+  ],
+  "hrcPerT": [
+   51000,
+   50000,
+   50000
+  ],
+  "_volWhy": "FY26: 2.32 MT of coil made, 2.45 MT sold (stock run down), 3.07 MT of hot metal (blast furnace full), 0.51 MT of pig iron sold. Capacity 3 MTPA of steel; hot strip mill 2.9 MTPA; Crisil: utilisation ~89% in Q4FY26 and the steel melting shop has headroom. FY27E 2.60 MT (+6%; no stock release this year), FY28E 2.75 MT, FY29E 2.85 MT (near the mill limit). Management gives no guidance.",
+  "_nsrWhy": "Revenue per tonne of coil sold: Rs55,575 in FY26 (coil Rs47,291/t; pig iron Rs1,631 cr; by-products Rs402 cr). FY27E Rs58,250; FY28E Rs55,950; FY29E Rs55,150 (pig iron share falls).",
+  "_eptWhy": "See _marginWhy on the segment: Rs7,000 / 7,300 / 7,500 per tonne."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None (segment EBITDA is Screener's operating profit)",
+ "_unallocWhy": "The build is on Screener's basis, so no bridge is needed.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  350,
+  400,
+  400
+ ],
+ "_capexWhy": "Fixed assets purchased Rs428 cr in FY25 and Rs271 cr in FY26 (Screener); capital commitments Rs243 cr at Mar-26; Crisil (20-Aug-2026): no major capex planned. We assume Rs350-400 cr a year of sustaining and balancing capex. Capital creditors of Rs1,252 cr (many under arbitration) stay in working capital.",
+ "depRateOnGrossBlock": 4.35,
+ "_depWhy": "Depreciation Rs1,042 cr in FY26 and Rs242 cr in Q1FY27 (Rs968 cr annualised) on a gross block of ~Rs22,000 cr: 4.35% gives ~Rs970-1,000 cr a year.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "NMDC Steel is a net borrower, so other income is built from its parts, not a yield on net cash.",
+ "otherIncome": [
+  110,
+  85,
+  85
+ ],
+ "_otherIncomeWhy": "Other income Rs72 cr in FY25 and Rs86 cr in FY26 (AR FY26 note 2.19: interest on bank deposits Rs62 cr, other interest Rs7 cr, other Rs17 cr); TTM to Jun-26 Rs109 cr; Q1FY27 Rs43 cr. FY27E Rs110 cr = Q1 plus ~Rs22 cr a quarter; Rs85 cr a year after (~Rs800 cr of deposits at ~7.5% plus ~Rs25 cr).",
+ "otherTreasury": {
+  "base": -4779,
+  "label": "Dues to NMDC treated as debt (ore dues and demerger liability), net of the deferred tax asset",
+  "_why": "At 31-Mar-2026 NMDC Steel owed NMDC Rs4,508 cr for iron ore (about 1.4 years of purchases; Rs1,396 cr at Mar-24) and Rs1,851 cr of demerger liability (AR FY26 note 2.30.5): Rs6,360 cr that a buyer would have to repay, so we count it as debt. The model charges tax at 25.2% in cash, but tax losses mean little cash tax for years; the deferred tax asset (Rs1,581 cr) is therefore counted as a cash-like asset at book. Net: -Rs4,779 cr."
+ },
+ "interest": [
+  500,
+  450,
+  400
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs652 cr in FY25, Rs487 cr in FY26 (term loan Rs310 cr, working-capital loans Rs131 cr, NCDs Rs19 cr, bill discounting Rs26 cr), Rs126 cr in Q1FY27 (borrowings up Rs454 cr; a full quarter of bill discounting). FY27E Rs500 cr; FY28E Rs450 cr and FY29E Rs400 cr as the term loan is repaid (Rs450 cr in FY27, Rs615 cr in FY28; Crisil). No interest is charged on overdue dues to NMDC (AR FY26 note 2.32.11).",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "New-regime rate 25.17%. The charge is deferred tax (FY26 22.5% of pre-tax profit; Q1FY27 31.7%); little cash tax is due while tax losses last (deferred tax asset Rs1,581 cr).",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend since listing; losses of ~Rs3,900 cr in FY24-25 have to be recovered first and cash goes to the term loan and NMDC dues.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.76,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 5,
+  "fadeMarginTo": 12.5,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity 13.1% (beta 1.1: a single-plant, state-owned cyclical); post-tax cost of debt 6.3% (8.4% term loan x (1 - 25.2%)); debt 30% of capital: WACC ~11.1%. Beta 0.76 gives 11.06%.",
+  "_tgWhy": "5%, the low end of the house range: one plant near capacity; growth after FY29E is mostly price.",
+  "_fadeGrowthWhy": "Revenue growth fades to 5% (price plus small debottlenecking).",
+  "_fadeMarginWhy": "EBITDA margin fades to 12.5% (FY26 11.1%; FY28-29E 13.0-13.6%): no captive ore and imported coal cap the margin below JSW Steel or Jindal Steel.",
+  "_fadeCapexWhy": "Capex rises from ~2.5% of revenue to 5% as the plant ages and growth needs debottlenecking."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "HR coil prices hold near the Sep-2026 level with the safeguard and anti-dumping duties in place, coking coal eases and the plant runs full: EBITDA per tonne ~₹8,400-8,900. The market pays the stock's own forward multiple (no sector discount), as it would if the stake sale moved.",
+   "fadeMarginTo": 14.5,
+   "segments": {
+    "steel": {
+     "marginDelta": 2.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Imports return as the safeguard duty steps down and new flat capacity arrives, coking coal stays high and the plant has outages: EBITDA per tonne ~₹5,500-5,900, below FY26. The stake sale stays stalled and the stock trades at its lower-quartile multiple.",
+   "fadeMarginTo": 10,
+   "segments": {
+    "steel": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Steel operations (EBITDA, Screener basis)",
+    "seg": "steel",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 10,
+     "bull": 12,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2024 (EV = market value + bank debt − cash + dues to NMDC − deferred tax asset; forward FY24 and FY25 were loss years and are left out): median 11.8x, × the steel peers' move against their medians over the same window (JSW Steel −15.9%, Tata Steel −20.4%, SAIL −2.7%, Jindal Stainless −11.4%; median −13.6%; Jindal Steel and Lloyds Metals excluded) = 10.2x → 10x (bull 12x = own median; bear 9.5x = 25th percentile 11.0x × move)."
+   },
+   {
+    "name": "Less: adjusted net debt at Sep-27E (dues to NMDC in, deferred tax asset out)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: bank borrowings less cash, plus dues to NMDC, less the deferred tax asset",
+    "note": "Model forecast"
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values steel (EV/EBITDA on FY28E); no broker covers NMDC Steel. EBITDA on Sep-28E × 10x, less adjusted net debt at Sep-27E (dues to NMDC counted as debt, deferred tax asset as a cash-like asset). Own one-year-forward EV/EBITDA since 1-Apr-2024 (EV = market value + bank debt − cash + dues to NMDC − deferred tax asset; forward FY24 and FY25 were loss years and are left out): median 11.8x, × the steel peers' move against their medians over the same window (JSW Steel −15.9%, Tata Steel −20.4%, SAIL −2.7%, Jindal Stainless −11.4%; median −13.6%; Jindal Steel and Lloyds Metals excluded) = 10.2x → 10x (bull 12x = own median; bear 9.5x = 25th percentile 11.0x × move)."
+    },
+    {
+     "key": "peer",
+     "name": "EV/EBITDA at steel peers' multiple",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 8.5,
+      "bull": 9.5,
+      "bear": 6
+     },
+     "why": "Relative cross-check: NMDC Steel at the multiples our house rule gives the listed steel names (JSW Steel 9x, Tata Steel 7.5x, Jindal Steel 8x, SAIL 6x, Jindal Stainless 9.5x, Lloyds Metals 9x): median 8.5x Sep-28E EBITDA (bull 9.5x, the highest; bear 6x, SAIL's, the other state-owned steelmaker), less adjusted net debt. P/E is not usable: losses to FY25 and EPS of ₹0.2 in FY26."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "10-year FCFF at an 11.1% WACC, terminal growth 5%, EBITDA margin fading to 12.5% and capex to 5% of revenue; less adjusted net debt (dues to NMDC in, deferred tax asset out)."
+    }
+   ]
+  }
+ }
+}

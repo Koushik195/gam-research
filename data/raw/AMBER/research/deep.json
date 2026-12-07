@@ -1,0 +1,195 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "rac": "Room ACs: ~12% household penetration (AR FY26); industry largely flat in FY26 after a weak summer (Q4FY26 call), expected +12-15% in FY27 (Q1FY27 call). GST cut from 28% to 18% from Sep-2025. Brands make most ACs in-house; contract makers (Amber, PG Electroplast, EPACK, Dixon) build the rest and supply components to both.",
+  "ems": "Indian electronics consumption ~US$185 bn, ~US$300 bn by FY30 on a business-as-usual view; addressable market for PCBs, PCB assembly and power electronics ~US$16-17 bn, ~US$35-40 bn by FY30 (management, Q1FY27 call). Bare PCBs and laminates are import-dependent; the ECMS scheme pays capex support (Ascent-K: ~48% on plant and machinery from ECMS plus ~42% from UP, with a lag of 5-6 years; Q4FY26 call).",
+  "rail": "Railway HVAC, doors, gangways and pantry for Indian Railways (fixed-price tenders) and metros, defence, bus and data-centre HVAC (price-variation clauses). Sidwal order book Rs2,750 cr+ (Q1FY27 presentation).",
+  "src": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6c6e5825-804b-4323-aa05-34161bc4def2.pdf",
+  "published": "2026-08-19"
+ },
+ "peers": {
+  "_rule": "Electronics manufacturing set fixed in tools/authoring/DIXON.ctx.js (BRIEF B42: DIXON, AMBER, PGEL, KAYNES, SYRMA). For a report on AMBER the natural set is DIXON, PGEL, KAYNES, SYRMA. Thin-peer rule: fewer than three have a usable five-year P/E history, so the set is widened to the appliances and electricals set fixed in LGEINDIA.ctx.js and the full widened set is used; sub-sets are sensitivity rows only.",
+  "set": [
+   "DIXON",
+   "PGEL",
+   "KAYNES",
+   "SYRMA",
+   "HAVELLS",
+   "BLUESTARCO",
+   "WHIRLPOOL",
+   "POLYCAB",
+   "VOLTAS",
+   "CROMPTON"
+  ],
+  "used": [
+   "PGEL",
+   "HAVELLS",
+   "BLUESTARCO",
+   "WHIRLPOOL",
+   "POLYCAB"
+  ],
+  "excluded": {
+   "DIXON": "one-off gains: reported trailing EPS includes Aditya Infotech fair-value gains (Rs665 cr in FY26, Rs519 cr in Q1FY27), so its 42.8x trailing P/E is not comparable with its own history (the DIXON report shows adjusted EPS)",
+   "KAYNES": "listed Nov-2022: no five-year P/E history (Screener series starts 25-Nov-2022)",
+   "SYRMA": "listed Aug-2022: no five-year P/E history (series starts 26-Aug-2022)",
+   "VOLTAS": "trough earnings (FY26 EPS Rs11.4 below half of FY25's Rs25.4), as in LGEINDIA.ctx.js and DIXON.ctx.js",
+   "CROMPTON": "Rs531 cr net loss in Q4FY26: no meaningful trailing P/E, as in LGEINDIA.ctx.js"
+  },
+  "notInSet": "AMBER itself; LGEINDIA (listed Oct-2025); EPACK Durable (no screener file in the library; short listed history).",
+  "note": "Trailing P/E from each peer's Screener file, scaled to the 30-Sep-2026 NSE close (tools/authoring/asof-peers.js); five-year medians from 30-Sep-2021 (sector-factor.js method). The used set and its -8.1% move are the same as in the DIXON report."
+ },
+ "street": {
+  "_note": "Notes published after the Q1FY27 results (14-Aug-2026) and on or before 30-Sep-2026; one row per broker (latest note). EPS are each broker's own (adjusted, after minorities where stated); all include Oppo phones from FY28.",
+  "brokers": [
+   {
+    "broker": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "tp": 9244,
+    "method": "SOTP",
+    "multiple": "23x EV/EBITDA (Consumer Durables)",
+    "on": "Mar-28E",
+    "date": "2026-08-15",
+    "current": true,
+    "thesis": "SOTP implies 21x EV/EBITDA and 46x Mar-28E EPS; margin pressure temporary; FY26-28E revenue/EBITDA/PAT CAGR 42%/33%/80%",
+    "eps": {
+     "FY27E": 142.4,
+     "FY28E": 201.2
+    },
+    "src": "https://plindia.com/ResReport/AMBER-15-8-26-PL.pdf"
+   },
+   {
+    "broker": "Motilal Oswal",
+    "rating": "BUY",
+    "tp": 8250,
+    "method": "DCF",
+    "multiple": "two-year-forward DCF",
+    "on": "–",
+    "date": "2026-08-16",
+    "current": true,
+    "thesis": "Mixed quarter; estimates cut 14%/2% for FY27/28; Oppo 7-8 mn phones FY28, 14-15 mn FY29; revenue/EBITDA CAGR 39%/32% FY26-29",
+    "eps": {
+     "FY27E": 106.7,
+     "FY28E": 182,
+     "FY29E": 269.3
+    },
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/33ede444_AMBER-20260816-MOFSL-RU-PG014.pdf"
+   },
+   {
+    "broker": "Aditya Birla Money",
+    "rating": "BUY",
+    "tp": 8550,
+    "method": null,
+    "multiple": null,
+    "on": null,
+    "date": "2026-08-16",
+    "current": true,
+    "thesis": "Post-Q1 Buy (Trendlyne listing; report not read)",
+    "src": "https://trendlyne.com/research-reports/stock/73518/AMBER/amber-enterprises-india-ltd"
+   },
+   {
+    "broker": "ICICI Direct",
+    "rating": "BUY",
+    "tp": 8500,
+    "method": "P/E",
+    "multiple": "43x",
+    "on": "FY28E",
+    "date": "2026-08-17",
+    "current": true,
+    "thesis": "Diversification away from RACs (to ~47% of revenue by FY28E); Oppo, Rs4,300 cr PCB capex; headwinds transitory",
+    "eps": {
+     "FY27E": 110.3,
+     "FY28E": 198.3
+    },
+    "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_amberenterprises_q1fy27.pdf"
+   },
+   {
+    "broker": "BOB Capital",
+    "rating": "BUY",
+    "tp": 8500,
+    "method": "P/E",
+    "multiple": "40x",
+    "on": "Jun-28E",
+    "date": "2026-08-17",
+    "current": true,
+    "thesis": "Electronics offsets slower Consumer Durables; railway margins compress; EBITDA cut 3-4% (TP from Rs9,300)",
+    "eps": {
+     "FY27E": 138.8,
+     "FY28E": 199.8,
+     "FY29E": 252.8
+    },
+    "src": "https://www.barodaetrade.com/Reports/AmberEnterprises-Q1FY27ResultReview17Aug26-Research.pdf"
+   },
+   {
+    "broker": "Kotak Neo (Kotak Securities)",
+    "rating": "BUY",
+    "tp": 8600,
+    "method": "DCF",
+    "multiple": "13x EV/EBITDA (as stated)",
+    "on": "Mar-28E",
+    "date": "2026-08-17",
+    "current": true,
+    "thesis": "Margin beat, revenue ~10% below estimate; revenue CAGR 45% FY26-29E (Electronics 93%); watch PCB margins and Hosur commissioning",
+    "src": "https://www.kotakneo.com/news/stocks/buy-amber-enterprises-target-of-rs-8600-kotak-neo-research/"
+   }
+  ]
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "promoter": 38.09,
+  "fii": 20.47,
+  "dii": 30.54,
+  "public": 10.88,
+  "shareholders": 119692,
+  "named": "Promoters Jasbir Singh 20.06% and Daljit Singh 17.26% (Mar-2026, AR FY26 note 20); no pledge.",
+  "trend": "Promoters 40.31% (Dec-23) to 38.09% (Jun-26), diluted by the Sep-2025 QIP; FIIs 30.61% (Sep-25) to 20.47%; DIIs 14.67% (Dec-23) to 30.54%; shareholders 78,144 (Dec-23) to 1,19,692.",
+  "src": "BSE shareholding pattern via Screener.in; AR FY26"
+ },
+ "moat": [
+  [
+   "Scale in outsourced RACs and components",
+   "Largest contract RAC maker; ~70% of the bill of materials in-house; 5.5 mn+ boxes a year",
+   "Real but contestable: PG Electroplast, EPACK and Dixon add capacity and brands keep most volume in-house"
+  ],
+  [
+   "Customer relationships",
+   "Serves most Indian and global AC brands, so it is neutral to which brand wins",
+   "Sticky (tooling, qualification) but brands dual-source and pass costs with a quarter's lag"
+  ],
+  [
+   "Electronics depth (PCBs, industrial)",
+   "Bare PCBs (Ascent, Shogini), PLCs/HMIs (Unitronics), power electronics (Power-One), HDI PCBs with Korea Circuit",
+   "Potentially the best moat; still being built with Rs4,700 cr of PCB capex and ECMS subsidies"
+  ],
+  [
+   "Railway sub-systems",
+   "Sidwal: ~35,000 train AC units installed; RDSO approvals; Rs2,750 cr order book",
+   "Approvals are a barrier, but Indian Railways tenders are fixed-price and margins fell from 23.5% (FY23) to 11.3% (Q1FY27)"
+  ]
+ ],
+ "critiques": [
+  "Profit has not kept up with revenue: revenue tripled from FY22 to FY26 but adjusted profit to owners went from Rs109 cr to Rs289 cr while equity rose from Rs1,735 cr to Rs4,372 cr; ROE was ~4-11% in FY24-26.",
+  "Minorities now take a large share: IL JIN (the electronics hub) is ~40% owned by others after Rs1,750 cr of private-equity money in Sep-2025, Unitronics ~50% and Power-One 40%; brokers forecasting 8-11% minority leakage may be too low.",
+  "The Oppo phone business adds revenue, not much profit: management guides 1.5-2% EBITDA on a sale basis; how revenue is booked (sale or job work) and in which entity is undecided.",
+  "Capital-heavy turn: PCB plants turn assets ~0.8-1x (management), FY27-28 capex Rs1,800-2,000 cr a year, and net debt rose to Rs1,225 cr in Jun-2026 from Rs511 cr in Mar-2026.",
+  "Accounting noise every year: Shivaliks/Firema losses and write-off (~Rs140 cr), a Rs123 cr exceptional loss on the Ascent put, PPA inventory charges, and a first-ever qualified consolidated audit opinion for FY26.",
+  "Consumer Durables is seasonal and weather-driven: FY26 RAC industry was flat; the Jul-2026 BEE tonnage-label change left mixed channel inventory into Diwali."
+ ],
+ "gaps": [
+  "Exact share count at 30-Sep-2026: 3,51,91,667 at Mar-2026 (AR); PL shows 35.27 mn in Aug-2026 (ESOP allotments). We use 3.526 cr (FY26 profit to owners / EPS).",
+  "Names of the private-equity investors in IL JIN (Rs1,750 cr, Sep-2025) not in the material we read; diluted minority share (~39-40%) is from the Q1FY27 call.",
+  "Adjusted minority interest for Q1FY27 not given by the company (CFO to revert); our ~Rs26-30 cr estimate assumes the Rs123 cr exceptional sat wholly in IL JIN.",
+  "Oppo economics: revenue per phone and booking entity undecided as of the Q1FY27 call; we assume ~Rs11,000 a phone on a sale basis (near the level implied by Motilal Oswal's FY28E Electronics revenue) and 1.8-2.0% EBITDA (management 1.5-2%).",
+  "IL JIN fire (Aug-2026): loss assessment and insurance claim not disclosed by 30-Sep-2026.",
+  "IL JIN fund-raise of up to Rs5,000 cr (board enabling resolution, Jul-2026): size, form and timing unknown; not modelled.",
+  "Aditya Birla Money: method and EPS not available (Trendlyne listing only). Kotak Neo: EPS not published in the summary; its method is described as DCF and 13x EV/EBITDA Mar-28E.",
+  "Named institutional holders at Jun-2026 not retrieved; category totals only.",
+  "Company divisional data are \"not comparable with published segment results\"; FY22 divisional split is from Motilal Oswal (company data)."
+ ],
+ "conflicts": [
+  "Q1FY27 exceptional loss: company presentation Rs123 cr (note 12, Ascent put liability vs consideration for the extra 37.5%, per PL/MOSL); BOB Capital attributes it to the IL JIN fire. We follow the company and PL.",
+  "Q1FY27 adjusted PAT: company Rs126 cr (before minorities); PL Rs145 cr and BOB Rs180 cr (different treatment of minorities and PPA). We use the company figure and our own minority estimate.",
+  "Railway Q1FY25 revenue: Rs95 cr in the Q1FY26 presentation vs Rs104 cr in the Q1FY27 presentation. We use Rs95 cr (sums to reported revenue).",
+  "Railway margin guidance: 16-17% (Q4FY26 call, May) vs 15-16% (Q1FY27 call, Aug). We use the later guidance.",
+  "Net debt Mar-2026: company Rs511 cr (cash and bank deposits Rs1,795 cr vs borrowings Rs2,306 cr, excluding leases); Screener basis Rs2,198 cr (borrowings incl. leases Rs2,702 cr less cash and investments Rs504 cr; bank deposits of Rs1,329 cr sit in other financial assets)."
+ ]
+}

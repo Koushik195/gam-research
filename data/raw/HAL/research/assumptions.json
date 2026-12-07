@@ -1,0 +1,52 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Hindustan Aeronautics (consolidated, Rs crore). HAL reports one segment, so the model is single-segment (revenue growth x EBITDA margin on Screener's basis, i.e. before other income); the revenue build by line (manufacturing of new aircraft and engines, repair & overhaul incl. spares, design/exports/other) is in businessLines and the authoring script checks that it sums to model revenue. Customer advances keep operating working capital negative (FY26 -53% of revenue); the engine holds that ratio. Cash and deposits (Rs 46,197 cr at Mar-26) are inside Screener's cash line, so no otherTreasury is needed. Valued on P/E, as the street does.",
+ "years": ["FY27E", "FY28E", "FY29E"],
+ "roll": ["FY28E", "FY29E", 0.5],
+ "businessLines": {
+  "_why": "Revenue by line (Rs crore). FY26 from the Q4FY26 call (manufacturing Rs 9,227 cr, ROH incl. spares Rs 20,524 cr); other = revenue from operations less both (design & development, exports, other operating revenue). Sum = model revenue (checked by HAL.research.js).",
+  "FY26": { "mfg": 9227, "roh": 20524, "other": 3338 },
+  "FY27E": { "mfg": 11800, "roh": 21350, "other": 3600 },
+  "FY28E": { "mfg": 16500, "roh": 22400, "other": 3800 },
+  "FY29E": { "mfg": 22000, "roh": 23700, "other": 4000 },
+  "_mfgWhy": "FY27 +28%: management expects ~20 HTT-40 trainers, the last 15 RD-33 engines, 32-35 AL-31FP engines a year and the remaining ALH; Tejas Mk1A deliveries were guided at ~20 but had not started by 30-Sep-2026, so we assume few (brokers: JM 12, Jefferies 5-10). FY28 +40% and FY29 +33%: Tejas Mk1A towards 20-24 a year as GE supply normalises (ICICI Direct: 30 engines in FY28), the first Su-30MKI (1 in FY28, 11 in FY29 per contract) and LCH Prachand from FY28. Manufacturing reaches 44% of revenue by FY29 (management: toward 50-50).",
+  "_rohWhy": "FY26 ROH was flat (spares fell Rs 500-600 cr; no new platforms added); management expects growth as Tejas and LCH fleets come up for overhaul. +4% / +5% / +6%, below the 8-10% management talked of in 2024.",
+  "_otherWhy": "Design & development, exports (Rs 501 cr in FY26) and other operating revenue; grows ~5-8% a year."
+ },
+ "revenueGrowth": [11.0641, 16.1905, 16.3934],
+ "_revenueWhy": "Sum of the business lines: FY27E Rs 36,750 cr (+11%, inside management's 10-12% 'minimum'; Q1 +14%), FY28E Rs 42,700 cr (+16%), FY29E Rs 49,700 cr (+16%). Brokers: ICICI Direct ~16% CAGR FY26-28E, Nuvama 14% CAGR, JM Financial 25% CAGR FY26-29E.",
+ "ebitdaMargin": [29, 28.5, 28],
+ "_marginWhy": "Screener basis (before other income): FY24 32.1%, FY25 31.1%, FY26 29.6% (helped by Rs 1,067 cr of provision reversals), Q1FY27 27.7%. Management guides 'around 30-31%' and says ROH earns a little more than manufacturing; as manufacturing rises from 28% to ~44% of revenue we fade 50bp a year. Nuvama: 30% by FY28E; JM: gross margin falling 55.5% to 51.5% FY27-29E.",
+ "capex": [3000, 3200, 3200],
+ "_capexWhy": "FY26 Rs 2,465 cr (AR; Rs 2,549 cr on Screener's cash flow). Management plans ~Rs 12,000 cr by 2030 for Tejas Mk2, GE F414 engine production, IMRH and SSLV facilities on top of routine capex (InCred: ~Rs 15,000 cr capex ramp).",
+ "depRateOnGrossBlock": 7,
+ "_depWhy": "FY26 depreciation Rs 1,355 cr = 7.0% of average gross block (Rs 19,345 cr, Screener); TTM Rs 1,506 cr. The engine adds capex to the gross block at once (CWIP Rs 3,313 cr held flat), which roughly offsets the higher rate on new plant.",
+ "treasuryYield": [7, 6.75, 6.5],
+ "_treasuryWhy": "Applied to the opening net cash (engine). FY26 interest on deposits Rs 2,968 cr on average cash of ~Rs 42,190 cr = 7.0% (AR note 37); because cash keeps growing within each year, 7% on the opening balance is ~6.5% on the average. We step it down with deposit rates. FY27E other income ~Rs 3,960 cr vs TTM Rs 3,898 cr (FY26 Rs 3,743 cr less Q1FY26 Rs 757 cr plus Q1FY27 Rs 912 cr).",
+ "otherIncome": [600, 600, 600],
+ "_otherIncomeWhy": "Non-treasury other income: FY26 Rs 775 cr (Screener other income Rs 3,743 cr less Rs 2,968 cr of deposit interest: miscellaneous Rs 583 cr, other deposits Rs 119 cr, JV share Rs 44 cr, fair-value gains Rs 27 cr); FY25 Rs 627 cr incl. Rs 195 cr of interest on a tax refund. Held at Rs 600 cr.",
+ "interest": [20, 20, 20],
+ "_interestLabel": "Interest cost (leases, customer-advance interest and other)",
+ "_interestWhy": "No borrowings; finance cost Rs 6 cr in FY26 (company) and Rs 24 cr on Screener's basis; Q1FY27 nil.",
+ "taxRate": [25, 25, 25],
+ "_taxWhy": "FY26 effective rate 25.0% (Rs 3,036 cr on Rs 12,152 cr); new-regime rate 25.17%.",
+ "payout": [33, 33, 33],
+ "_payoutWhy": "FY26 Rs 45/share = 33% of EPS; DIPAM requires at least 30% of PAT or 4% of net worth, whichever is higher (4% of FY26 net worth is ~Rs 1,640 cr, below 30% of profit).",
+ "dcf": {
+  "rf": 6.5, "erp": 6, "beta": 0.9, "terminalGrowth": 6, "years": 15, "fadeGrowthTo": 8, "fadeMarginTo": 26, "fadeCapexPctTo": 5, "depPctOfSales": 4, "rollForwardMonths": 6,
+  "_betaWhy": "Sovereign customer, no debt and a monopoly in military aircraft argue for below-market risk; lumpy deliveries, policy dependence and a volatile stock argue against going lower. Cost of equity 11.9%, used as the discount rate (no debt).",
+  "_tgWhy": "Top of the house 5-6% range: Indian defence spending and the replacement of ageing fleets support growth near nominal GDP for decades.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~16% (FY29E) to 8% by year 15 as the current order book is delivered and private competition grows.",
+  "_fadeMarginWhy": "From 28% towards 26% as new-build manufacturing (lower margin than ROH) dominates and competition for new programmes rises.",
+  "_fadeCapexWhy": "Capex at ~6-8% of revenue near term (engines, Tejas Mk2, AMCA-related capacity) fading to 5%."
+ },
+ "scenarios": {
+  "bull": { "label": "Bull", "narrative": "Tejas Mk1A deliveries start in Q3FY27 and reach 24 a year from FY28, LCH and Su-30 are on contract time, the 143-ALH and Su-30 upgrade orders arrive, and the margin holds near 29-30% as management guides.", "revenueGrowthDelta": 4, "marginDelta": 1 },
+  "bear": { "label": "Bear", "narrative": "Tejas Mk1A slips again (engines, weapons, radar), FY27 growth falls below guidance for a third year, liquidated damages rise and the margin drifts to ~27% as manufacturing grows.", "revenueGrowthDelta": -5, "marginDelta": -1.5 }
+ },
+ "valuation": { "blend": { "round": 10, "methods": [
+  { "key": "pe", "name": "P/E", "method": "pe", "role": "primary", "year": "Sep-28E", "roll": ["FY28E", "FY29E", 0.5], "multiple": { "base": 25.5, "bull": 34.5, "bear": 11.5 }, "why": "How the street values HAL: most brokers use P/E on Sep-28E or FY28E (Jefferies 35x Sep-28E, PL 36x Mar-28E, ICICI Direct 32x FY28E, Nomura and MOSL 30x Sep-28E, Nuvama 30x FY28E, JM 29x H1FY29E). Multiple derived in HAL.ctx.js: own one-year-forward P/E median since Apr-2021 (house forwardMedian, no trough years) x the five-year move of the defence peer set, nearest half-turn; bull / bear = own 75th / 25th percentile x the move." },
+  { "key": "ev", "name": "EV/EBITDA", "method": "evEbitda", "role": "cross-check", "year": "Sep-28E", "roll": ["FY28E", "FY29E", 0.5], "multiple": { "base": 19.5, "bull": 28, "bear": 7 }, "why": "Counts the cash separately from operating profit. Own one-year-forward EV/EBITDA since Apr-2021 x the same sector move (HAL.ctx2.js)." },
+  { "key": "dcf", "name": "DCF", "method": "dcf", "role": "cross-check", "why": "Tests whether cash flows support the price: 15-year FCFF, cost of equity 11.9%, terminal growth 6%, plus net cash." }
+ ] } }
+}

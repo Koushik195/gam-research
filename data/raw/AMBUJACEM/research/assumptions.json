@@ -1,0 +1,257 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Ambuja Cements (consolidated, Rs crore): Ambuja incl. Sanghi and Penna, ACC (50.05%) and Orient Cement (72.66%) on the structure standing on 30-Sep-2026 (the ACC and Orient mergers await the tribunal). One segment: cement and related products. Revenue = consolidated cement sales volume (net of inter-company MSA sales) x revenue per tonne; EBITDA = volume x EBITDA per tonne on Screener's basis (operating profit before other income, equal to the company's operating EBITDA). The build is in `cementBuild` and is checked against the model in AMBUJACEM.ctx.js. Net Profit and EPS are attributable to owners (AMBUJACEM.patch.js: Screener 'Profit for EPS', and FY26 EPS on the post-Sanghi 248.48 cr shares); the tax line also carries minorities (ACC's 49.95%, Orient's 27.34%). Valued on EV/EBITDA on Sep-28E EBITDA less net debt and minorities at book.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement (consolidated: Ambuja, ACC, Orient)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 40656,
+   "growth": [
+    4.6192,
+    10.11,
+    9.0981
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    15.2878,
+    17.6367,
+    18.3391
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = consolidated cement sales volume x revenue per tonne (see cementBuild). Filled by AMBUJACEM.val.js from cementBuild.",
+   "_marginWhy": "EBITDA per tonne on Screener's basis; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "Volume = consolidated cement sales net of inter-company (MSA) sales (73.7 MT in FY26, Q4FY26 presentation); revenue per tonne = Screener consolidated revenue / that volume (it includes RMC, clinker, fly ash and power sales); EBITDA per tonne = Screener operating profit / that volume (FY26 Rs892; company Rs887 on its slightly lower EBITDA). Checked against the model in AMBUJACEM.ctx.js.",
+  "volume": [
+   76.5,
+   82.6,
+   88.4
+  ],
+  "nsr": [
+   5560,
+   5670,
+   5780
+  ],
+  "ebitdaPerTonne": [
+   850,
+   1000,
+   1060
+  ],
+  "_volWhy": "FY27E 76.5 MT (+3.8%): Q1FY27 17.1 MT (-7% YoY: trade -2%, non-trade -21% as low-margin bulk sales of the acquired plants were cut, and some high-cost plants suspended for ~6 months); management still guides ~8% (Q1FY27 call; 80 MT in the May-2026 presentation), which needs ~13% growth in Q2-Q4; July trade volumes +8%. We take half the guided growth. MOFSL (28-Jul-2026) models 75.7 MT. FY28E 82.6 MT (+8%) and FY29E 88.4 MT (+7%): capacity 119 MTPA by Mar-2027 (Q1FY27 presentation) at the targeted 70-75% utilisation gives 83-89 MT; industry demand ~6-7% (ICRA, 30-Sep-2026); no capacity beyond 119 MTPA assumed (the 155 MTPA plan is being paced to utilisation).",
+  "_nsrWhy": "Revenue per tonne Rs5,565 (FY25), Rs5,516 (FY26), Rs5,556 in Q1FY27 (cement NSP Rs261 a bag, -1% YoY, +1% QoQ; ~Rs140 cr of green-power sales inside). FY27E Rs5,560 (flat: all-India prices ~Rs349 a bag in Aug-2026, flat and range-bound into Sep, Centrum 27-Aug-2026; Ambuja deliberately raises the trade share, 78% in Q1). FY28E +2% and FY29E +2%: prices roughly track cost inflation while capacity grows as fast as demand.",
+  "_eptWhy": "EBITDA per tonne on Screener's basis: Rs1,081 (FY24, CLC volume), Rs940 (FY25; Rs788 excluding a Rs964 cr one-time excise refund and GST incentive), Rs892 (FY26); quarters FY26 Rs1,066 / 1,061 / 716 / 736; Q1FY27 Rs929 (Rs850-860 excluding a green-power sale gain, MOFSL). FY27E Rs850: the West Asia fuel peak hits Q2 (60-90 day inventory, company) and Q2 is the monsoon quarter, offset in H2 by the guided cost cut to Rs4,250/t (Rs4,241 in Q1, from ~Rs4,400 in FY26); ICRA expects industry EBITDA/t down 10-15% in FY27. FY28E Rs1,000: the cost target of <=Rs4,000/t by end-FY28 (another ~Rs250/t: green power 34% -> 60%, captive coal, shorter leads) passed through only in part, as prices are flat in real terms. FY29E Rs1,060: utilisation of the new grinding units. Street: MOFSL Rs839 (FY27E) / Rs1,035 (FY28E). Management gives no EBITDA guidance ('price is a market force').",
+  "revenue": [
+   42534,
+   46834,
+   51095
+  ],
+  "ebitda": [
+   6503,
+   8260,
+   9370
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener's basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  6500,
+  6500,
+  6000
+ ],
+ "_capexWhy": "Capex Rs6,344 cr in FY26 and Rs8,687 cr in FY25 (Screener). Management: ~Rs6,500 cr in FY27 (Rs1,500-1,600 cr spent in Q1) and Rs6,000-7,000 cr a year in FY28 (Q1FY27 call). We model Rs6,500 / 6,500 / 6,000 cr: the 119 MTPA programme, cost capex (green power to 60%, WHRS, rail) and maintenance; nothing for capacity beyond 119 MTPA or for acquisitions.",
+ "depRateOnGrossBlock": 4.45,
+ "_depWhy": "FY26 depreciation Rs3,570 cr included merger true-ups for Sanghi and Penna (Q4FY26 Rs1,053 cr); Q1FY27 Rs834 cr, and the CFO expects the run-rate to stay there (Q1FY27 call): ~Rs3,340 cr a year before new capacity. The engine capitalises capex at once and holds CWIP (Rs9,121 cr at Mar-26) flat, so we use 4.45% of Screener's gross block (Rs74,279 cr at Mar-26, incl. acquired intangibles): ~Rs3,450 / 3,740 / 4,000 cr.",
+ "otherTreasury": {
+  "base": 811,
+  "_why": "The company reports cash and cash equivalents incl. bank deposits of Rs1,770 cr at Mar-26 (Q4FY26 presentation p.39); Screener shows Rs959 cr as cash and puts the other Rs811 cr of bank balances inside other assets. Moved to treasury so net cash matches the company's figure."
+ },
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Ambuja's cash fell from Rs10,125 cr (Mar-25) to Rs1,770 cr (Mar-26) as it paid for Orient and capex, and turns to small net debt in our forecasts, so other income is built directly, not as a yield on net cash.",
+ "otherIncome": [
+  550,
+  450,
+  450
+ ],
+ "_otherIncomeWhy": "Screener other income before exceptional items: Rs1,057 cr (FY24), Rs2,604 cr (FY25: interest on large cash, tax-refund interest), Rs852 cr (FY26, incl. Rs111 cr of interest on an income-tax refund in Q4); Q1FY27 Rs150 cr reported (Rs169 cr before a Rs19 cr exceptional charge). Treasury income is now small (cash Rs1,770 cr at Mar-26). FY27E Rs550 cr (Q1 run-rate plus interest on refunds and deposits), FY28E-29E Rs450 cr as cash is spent on capex.",
+ "interest": [
+  230,
+  250,
+  260
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs224 cr in FY26 and Rs57 cr in Q1FY27, mostly interest on leases (Rs813 cr) and deposits; Ambuja has no bank debt (company). FY27E-29E Rs230 / 250 / 260 cr as small working-capital borrowing appears in our cash-flow forecast.",
+ "taxRate": [
+  32,
+  33,
+  33
+ ],
+ "_taxWhy": "The tax line includes minorities (engine workaround). Q1FY27: tax 22% of PBT plus minorities Rs83 cr (9.8% of PBT) = 32%. FY26 had a tax credit of Rs2,338 cr from reversing provisions after the Sanghi and Penna mergers (one-off; unabsorbed depreciation and losses of the merged companies also lower cash tax for some years). We use 32% / 33% / 33%: ~23-24% tax plus ~9-10% minorities (ACC's 49.95% and Orient's 27.34% of their profits) as ACC's earnings recover with the cost programme.",
+ "payout": [
+  21.7,
+  15,
+  15
+ ],
+ "_payoutWhy": "FY27E dividends = the Rs2/share FY26 dividend (Rs497 cr on 248.48 cr shares; record date 12-Jun-2026, paid 1-Jul-2026), set as a payout of our FY27E profit so the cash leaves in FY27. FY28E-29E 15% of profit: Ambuja has paid Rs2 a share (~10-12% of reported profit) since the Adani takeover while funding capex from cash flow.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 7,
+  "depPctOfSales": 6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Ambuja has almost no debt (leases only), so WACC ~ cost of equity: beta 0.95 (a large cyclical with group-governance risk; ULTRACEMCO's WACC is 11.5%) gives 12.2%.",
+  "_tgWhy": "5.5%: cement demand grows 6-7% a year now (ICRA) and should slow as India urbanises; real cement prices are flat over a cycle (same as ULTRACEMCO).",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% (volume ~6% plus ~2% price) after the 119 MTPA programme.",
+  "_fadeMarginWhy": "EBITDA margin fades to 18%: Screener-basis margins were 18-21% in CY19-CY21 (Holcim era), 13% in the 15-month FY23, 19% in FY24, 17% (14% normalised) in FY25 and 16% in FY26; the cost programme should lift it towards the middle of that range.",
+  "_fadeCapexWhy": "Capex of ~15% of revenue during the build-out fades to 7% (depreciation ~6% of revenue plus modest growth capex)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The cost programme lands (<=Rs4,000/t by end-FY28) and most of it stays in margin as consolidation holds prices, volumes return to the guided ~8% growth: EBITDA per tonne ~Rs1,080-1,140 in FY28-29E, and the market pays the stock's own forward median with no sector de-rating:",
+   "fadeMarginTo": 20,
+   "segments": {
+    "cement": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Industry capacity (~100 MTPA of new grinding over FY27-28) meets slow demand, the cost savings are competed away and the acquired plants stay under-used: EBITDA per tonne stuck near FY26-27 levels (~Rs800-860), and the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 15,
+   "segments": {
+    "cement": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Cement operations (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 13.5,
+     "bull": 17.5,
+     "bear": 11
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV incl. leases, minorities at book and outstanding promoter warrants, less cash and investments; forward consolidated EBITDA, FY25 normalised; no trough year under the rule): median 17.7x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, Dalmia Bharat −14.6%, JK Cement −1.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −24.3%; Ambuja itself, its subsidiaries ACC and Orient, and India Cements excluded) = 13.4x → 13.5x (bull 17.5x = own median; bear 11x = 25th percentile 14.6x × move). Regime break (Adani control from Sep-2022): the post-break window is a sensitivity row."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash, bank deposits and investments",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -12499,
+     "bull": -12499,
+     "bear": -12499
+    },
+    "metricLabel": "Non-controlling interests ₹12,499 cr at 31-Mar-2026 (AR FY26 consolidated balance sheet): ACC's 49.95% public and Adani-direct holding ₹11,572 cr, Orient's 27.34% and others ~₹927 cr",
+    "note": "Consolidated EBITDA includes 100% of ACC and Orient; minorities deducted at book (PLAYBOOK §7c; ULTRACEMCO precedent). At the 30-Sep-2026 prices of ACC and Orient they were worth ~₹11,960 cr; on the merger swap ratios they become ~32.6 cr Ambuja shares (sensitivity row)."
+   },
+   {
+    "name": "Less: working-capital correction (minorities inside Screener's other liabilities)",
+    "adj": {
+     "base": -1238,
+     "bull": -1238,
+     "bear": -1238
+    },
+    "metricLabel": "Screener files minorities (₹12,499 cr, 30.7% of FY26 revenue) inside other liabilities, so the engine's working capital is -22.3% of revenue instead of ~8.5% and revenue growth releases cash that does not exist: ₹1,238 cr by Sep-27E (½ Mar-27E + ½ Mar-28E), reversed here",
+    "note": "Engine workaround (no minority-interest line). Same in all scenarios because revenue is the same."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian cement (EV/EBITDA on FY28E; 14-16x for Ambuja). Consolidated EBITDA on Sep-28E × 13.5x, less net debt at Sep-27E and minorities (ACC, Orient) at book. Own one-year-forward EV/EBITDA since Apr-2021 (EV incl. leases, minorities at book and outstanding promoter warrants, less cash and investments; forward consolidated EBITDA, FY25 normalised; no trough year under the rule): median 17.7x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, Dalmia Bharat −14.6%, JK Cement −1.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −24.3%; Ambuja itself, its subsidiaries ACC and Orient, and India Cements excluded) = 13.4x → 13.5x (bull 17.5x = own median; bear 11x = 25th percentile 14.6x × move). Regime break (Adani control from Sep-2022): the post-break window is a sensitivity row."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 42.5,
+      "bull": 50.5,
+      "bear": 27.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on EPS to owners before one-offs (MOFSL adjusted EPS for history, our EPS for FY27E-28E; no trough year): median 50.7x, × the cement P/E move vs five-year medians (−16.3%; Ramco and Nuvoco left out because their trailing EPS is trough-depressed): 42.5x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

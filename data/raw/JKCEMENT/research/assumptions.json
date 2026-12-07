@@ -1,0 +1,267 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for JK Cement (consolidated, Rs crore). One reportable segment (cement and allied products: AR FY26 note 37), built from business lines in `cementBuild`: grey cement (standalone + Saifco 60% from Jun-2025) = volume x grey net realisation; white cement, wall putty, the UAE unit and paints sold on the putty platform ('white net sales' in the presentations) = white volume x white revenue per tonne; other operating revenue (incentives, scrap, RMC services) as a % of net sales. EBITDA = total volume (grey + white) x EBITDA per tonne on Screener's basis (operating profit before other income). The build is synced into the segment drivers by JKCEMENT.val.js and checked against the model in JKCEMENT.ctx.js. Net Profit and EPS are attributable to owners (JKCEMENT.patch.js). Fixed deposits inside other financial assets are added to treasury (otherTreasury). Paints is inside consolidated EBITDA (break-even from FY27; the PV of losses to break-even is nil). Valued on EV/EBITDA on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement and allied products (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 13722,
+   "growth": [
+    13.4855,
+    12.3018,
+    13.119
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    16.6191,
+    17.6622,
+    18.176
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = grey volume x grey realisation + white volume x white revenue per tonne, plus other operating revenue (see cementBuild). Filled by JKCEMENT.val.js.",
+   "_marginWhy": "Total volume x EBITDA per tonne on Screener basis; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "Consolidated volumes (MT): grey = standalone grey + Saifco; white = standalone white cement and putty + JK Cement Works Fujairah. FY26: grey 21.04, white 2.40 (Q4FY26 presentation). Grey realisation = consolidated grey net sales / grey volume (FY26 Rs4,836/t; Q1FY27 Rs5,065/t). White revenue per tonne = consolidated white net sales / white volume (FY26 Rs13,400/t, incl. paints Rs380 cr and the UAE unit). Other operating revenue = revenue from operations less net sales (FY26 Rs331 cr, 2.47% of net sales). EBITDA per tonne = Screener operating profit / total volume (FY26 Rs1,015/t; Q1FY27 Rs979/t).",
+  "greyVol": [
+   23.3,
+   25.8,
+   28.8
+  ],
+  "greyNsr": [
+   4960,
+   5035,
+   5135
+  ],
+  "whiteVol": [
+   2.58,
+   2.8,
+   3.02
+  ],
+  "whiteRpt": [
+   14150,
+   14600,
+   15000
+  ],
+  "otherPct": [
+   2.4,
+   2.4,
+   2.4
+  ],
+  "ebitdaPerTonne": [
+   1000,
+   1080,
+   1130
+  ],
+  "_volWhy": "Grey FY27E 23.3 MT (+11%): Q1FY27 6.01 MT (+19%) on the 6 MTPA added in FY26; management guides 22.5-23 MT 'and maybe more' (Q1FY27 call; Q4FY26 call: at least +2.5 MT); we take Q2-Q4 at +8-12% YoY on capped North and South capacity. FY28E 25.8 MT (+2.5 MT) and FY29E 28.8 MT (+3.0 MT): Jaisalmer, Bikaner and Bhatinda (7 MTPA) from H1FY28 take capacity to ~40 MTPA; management targets at least 2.5-3 MT of extra volume a year (Q4FY26 call). Utilisation ~70% of 40 MTPA in FY29E. White FY27E 2.58 MT (+7.5%): guide +8-10% consolidated (Q4FY26 call) but the UAE plant lost ~50% of volume in Q1 and double-digit consolidated growth 'may not be possible' (Q1FY27 call); Nathdwara putty (0.6 MTPA) from Q2FY27. FY28E +8.5%, FY29E +8%. Street: PL 26.2 MT total FY27E; ICICI Direct ~12% volume CAGR FY26-28E.",
+  "_nsrWhy": "Grey realisation Rs4,773/t (FY25), Rs4,836/t (FY26), Rs5,065/t in Q1FY27 (seasonally strong). Prices flat into the monsoon (Q1FY27 call), hike attempts not sticking in August (Centrum, 27-Aug-2026): FY27E Rs4,960 (+2.6%). FY28E +1.5% (new Rajasthan supply incl. JK's own, Jaypee plants in Central India from Q3FY27) and FY29E +2%. White revenue per tonne Rs13,068 (FY25), Rs13,400 (FY26); FY27E Rs14,150 (+5.6%) as paints rises from Rs380 cr to Rs500-550 cr (guide) and white/putty prices rose with input costs (Q4FY26 call); FY28E Rs14,600 (paints +~Rs150 cr, Q1FY27 call), FY29E Rs15,000.",
+  "_eptWhy": "EBITDA per tonne on Screener basis (operating profit / total consolidated volume): FY25 Rs1,006, FY26 Rs1,015; quarters FY26 Rs1,226 / 892 / 936 / 1,003; Q1FY27 Rs979 (incl. Rs50-60 cr of maintenance pulled forward). FY27E Rs1,000: Q2 cost +~Rs150/t with flat prices (Q1FY27 call), fuel peaking in Q2 then easing, Rs50/t of cost savings guided (Q4FY26 call), incentives ~Rs250 cr (FY26 Rs230 cr). FY28E Rs1,080 and FY29E Rs1,130: green power to ~55% in FY27 and 75% by FY30, Mahan coal block from end-FY28, incentives ~Rs300 cr a year from FY29 (Q1FY27 call), paints at a 5-7% margin; offset by start-up costs at Jaisalmer and the new grinding units and more competition in Rajasthan and Central India. Street: ICICI Direct Rs1,186 FY28E, PL Rs1,064 FY27E, Choice Rs1,053 FY27E, BOBCAPS Rs945 / 1,036 FY27-28E.",
+  "revenue": [
+   15572,
+   17488,
+   19782
+  ],
+  "ebitda": [
+   2588,
+   3089,
+   3596
+  ],
+  "volume": [
+   25.88,
+   28.6,
+   31.82
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "otherTreasury": {
+  "base": 1101.25,
+  "_why": "Consolidated fixed deposits Rs1,451.41 cr at Mar-26 (AR FY26 capital-management note: notes 5, 11, 12), of which Rs350.16 cr (note 11 bank balances) is already in Screener's cash; the other Rs1,101.25 cr sits in other financial assets (notes 5 and 12). Added to treasury so opening net debt matches the AR basis (Rs4,272 cr incl. leases; ours Rs4,166 cr because unquoted investments of ~Rs107 cr stay inside treasury at book)."
+ },
+ "capex": [
+  3500,
+  2500,
+  3000
+ ],
+ "_capexWhy": "FY27E Rs3,500 cr (Q1FY27 call; Rs3,500-4,000 cr in May): Jaisalmer (Rs3,630 cr, Rs1,162 cr spent by Jun-26), Bikaner (Rs565 cr), Bhatinda (Rs610 cr), Nathdwara putty, coal block, Rs800-1,000 cr of normal capex. FY28E Rs2,500 cr: Rs1,200 cr committed (Q1FY27 call) plus the start of the next leg (10-12 MTPA at Muddapur and Panna for 50 MTPA by FY30; Rs5,000-6,000 cr planned over two years, Q1FY27 presentation), which management expects to take to the board around Q4FY27. FY29E Rs3,000 cr for that leg. No volume from it before FY30.",
+ "depRateOnGrossBlock": 3.7,
+ "_depWhy": "FY26 depreciation Rs653 cr on an average gross block of ~Rs14,900 cr (Screener: Rs13,487 cr Mar-25, Rs16,311 cr Mar-26) = 4.4%; Q1FY27 Rs167 cr (Rs668 cr annualised). The engine capitalises capex at once and holds CWIP (Rs1,055 cr at Mar-26) flat, so FY27E capex (much of it Jaisalmer, live only in H1FY28) would be depreciated a year early at 4.4%; we use 3.7%: ~Rs670 / 780 / 870 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "JK Cement is a net borrower; other income is built directly.",
+ "otherIncome": [
+  160,
+  150,
+  150
+ ],
+ "_otherIncomeWhy": "Screener other income (net of exceptional items) Rs129 cr FY24, Rs269 cr FY25 (incl. a Rs102 cr exceptional gain), Rs142 cr FY26 (after the Rs48 cr Labour Code charge; AR other income Rs194.5 cr); Rs39 cr in Q1FY27. Interest on ~Rs1,450 cr of deposits at ~7% (~Rs100 cr) plus other items: FY27E Rs160 cr, FY28E-FY29E Rs150 cr as deposits are used for capex.",
+ "interest": [
+  470,
+  500,
+  490
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs424 cr in FY26 (~7% on ~Rs6,100 cr of borrowings), Rs114 cr in Q1FY27 (Rs456 cr annualised) with gross debt up to Rs5,551 cr at Jun-26 (company, from Rs5,136 cr). FY27E Rs470 cr; FY28E Rs500 cr as Jaisalmer is capitalised and interest stops being capitalised; FY29E Rs490 cr.",
+ "taxRate": [
+  32,
+  32,
+  32
+ ],
+ "_taxWhy": "FY26 tax Rs455.9 cr = 31.6% of PBT; Q1FY27 32.5% (Screener). 32% a year. Minorities (Saifco, a small loss) are ignored: under 0.5% of profit.",
+ "payout": [
+  15,
+  15,
+  15
+ ],
+ "_payoutWhy": "Rs20 a share for FY26 (Rs154.5 cr, record date 10-Jul-2026, paid in FY27) = 15.6% of FY26 profit; Screener payout 13-20% in FY21-FY26 while the company is expanding. 15% of profit each year (the engine pays each year's dividend in that year).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity ~12.5% (beta ~1.0 for a mid-sized cyclical); post-tax cost of debt ~4.8% (FY26 finance cost Rs424 cr on ~Rs6,100 cr = 7%, x (1-32%)); debt ~13% of capital at the 30-Sep-2026 market value (Rs5,500-6,000 cr of gross debt vs Rs39,200 cr market value) -> WACC ~11.5%; beta 0.9 gives 11.9%, a little above, for the leverage the capex adds.",
+  "_tgWhy": "5.5%: cement demand grows 6-8% a year now (ICRA, management) and should slow; real prices are flat over a cycle. Same as the UltraTech initiation.",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% (volume ~6% plus ~2% price) after the 50 MTPA programme.",
+  "_fadeMarginWhy": "EBITDA margin fades to 18%: the median of FY20-FY26 Screener-basis margins (21, 24, 19, 14, 18, 17, 17%).",
+  "_fadeCapexWhy": "Capex of ~14-23% of revenue during the build-out fades to 6% (depreciation ~5% of revenue plus growth capex)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Fuel normalises, Central India and Rajasthan absorb the new capacity at firm prices and white/putty and paints hold their margins: EBITDA per tonne ~Rs1,170-1,230 in FY28-29E (near ICICI Direct's Rs1,186), and the market pays the stock's own forward median with no sector de-rating:",
+   "fadeMarginTo": 20,
+   "segments": {
+    "cement": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "New supply in Rajasthan and Central India (Jaypee plants, rivals' Rajasthan capacity) meets slower demand and fuel stays high: EBITDA per tonne back near the FY23 trough (~Rs860-900), and the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 15.5,
+   "segments": {
+    "cement": {
+     "marginDelta": -3.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Cement, white cement, putty and paints (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 12,
+     "bull": 16,
+     "bear": 10.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value + AR net debt incl. leases and deposits + minorities; forward consolidated EBITDA; no trough year under the rule): median 15.8x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, Dalmia Bharat −14.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −25.2%; JK Cement itself, Ambuja, ACC, Orient and India Cements excluded, UltraTech included) = 11.8x → 12x (bull 16x = own median; bear 10.5x = 25th percentile 13.9x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (deposits and investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash, fixed deposits and investments at book",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -53,
+     "bull": -53,
+     "bear": -53
+    },
+    "metricLabel": "Non-controlling interests ₹53.06 cr at 31-Mar-2026 (AR FY26 consolidated balance sheet; 40% of J. K. Cement Saifco)",
+    "note": "Consolidated EBITDA includes 100% of Saifco (60% owned); deducted at book (PLAYBOOK §7c)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian cement (EV/EBITDA on FY28E). Consolidated EBITDA on Sep-28E × 12x, less net debt at Sep-27E and minorities at book. Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value + AR net debt incl. leases and deposits + minorities; forward consolidated EBITDA; no trough year under the rule): median 15.8x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, Dalmia Bharat −14.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −25.2%; JK Cement itself, Ambuja, ACC, Orient and India Cements excluded, UltraTech included) = 11.8x → 12x (bull 16x = own median; bear 10.5x = 25th percentile 13.9x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 28.5,
+      "bull": 34,
+      "bear": 24
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on EPS to owners (no trough year): median 34.1x, × the cement P/E move vs five-year medians (−17.0%; Ramco and Nuvoco left out because their trailing EPS is trough-depressed): 28.5x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "_meta": { "asOf": "2026-09-30", "note": "Industry, peers, street, ownership, moat, critiques, gaps. Every figure dated on or before 30-Sep-2026. The GAM primer for AETHER was refreshed 13-Oct-2026 (after the as-of date) and was not used." },
+ "industry": {
+  "globalChemicalsUsdTrn": 6.4, "globalCagrPct": 4.5, "indiaChemicalsUsdBnFy25": 220, "indiaChemicalsGrowthPct": "8-9",
+  "indiaSpecialtyUsdBn2025": 70, "indiaSpecialtyUsdBn2030": 130, "indiaSpecialtyCagrPct": 12, "indiaChemImportsUsdBnFy26": 65, "indiaCapexUsdBnFy26": 2.5,
+  "silicones": "India's silicones market ~USD1 bn, growing 7-10% a year, almost entirely imported (q1call)",
+  "electronics": "India's semiconductor and electronics market ~USD50 bn, heading to ~USD110 bn by 2030 (q1call, management)",
+  "src": "AR FY26 Management Discussion & Analysis (PDF pp.95-97), citing industry estimates; q1call pp.4-9",
+  "srcUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0702f31b-6a60-4631-bb1b-f27e39835a55.pdf", "published": "2026-08-19"
+ },
+ "peers": {
+  "set": ["SRF", "NAVINFLUOR", "PIIND", "DEEPAKNTR", "ATUL", "VINATIORGA", "CLEAN"],
+  "excluded": {
+   "AETHER": "Itself.",
+   "AARTIIND": "Trough-distorted: EPS Rs32.7 (FY22, before the Aarti Pharmalabs demerger) fell to Rs15.0 / 11.5 / 9.1 / 11.6 in FY23-26, below half of the prior three-year high in every year of the window.",
+   "FLUOROCHEM": "Trough-distorted: EPS Rs121 (FY23) fell to Rs39.6 in FY24 (below half), and its trailing P/E reached 151x inside the window; at 30-Sep it is 78x on still-depressed earnings."
+  },
+  "brief": "Specialty-chemicals base list (B50 brief): SRF, NAVINFLUOR, PIIND, AARTIIND, DEEPAKNTR, ATUL, VINATIORGA, CLEAN, FLUOROCHEM; usable names with five-year P/E history after exclusions = 7.",
+  "customSynthesis": { "set": ["NAVINFLUOR", "PIIND", "ANURAS"], "note": "Sensitivity only: listed custom-synthesis / CRAMS names that brokers compare Aether with. TATVA excluded (EPS Rs2.4 in FY25, P/E up to 460x). Too narrow and too different (PI is agrochemical CSM, Navin fluorine CDMO) to replace the base." },
+  "chemSetsByReport": { "NAVINFLUOR": ["SRF", "FLUOROCHEM", "PIIND", "AARTIIND", "DEEPAKNTR", "CLEAN", "VINATIORGA", "ANURAS", "TATVA"], "AARTIIND": ["DEEPAKNTR", "ATUL", "VINATIORGA", "NAVINFLUOR", "SRF", "CLEAN", "LXCHEM", "ALKYLAMINE"], "DEEPAKNTR": ["AARTIIND", "ATUL", "VINATIORGA", "NAVINFLUOR", "CLEAN", "SRF", "HSCL", "EPIGRAL"] },
+  "context": ["SRF", "NAVINFLUOR", "PIIND", "AARTIIND", "DEEPAKNTR", "ATUL", "VINATIORGA", "CLEAN", "FLUOROCHEM", "ANURAS", "TATVA", "ACUTAAS"],
+  "notes": "Window for the sector move = Aether's own window (listed 3-Jun-2022; first four months skipped, so from 1-Oct-2022): each peer's trailing P/E at the 30-Sep-2026 close (asof-peers.js) vs its median Screener P/E since 1-Oct-2022 (HYUNDAI/BAJAJHFL same-window rule)."
+ },
+ "street": {
+  "note": "Latest note found for each broker, standing on 30-Sep-2026. Aether has little public broker coverage. HSIE is the only house whose note on or before 30-Sep we could read or confirm; it does not print its method in the 1-Jul update (the target is ~45x its FY28E EPS). Kotak's last public view is from Jun-2025. Aggregator consensus pages (Investing.com, Simply Wall St) show today's data, not 30-Sep, and are not used.",
+  "brokers": [
+   { "broker": "HDFC Securities (HSIE)", "date": "2026-07-14", "rating": "Add", "tp": 1558, "prevTp": 1429, "method": "P/E (implied)", "multiple": null, "on": "FY28E", "eps": null, "thesis": "Downgraded to ADD from BUY after the stock ran up; growth from Milliken and Baker Hughes ramp-ups, Magnum's 16 blocks and the R&D doubling.", "standing": true, "src": "https://univest.in/blogs/aether-industries-share-price-hdfc-securities-downgrade-add" },
+   { "broker": "HDFC Securities (HSIE), prior note", "date": "2026-07-01", "rating": "Buy", "tp": 1429, "prevTp": 1373, "method": "P/E (implied ~45x FY28E)", "multiple": 45, "on": "FY28E", "eps": { "FY27E": 21.6, "FY28E": 31.8, "FY29E": 39.1 }, "sales": { "FY27E": 1488.4, "FY28E": 1995.6, "FY29E": 2427.9 }, "ebitda": { "FY27E": 454.9, "FY28E": 649.9, "FY29E": 788.7 }, "thesis": "Revenue/EBITDA/PAT CAGR ~28/29/32% FY26-29E; capex Rs300-350 cr a year; 70% CEM+CRAMS by FY30; Magnum pharma molecule ~Rs125 cr at maturity.", "standing": false, "src": "https://static.hdfcsky.com/research/reports/019f1c5e6f5b789d91587c158b66dc98.pdf" },
+   { "broker": "Kotak Institutional Equities", "date": "2025-06-20", "rating": "Cautious (initiated REDUCE, Rs810, Dec-2024)", "tp": 890, "prevTp": 910, "method": "DCF", "multiple": null, "on": null, "eps": null, "thesis": "Milliken ~Rs200 cr by FY29, Baker Hughes ~Rs400 cr by FY28; contract manufacturing >70% of incremental revenue FY25-28; stock 'not inexpensive' at 46x/36x FY26E/FY27E.", "standing": false, "src": "https://www.businesstoday.in/markets/stocks/story/aether-10-year-contract-milliken-india-boost-manufacturing-revenue-481160-2025-06-20" }
+  ]
+ },
+ "ownership": {
+  "date": "Jun-2026", "promoters": 74.92, "fiis": 7.42, "diis": 10.49, "public": 7.17, "shareholders": 65336, "pledged": 0,
+  "named": [
+   { "holder": "Purnima Ashwin Desai (promoter, WTD)", "pct": 17.39, "asOf": "Mar-2026 (2,30,78,230 shares; sold 89,79,173 in FY26 for minimum public shareholding)" },
+   { "holder": "RAD Family Trust (promoter group)", "pct": 15.09, "asOf": "Mar-2026" },
+   { "holder": "AAD Business Trust (promoter group)", "pct": 15.09, "asOf": "Mar-2026" },
+   { "holder": "AJD Family Trust (promoter group)", "pct": 10.22, "asOf": "Mar-2026" },
+   { "holder": "PAD Family Trust (promoter group)", "pct": 10.22, "asOf": "Mar-2026" },
+   { "holder": "Ashwin Jayantilal Desai (MD)", "pct": 5.07, "asOf": "Mar-2026" },
+   { "holder": "Rohan Desai / Aman Desai (WTDs)", "pct": 1.75, "asOf": "Mar-2026 (1.67% / 0.08%)" }
+  ],
+  "history": "Promoters 87.1% (Mar-23) -> 81.8% (Mar-24, QIP) -> 81.8% (Mar-25) -> 75.0% (Jun-25 sale) -> 74.9% (Jun-26); FIIs 1.6% -> 7.4%; DIIs 8.4% -> 12.7% (Mar-26) -> 10.5% (Jun-26)",
+  "src": "Screener shareholding (BSE patterns, Jun-2026); AR FY26 note 21 (promoter entities, Mar-2026)"
+ },
+ "stock": {
+  "ipoPrice": 642, "listingDate": "2022-06-03", "qipPrice": 936, "high52": 1767, "low52": 736,
+  "events": [["3-Jun-2022", "Listed; first weekly close Rs774 (+21% on the Rs642 issue), ~Rs1,000 by Sep-2022"], ["22-Jun-2023", "QIP at Rs936"], ["1-Dec-2023", "-11% in the week after the Site 2 fire"], ["Mar-2025", "Low near Rs740-800 after FY24-25 de-rating"], ["Jun-2025", "Promoter sale; Milliken contract"], ["Jul-Sep 2026", "Rally to a Rs1,767 high on Magnum, Dow and Q1FY27 (+125% over 12 months)"]],
+  "src": "Screener weekly prices; ipo; AR FY26"
+ },
+ "moat": [
+  { "factor": "Process chemistry and engineering", "score": "Strong", "evidence": "Sole Indian maker of several molecules; '8x8' (now ~9x9) chemistry x technology matrix; one of India's largest pilot plants; chemical engineers in R&D from day one (q4call)" },
+  { "factor": "Contract relationships", "score": "Medium-strong", "evidence": "Long-term take-or-pay/minimum-offtake contracts with Baker Hughes, Milliken, Seqens, Saudi Aramco; Dow chose Aether as exclusive research partner (q1call)" },
+  { "factor": "Customer diversification", "score": "Weak", "evidence": "Largest customer 19% of FY26 revenue (10% in FY24), oil & gas 31% of Q1FY27 revenue, mostly Baker Hughes (AR; q1faq)" },
+  { "factor": "Cost position vs China in LSM", "score": "Medium", "evidence": "LSM prices fell 30-35% after COVID; Aether says it kept share; prices +22.5% in Q1FY27 only because of the Middle East shock (q1call)" },
+  { "factor": "Capital efficiency", "score": "Weak", "evidence": "ROCE 10% (FY26), inventory 345 days, ~Rs1,500 cr of capex still to come; asset turn below 1x on gross block" }
+ ],
+ "critiques": [
+  "Returns are low for a 'specialty' business: ROE 9.4% and ROCE ~10% in FY26 after Rs1,377 cr of IPO and QIP money.",
+  "Working capital is extreme: inventory ~345 days of material cost and receivables ~123 days of sales (Screener FY26); operating cash flow was only Rs142 cr in FY26 against Rs364 cr of EBITDA.",
+  "Free cash flow has been negative every year since FY20 (Rs-481 cr in FY26); the QIP money is gone and debt rose to Rs522 cr by Jun-26.",
+  "One customer group (Baker Hughes, ~Rs280 cr run-rate) is now ~21% of revenue; its contract terms are not disclosed.",
+  "FY26 profit was helped by a Rs25.8 cr insurance claim and Rs16 cr of forex gains; underlying PAT growth was ~34%, not 39%.",
+  "Management talks up new platforms (semiconductor monomers, silicones with Dow) with no revenue dates.",
+  "Fires in Nov-2023 and Mar-2026 (the second at an external warehouse) raise safety and insurance-cost questions; fire-related costs hit every year FY24-26."
+ ],
+ "gaps": [
+  "Broker notes standing on 30-Sep-2026 other than HSIE (14-Jul-2026, Rs1,558) could not be found or read; HSIE's Q1FY27 result note (Aug-2026) was not accessible; Kotak's latest public view is Jun-2025. A Hold/Rs1,140 'InCred' call surfaced in a search summary but no dated source could be opened, so it is not used.",
+  "No Bloomberg/consensus EPS table dated on or before 30-Sep-2026 was available; the street EPS comparison uses HSIE's 1-Jul-2026 estimates.",
+  "Named institutional holders (>1%) at Jun-2026: the BSE shareholding pattern was not read; only promoter entities (AR, Mar-2026) are named.",
+  "Contract economics (prices, minimum volumes, tenure beyond Milliken's 10 years) are not disclosed for Baker Hughes, Aramco or Seqens.",
+  "Q1FY27 other income of Rs7.7 cr is not broken down (management says the final fire-insurance claim was received in the quarter).",
+  "FY22 business-model split and FY23 split in rupees (only deck percentages) are not available in the documents read.",
+  "Magnum block-by-block capacity, product and utilisation data are not disclosed ('we don't give site-wise data')."
+ ],
+ "conflicts": [
+  "FY26 business-model shares: deck says CEM 46.3% / LSM 43.2% / CRAMS 9.2% / others 1.3%; the four quarterly deck splits sum to 45.2% / 42.2% / 9.0% / 3.6% (the residual holds the Rs25.8 cr FLOP claim). We use the quarterly sums.",
+  "FY26 EBITDA: company Rs354.7 cr (30.6%, after exceptional items) vs Screener Rs364 cr (31.3%, exceptional items moved to other income). We use Screener's basis.",
+  "Revenue guidance: management says it gives none (Q4 call), yet also says the core 'is delivering 25% to 30% compounding growth' (Q1 call).",
+  "Timing of the 70% CEM+CRAMS goal: 'by fiscal year 30' (Q4FY26 call) vs 'next couple of years' (Q1FY27 call, FAQ).",
+  "FY24 EPS: Screener Rs6.22 vs AR basic Rs6.31 (weighting of QIP shares)."
+ ]
+}

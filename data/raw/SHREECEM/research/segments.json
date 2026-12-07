@@ -1,0 +1,28 @@
+{
+ "_note": "Shree Cement volumes and EBITDA. Two bases. (1) Standalone India (the company's long-run reporting): cement + clinker sales volume from the five-year highlights (AR FY22 for FY21-22, AR FY24 for FY23-24, AR FY26 for FY25-26); standalone operating EBITDA = company EBITDA (PBIDT, incl. other income) less other income from the same highlights; per tonne = our arithmetic. (2) Consolidated (our model basis, as management now asks): consolidated volume = standalone cement + clinker sales + Union Cement (UAE) sales; this reconciles with management's own consolidated volumes (Q4FY26: 10.77 + 1.165 = 11.94 MT; Q1FY27 call). UAE volumes from the Q4FY26 call (FY25 3.861 MT, FY26 4.565 MT incl. clinker; the AR FY26 board report gives 2.81 / 3.69 MT on a narrower basis, see deep.json conflicts). sales and screenerEbitda = Screener consolidated revenue and operating profit (before other income; includes power sales and the power business's profit). powerSales = 'Power Sales' in revenue from operations (AR notes; identical standalone and consolidated). cementRevPerT = (consolidated revenue less power sales) / consolidated volume. Quarterly: consolidated volumes stated by management on the Q1FY27 call (Q1FY26 9.96, Q4FY26 11.94, Q1FY27 11.45 MT); Q2+Q3FY26 combined is the FY26 total less those two quarters (derived).",
+ "src": {
+  "ar26": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9c746d5f-1a46-4dc7-9d58-18d9123155dc.pdf (Jul-2026)",
+  "ar24": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/fe3c32f3-1652-436c-8c50-27fd0e77e5c8.pdf (2024)",
+  "ar22": "https://www.bseindia.com/bseplus/AnnualReport/500387/73445500387.pdf (2022)",
+  "q4call": "https://nsearchives.nseindia.com/corporate/SHREECEM_11052026174550_NSE_BSE_Transcript_110526.pdf (6-May-2026 call)",
+  "q1call": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=797eabb9-11f9-4672-8117-8e7bfb97f0de.pdf (31-Jul-2026 call)"
+ },
+ "annual": [
+  { "fy": "FY21", "saVolume": 26.84, "saEbitda": 3980, "saEbitdaPerT": 1483, "powerSales": 106, "sales": 13560, "screenerEbitda": 4091, "salesMt": null, "ebitdaPerT": null, "cementRevPerT": null },
+  { "fy": "FY22", "saVolume": 27.74, "saEbitda": 3648, "saEbitdaPerT": 1315, "powerSales": 400, "sales": 15010, "screenerEbitda": 3710, "salesMt": null, "ebitdaPerT": null, "cementRevPerT": null },
+  { "fy": "FY23", "saVolume": 31.82, "saEbitda": 2942, "saEbitdaPerT": 925, "powerSales": 827, "sales": 17852, "screenerEbitda": 2960, "salesMt": null, "ebitdaPerT": null, "cementRevPerT": null },
+  { "fy": "FY24", "saVolume": 35.54, "saEbitda": 4364, "saEbitdaPerT": 1228, "powerSales": 1612, "sales": 20404, "screenerEbitda": 4517, "salesMt": null, "ebitdaPerT": null, "cementRevPerT": null },
+  { "fy": "FY25", "saVolume": 36.06, "saEbitda": 3837, "saEbitdaPerT": 1064, "powerSales": 1098, "sales": 19283, "screenerEbitda": 3934, "uaeMt": 3.861, "salesMt": 39.92, "ebitdaPerT": 985, "cementRevPerT": 4555 },
+  { "fy": "FY26", "saVolume": 37.81, "saEbitda": 4191, "saEbitdaPerT": 1108, "powerSales": 955, "sales": 20943, "screenerEbitda": 4638, "uaeMt": 4.565, "salesMt": 42.38, "ebitdaPerT": 1094, "cementRevPerT": 4716 }
+ ],
+ "quarterly": [
+  { "q": "Q1FY26", "salesMt": 9.96, "sales": 5281, "screenerEbitda": 1333, "ebitdaPerT": 1338, "revPerT": 5302, "patOwners": 643 },
+  { "q": "Q2-Q3FY26", "salesMt": 20.48, "sales": 9562, "screenerEbitda": 1921, "ebitdaPerT": 938, "revPerT": 4669, "patOwners": 576, "derived": true },
+  { "q": "Q4FY26", "salesMt": 11.94, "sales": 6101, "screenerEbitda": 1384, "ebitdaPerT": 1159, "revPerT": 5110, "patOwners": 526 },
+  { "q": "Q1FY27", "salesMt": 11.45, "sales": 6233, "screenerEbitda": 1272, "ebitdaPerT": 1111, "revPerT": 5444, "patOwners": 529 }
+ ],
+ "kpiBlocks": [
+  ["1   VOLUMES", [["saVolume", "Cement + clinker sales, standalone India", "mt", 1], ["salesMt", "Consolidated sales incl. UAE", "mt", 1], ["uaeMt", "Union Cement (UAE) sales", "mt", 1]]],
+  ["2   PER TONNE AND POWER", [["saEbitdaPerT", "EBITDA per tonne, standalone (company basis, ex other income)", "₹/t", 1], ["ebitdaPerT", "EBITDA per tonne, consolidated (Screener basis)", "₹/t", 1], ["cementRevPerT", "Cement revenue per tonne, consolidated (ex power)", "₹/t", 1], ["powerSales", "Power sales", "₹ cr", 1]]]
+ ]
+}

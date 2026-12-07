@@ -1,0 +1,357 @@
+{
+ "asOf": "2026-09-30",
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "_note": "GAM Research forecast drivers for Bharti Hexacom (standalone = whole company, ₹ crore). Segments: Mobile, Homes/office/other, inter-segment eliminations (zero margin). Segment EBITDA is the company basis; 'unallocated' bridges to Screener EBITDA (revenue − operating expenses), which is the basis of the model, the street (MOSL, Emkay) and our EV/EBITDA. Segment growth and margins are written by BHARTIHEXA.val.js from mobileBuild / homesBuild.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "mobile",
+   "name": "Mobile services",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 9010.8,
+   "growth": [
+    9.743,
+    12.0772,
+    8.1296
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    56,
+    58.5,
+    59.5
+   ],
+   "hist": {
+    "driver": "mobileRev",
+    "revenue": "mobileRev",
+    "adjEbitda": "mobileEbitda"
+   },
+   "_why": "Average mobile customers × ARPU × 12 + other mobile revenue (in-roaming, enterprise mobility): see mobileBuild.",
+   "_marginWhy": "Company-basis mobile EBITDA margin: FY24 49.4%, FY25 51.6%, FY26 54.8%, Q1FY27 55.3%. Incremental margin was ~64% in Q1FY27 (MOSL); tariff-led ARPU gains carry ~80-90% incremental margin because network cost is fixed. 56.0% / 58.5% / 59.5% for FY27-29E (MOSL 56.5% / 58.7% / 60.1%)."
+  },
+  {
+   "key": "homes",
+   "name": "Homes, office & other services",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 380.8,
+   "growth": [
+    60.3361,
+    33.7814,
+    23.4295
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    41,
+    43,
+    44
+   ],
+   "hist": {
+    "driver": "homesRev",
+    "revenue": "homesRev",
+    "adjEbitda": "homesEbitda"
+   },
+   "_why": "Average homes customers × homes ARPU × 12: see homesBuild.",
+   "_marginWhy": "Segment EBITDA margin 34.0% (FY24), 32.0% (FY25), 35.2% (FY26), 39.7% (Q1FY27) as fibre scale builds; 41 / 43 / 44% for FY27-29E. Segment EBIT is still ~zero because capex is heavy."
+  },
+  {
+   "key": "elim",
+   "name": "Inter-segment eliminations",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": -37.8,
+   "growth": [
+    5.8201,
+    12.5,
+    11.1111
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elimRev",
+    "revenue": "elimRev",
+    "adjEbitda": "elimEbitda"
+   },
+   "_why": "Eliminations of −₹38 cr (FY24), −₹26 cr (FY25), −₹38 cr (FY26); −₹40 / 45 / 50 cr, zero margin."
+  }
+ ],
+ "mobileBuild": {
+  "_note": "FY26 base: average customers 28.26 m (mean of quarterly averages of 28.13-28.77 m), average ARPU ₹250.5 (₹246/251/253/252) → ₹8,495 cr; mobile segment revenue ₹9,011 cr, so other mobile revenue ~₹516 cr. Q1FY27: 28.88 m × ₹259 × 3 = ₹2,244 cr vs ₹2,395 cr reported (other ~₹151 cr, ~₹600 cr annualised).",
+  "avgSubsM": [
+   29.1,
+   29.5,
+   30
+  ],
+  "arpu": [
+   266,
+   295,
+   314
+  ],
+  "other": [
+   600,
+   640,
+   680
+  ],
+  "_subsWhy": "Customers 28.98 m at Jun-26 (+3.0% YoY; +210k in Q1, seasonally weak; management expects stronger H2). Average 29.1 m in FY27E, then 29.5 m / 30.0 m: growth slows to ~1.5% as a tariff hike adds churn at the bottom of the base. MOSL year-end 29.0 / 30.0 / 31.0 m.",
+  "_arpuWhy": "ARPU ₹259 in Q1FY27 (+5.1% YoY with one extra day). Organic premiumisation (smartphone mix 79.8%, postpaid, the Aug-2026 withdrawal of the ₹299 entry plan) adds ~1% a quarter; we assume an industry tariff increase of ~10% effective late in Q3FY27 (none announced by 30-Sep; MOSL assumes ~15% in Q3FY27, Emkay calls street ARPU optimistic). Quarterly path ~₹259 / 262 / 267 / 277 → FY27E average ₹266; FY28E ₹295 (+11%, the full year of the hike plus mix); FY29E ₹314 (+6%, mix only). MOSL consumer ARPU ₹270 / 301 / 322.",
+  "_otherWhy": "In-roaming and other mobile revenue ~₹600 cr annualised in Q1FY27; grows ~6% a year.",
+  "revenue": [
+   9889,
+   11083,
+   11984
+  ]
+ },
+ "homesBuild": {
+  "avgSubsK": [
+   1060,
+   1430,
+   1780
+  ],
+  "arpu": [
+   480,
+   476,
+   472
+  ],
+  "_why": "918k customers at Jun-26 (+75k in Q1, after +148k in Q4FY26; adds slowed by tighter acquisition and FWA device costs). We assume ~330k adds in FY27E (year-end ~1.25 m), ~350k a year after. ARPU ₹482 for four quarters, drifting down ~1% a year as FWA and entry fibre plans grow. FY26 check: average ~0.66 m × ₹484 × 12 = ₹383 cr vs ₹381 cr reported.",
+  "revenue": [
+   611,
+   817,
+   1008
+  ]
+ },
+ "elimBuild": [
+  -40,
+  -45,
+  -50
+ ],
+ "unallocated": [
+  210,
+  220,
+  230
+ ],
+ "_unallocLabel": "Company-basis EBITDA items that Screener shows below EBITDA (USOF grants, other operating income; charity added back)",
+ "_unallocWhy": "Segment EBITDA (company basis) less Screener EBITDA: ₹129 cr (FY24), ₹175 cr (FY25), ₹179 cr (FY26), ₹52.7 cr in Q1FY27. Holding it at ₹210-230 cr keeps the model on the Screener/broker EBITDA basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  2000,
+  2050,
+  2100
+ ],
+ "_capexWhy": "Company capex ₹2,024 cr (FY24, 5G roll-out), ₹1,473 cr (FY25), ₹1,521 cr (FY26), ₹382 cr in Q1FY27; no numeric guidance ('whatever is the ask of the business'). We take ₹1,650 / 1,700 / 1,750 cr of network and homes capex plus ~₹350 cr a year of new tower and site leases (lease principal paid ₹91.9 cr in Q1FY27), because the engine keeps lease liabilities in debt and does not otherwise charge lease payments to cash. No spectrum purchase is modelled.",
+ "depRateOnGrossBlock": 8.7,
+ "_depWhy": "Depreciation and amortisation (incl. right-of-use assets and spectrum) ₹2,213 cr in FY26 = 8.5% of the average Screener gross block (₹26,082 cr); ₹592.5 cr in Q1FY27 (₹2,370 cr annualised). 8.7% gives ~₹2,400 cr in FY27E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is net of borrowings and leases (net debt), so treasury income is built in other income instead.",
+ "otherIncome": [
+  300,
+  355,
+  425
+ ],
+ "_otherIncomeWhy": "FY26 other income ₹224 cr (AR note 21.1): USOF grant ₹145 cr (deferred subsidy on rural/highway sites, recurring), gains on marketable securities ₹61 cr, interest ₹8 cr, other ₹10 cr; Screener shows ₹190 cr after netting a ₹34 cr exceptional charge. Q1FY27 ₹72 cr (grant ~₹36 cr, treasury income ~₹32 cr on ₹1,724 cr of investments). FY27-29E = grant ₹145 cr + ~7% on average gross investments (~₹2,200 / 3,000 / 4,000 cr as free cash builds after dividends and DPL instalments).",
+ "interest": [
+  590,
+  565,
+  540
+ ],
+ "_interestLabel": "Finance cost (DPL, leases, charges)",
+ "_interestWhy": "₹601 cr in FY26 (interest on DPL and charges ₹322 cr, leases ₹270 cr); ₹149 cr in Q1FY27. DPL amortises ~₹280 cr a year; leases stay ~₹3,400 cr.",
+ "taxRate": [
+  25.5,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "Q1FY27 26.1%; FY26 23.5% (deferred tax credit); new regime 25.17% statutory.",
+ "payout": [
+  50,
+  50,
+  50
+ ],
+ "_payoutWhy": "₹10 (FY25, 33%) and ₹18 (FY26, 52% of EPS) a share; we assume ~50%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 57,
+  "fadeCapexPctTo": 15,
+  "depPctOfSales": 20,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Cost of equity 11.6% (beta 0.85). Net debt incl. leases is ~0.8x EBITDA, so WACC is close to the cost of equity; we discount FCFF at it (engine limit).",
+  "_tgWhy": "5.5%: nominal growth of a mature three-player telecom market after the tariff-repair cycle.",
+  "_fadeGrowthWhy": "Revenue growth fades to 6% (customers ~1% + ARPU ~5%).",
+  "_fadeMarginWhy": "Screener-basis margin fades to 57% (FY29E ~57%).",
+  "_fadeCapexWhy": "Capex incl. leases fades to 15% of revenue (FY26 ~20% incl. leases)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "A ~15% industry tariff hike lands in Q3FY27 (MOSL's case) and sticks, smartphone and postpaid mix keep improving, homes adds recover to 150k a quarter.",
+   "fadeMarginTo": 59,
+   "segments": {
+    "mobile": {
+     "growthDelta": 2.5,
+     "marginDelta": 1.5
+    },
+    "homes": {
+     "growthDelta": 8
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "No tariff hike before FY28 (Jio protects Prime users to Sep-2027), Vi or Jio competes on price in Rajasthan, diesel and FWA device costs stay high; ARPU grows only from mix.",
+   "fadeMarginTo": 54,
+   "segments": {
+    "mobile": {
+     "growthDelta": -4,
+     "marginDelta": -2.5
+    },
+    "homes": {
+     "growthDelta": -10,
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Mobile services (EBITDA, company basis)",
+    "seg": "mobile",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 13.5,
+     "bull": 16,
+     "bear": 11
+    },
+    "note": "Listed 12-Apr-2024: own one-year-forward EV/EBITDA over 1-Oct-2024 to 30-Sep-2026 (the six IPO re-rating months skipped; EV = 50 cr shares at each weekly close + net debt incl. leases at the latest published quarter-end; forward EBITDA = Screener basis, FY26 actual then our FY27E/FY28E): median 15.9x, × the telecom set's EV/EBITDA move against its own medians over the same window (Bharti Airtel −21.1%, Indus Towers +3.2%, Tata Comm. −11.5%, RailTel −21.9%; median −16.3%; Vodafone Idea excluded as distorted) = 13.3x → 13.5x (bull 16x = own median; bear 11x = 25th percentile 13.0x × move)."
+   },
+   {
+    "name": "Homes, office & other (EBITDA)",
+    "seg": "homes",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA × the same EV/EBITDA",
+    "multiple": {
+     "base": 13.5,
+     "bull": 16,
+     "bear": 11
+    },
+    "note": "Listed 12-Apr-2024: own one-year-forward EV/EBITDA over 1-Oct-2024 to 30-Sep-2026 (the six IPO re-rating months skipped; EV = 50 cr shares at each weekly close + net debt incl. leases at the latest published quarter-end; forward EBITDA = Screener basis, FY26 actual then our FY27E/FY28E): median 15.9x, × the telecom set's EV/EBITDA move against its own medians over the same window (Bharti Airtel −21.1%, Indus Towers +3.2%, Tata Comm. −11.5%, RailTel −21.9%; median −16.3%; Vodafone Idea excluded as distorted) = 13.3x → 13.5x (bull 16x = own median; bear 11x = 25th percentile 13.0x × move)."
+   },
+   {
+    "name": "Less: items Screener keeps below EBITDA (grants, other operating income)",
+    "unalloc": true,
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Brings segment EBITDA to the Screener/broker basis",
+    "multiple": {
+     "base": 13.5,
+     "bull": 16,
+     "bear": 11
+    },
+    "note": "Listed 12-Apr-2024: own one-year-forward EV/EBITDA over 1-Oct-2024 to 30-Sep-2026 (the six IPO re-rating months skipped; EV = 50 cr shares at each weekly close + net debt incl. leases at the latest published quarter-end; forward EBITDA = Screener basis, FY26 actual then our FY27E/FY28E): median 15.9x, × the telecom set's EV/EBITDA move against its own medians over the same window (Bharti Airtel −21.1%, Indus Towers +3.2%, Tata Comm. −11.5%, RailTel −21.9%; median −16.3%; Vodafone Idea excluded as distorted) = 13.3x → 13.5x (bull 16x = own median; bear 11x = 25th percentile 13.0x × move)."
+   },
+   {
+    "name": "Less: net debt incl. leases at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: deferred payment liabilities (spectrum, AGR) + lease liabilities − cash and investments",
+    "note": "Model forecast"
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Bharti Hexacom (EV/EBITDA on FY28E / Sep-28E). Screener-basis EBITDA on Sep-28E (segments less items Screener keeps below EBITDA) × 13.5x, less net debt incl. leases at Sep-27E. Listed 12-Apr-2024: own one-year-forward EV/EBITDA over 1-Oct-2024 to 30-Sep-2026 (the six IPO re-rating months skipped; EV = 50 cr shares at each weekly close + net debt incl. leases at the latest published quarter-end; forward EBITDA = Screener basis, FY26 actual then our FY27E/FY28E): median 15.9x, × the telecom set's EV/EBITDA move against its own medians over the same window (Bharti Airtel −21.1%, Indus Towers +3.2%, Tata Comm. −11.5%, RailTel −21.9%; median −16.3%; Vodafone Idea excluded as distorted) = 13.3x → 13.5x (bull 16x = own median; bear 11x = 25th percentile 13.0x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 40.5,
+      "bull": 40.5,
+      "bear": 29
+     },
+     "why": "Own one-year-forward P/E over 1-Oct-2024 to 30-Sep-2026 (FY26 actual EPS, then our FY27E/FY28E): median 39.1x, × the telecom set's P/E move against its own medians over the same window (+3.1%): 40.5x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

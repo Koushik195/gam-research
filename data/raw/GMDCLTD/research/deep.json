@@ -1,0 +1,241 @@
+{
+ "symbol": "GMDCLTD",
+ "asOf": "2026-09-30",
+ "industry": {
+  "supply": "India mined 41.4 MT of lignite in FY26 (45.3 MT in FY25): NLC India 21.3 MT, GMDC 7.9 MT, Barmer Lignite 5.5 MT, GIPCL 3.0 MT, Gujarat Power Corporation 1.8 MT, RSMML and VS Lignite 0.9 MT each. Most producers burn their own lignite in pit-head power plants; GMDC is the only large one that sells mainly to outside customers, which makes it India's largest merchant seller. Gujarat mines about 31% of the total.",
+  "demand": "GMDC's buyers are small and mid-sized factories in Gujarat (textiles around Surat, ceramics in Morbi, bricks, chemicals, captive power) that burn lignite or imported steam coal in boilers and kilns. India imported 187 MT of steam coal in FY24 (CARE); lignite competes with it on delivered cost per unit of heat.",
+  "pricing": "GMDC resets prices every 15 days against demand and the landed price of imported coal. Indonesian 4,200 GAR coal landed at Kandla at about ₹9,100 a tonne in mid-June 2026 on tight Indonesian supply, export-policy uncertainty and freight; Argus put the FOB price at $76 a tonne on 11-Sep-2026, the highest since Feb-2023. A West Asia supply disruption from March 2026 also cut gas to Morbi (over 700 ceramic units shut for about a month) and raised diesel prices.",
+  "levies": "Lignite pays royalty, district mineral fund and exploration-trust levies (₹238 cr in FY26, ~10% of net revenue). Until 21-Sep-2025 it also carried a ₹400-a-tonne GST compensation cess and 5% GST; from 22-Sep-2025 the cess went and GST rose to 18%, which lets GMDC use its input credits in full.",
+  "src": "Ministry of Coal monthly statistics (Mar-2026, published Apr-2026); CARE (22-Aug-2024, 28-Sep-2026); BigMint (12-Jun-2026); Argus (Sep-2026); DeshGujarat (2-Jun-2026); PIB (11-Sep-2025); AR FY26"
+ },
+ "peers": {
+  "natural": [
+   "NMDC",
+   "COALINDIA"
+  ],
+  "widenedTo": [
+   "JSWSTEEL",
+   "TATASTEEL",
+   "SAIL",
+   "JSL",
+   "JINDALSTEL",
+   "LLOYDSME"
+  ],
+  "set": [
+   "NMDC",
+   "COALINDIA",
+   "JSWSTEEL",
+   "TATASTEEL",
+   "SAIL",
+   "JSL"
+  ],
+  "excluded": {
+   "JINDALSTEL": "Distorted (as in JSWSTEEL.ctx.js): EBITDA flat since FY23 while the debt-funded Angul expansion sits in EV",
+   "LLOYDSME": "Distorted (as in JSWSTEEL.ctx.js): EBITDA rose ~5x in two years; its median prices a small company's growth"
+  },
+  "metalsSensitivity": [
+   "HINDALCO",
+   "VEDL",
+   "NATIONALUM",
+   "HINDZINC"
+  ],
+  "note": "Team B brief: mining = NMDC, COALINDIA, GMDCLTD. Excluding GMDC leaves two names, fewer than three, so per the thin-peer rule we widen to the group brokers pair with miners (Indian steel; Nuvama covers GMDC in metals and mining), with the steel set and exclusions set in JSWSTEEL.ctx.js, exactly as NMDC.ctx.js did. NLC India (the other lignite miner) is a power utility valued on regulated equity and is not in the house metals set. Sub-sets (mining only, steel only, with the distorted names, wider metals) are sensitivity rows."
+ },
+ "street": {
+  "note": "Coverage is very thin. Nuvama is the only institutional broker with a published view; its last note found is from Feb-2026, before the April-September lignite price rises. No consensus estimates were found standing on 30-Sep-2026. Retail and technical calls are listed for completeness and are not counted.",
+  "brokers": [
+   {
+    "broker": "Nuvama",
+    "date": "2026-02-16",
+    "rating": "Reduce",
+    "tp": 231,
+    "method": "EV/EBITDA",
+    "multiple": "6x",
+    "on": "FY28E",
+    "standing": true,
+    "ebitda": {
+     "FY26E": 685,
+     "FY27E": 904,
+     "FY28E": 1236
+    },
+    "volumeMt": {
+     "FY26E": 8,
+     "FY27E": 10.1,
+     "FY28E": 10.9
+    },
+    "eps": {
+     "FY26E": 21.9,
+     "FY27E": 23,
+     "FY28E": 28.1
+    },
+    "thesis": "Too much optimism priced in: stock at ~19x / 15x FY27E / FY28E EV/EBITDA; ~26% volume growth in FY27 and Baitarani coal from FY27 already in estimates; any rare-earth earnings only after FY30. Estimates are from the Nov-2025 note; the Feb-2026 note cut FY26E EBITDA a further 13% and kept the target.",
+    "src": "Nuvama result update 17-Nov-2025 (PDF via Business Standard); Business Today 18-Feb-2026 on the 16-Feb-2026 note"
+   },
+   {
+    "broker": "SBI Securities (retail, short-term call)",
+    "date": "2025-09-10",
+    "rating": "Buy",
+    "tp": 582,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "standing": false,
+    "thesis": "Short-term delivery pick at ₹529: capex of ₹13,000 cr+ by FY30, six new lignite mines, Baitarani West 15 MTPA, critical minerals. Target passed within weeks.",
+    "src": "SBI Securities Pick of the Day, 10-Sep-2025"
+   },
+   {
+    "broker": "Mastertrust (retail)",
+    "date": "2025-07-30",
+    "rating": "Buy",
+    "tp": 500,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "standing": false,
+    "thesis": "Listed on Trendlyne; method not shown. Target passed in Sep-2025.",
+    "src": "Trendlyne research reports page"
+   }
+  ],
+  "technicalCalls": "Angel One, Bonanza, Mastertrust, Tips2trades, Anand Rathi: chart-based targets of ₹580-630 (24-Mar-2026); Religare ₹790 (16-Apr-2026). Not fundamental views.",
+  "quant": "MarketsMojo (31-Jul-2026): Hold, \"very expensive\", at 31.6x trailing P/E and 2.5x book."
+ },
+ "ownership": {
+  "date": "2026-06-30",
+  "categories": {
+   "promoters": 74,
+   "fii": 3.66,
+   "dii": 0.81,
+   "public": 21.53
+  },
+  "shareholders": 248480,
+  "named": [
+   [
+    "Governor of Gujarat (promoter)",
+    74
+   ],
+   [
+    "GDN Ventures LLP",
+    0.52
+   ],
+   [
+    "iShares Core MSCI Emerging Markets ETF",
+    0.37
+   ],
+   [
+    "Vanguard Total International Stock Index Fund",
+    0.37
+   ],
+   [
+    "Vanguard Emerging Markets Stock Index Fund",
+    0.36
+   ],
+   [
+    "Mukul Mahavir Agrawal",
+    0.31
+   ],
+   [
+    "Vibgyor Investors and Developers",
+    0.31
+   ],
+   [
+    "Abu Dhabi Investment Authority",
+    0.26
+   ],
+   [
+    "DFA Emerging Markets Core Equity 2",
+    0.23
+   ],
+   [
+    "Quant PSU Fund",
+    0.2
+   ]
+  ],
+  "namedDate": "2026-03-31",
+  "mutualFundsPct": 0.51,
+  "residentIndividualsPct": 16.95,
+  "src": "BSE shareholding pattern via Screener.in (Jun-2026 categories and shareholder count); AR FY26 corporate governance report (top holders and categories at 31-Mar-2026)"
+ },
+ "stockEvents": [
+  {
+   "date": "2025-07-22",
+   "event": "Stock up ~107% from its 52-week low on rare-earth hopes (Ambadungar lessee nomination)"
+  },
+  {
+   "date": "2025-09-05",
+   "event": "+12% to a record ~₹510 after the Cabinet approved a ₹1,500 cr critical-mineral recycling scheme"
+  },
+  {
+   "date": "2025-09-23",
+   "event": "Record ₹642.5; GST change on lignite effective 22-Sep-2025"
+  },
+  {
+   "date": "2025-11-17",
+   "event": "Nuvama: Reduce, ₹231, after Q2FY26 EBITDA fell 48%"
+  },
+  {
+   "date": "2026-01-19",
+   "event": "BARC transfers rare-earth processing technology for a pilot"
+  },
+  {
+   "date": "2026-04-16",
+   "event": "+20% to ₹747: NMDC rare-earth MoU, Lakhpat clearance, metals rally; 52-week high ₹771.5"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "Q1FY27 results: revenue +24%, margin down; board approves MoUs with IREL and GNFC"
+  },
+  {
+   "date": "2026-09-28",
+   "event": "CARE reaffirms AA+; new Managing Director appointed"
+  }
+ ],
+ "moat": {
+  "assets": "Four working lignite mines with ~82 MT of reserves and six allotted blocks with ~382 MT, all reserved for the state company; the nearest lignite to Gujarat's textile, ceramic and chemical clusters.",
+  "cost": "Open-cast mining by contractors; overburden removal and loading cost ₹1,092 cr in FY26 (~₹1,385 a tonne) and follows diesel. No scale or technology edge: Q1FY27 showed a 17% price rise fully absorbed by costs.",
+  "pricing": "A price-setter only up to import parity: prices track landed imported coal every fortnight. When coal fell in FY24-26 GMDC's realisation fell with it; it rose ~50-60% in six months in 2026 for the same reason.",
+  "licence": "Government of Gujarat ownership gives it first call on the state's lignite and eases approvals, but also sets social spending (CSR ₹60 cr), the power tariff and, in effect, who buys.",
+  "verdict": "A real but narrow moat: a state-reserved resource next to captive demand. It protects volume, not margin. Returns are ordinary through the cycle (ROCE 11-14% in FY24-26, 31% only in FY23), and the new businesses (Odisha coal, rare earths, copper) have no demonstrated advantage yet."
+ },
+ "critiques": {
+  "bull": [
+   "Lignite prices up ~50-60% since March 2026 and CARE expects FY27 realisation +30-40%: FY27 EBITDA could double",
+   "Volume growth at last: Q1FY27 +22%, target 9.7 MT, six new blocks with 382 MT",
+   "Akrimota power plant back on line with a cost-plus PPA: an ₹80 cr loss can turn to profit",
+   "Optionality: 1.29 MT rare-earth oxide resource, over 2 billion tonnes of Odisha coal, Ambaji copper",
+   "Net cash of ~₹2,800 cr, AA+ rating, ~2% dividend yield"
+  ],
+  "bear": [
+   "The price spike follows imported coal and has reversed before (FY23 to FY24: EBITDA −54%)",
+   "Costs follow prices: Q1FY27 margin fell although prices rose 17%",
+   "Targets are missed: FY26 despatch 7.88 MT vs 8.14 MT; FY25 capex ₹644 cr vs a ₹3,041 cr budget",
+   "Capex of ₹8,750 cr+ in four years, 60% of it land and rehabilitation, in a state (Odisha) and in minerals where GMDC has no record",
+   "Rare earths: no capex figure, no timeline, pilot-scale technology; Nuvama sees no earnings before FY30",
+   "Valuation: ~16x Sep-28E EV/EBITDA against 5-6x for NMDC and Coal India"
+  ]
+ },
+ "governance": {
+  "board": "State-appointed board. Chairman Hasmukh Adhia (retired IAS, former Union Finance Secretary). The Managing Director is an IAS officer on posting: Roopwant Singh held the job as an additional charge until Ajay Bhadoo was appointed on 28-Sep-2026. Short tenures are the norm.",
+  "related": "Surplus cash (₹1,599 cr at Mar-26) is lent to Gujarat State Financial Services, a state-owned NBFC, at ~7.25%; GMDC also borrowed ₹279 cr from it for the power-plant revamp. Power is sold to the state utility GUVNL at a state-approved tariff. Old state-directed investments: shares in GACL, GSFC, GSPC and Gujarat Guardian (₹451 cr).",
+  "audit": "Accounts audited under C&AG oversight. Key audit matters: stripping cost and mine-closure provisions, contingent liabilities. Legacy write-offs: ₹42 cr of doubtful inter-corporate deposits and the ₹16 cr Naini coal-block guarantee fully provided.",
+  "disclosure": "No earnings call found since May-2025 and no quarterly investor presentation; quarterly volumes come from press reports and rating notes. Thin for a company of this market value.",
+  "src": "AR FY26; CARE (28-Sep-2026); DeshGujarat (28-Sep-2026); Screener.in documents list"
+ },
+ "gaps": [
+  "The Q1FY27 results filing itself (segment revenue for power, inter-segment revenue, cost lines in rupees): figures come from press summaries dated 31-Jul-2026 and CARE.",
+  "No Q1FY27 earnings call, presentation or management guidance found; the last call transcript on file is May-2025.",
+  "Any Nuvama note after 16-Feb-2026, and any other institutional broker: not found. No consensus estimates standing on 30-Sep-2026.",
+  "Lignite volumes before FY23 and Q3FY26 (derived as FY26 less the other quarters); lignite revenue split from other minerals is approximate (AR gives ~₹2,339 cr and ~₹179 cr against segment revenue of ₹2,508 cr).",
+  "Baitarani West economics (sale price, contractor fee, revenue share to the state) and the name of the mining contractor; our coal numbers are assumptions.",
+  "Rare-earth project capex, funding and commissioning date: not disclosed.",
+  "Deposits with GSFS before Mar-2025 (we use CARE's unencumbered-liquidity figures for Mar-23 and Mar-24 and Screener cash and investments for Mar-20 to Mar-22 in the EV history).",
+  "Shareholders above 1% at 30-Jun-2026: none identified (top-ten list is at 31-Mar-2026).",
+  "Imported coal price series for the whole of 2025-26 (two dated data points only)."
+ ],
+ "conflicts": [
+  "Revenue: the company reports ₹2,653 cr for FY26 including ₹131 cr of GST compensation cess; Screener's annual figure (₹2,523 cr) is net of it, but its quarterly figures are gross. We use net revenue and restate the quarters.",
+  "Exceptional gain: AR note 2.35 gives ₹492.63 cr of input credit plus ₹30.02 cr restored (₹522.65 cr); the Board's report text says ₹474.43 cr; Nuvama's Nov-2025 note cites INR7.74bn. We use the audited ₹522.65 cr.",
+  "Bhavnagar mine life: ~15 years in the annual report, four to five years in CARE's Sep-2026 note.",
+  "Capex plan: over ₹8,750 cr in four years (CARE, Sep-2026) vs ₹13,000-15,000 cr by FY30 in 2025 press and broker reports. We use CARE.",
+  "Lignite realisation: Nuvama divides mining revenue (with cess and other minerals) by tonnes (₹3,120-3,294 in H1FY26); ours is lignite revenue net of cess (₹2,801 in FY26)."
+ ]
+}

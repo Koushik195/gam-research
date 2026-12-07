@@ -1,0 +1,386 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Titan Company (consolidated, ₹ crore). Segments are on the company's own basis: total income excluding bullion, and EBIT (after depreciation, including segment other income). The reconciling line converts the sum of segment EBIT to consolidated EBITDA (adds back depreciation, removes other income and corporate cost); TITAN.val.js keeps it in step with the model's depreciation. Valued on P/E (Sep-28E EPS).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "jwlIn",
+   "name": "Jewellery, India (Tanishq, Mia, Zoya, CaratLane)",
+   "driverLabel": "Income excl. bullion",
+   "marginLabel": "EBIT",
+   "base": 64345,
+   "growth": [
+    19,
+    14,
+    14
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    11.5,
+    10.9,
+    10.8
+   ],
+   "hist": {
+    "driver": "jwlInRev",
+    "revenue": "jwlInRev",
+    "adjEbitda": "jwlInEbit"
+   },
+   "_why": "Q1FY27 +38% (ticket size +31% on the gold price, buyers +5%). The base turns hard from Q3 (Q3FY26 +41%, Q4FY26 +46%) and gold inflation fades to nil by Q4 if the price holds: we assume ~+25% in Q2 and ~+5% in H2, i.e. +19% for FY27E. FY28-29E +14%: buyer growth and ~40-50 new stores a year, a little under management's 15-20% medium-term range because we assume no further rise in gold.",
+   "_revWhy": "Driver is income itself.",
+   "_marginWhy": "FY26 11.1%. Q1FY27 reported 14.0%, but 10.9% for Tanishq/Mia/Zoya before the ₹407 cr customs-duty inventory gain and a ~75-80bp mark-to-market gain that reverses. FY27E = 11.0% underlying + the ₹407 cr gain already booked (no further gains assumed, although management expects more in Q2-Q3). FY28-29E drift lower: management guides to ~11% and to EBIT growing slightly slower than revenue to FY30 (coins and plain gold in the mix)."
+  },
+  {
+   "key": "jwlIntl",
+   "name": "Jewellery, international (incl. Damas)",
+   "driverLabel": "Income excl. bullion",
+   "marginLabel": "EBIT",
+   "base": 3257,
+   "growth": [
+    75,
+    18,
+    16
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0.7,
+    2.5,
+    3.5
+   ],
+   "hist": {
+    "driver": "jwlIntlRev",
+    "revenue": "jwlIntlRev",
+    "adjEbitda": "jwlIntlEbit"
+   },
+   "_why": "FY26 holds one quarter of Damas (₹519 cr). FY27E: Tanishq/Mia/CaratLane abroad ~₹3,950 cr (Q1 +65%, incl. Damas stores converted to Tanishq) plus Damas core ~₹1,700 cr (Q1 ₹396 cr, hit by the Gulf conflict). Then high-teens growth; management targets 2.5x by FY30.",
+   "_revWhy": "Driver is income itself.",
+   "_marginWhy": "Q1FY27: -0.6% (ex-Damas +6.5%, Damas -16.9%). Management expects the ex-Damas business to hold 5-6% and the whole to be EBIT-positive in FY27. We assume Damas losses narrow through FY28E."
+  },
+  {
+   "key": "watch",
+   "name": "Watches and wearables",
+   "driverLabel": "Income",
+   "marginLabel": "EBIT",
+   "base": 5267,
+   "growth": [
+    16,
+    14,
+    13
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    15.5,
+    15.5,
+    15.5
+   ],
+   "hist": {
+    "driver": "watchRev",
+    "revenue": "watchRev",
+    "adjEbitda": "watchEbit"
+   },
+   "_why": "FY26 +14.5%; Q1FY27 +21% on premium analog watches (smart watches still falling). Management's FY30 aim (2.1x) needs ~20% a year; we assume mid-teens.",
+   "_revWhy": "Driver is income itself.",
+   "_marginWhy": "FY26 15.6% (FY25 11.9%); Q1FY27 19.1% reported, 17.8% before a one-time inventory revaluation; Q1 is seasonally the best quarter."
+  },
+  {
+   "key": "eye",
+   "name": "EyeCare",
+   "driverLabel": "Income",
+   "marginLabel": "EBIT",
+   "base": 916,
+   "growth": [
+    18,
+    16,
+    15
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    8.5,
+    9,
+    9.5
+   ],
+   "hist": {
+    "driver": "eyeRev",
+    "revenue": "eyeRev",
+    "adjEbitda": "eyeEbit"
+   },
+   "_why": "FY26 +14%; Q1FY27 +21%.",
+   "_revWhy": "Driver is income itself.",
+   "_marginWhy": "FY26 8.4%, Q1FY27 8.3%; slow recovery towards the 10-11% of FY23-25 as stores mature."
+  },
+  {
+   "key": "oth",
+   "name": "Others (TEAL engineering, Taneira, fragrances, bags)",
+   "driverLabel": "Income",
+   "marginLabel": "EBIT",
+   "base": 2006,
+   "growth": [
+    28,
+    22,
+    20
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    7.1,
+    7.5,
+    8
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbit"
+   },
+   "_why": "FY26 +57% (TEAL +72% to ₹1,499 cr). Q1FY27 +36% (TEAL +43%, emerging +18%).",
+   "_revWhy": "Driver is income itself.",
+   "_marginWhy": "FY26 8.6%: TEAL ₹287 cr (19.1%) less emerging-business losses of ₹114 cr. Management sees TEAL's normal margin at 12-16% (higher in FY27); emerging businesses lost ₹39 cr in Q1FY27."
+  },
+  {
+   "key": "bullion",
+   "name": "Bullion and digi-gold sales (no margin)",
+   "driverLabel": "Sales",
+   "marginLabel": "EBIT",
+   "base": 12058,
+   "growth": [
+    -71,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "bullionRev",
+    "revenue": "bullionRev",
+    "adjEbitda": "bullionEbit"
+   },
+   "_why": "Titan sells surplus gold bought through exchange to manage inventory: ₹12,058 cr in FY26 (₹6,804 cr in Q4 alone) but only ₹749 cr in Q1FY27 (₹1,850 cr a year earlier). We assume ~₹3,500 cr a year. It carries no margin, so it changes revenue, not profit.",
+   "_revWhy": "Driver is sales itself.",
+   "_marginWhy": "Sold at the market price; the company reports all its margins excluding bullion."
+  },
+  {
+   "key": "adj",
+   "name": "Less: other income inside segment income (net of corporate revenue)",
+   "driverLabel": "Adjustment",
+   "marginLabel": "EBIT",
+   "base": -265,
+   "growth": [
+    0,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "adjRev",
+    "revenue": "adjRev",
+    "adjEbitda": null
+   },
+   "_why": "Segment income includes segment other income (₹291 cr in FY26), which the model shows separately; corporate revenue (₹26 cr) is added back. Held flat.",
+   "_revWhy": "Reconciles segment income to revenue from operations.",
+   "_marginWhy": "No profit effect."
+  }
+ ],
+ "corpCost": [
+  150,
+  165,
+  180
+ ],
+ "_corpCostWhy": "Corporate (unallocated) loss before finance cost: ₹201 cr in FY26 (incl. a ~₹100-120 cr special reward to staff in Q4) and ₹47 cr in FY25.",
+ "unallocated": [
+  -277,
+  -367,
+  -461
+ ],
+ "_unallocLabel": "Reconciling items: other income less depreciation, plus corporate cost (negative = adds to EBITDA)",
+ "_unallocWhy": "Segment profit is EBIT (after depreciation, including other income). Consolidated EBITDA = segment EBIT - corporate cost + depreciation - other income. FY26 check: 8,283 - 201 + 826 - 552 = 8,356 (Screener 8,357). Set by TITAN.val.js = other income - model depreciation + corporate cost.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1450,
+  1600,
+  1750
+ ],
+ "_capexWhy": "Cash capex was ₹902 cr in FY26 (₹494 cr in FY25): stores, manufacturing and TEAL; we assume ~₹1,000-1,250 cr with Damas. Plus ~₹450-500 cr of net lease principal (lease payments ₹865 cr in FY26 less lease interest ₹247 cr and sub-lease receipts ₹210 cr), because rent sits below EBITDA under Ind AS 116.",
+ "depRateOnGrossBlock": 9.5,
+ "_depWhy": "Q1FY27 depreciation ₹256 cr (about ₹1,040 cr a year, with Damas and the fair-value step-up).",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Net debt after borrowings and leases, so no treasury yield; other income is built below.",
+ "otherIncome": [
+  600,
+  640,
+  690
+ ],
+ "_otherIncomeWhy": "FY26 ₹552 cr before the exceptional item: interest on deposits and bonds ₹226 cr, mutual-fund gains ₹140 cr, sub-lease interest ₹65 cr, miscellaneous ₹120 cr (AR FY26 note 21). Twelve months to Jun-2026: ₹596 cr; Q1FY27 ₹146 cr. Liquid funds were ₹4,166 cr at Mar-2026.",
+ "interest": [
+  1420,
+  1520,
+  1620
+ ],
+ "_interestLabel": "Finance cost (borrowings, gold on loan, leases)",
+ "_interestWhy": "FY26 ₹1,180 cr: borrowings ₹610 cr, gold on loan ₹320 cr (1.6-5.5% on ₹16,070 cr at year end), leases ₹247 cr. Q1FY27 ₹353 cr (₹1,412 cr annualised) with Damas, the larger gold-loan book and the unwinding of the Damas put liability. Rises with inventory.",
+ "taxRate": [
+  25.8,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "FY26 effective 25.4%; Q1FY27 26.8% because Damas losses earn no tax credit.",
+ "payout": [
+  26,
+  26,
+  26
+ ],
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 10,
+  "fadeMarginTo": 10.3,
+  "fadeCapexPctTo": 1.4,
+  "depPctOfSales": 1.1,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Large, steady consumer franchise, but discretionary and tied to the gold price; net debt and leases are modest against market value, so the cost of equity (11.9%) stands in for the cost of capital.",
+  "_tgWhy": "Jewellery demand tracks nominal GDP and the gold price.",
+  "_fadeGrowthWhy": "Organised-share gains (~4-5% volume) plus ~5% gold-price inflation.",
+  "_fadeCapexWhy": "Franchise partners fund most new stores; capex here includes lease principal."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Gold stays firm, buyers keep growing and studded mix recovers: India jewellery grows 4 points faster with a margin of ~11.4%; Damas turns profitable sooner.",
+   "fadeMarginTo": 10.8,
+   "segments": {
+    "jwlIn": {
+     "growthDelta": 4,
+     "marginDelta": 0.5
+    },
+    "jwlIntl": {
+     "marginDelta": 1.5
+    },
+    "watch": {
+     "growthDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Gold falls or the duty and the government's appeals keep buyers away: India jewellery grows 6 points slower and the margin slips to ~10% as coins and discounts rise; Damas keeps losing money.",
+   "fadeMarginTo": 9.5,
+   "segments": {
+    "jwlIn": {
+     "growthDelta": -6,
+     "marginDelta": -0.8
+    },
+    "jwlIntl": {
+     "growthDelta": -8,
+     "marginDelta": -2.5
+    },
+    "watch": {
+     "growthDelta": -3,
+     "marginDelta": -1
+    }
+   }
+  }
+ },
+ "operatingDebt": {
+  "base": 16070,
+  "label": "Gold on loan (inventory funding)",
+  "_why": "Gold taken from banks on loan to stock the stores, repaid in gold within 180-270 days at 1.6-5.5% interest; the gold-price risk on it is hedged by the inventory itself. Treated as working-capital funding (as the company, the rating agencies and brokers do), not as financing debt; same treatment as our Kalyan Jewellers model."
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 42,
+      "bull": 59.5,
+      "bear": 38
+     },
+     "why": "How the street values Titan (P/E on FY28E to Sep-28E EPS). Multiple = Titan's median one-year-forward P/E since Apr-2021, cut by the de-rating of listed jewellery and retail peers at 30-Sep-2026 (set by TITAN.val.js from TITAN.ctx.js). Bull: no de-rating. Bear: 25th percentile, de-rated."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "15-year free cash flow at an 11.9% cost of equity, 6% terminal growth. Inventory absorbs most of the cash growth generates."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 28.5,
+      "bull": 41,
+      "bear": 26.5
+     },
+     "why": "Adjusts for debt. Titan's own trailing EV/EBITDA median since Apr-2021, de-rated like the P/E and converted to a Sep-28E basis (set by TITAN.val.js)."
+    }
+   ]
+  }
+ }
+}

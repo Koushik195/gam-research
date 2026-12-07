@@ -1,0 +1,69 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "summary": "Telecom network equipment is a global market dominated by Huawei, Ericsson, Nokia, ZTE, Samsung, Cisco, Ciena and Juniper. Indian vendors (Tejas, HFCL, ITI, STL, C-DOT's stack) gained share through 'trusted source' rules (2021) and the PLI scheme for telecom equipment (Tejas booked Rs467.7 cr of PLI in FY25 and none in FY26, when revenue fell below the threshold). India's private operators (Jio, Airtel, Vi) buy mostly from global vendors for radio; Tejas sells them optical and FTTx gear. BSNL's indigenous 4G (TCS as integrator, C-DOT core, Tejas radios) covers ~100,000 sites plus add-ons. Demand drivers named by Tejas: data-centre interconnect and AI traffic, residential fibre broadband, 5G backhaul, utility network modernisation, 5G in emerging markets (Omdia data in the Q1FY27 deck).",
+  "src": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a34d142c-a34c-4521-a266-23bb4b4506ac.pdf", "published": "2026-07-27"
+ },
+ "peers": {
+  "_rule": "Telecom-equipment peer set set in tools/authoring/HFCL.ctx.js (published 4-Dec-2026, BRIEF B49): natural set TEJASNET, STLTECH, AKSHOPTFBR, ITI, VINDHYATEL, BIRLACABLE; only VINDHYATEL has a usable five-year P/E history, so it is widened (thin-peer rule) to the cable makers brokers group the sector with: POLYCAB, KEI, FINCABLES. Base sector move = median over VINDHYATEL, POLYCAB, KEI, FINCABLES of trailing P/E at the 30-Sep-2026 close vs five-year medians (from 30-Sep-2021). TEJASNET is excluded as itself. HFCL is tested on the same evidence and excluded (below). Sub-sets and HFCL-included are sensitivity rows.",
+  "set": ["VINDHYATEL", "POLYCAB", "KEI", "FINCABLES", "HFCL", "STLTECH", "ITI", "AKSHOPTFBR", "BIRLACABLE"],
+  "used": ["VINDHYATEL", "POLYCAB", "KEI", "FINCABLES"],
+  "excluded": {
+   "HFCL": "distorted on the same test HFCL.ctx.js applies to STLTECH: its earnings broke upward in FY26-27 (EPS Rs1.2-2.3 to Rs6-9) and the stock re-rated from Apr-2026 (HFCL's own report flags the regime break), so its trailing P/E (60.7x at the 30-Sep close, on lagging trailing EPS) vs its five-year median (36.7x) gives a +65% 'move' that is company-specific arithmetic, not a sector re-rating; HFCL.ctx.js also states that a TEJASNET report uses the same four names",
+   "STLTECH": "distorted: losses in FY24-FY25, 2025 demerger of its services business into STL Networks; ~148x trailing P/E on a recovering base vs a 26x five-year median (HFCL.ctx.js)",
+   "ITI": "loss-maker without a usable P/E history (HFCL.ctx.js)",
+   "AKSHOPTFBR": "loss-maker without a usable P/E history (HFCL.ctx.js)",
+   "BIRLACABLE": "trough-distorted: FY25 EPS Rs1.63 vs Rs10.98 in FY23 (HFCL.ctx.js)"
+  },
+  "notInSet": "TEJASNET itself (losses in FY22, FY23, FY26 and every quarter from Q4FY25); STLNETWORK and RRKABEL (no five-year history).",
+  "note": "Trailing P/E from each peer's Screener file scaled to the 30-Sep-2026 NSE close (asof-peers.js); medians from Screener's weekly 'Price to Earning' series (positive values). The P/E-based move is applied to Tejas's EV/Sales multiple, as the OLAELEC report did for its EV/Sales primary; the move on peers' EV/EBITDA is shown as a sensitivity."
+ },
+ "street": {
+  "_note": "No broker target standing on 30-Sep-2026 was found. Trendlyne lists only Geojit (3-Dec-2025, not rated) and stale notes; aggregator pages (Univest, Whalesbook) print undated targets without sources, which we do not use; TipRanks shows no human analyst targets. The street table below lists the dated notes we found, all marked not current.",
+  "brokers": [
+   { "broker": "Geojit BNP Paribas", "date": "2025-12-03", "rating": "Not rated", "tp": null, "method": null, "multiple": null, "on": null, "current": false, "thesis": "Result update at ~Rs510 without a rating or target (Trendlyne listing).", "src": "https://trendlyne.com/research-reports/stock/54898/TEJASNET/tejas-networks-ltd/" },
+   { "broker": "Geojit BNP Paribas", "date": "2025-03-20", "rating": "HOLD", "tp": 780, "method": null, "multiple": null, "on": null, "current": false, "thesis": "Initiation at Rs710 before the FY26 revenue collapse; target listed as met; stale.", "src": "https://trendlyne.com/research-reports/stock/54898/TEJASNET/tejas-networks-ltd/" },
+   { "broker": "Emkay Global", "date": "2024-04-23", "rating": "BUY", "tp": 1100, "method": "P/E", "multiple": null, "on": null, "current": false, "thesis": "'Operational scale-up continues' (BSNL ramp, FY24 results). Stale: written on the BSNL peak earnings that did not recur.", "src": "https://trendlyne.com/posts/4538163/operational-scale-up-continues" }
+  ]
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "rows": { "Promoters": 53.33, "FIIs": 5.82, "DIIs": 4.04, "Public": 36.68, "Others": 0.12 },
+  "shareholders": 344573,
+  "named": [ { "name": "Panatone Finvest Ltd (Tata Sons subsidiary)", "pct": 53.4, "asOf": "Mar-2026" }, { "name": "Nippon India Small Cap Fund", "pct": 3.32, "asOf": "Mar-2026" } ],
+  "src": "BSE shareholding pattern (Jun-2026) via Screener.in; named holders from AR FY26 shareholder information (31-Mar-2026)"
+ },
+ "moat": {
+  "verdict": "Narrow and unproven outside BSNL. Real assets: 25 years of optical/access know-how, a 4G/5G RAN stack proven at 100,000-site scale on BSNL, 722 patent filings, Tata parentage and 'trusted source' status. But scale is a fraction of the global vendors', R&D (~Rs600 cr a year gross) is a rounding error next to Ericsson/Nokia, wireless revenue outside BSNL is still small, and Indian private operators have not adopted Tejas radios. Without BSNL, Tejas has never earned more than ~Rs150 cr of profit (FY19).",
+  "scores": [ ["Technology / IP", "AMBER"], ["Scale vs global vendors", "RED"], ["Customer diversity", "RED"], ["Switching costs (installed base, AMC)", "AMBER"], ["Policy support (trusted source, PLI, BSNL)", "GREEN"], ["Parent support (Tata)", "GREEN"] ]
+ },
+ "critiques": [
+  "BSNL is the business: FY25 revenue was 82% TCS (Rs7,329 cr of Rs8,923 cr); the add-on LoI (Rs1,537 cr) is again BSNL, and the APO was already 'in hand' in Oct-2025, a year before the LoI.",
+  "Working capital is enormous: inventory Rs2,438 cr and receivables Rs3,258 cr against FY26 revenue of Rs1,103 cr; Q1FY27 net working capital rose again to Rs4,478 cr and net debt to Rs4,277 cr.",
+  "Breakeven needs ~Rs3,000-3,500 cr of annual revenue (an analyst's arithmetic on the Q3FY26 call, not disputed by the CFO); the order book outside BSNL is Rs1,529 cr.",
+  "Net worth fell from Rs3,847 cr (Mar-25) to Rs2,931 cr (Mar-26) and loses ~Rs200 cr a quarter; with net debt at Rs4,277 cr, an equity raise looks likely even though none was proposed by 30-Sep-2026.",
+  "R&D is capitalised heavily (Rs330 cr of Rs609 cr in FY26; Rs950 cr of intangibles under development, a key audit matter), flattering EBITDA and putting the cost into amortisation later.",
+  "Bull view: the BSNL network's performance is a reference that is winning international 5G (NEC, Europe, South America) and optical/DCI orders; add-on inventory is already bought, so the add-on lifts cash more than profit."
+ ],
+ "stockEvents": [
+  { "date": "2021-07-29", "event": "Tata Sons (Panatone) agrees to invest Rs1,850 cr for control; stock hits upper circuit" },
+  { "date": "2025-04", "event": "FY25 results: record revenue Rs8,923 cr; BSNL supplies done; guidance of further BSNL add-ons" },
+  { "date": "2026-04-15", "event": "FY26 results: revenue Rs1,103 cr, loss Rs909 cr; new MD & CEO; stock had fallen to ~Rs300" },
+  { "date": "2026-08-28", "event": "TCS LoI for BSNL add-on (Rs1,537 cr): stock +8.8% to ~Rs556" }
+ ],
+ "gaps": [
+  "No sell-side target standing on 30-Sep-2026 (no street median; street table shows stale notes only).",
+  "ICRA rationale of 9-Jan-2026 (CP A1+, bank lines reaffirmed): body not readable without registration; long-term rating level and covenant terms not confirmed.",
+  "Split of Q1FY27 revenue by wireless/wireline and of the Rs1,529 cr order book by product: not disclosed.",
+  "Value of the BSNL AMC (8 years after warranty) not disclosed; our base includes Rs100 cr in FY28E and Rs150 cr in FY29E as an assumption.",
+  "Whether ITI's BSNL sites (5,314 + 7,613) will use Tejas radios: not confirmed in a filing; excluded from the base.",
+  "How much of the Rs2,358 cr inventory (Jun-26) is earmarked for the BSNL add-on: management says 'a significant portion' only.",
+  "Shareholders above 1% at Jun-2026 other than the promoter: not extracted (Mar-2026 list used).",
+  "AR FY26 publication date: inferred from the AGM notice period (AGM 26-Jun-2026)."
+ ],
+ "conflicts": [
+  "BSNL add-on size: Q4FY26 call (Apr-2026) speaks of 18,000 sites; Q1FY27 call (Jul-2026) of 26,000 additional sites; the TCS LoI (27-Aug-2026) covers 18,685 sites. We use the LoI (the 26,238-site BSNL order includes ITI's sites).",
+  "Lifetime high: Rs1,495 (shareholder on the Q4FY26 call, intraday) vs Rs1,439 (highest weekly close in our price data).",
+  "Trade receivables: Rs3,258 cr gross (Q4FY26 deck) vs Rs1,905 cr net of customer advances (Q1FY27 deck uses the net figure)."
+ ]
+}

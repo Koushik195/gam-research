@@ -1,0 +1,56 @@
+{
+ "asOf": "2026-09-30", "units": "Rs crore",
+ "industry": {
+  "demand": "India's transmission build-out (CEA/national plan approvals reviving from Jul-2026 per MOSL 3-Sep-2026), renewables integration, data centres and exports to the US/Europe where transformer lead times are long. Every large supplier (Hitachi Energy, GE Vernova T&D, Siemens Energy India, Indian makers) is adding capacity; management: 'is that capacity enough for the whole world? The answer is no' (Q1FY27 call).",
+  "motors": "Industrial motors: cement, metals and mining, OEMs strong (Q1FY27 call); competition from Nidec, WEG and new suppliers; ~17.5% price hikes in FY26 and ~5% more in FY27 to pass through copper and steel.",
+  "railways": "Traction electronics and Vande Bharat propulsion (Kinet order under execution), Kavach signalling via G.G. Tronics (RDSO approval awaited); margins 'always single digits'.",
+  "semis": "India Semiconductor Mission: 50% central capital support plus state support for OSAT units; ISM 2.0 announced (Jul-2026) - CG evaluating, prioritising its existing ramp-up.",
+  "src": "q1call, q4call (company.json src), mosl0903"
+ },
+ "peers": {
+  "set": "Electrical-equipment / capital-goods set written by BHEL at the top of tools/authoring/BHEL.ctx.js (04-Dec-2026): CGPOWER, THERMAX, LT, CUMMINSIND, KPIL, TRITURBINE; CGPOWER excludes itself, so the base move is the median of the other five.",
+  "moves5y": { "THERMAX": 4.6, "LT": -9.5, "CUMMINSIND": 28.5, "KPIL": -20.0, "TRITURBINE": -10.5, "median": -9.5 },
+  "movesFromApr22": { "THERMAX": 1.9, "LT": -10.9, "CUMMINSIND": 19.4, "KPIL": -30.0, "TRITURBINE": -11.0, "median": -10.9 },
+  "excluded": "ABB (broken Screener P/E series), SIEMENS (energy demerger, 18-month year), POWERINDIA (trough-distorted), GVT&D (losses FY22-23), SCHNEIDER (FY21 loss, P/E up to 207x), BHEL (loss/trough), ENRIN (listed Jun-2025), KEC (trough): see BHEL.ctx.js.",
+  "src": "node tools/authoring/sector-factor.js --set CGPOWER,THERMAX,LT,CUMMINSIND,KPIL,TRITURBINE --exclude CGPOWER (Screener P/E series to 30-Sep-2026)"
+ },
+ "street": {
+  "_note": "Latest note per broker published on or before 30-Sep-2026. Ratings/targets after the as-of date (Citi 30-Nov, MOSL 25-Oct) are excluded. EPS: as disclosed; Nomura's derived from its quoted 59x/47x FY28F/FY29F P/E at ~Rs868.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-09-03", "rating": "Buy", "tp": 1020, "prior": 975, "method": "SOTP (P/E)", "multiple": "58x Power, 55x Industrial PAT; OSAT DCF Rs67", "on": "Sep-28E (roll-forward)", "eps": { "FY27E": 9.9, "FY28E": 13.2, "FY29E": 16.7 }, "thesis": "Sehore plant visit: transformer capacity 120 GVA (23 GVA in FY25); Power revenue CAGR 32% FY26-29, EBIT 23/22/21%; Industrial gradual recovery (EBIT 8/9/10.5%); CG Semi EBITDA breakeven FY28E.", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/37714cc0_CGPOWER-20260903-MOFSL-CU-PG014.pdf" },
+   { "broker": "Emkay Global", "date": "2026-07-26", "rating": "Add", "tp": 925, "prior": 875, "method": "SOTP (P/E)", "multiple": "55x core", "on": "Jun-28E EPS; OSAT Rs55/share", "eps": { "FY27E": 10.7, "FY28E": 15.0, "FY29E": 17.9 }, "thesis": "Weak Q1 (Rs150 cr transformer shipment slipped, Rs20 cr railway provision) but outlook promising; downgraded from Buy on premium valuation.", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/4a08ca11_CGPOWER%20Q1FY27%20Result%20Update_Others.pdf" },
+   { "broker": "Nomura", "date": "2026-07-27", "rating": "Buy", "tp": 1100, "prior": 1100, "method": "n.d.", "multiple": "", "on": "", "eps": { "FY28E": 14.7, "FY29E": 18.5 }, "epsDerived": true, "thesis": "Adjusted EBITDA missed by 13% (semis losses, slower Power execution, softer Industrial margins); FY27 EPS cut 5%; capacity expansion on schedule; 33% EPS CAGR FY26-29F (Jun-2026 note).", "src": "https://univest.in/blogs/cg-power-share-price-nomura-buy-target-1100" },
+   { "broker": "Jefferies", "date": "2026-07-29", "rating": "Hold", "tp": 855, "prior": 840, "method": "n.d.", "multiple": "", "on": "", "thesis": "FY27 EPS cut 4% on continued semiconductor losses and weaker Industrial margins.", "src": "https://stockanalysis.com/quote/nse/CGPOWER/forecast/" },
+   { "broker": "UBS", "date": "2026-07", "rating": "Buy", "tp": 1070, "method": "n.d.", "multiple": "", "on": "", "thesis": "Order inflows resilient and ahead of estimates.", "src": "https://askfuzz.ai/discover/news/companies/cg-power-board-meets-july-24-to-review-q1-fy27-results", "caveat": "aggregator; exact note date not shown" },
+   { "broker": "Macquarie", "date": "2026-07", "rating": "Outperform", "tp": 1090, "method": "n.d.", "multiple": "", "on": "", "thesis": "Order backlog +45%; earnings CAGR ~31% FY26-29 (initiated Jun-2026).", "src": "https://askfuzz.ai/discover/news/companies/cg-power-board-meets-july-24-to-review-q1-fy27-results", "caveat": "aggregator; exact note date not shown" },
+   { "broker": "ICICI Securities", "date": "2026-06-22", "rating": "Buy", "tp": 1120, "method": "n.d.", "multiple": "", "on": "", "thesis": "Pre-Q1FY27 note.", "src": "https://trendlyne.com/research-reports/stock/293/CGPOWER/cg-power-and-industrial-solutions-ltd" },
+   { "broker": "Geojit BNP Paribas", "date": "2026-05-25", "rating": "Buy", "tp": 968, "method": "n.d.", "multiple": "", "on": "", "thesis": "Post-Q4FY26 note; target reached by Jun-2026 (Trendlyne).", "src": "https://trendlyne.com/research-reports/stock/293/CGPOWER/cg-power-and-industrial-solutions-ltd" }
+  ],
+  "older": "May-2026 (post-Q4FY26, BusinessToday 7-May-2026): Nomura Buy Rs920, Emkay Buy Rs875 (55x FY28E), MOSL Buy Rs940, Nuvama Buy, Jefferies Hold Rs745.",
+  "consensusEps": "Street FY28E EPS Rs13.2 (MOSL) to Rs15.0 (Emkay); ours below both."
+ },
+ "ownership": { "holdersAsOf": "2026-06-30", "categoriesPct": { "promoter": 56.36, "fii": 11.97, "dii": 18.23, "government": 0.07, "public": 13.37 }, "shareholders": 533530, "pledge": "nil", "src": "Screener.in (BSE shareholding pattern, Jun-2026); AR FY26 (TII 56.29% at Mar-2026; category split at 31-Mar-2026)" },
+ "moat": "Scale and breadth in Indian T&D equipment (66 kV-1,200 kV transformers, EHV switchgear) and the largest Indian motor franchise; fast capacity build (17.5 to 120 GVA in ~18 months); Murugappa governance and capital. No technology moat over Hitachi/Siemens/GE in HVDC/GIS; railways and motors are competitive; OSAT is unproven.",
+ "critiques": [
+  "Valuation: ~107x trailing and ~75x our FY28E EPS on 30-Sep-2026; the street's 55-58x on higher EPS still leaves little room.",
+  "Margin peak risk in Power Systems as the industry adds capacity; Q1FY27 23% EBIT was the best ever.",
+  "Industrial Systems EBIT fell from 16% (FY23) to 7.6% (Q1FY27).",
+  "Semiconductor losses rising (Rs108 cr FY26, Rs50 cr in Q1FY27) with no revenue guidance.",
+  "Cash conversion: CFO Rs702 cr in FY26 (59% of PAT) as receivables rose to 86 days."
+ ],
+ "stockEvents": [["2020-11-26", "TII takes control"], ["2024-02-29", "OSAT JV cabinet approval"], ["2025-07-03", "QIP at Rs660"], ["2026-07-24", "Q1FY27 results; stock -5%"]],
+ "gaps": [
+  "Company primer (GAM NSE-750 site) shows a refresh date of 13-Oct-2026, after the as-of date: not used at all.",
+  "Q1FY25 and Q2FY25 segment splits not collected (Q1FY26/Q2FY26 results filings not retrieved); quarterly segment depreciation not published.",
+  "No company guidance on revenue, margins or capex; FY27-28 capex question unanswered on the Q4FY26 call.",
+  "OSAT economics undisclosed: revenue per unit, customer contracts beyond Renesas, CG Semi's equity contribution schedule.",
+  "Named institutional holders beyond TII not available (BSE shareholding API blocks automated access); category split only.",
+  "Broker methods not disclosed for Nomura, Jefferies, UBS, Macquarie, ICICI Securities and Geojit; UBS/Macquarie dates from an aggregator. Kotak's view (Sell/Reduce Rs620 per MarketScreener) could not be dated and is left out. Zeebiz and ScanX pages refused automated access.",
+  "Statutory auditor change (SRBC resigning 14-Aug-2026): successor's name not confirmed in sources read."
+ ],
+ "conflicts": [
+  "FY22 revenue: AR FY22 segment total Rs5,561 cr vs Screener Rs5,484 cr (later restatement); our history uses Screener.",
+  "Renesas' OSAT offtake: 'about one-third of capacity' (Q3FY26 call) vs 'close to 50%' (Q1FY27 call).",
+  "Jefferies target: Rs855 (stockanalysis, 29-Jul-2026) vs Rs745 in May-2026 sources; we use the later."
+ ]
+}

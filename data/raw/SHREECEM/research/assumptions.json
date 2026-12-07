@@ -1,0 +1,252 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Shree Cement (consolidated, Rs crore): Shree Cement standalone (India cement, clinker and power), Shree Cement East (6.0 MTPA grinding in India), Union Cement Company, UAE (98.44%), RMC and small holding companies. One segment (the company reports one segment under Ind AS 108). Revenue = consolidated cement + clinker volume x cement revenue per tonne + power sales; EBITDA = volume x EBITDA per tonne on Screener's basis (operating profit before other income, incl. the power business). The build is in `cementBuild` and is checked against the model in SHREECEM.ctx.js. Net Profit and EPS are attributable to owners (SHREECEM.patch.js: Screener 'Profit for EPS'; minorities are Union Cement's 1.56%, ~Rs5 cr). Treasury (Rs10,614 cr of cash and investments at Mar-26, plus deposits and accrued interest in other financial assets through otherTreasury) earns a yield on net treasury. Valued on EV/EBITDA on Sep-28E EBITDA plus net cash at Sep-27E.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement, clinker and power (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 20943,
+   "growth": [
+    9.268,
+    11.4185,
+    9.0324
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    21.2148,
+    22.687,
+    22.7815
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = consolidated volume x cement revenue per tonne + power sales (see cementBuild). Filled by SHREECEM.val.js from cementBuild.",
+   "_marginWhy": "EBITDA per tonne on Screener's basis incl. the power business; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "Volume = consolidated cement + clinker sales (standalone India incl. Shree Cement East + Union Cement UAE), the basis management uses since the Q1FY27 call (FY25 39.92 MT, FY26 42.38 MT, Q1FY27 11.45 MT). Cement revenue per tonne = (Screener consolidated revenue less power sales) / volume (FY25 Rs4,555, FY26 Rs4,716; it includes RMC, trading and other operating revenue). Power sales = AR revenue note. EBITDA per tonne = Screener consolidated operating profit / volume (FY25 Rs985, FY26 Rs1,094; Crisil's consolidated figures ~Rs980 and ~Rs1,110).",
+  "volume": [
+   45.8,
+   50.3,
+   53.9
+  ],
+  "nsr": [
+   4800,
+   4900,
+   5000
+  ],
+  "power": [
+   900,
+   850,
+   850
+  ],
+  "ebitdaPerTonne": [
+   1060,
+   1150,
+   1175
+  ],
+  "_volWhy": "FY27E 45.8 MT (+8%): India 41.0 MT of cement + clinker (+8.4%; management guides ~40 MT of cement, ~10% growth, Q1 10.49 MT +17%, 3.1 MT in July) plus UAE ~4.8 MT (Q1 ~0.96 MT after sales stopped in Apr-May; new 2.5 MTPA mill from Q3FY27). FY28E 50.3 MT: India +8% to 44.3 MT on 69.3 MTPA (utilisation 62% in Q1FY27, so no new kiln is needed) and UAE ~6.0 MT. FY29E 53.9 MT: India +7% (Meghalaya 1 MTPA from Q4FY28) and UAE ~6.5 MT. Street: ICICI Securities ~9% volume CAGR FY26-28E; MOFSL ~10%; Emkay 9.0-9.5 MT in Q2FY27 (India).",
+  "_nsrWhy": "Cement revenue per tonne Rs4,555 (FY25), Rs4,716 (FY26). India realisation Rs4,919 in Q1FY27 (+1.3% YoY, +3.5% QoQ); all-India prices flat at ~Rs349 a bag in Aug-2026 (Centrum); trade share should recover from 62% towards 70% as petcoke returns (management). FY27E Rs4,800 (+1.8%), FY28E Rs4,900 and FY29E Rs5,000 (+2% a year, prices tracking cost inflation in a market adding capacity as fast as demand). UAE revenue per tonne is not disclosed (AED 870 mn on 4.57 MT in FY26, ~AED 190/t incl. clinker).",
+  "_powerWhy": "Power sales Rs1,612 cr (FY24), Rs1,098 cr (FY25), Rs955 cr (FY26): falling as more of the 1,137.5 MW goes to captive use for new cement capacity and merchant tariffs eased. We hold Rs900 / 850 / 850 cr; the power business's profit sits inside EBITDA per tonne (not reported separately).",
+  "_eptWhy": "Consolidated EBITDA per tonne (Screener basis): Rs985 (FY25), Rs1,094 (FY26, incl. Rs124 cr of provisions written back); quarters Rs1,338 (Q1FY26), Rs938 (Q2-Q3FY26 combined), Rs1,159 (Q4FY26), Rs1,111 (Q1FY27, management's own consolidated figure). Standalone history Rs925-1,483 (FY21-26). FY27E Rs1,060: Q2 is the seasonal low and Q1's fuel and gypsum costs carry into it, but management says costs peaked in Q1 and petcoke is arriving; MOFSL Rs1,071 (standalone), Crisil expects moderation in FY27. FY28E Rs1,150 and FY29E Rs1,175: trade and blended shares recover, green power 66%, UAE at full scale; Crisil sees ~Rs1,100 over the medium term (consolidated, incl. power), ICICI Securities Rs1,236 and Choice Rs1,266 (FY28E, standalone).",
+  "revenue": [
+   22884,
+   25497,
+   27800
+  ],
+  "ebitda": [
+   4855,
+   5785,
+   6333
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener's basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "otherTreasury": {
+  "base": 145,
+  "_why": "Fixed deposits with banks of more than 12 months (Rs24 cr) and interest accrued on bonds and deposits (Rs121 cr) sit in other financial assets at Mar-26 (AR FY26 consolidated note 12), i.e. inside Screener's other assets. They are treasury, not working capital."
+ },
+ "capex": [
+  1800,
+  3000,
+  3500
+ ],
+ "_capexWhy": "Capex (fixed assets purchased, Screener) Rs3,314 cr FY23, Rs3,200 cr FY24, Rs4,105 cr FY25, Rs1,909 cr FY26. FY27E Rs1,800 cr: India ~Rs1,500 cr guided (RMC plants, railway sidings, Meghalaya; Rs456 cr in Q1) plus the UAE mill funded from UAE cash (cost not disclosed; we assume ~Rs300 cr left). FY28E Rs3,000 cr and FY29E Rs3,500 cr: Meghalaya and the greenfield projects towards 80 MTPA; Crisil expects Rs10,000-12,000 cr over 3-4 years. No acquisitions ('not in the inorganic game').",
+ "depRateOnGrossBlock": 9,
+ "_depWhy": "Shree depreciates on the written-down-value method (AR FY26 accounting policy; subsidiaries on straight line), so depreciation is high on new plants: Rs3,007 cr FY25 and Rs2,794 cr FY26 on a gross block of Rs24,439-28,891 cr (11-13%); Q1FY27 Rs686 cr. Management guides Rs2,400-2,500 cr for FY27 (Q1FY27 call; standalone) and the subsidiaries add ~Rs250 cr. 9.0% of gross block gives ~Rs2,680 / 2,900 / 3,190 cr; the rise in FY28-29E is the heavier early-year charge on new capex.",
+ "treasuryYield": [
+  6,
+  6,
+  6
+ ],
+ "otherIncome": [
+  110,
+  110,
+  110
+ ],
+ "_treasuryWhy": "Other income Rs598 cr FY24, Rs589 cr FY25, Rs661 cr FY26 (Screener, consolidated) on gross cash and investments of Rs8,143-10,614 cr; Rs212 cr in Q1FY27. The engine applies the yield to net treasury (cash + investments + otherTreasury less borrowings: Rs8,891 cr at Mar-26), so we use 6.0% (debt funds and bonds after the RBI's 100 bp of cuts) on net treasury plus Rs110 cr for income on the gross investments funded by the Rs1,868 cr of borrowings (at ~6%). FY27E ~Rs640 cr, close to FY26.",
+ "interest": [
+  230,
+  230,
+  230
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs205 cr FY25, Rs212 cr FY26, Rs57 cr in Q1FY27 (borrowings rose to Rs1,868 cr at Mar-26, mostly short-term working-capital loans, NCDs Rs700 cr at 7.8% and leases). Rs230 cr a year.",
+ "taxRate": [
+  29,
+  28,
+  28
+ ],
+ "_taxWhy": "Tax 14% FY25 and 24% FY26 (deferred-tax credits); 28% in Q1FY27; management guides ~30% for FY27 (Q1FY27 call). 29% / 28% / 28%.",
+ "payout": [
+  35,
+  35,
+  35
+ ],
+ "_payoutWhy": "Dividend Rs110 (FY25) and Rs150 a share (FY26: Rs80 interim + Rs70 final; 31% of profit), payout 28-35% over FY24-26. We keep 35%: the company has funded capex from cash flow for 15 years and is building cash; PL expects Rs180 / 210 a share in FY27-28E.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 21,
+  "fadeCapexPctTo": 7,
+  "depPctOfSales": 7,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Shree has net cash, so the cost of equity is the discount rate: 6.5% + 0.85 x 6% = 11.6% (a cyclical cement business with no financial leverage).",
+  "_tgWhy": "5.5%: cement demand grows 6-8% a year now (ICRA, management) and should slow as India urbanises; real prices are flat over a cycle.",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% (volume ~6% plus ~2% price) as Shree moves towards 80 MTPA.",
+  "_fadeMarginWhy": "EBITDA margin fades to 21%: Screener-basis margins FY20-FY26 were 29, 30, 25, 17, 22, 20 and 22% (median 22%); we take a point lower for more UAE and RMC in the mix.",
+  "_fadeCapexWhy": "Capex of 7-13% of revenue during the build-out fades to 7% (WDV depreciation ~7% of revenue in the long run plus growth capex)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Fuel normalises, trade share returns to ~70% and the UAE runs at full scale: EBITDA per tonne ~Rs1,220-1,250 in FY28-29E (Choice's Rs1,266-1,320 range), and the market pays Shree's own forward median with no sector de-rating:",
+   "fadeMarginTo": 23,
+   "segments": {
+    "cement": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Industry capacity outruns demand and fuel stays high: EBITDA per tonne back to the FY23/FY25 trough (~Rs950-1,000) and the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 18,
+   "segments": {
+    "cement": {
+     "marginDelta": -4
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Cement and power operations (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 15,
+     "bull": 20,
+     "bear": 13
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value + borrowings incl. leases + minorities − cash − investments at book; forward consolidated EBITDA; no trough year under the rule): median 20.0x, × the cement move vs five-year medians (UltraTech −13.6%, Dalmia Bharat −14.6%, JK Cement −1.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −25.2%; Shree itself, Ambuja, ACC, Orient and India Cements excluded) = 15.0x → 15x (bull 20x = own median; bear 13x = 25th percentile 17.6x × move)."
+   },
+   {
+    "name": "Plus: net cash at Sep-27E (investments at book)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: cash, investments and deposits less borrowings incl. leases",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -47,
+     "bull": -47,
+     "bear": -47
+    },
+    "metricLabel": "Non-controlling interests ₹46.58 cr at 31-Mar-2026 (Union Cement's 1.56% minority; AR FY26 consolidated balance sheet)",
+    "note": "Consolidated EBITDA includes 100% of Union Cement (98.44% owned); deducted at book (PLAYBOOK §7c)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian cement (EV/EBITDA on FY28E). Consolidated EBITDA on Sep-28E × 15x, plus net cash at Sep-27E, less minorities at book. Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value + borrowings incl. leases + minorities − cash − investments at book; forward consolidated EBITDA; no trough year under the rule): median 20.0x, × the cement move vs five-year medians (UltraTech −13.6%, Dalmia Bharat −14.6%, JK Cement −1.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −25.2%; Shree itself, Ambuja, ACC, Orient and India Cements excluded) = 15.0x → 15x (bull 20x = own median; bear 13x = 25th percentile 17.6x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 44,
+      "bull": 53.5,
+      "bear": 31
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on EPS to owners (FY25 left out as trough years): median 53.3x, × the cement P/E move vs five-year medians (−17.0%; Ramco and Nuvoco left out because their trailing EPS is trough-depressed): 44x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

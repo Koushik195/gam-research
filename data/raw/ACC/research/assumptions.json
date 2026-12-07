@@ -1,0 +1,247 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for ACC (consolidated, Rs crore): ACC standalone plus Asian Concretes and Cements (100%), Bulk Cement Corporation (94.65%) and the RMX and mining subsidiaries, on the structure standing on 30-Sep-2026 (the merger into Ambuja awaits the tribunal; if it completes, ACC holders receive 3.28 Ambuja shares a share and these forecasts become part of Ambuja). One segment: cement and related products (incl. RMX). Revenue = consolidated cement sales volume x revenue per tonne; EBITDA = volume x EBITDA per tonne on Screener's basis (operating profit before other income). The build is in `cementBuild` and is checked against the model in ACC.ctx.js. Non-controlling interests are Rs4 cr, so Screener net profit equals profit to owners. Valued on EV/EBITDA on Sep-28E EBITDA less net debt and minorities at book.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement and RMX (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 25962,
+   "growth": [
+    -4.1337,
+    8.3017,
+    6.5368
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    9.1993,
+    11.3523,
+    11.784
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = consolidated cement sales volume x revenue per tonne (see cementBuild). Filled by ACC.val.js from cementBuild.",
+   "_marginWhy": "EBITDA per tonne on Screener's basis; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "Volume = consolidated cement sales volume (company: 43.9 MT in FY26, AR FY26 MD&A), which includes cement bought from Ambuja under the MSA and resold; revenue per tonne = Screener consolidated revenue / that volume (includes RMX, Rs1,936 cr in FY26, and government grants); EBITDA per tonne = Screener operating profit / that volume (FY26 Rs674). Checked against the model in ACC.ctx.js.",
+  "volume": [
+   42.4,
+   45,
+   47
+  ],
+  "nsr": [
+   5870,
+   5990,
+   6110
+  ],
+  "ebitdaPerTonne": [
+   540,
+   680,
+   720
+  ],
+  "_volWhy": "FY27E 42.4 MT (-3.4%): Q1FY27 10.0 MT (-7% YoY vs 10.7 MT) with ~3 MTPA of old ACC units shut for upgrades (BOBCAPS, 28-Jul-2026; management calls the suspensions temporary) and the group cutting low-margin non-trade sales; Salai Banwa (2.4 MTPA grinding) in trial runs and industry demand +10% in Apr-Aug 2026 (ICRA) help H2. MOFSL (24-Jul-2026) models standalone volume -3% in FY27E. FY28E 45.0 MT (+6%) as Salai Banwa ramps up, Kalamboli (+1 MTPA, Sep-2027 quarter) starts and the suspended units partly restart; FY29E 47.0 MT (+4.4%), in line with demand of 6-7% (ICRA, 30-Sep-2026) less share given up to the parent's new plants. MOFSL: ~2% volume CAGR FY26-28E; ours ~1%.",
+  "_nsrWhy": "Revenue per tonne Rs5,661 (FY24), Rs5,580 (FY25, incl. the Rs637 cr one-time grant), Rs5,914 (FY26); quarters FY26 Rs5,689 / 6,005 / 5,737 / 6,005; Q1FY27 Rs5,808 (+2% YoY: trade share 81%, premium 44%; MOFSL: cement realisation -1% YoY). FY27E Rs5,870 (-0.7%: all-India prices flat at ~Rs349 a bag into Sep, Centrum 27-Aug-2026; lower grant income than FY26), FY28E and FY29E +2% a year: prices roughly track cost inflation while capacity grows as fast as demand.",
+  "_eptWhy": "EBITDA per tonne on Screener's basis: Rs868 (FY24), Rs618 (FY25 excl. the Rs649 cr one-time grants; Rs785 reported), Rs674 (FY26); quarters FY26 Rs727 / 846 / 619 / 526; Q1FY27 Rs457 (company Rs458), hit by kiln maintenance, more purchased cement under the MSA and fuel. FY27E Rs540: Q2 carries the West Asia fuel peak in the monsoon quarter (company), H2 gets part of the platform's ~Rs250/t FY27 cost programme (ACC release, 24-Jul-2026); MOFSL Rs529 (standalone), BOBCAPS implies ~Rs650. FY28E Rs680 (MOFSL Rs623): group cost <= Rs4,000/t by FY28 (Q1FY27 call), green power 31% rising, shorter leads (254 km vs 290 km), Salai Banwa on line; we assume ACC keeps only part of it because the MSA transfer prices decide where the platform's margin lands. FY29E Rs720. ICRA expects industry EBITDA/t to fall 10-15% in FY27.",
+  "revenue": [
+   24889,
+   26955,
+   28717
+  ],
+  "ebitda": [
+   2290,
+   3060,
+   3384
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener's basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1300,
+  1300,
+  1200
+ ],
+ "_capexWhy": "Capex (fixed assets purchased, Screener): Rs2,105 cr (15-month FY23), Rs1,395 cr (FY24), Rs1,968 cr (FY25), Rs1,427 cr (FY26). No company guidance for ACC alone; the group guides ~Rs6,500 cr for FY27 (Q1FY27 call). ACC's projects: Salai Banwa 2.4 MTPA (in trials), Kalamboli 1 MTPA, upgrades of suspended old units, green power. MOFSL models Rs1,200 / 1,300 cr for FY27-28E (standalone). We use Rs1,300 / 1,300 / 1,200 cr.",
+ "depRateOnGrossBlock": 6,
+ "_depWhy": "Depreciation Rs1,118 cr in FY26 (6.0% of Screener's Rs18,760 cr gross block at Mar-26) and Rs261 cr in Q1FY27 (Rs1,044 cr annualised; MOFSL Rs1,094 cr standalone for FY27E). The engine capitalises capex at once and holds CWIP (Rs2,227 cr at Mar-26) flat; 6.0% of gross block gives ~Rs1,170-1,300 cr.",
+ "otherTreasury": {
+  "base": 0,
+  "_why": "No adjustment: Screener's cash (Rs558 cr at Mar-26) already equals the company's cash and cash equivalents (Rs537 cr) plus other bank balances (Rs20 cr). The Rs380 cr of margin-money deposits in other financial assets are under lien (Rs165 cr with NCLAT for the CCI appeal, Rs215 cr as security for guarantees) and are not free cash. In earlier years bank deposits of Rs2,719 cr (Mar-23) and Rs2,083 cr (Mar-24) sat in other financial assets; the EV history in ACC.ctx.js adds them back."
+ },
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Cash fell from Rs3,108 cr (Mar-25, incl. liquid funds) to Rs558 cr (Mar-26) as working capital absorbed Rs4,659 cr (receivables and MSA advances from Ambuja); other income is built directly, not as a yield on net cash.",
+ "otherIncome": [
+  220,
+  240,
+  240
+ ],
+ "_otherIncomeWhy": "Screener other income before exceptional items: Rs497 cr (FY24), Rs1,052 cr (FY25: interest on cash and tax refunds plus Rs642 cr of reversed interest liabilities), Rs409 cr (FY26, incl. interest on tax refunds); Q1FY27 ~Rs55 cr before the Rs24 cr VSS charge (Screener Rs31 cr net; BOBCAPS Rs60 cr standalone). Treasury income is now small; ICDs to Ambuja at 8% (shareholder-approved) will earn interest once receivables are converted (amount not disclosed by 30-Sep). MOFSL models Rs220 / 240 cr (standalone FY27-28E). We use Rs220 / 240 / 240 cr.",
+ "interest": [
+  110,
+  110,
+  115
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs112 cr in FY26 and Rs27 cr in Q1FY27: interest on leases (Rs429 cr) and deposits; ACC has no bank debt. MOFSL Rs98 / 95 cr (FY27-28E standalone).",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Statutory ~25.2% (new regime). Q1FY27 effective 25.3% (MOFSL). FY26 tax was only Rs19 cr after a Rs594 cr write-back for earlier years (one-off). MOFSL 25.9% FY27-28E.",
+ "payout": [
+  15.3,
+  12,
+  12
+ ],
+ "_payoutWhy": "FY27E dividends = the Rs7.50/share FY26 dividend (Rs141 cr; paid after the Jun-2026 AGM), set as a payout of our FY27E profit by ACC.val.js. FY28E-29E 12% of profit: ACC has paid Rs7.50 a share (6-7% of reported profit) since the Adani takeover (Screener).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 13,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 4.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. ACC has no bank debt (leases only), so WACC ~ cost of equity: beta 0.95 gives 12.2%, the same as Ambuja (same platform, same group risk).",
+  "_tgWhy": "5.5%: cement demand grows 6-7% a year now (ICRA) and should slow; real prices are flat over a cycle (same as ULTRACEMCO, AMBUJACEM).",
+  "_fadeGrowthWhy": "Revenue growth fades to 7% (volume ~5% plus ~2% price) once Salai Banwa and Kalamboli are full.",
+  "_fadeMarginWhy": "EBITDA margin fades to 13%: Screener-basis margins were 15-19% in CY19-CY21 (Holcim era), 9% in the 15-month FY23, 15% in FY24, 14% (11% excl. the grant) in FY25 and 11% in FY26; the group cost programme should lift it part of the way back, but MSA transfer pricing caps what ACC keeps.",
+  "_fadeCapexWhy": "Capex of ~5% of revenue (depreciation ~4.5% of revenue plus modest growth)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The platform's cost programme reaches ACC (EBITDA per tonne back to ~₹850-900, the FY24 level, by FY29E), the suspended units restart and volume grows with the market; the market pays ACC's own forward median with no sector de-rating:",
+   "fadeMarginTo": 15,
+   "segments": {
+    "cement": {
+     "marginDelta": 2.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "MSA transfer prices keep ACC's margin near the Q3FY26-Q1FY27 level (₹450-620 a tonne), old plants stay shut and industry capacity outruns demand; the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 10,
+   "segments": {
+    "cement": {
+     "marginDelta": -2.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Cement operations (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 10,
+     "bull": 13.5,
+     "bear": 8.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV incl. leases and minorities at book, less cash, bank deposits and investments; forward consolidated EBITDA, FY25 ex one-time grants; no trough year under the rule (CY2022 annualised was 51% of CY2021)): median 13.4x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, Dalmia Bharat −14.6%, JK Cement −1.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −24.3%; ACC itself, its merger partners Ambuja and Orient, and India Cements excluded, as in Ambuja's report) = 10.2x → 10x (bull 13.5x = own median; bear 8.5x = 25th percentile 11.2x × move). Regime break (Adani control from Sep-2022) and the pending merger: the post-break window and the swap value (3.28 Ambuja shares) are shown as a sensitivity and a cross-check."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and investments",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -4,
+     "bull": -4,
+     "bear": -4
+    },
+    "metricLabel": "Non-controlling interests ₹4 cr at 31-Mar-2026 (AR FY26 consolidated balance sheet): the 5.35% outside stake in Bulk Cement Corporation",
+    "note": "Consolidated EBITDA includes 100% of the subsidiaries; minorities at book (PLAYBOOK §7c)."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian cement and ACC (EV/EBITDA on FY28E / Jun-28E; 5.5-8x for ACC). Consolidated EBITDA on Sep-28E × 10x, less net debt at Sep-27E and minorities (₹4 cr) at book. Own one-year-forward EV/EBITDA since Apr-2021 (EV incl. leases and minorities at book, less cash, bank deposits and investments; forward consolidated EBITDA, FY25 ex one-time grants; no trough year under the rule (CY2022 annualised was 51% of CY2021)): median 13.4x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, Dalmia Bharat −14.6%, JK Cement −1.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −24.3%; ACC itself, its merger partners Ambuja and Orient, and India Cements excluded, as in Ambuja's report) = 10.2x → 10x (bull 13.5x = own median; bear 8.5x = 25th percentile 11.2x × move). Regime break (Adani control from Sep-2022) and the pending merger: the post-break window and the swap value (3.28 Ambuja shares) are shown as a sensitivity and a cross-check."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21.5,
+      "bull": 26,
+      "bear": 18.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on EPS before one-offs (MOFSL adjusted EPS for history, our EPS for FY27E-28E; FY23, FY27 left out as a trough (15-month FY23 EPS annualised below half of CY2021)): median 25.8x, × the cement P/E move vs five-year medians (−16.3%; Ramco and Nuvoco left out because their trailing EPS is trough-depressed): 21.5x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for RailTel (standalone, Rs crore). Two-segment model: Telecom Services (bandwidth, VPN, RailWire, data centre, digital services) on segment EBITDA = reported segment result + depreciation (all fixed assets sit in telecom, AR FY26 note 52); Project Work Services on the reported segment result (it carries no depreciation). 'Unallocated' = segment EBITDA less reported EBITDA: net unallocable corporate costs plus the other income and ECL that the company allocates into segment results. Valued on P/E, as the street does; the multiple is derived in tools/authoring/RAILTEL.ctx.js and written here by RAILTEL.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "tel",
+   "name": "Telecom services",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 1500.69,
+   "growth": [
+    10,
+    12,
+    11
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    37.5,
+    37.5,
+    38
+   ],
+   "hist": {
+    "driver": "telRev",
+    "revenue": "telRev",
+    "adjEbitda": "telEbitda"
+   },
+   "_why": "FY26 +10.1% (Rs1,501 cr) incl. a Q4 catch-up on video-surveillance connectivity; Q1FY27 +7.8%. Pure telecom (NLD/ISP/IP-1) is flat to down (NLD Rs144 cr vs Rs151 cr in Q1; RailWire ARPU pressure); growth comes from data centres (Rs127 cr FY25, Rs202 cr FY26; management: ~Rs300 cr FY27, ~Rs500 cr FY28 with 5 MW at Noida by May-2027) and digital services (Aadhaar authentication). We take +10% (pure telecom +4%, data centre ~Rs280 cr), +12% (data centre ~Rs420 cr, below the Rs500 cr target), +11%.",
+   "_marginWhy": "Segment result + depreciation: 32.7% FY23, 34.4% FY24, 35.4% FY25, 39.3% FY26 (Q4 44% on the surveillance catch-up); Q1FY27 33.1% (Q1FY26 33.7%). Management: 'always in the range of 35% to 40%'. 37.5% FY27-28E, 38% FY29E as data centres grow."
+  },
+  {
+   "key": "proj",
+   "name": "Project work services",
+   "driverLabel": "Revenue",
+   "marginLabel": "Segment result",
+   "base": 2776.79,
+   "growth": [
+    24,
+    17,
+    14
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    4.3,
+    4.4,
+    4.4
+   ],
+   "hist": {
+    "driver": "projRev",
+    "revenue": "projRev",
+    "adjEbitda": "projEbitda"
+   },
+   "_why": "FY26 +31% (Rs2,777 cr), Q1FY27 +30%. Order book Rs11,747 cr (31-Jul-2026), 3.4x FY26 project revenue; orders received Rs1,688 cr in Q1 (Rs721 cr a year earlier). Management: Rs3,000-3,500 cr of project revenue in FY27 ('maybe Rs3,500 cr'). +24% = Rs3,443 cr; then +17% and +14% as the base grows and Kavach (30-35-month gestation) starts billing.",
+   "_marginWhy": "Segment result 4.7% FY23, 5.4% FY24, 4.4% FY25, 3.9% FY26; Q1FY27 4.5%. Management: 'striving to remain in the 4% to 5% bracket'; Kavach 'slightly better'. 4.3% FY27E, 4.4% after."
+  }
+ ],
+ "unallocated": [
+  60,
+  66,
+  72
+ ],
+ "_unallocLabel": "Segment EBITDA less reported EBITDA (net unallocable costs + other income allocated to segments)",
+ "_unallocWhy": "Rs41 cr in FY23-FY25, Rs61 cr in FY26 (unallocable costs net Rs38.7 cr + other income net of ECL Rs23.5 cr inside segment results), Rs11.5 cr in Q1FY27. Rs60-72 cr as costs grow with revenue.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  300,
+  320,
+  300
+ ],
+ "_capexWhy": "Management: ~Rs300 cr in FY27, mostly data centres (Noida 10 MW, edge sites) and the telecom network (Q4FY26 call). Cash capex Rs325 cr FY25, Rs272 cr FY26 (Screener). Rs320 cr FY28E (Noida phase 2), Rs300 cr FY29E.",
+ "depRateOnGrossBlock": 6.1,
+ "_depWhy": "FY26 depreciation Rs189 cr = 6.1% of average gross block (Rs2,898-3,263 cr, incl. right-of-use assets); Q1FY27 Rs50 cr. FY27E ~Rs208 cr.",
+ "otherTreasury": {
+  "base": 141,
+  "_why": "Treasury outside Screener's 'cash' (Rs654 cr = cash and equivalents Rs397 cr incl. a Rs300 cr collection account + other bank balances Rs257 cr): term deposits in other financial assets Rs123.2 cr, accrued interest Rs19.2 cr, ex-gratia deposit Rs0.9 cr, less restricted dividend/CSR escrow Rs1.9 cr (AR FY26 notes 6, 12, 13, 15). Net treasury at Mar-26 with Rs64 cr of lease liabilities: ~Rs731 cr (~Rs23 a share, 9% of the market value)."
+ },
+ "treasuryYield": [
+  4.25,
+  4.25,
+  4.25
+ ],
+ "_treasuryWhy": "Applied to opening net treasury. FY26 deposit interest Rs31.5 cr + mutual fund income Rs2.7 cr = 3.8% of the Mar-25 net treasury (~Rs900 cr): a large part sits in non-interest-bearing collection and current accounts. 4.25% (repo 5.25%).",
+ "otherIncome": [
+  -14,
+  -16,
+  -18
+ ],
+ "_otherIncomeWhy": "Non-treasury other income: miscellaneous income Rs13.6 cr in FY26 less the ECL provision on aged receivables (an 'exceptional item' every year: Rs26.7 cr FY24, Rs21.7 cr FY25, Rs24.4 cr FY26, Rs7.0 cr Q1FY27; management calls it non-cash and reversible on collection, but it recurs). Net -Rs14 cr to -Rs18 cr as receivables grow. FY27E total other income ~Rs17 cr vs Rs23.5 cr in FY26 and Rs17.3 cr in the twelve months to Jun-26 (both after ECL).",
+ "interest": [
+  5,
+  5,
+  5
+ ],
+ "_interestLabel": "Interest cost (leases)",
+ "_interestWhy": "FY26 Rs5 cr; Q1FY27 Rs1 cr. No borrowings other than leases.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "FY26 26.3%, FY25 25.4%, Q1FY27 26.4% (Screener); new regime 25.17% plus disallowances.",
+ "payout": [
+  31,
+  31,
+  31
+ ],
+ "_payoutWhy": "FY26 Rs3.25 a share (Rs104 cr, 30%); FY25 30.5%. DIPAM rule: at least 30% of PAT or 4% of net worth (4% = ~Rs90 cr).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 13,
+  "fadeCapexPctTo": 3.5,
+  "depPctOfSales": 3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A debt-free CPSE with a government customer base, but a volatile, sentiment-driven stock (railway-PSU basket) and low-margin project risk: 1.0 (Ke 12.5%).",
+  "_tgWhy": "Telecom and government IT spending grow with nominal GDP: 5.5%.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~13% to 7% over 15 years as the project base matures.",
+  "_fadeMarginWhy": "EBITDA margin drifts from ~14% to 13% as projects (4-5%) keep growing faster than telecom (~38%).",
+  "_fadeCapexWhy": "Capex ~4% of revenue in FY27-29E (data centres) fading to 3.5%; depreciation 3% of revenue."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Data centres reach the Rs500 cr FY28 target and fill (telecom margin ~39-40%); Kavach and railway signalling orders lift project growth and margins towards 5%.",
+   "fadeMarginTo": 14.5,
+   "segments": {
+    "tel": {
+     "growthDelta": 3,
+     "marginDelta": 1.5
+    },
+    "proj": {
+     "growthDelta": 5,
+     "marginDelta": 0.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Pure telecom keeps shrinking (NLD renewals, broadband price war) and data centres stay small; project orders slow after the FY26-27 surge and margins slip to the 3.5% of weaker years; ECL rises with receivables.",
+   "fadeMarginTo": 11.5,
+   "segments": {
+    "tel": {
+     "growthDelta": -4,
+     "marginDelta": -2
+    },
+    "proj": {
+     "growthDelta": -8,
+     "marginDelta": -0.8
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 25,
+      "bull": 30,
+      "bear": 18.5
+     },
+     "why": "How the street values RailTel: P/E on forward EPS (ICICI Securities 20x FY28E). Multiple = own one-year-forward P/E median since Apr-2021 x the railway-PSU sector move (RITES, Container Corp, Ircon, RVNL); derived in RAILTEL.ctx.js and written by RAILTEL.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12,
+      "bull": 15.5,
+      "bear": 9
+     },
+     "why": "Values the operating business and the treasury separately (own forward EV/EBITDA history computed in RAILTEL.ctx.js)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, Ke 12.5%, terminal growth 5.5%, plus net treasury."
+    }
+   ]
+  }
+ }
+}

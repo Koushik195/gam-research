@@ -1,0 +1,263 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Dalmia Bharat (consolidated, Rs crore). One reportable segment (cement). Revenue = sales volume x revenue per tonne (company NSR = revenue from operations / volume, incentives inside); EBITDA = volume x EBITDA per tonne on Screener's basis (operating profit before other income; equal to company EBITDA in FY26 and Q1FY27). The build in `cementBuild` is synced into the segment drivers by DALBHARAT.val.js and checked against the model in DALBHARAT.ctx.js. Net Profit and EPS are attributable to owners (DALBHARAT.patch.js). The central India assets bought from Jaiprakash Associates on 29-May-2026 (5.2 MTPA, EV Rs2,850 cr) are in FY27E volume, EBITDA and capex. No deposits sit outside Screener's cash and investments (bank deposits over 12 months Rs7 cr at Mar-26), so no otherTreasury. Listed stakes (IEX, Dalmia Bharat Sugar) are inside investments at book and revalued at market less 20% in the valuation. Valued on EV/EBITDA on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 14804,
+   "growth": [
+    10.5593,
+    17.0145,
+    11.746
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    19.2385,
+    20.6349,
+    20.7031
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = sales volume x revenue per tonne (see cementBuild). Filled by DALBHARAT.val.js.",
+   "_marginWhy": "Volume x EBITDA per tonne on Screener basis; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "Consolidated cement sales volume (MT) x revenue per tonne (Rs, = revenue from operations / volume: FY25 4,755, FY26 4,935; company NSR FY26 4,934, Q1FY27 5,098). EBITDA per tonne = Screener operating profit / volume (FY25 819, FY26 1,028; Q1FY27 1,059; company 1,055).",
+  "volume": [
+   32.8,
+   38,
+   41.8
+  ],
+  "nsr": [
+   4990,
+   5040,
+   5120
+  ],
+  "ebitdaPerTonne": [
+   960,
+   1040,
+   1060
+  ],
+  "_volWhy": "FY27E 32.8 MT (+9%): Q1 7.6 MT (+9%); Q2 ~7.3 MT (+6%, HDFC Securities 28-Sep-2026: mid-single-digit growth, floods in Assam and Bihar); H2 organic +7% (guide: 'in line with the industry', 7-8%, Q1FY27 call) plus ~0.8 MT from the central assets (Chunar from Jun-26, Rewa clinker from Q3; management: 40% utilisation of 5.2 MTPA in Q4FY27 and 60% in FY28, HDFC 28-Sep). FY28E 38.0 MT (+16%): organic +7%, central India ~3.1 MT (60%), Belgaum (3 MTPA, ~Q4FY27) and the first months of Pune (~Q2FY28) and Kadapa (~Q3FY28). FY29E 41.8 MT (+10%): ~63% of 66.7 MTPA. Street: HDFC 32.4/37.9/41.7 MT; Emkay ~16% CAGR FY26-28 incl. the central assets; ICICI Direct ~9% CAGR. Bhilai Jaypee (NCLT approval pending) is not included.",
+  "_nsrWhy": "Revenue per tonne Rs4,755 (FY25), Rs4,935 (FY26), Rs5,098 in Q1FY27 (seasonally strong, +6% QoQ on Rs10-20 a bag of price rises). July-August weak, September recovering; Q2 NSR marginally down QoQ (HDFC 28-Sep-2026). Incentives fall from Rs275 cr (FY26, ~Rs92/t) to ~Rs45-50 cr a quarter (~Rs190 cr, Q1FY27 call): -Rs35/t. Central India sells at par with the leaders (management), a higher-price market than the East. FY27E Rs4,990 (+1.1%), FY28E Rs5,040 (+1.0%; new East and South supply of 10-11 MTPA a year in FY27-28, company), FY29E Rs5,120 (+1.6%).",
+  "_eptWhy": "EBITDA per tonne (Screener basis): FY24 Rs916, FY25 Rs819, FY26 Rs1,028; FY26 quarters 1,261 / 1,009 / 825 / 1,025; Q1FY27 1,059 (company 1,055). FY27E Rs960: Q2 costs +Rs70-80/t over Q1 before operating deleverage (Q1FY27 call); HDFC expects ~Rs750/t in Q2; H2 ~Rs1,050 on the core, less central-India start-up losses (management: EBITDA break-even 'by the end of this year'; HDFC models -Rs300/t on central volume in FY27). FY28E Rs1,040: core cost take-out of Rs50-100/t a year (company), fuel normalising, central India at ~Rs400/t (HDFC), start-up costs at Belgaum, Pune and Kadapa, lower incentives. FY29E Rs1,060: central India at ~Rs600/t, 7-8 quarters to Dalmia's average (management). Street FY28E: HDFC Rs969, MOFSL Rs1,058, ICICI Direct Rs1,212.",
+  "revenue": [
+   16367,
+   19152,
+   21402
+  ],
+  "ebitda": [
+   3149,
+   3952,
+   4431
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  6330,
+  3500,
+  3500
+ ],
+ "_capexWhy": "FY27E Rs6,330 cr = Rs3,300 cr of capex (guide Rs3,200-3,400 cr incl. ~Rs2,200 cr of projects and the Jaypee catch-up spend, Q4FY26 and Q1FY27 calls; the AR's 'all projects' figure is Rs3,500-3,700 cr) + Rs2,850 cr EV for the central India assets (29-May-2026) + ~Rs180 cr of stamp duty and deal costs (expensed as a Q1FY27 exceptional item; put here as cash out so that net debt carries it). FY28E-FY29E Rs3,500 cr: 'Rs3,000-3,500 cr every year' before new announcements (Q4FY26 call), with the 75 MTPA step and an East grinding unit still to be announced. HDFC models Rs13,500 cr over FY27-29E incl. the acquisition. Bhilai Jaypee is not included (NCLT pending, price not disclosed).",
+ "depRateOnGrossBlock": 4,
+ "_depWhy": "FY26 depreciation Rs1,349 cr on an average gross block of Rs30,895 cr (Screener: Rs29,284 cr Mar-25, Rs32,506 cr Mar-26, incl. ~Rs5,700 cr of restructuring intangibles) = 4.4%; Q1FY27 Rs361 cr. Guidance: +Rs100 cr in FY27 (central assets, Belgaum), +Rs100-150 cr more in FY28 (Kadapa, Pune) (Q1FY27 call). The engine capitalises capex at once (incl. the acquisition and projects still in CWIP), so 4.0% gives ~Rs1,430 / 1,620 / 1,760 cr: on guidance for FY27, a little above it for FY28.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Dalmia is a net borrower after the acquisition (net debt Rs4,431 cr at Jun-26, company basis incl. IEX); other income is built directly.",
+ "otherIncome": [
+  300,
+  220,
+  200
+ ],
+ "_otherIncomeWhy": "Other income before exceptional items (AR): Rs253 cr FY25, Rs222 cr FY26 (Q4 hit by mark-to-market losses as bond yields rose); Rs139 cr in Q1FY27 incl. mark-to-market gains. Treasury ex-IEX ~Rs3,450 cr at Jun-26 (company gross debt Rs9,108 cr less net debt Rs4,431 cr less IEX Rs1,225 cr) at 6.5-7% (management) is ~Rs55-60 cr a quarter, plus IEX and Dalmia Sugar dividends (~Rs15-20 cr a year). FY27E Rs300 cr (Q1 actual + ~Rs55 cr a quarter); FY28E Rs220 cr and FY29E Rs200 cr as treasury funds capex. IEX fair-value changes go to OCI, not profit.",
+ "interest": [
+  630,
+  700,
+  700
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs480 cr in FY26 (incl. leases), Rs147 cr in Q1FY27 (+36% YoY) on gross debt of Rs9,108 cr at Jun-26 (Rs6,752 cr at Mar-26) at ~7% (management). FY27E Rs630 cr (Q1 + ~Rs160 cr a quarter); FY28E-FY29E Rs700 cr with gross debt ~Rs10,000 cr and less interest capitalised once Kadapa and Pune start.",
+ "taxRate": [
+  24,
+  24,
+  24
+ ],
+ "_taxWhy": "Q1FY27 24% (Rs62 cr on Rs254 cr) and Q1FY26 24% (Screener); full years 18% (FY24), 20% (FY25), 14% (FY26) after year-end deferred-tax and settlement credits we do not forecast. 24% a year. Minorities (4.6% of Dalmia Cement (North East); Rs18 cr in FY26) are ignored in forecasts: ~1.5% of profit.",
+ "payout": [
+  15,
+  15,
+  15
+ ],
+ "_payoutWhy": "Rs9 a share for FY26 (Rs4 interim, Rs5 final; ~Rs169 cr) = 14.8% of profit to owners; Screener payout 15-25% in FY22-FY26. 15% while the company builds and buys capacity.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.75,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 20,
+  "fadeCapexPctTo": 7,
+  "depPctOfSales": 7,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity ~12.5% (beta ~1.0 for a mid-sized cyclical); post-tax cost of debt ~5.3% (~7% x (1-24%)); gross debt ~Rs9,100-10,000 cr against a Rs31,600 cr market value at 30-Sep-2026 (~23% debt) -> WACC ~10.8%; beta 0.75 gives 11.0%.",
+  "_tgWhy": "5.5%: cement demand grows 6-8% a year now and should slow; real prices are flat over a cycle. Same as the UltraTech and JK Cement initiations.",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% (volume ~6% plus ~2% price) after the 67-75 MTPA build-out.",
+  "_fadeMarginWhy": "EBITDA margin fades to 20%: the FY20-FY26 Screener-basis margins were 22, 27, 22, 17, 18, 17 and 21% (median 21%); a little below the median for new-market start-up costs.",
+  "_fadeCapexWhy": "Capex of ~18-40% of revenue during the build-out and acquisition fades to 7% (depreciation ~7% of revenue on a long-run basis plus modest growth capex)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "East and South prices hold, fuel normalises and the central India assets reach Dalmia's average margin faster: EBITDA per tonne ~Rs1,120-1,140 in FY28-29E (near ICICI Direct's Rs1,212), and the market pays the stock's own forward median with no sector de-rating:",
+   "fadeMarginTo": 22,
+   "segments": {
+    "cement": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "10-11 MTPA a year of new East capacity meets slower demand, fuel stays high and central India takes longer to break even: EBITDA per tonne back near FY24-25 levels (~Rs890-910), and the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 17,
+   "segments": {
+    "cement": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Cement operations (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 9,
+     "bull": 12,
+     "bear": 8
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV incl. leases and minorities, less cash and investments at book; forward consolidated EBITDA; no trough year under the rule): median 12.2x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, JK Cement −1.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −25.2%; Dalmia itself, Ambuja, ACC, Orient and India Cements excluded, UltraTech and JK Cement included) = 9.2x → 9x (bull 12x = own median; bear 8x = 25th percentile 10.9x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and investments at book (incl. the IEX and Dalmia Sugar stakes)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Listed stake: IEX at market less 20%, minus book",
+    "adj": {
+     "base": -280,
+     "bull": -74,
+     "bear": -383
+    },
+    "metricLabel": "9.64 cr IEX shares (10.8%) × ₹107.00 = ₹1,031 cr at the 30-Sep-2026 close; less 20% (bull 0%, bear 30%), minus Mar-26 fair value ₹1,105 cr already inside net debt",
+    "note": "PLAYBOOK §7c: listed stakes in an operating company at the 30-Sep-2026 market value less 20% (BAJAJ-AUTO / M&M / ULTRACEMCO precedent). Not consolidated (FVOCI; no significant influence)."
+   },
+   {
+    "name": "Listed stake: Dalmia Bharat Sugar at market less 20%, minus book",
+    "adj": {
+     "base": -100,
+     "bull": 21,
+     "bear": -161
+    },
+    "metricLabel": "1.48 cr Dalmia Bharat Sugar shares × ₹408.80 = ₹606 cr at the 30-Sep-2026 close; less 20% (bull 0%, bear 30%), minus Mar-26 fair value ₹585 cr already inside net debt",
+    "note": "PLAYBOOK §7c: listed stakes in an operating company at the 30-Sep-2026 market value less 20% (BAJAJ-AUTO / M&M / ULTRACEMCO precedent). Not consolidated (FVOCI; no significant influence)."
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -144,
+     "bull": -144,
+     "bear": -144
+    },
+    "metricLabel": "Non-controlling interests ₹144 cr at 31-Mar-2026 (Screener consolidated balance sheet; ~4.6% of Dalmia Cement (North East) and small subsidiaries)",
+    "note": "Consolidated EBITDA includes 100% of the subsidiaries; minorities deducted at book (PLAYBOOK §7c)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian cement (EV/EBITDA on FY28E). Consolidated EBITDA on Sep-28E × 9x, less net debt at Sep-27E and minorities at book, plus the IEX and Dalmia Bharat Sugar stakes at market less 20% (net of book). Own one-year-forward EV/EBITDA since Apr-2021 (EV incl. leases and minorities, less cash and investments at book; forward consolidated EBITDA; no trough year under the rule): median 12.2x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, JK Cement −1.6%, Ramco −8.1%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −25.2%; Dalmia itself, Ambuja, ACC, Orient and India Cements excluded, UltraTech and JK Cement included) = 9.2x → 9x (bull 12x = own median; bear 8x = 25th percentile 10.9x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 30,
+      "bull": 35.5,
+      "bear": 25.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on EPS to owners (no trough year): median 35.4x, × the cement P/E move vs five-year medians (−15.6%; Ramco and Nuvoco left out because their trailing EPS is trough-depressed): 30x Sep-28E EPS. Bear = 25th percentile × move. Listed stakes are not added to the P/E value."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for GMDC (consolidated, Rs crore). Base year FY26 from Screener (consolidated; revenue net of GST compensation cess; no minorities, 31.8 crore shares). Revenue is one growth path computed from the business-line build in `build` (lignite tonnes x realisation, other minerals, power, Odisha coal, less inter-segment); the EBITDA margin comes from the build (mining EBITDA per tonne, power, coal, corporate cost). Both are checked against the model in tools/authoring/GMDCLTD.ctx.js. We do not use the engine volume x price path because its Excel labels are vehicle-specific (engine gap, as NMDC and COALINDIA). Valued on EV/EBITDA (Sep-28E), the method the only covering broker (Nuvama) and the street use for mining peers; the multiple is derived in GMDCLTD.ctx.js and written here by GMDCLTD.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  53.686,
+  7.608,
+  12.882
+ ],
+ "_revenueWhy": "From the build (see build._why). FY27E +54% on FY26 net-of-cess revenue: lignite 9.3 MT (+18%) at Rs3,750/t (+34%), power Rs450 cr (Rs216 cr) as Akrimota runs after its revamp. Q1FY27 revenue was Rs907 cr, +39% on Q1FY26 net of cess. FY28-29E: volumes up, prices easing, first Odisha coal.",
+ "ebitdaMargin": [
+  24.487,
+  23.732,
+  22.909
+ ],
+ "_marginWhy": "From the build. FY26 17.6% was depressed by Rs145 cr of mine-closure charges (Rs48 cr in FY25), power-plant repairs and a Rs80 cr power loss; Q1FY27 21.1%; FY24-25 ~25%; FY23 peak 38%. FY27E ~24.5% assumes about 40% of the price rises after Q1 reach EBITDA (diesel, royalty and contractor rates follow prices). CARE (28-Sep-2026) expects a material improvement in FY27 profitability.",
+ "capex": [
+  1300,
+  1700,
+  2000
+ ],
+ "_capexWhy": "FY26 Rs1,034 cr, FY25 Rs644 cr (Screener). CARE (Sep-2026): over Rs8,750 cr in four years (~Rs4,000 cr lignite, ~Rs3,500 cr Odisha coal, the rest critical minerals and power); ~45% land and ~15% rehabilitation, both prone to delay, so we phase Rs5,000 cr over FY27-29E, which keeps FY29 net debt near what CARE expects (net debt below 0.75x operating profit). GMDC has spent less than budgeted before (FY25 board budget Rs3,041 cr vs Rs644 cr spent).",
+ "depRateOnGrossBlock": 3.5,
+ "_depWhy": "FY26 D&A Rs115 cr; Q1FY27 Rs33 cr (the revamped power plant was capitalised). The engine adds capex to gross block at once (CWIP flat), while land and mine development are amortised over mine life, so we use a rate that gives ~Rs145 / 195 / 255 cr.",
+ "treasuryYield": [
+  5.75,
+  5.75,
+  5.75
+ ],
+ "_treasuryWhy": "Blended yield on net treasury (Rs2,833 cr at Mar-26): ~7.25% on Rs1,599 cr with Gujarat State Financial Services (CARE), ~6.5% on Rs564 cr of bank deposits, ~2% dividend yield on Rs464 cr of investments (Rs9 cr of dividends in FY26), nothing on the Rs523 cr GST credit. FY26 interest on deposits was Rs178 cr on an average balance of ~Rs2,400 cr (7.4%).",
+ "otherTreasury": {
+  "base": 2146,
+  "_why": "Deposits with Gujarat State Financial Services (Rs1,599 cr) and bank deposits over 12 months (Rs24 cr) sit in other financial assets, and the Rs523 cr GST input credit recognised in FY26 (to be used against GST over 1.5-2 years, CARE) sits in other current assets: all inside Screener other assets. We count them as treasury. The mine-closure escrow (Rs1,167 cr) is restricted and matched by closure provisions: left out of net cash (it stays in working capital, whose growth in the engine stands in for yearly escrow deposits of ~Rs190 cr)."
+ },
+ "otherIncome": [
+  150,
+  160,
+  170
+ ],
+ "_otherIncomeWhy": "Non-treasury other income, built (AR FY26 note 2.29): interest on the mine-closure escrow Rs80 / 90 / 100 cr (Rs74 cr FY26, Rs63 cr FY25; ~6.5% on Rs1,167 cr and rising); interest on income-tax refunds Rs30 cr (Rs61 cr FY26, Rs48 cr FY25; lumpy); write-backs, penalties, scrap and other Rs40 cr (Rs100 cr FY26, of which Rs65 cr write-backs; Rs55 cr FY25). With treasury interest FY27E other income is ~Rs313 cr vs Rs424 cr in FY26 and in the year to Jun-26 and Rs76 cr in Q1FY27 (Rs305 cr a year): the gap to FY26 is the write-backs and tax-refund interest we do not repeat, and cash spent on capex.",
+ "interest": [
+  28,
+  40,
+  60
+ ],
+ "_interestLabel": "Finance cost (GSFS term loan for the power-plant revamp, leases)",
+ "_interestWhy": "FY26 Rs7 cr; Q1FY27 Rs6.6 cr after the power plant was capitalised (term loan from GSFS Rs279 cr at Mar-26). CARE expects need-based debt for capex; in the engine new debt shows up as lower net treasury.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Statutory 25.17%. FY26 24% and FY25 25% after earlier-year reversals (Rs50 cr, Rs43 cr); Q1FY27 28%.",
+ "payout": [
+  40,
+  40,
+  40
+ ],
+ "_payoutWhy": "FY26 Rs9.50 a share: 32% of reported EPS, 52% of EPS before the GST gain; FY25 Rs10.10 (47%); FY24 51%. State PSUs must pay at least 30% of profit; rising capex argues against more.",
+ "build": {
+  "_note": "Business-line build (volumes MT, prices Rs/t, revenue and EBITDA Rs crore). FY26 base (AR FY26): lignite 7.884 MT; lignite revenue net of cess ~Rs2,208 cr (Rs2,339 cr less Rs131 cr cess) = Rs2,801/t incl. lignite sent to the own power plant; other minerals ~Rs169 cr; power Rs216 cr; inter-segment Rs70 cr; revenue net of cess Rs2,523 cr (Screener); EBITDA Rs443 cr. Checked against model revenue and EBITDA in GMDCLTD.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "ligniteMt": 7.884,
+   "ligniteReal": 2801,
+   "ligniteRev": 2208,
+   "mineralsRev": 169,
+   "powerRev": 216,
+   "interSeg": 70,
+   "revenue": 2523,
+   "ebitda": 443,
+   "miningResult": 607,
+   "powerResult": -80
+  },
+  "ligniteMt": [
+   9.3,
+   10.2,
+   11
+  ],
+  "ligniteReal": [
+   3750,
+   3375,
+   3200
+  ],
+  "mineralsRev": [
+   200,
+   220,
+   240
+  ],
+  "powerRev": [
+   450,
+   560,
+   600
+  ],
+  "coalMt": [
+   0,
+   2,
+   5
+  ],
+  "coalPrice": [
+   1400,
+   1400,
+   1400
+  ],
+  "interSeg": [
+   260,
+   330,
+   350
+  ],
+  "miningEbitdaPerT": [
+   1150,
+   1010,
+   940
+  ],
+  "powerEbitda": [
+   60,
+   100,
+   120
+  ],
+  "coalEbitdaPerT": [
+   250,
+   250,
+   250
+  ],
+  "corporate": [
+   -180,
+   -190,
+   -200
+  ],
+  "_why": "Lignite. Volume: FY27 target 9.7 MT (AR FY26); Q1FY27 2.41 MT (+22%); targets were missed in FY26 (7.88 vs 8.14 MT), so 9.3 MT, then 10.2 / 11.0 MT as Bhavnagar ramps and Lakhpat starts (CARE: above 10 MT a year; Nuvama Nov-2025: 10.1 / 10.9 MT for FY27E / FY28E). Price: Q1FY27 ~Rs3,280/t (+17% on FY26); list prices on 17-Sep-2026 were ~30% above the Q1 average (+50-60% on 31-Mar, CARE), which held to March would give ~Rs3,930 for FY27 (+40%); CARE expects +30-40%; we take Rs3,750 (+34%), i.e. some easing in H2. FY28-29E: -10% and -5% as the imported-coal spike fades (after FY23 prices fell 18% in FY24 and 8% in FY25, Nuvama). Mining EBITDA per tonne (lignite plus minerals, before corporate cost): ~Rs950 in Q1FY27, flat on Q1FY26 although prices rose ~Rs480/t (diesel-linked overburden cost +50%, royalty +46%); we let ~40% of the further price rise reach EBITDA in Q2-Q4 (Rs1,150 for FY27), then Rs1,010 / Rs940 as prices ease. Power: Akrimota PLF ~40% / 52% / 57% (33% in Q1FY27; aim 75-80%) on a cost-plus PPA, wind ~330 MU; segment EBITDA Rs60 / 100 / 120 cr (Q1FY27 result -Rs6 cr after depreciation). Coal: Baitarani West from Q4FY27 (CARE); we take 2 / 5 MT in FY28-29E (peak 15 MTPA) at an assumed Rs1,400/t and Rs250/t EBITDA (economics not disclosed: a gap). Corporate cost: Q1FY27 unallocable Rs51 cr a quarter less unallocated income. Rare earths, copper and limestone: nothing before FY30."
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 4,
+  "years": 7,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 22,
+  "fadeCapexPctTo": 8,
+  "depPctOfSales": 6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net cash, but one fuel priced off imported coal, sold in one state, with policy risk: beta 1.0, Ke 12.5%.",
+  "_tgWhy": "4% nominal after FY34: lignite is a depleting fuel that loses share to gas and renewables over time; coal and other minerals add volume.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~13% (FY29E, coal ramp) to 6% by FY34 as Odisha coal ramps up, then 4% in perpetuity.",
+  "_fadeMarginWhy": "EBITDA margin drifts to 22% (FY24-25 ~25%, FY26 18%; coal mined by contractors earns less).",
+  "_fadeCapexWhy": "Capex of ~40% of revenue in FY28-29E (land for new mines, Odisha coal) falls to 8% by FY34 (FY27-34E total ~Rs11,000 cr: the Rs8,750 cr plan plus replacement of depleting mines)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Imported coal stays high: lignite prices hold near the Sep-2026 level (~₹3,900-4,000/t), volumes reach the 9.7 MT target and ~11.5 MT by FY29, diesel eases and Akrimota runs above 60%.",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 5,
+   "fadeMarginTo": 25
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The coal spike reverses as in FY24: prices fall back towards ₹3,000/t, new mines slip on land acquisition (volume ~9-10 MT), diesel stays high and the power plant under-delivers.",
+   "revenueGrowthDelta": -6,
+   "marginDelta": -5,
+   "fadeMarginTo": 18
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10.5,
+      "bull": 14.5,
+      "bear": 6
+     },
+     "why": "How the street values GMDC and its mining peers: Nuvama, the only covering broker, uses 6x FY28E EV/EBITDA; NMDC and Coal India are valued the same way. Multiple derived in GMDCLTD.ctx.js and written by GMDCLTD.val.js."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 15.5,
+      "bull": 19.5,
+      "bear": 8
+     },
+     "why": "Own one-year-forward P/E median since Apr-2021 (trough years left out, EPS before exceptional items), moved with the same peers' P/E change."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "7-year FCFF at Ke 12.5%, terminal growth 4%, plus net cash."
+    }
+   ]
+  }
+ }
+}

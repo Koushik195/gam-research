@@ -1,0 +1,283 @@
+{
+ "asOf": "2026-09-30",
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "_note": "GAM Research forecast drivers for JSW Cement (consolidated, ₹ crore). One reportable segment (cement and cementitious products), built from business lines in `cementBuild`: cement volume × cement realisation + GGBS volume × GGBS realisation + clinker sold × clinker realisation + ready-mix concrete revenue + other operating revenue (incentives, screened slag, services). EBITDA = total volume sold (cement + GGBS + clinker) × operating EBITDA per tonne (company basis, before other income and the JV share; equal to Screener's operating profit from FY26). The build is synced into the segment drivers by JSWCEMENT.val.js and checked against the model in JSWCEMENT.ctx.js. Net Profit and EPS are attributable to owners on 136.34 cr issued shares (JSWCEMENT.patch.js). Valued on EV/EBITDA on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement, GGBS, clinker and RMC (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 6501,
+   "growth": [
+    25.333,
+    19.3191,
+    17.7818
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    17.5646,
+    19.2532,
+    19.6991
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = cement volume × realisation + GGBS volume × realisation + clinker + RMC + other operating revenue (see cementBuild). Filled by JSWCEMENT.val.js.",
+   "_marginWhy": "Total volume × operating EBITDA per tonne; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "FY26 base (Q4FY26 presentation and call): cement 7.73 MT at ₹4,667/t = ₹3,608 cr; GGBS 5.78 MT at ₹3,683/t = ₹2,129 cr; clinker 0.46 MT at ~₹3,100/t (FY25: ₹111.6 cr on 0.36 MT, prospectus) = ₹143 cr; RMC ₹574 cr; other ~₹60 cr; total ₹6,512 cr (Screener ₹6,501 cr). Operating EBITDA ₹1,240 cr = ₹888/t on 13.96 MT.",
+  "cementVol": [
+   9.9,
+   12,
+   14.3
+  ],
+  "cementNsr": [
+   4850,
+   4900,
+   4975
+  ],
+  "ggbsVol": [
+   6.15,
+   6.7,
+   7.3
+  ],
+  "ggbsNsr": [
+   3760,
+   3800,
+   3850
+  ],
+  "clinkerVol": [
+   0.4,
+   0.4,
+   0.3
+  ],
+  "clinkerRpt": [
+   3100,
+   3150,
+   3200
+  ],
+  "rmc": [
+   850,
+   1100,
+   1350
+  ],
+  "other": [
+   60,
+   70,
+   80
+  ],
+  "ebitdaPerTonne": [
+   870,
+   980,
+   1030
+  ],
+  "_volWhy": "Cement FY27E 9.9 MT (+28%): existing South/West/East markets +7% (Q1FY27 ex-North +8% vs industry ~6%) = ~8.25 MT, plus Nagaur ~1.65 MT (2.5 MTPA at 55% in Q1, 68% in June, ~70% in Q2 to date per Motilal Oswal; +1 MTPA from end-Sep 2026; management '60% plus' for the year). FY28E 12.0 MT: existing +7%, Nagaur ~2.6 MT (3.5 MTPA at ~75%), Fujairah grinding (1.65-1.7 MTPA, from ~mid-2027) ~0.6 MT. FY29E 14.3 MT: Nagaur 6 MTPA (2.5 MTPA more from Q4FY28) ~3.6 MT, Fujairah ~1.1 MT, Dolvi 4 MTPA starting. GGBS FY27E 6.15 MT (+6.4%): guide cut to high single digits after Q1 (+2.6%); FY28E-FY29E +9% (CRISIL sees GGBS demand +14-15% a year, but slag supply and RMC disruptions have capped growth). Total FY27E 16.45 MT (+18%, guidance 'high teens'); PL 16.7 MT. Clinker sales fall as Nagaur and the grinding units absorb clinker.",
+  "_nsrWhy": "Cement realisation ₹4,667 FY26, ₹4,951 in Q1FY27 (+6% QoQ; North and East mix; seasonally the strongest quarter); prices flat in Aug-2026 (Centrum). FY27E ₹4,850 (+4%: North sells at higher prices than the South); FY28E ₹4,900 (UAE cement from Fujairah sells lower), FY29E ₹4,975. GGBS ₹3,683 FY26, ₹3,807 Q1FY27 (regional mix); priced against OPC + fly ash in RMC designs, so it moves little: ₹3,760 / 3,800 / 3,850. RMC: ₹574 cr FY26, ~₹180 cr in Q1FY27, target '>₹1,000 cr' incl. captive (we take ₹850 cr), 15 → 50 plants.",
+  "_eptWhy": "Operating EBITDA per tonne (company basis = Screener from FY26): FY24 ₹877, FY25 ₹684, FY26 ₹888; quarters FY26 ₹974 / 860 / 802 / 916; Q1FY27 ₹784 (ex-North ₹979; North lost ~₹40 cr incl. ₹33 cr marketing). FY27E ₹870: Q2 fuel cost as Q1 (₹1.80/Mcal), North EBITDA break-even in Q2, fuel lower from Q3 as domestic coal and lignite replace imports, overland conveyor/WHRS/AFR at Nagaur, green power 30% → '60% plus' from Q3, ~₹130 cr of marketing for the year, Rajasthan incentive (~₹50 cr a year) only partly booked. FY28E ₹980 and FY29E ₹1,030: Nagaur at scale (management: North margins ₹600-700/t above the South once stable), cost savings ~₹50-75/t a year (Q4FY26 call), RE share up; against that, new grinding units at Fujairah, Dolvi and Nagaur start up and GGBS (the higher-margin line) falls as a share of volume. Street: Kotak ₹842 / 1,080 / 1,114; PL ~₹940 FY27E; BOBCAPS ~₹890 FY27E.",
+  "revenue": [
+   8148,
+   9722,
+   11451
+  ],
+  "ebitda": [
+   1431,
+   1872,
+   2256
+  ],
+  "volume": [
+   16.45,
+   19.1,
+   21.9
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  2300,
+  2100,
+  2500
+ ],
+ "_capexWhy": "FY27E ₹2,300 cr and FY28E ~₹2,000-2,200 cr (Q4FY26 and Q1FY27 calls; we take ₹2,100 cr); 24.1 → 43.5 MTPA needs ₹7,500-7,600 cr in all, so ~₹3,200 cr remains after FY28 for Vijayanagar and Central India: FY29E ₹2,500 cr. Includes ₹500 cr a year of maintenance (FY26 ₹506 cr).",
+ "depRateOnGrossBlock": 3.5,
+ "_depWhy": "FY26 depreciation ₹322 cr on an average gross block of ₹9,335 cr (Screener: ₹8,332 cr Mar-25, ₹10,338 cr Mar-26) = 3.45%; Q1FY27 ₹97.5 cr (₹390 cr annualised) after Nagaur was capitalised. 3.5% gives ~₹400 / 480 / 560 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "JSW Cement is a net borrower; other income is built directly.",
+ "otherIncome": [
+  185,
+  130,
+  135
+ ],
+ "_otherIncomeWhy": "Screener basis (company other income + share of JV profit): FY26 ₹183 cr = ₹152 cr other income (incl. a ₹53.6 cr one-off gain on the Algebra Endeavour securities sold to Nuvoco) + ₹30.8 cr JV share. Recurring other income ~₹95 cr (interest from related parties ₹19 cr, bank deposits ₹30 cr, lease income ₹14 cr, other) + Fujairah JV ~₹35 cr. Q1FY27 ₹86.5 cr incl. ~₹55 cr from JSW One (net worth turning positive) and ₹12.7 cr JV. FY27E ₹185 cr (Q1 actual + ~₹33 cr a quarter); FY28E ₹130 cr and FY29E ₹135 cr (no one-offs).",
+ "interest": [
+  410,
+  445,
+  480
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost ₹378 cr in FY26 (after ₹520 cr of IPO-funded repayments), ₹97.4 cr in Q1FY27 (₹390 cr annualised) at a 7.63% average cost of debt. Gross debt rises with ~₹2,100-2,500 cr a year of capex against ~₹1,300-1,900 cr of operating cash, and Nagaur's interest is no longer capitalised: ₹410 / 445 / 480 cr (incl. ~₹35 cr on leases).",
+ "taxRate": [
+  24,
+  25,
+  25
+ ],
+ "_taxWhy": "New tax regime from FY27 (25.17% statutory; 'yes' to 25% for modelling, Q4FY26 call); Q1FY27 19.3%. FY27E 24%, then 25%. Minorities (34% of Shiva Cement's losses, ₹42 cr in FY26) are not modelled: profit to owners would be ~₹30-40 cr a year higher; we leave it out (conservative, ~5% of FY28E EPS) because Shiva's losses should narrow with its new grinding unit.",
+ "payout": [
+  10,
+  10,
+  10
+ ],
+ "_payoutWhy": "₹0.50 a share for FY26 (₹68 cr) = 10% of adjusted PAT (₹668 cr); the dividend policy and the capex plan point to a low payout. 10% a year.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.75,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 7,
+  "depPctOfSales": 5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP. Cost of equity ~12.5% (beta ~1.0); post-tax cost of debt ~5.7% (7.63% × (1 − 25%)); gross debt ~₹4,500 cr vs ₹15,460 cr market value on 30-Sep-2026 (debt ~22% of capital) → WACC ~11.0%; beta 0.75 gives 11.0%.",
+  "_tgWhy": "5.5%: cement demand grows 6-8% a year now and should slow; real prices are flat over a cycle. Same as the UltraTech and JK Cement initiations.",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% (volume ~6% + price ~2%) after the 43.5 MTPA plan.",
+  "_fadeMarginWhy": "EBITDA margin fades to 18%: FY23-FY26 operating margins 14.0 / 18.2 / 14.9 / 19.0% (company), with GGBS's share falling as cement grows.",
+  "_fadeCapexWhy": "Capex of 23-28% of revenue during the build-out fades to 7% (depreciation ~5% plus growth capex)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Nagaur reaches the North's margins quickly, fuel normalises, GGBS returns to double-digit growth and the Rajasthan incentive is booked in full: EBITDA per tonne ~₹1,055-1,105 in FY28-29E (near Kotak's ₹1,080-1,114), and the market pays JSW's own forward median with no sector de-rating:",
+   "fadeMarginTo": 20,
+   "segments": {
+    "cement": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The North stays a price-taker against UltraTech, Shree and Ambuja, GGBS stalls on slag supply or the 2027 price reset, and fuel stays high: EBITDA per tonne ~₹855-905 in FY28-29E (FY25-FY26 levels), and the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 16,
+   "segments": {
+    "cement": {
+     "marginDelta": -2.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Cement, GGBS, clinker and RMC (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 11,
+     "bull": 12.5,
+     "bear": 10
+    },
+    "note": "Recently listed (14-Aug-2025): own one-year-forward EV/EBITDA over 1-Oct-2025 to 30-Sep-2026 (IPO months skipped; EV = market value of 136.34 cr shares + company net debt at the latest quarter-end published + leases − investments + Shiva minorities at market; forward EBITDA = our FY27E/FY28E; no trough year under the rule): median 12.3x, × the cement set's EV/EBITDA move against its own medians over the same 12 months (UltraTech −11.8%, Shree Cement −11.2%, Dalmia Bharat −10.3%, JK Cement −2.7%, Ramco −11.9%, Nuvoco −1.7%, JK Lakshmi −11.5%, Birla Corp −10.1%, Heidelberg −14.8%, Star Cement −17.6%; median −11.4%; JSW Cement itself, Ambuja, ACC, Orient and India Cements excluded) = 10.9x → 11x (bull 12.5x = own median; bear 10x = 25th percentile 11.3x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and investments at book (JSW Energy shares, the Fujairah and JSW One joint ventures)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities in Shiva Cement (30-Sep-2026 market value)",
+    "adj": {
+     "base": -137,
+     "bull": -137,
+     "bear": -137
+    },
+    "metricLabel": "33.77% of Shiva Cement (~9.96 cr shares) at the 30-Sep-2026 close of ₹13.76 = ₹137 cr; book value of minorities is negative (−₹23 cr at Mar-26)",
+    "note": "Consolidated EBITDA includes 100% of Shiva Cement (66.23% owned). Its minorities' book value is negative, so we deduct their stake at the listed market value instead (Shiva is consolidated, so JSW's own stake is not added separately)."
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values JSW Cement and Indian cement (EV/EBITDA on FY28E). Consolidated EBITDA on Sep-28E × 11x, less net debt at Sep-27E and Shiva Cement's minorities at market. Recently listed (14-Aug-2025): own one-year-forward EV/EBITDA over 1-Oct-2025 to 30-Sep-2026 (IPO months skipped; EV = market value of 136.34 cr shares + company net debt at the latest quarter-end published + leases − investments + Shiva minorities at market; forward EBITDA = our FY27E/FY28E; no trough year under the rule): median 12.3x, × the cement set's EV/EBITDA move against its own medians over the same 12 months (UltraTech −11.8%, Shree Cement −11.2%, Dalmia Bharat −10.3%, JK Cement −2.7%, Ramco −11.9%, Nuvoco −1.7%, JK Lakshmi −11.5%, Birla Corp −10.1%, Heidelberg −14.8%, Star Cement −17.6%; median −11.4%; JSW Cement itself, Ambuja, ACC, Orient and India Cements excluded) = 10.9x → 11x (bull 12.5x = own median; bear 10x = 25th percentile 11.3x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21,
+      "bull": 23.5,
+      "bear": 19.5
+     },
+     "why": "Own one-year-forward P/E over 1-Oct-2025 to 30-Sep-2026 on EPS to owners (our FY27E/FY28E): median 23.6x, × the cement set's P/E move against its own medians over the same 12 months (−10.4%; Ramco and Nuvoco left out because their trailing EPS is trough-depressed): 21x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

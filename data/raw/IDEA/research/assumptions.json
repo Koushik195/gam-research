@@ -1,0 +1,224 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Vodafone Idea (consolidated, Rs crore). One segment: mobility and related services (prepaid, postpaid, enterprise, IoT, roaming, Vi app). Revenue grows with subscribers x ARPU (the build is in `telecomBuild` and is checked against the model in IDEA.ctx.js); EBITDA on Screener's basis (operating profit before other income, after Ind AS 116, so lease rentals sit in depreciation and finance cost). Net debt = all borrowings at book (deferred spectrum payment obligations, AGR dues at present value, lease liabilities, bank loans, NCDs) less cash and current investments. Shares are fully diluted for the 430 cr ABG warrants (IDEA.patch.js); the Rs 4,730 cr warrant money is added in the sum of the parts. Valued on EV/EBITDA on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "mobility",
+   "name": "Mobility and related services (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 44873,
+   "growth": [
+    7.4,
+    11,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    43.3,
+    45.5,
+    47.5
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "FY27E +7.4%: Q1FY27 revenue Rs 11,689 cr (+6.0% YoY, +3.2% QoQ) and ~2% a quarter after that from customer ARPU (Rs 195 in Q1FY27, +10.2% YoY, 20 quarters of increases) on a flat-to-rising subscriber base (193.1 mn; first positive net adds in Q1FY27); no tariff increase is assumed in FY27 (none announced by 30-Sep-2026; Jio's 'Prime' offer, Aug-2026, protects its members' plans to 5-Sep-2027). FY28E +11% and FY29E +10%: organic ARPU +6-7% (2G-to-4G upgrades: 34% of customers still on 2G; unlimited plans), subscribers +~1% as 4G coverage widens (55,000-57,000 sites planned), and an industry tariff increase of ~10% assumed from mid-FY28, half in each year. FY26-29E CAGR 9.5%, below management's ~16.8% plan and Jefferies' 11% (10-Sep-2026). See telecomBuild.",
+   "_marginWhy": "Screener-basis EBITDA margin 40-42% in FY22-FY26 and 43.1% in Q1FY27 (company basis 41.8% a year earlier). FY27E 43.3% (network cost inflation from diesel offsets operating leverage, CFO 11-Aug-2026); FY28E 45.5% and FY29E 47.5% as tariff and ARPU gains fall mostly to EBITDA (network costs are largely fixed). Cash EBITDA (after ~Rs 9,800 cr of lease rentals in FY26) rises from Rs 9,217 cr in FY26 to ~Rs 15,000 cr in FY29E on our numbers, ~1.6x, well short of management's 3x target."
+  }
+ ],
+ "telecomBuild": {
+  "_note": "Average subscribers (mn) x blended ARPU (Rs a month, on total revenue: revenue / average subscribers / 12) = revenue; checked against the model in IDEA.ctx.js. Blended revenue per user is higher than the reported customer ARPU (Rs 195 in Q1FY27) because it includes enterprise, fixed, roaming and M2M revenue.",
+  "avgSubs": [
+   193.6,
+   196.5,
+   199.4
+  ],
+  "revPerSub": [
+   207.4,
+   226.8,
+   245.8
+  ],
+  "_subsWhy": "193.1 mn at Jun-2026 after the first quarter of net additions since the merger; we assume ~1.5% a year of growth from FY28 as coverage widens (management targets sustained net additions).",
+  "_arpuWhy": "Blended revenue per user Rs 191 in FY26 (Rs 44,873 cr / 195.5 mn average subscribers / 12); +8.4% in FY27E (premiumisation; Q1FY27 customer ARPU +10.2% YoY), +9.4% and +8.4% in FY28-29E incl. half of a ~10% tariff increase in each year."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener's basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  11000,
+  15000,
+  16000
+ ],
+ "_capexWhy": "Rs 8,742 cr in FY26 and Rs 1,930 cr in Q1FY27 (supply delays); Rs 9,000-9,100 cr of orders placed by Aug-2026 for deployment in two quarters or less; guidance Rs 45,000 cr over FY27-FY29 (CEO, 11-Aug-2026), which assumes the Rs 25,000 cr bank loan. We model Rs 11,000 / 15,000 / 16,000 cr (Rs 42,000 cr), a little below guidance because the SBI-led consortium had not closed by 30-Sep-2026.",
+ "depRateOnGrossBlock": 6.15,
+ "_depWhy": "FY26 depreciation and amortisation Rs 22,108 cr on an average gross block of ~Rs 3,38,500 cr (Screener: Rs 3,27,452 cr Mar-25, Rs 3,49,495 cr Mar-26, incl. spectrum and right-of-use assets) = 6.5%; Q1FY27 Rs 5,467 cr (Rs 21,900 cr annualised). The engine holds CWIP flat and capitalises capex at once, so we use 6.15%: ~Rs 21,800 / 22,600 / 23,600 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Vodafone Idea is a large net borrower, so other income is built directly.",
+ "otherIncome": [
+  2250,
+  500,
+  500
+ ],
+ "_otherIncomeWhy": "Screener other income includes exceptional items. Normal other income Rs 1,002 cr in FY25 and Rs 506 cr in FY26 (Screener schedule). FY27E Rs 2,250 cr = Q1FY27 as booked (Rs 1,806 cr, incl. the Rs 1,816 cr fair-value gain on CLAM-earmarked shares within Rs 1,611 cr of net exceptional items) + ~Rs 150 cr a quarter; FY28-29E Rs 500 cr (interest on bank balances; no exceptional items forecast).",
+ "interest": [
+  21000,
+  21500,
+  21500
+ ],
+ "_interestLabel": "Finance cost (incl. interest accruing on spectrum dues, AGR unwinding and leases)",
+ "_interestWhy": "Screener finance cost Rs 24,543 cr in FY25 and Rs 21,495 cr in FY26 (lower after Rs 36,950 cr of spectrum dues became equity in Apr-2025); Rs 5,120 cr in Q1FY27 (net Rs 4,925 cr; Rs 3,701 cr excluding Ind AS 116). Interest on deferred spectrum dues accrues into the obligation (Rs 1,42,473 cr at Mar-26 to Rs 1,47,624 cr at Jun-26). FY27E Rs 21,000 cr; FY28-29E Rs 21,500 cr as spectrum instalments (~Rs 7,000 / 15,000 / 27,000 cr in FY27-29) are replaced by bank debt at a similar cost and the AGR present value unwinds.",
+ "taxRate": [
+  0,
+  0,
+  0
+ ],
+ "_taxWhy": "Losses before exceptional items every year since FY17 and large carried-forward losses and unabsorbed depreciation: no tax in our forecast period; the DCF also assumes no cash tax.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend while loss-making with negative net worth.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.87,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 30,
+  "fadeCapexPctTo": 14,
+  "depPctOfSales": 10,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP and has no separate WACC. Our WACC ~11.7%: cost of equity ~15.5% (beta ~1.5 for a loss-making, highly levered telco), pre-tax cost of debt ~9% (deferred spectrum dues carry 8-9.3%; no tax shield while loss-making), debt ~58% of capital at the 30-Sep-2026 market value. Beta 0.87 gives 11.72%.",
+  "_tgWhy": "5%: Indian telecom revenue grows with data use and ARPU; long-run nominal growth of 5% is below nominal GDP.",
+  "_fadeGrowthWhy": "Revenue growth fades from 10% to 6% by FY37E.",
+  "_fadeMarginWhy": "The engine's DCF has no lease line: Screener-basis EBITDA excludes lease rentals (~Rs 9,800 cr in FY26, ~19-21% of revenue), while net debt holds only the leases already signed. We fade the margin to 30% on a cash basis (after lease rentals; FY26 cash EBITDA margin 20.5%, 21.2% in Q1FY27) so that future lease renewals are paid for; this double-counts part of today's lease liability, roughly offset by the two explicit years on the Ind AS basis.",
+  "_fadeCapexWhy": "Capex of 23-27% of revenue during the catch-up fades to 14%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "A ~15% industry tariff increase in FY28, the Rs 25,000 cr bank loan closes and 4G coverage gaps close: revenue growth ~3 points higher a year and margins 2 points higher, and the market pays the stock's own median with no sector de-rating:",
+   "fadeMarginTo": 33,
+   "segments": {
+    "mobility": {
+     "growthDelta": 3,
+     "marginDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "No tariff increase, subscriber losses resume and capex is cut for lack of bank funding: revenue growth ~3 points lower a year and margins 2 points lower, and the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 26,
+   "segments": {
+    "mobility": {
+     "growthDelta": -3,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 0.5,
+  "parts": [
+   {
+    "name": "Mobility operations (consolidated EBITDA)",
+    "seg": "mobility",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 13.5,
+     "bull": 14.5,
+     "bear": 13
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value + all borrowings at book incl. deferred spectrum and AGR dues, leases and bank debt − cash; forward consolidated EBITDA; no trough year under the rule): median 14.4x, × the telecom move vs five-year medians (Bharti Airtel −7.6%, Indus Towers +4.9%, Tata Communications −8.2%, RailTel −7.8%; median −7.7%; Vodafone Idea itself excluded, Bharti Hexacom sensitivity only) = 13.3x → 13.5x (bull 14.5x = own median; bear 13x = 25th percentile 13.9x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (government dues, leases, bank debt)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: deferred spectrum obligations, AGR dues at present value, lease liabilities, bank loans and NCDs, less cash",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Add: ABG warrant money (₹1,183 cr paid, ₹3,548 cr on exercise)",
+    "adj": {
+     "base": 4730,
+     "bull": 4730,
+     "bear": 4730
+    },
+    "metricLabel": "430 cr warrants × ₹11 (Jun-2026); the shares are in our fully diluted count of 11,264.3 cr",
+    "note": "Received after the Mar-26 balance sheet that our net debt starts from"
+   }
+  ],
+  "blend": {
+   "round": 0.5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Vodafone Idea (EV/EBITDA on FY28E / Sep-28E, government dues inside net debt). Consolidated EBITDA on Sep-28E × 13.5x, less net debt at Sep-27E, plus the ₹4,730 cr ABG warrant money, on 11,264.3 cr fully diluted shares. Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value + all borrowings at book incl. deferred spectrum and AGR dues, leases and bank debt − cash; forward consolidated EBITDA; no trough year under the rule): median 14.4x, × the telecom move vs five-year medians (Bharti Airtel −7.6%, Indus Towers +4.9%, Tata Communications −8.2%, RailTel −7.8%; median −7.7%; Vodafone Idea itself excluded, Bharti Hexacom sensitivity only) = 13.3x → 13.5x (bull 14.5x = own median; bear 13x = 25th percentile 13.9x × move)."
+    },
+    {
+     "key": "street",
+     "name": "EV/EBITDA at the street's 14x FY28E (Nomura)",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "FY28E",
+     "multiple": {
+      "base": 14,
+      "bull": 14,
+      "bear": 14
+     },
+     "why": "Relative cross-check: the multiple Nomura applies to FY28E EBITDA (19-May-2026), on our EBITDA and FY28E net debt (no warrant money)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "FCFF FY28-37E at an 11.7% WACC; margin faded to a cash (post-lease) basis."
+    }
+   ]
+  }
+ }
+}

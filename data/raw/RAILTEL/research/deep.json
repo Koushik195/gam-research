@@ -1,0 +1,76 @@
+{
+ "symbol": "RAILTEL",
+ "asOf": "2026-09-30",
+ "industry": {
+  "railwayCapex": "Union Budget 2026-27 provides Rs2,93,030 cr of capital expenditure for the Ministry of Railways (AR FY26 MD&A, citing the Railway Budget statement of 1-Feb-2026).",
+  "kavach": "Kavach (automatic train protection) 4.0 commissioned on 1,452 route km (Delhi-Mumbai, Delhi-Howrah); 4,277 locomotives equipped; trackside work on 7,100 rkm; cumulative spend Rs2,764 cr to Feb-2026; the Railways plan another 9,000 rkm over two years and up to 10,000 rkm a year after (Lok Sabha statement 11-Mar-2026, quoted in AR FY26 MD&A). RailTel: 'no new Kavach tenders' seen this year (Q4FY26 and Q1FY27 calls).",
+  "telecom": "Bandwidth is a commodity: management cites 'continuous pressure on prices in telecom' and 'a lot of heat' in broadband (RailWire ARPU under pressure; Q1FY27 call). Pure telecom (NLD + ISP + IP-1) was Rs332 cr in Q4FY26 and Rs283 cr in Q1FY27; NLD fell to Rs144 cr from Rs151 cr as government renewals and NKN purchase orders were delayed.",
+  "dataCentres": "Demand for government and sovereign hosting is rising (MeitY empanelment, data localisation, AI); RailTel is small: two Tier-III sites, edge sites in Gurugram and Mumbai, a 10 MW Noida site (5 MW by May-2027) and capacity leased from Anant Raj and Adani for managed services (Q1FY27 call). Private builders (AdaniConneX, Nxtra, CtrlS, Sify) build at far larger scale.",
+  "govtIT": "Project work is government IT/ICT system integration (state e-governance, school labs, surveillance, HMIS, traffic systems) won in tenders against other PSUs and private integrators: the order book is 43% state governments, 25% Indian Railways, 17% government departments, 11% CPSEs (Mar-2026 presentation). Margins: 'many project organisations... 2%, 3% or 4%. Very few even operate in 4% to 5%' (CMD, Q1FY27 call).",
+  "src": "AR FY26 MD&A (28-Jul-2026); Q4FY26 call (1-May-2026); Q1FY27 call (31-Jul-2026); investor presentation (27-Mar-2026)"
+ },
+ "peers": {
+  "approach": "No clean listed peer. The market trades RailTel in the railway-PSU basket (DIPAM OFS pipeline, railway capex news); two-thirds of revenue is project execution for governments, like Ircon and RVNL. The only broker covering it (ICICI Securities, its telecom analyst) values it on P/E, not on the EV/EBITDA used for telecom operators. We therefore use the railway-PSU set on P/E in the base and the published telecom set (BHARTIARTL.ctx.js) as a sensitivity.",
+  "set": ["RITES", "CONCOR", "IRCON", "RVNL"],
+  "telecom": ["BHARTIARTL", "INDUSTOWER", "TATACOMM"],
+  "excluded": {
+   "IRCTC": "Screener's P/E series for IRCTC is negative before May-2024 (a data error), so there is no five-year P/E median; shown as a sensitivity (since-May-2024 median).",
+   "IRFC": "A lender (valued on P/B), not comparable on P/E.",
+   "IDEA": "Excluded from the telecom set as distorted (losses; AGR relief), as in BHARTIARTL.ctx.js.",
+   "BHARTIHEXA": "Listed Apr-2024: no five-year history (sensitivity only in the telecom set)."
+  },
+  "note": "RVNL and Ircon trade on depressed earnings (RVNL EPS Rs7.44 in FY24 to Rs4.20 in FY26; Ircon Rs9.88 to Rs6.33), which lifts their trailing P/E against their medians; neither meets the trough test (TTM EPS above half the three-year high), so both stay in the set and a sub-set without them is shown as a sensitivity."
+ },
+ "street": {
+  "brokers": [
+   { "broker": "ICICI Securities", "short": "ICICI Sec", "date": "2026-05-05", "rating": "Reduce", "tp": 300, "method": "P/E", "multiple": "20x", "on": "FY28E", "epsImplied": { "FY28E": 15.0 }, "thesis": "Q4FY26 PAT +24.9% on telecom (+25%, helped by video-surveillance connectivity); project growth does not reach EBIT as the project margin keeps shrinking (3.9% in FY26 vs 4.4%); working capital rise weighs on FCF. Upgraded from Sell; TP raised from Rs290.", "src": "https://www.whalesbook.com/news/English/telecom/RailTel-Shares-ICICI-Securities-Boosts-Target-to-indian-rupee300-on-Q4-Beat/69fa16f5d87e3288beacda41 ; https://trendlyne.com/research-reports/stock/424520/RAILTEL/railtel-corporation-of-india-ltd/ (report dated 3-May-2026, 'Strong earnings growth; working capital rise weighs on FCF')", "standing": "Standing on 30-Sep-2026 (no later note before the as-of date; the next ICICI note is dated 30-Oct-2026, after it)" }
+  ],
+  "earlier": [
+   { "broker": "ICICI Sec", "date": "2025-11-03", "rating": "Sell", "tp": 290, "method": "20x Sep-27E EPS", "src": "https://www.businesstoday.in/markets/stocks/story/railtel-shares-stare-at-22-downside-what-icici-sec-says-on-this-railway-stock-500548-2025-11-03" },
+   { "broker": "ICICI Sec", "date": "2025-07-30", "rating": "Sell", "tp": 255, "method": "P/E", "src": "Trendlyne research-report list" },
+   { "broker": "ICICI Sec", "date": "2025-05-05", "rating": "Sell", "tp": 270, "method": "P/E", "src": "Trendlyne research-report list; BusinessToday 6-May-2025" },
+   { "broker": "ICICI Sec", "date": "2024-08-03", "rating": "Sell", "tp": 315, "method": "P/E", "src": "Trendlyne research-report list" }
+  ],
+  "coverage": "Thin: one institutional broker with a dated note (ICICI Securities). Trendlyne's consensus page shows two analysts, but the second's dated estimates are not public. Aggregator 'consensus' targets on blog sites cannot be traced to dated broker notes and are not used.",
+  "src": "Broker notes as cited; Trendlyne research-report list (dates, targets)"
+ },
+ "ownership": {
+  "period": "Jun-2026",
+  "categories": { "promoters": 72.84, "fpi": 3.98, "dii": 0.99, "mutualFunds": 0.29, "public": 22.19 },
+  "named": [["President of India (Ministry of Railways)", 72.84]],
+  "shareholders": 486005,
+  "trend": "Government fixed at 72.84% since the Feb-2021 IPO; FPIs rose from 1.45% (Dec-2023) to 3.98%; domestic institutions fell from 3.39% to 0.99%; ~4.9 lakh shareholders, mostly retail.",
+  "ofs": "The Ministry of Railways is considering 5-10% stake sales through OFS in six listed railway PSUs including RailTel in FY27 (Angel One, 14-May-2026, https://www.angelone.in/news/market-updates/irctc-irfc-and-other-railway-psus-stocks-in-focus-as-railways-plans-stake-sales-under-2-62-trillion-monetisation-drive); the IRFC OFS was done in Jun-2026. No RailTel OFS had been announced by 30-Sep-2026.",
+  "src": "https://trendlyne.com/equity/share-holding/424520/RAILTEL/30-06-2026/railtel-corporation-of-india-ltd/ ; Screener shareholding"
+ },
+ "moat": [
+  ["Railway right of way and fibre", "Real but narrow", "63,000+ route km along the tracks and 6,117 station PoPs; a second continuous rail corridor cannot be built", "Jio, Airtel, Power Grid and BSNL run larger networks; bandwidth prices keep falling; the corridor gives long-haul, not last-mile"],
+  ["Captive railway and government work", "Moderate", "Ministry-owned, CERT/NCIIPC-trusted carrier; ~25% of the order book from the Railways; nomination-style access to railway ICT", "Customer and owner are the same; budgets drive orders; projects are mostly competitive tenders"],
+  ["Project execution", "None", "Scale (Rs2,777 cr of project revenue in FY26) and a Rs11,747 cr order book", "4-5% margins say there is no pricing power; any integrator can bid"],
+  ["Data centres / sovereign cloud", "Emerging", "MeitY empanelment, government trust, fibre to the rack; Rs202 cr revenue in FY26 (+59%)", "Sub-scale; leased capacity; capex of ~Rs300 cr a year is small against private builders"]
+ ],
+ "critiques": [
+  ["Bull: a debt-free Navratna with a Rs11,747 cr order book (2.7x FY26 revenue), 20% revenue growth guidance, Kavach and data centres adding better-margin work; P/E has halved from 2024", "Company calls; market"],
+  ["Bear: growth comes from 4-5% margin projects that tie up working capital (receivables 175 days); pure telecom revenue is flat-to-down; FCF was Rs44 cr in FY26 on Rs346 cr of PAT", "ICICI Securities (Sell/Reduce since Aug-2024)"],
+  ["Bear: a 5-10% government OFS is on the FY27 list; any sale adds supply", "Angel One (14-May-2026)"],
+  ["Bull: data centre revenue to ~Rs300 cr (FY27) and ~Rs500 cr (FY28) would lift the telecom margin", "Management (Q1FY27 call)"]
+ ],
+ "governance": {
+  "board": "Four functional directors (CMD, Finance, Projects, Network Planning & Marketing), two Railway Board nominees and only two independent directors (Mar-2026 presentation); board appointments are made by the Ministry.",
+  "auditor": "Lunawat & Co. (CAG-appointed); FY26 opinion unmodified; key audit matters: ECL on receivables and contingent liabilities; CAG 'nil comments' on FY26 (Q1FY27 call).",
+  "relatedParty": "Indian Railways is owner, customer (~21-25% of the order book) and receives a revenue share (Rs46 cr in FY26); the right of way flows from the parent, not from an arm's-length contract.",
+  "capitalAllocation": "Debt-free; DIPAM dividend rule (30% of PAT or 4% of net worth); ~Rs300 cr capex in FY27; cash in bank deposits."
+ },
+ "gaps": [
+  "Broker coverage: only ICICI Securities has a dated note standing on 30-Sep-2026; its PDF is behind Trendlyne's login, so the rating/target/method come from press reports quoting it (Whalesbook 5-May-2026; BusinessToday 3-Nov-2025). No consensus EPS table with dates is public.",
+  "Data-centre revenue is disclosed only for full years (FY25 Rs127 cr, FY26 Rs202 cr) and the split of the telecom segment (NLD/ISP/IP-1) only for some quarters on calls; no FY-wise split before FY26.",
+  "Order book by segment (telecom vs project) and by margin is not disclosed; Mar-2026 order book is the CMD's approximation (~Rs10,600-10,700 cr).",
+  "Q2FY26 and Q4FY26 results PDFs are scanned images; their segment figures are taken from the next quarters' comparative columns (Q3FY26 and Q1FY27 results).",
+  "Screener's consolidated page for RAILTEL stopped at Sep-2023 (EPS frozen); we use the standalone fetch (the consolidated copy is kept in research/screener-consolidated.json)."
+ ],
+ "conflicts": [
+  "ICICI Securities' May-2026 rating: 'Reduce' (Whalesbook, quoting the note) vs 'Sell' in Trendlyne's list; target Rs300 in both. We use Reduce.",
+  "FY26 PAT growth: +17% in the CMD's Q4FY26 call vs +15.5% from reported figures (Rs346 cr vs Rs300 cr); we use reported figures.",
+  "Order book at 31-Mar-2026: Rs10,166 cr in the 27-Mar-2026 presentation vs ~Rs10,600-10,700 cr in the Q4FY26 call (CMD approximation); we show ~Rs10,650 cr for Mar-2026 and Rs11,466 cr at 30-Apr-2026."
+ ]
+}

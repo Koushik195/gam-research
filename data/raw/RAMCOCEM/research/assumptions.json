@@ -1,0 +1,263 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for The Ramco Cements (consolidated, Rs crore). One reportable segment (cement and cement-related products, AR FY26 note 40(c)), built from business lines in `cementBuild`: cement = cement volume x cement revenue per tonne (standalone cement revenue / cement tonnes); construction chemicals and dry mix (Hard Worker) = volume x revenue per tonne; other operating revenue (subsidiaries, wind power sold) as a % of the two. EBITDA = total volume (cement + construction chemicals, the company's per-tonne basis) x EBITDA per tonne on Screener's basis (operating profit before other income). The build is synced into the segment drivers by RAMCOCEM.val.js and checked against the model in RAMCOCEM.ctx.js. Forecasts carry no land or investment gains (exceptional items). Listed stakes in group companies (Ramco Systems, Ramco Industries, Rajapalayam Mills) sit in investments at equity-accounted book and are valued at market less 20% in the valuation. Valued on EV/EBITDA on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement and construction chemicals (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 9029,
+   "growth": [
+    12.9666,
+    11.0846,
+    9.4117
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    14.5274,
+    16.4823,
+    16.7328
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = cement volume x cement revenue per tonne + construction-chemicals volume x revenue per tonne, plus other operating revenue (see cementBuild). Filled by RAMCOCEM.val.js.",
+   "_marginWhy": "Total volume x EBITDA per tonne on Screener basis; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "Volumes (MT): cement and construction chemicals as reported in the investor updates (FY26: cement 18.22, construction chemicals 0.586, total 18.806 = AR sales volume 188.06 lakh t). Cement revenue per tonne = standalone cement revenue / cement volume (FY25 Rs4,559, FY26 Rs4,755, Q1FY27 Rs4,872). Construction chemicals revenue per tonne = standalone CC revenue / CC volume (FY26 Rs5,962; Q1FY27 Rs6,379). Other operating revenue = Screener consolidated revenue less the two (FY26 Rs16 cr, 0.18%). EBITDA per tonne = Screener operating profit / total volume (FY25 Rs667, FY26 Rs764, Q1FY27 Rs663).",
+  "cementVol": [
+   19.9,
+   21.7,
+   23.2
+  ],
+  "cementNsr": [
+   4900,
+   4975,
+   5075
+  ],
+  "ccVol": [
+   0.68,
+   0.8,
+   0.92
+  ],
+  "ccRpt": [
+   6300,
+   6400,
+   6500
+  ],
+  "otherPct": [
+   0.2,
+   0.2,
+   0.2
+  ],
+  "ebitdaPerTonne": [
+   720,
+   830,
+   860
+  ],
+  "_volWhy": "Cement FY27E 19.9 MT (+9%): Q1FY27 4.48 MT (+12%) despite election disruption; capacity rises from 26.44 MTPA to ~31.14 MTPA by Mar-27 (Kolimigundla Line II clinker and cement mill to 3 MTPA, RR Nagar +1 MTPA, Jayanthipuram +0.7 MTPA), most of it late in the year, so H2 volume is capped near FY26 utilisation (74%). FY28E 21.7 MT (+9%, ~70% of 31.14 MTPA) and FY29E 23.2 MT (+7%, ~75%). Street: ICICI Direct ~11% volume CAGR FY26-28E; MOFSL ~7%; Emkay 20.5/23.9/25.8 MT incl. clinker; BOBCAPS 20.0/23.1/26.0 MT. Construction chemicals 0.586 MT in FY26 (+80%) but only +13% in Q1FY27: 0.68 / 0.80 / 0.92 MT (+16%, +18%, +15%).",
+  "_nsrWhy": "Cement revenue per tonne Rs4,559 (FY25), Rs4,755 (FY26), quarters Rs4,982 / 4,881 / 4,538 / 4,662 and Rs4,872 in Q1FY27 (trade prices +5% from the Mar-26 exit in the South, +6% in the East). South prices rose Rs11 a bag in September (Centrum, 29-Sep-2026) after flat Jul-Aug, but they fell 8% in Q3FY26 when capacity came in. FY27E Rs4,900 (+3%), FY28E Rs4,975 (+1.5%: new southern supply, Ramco's own included, and a rising East mix at lower prices), FY29E Rs5,075 (+2%). Construction chemicals Rs6,300 / 6,400 / 6,500 per tonne (FY26 Rs5,962, Q1FY27 Rs6,379).",
+  "_eptWhy": "EBITDA per tonne on Screener basis (operating profit / total volume): FY21 Rs1,562, FY23 Rs789, FY24 Rs851, FY25 Rs667, FY26 Rs764; quarters FY26 Rs966 / 853 / 610 / 668; Q1FY27 Rs663 (fuel Rs1.85 per 000 kcal, packing +30%, TN limestone tax Rs84/t). FY27E Rs720: Q2 carries peak fuel and packing costs in the weakest quarter; the TN levy (~Rs85/t) stops from 22-Aug-2026 and South prices rose in September, so H2 recovers to ~Rs800. FY28E Rs830: a full year without the levy, fuel back nearer FY26 levels, green power and operating leverage on 31 MTPA, offset by start-up costs and southern price competition. FY29E Rs860. Street FY28E: MOFSL and ICICI Direct Rs850, ICICI Securities Rs833, Emkay Rs759, BOBCAPS Rs900 (own volume basis). FY21 (Rs1,562) is not coming back on our numbers.",
+  "revenue": [
+   10200,
+   11330,
+   12397
+  ],
+  "ebitda": [
+   1482,
+   1868,
+   2074
+  ],
+  "volume": [
+   20.58,
+   22.5,
+   24.12
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  800,
+  900,
+  1200
+ ],
+ "_capexWhy": "FY27E Rs800 cr (guided in the Q4FY26 and Q1FY27 updates; Rs176 cr spent in Q1) for Kolimigundla Line II, debottlenecking and WHRS. FY28E Rs900 cr and FY29E Rs1,200 cr: maintenance (~Rs300-400 cr), construction-chemicals plants and the start of the Karnataka (Bommanahalli) greenfield plant, whose land is being bought (60% of mining land, 13% of factory land at Jun-26) but whose size, cost and timing are not disclosed. FY24-FY26 capex was Rs1,000-1,900 cr a year (Screener). No volume from Karnataka before FY30.",
+ "depRateOnGrossBlock": 3.9,
+ "_depWhy": "FY26 depreciation Rs740 cr on an average gross block of ~Rs18,740 cr (Screener: Rs18,190 cr Mar-25, Rs19,285 cr Mar-26) = 3.95%; Q1FY27 Rs190 cr (Rs760 cr annualised) with Kolimigundla Line II still to be capitalised. 3.9% gives ~Rs780 / 815 / 860 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Ramco is a net borrower; other income is built directly.",
+ "otherIncome": [
+  35,
+  40,
+  40
+ ],
+ "_otherIncomeWhy": "Screener other income before exceptional items (Other income normal): Rs30 cr FY21, Rs27 cr FY22, Rs31 cr FY23, Rs35 cr FY24, Rs41 cr FY25, Rs41 cr FY26 (incl. Rs17 cr in Q3FY26); Rs6.7 cr in Q1FY27. Interest on deposits and loans, dividends and rent: Rs35 cr in FY27E, Rs40 cr after. Land and investment gains (Rs200 cr FY25, Rs553 cr FY26 incl. the Labour Code charge, Rs12.6 cr Q1FY27) are exceptional and not forecast: only ~Rs126 cr of identified non-core assets is left to sell (Q1FY27 update).",
+ "interest": [
+  385,
+  355,
+  330
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs459 cr FY25, Rs419 cr FY26 (effective rate 7.10%), Rs95.6 cr in Q1FY27 (Rs382 cr annualised; rate 7.03%) on gross debt of ~Rs4,000 cr. FY27E Rs385 cr; FY28E Rs355 cr and FY29E Rs330 cr as free cash flow repays debt (our model: net debt ~Rs3,400 cr Mar-27E, falling).",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "Tax on profit before exceptional items: Q1FY26 26.5%, Q1FY27 23% (Screener 23%); the statutory rate under the new regime is 25.17%. FY25-FY26 reported rates (16-21%) are pulled down by land gains taxed as capital gains. 25% a year.",
+ "payout": [
+  20,
+  15,
+  15
+ ],
+ "_payoutWhy": "Rs2.50 a share for FY26 (Rs59 cr, 8.5% of reported profit, 23% of profit before exceptional items); Rs2.00-3.00 a share since FY12; policy: at least 10% of consolidated profit. 20% in FY27E (~Rs2.2 a share on low EPS), 15% after.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 17,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity ~12.5-13% (beta ~1.0-1.1 for a leveraged regional cyclical); post-tax cost of debt ~5.3% (7.1% effective rate in FY26 x (1-25%)); gross debt ~Rs4,000 cr vs a ~Rs20,000 cr market value at 30-Sep-2026 (~17% of capital) -> WACC ~11.5%; beta 0.85 gives 11.6%.",
+  "_tgWhy": "5.5%: cement demand grows 6-8% a year now (ICRA) and should slow; real prices are flat over a cycle. Same as the UltraTech and JK Cement initiations.",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% (volume ~6% plus ~2% price).",
+  "_fadeMarginWhy": "EBITDA margin fades to 17%: the median of FY20-FY26 Screener-basis margins (21, 29, 22, 15, 17, 14, 16%).",
+  "_fadeCapexWhy": "Capex fades to 6% of revenue (depreciation ~6-8% of revenue today; the Karnataka greenfield is the next big project)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The end of the TN levy and firmer southern prices stick, fuel normalises and the new 31 MTPA fills quickly: EBITDA per tonne ~₹900-950 in FY28-29E (above the street's ₹850), and the market pays Ramco's own forward median with no sector de-rating:",
+   "fadeMarginTo": 19,
+   "segments": {
+    "cement": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "New southern supply (UltraTech-India Cements, Adani-Penna, Ramco's own 4.7 MTPA) meets slow demand and prices slip again as in Q3FY26; fuel stays high: EBITDA per tonne stuck near FY25-Q1FY27 levels (~₹680-700), and the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 15,
+   "segments": {
+    "cement": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Cement and construction chemicals (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 14,
+     "bull": 18.5,
+     "bear": 10.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value + borrowings incl. leases − cash − investments at book; forward consolidated EBITDA; no trough year under the rule: FY23-FY25 EBITDA fell at most 24% below the prior peak): median 18.5x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, Dalmia Bharat −14.6%, JK Cement −1.6%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −25.2%; Ramco itself, Ambuja, ACC, Orient and India Cements excluded, UltraTech included) = 13.8x → 14x (bull 18.5x = own median; bear 10.5x = 25th percentile 14.0x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and investments at book (incl. the group-company stakes at equity-accounted book)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Listed group stakes (Ramco Systems, Ramco Industries, Rajapalayam Mills) at market less 20%, minus book",
+    "adj": {
+     "base": 214,
+     "bull": 282,
+     "bear": 180
+    },
+    "metricLabel": "Ramco Systems 59.86 lakh shares × ₹554.6 + Ramco Industries 0.91 lakh × ₹307.6 + Rajapalayam Mills 0.42 lakh × ₹749.15 = ₹338 cr at the 30-Sep-2026 close; less 20% (bull 0%, bear 30%), minus Mar-26 equity-accounted book ₹56 cr already inside net debt",
+    "note": "PLAYBOOK §7c: listed stakes inside an operating company at the 30-Sep-2026 market value less 20% (bull 0%, bear 30%), net of the book value already inside net debt."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian cement (EV/EBITDA on FY28E). Consolidated EBITDA on Sep-28E × 14x, less net debt at Sep-27E, plus the listed group stakes at market less 20% net of book. Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value + borrowings incl. leases − cash − investments at book; forward consolidated EBITDA; no trough year under the rule: FY23-FY25 EBITDA fell at most 24% below the prior peak): median 18.5x, × the cement move vs five-year medians (UltraTech −13.6%, Shree Cement −23.3%, Dalmia Bharat −14.6%, JK Cement −1.6%, Nuvoco −25.2%, JK Lakshmi −26.0%, Birla Corp −38.0%, Heidelberg −25.2%, Star Cement −25.7%; median −25.2%; Ramco itself, Ambuja, ACC, Orient and India Cements excluded, UltraTech included) = 13.8x → 14x (bull 18.5x = own median; bear 10.5x = 25th percentile 14.0x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 25,
+      "bull": 30,
+      "bear": 23.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on reported EPS (the house function's basis; FY23, FY24, FY25, FY27 left out as trough years): median 30.2x, × the cement P/E move vs five-year medians (−16.3%; Nuvoco left out, losses in the window): 25x Sep-28E EPS. Bear = 25th percentile × move. On EPS before exceptional items the rule as written gives 80.1x (FY26-FY27E EPS of ₹11-12 passes the trough test because the three years before were troughs too), which measures depressed EPS, not value: shown, not used."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

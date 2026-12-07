@@ -1,0 +1,416 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Havells India (consolidated, Rs crore). Segment model on the seven segments reported from Q1FY27 (Switchgears, Cables & Wires, Lighting, ECD, Renewables, Others, Lloyd). Havells reports segment results AFTER depreciation (EBIT; all D&A is allocated to segments, AR FY26 note 5), so each segment margin here is an EBIT margin and EBITDA = segment EBIT + D&A - corporate cost. The engine computes EBITDA = segments - \"unallocated\", so \"unallocated\" = corporate cost (before depreciation) MINUS our depreciation forecast; it is negative, and HAVELLS.val.js keeps it in step with the engine depreciation. FY26 base (realigned, consolidated): segment EBIT Rs2,159.6 cr + D&A Rs432 cr - corporate cost Rs350.6 cr = Screener EBITDA Rs2,241 cr. Shares 62.7 cr. Valued on P/E on Sep-28E EPS, as the street does (40-45x FY28E).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "segments": [
+  {
+   "key": "sw",
+   "name": "Switchgears",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment result (EBIT, after depreciation)",
+   "base": 2585.1,
+   "growth": [
+    6,
+    10,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    22,
+    23,
+    23
+   ],
+   "hist": {
+    "driver": "swRev",
+    "revenue": "swRev",
+    "adjEbitda": "swRes"
+   },
+   "_why": "Domestic and industrial switchgear, switches, capacitors (realigned FY26 base Rs2,585 cr). Revenue +5.9% FY24, +6.7% FY25, +7.9% FY26; Q1FY27 -3.5% because exports (~15% of the segment, mostly West Asia) stopped when shipping was disrupted, while domestic demand was \"stable\" (Q1FY27 call, 17-Jul-2026). Management expects exports to rebound from Q2. FY27E +6% (a weak Q1, then recovery plus 7-8% average price rises across the company); FY28-29E +10%, between the FY21-FY26 pace (+12% a year) and FY24-FY26 (+7% a year).",
+   "_marginWhy": "Segment EBIT margin 27.7% (FY21), 27.5% (FY22), 26.1% (FY23), 26.5% (FY24), 22.5% (FY25), 22.8% (FY26); Q1FY27 20.8% (-260bp YoY: exports, raw-material volatility, double A&P). FY27E 22.0%: Q1 plus recovery as exports return and price rises stick. FY28-29E 23.0%, the FY25-FY26 level; we do not assume a return to 26-27% because input-cost volatility and competition have kept it lower for two years."
+  },
+  {
+   "key": "cab",
+   "name": "Cables & Wires",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment result (EBIT, after depreciation)",
+   "base": 8676.7,
+   "growth": [
+    20,
+    11,
+    11
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    11,
+    11,
+    11
+   ],
+   "hist": {
+    "driver": "cabRev",
+    "revenue": "cabRev",
+    "adjEbitda": "cabRes"
+   },
+   "_why": "Power cables and house wires; the largest segment (39% of FY26 revenue). Revenue +19% FY23, +14% FY24, +14% FY25, +21% FY26; Q1FY27 +27% in value with volume \"largely flat\" (call): copper and aluminium price pass-through. FY27E +20%: Q1 +27%, and metal prices were still high at the end of Q1 (cable price rises the largest of the 5-20% range), but the base gets tougher from Q3FY26 (+33%). FY28-29E +11%: volume growth (capacity: Rs800 cr of the FY27 capex goes to cables, mainly underground/high-voltage) with metal prices assumed flat.",
+   "_marginWhy": "EBIT margin 12.7% (FY21), 11.6% (FY22), 9.5% (FY23), 11.3% (FY24), 10.7% (FY25), 13.1% (FY26, helped by inventory gains as copper and aluminium rose: Q4FY26 call); Q1FY27 10.4% (A&P doubled). FY27-29E 11.0%: the FY21-FY26 average (11.5%) less a little for new competition (analysts on the Q4FY26 call cited a large cement company bringing forward its entry into house wires; management expects \"some readjustments\") and start-up costs of new capacity. Metal prices falling would reverse the FY26 inventory gain."
+  },
+  {
+   "key": "lit",
+   "name": "Lighting & Fixtures",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment result (EBIT, after depreciation)",
+   "base": 1687.9,
+   "growth": [
+    5,
+    7,
+    7
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    13.5,
+    14,
+    14
+   ],
+   "hist": {
+    "driver": "litRev",
+    "revenue": "litRev",
+    "adjEbitda": "litRes"
+   },
+   "_why": "Consumer and professional LED luminaires. Revenue +1.5% a year FY23-FY26 as LED prices fell; Q1FY27 +4.5% \"with price stabilisation\"; management expects price rises (electronics costs) and volume growth (call). FY27E +5%, FY28-29E +7%.",
+   "_marginWhy": "EBIT margin 18.9% (FY21), 18.8% (FY22), 15.2% (FY23), 15.1% (FY24), 15.0% (FY25), 14.4% (FY26); Q1FY27 11.4%. FY27E 13.5% (Q1 hit by A&P), FY28-29E 14.0%, a little below FY25-26 as price competition remains."
+  },
+  {
+   "key": "ecd",
+   "name": "Electrical Consumer Durables",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment result (EBIT, after depreciation)",
+   "base": 4311.3,
+   "growth": [
+    11,
+    10,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    8,
+    9,
+    9.5
+   ],
+   "hist": {
+    "driver": "ecdRev",
+    "revenue": "ecdRev",
+    "adjEbitda": "ecdRes"
+   },
+   "_why": "Fans, water heaters, air coolers, kitchen and personal-care appliances, water purifiers (realigned FY26 base Rs4,311 cr, of which ~Rs435 cr water purifiers and grooming moved from Others). Old-basis revenue +29% FY22, +7% FY23, +6% FY24, +15% FY25, -3% FY26 (cool summer, early monsoon, channel destocking ahead of BEE energy-norm changes in Jan-2026; Q3FY26 call); Q1FY27 +12% \"across categories\" despite price rises. FY27E +11% (easy base; FY26 Q1 -14%), FY28-29E +10%.",
+   "_marginWhy": "EBIT margin (old basis) 17.0% (FY21), 14.9% (FY22), 12.6% (FY23), 11.1% (FY24), 9.9% (FY25), 8.8% (FY26); realigned FY26 8.4%; Q1FY27 5.2% (A&P doubled, cost inflation). Margin has fallen every year since FY21 as Havells spends on brand and new categories. FY27E 8.0% (Q1 plus normal A&P for the rest of the year), FY28E 9.0%, FY29E 9.5%: some operating leverage, but no return to the double digits of FY21-FY24."
+  },
+  {
+   "key": "ren",
+   "name": "Renewables",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment result (EBIT, after depreciation)",
+   "base": 651.1,
+   "growth": [
+    110,
+    30,
+    25
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    3.5,
+    4.5,
+    5
+   ],
+   "hist": {
+    "driver": "renRev",
+    "revenue": "renRev",
+    "adjEbitda": "renRes"
+   },
+   "_why": "Solar panels and inverters, solar pumps, EV chargers; reported separately from Q1FY27. FY26 Rs651 cr (Q1 Rs94 cr, Q4 Rs259 cr); Q1FY27 Rs314 cr (3.4x). Panels are sourced through the Rs600 cr stake in Goldi Solar (Q1FY26) and inverters made in-house. FY27E +110% (~Rs1,370 cr: Q1 annualises to ~Rs1,250 cr and management describes panel demand as strong and the sector tailwinds as \"strong\"), FY28E +30%, FY29E +25% as the base gets larger and subsidised demand normalises.",
+   "_marginWhy": "EBIT margin 3.3% (FY26), 12.0% (Q1FY26, small base), 7.1% (Q4FY26), 2.7% (Q1FY27): panels carry lower margins than inverters; management guides a steady-state CONTRIBUTION margin of 10-12% (Q1FY27 update), which after A&P and overheads implies a mid-single-digit EBIT margin. 3.5% / 4.5% / 5.0%."
+  },
+  {
+   "key": "oth",
+   "name": "Others (motors, pumps)",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment result (EBIT, after depreciation)",
+   "base": 641.4,
+   "growth": [
+    10,
+    10,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    4,
+    4.5,
+    4.5
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othRes"
+   },
+   "_why": "Industrial motors and pumps (realigned). FY26 Rs641 cr; Q1FY27 +11%. +10% a year.",
+   "_marginWhy": "EBIT margin 3.4% (FY26 realigned), 4.7% (Q1FY27). 4.0% / 4.5% / 4.5%."
+  },
+  {
+   "key": "lloyd",
+   "name": "Lloyd Consumer",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment result (EBIT, after depreciation)",
+   "base": 3974.4,
+   "growth": [
+    15,
+    14,
+    12
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    -3.5,
+    -1.5,
+    0
+   ],
+   "hist": {
+    "driver": "lloydRev",
+    "revenue": "lloydRev",
+    "adjEbitda": "lloydRes"
+   },
+   "_why": "Room air conditioners (the bulk), refrigerators, washing machines, TVs. Revenue +35% FY22, +49% FY23, +12% FY24, +35% FY25 (heatwave), -23% FY26 (cool summer, early monsoon, channel destocking before the new BEE energy labels and the Sep-2025 GST cut); Q1FY27 +15.7% with single-digit AC volume growth and \"calibrated price hikes\" (call). FY27E +15% on the weak base; FY28E +14% and FY29E +12% as refrigerator and washing-machine capacity (the new Ghiloth refrigerator plant, commissioned in Q4FY26) adds categories. The AR FY26 impairment test assumes the market grows ~15% a year.",
+   "_marginWhy": "Segment EBIT margin +4.4% (FY21), -3.2% (FY22), -6.6% (FY23), -4.4% (FY24), +2.3% (FY25, the only profitable year since FY21, a heatwave), -5.4% (FY26); Q1FY27 -3.5% (standalone) in what is normally its best quarter, with A&P stepped up. Q2 and Q3 are seasonal loss quarters (Q2FY26 -20.7%). FY27E -3.5%, FY28E -1.5%, FY29E breakeven. Management says contribution margin should return to double digits in full seasons (call) and the impairment test assumes 14-15% contribution; Lloyd made 8.4% in FY26 and has not been profitable over a full year except FY21 and FY25, so we do not assume it."
+  }
+ ],
+ "corpCost": [
+  385,
+  415,
+  445
+ ],
+ "_corpWhy": "Corporate cost outside the segments, before depreciation (segment EBIT + D&A - EBITDA): Rs187 cr (FY21), Rs223 cr (FY22), Rs222 cr (FY23), Rs262 cr (FY24), Rs329 cr (FY25), Rs351 cr (FY26); reported unallocable expenses were Rs392 cr in FY26 and Rs95 cr in Q1FY27 (standalone). Grown ~8% a year: Rs385 / 415 / 445 cr.",
+ "unallocated": [
+  -120,
+  -162,
+  -189
+ ],
+ "_unallocLabel": "Corporate cost less depreciation (segment results are after D&A)",
+ "_unallocWhy": "Corporate cost (corpCost: Rs385 / 415 / 445 cr) minus our depreciation forecast, because Havells charges all depreciation inside segment results. Negative: adding back depreciation more than offsets the corporate cost. Kept in step with the engine depreciation by HAVELLS.val.js.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based pay (ESPS 2026 through the employee trust) is inside employee cost and corporate cost; the line is kept at zero (the Excel export needs it).",
+ "capex": [
+  1400,
+  1000,
+  900
+ ],
+ "_capexWhy": "FY27 guided at Rs1,400 cr: ~Rs800 cr cables and wires, ~Rs200 cr new R&D centre, rest other businesses (Q1FY27 call and information update, 17-Jul-2026). FY26 capex Rs1,484 cr (cables Rs574 cr, Lloyd Rs458 cr incl. the Ghiloth refrigerator plant), FY25 Rs825 cr, FY24 Rs713 cr (AR segment notes). FY28E Rs1,000 cr and FY29E Rs900 cr, back towards ~3.5% of revenue (FY22-FY25 average ~4%). PL assumes Rs776 cr / Rs546 cr for FY27-28E.",
+ "depRateOnGrossBlock": 6,
+ "_depWhy": "FY26 D&A Rs432 cr = ~6.0% of average gross block (gross block Rs7,718 cr (Screener) at Mar-2026 incl. intangibles, of which ~Rs1,500 cr is the Lloyd brand, goodwill and the HAVELLS trademark, which are not amortised; PL Capital balance sheet). Q1FY27 D&A Rs122 cr consolidated (Rs490 cr annualised). 6.0% (FY26: Rs432 cr on average gross block of ~Rs7,200 cr) gives ~Rs505 cr in FY27E and ~Rs575-635 cr in FY28-29E (PL: Rs498 cr / Rs543 cr).",
+ "treasuryYield": [
+  6.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "Interest on bank deposits was Rs132 cr in FY26 and Rs218 cr in FY25 (AR FY26 note 24, consolidated) on cash and bank balances of Rs3,378 cr (Mar-2025) and Rs2,364 cr (Mar-2026): ~6.5% on FY25 average cash, 4.6% in FY26 because Rs600 cr went into Goldi Solar in Q1 and capex rose. We apply 6.5% to the engine net-cash base (cash + investments - lease liabilities). See otherIncome for the Goldi stake, which earns no interest.",
+ "otherIncome": [
+  5,
+  5,
+  5
+ ],
+ "_otherIncomeWhy": "Recurring non-interest other income in FY26: unwinding on deposits Rs8 cr, foreign exchange Rs38 cr, misc Rs19 cr (AR FY26 note 24) = ~Rs65 cr. One-offs left out: the Rs283 cr fair-value gain on Goldi Solar (Q4FY26; Rs253 cr other income + Rs30 cr share of profit), the Rs44 cr gain on sale of property (FY26) and the Rs45 cr labour-code charge (Q3FY26). Because the engine applies the treasury yield to investments too, and ~Rs883 cr of investments is the Goldi stake (no interest), we deduct 6.5% x Rs883 cr = ~Rs57 cr; with ~Rs65 cr of forex, unwinding and misc this leaves ~Rs5 cr a year (we hold forex gains, which were Rs38-39 cr in both FY25 and FY26, as recurring). FY27E total other income is then reconciled in HAVELLS.ctx.js against the FY26 underlying (~Rs197 cr) and the Q1FY27 run-rate (Rs54 cr consolidated).",
+ "interest": [
+  32,
+  32,
+  32
+ ],
+ "_interestLabel": "Interest (mostly on lease liabilities)",
+ "_interestWhy": "FY26 Rs37 cr (AR), Q1FY27 Rs7 cr standalone; no borrowings, lease liabilities Rs265 cr at Mar-2026.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "FY26 23.5% reported (24.4% before the one-offs; capital-gains rate on the Goldi gain), FY25 26.1%, Q1FY27 26.1% (PL). 25.5%: the new-regime rate with small deductions.",
+ "payout": [
+  40,
+  40,
+  40
+ ],
+ "_payoutWhy": "Dividend Rs10 a share for FY26 (37% of reported, ~42% of underlying profit) and FY25 (42%); payout 39-44% over FY22-FY26 (AR FY26). 40%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 11,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 2.2,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net cash, a strong brand and wide distribution, but earnings swing with summers, copper and aluminium prices and Lloyd; cost of equity 11.9%.",
+  "_tgWhy": "Top of the house 5-6% range: electrical and appliance demand grows with housing, electrification and penetration; nominal GDP ~10%.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~12% to 9% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin rises to 11%: above FY26 (9.9%) and our FY29E, as Lloyd reaches breakeven and ECD recovers; Havells made 11.5-15% in FY20-FY22 before Lloyd and ECD margins fell.",
+  "_fadeCapexWhy": "Capex falls from ~5% of revenue (FY26-27 cables and R&D) to 3%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "fadeMarginTo": 12.5,
+   "narrative": "A hot summer and normal A&P: Lloyd returns to the FY25 pattern (revenue +20%, small profit), cables keep growing in volume as housing and power capex hold up, switchgear exports recover, and ECD margins climb back towards 10-11%.",
+   "segments": {
+    "sw": {
+     "growthDelta": 2,
+     "marginDelta": 1
+    },
+    "cab": {
+     "growthDelta": 3,
+     "marginDelta": 0.5
+    },
+    "lit": {
+     "growthDelta": 2,
+     "marginDelta": 1
+    },
+    "ecd": {
+     "growthDelta": 3,
+     "marginDelta": 1.5
+    },
+    "ren": {
+     "growthDelta": 10,
+     "marginDelta": 1
+    },
+    "oth": {
+     "growthDelta": 2,
+     "marginDelta": 0.5
+    },
+    "lloyd": {
+     "growthDelta": 5,
+     "marginDelta": 2.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "fadeMarginTo": 9.5,
+   "narrative": "Another cool summer and sticky costs: Lloyd loses money at the FY26 rate (-5% margin), cables give back the FY26 inventory gains as copper falls and new entrants cut wire prices, switchgear and ECD margins stay at Q1FY27 levels, and solar growth slows.",
+   "segments": {
+    "sw": {
+     "growthDelta": -3,
+     "marginDelta": -1.5
+    },
+    "cab": {
+     "growthDelta": -5,
+     "marginDelta": -1
+    },
+    "lit": {
+     "growthDelta": -3,
+     "marginDelta": -1.5
+    },
+    "ecd": {
+     "growthDelta": -4,
+     "marginDelta": -1.5
+    },
+    "ren": {
+     "growthDelta": -30,
+     "marginDelta": -1.5
+    },
+    "oth": {
+     "growthDelta": -3,
+     "marginDelta": -1
+    },
+    "lloyd": {
+     "growthDelta": -6,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 56.5,
+      "bull": 61.5,
+      "bear": 52.5
+     },
+     "why": "How the street values Havells: every broker that discloses a method after Q1FY27 uses P/E on FY28E EPS (40-45x; PL Capital and ICICI Securities run a DCF and quote the implied FY28E P/E). Multiple derived in tools/authoring/HAVELLS.ctx.js (own one-year-forward P/E median since Apr-2021 on EPS before one-offs, no trough years, times the appliance and electrical peers' move against their five-year medians, excluding Havells; nearest half-turn); written by HAVELLS.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 26,
+      "bull": 28,
+      "bear": 24
+     },
+     "why": "Separates the business from the cash and the Goldi Solar stake. Multiple derived in HAVELLS.ctx.js from the stock's own trailing EV/EBITDA median over five years and the same sector move, restated from trailing to Sep-28E EBITDA."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, cost of equity 11.9%, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ }
+}

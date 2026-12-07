@@ -1,0 +1,72 @@
+{
+ "_meta": { "symbol": "SARDAEN", "asOf": "2026-09-30", "note": "Industry, peers, street, ownership, governance, gaps. Sources dated on or before 30-Sep-2026." },
+ "industry": {
+  "power": "India's power generation grew 9.4% YoY to ~523 billion units in Q1FY27; thermal +7.5% and still ~70% of generation; solar +45%; small hydro −30% on a late monsoon. The day-ahead exchange price averaged ₹3.85 a unit (₹3.92 a year earlier) but July rose to ₹5 from ₹4.19. Solar has made daytime power cheap and evening peaks dear: peak hours have stretched from ~5 to 8-10 hours (Q1FY27 call, 3-Aug-2026). The National Electricity Plan sees ~900 GW installed by FY32, of which ~304 GW conventional (Q1FY27 presentation).",
+  "coal": "The Indian coal index for Jun-2026 was ~21% above Jun-2025 and ~11% above Mar-2026 (West Asia conflict, freight, Indonesia's export curbs): good for a generator with its own coal, bad for buyers (Q1FY27 call).",
+  "steel": "Indian crude steel output grew over 7.5% in H1 of 2026 while China's fell; China still exports ~10 MT a month; India's imports again exceeded exports; anti-dumping investigations are under way. Steel prices were range-bound with a mild negative bias in Q1FY27; ferro-alloy prices improved modestly (Q1FY27 call).",
+  "src": "Q1FY27 earnings call (3-Aug-2026) and presentation"
+ },
+ "competition": "Power: the 600 MW Binjkot plant sells into the same merchant and medium-term market as NTPC, JSW Energy, Jindal Power (unlisted, part of Jindal Steel), Adani Power and Jaiprakash Power; the price is set by the exchange and by discom tenders, not by SEML. Steel: SEML is a small regional seller of pellets, sponge iron, billets and wire rod in central India next to Godawari Power & Ispat, Shyam Metalics and Jindal Steel; it has no pricing power. Ferro alloys: manganese alloys (147 MVA at Siltara and Vizag) sold in India and to 60+ countries, against Maithan Alloys and Indian Metals.",
+ "peers": {
+  "steel": ["JSWSTEEL", "TATASTEEL", "SAIL", "JSL", "JINDALSTEL", "LLOYDSME"],
+  "power": ["NTPC", "JSWENERGY", "CESC"],
+  "excluded": {
+   "JINDALSTEL": "Distorted, as in JSWSTEEL.ctx.js: trailing EBITDA flat since FY23 while debt-funded Angul capacity sits in EV (13.9x vs a 9.5x five-year median).",
+   "LLOYDSME": "Distorted, as in JSWSTEEL.ctx.js: an iron-ore miner whose EBITDA rose ~5x in two years; its five-year median prices a small company's growth."
+  },
+  "note": "Sarda earns about two-thirds of EBITDA from power and one-third from steel and ferro alloys, so the natural set is steel plus power (HDFC Securities files it under 'Metals & Power'). Steel = the set at the top of JSWSTEEL.ctx.js (Sarda itself is not in it); power = NTPC, JSW Energy, CESC (the names in the brief; screener.json fetched for all three). Base = the full combined set of seven usable names; steel-only and power-only are sensitivity rows (house rule for thin or mixed sets)."
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "categories": { "promoters": 73.16, "fii": 3.51, "dii": 3.47, "public": 19.84, "shareholders": 91188 },
+  "named": [["Chhatisgarh Investments Ltd (promoter holding company)", 39.04], ["Sarda Agriculture and Properties Pvt Ltd (promoter group)", 7.33], ["Prachi Agriculture & Properties Pvt Ltd (promoter group)", 4.46]],
+  "src": "BSE shareholding pattern via Screener.in (Jun-2026); named holders at 31-Mar-2026 from AR FY26 (share-capital note and corporate-governance report)"
+ },
+ "governance": {
+  "board": "Kamal Kishore Sarda (Chairman, 49 years in the business) and his son Pankaj Sarda (Managing Director) run the company; Padam Kumar Jain is Wholetime Director and CFO; Anant Sarda is a non-executive family director. Independent directors include a former chairman of Power Finance Corporation, a former MD of Chhattisgarh State Power Transmission, a former CMD of the Central Mine Planning and Design Institute and a retired IAS officer. Auditor Singhi & Co: unmodified opinion for FY26.",
+  "relatedParty": "The company lends its surplus cash to promoter-group companies: ₹1,459 cr lent and ₹1,365 cr repaid during FY26, ₹422 cr outstanding at Mar-2026 (₹300 cr a year earlier), of which ₹406 cr to Chhatisgarh Investments Ltd, the promoter holding company; interest income ₹27.9 cr. Unsecured, disclosed as arm's length.",
+  "treasury": "Of ₹1,515 cr of current investments at Mar-2026, ₹297 cr was in listed equities (₹161 cr a year earlier) and ₹928 cr in mutual funds, bonds and debentures.",
+  "pay": "Key managerial pay ₹12.4 cr plus ₹22.2 cr of commission in FY26 (~3% of profit)."
+ },
+ "moat": [
+  ["Captive coal next to the power plant", "Real", "Gare Palma IV/7 (1.8 MTPA) sits near the 600 MW Binjkot plant; ~75% of coal needs are met by the mine and fuel supply agreements (HDFC Securities, Apr-2026). The coal index rose 21% in a year; SEML's cost did not."],
+  ["Low entry price for the IPP", "Real, one-off", "600 MW bought for ₹1,784 cr under the IBC (~₹3 cr a MW); fair value was ₹1,732 cr higher."],
+  ["Hydro on long PPAs", "Real, small", "Two plants on 35-40 year PPAs (Rehar at ₹7.42 a unit); Sikkim 113 MW sells merchant. Hydro revenue ₹386 cr at ~70-80% EBITDA margin."],
+  ["Integrated steel and ferro alloys", "Cost position only", "Own iron ore (40-50% of needs), pellets, captive power; management says lowest quartile of the cost curve. No pricing power: segment EBITDA margin fell from 30% (FY23) to 19% (FY26)."],
+  ["Power pricing", "None", "Most IPP output was sold short-term in FY26; PPAs cover ~330 MW at ₹5-6 a unit from FY27-28. The exchange sets the rest."]
+ ],
+ "critiques": [
+  ["The stock is valued as a utility but most of its thermal sales were merchant in FY26; Q1FY26's ~₹6.6 a unit did not repeat (FY26 average just above ₹5).", "GAM; Q4FY26 call (CFO: 'last year in the first quarter we had got much better prices... that is volatile')"],
+  ["Q1FY27's record profit includes ₹110 cr of one-time hydro tariff arrears; underlying EBITDA fell ~12% YoY.", "Q1FY27 results note 2; GAM"],
+  ["₹10,000+ cr of growth capex (600 MW thermal, hydro, coal mines) has no approved cost, no PPA and no clearance yet; completion FY31.", "Q4FY26 and Q1FY27 calls"],
+  ["Surplus cash is lent to the promoter holding company (₹406 cr) and ₹297 cr sits in listed equities.", "AR FY26 notes 7, 11(a), 37"],
+  ["'Valuation worries linger': the multiple is above the stock's history.", "Press on the HDFC Securities note (Apr-2026)"]
+ ],
+ "street": {
+  "_note": "Standing on 30-Sep-2026. Coverage is thin: one fundamental note with a target that we could verify from the broker's own PDF. Aggregators showed a single analyst; no institutional note was found.",
+  "brokers": [
+   { "broker": "HDFC Securities (retail research)", "date": "2026-04-12", "rating": "Buy", "tp": 610, "bullTp": 664, "method": "EV/EBITDA", "multiple": "11x (bull 12x)", "on": "FY28E", "ebitda": { "FY26E": 1640, "FY27E": 1782, "FY28E": 1974 }, "eps": { "FY26E": 30.3, "FY27E": 32.1, "FY28E": 35.5 }, "capex": { "FY27E": 277, "FY28E": 295 }, "priceAtNote": 555, "thesis": "Diversified power, steel and ferro alloys; power >70% of EBITDA by FY28E; captive coal; SKS overhang removed; buy at ₹550-565 (10x), add at ₹495-505 (9x). Written before the Q4FY26 and Q1FY27 results; expansion capex not in its numbers.", "src": "https://static.hdfcsky.com/research/reports/019d80def29f74ab92ac9dfc13bce772.pdf" }
+  ],
+  "notCounted": ["Target pages on TipRanks, Univest and similar sites are model- or blog-generated, not broker research; not counted."]
+ },
+ "events": {
+  "sks": "21-Aug-2024: bought SKS Power's 2x300 MW Binjkot plant under the IBC for ₹1,784 cr; merged into SEML.",
+  "sc": "Feb-2026: Supreme Court dismissed all appeals against the SKS resolution plan.",
+  "rehar": "8-Jul-2025: 24.9 MW Rehar hydro plant commissioned (40-year PPA at ₹7.42 a unit).",
+  "trueup": "Q1FY27: regulator approved the Sikkim plant's final project cost; ₹163 cr of arrears booked."
+ },
+ "gaps": [
+  "Segment depreciation is disclosed only from FY23, so segment EBITDA starts in FY23; FY20-FY22 are shown on segment EBIT.",
+  "No split of the power segment between the IPP, captive plants and hydro beyond hydro revenue (₹386 cr in FY26); IPP realisation is our arithmetic (segment revenue less inter-segment sales and hydro, divided by units sold).",
+  "The cost, configuration and funding of the 600 MW Binjkot expansion were not disclosed by 30-Sep-2026; our FY28-29E capex for it (₹800 cr and ₹2,000 cr) is an assumption inside the company's '₹10,000+ cr to FY30' plan.",
+  "How long SKS Power's tax losses shelter cash tax is not disclosed; our forecasts and DCF charge full tax.",
+  "Only one verifiable broker target (HDFC Securities, 12-Apr-2026, before the Q4FY26 and Q1FY27 results). No consensus.",
+  "PPA tariffs are given as ranges (₹5-6 a unit); the 200 MW medium-term PPA at ~₹5.25 and the 100 MW 25-year PPA at ₹5.50-5.80 are from the HDFC Securities note.",
+  "Mineral wool, Indonesian coal (49% associate) and the Shahpur West mine are not disclosed as separate profit lines."
+ ],
+ "conflicts": [
+  "Company EBITDA includes other income (FY26 ₹2,025 cr); Screener's operating profit excludes it (₹1,787 cr). We use Screener's basis and say so.",
+  "Segment results (₹1,676 cr EBIT in FY26) add to more than Screener EBITDA less depreciation because other income is counted in them; we bridge the difference in one line.",
+  "Q1FY27 profit: ₹478 cr before minorities, ₹458 cr to owners (EPS ₹13.00). We use profit to owners."
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for The India Cements (consolidated, Rs crore). One reportable segment (cement). Built in `cementBuild`: revenue = sales volume x revenue per tonne; EBITDA = volume x EBITDA per tonne on Screener's basis (operating profit before other income). From Q1FY27 sales are reported ex-factory (freight now borne by UltraTech under the brand/tolling arrangement), so revenue per tonne steps down from FY26's Rs4,292 (freight included) to ~Rs3,950 (Q1FY27) and FY27E revenue is flat on +10% volume. The build is synced into the segment drivers by INDIACEM.val.js and checked against the model in INDIACEM.ctx.js. Forecasts carry no land gains or exceptional items. Valued on EV/EBITDA on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 4485,
+   "growth": [
+    0,
+    11.6722,
+    11.5903
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    14.359,
+    18.1132,
+    20.2469
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = sales volume x revenue per tonne (see cementBuild). Filled by INDIACEM.val.js.",
+   "_marginWhy": "Volume x EBITDA per tonne on Screener basis; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "Volume (MT): cement and clinker sales (AR FY26: FY25 8.977, FY26 10.45). Revenue per tonne = Screener revenue / volume (FY26 Rs4,292 incl. freight; Q1FY27 Rs3,950 ex-factory). EBITDA per tonne = Screener operating profit / volume (FY25 -Rs390, FY26 Rs378; quarters FY26 Rs381 / 338 / 304 / 490; Q1FY27 Rs605 on domestic cement volume; company 'operating EBITDA/t' Rs603).",
+  "volume": [
+   11.5,
+   12.6,
+   13.8
+  ],
+  "nsr": [
+   3900,
+   3975,
+   4050
+  ],
+  "ebitdaPerTonne": [
+   560,
+   720,
+   820
+  ],
+  "_volWhy": "FY27E 11.5 MT (+10%): Q1FY27 2.58 MT (+18.5%) as UltraTech's distribution took over; the rest of the year +10% on FY26's 2.4 / 2.6 / 3.12 MT (Q4FY26 was already 84% utilisation). Capacity 14.75 MTPA until the 2.8 MTPA grinding expansion (17.55 MTPA, part of the Rs2,014 cr plan, completion through FY28). FY28E 12.6 MT (+9.6%) and FY29E 13.8 MT (+9.5%, ~79% of 17.55 MTPA). Street: MOFSL 10.3 / 11.4 MT FY26 / FY27E (+10%).",
+  "_nsrWhy": "Revenue per tonne on the new ex-factory basis: Q1FY27 Rs3,950 (Screener revenue / 2.58 MT; MOFSL blended Rs3,951). Realisation net of logistics rose from Rs3,569 (Q4FY25) to Rs3,847 (Q1FY27) with the UltraTech brand. Q2 is seasonally weaker and UltraTech flagged a softer Q2FY27; South prices rose Rs11 a bag in September (Centrum). FY27E Rs3,900, FY28E Rs3,975 (+2%), FY29E Rs4,050 (+2%). FY26 (Rs4,292) is not comparable: it includes freight that is now UltraTech's.",
+  "_eptWhy": "EBITDA per tonne (Screener basis): FY25 -Rs390, FY26 Rs378, Q4FY26 Rs490, Q1FY27 Rs605 (fuel Rs1.96 per '000 kcal, petcoke cut to 22%, clinker factor 1.53). UltraTech: Q2FY27 'optically softer'; cost-improvement capex benefits from Jan-Mar 2027; 'Rs1,000 per ton ... in sight with the full benefit of the capex program flowing through the P&L from Q4 fiscal 28'; but ~Rs200/t of the economics on India Cements' volume sits in UltraTech's books under the tolling arrangement (Q4FY26 call), so UltraTech's Rs1,000 is not India Cements' reported figure. FY27E Rs560 (Q2 ~Rs450-500, H2 ~Rs600), FY28E Rs720 (capex benefits through the year), FY29E Rs820 (full benefit; ~Rs1,000 on UltraTech's combined view if the Rs200 stays with UltraTech). Street FY28E: MOFSL Rs750; ICICI Securities >Rs1,000.",
+  "revenue": [
+   4485,
+   5009,
+   5589
+  ],
+  "ebitda": [
+   644,
+   907,
+   1132
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1100,
+  900,
+  450
+ ],
+ "_capexWhy": "Board-approved Rs2,014 cr over two years (AR FY26): +2.8 MTPA grinding (Rs440 cr) and modernisation (Rs1,574 cr: 6-stage preheaters, coolers, 24 MW WHRS, 263 MW renewable power). Rs144 cr spent by Dec-2025 (Q3FY26 call); Rs1,553 cr committed by Jun-2026 (Q1FY27 presentation); capital commitments Rs969 cr at Mar-26. FY27E Rs1,100 cr, FY28E Rs900 cr (the plan's balance), FY29E Rs450 cr (maintenance ~Rs250-300 cr plus green-power completion). Screener capex FY25-FY26 was low (Rs256 cr and Rs88 cr). MOFSL adds Rs1,500 cr / Rs700 cr to gross block in FY27E / FY28E.",
+ "depRateOnGrossBlock": 2.3,
+ "_depWhy": "FY26 depreciation Rs299 cr on an average gross block of ~Rs13,750 cr (Screener; it includes ~Rs7,400 cr of land, mostly the FY25 revaluation, which is not depreciated) = 2.2%; Q1FY27 Rs72 cr (Rs288 cr annualised). New plant adds depreciation at ~5%, so 2.3% on the rising gross block gives ~Rs325 / 350 / 370 cr (MOFSL Rs316 / 400 cr FY27-28E).",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "India Cements is a net borrower (net debt Rs1,271 cr Mar-26, Rs1,540 cr Jun-26); other income is built directly. Bank deposits (Rs46.8 cr) are already inside Screener's cash, so no otherTreasury adjustment is needed.",
+ "otherIncome": [
+  15,
+  15,
+  15
+ ],
+ "_otherIncomeWhy": "Screener other income before exceptional items: Rs38 cr FY21, Rs23 cr FY22, Rs29 cr FY23, Rs49 cr FY24, Rs52 cr FY25, Rs46 cr FY26. FY26 consolidated other income of Rs88 cr included Rs41.8 cr of profit on sale of property (land), Rs19.7 cr of interest and Rs20.2 cr of miscellaneous income (note 27). Q1FY27 other income was Rs3 cr (Rs9 cr a year earlier). We forecast Rs15 cr a year (interest on deposits and security deposits, scrap, misc.) and no land gains: the remaining land sales (management: 'up to Rs500 cr minimum', Jan-2026) are valued separately, not forecast as income.",
+ "interest": [
+  120,
+  145,
+  140
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs266 cr FY25, Rs99 cr FY26 (after debt fell from Rs2,633 cr to Rs1,165-1,305 cr and the rating rose to CARE AAA with UltraTech's support), Rs26 cr in Q1FY27 (Rs104 cr annualised) on gross debt of ~Rs1,600 cr. The Rs2,014 cr capex is part debt-funded: our model takes net debt to ~Rs1,900 cr by Mar-27 and ~Rs2,000 cr by Mar-28 (MOFSL gross debt Rs2,050 cr FY27E). At ~7.5%: Rs120 / 145 / 140 cr.",
+ "taxRate": [
+  20,
+  25,
+  25
+ ],
+ "_taxWhy": "Book tax on profit before exceptional items: Q4FY26 ~11%, Q1FY27 ~15% (company), Screener 25-26% on reported PBT in Q1-Q2; FY25-FY26 losses mean little current tax, but deferred tax is booked. Statutory rate 25.17%. FY27E 20%, then 25% (MOFSL 20.5-22.8%).",
+ "payout": [
+  0,
+  10,
+  15
+ ],
+ "_payoutWhy": "No dividend for FY25 or FY26 ('to conserve resources', AR FY26); capex comes first. We assume none for FY27E and a token 10-15% from FY28E (MOFSL 7.9% / 13.2%).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity ~12.5% (beta ~1.0 for a regional cyclical, lowered by UltraTech's support); post-tax cost of debt ~5.6% (7.5% x (1-25%)); gross debt ~Rs1,600-2,000 cr vs a ~Rs9,350 cr market value at 30-Sep-2026 (~15% of capital) -> WACC ~11.5%; beta 0.85 gives 11.6%.",
+  "_tgWhy": "5.5%: cement demand grows 6-8% a year now (ICRA) and should slow; real prices are flat over a cycle. Same as the UltraTech and Ramco initiations.",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% (volume ~6% plus ~2% price).",
+  "_fadeMarginWhy": "EBITDA margin fades to 18%: FY29E is ~20% on our numbers, FY21 (the last good pre-takeover year) was 18%, and part of the economics on India Cements' volume stays with UltraTech under the tolling arrangement.",
+  "_fadeCapexWhy": "Capex fades to 6% of revenue once the Rs2,014 cr programme is done."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The capex programme delivers what UltraTech promised: EBITDA per tonne reaches ~₹1,000 in India Cements' own books by FY29E (more of the margin left with the subsidiary), southern prices hold, and the market pays India Cements' own post-turnaround median with no sector de-rating:",
+   "fadeMarginTo": 21,
+   "segments": {
+    "cement": {
+     "marginDelta": 4
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "New southern supply and high fuel keep EBITDA per tonne near Q4FY26-Q1FY27 levels (~₹600-700), capex runs over budget on debt, and the stock trades at the lower quartile of its post-turnaround range after the sector move:",
+   "fadeMarginTo": 15,
+   "segments": {
+    "cement": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Cement (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 15,
+     "bull": 18,
+     "bear": 12
+    },
+    "note": "Turnaround rule (PLAYBOOK §7c, 24-Nov): EBITDA broke up from losses (FY25 −₹350 cr) after UltraTech took control, so the own window starts at the break, 1-Apr-2025. Own one-year-forward EV/EBITDA since then (EV = market value + borrowings incl. leases − cash − investments at book; forward consolidated EBITDA, our FY27E-FY28E): median 18.2x, × the cement peers' move against their own medians over the same window (UltraTech −19.9%, Shree Cement −14.1%, Dalmia Bharat −18.8%, JK Cement −5.0%, Ramco −16.9%, Nuvoco −15.2%, JK Lakshmi −25.2%, Birla Corp −15.1%, Heidelberg −23.6%, Star Cement −28.5%; median −17.8%; India Cements itself, Ambuja, ACC and Orient excluded, UltraTech included) = 15.0x → 15x (bull 18x = own median; bear 12x = 25th percentile 14.7x × move). Since-Apr-2021 median with trough years out (FY23-FY25): 20.9x × five-year move −24.3%: sensitivity only."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and investments at book",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Non-core assets held for sale (book; bull: management's ₹500 cr land target; bear: nil)",
+    "adj": {
+     "base": 128,
+     "bull": 500,
+     "bear": 0
+    },
+    "metricLabel": "Assets held for sale ₹127.92 cr at Mar-26 book (AR FY26 consolidated balance sheet); bull ₹500 cr = 'up to INR500 crores minimum' from land parcels (UltraTech Q3FY26 call, 24-Jan-2026); bear nil (ED attachment, delays)",
+    "note": "Non-operating assets outside EBITDA. Land inside fixed assets is carried at revalued amounts and earns nothing until sold; we add only what is classified as held for sale."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian cement (EV/EBITDA on FY28E; both brokers covering India Cements do). Consolidated EBITDA on Sep-28E × 15x, less net debt at Sep-27E, plus non-core assets held for sale at book. Turnaround rule (PLAYBOOK §7c, 24-Nov): EBITDA broke up from losses (FY25 −₹350 cr) after UltraTech took control, so the own window starts at the break, 1-Apr-2025. Own one-year-forward EV/EBITDA since then (EV = market value + borrowings incl. leases − cash − investments at book; forward consolidated EBITDA, our FY27E-FY28E): median 18.2x, × the cement peers' move against their own medians over the same window (UltraTech −19.9%, Shree Cement −14.1%, Dalmia Bharat −18.8%, JK Cement −5.0%, Ramco −16.9%, Nuvoco −15.2%, JK Lakshmi −25.2%, Birla Corp −15.1%, Heidelberg −23.6%, Star Cement −28.5%; median −17.8%; India Cements itself, Ambuja, ACC and Orient excluded, UltraTech included) = 15.0x → 15x (bull 18x = own median; bear 12x = 25th percentile 14.7x × move). Since-Apr-2021 median with trough years out (FY23-FY25): 20.9x × five-year move −24.3%: sensitivity only."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 50.5,
+      "bull": 62.5,
+      "bear": 31
+     },
+     "why": "Own one-year-forward P/E since 1-Apr-2025 (EPS before exceptional items; forward EPS our FY27E-FY28E): median 62.6x, × the cement P/E move against the peers' medians over the same window (−19.6%; Ramco and Nuvoco left out, trough EPS): 50.5x Sep-28E EPS. Bear = 25th percentile × move. A weak cross-check: India Cements' EPS is still small next to its EBITDA (depreciation on old plants, interest), so forward P/E in the window ran at 29.2-87.4x."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

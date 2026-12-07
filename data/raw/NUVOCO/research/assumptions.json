@@ -1,0 +1,253 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Nuvoco Vistas (consolidated, Rs crore). Two reportable segments (Cement; RMX and others: AR FY26 note 48) but no segment EBITDA, so one consolidated segment built from business lines in cementBuild: cement revenue = cement volume x cement segment revenue per tonne; RMX and others (ready-mix concrete, construction chemicals, tile adhesives) = its own revenue line; EBITDA = cement volume x EBITDA per tonne on Screener basis (consolidated operating profit before other income, incl. RMX and MBM). Synced into the segment drivers by NUVOCO.val.js and checked against the model in NUVOCO.ctx.js. Vadraj Cement has been consolidated since 21-Jun-2025, so FY26 already carries it (no pro-forma balance-sheet patch); its ₹900 cr of CCDs sit in non-controlling interests (₹886 cr) and are deducted in the valuation at their accreted value. Valued on EV/EBITDA on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cement",
+   "name": "Cement, ready-mix concrete and building materials (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 11338,
+   "growth": [
+    11.263,
+    9.7186,
+    10.0108
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    15.5529,
+    15.9244,
+    16.2032
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = cement volume x cement revenue per tonne + RMX and others revenue (see cementBuild). Filled by NUVOCO.val.js.",
+   "_marginWhy": "Cement volume x EBITDA per tonne on Screener basis; see cementBuild._eptWhy."
+  }
+ ],
+ "cementBuild": {
+  "_note": "Consolidated cement volume (MT): FY22-FY26 17.8 / 18.8 / 18.8 / 19.4 / 20.4 (AR FY26). Cement revenue per tonne = cement segment external revenue / volume: FY24 Rs5,153, FY25 Rs4,818, FY26 Rs5,035 (AR FY25 and FY26 note 48). RMX and others revenue Rs1,045 / 1,010 / 1,066 cr in FY24-26. EBITDA per tonne = Screener operating profit / cement volume: FY22 Rs845, FY23 Rs644, FY24 Rs864, FY25 Rs708, FY26 Rs910; Q1FY27 Rs1,072.",
+  "volume": [
+   21.8,
+   23.7,
+   25.7
+  ],
+  "cementRpt": [
+   5250,
+   5300,
+   5380
+  ],
+  "rmxRevenue": [
+   1170,
+   1280,
+   1400
+  ],
+  "ebitdaPerTonne": [
+   900,
+   930,
+   960
+  ],
+  "_volWhy": "FY27E 21.8 MT (+6.9%): Q1FY27 5.3 MT (+4%; ~0.2 MT lost to rake and diesel shortages); management targets mid 7-8% with Gujarat adding (Q1FY27 call); HDFC Securities expects ~+7% in Q2 and 21.8 MT for the year (28-Sep-2026). Surat (2 MTPA) runs at low utilisation on bought-in clinker until Kutch starts (~Jan-2027); Gujarat ~2 MT annualised by Q4FY27. FY28E 23.7 MT (+8.7%) and FY29E 25.7 MT (+8.4%): Kutch clinker and grinding, Sachana terminal (Q2FY28) and 4 MTPA of East debottlenecking take capacity to ~35 MTPA; 25.7 MT is ~73% of 35 MTPA. Street: HDFC Securities 21.8 / 24.0 / 26.4 MT; PL 21.6 MT FY27E; ICICI Securities ~10% CAGR FY26-28E.",
+  "_rptWhy": "Cement revenue per tonne Rs4,818 (FY25), Rs5,035 (FY26); Q1FY27 realisation +Rs320/t QoQ and ~+6% YoY (BOBCAPS) on price hikes, premium mix and geo-mix; Q2 marginally lower QoQ (HDFC Securities, 28-Sep-2026). FY27E Rs5,250 (+4.3%). FY28E +1% and FY29E +1.5%: Gujarat volumes sold with trade schemes in year one, new supply in the North; East supply additions slow (management). Street: HDFC Securities NSR (total revenue / volume) +5% / +1% / +0.5% FY27-29E.",
+  "_rmxWhy": "RMX and others revenue Rs1,045 cr (FY24), Rs1,010 cr (FY25), Rs1,066 cr (FY26, +5.5%); RMX plants rose from 16 to 27 in FY26 (AR FY26) and tile adhesives and construction chemicals are growing (Q1FY27 presentation). +10% a year: Rs1,170 / 1,280 / 1,400 cr. The segment lost Rs24 cr at the result level in FY26; it sits inside consolidated EBITDA per tonne.",
+  "_eptWhy": "EBITDA per tonne on Screener basis: FY22 Rs845, FY23 Rs644 (fuel spike), FY24 Rs864, FY25 Rs708, FY26 Rs910; quarters FY26 Rs1,018 / 853 / 768 / 980; Q1FY27 Rs1,072 (record Q1). FY27E Rs900: Q2 ~Rs760 (HDFC Securities: unit cost +~Rs250/t, prices flat to down; management guided +Rs100/t), H2 ~Rs880 like H2FY26 (Rs884) as price hikes offset fuel and packing costs, minus Vadraj start-up losses (HDFC Securities: -Rs400/t on Vadraj volume in FY27E). FY28E Rs930 and FY29E Rs960: Vadraj turns positive (HDFC Securities +Rs300/+600 per t), Kutch power at ~Rs5.5/kWh vs >Rs7 grid, petcoke share kept lower, East utilisation rising; offset by Gujarat pricing in year one. Street FY28E: HDFC Securities Rs851, ICICI Securities Rs994.",
+  "revenue": [
+   12615,
+   13841,
+   15227
+  ],
+  "ebitda": [
+   1962,
+   2204,
+   2467
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  900,
+  975,
+  1200
+ ],
+ "_capexWhy": "FY27E Rs900 cr (Q4FY26 and Q1FY27 calls; Rs370 cr spent in Q1), of which Vadraj refurbishment Rs627 cr. FY28E Rs975 cr (guide Rs950-1,000 cr; Vadraj Rs728 cr, Sachana terminal, routine). FY29E Rs1,200 cr: ~Rs500 cr of maintenance plus the start of the next expansion (brownfield Chittorgarh or greenfield Gulbarga, named in the Q3FY26 presentation but not approved); HDFC Securities builds Rs4,000 cr over FY27-30E incl. a North brownfield. CRISIL: Rs1,700-1,900 cr over FY27-28.",
+ "depRateOnGrossBlock": 4,
+ "_depWhy": "FY26 depreciation Rs884 cr on an average gross block of Rs23,200 cr (Screener: Rs23,004 cr Mar-25, Rs23,395 cr Mar-26) = 3.8%; Q1FY27 Rs226 cr (Rs904 cr annualised). Rs2,683 cr of CWIP (mostly Vadraj) is capitalised in FY27-28 but the engine holds CWIP flat, so we lift the rate to 4.0%: ~Rs950 / 990 / 1,035 cr (HDFC Securities Rs936 / 1,052 / 1,080 cr).",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Nuvoco is a net borrower; other income is built directly.",
+ "otherIncome": [
+  15,
+  15,
+  15
+ ],
+ "_otherIncomeWhy": "Screener other income before exceptional items Rs27 cr FY24, Rs17 cr FY25, Rs13 cr FY26 (AR other income Rs24 cr; the Rs48 cr Labour Code charge is netted by Screener); Q1FY27 Rs3.6 cr. Rs15 cr a year; no exceptional items forecast.",
+ "interest": [
+  300,
+  330,
+  310
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost Rs496 cr (FY25), Rs398 cr (FY26) as the CCDs replaced the Vadraj bridge loan and rates fell; Rs81 cr in Q4FY26 and Rs70 cr in Q1FY27 (Rs280 cr annualised) on ~Rs4,900 cr of borrowings incl. leases. FY27E Rs300 cr (debt peaks during the Vadraj build; part of the interest is capitalised); FY28E Rs330 cr as Kutch is capitalised and interest stops being capitalised; FY29E Rs310 cr as debt falls. HDFC Securities Rs332 / 343 / 337 cr.",
+ "taxRate": [
+  37,
+  34,
+  32
+ ],
+ "_taxWhy": "FY26 tax Rs190.8 cr = 34.6% of PBT (AR FY26); Q1FY27 42% (Screener), as Vadraj losses do not shelter Nuvoco profit. FY27E 37%, FY28E 34%, FY29E 32% as Vadraj turns profitable.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend for FY26 (AR FY26) or any year since listing (Screener payout 0%); cash goes to Vadraj and debt reduction.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.7,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 16,
+  "fadeCapexPctTo": 8,
+  "depPctOfSales": 7,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. WACC: cost of equity ~12.5% (beta ~1.0); post-tax cost of debt ~5.5% (FY26 finance cost Rs398 cr on ~Rs4,700 cr average borrowings = ~8.5%, x (1-34%)); debt incl. CCDs ~30% of capital (net debt ~Rs4,800 cr + CCDs Rs900 cr vs Rs12,066 cr market value at 30-Sep-2026) -> WACC ~10.4%; beta 0.7 gives 10.7%, a little above for execution risk at Vadraj.",
+  "_tgWhy": "5%: cement demand grows 6-8% now (ICRA, management) and should slow; real prices flat over a cycle; a little below the 5.5% used for the larger peers because Nuvoco is regional (East-heavy) and capacity-capped outside Vadraj.",
+  "_fadeGrowthWhy": "Revenue growth fades to 8% (volume ~6% plus ~2% price).",
+  "_fadeMarginWhy": "EBITDA margin fades to 16%: the median of FY20-FY26 Screener-basis margins (19, 20, 16, 11, 15, 13, 16%).",
+  "_fadeCapexWhy": "Capex fades to 8% of revenue: growing volume ~6% a year on ~30 MTPA needs ~1.8 MTPA of new capacity a year at ~₹700-800 cr per MTPA (Vadraj cost ₹1,800 cr + ~₹1,350 cr of refurbishment for 6 MTPA of grinding and 3.5 MTPA of clinker; greenfield costs more) plus ~₹400-500 cr of maintenance: ~₹1,750 cr, about 8% of revenue at that stage."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "East utilisation crosses 80% and prices firm, fuel normalises and Vadraj reaches the group margin by FY29: EBITDA per tonne ~Rs1,030-1,060 in FY28-29E (near ICICI Securities' Rs994 and above), and the market pays the stock's own median with no sector de-rating:",
+   "fadeMarginTo": 18,
+   "segments": {
+    "cement": {
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "East prices slip as supply lands, West Asia keeps fuel and packing high and Gujarat needs deep discounts: EBITDA per tonne back near FY25 (~Rs750-800), and the stock trades at its lower-quartile multiple after the sector move:",
+   "fadeMarginTo": 13.5,
+   "segments": {
+    "cement": {
+     "marginDelta": -2.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Cement, RMX and building materials (consolidated EBITDA)",
+    "seg": "cement",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 7.5,
+     "bull": 9.5,
+     "bear": 6.5
+    },
+    "note": "Own one-year-forward EV/EBITDA from 1-Dec-2021 (listed 23-Aug-2021; listing months skipped) (EV = market value + borrowings incl. leases − cash − investments + minorities (the Vadraj CCDs); forward consolidated EBITDA; no trough year under the rule): median 9.7x, × the cement move against the peers' medians over the same window (UltraTech −14.2%, Shree Cement −22.9%, Dalmia Bharat −14.3%, JK Cement −2.2%, Ramco −9.1%, JK Lakshmi −26.7%, Birla Corp −37.7%, Heidelberg −25.2%, Star Cement −27.6%; median −22.9%; Nuvoco itself, Ambuja, ACC, Orient and India Cements excluded, UltraTech included) = 7.5x → 7.5x (bull 9.5x = own median; bear 6.5x = 25th percentile 8.5x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (leases and the CCDs at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases + CCDs at book (₹886 cr) less cash and investments",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: Vadraj CCD accretion above book (to Sep-27E)",
+    "adj": {
+     "base": -199,
+     "bull": -199,
+     "bear": -199
+    },
+    "metricLabel": "CCDs at accreted value at Sep-2027 ~₹1,085 cr (Series A ₹600 cr from Nov-2025 at 10.25% IRR ≈ ₹718 cr; Series B ₹300 cr from Mar-2026 at 14.75% ≈ ₹369 cr; AR FY26 note 61, CRISIL 19-Aug-2026) less the ₹886 cr book value already inside net debt (otherTreasury)",
+    "note": "Debt-like: redeemed through Nuvoco's call or the promoter group's put at the committed IRR; consolidated EBITDA includes 100% of Vadraj."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian cement (EV/EBITDA on FY28E; 8-9x for Nuvoco). Consolidated EBITDA on Sep-28E × 7.5x, less net debt at Sep-27E and the Vadraj CCDs at accreted value. Own one-year-forward EV/EBITDA from 1-Dec-2021 (listed 23-Aug-2021; listing months skipped) (EV = market value + borrowings incl. leases − cash − investments + minorities (the Vadraj CCDs); forward consolidated EBITDA; no trough year under the rule): median 9.7x, × the cement move against the peers' medians over the same window (UltraTech −14.2%, Shree Cement −22.9%, Dalmia Bharat −14.3%, JK Cement −2.2%, Ramco −9.1%, JK Lakshmi −26.7%, Birla Corp −37.7%, Heidelberg −25.2%, Star Cement −27.6%; median −22.9%; Nuvoco itself, Ambuja, ACC, Orient and India Cements excluded, UltraTech included) = 7.5x → 7.5x (bull 9.5x = own median; bear 6.5x = 25th percentile 8.5x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 23,
+      "bull": 30.5,
+      "bear": 19
+     },
+     "why": "Own one-year-forward P/E since 1-Apr-2024, when realised forward EPS broke up from near zero (FY25 ₹0.61 to FY26 ₹10.06; the earlier window is mostly trough years under the §4 rule): median 30.6x, × the cement P/E move against the peers' medians over the same window (−24.1%; Ramco left out, its EPS is trough-depressed): 23x Sep-28E EPS. Bear = 25th percentile × move. A cross-check only: Nuvoco's EPS is small next to its EBITDA (heavy depreciation and interest)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": ""
+    }
+   ]
+  }
+ },
+ "otherTreasury": {
+  "base": -886,
+  "_why": "Not deposits: the opposite case. Vadraj's ₹900 cr of compulsorily convertible debentures are booked as non-controlling interest (₹886 cr at Mar-26, inside Screener's other liabilities) but carry a committed 10.25-14.75% IRR backed by Nuvoco's call and the promoter group's put (AR FY26 note 61; CRISIL 19-Aug-2026). Left in other liabilities, the engine would treat them as an operating liability that grows with sales (a spurious ~₹100 cr a year of working-capital inflow). A negative otherTreasury moves them out of working capital and into net debt at book; the accretion above book to Sep-27E is deducted separately in the valuation."
+ }
+}
