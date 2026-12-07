@@ -1,0 +1,103 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "demand": "India had ~57 GW of wind installed at Jun-2026 against a 100 GW target for 2030. Annual installations: 2.3 GW (FY23), 3.3 GW (FY24), 4.1 GW (FY25), 6+ GW in FY26 (the highest since FY17); management expects ~8 GW in FY27, ~10 GW in FY28 and ~15 GW a year by FY30-31 (Q4FY26 call, 25-May-2026). Q1FY27 industry additions were ~1.35 GW, -18% YoY (Systematix via Business Today, 12-Jul-2026).",
+  "drivers": "Evening peak demand (250-260 GW) is met by wind, not solar, so FDRE/RTC and hybrid tenders favour wind; C&I (captive) demand is strong; repowering potential ~25 GW (NIWE 25.4 GW). The ALMM (approved list of models and manufacturers) for wind applies to utility bids since Aug-2025 and to C&I from Dec-2026, favouring local makers such as Suzlon (Q1FY27 call).",
+  "risks": "Execution bottlenecks (land, grid connectivity, last-mile commissioning on the customer's side); a tighter deviation-settlement mechanism for wind (+/-15% to +/-10%, stayed at Q4FY26); PSU orders moving from split to EPC contracts; Chinese 5-6 MW platforms with lower LCOE; rupee and steel costs (largely pass-through, except some PSU contracts).",
+  "competition": "Rivals in India: Inox Wind (INOXWIND, the only other listed Indian turbine maker; FY26 revenue Rs4,397 cr) and global/Chinese-origin OEMs; management calls the ALMM a level playing field against 'import-dependent competitors' (Q1FY27 call). Suzlon's FY26 deliveries (2,456 MW) equalled ~40% of the year's ~6 GW of national installations (deliveries and installations are not the same measure); its cumulative share of India's installed base is 28% (Q1FY27 presentation).",
+  "src": "q4call; q1call; q1ppt; Business Today (12-Jul-2026); Screener (INOXWIND)"
+ },
+ "peers": {
+  "set": ["CGPOWER", "THERMAX", "LT", "CUMMINSIND", "KPIL", "TRITURBINE"],
+  "electrical": ["CGPOWER", "THERMAX"],
+  "reSubset": ["INOXWIND", "WAAREEENER", "PREMIERENE"],
+  "excluded": {
+   "SUZLON": "the company itself (and loss-distorted: losses FY15, FY18-FY20, FY22; 87 negative P/E points since Sep-2021)",
+   "INOXWIND": "loss-distorted: losses FY18-FY24 (149 negative P/E points since Sep-2021); the only listed wind-turbine peer, shown as a sensitivity",
+   "WAAREEENER": "listed Oct-2024 (solar modules): no five-year history; since-listing sensitivity only",
+   "PREMIERENE": "listed Sep-2024 (solar cells/modules): no five-year history; since-listing sensitivity only",
+   "ABB": "Screener P/E series broken before Dec-2025",
+   "SIEMENS": "energy demerger, 18-month year and a Q1FY27 one-off distort the EPS series",
+   "POWERINDIA": "trough-distorted: FY23 EPS below half of FY22",
+   "GVT&D": "loss-distorted: losses FY22-FY23",
+   "SCHNEIDER": "FY21 loss, FY22 EPS Rs1.16",
+   "BHEL": "loss/trough-distorted (FY21 loss, FY24 EPS Rs0.81)",
+   "KEC": "trough-distorted: FY23 EPS Rs6.85",
+   "ENRIN": "listed Jun-2025"
+  },
+  "closest": "Wind/renewable-equipment names with a five-year P/E history are few: Inox Wind is loss-distorted and Waaree/Premier listed in 2024. Per the thin-peer rule the set is widened to the electrical-equipment / capital-goods set written at the top of BHEL.ctx.js (CG Power, Thermax, L&T, Cummins India, Kalpataru Projects, Triveni Turbine); the RE-equipment names are a sensitivity row.",
+  "src": "tools/authoring/BHEL.ctx.js (final set, 04-Dec-2026); Screener.in P/E series"
+ },
+ "street": {
+  "summary": "Thirteen brokers had a standing published view after the Q1FY27 results (28-Jul-2026): ten positive, one Hold (Nuvama) and two with the rating not reported (Ambit, DR Choksey). Every target was cut after the weak Q1. Targets run from Rs51 (Nuvama) to Rs74 (Centrum); the Bloomberg consensus target was Rs61.92 with 10 Buy and 2 Hold (Business Today, 20-Aug-2026). Methods, where disclosed, are P/E of 28-30x FY28E (MOSL, Nuvama for WTG + forging plus a DCF of O&M, DR Choksey, Geojit, Systematix) or EV/EBITDA of 15x FY28E (Anand Rathi).",
+  "older": "Before Q1FY27: Systematix Buy Rs71 (30x FY28E, 15-Jun-2026); Nuvama Hold Rs56 (16-Jun-2026); UBS Buy Rs72; Investec Buy Rs72; Axis Buy Rs75; Centrum Rs75; JM Rs64; Ambit Rs62; Anand Rathi Rs60.",
+  "src": "Business Today (29-Jul, 30-Jul, 11-Aug, 17-Aug, 20-Aug-2026; 15-16-Jun-2026); DSIJ summaries of MOSL (28-Jul-2026) and Anand Rathi (29-Jul-2026) notes",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-07-28", "rating": "Buy", "tp": 65, "prior": 65, "method": "P/E", "multiple": "30x", "on": "FY28E", "eps": { "FY28E": 2.2 }, "thesis": "Soft Q1 but on track: 6.1 GW order book, 17-18% margin guide, FY31 10 GW ambition; EBITDA Rs3,916 / 4,547 cr, adj. PAT Rs2,605 / 2,992 cr FY27-28E", "src": "https://insights.dsij.in/markets/reports/report-details/suzlon-energy-ltd/44774" },
+   { "broker": "Centrum", "date": "2026-07-29", "rating": "Buy", "tp": 74, "prior": 75, "method": null, "multiple": null, "on": null, "thesis": "Margins recover as deferred deliveries and O&M grow; revenue/EBITDA CAGR 20.9% / 20.6% FY26-29E; EPS cut 5.5% / 4.4%", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-shares-fall-14-after-q1-results-should-you-buy-now-check-targets-upside-more-545913-2026-07-29" },
+   { "broker": "Investec", "date": "2026-07-29", "rating": "Buy", "tp": 67, "prior": 72, "method": null, "multiple": null, "on": null, "thesis": "Target trimmed after Q1", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-share-price-ubs-investec-others-cut-targets-post-q1-results-lowest-and-highest-545833-2026-07-29" },
+   { "broker": "UBS", "date": "2026-07-29", "rating": "Buy", "tp": 66, "prior": 72, "method": null, "multiple": null, "on": null, "thesis": "Target trimmed after Q1", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-share-price-ubs-investec-others-cut-targets-post-q1-results-lowest-and-highest-545833-2026-07-29" },
+   { "broker": "ICICI Securities", "date": "2026-07-29", "rating": "Buy", "tp": 65, "prior": 65, "method": null, "multiple": null, "on": null, "thesis": "~1 GW of orders YTD, 6.1 GW book; margin hit by Suzlon 2.0 costs and supply-chain issues", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-shares-fall-14-after-q1-results-should-you-buy-now-check-targets-upside-more-545913-2026-07-29" },
+   { "broker": "DR Choksey", "date": "2026-07-30", "rating": null, "tp": 64, "prior": null, "method": "P/E", "multiple": "30x", "on": "FY28E", "eps": { "FY28E": 2.13 }, "thesis": "Revenue/EBITDA/PBT CAGR 25% / 24% / 27% FY26-28E", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-shares-in-bear-grip-down-20-in-july-so-far-analysts-still-see-up-to-60-upside-546214-2026-07-30" },
+   { "broker": "Systematix", "date": "2026-07-30", "rating": "Buy", "tp": 63, "prior": 71, "method": "P/E", "multiple": "30x", "on": "FY28E", "thesis": "Record Q1 deliveries; 6,093 MW order book; Rs2,322 cr net cash (method from its Jun-2026 note)", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-shares-in-bear-grip-down-20-in-july-so-far-analysts-still-see-up-to-60-upside-546214-2026-07-30" },
+   { "broker": "Axis Capital", "date": "2026-07-29", "rating": "Buy", "tp": 63, "prior": 75, "method": null, "multiple": null, "on": null, "thesis": "Buy kept with a lower target", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-share-price-ubs-investec-others-cut-targets-post-q1-results-lowest-and-highest-545833-2026-07-29" },
+   { "broker": "JM Financial", "date": "2026-08-18", "rating": "Buy", "tp": 62, "prior": 64, "method": null, "multiple": null, "on": null, "thesis": "Stronger H2 (35-40% H1 / 60-65% H2), 17-18% margin, Rs700 cr capex; tenders shifting to wind-based RTC/FDRE", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-share-price-up-what-vinod-tanti-told-shareholders-in-latest-annual-report-550239-2026-08-20" },
+   { "broker": "Ambit", "date": "2026-07-29", "rating": null, "tp": 59, "prior": 62, "method": null, "multiple": null, "on": null, "thesis": "Target cut after Q1", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-share-price-ubs-investec-others-cut-targets-post-q1-results-lowest-and-highest-545833-2026-07-29" },
+   { "broker": "Anand Rathi", "date": "2026-07-29", "rating": "Buy", "tp": 56, "prior": 60, "method": "EV/EBITDA", "multiple": "15x", "on": "FY28E", "thesis": "Revenue beat, margin miss on EPC mix and upfront Suzlon 2.0 costs; EBITDA Rs3,924 / 4,658 cr FY27-28E (17.4% / 17.8%)", "src": "https://insights.dsij.in/markets/reports/report-details/suzlon-energy-ltd/44767" },
+   { "broker": "Geojit", "date": "2026-08-11", "rating": "Buy", "tp": 56, "prior": null, "method": "P/E", "multiple": "28x", "on": "FY28E", "eps": { "FY28E": 2.0 }, "thesis": "Upgraded after the fall; 25% earnings CAGR, ROCE easing to 23% by FY28E on EPC/DevCo capital", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-energy-shares-oversold-on-charts-but-geojit-expects-16-upside-548473-2026-08-11" },
+   { "broker": "Nuvama", "date": "2026-07-29", "rating": "Hold", "tp": 51, "prior": 56, "method": "P/E + DCF", "multiple": "30x (WTG + F&F)", "on": "FY28E", "thesis": "FY27/28E EPS cut 13% / 10% (margin, depreciation, interest); growth back-ended; 26x FY28E at the time", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-share-price-ubs-investec-others-cut-targets-post-q1-results-lowest-and-highest-545833-2026-07-29" }
+  ]
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": { "promoter": 11.7, "fii": 24.15, "dii": 11.12, "public": 53.02 },
+  "shareholders": 5536345,
+  "categoriesMar26": { "promoters": 11.73, "fpi": 25.71, "nri": 1.51, "mfInsuranceBanks": 9.19, "corporatesTrusts": 11.76, "residentIndividuals": 40.1 },
+  "trend": "Promoters 13.25% to 11.75% in the Jun-2025 quarter (block deal); FIIs 17.8% (Dec-2023) to 24.2%; DIIs 6.2% to 11.1%; 55 lakh shareholders (35 lakh in Dec-2023)",
+  "pledge": "nil (promoter declaration as on 31-Mar-2026, NSE 5-May-2026)",
+  "src": "Screener.in (BSE shareholding pattern, Jun-2026); AR FY26 corporate governance report 7.7 (pattern at 31-Mar-2026); NSE filing 5-May-2026"
+ },
+ "moat": [
+  ["Installed base and O&M annuity", "Strong", "16.1 GW / 10,000+ turbines under Suzlon O&M in India, 95%+ availability, 4-5% yearly fee escalation and high renewal; FY26 O&M segment EBITDA ~35% (AR basis) on Rs2,484 cr; every turbine sold adds to it."],
+  ["Own technology and local supply chain", "Moderate", "In-house R&D (Germany, Denmark, Netherlands, India); S144 has ~9-10 GW of cumulative orders; >80% local sourcing; ALMM rules favour it. But the 5-6 MW class (S175/S163) is only starting, while Chinese makers already sell 5 MW+ platforms at lower LCOE."],
+  ["Scale and execution footprint", "Moderate", "4.5 GW of manufacturing, presence in all windy states, 22+ GW installed globally; but commissioning lags deliveries (1,257 MW erected and waiting at Jun-2026)."],
+  ["Land and connectivity (DevCo)", "Emerging", "25 GW identified pipeline, ~8 GW in active development; 60% of FY27 YTD orders came through it; it ties up working capital (cap Rs500 cr)."],
+  ["Pricing power", "Weak to moderate", "Revenue per MW rose to Rs6.3 cr on EPC scope, not price; contribution margin fell to 32.1% in Q1FY27; Inox Wind and global OEMs compete for the same orders."]
+ ],
+ "critiques": [
+  ["Margins went backwards: Q1FY27 EBITDA margin 15.6% vs 19.2%, contribution 32.1% vs 35.1%, on a richer EPC mix, Rs40-50 cr of Suzlon 2.0 costs and deferred deliveries; FY27 guide is only 'around 17-18%, +/-1-2%'.", "Q1FY27 call (28-Jul-2026); Anand Rathi, Nuvama"],
+  ["Cash lags profit: receivables rose Rs2,620 cr in FY26 to Rs6,487 cr (137 debtor days) on PSU contracts; FY26 CFO Rs1,202 cr was 40% of EBITDA; EPC and DevCo raise capital intensity (Geojit sees ROCE falling to 23% by FY28E).", "AR FY26; Q4FY26 call; Geojit (11-Aug-2026)"],
+  ["Reported profits overstate earning power: Rs639 cr (FY25) and Rs749 cr (FY26) of net deferred-tax credits; from FY27 the P&L carries a ~22-25% deferred tax charge, so FY27 EPS can fall even as PBT rises.", "AR FY26; Q4FY26 and Q1FY27 calls"],
+  ["Deliveries are not installations: 744 MW commissioned in FY26 vs 2,456 MW delivered; 1,257 MW erected but not commissioned at Jun-2026 (customer readiness, grid).", "Q4FY26 and Q1FY27 calls"],
+  ["Technology race: Chinese 5 MW platforms 8-10% cheaper on LCOE; Suzlon's S175 only had its first order in Jun-2026; exports need 18-24 months to seed.", "Q3FY26 and Q1FY27 calls"],
+  ["The FY31 plan (25% CAGR, 10 GW RE sales incl. solar/BESS, 3 GW exports) adds new businesses where Suzlon has no record; Nuvama stays Hold because growth is back-ended.", "Investor meet (12-Jun-2026); Nuvama (16-Jun-2026)"]
+ ],
+ "stockEvents": [
+  ["27-Mar-2020", "Low of Rs1.70 (weekly close) before the 2020 restructuring"],
+  ["Oct-2022", "Rights issue at Rs5; founder Tulsi Tanti dies (1-Oct-2022)"],
+  ["Aug-2023", "QIP at Rs17.55; stock from Rs7.95 (Apr-2023) to Rs48.6 (Feb-2024)"],
+  ["20-Sep-2024", "Peak of Rs83.45 (weekly close) as orders and deliveries surged"],
+  ["30-May-2025", "Rs71.5 after FY25 results (DTA-boosted PAT)"],
+  ["6-Mar-2026", "Rs40.0 (weekly close); Rs38.17 intraday low on 9-Mar-2026"],
+  ["19-Jun-2026", "Rs59.2 after the 12-Jun-2026 investor meet"],
+  ["28-Jul-2026", "Q1FY27 miss: -10% on the day; targets cut"],
+  ["30-Sep-2026", "Rs39.49, -14% in September; 17.1x trailing reported EPS"]
+ ],
+ "gaps": [
+  "Company primer (GAM NSE-750 site) shows a refresh date of 13-Oct-2026, after the as-of date: not used at all.",
+  "Order book at Mar-2025 and Q1/Q3FY25 quarterly deliveries not found in the sources read; Q2FY25 deliveries derived from Q2FY26's +121%.",
+  "Valuation methods of ICICI Securities, JM Financial, Axis, UBS, Investec, Centrum and Ambit are not disclosed in the press reports; Ambit's and DR Choksey's ratings not reported. Prabhudas Lilladher's post-Q1 note was not verified and is left out.",
+  "Named shareholders at Jun-2026 (beyond categories) were not available from a primary source read by us.",
+  "Shares outstanding at 30-Sep-2026 not published by the as-of date; we use 1,371.55 cr (date of the FY26 Directors' report); later ESOP allotments are small (7.33 cr options outstanding).",
+  "Segment revenue and EBITDA by quarter are only partly legible in the Q1FY27 presentation; we use annual segment notes.",
+  "No dated consensus EPS table at 30-Sep-2026; street EPS from MOSL (FY28E Rs2.2), DR Choksey (Rs2.13) and Geojit (Rs2.0).",
+  "Inox Wind's order book and market shares by OEM for FY26 were not sourced."
+ ],
+ "conflicts": [
+  "EBITDA FY26: company Rs3,022 cr (18.1%) vs Screener Rs3,025 cr; revenue Rs16,679 cr vs Screener Rs16,732 cr (Screener adds other operating income). Model uses Screener.",
+  "FY26 DTA: Rs742 cr (Q4 call, 'DTA recognition for the year'), Rs749 cr (AR FY26, net DTA created), Rs741 cr (tax credit in the P&L); gross recognitions Rs718 cr (Q2) + Rs281 cr (Q4) less Q1/Q3 deferred charges. We remove the gross Rs999 cr as one-off.",
+  "FY24 PAT: Screener Rs660 cr vs Rs714 cr on the investor-meet slide (likely before exceptional items).",
+  "Press reports pair UBS with Rs66 and Investec with Rs67 ambiguously (Business Today, 29-Jul-2026); Nuvama Rs51 reported on 29-Jul and again on 17-Aug-2026."
+ ]
+}

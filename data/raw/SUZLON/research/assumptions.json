@@ -1,0 +1,201 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Suzlon Energy (consolidated; Rs crore, Screener basis: revenue includes other operating income, EBITDA excludes other income). Revenue is one engine line grown at revenueGrowth; the segment build (WTG = deliveries x revenue per MW; O&M; foundry & forging; others; inter-segment eliminations; other operating income) is in businessLines and is checked against model revenue by the authoring script. Tax is the book rate: mostly a non-cash deferred-tax charge while brought-forward losses last. Valued on P/E (Sep-28E), as most of the street does; share count patched to 1,371.55 cr (SUZLON.patch.js).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "businessLines": {
+  "_why": "Rs crore. FY26 from AR FY26 note 41 (segment revenue incl. inter-segment) and Screener (other operating income Rs53 cr). WTG = deliveries (MW) x revenue per MW (company basis, includes EPC, project execution and land). Sum = model revenue (checked by the authoring script).",
+  "FY26": {
+   "deliveriesMw": 2456,
+   "revPerMw": 5.717,
+   "wtg": 14040,
+   "oms": 2484,
+   "ff": 596,
+   "others": 8,
+   "interSeg": -449,
+   "otherOpInc": 53
+  },
+  "FY27E": {
+   "deliveriesMw": 3100,
+   "revPerMw": 6.05,
+   "wtg": 18755,
+   "oms": 2757,
+   "ff": 650,
+   "others": 8,
+   "interSeg": -480,
+   "otherOpInc": 55
+  },
+  "FY28E": {
+   "deliveriesMw": 3750,
+   "revPerMw": 6.25,
+   "wtg": 23438,
+   "oms": 3088,
+   "ff": 740,
+   "others": 8,
+   "interSeg": -540,
+   "otherOpInc": 60
+  },
+  "FY29E": {
+   "deliveriesMw": 4350,
+   "revPerMw": 6.35,
+   "wtg": 27623,
+   "oms": 3459,
+   "ff": 840,
+   "others": 8,
+   "interSeg": -610,
+   "otherOpInc": 65
+  },
+  "_deliveriesWhy": "Deliveries 3,100 MW (+26%) in FY27E, 3,750 MW (+21%) and 4,350 MW (+16%). Q1FY27 was 506 MW (+14%) with 10-20% of deliveries pushed out by West Asia logistics; management guides 35-40% of the year in H1 and 60-65% in H2, so ~1,150-1,250 MW in H1 implies ~3,000-3,300 MW. The 6,135 MW order book (Jul-2026; Torrent 250 MW and Ayana 200 MW added in Aug-Sep) covers FY27E-FY28E deliveries only with continued inflows (~1 GW booked in Apr-Jul 2026). Industry installations ~8 GW FY27 and ~10 GW FY28 (management). MOSL models 3.3 GW / 3.8 GW.",
+  "_revPerMwWhy": "FY26 Rs5.72 cr/MW (WTG segment revenue / deliveries); Q1FY27 ASP Rs6.3 cr/MW vs Rs5.6 cr (Q1FY26) on a higher EPC share (32% vs 22%); management targets a 50% EPC share by FY28. We take Rs6.05 / 6.25 / 6.35 cr: a rising EPC share, partly offset by mix toward plain turbine supply in H2.",
+  "_omsWhy": "O&M revenue +11% / +12% / +12%: FY26 +11.8% (Rs2,484 cr), Q1FY27 Rs526 cr (+10%); fleet grows with commissioning (16.1 GW in India) and fees escalate 4-5% a year; Renom multi-brand AUM 3,585 MW.",
+  "_ffWhy": "SE Forge revenue (incl. sales to Suzlon) Rs596 cr in FY26 (+22%), Q1FY27 Rs126 cr; utilisation only ~33% of 120,000 t; Suzlon buys ~71% of output, eliminated with the inter-segment line.",
+  "_marginWhy": "Segment EBITDA (AR basis, segment profit + depreciation): WTG 14.4% FY26, O&M 35.1%, F&F 19.8%. We model WTG 13.5% / 14.2% / 14.5% (Q1FY27 WTG contribution 23.4%, Suzlon 2.0 costs, EPC mix), O&M 36% (Q1 43.3%; management: high-30s to ~40%), F&F 18-19%: consolidated 16.8% / 17.1% / 17.2%."
+ },
+ "revenueGrowth": [
+  29.96,
+  23.22,
+  17.13
+ ],
+ "_revenueWhy": "FY27E Rs21,745 cr (+30%), FY28E Rs26,794 cr (+23%), FY29E Rs31,385 cr (+17%), from the business-line build. FY26 +54%, Q1FY27 +23%. Street FY27-28E: MOSL Rs22,859 / 26,921 cr, Anand Rathi Rs22,613 / 26,243 cr; we are a little lower in FY27 after the weak Q1.",
+ "ebitdaMargin": [
+  16.8,
+  17.1,
+  17.2
+ ],
+ "_ebitdaWhy": "Screener basis; FY26 18.1%, Q1FY27 15.5%. Management: 17-18% +/-1-2% for FY27 with H2 operating leverage; Rs40-50 cr of upfront Suzlon 2.0 costs; EPC mix dilutes the percentage. Built from segment margins (businessLines._marginWhy). Street: Anand Rathi 17.4% / 17.8%, MOSL 17.1% / 16.9%.",
+ "capex": [
+  700,
+  700,
+  650
+ ],
+ "_capexWhy": "Management: ~Rs700 cr +/- Rs100 cr a year (Q1FY27 call; Rs600 cr +/- 50 in May-2026) for blade factories and the 5 MW platform; FY26 Rs577 cr (AR segment note). DevCo land (cap Rs500 cr) is inventory, inside working capital.",
+ "depRateOnGrossBlock": 8.8,
+ "_depWhy": "FY26 depreciation Rs318 cr (7.8% of average gross block); Q1FY27 Rs106 cr (~Rs425 cr a year) after new ROU blade-factory leases (Rs255 cr added in FY26) and IPR capitalisation; 8.8% reproduces the run-rate.",
+ "otherTreasury": {
+  "base": 1186,
+  "label": "Non-current bank balances (deposits held under lien against non-fund-based facilities)",
+  "_why": "AR FY26 MD&A: non-current bank balances Rs1,186 cr (Rs1,071 cr Mar-2025), held mainly under lien against bank guarantees. Screener puts them in other assets; the company counts them in its Rs2,384 cr net cash (cash and bank Rs2,432 cr + mutual funds Rs217 cr - borrowings Rs264 cr). Engine treasury also deducts Rs292 cr of lease liabilities."
+ },
+ "treasuryYield": [
+  5,
+  5,
+  5
+ ],
+ "otherIncome": [
+  20,
+  20,
+  20
+ ],
+ "_otherIncomeWhy": "Finance income Rs110 cr in FY26 (Rs103 cr FY25) on ~Rs2,200-2,650 cr of cash and deposits (~4.5-5%); Screener other income before exceptional items Rs102 cr FY26, Q1FY27 Rs33 cr (~Rs130 cr a year). 5% on engine net treasury plus Rs20 cr of other items gives ~Rs125 cr in FY27E.",
+ "interest": [
+  560,
+  640,
+  720
+ ],
+ "_interestLabel": "Finance cost (bank-guarantee and LC charges on non-fund-based limits, interest on borrowings, leases and customer advances)",
+ "_interestWhy": "FY26 Rs462 cr, of which bank charges Rs239 cr (AR MD&A); Q1FY27 Rs134 cr (~Rs536 cr a year) as non-fund-based utilisation grows with revenue; management says rates are falling. ~2.3-2.6% of revenue.",
+ "taxRate": [
+  23,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "Book tax, mostly a non-cash deferred-tax charge that uses up the Rs1,394 cr recognised DTA (Q4FY26 call: only deferred-tax charges for the next two years; Q1FY27 tax Rs84 cr on Rs390 cr = 22%). 23% in FY27E, then the 25.17% regime. Further DTA recognition (Rs3,000-3,500 cr unrecognised) would be a one-off credit and is not forecast.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend for FY26 ('to conserve resources', AR FY26 Directors' report 3.1) or earlier years; growth capex, DevCo land and working capital absorb cash.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.2,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 15,
+  "fadeCapexPctTo": 2,
+  "depPctOfSales": 1.7,
+  "rollForwardMonths": 6,
+  "_betaWhy": "1.2: a cyclical project business that went through near-insolvency (losses FY15-FY22, negative net worth to FY22) and a high-beta stock; cost of equity 13.7% = the discount rate (net cash, no meaningful debt).",
+  "_tgWhy": "5.5% nominal: India needs ~10-15 GW of wind a year to 2030-35 and the O&M fleet grows with it; repowering extends the cycle.",
+  "_fadeGrowthWhy": "Growth fades from 17% (FY29E) to 7% by year 15.",
+  "_fadeMarginWhy": "From 17.2% to 15%: FY17-FY26 EBITDA margins ran from -29% to 20%; competition (Chinese 5 MW platforms, global OEMs) and a growing EPC share cap margins; O&M (35%+) cushions.",
+  "_fadeCapexWhy": "Capex ~2% of revenue (FY26 3.4%, FY29E 2.1%).",
+  "_depWhy": "Depreciation ~1.7-1.9% of revenue (FY26 1.9%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Industry installations reach 8 GW in FY27 and 10 GW+ in FY28, the 1,257 MW of erected turbines commission, EPC and DevCo lift revenue per MW, S175 and repowering orders arrive, and the margin returns to FY26's 18%.",
+   "revenueGrowthDelta": 5,
+   "marginDelta": 1,
+   "fadeMarginTo": 17
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Deliveries stall near 2.5-3 GW as commissioning bottlenecks and PSU payment delays persist, receivables keep climbing, Chinese 5 MW platforms and Inox Wind push prices down, and the margin sits near Q1FY27's 15.5%.",
+   "revenueGrowthDelta": -8,
+   "marginDelta": -2,
+   "fadeMarginTo": 12
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 32,
+      "bull": 34,
+      "bear": 27.5
+     },
+     "why": "Set by SUZLON.val.js (derived; see the valuation chapter)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 18.5,
+      "bull": 20,
+      "bear": 15
+     },
+     "why": "Set by SUZLON.val.js (derived; see the valuation chapter)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, cost of equity 13.7%, terminal growth 5.5%, plus net cash; the tax-loss shield is shown separately."
+    }
+   ]
+  }
+ }
+}
