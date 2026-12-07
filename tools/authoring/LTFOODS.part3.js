@@ -1,0 +1,31 @@
+// LT Foods report, part 3: the basmati & specialty rice business, market by market (India, North America, Europe & UK, the Gulf
+// and the rest), and paddy procurement, inventory and ageing.
+const X = require('./LTFOODS.ctx2');
+const { n0, n1, C, SQ, fy26, Q1, SEGF, AS, F } = X;
+const G6 = C.geo.fy26, G5 = C.geo.fy25, GP = C.geo.presentationFy26, GQ = C.geo.q1fy27, WC = C.workingCapital, INV = WC.inventoryJun26;
+const gr = (a, b) => Math.round((a / b - 1) * 1000) / 10;
+const q1Rev = C.q1fy27.revenue, q1Of = p => Math.round(q1Rev * p / 100);
+const invValue = (INV.riceT * INV.riceRsKg + INV.paddyT * INV.paddyRsKg) * 1000 / 1e7; // ₹ crore at cost
+const qq = k => SQ.find(q => q.q === k);
+
+const basmati = {
+  id: 'basmati', nav: 'Basmati & specialty rice', kicker: 'Core business', title: `Basmati & specialty rice: ₹${n0(fy26.bsrRev)} cr, +29% in FY26 and +34% in Q1FY27 at a steady ~13% margin; strip out Golden Star and tariffs and the underlying pace is 10-20%`,
+  blocks: [
+    { p: `This is LT Foods. Revenue rose 29% in FY26 on 12% volume growth, and 34% in Q1FY27 on 11% volume (branded volume +10%), with the segment EBITDA margin at 12.3% for the year and ~13% in the quarter. The gap between volume and value has three parts: Golden Star, consolidated from 22-May-2025 (₹495 cr of FY26 revenue); US tariffs passed into price; and dearer basmati, which LT has passed on. Motilal Oswal puts Q1FY27's normalised basmati growth at 24%. India sold 1,09,000 tonnes in Q1FY27 and international markets 1,17,000 tonnes.` },
+    { exhibit: { type: 'table', title: 'Market by market', head: ['Market', 'FY26 revenue (AR, ₹ cr)', 'FY26 growth', 'Q1FY27 share / growth', 'Position', 'What to watch'], wide: [4, 5], rows: [
+      ['India', n0(G6.india), `+${gr(G6.india, G5.india)}% (AR); +${GP.growth.india}% (deck)`, `${GQ.mix.india}% / +${GQ.growth.india}%`, 'Daawat #2 basmati brand, 23.1% share (MAT Jun-26), 64 lakh households, 40%+ on e-commerce and quick commerce; #1 in Maharashtra, Gujarat, MP', 'Fortune/Kohinoor as the third brand; regional rice range (idli, ponni, matta); FY30 aim: more than double India revenue'],
+      ['North America', n0(G6.america), `+${gr(G6.america, G5.america)}% (AR); +${GP.growth.na}% (deck), +${GP.growth.naNormalised}% normalised`, `${GQ.mix.na}% / +${GQ.growth.na}% (+${GQ.growth.naNormalised}% normalised)`, 'Royal 60%+ of US basmati imports; Golden Star #1 jasmine; Walmart, Kroger, HEB, Publix; RTH made in Houston', 'Tariff at 10% (Section 301); refunds; new 156,000 sq ft Texas warehouse (Jan-2027); jasmine sourcing from Thailand'],
+      ['Europe & UK', n0(G6.europe), `+${gr(G6.europe, G5.europe)}% (AR); +${GP.growth.europe}% (deck)`, `${GQ.mix.europe}% / ${GQ.growth.europe}%`, 'Daawat and Royal in the UK, Netherlands; regional rice launches', '"Investment phase", geography loss-making in Q1FY27 after freight; £100 mn UK target in four years'],
+      ['Middle East & rest of world', n0(G6.others), `${gr(G6.others, G5.others)}% (AR); ${GP.growth.meRow}% (deck)`, `${GQ.mix.meRow}% / +${GQ.growth.meRow}%`, 'Small entrant in a saturated, price-led market after 15 years; premium and mid segments; #1 in Gulf e-commerce; leader in several Far East and African markets', 'Freight not passed on; ~15% growth guided; a Saudi business head in place'],
+    ], source: 'AR FY26 note 52 (by customer location; Europe incl. UK; "others" = rest of world); Q4FY26 and Q1FY27 presentations (deck basis, rounded); Q1FY27 call; Motilal Oswal (1-Aug-2026)' } },
+    { pair: [
+      { type: 'hbar', title: 'FY26 growth by customer location: the Americas +47%, Europe +23%, India +12%, rest of world −9%', unit: 'Revenue growth FY26 vs FY25 (%), AR FY26 note 52', x: ['Americas', 'Europe & UK', 'India', 'Rest of world'], series: [{ name: 'Growth', values: [gr(G6.america, G5.america), gr(G6.europe, G5.europe), gr(G6.india, G5.india), gr(G6.others, G5.others)], fmt: 'pct' }], labels: 'all', source: 'AR FY26 note 52' },
+      { type: 'column', title: 'Q1FY27: North America +49% reported but +27% without Golden Star; Europe −12% as B2B was cut', unit: 'Q1FY27 revenue growth YoY (%), company presentation', x: ['India', 'North America', 'NA normalised', 'Europe & UK', 'Middle East & rest'], series: [{ name: 'Growth', values: [GQ.growth.india, GQ.growth.na, GQ.growth.naNormalised, GQ.growth.europe, GQ.growth.meRow], fmt: 'pct0' }], labels: 'all', source: 'Q1FY27 presentation, slide 13' },
+    ] },
+    { h: 'Procurement, ageing and the inventory cycle' },
+    { p: `LT buys paddy during the October-December harvest, mills it and ages the rice for 12-24 months. At Jun-26 it held ${n0(INV.riceT)} tonnes of rice at an average ₹${INV.riceRsKg} a kilo and ${n0(INV.paddyT)} tonnes of paddy at ₹${INV.paddyRsKg} a kilo, about ₹${n0(invValue)} cr at cost, which the CFO said covers the next year's branded demand. Basmati now sells at ~₹100 a kilo and new-crop paddy opened ~20% dearer, so FY27 sales come out of cheaper stock: a tailwind to the FY27 gross margin, and a higher cost base from FY28 that must be passed on. Management says it always has been ("basmati is a specialty, premium rice"), and that 80-85% of the growing area is irrigated by canal or groundwater, so a weak monsoon (El Nino fears in 2026) mostly shows up in price rather than supply. Inventory fell from ${WC.q1fy26.inventoryDays} to ${WC.q1fy27.inventoryDays} days of sales between Jun-25 and Jun-26 and from ${WC.fy25.inventoryDays} to ${WC.fy26.inventoryDays} days over FY26, which freed cash, but the cycle is structural: in a year of rising paddy prices LT has to borrow more to buy the same tonnage.` },
+    { callout: `**Our basmati assumptions:** revenue +${AS.segments[0].growth[0]}% in FY27E (Q2-Q4 ~+12%, price-led, after the +34% Q1), then +${AS.segments[0].growth[1]}% and +${AS.segments[0].growth[2]}% (the guided 10-12%); company-basis EBITDA margin ${AS.segments[0].marginPct.join('% / ')}% against 12.3% in FY26 and management's 13-14% ±1%. Basmati EBITDA ₹${SEGF.bsr.adjEbitda.map(n0).join(' / ')} cr. We do not assume a return to FY24's ~13%+ group margin, because freight, brand spend and competition in India all point the other way.` },
+  ],
+};
+
+module.exports = { basmati, invValue };
