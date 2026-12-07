@@ -74,8 +74,20 @@ function rewrite(src, name) {
   write('api/universe.json', JSON.stringify({ ...uni, companies: uni.companies.filter(c => syms.includes(c.symbol)) }));
 
   const PUB = path.join(ROOT, 'public');
+  // Only committed page code goes to the website: new uncommitted page files (e.g. a local tool still being
+  // built) are left off, and a page with uncommitted edits is exported as last committed.
+  const cp = require('child_process');
+  let NEWPUB = [], EDITED = [];
+  try {
+    const lines = cp.execSync('git status --porcelain --untracked-files=all -- public', { cwd: ROOT, encoding: 'utf8' }).split(/\r?\n/);
+    NEWPUB = lines.map(l => l.match(/^\?\? public\/(.+)$/)).filter(Boolean).map(m => m[1]);
+    EDITED = lines.map(l => l.match(/^.M public\/(.+)$/)).filter(Boolean).map(m => m[1]);
+  } catch (e) { console.warn(`git status failed (${e.message}); exporting page files as they are`); }
+  if (NEWPUB.length) console.log(`Uncommitted page files, left off the website: ${NEWPUB.join(', ')}`);
+  if (EDITED.length) console.log(`Pages with uncommitted edits, exported as last committed: ${EDITED.join(', ')}`);
   for (const f of fs.readdirSync(PUB)) {
-    const txt = fs.readFileSync(path.join(PUB, f), 'utf8');
+    if (NEWPUB.includes(f)) continue;
+    const txt = EDITED.includes(f) ? cp.execSync(`git show HEAD:public/${f}`, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }) : fs.readFileSync(path.join(PUB, f), 'utf8');
     const out = /\.(js|html)$/.test(f) ? rewrite(txt, f) : txt;
     if (f === 'index.html') write('index.html', out);
     else if (f === 'library.html') write('library/index.html', out);
