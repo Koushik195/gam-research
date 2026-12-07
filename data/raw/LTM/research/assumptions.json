@@ -1,0 +1,193 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for LTM Ltd (LTIMindtree; consolidated, Rs crore). Revenue is built in US dollars by the four segments LTM reports from Q1FY27 (usdBuild) and converted at a stated INR/USD path; the INR growth that results is entered in revenueGrowth (LTM.ctx.js checks the build against model revenue). LTM reports EBIT after depreciation; the engine's EBITDA margin = our EBIT margin + engine depreciation / revenue. Forecasts are organic and before one-offs: the Randstad 360 acquisition (announced Jul-2026, not closed at 30-Sep-2026) is left out (shown as a sensitivity), and so are the FY26 Labour Codes charge (Rs528 cr pre-tax) and the Q1FY27 Voicing.AI fair-value gain (Rs198 cr). Net Profit is on the attributable basis (LTM.patch.js). Valued on P/E, as the street does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "usdBuild": {
+  "baseFy": "FY26",
+  "baseUsdM": 4763.8,
+  "mixPct": {
+   "fs": 35.32,
+   "cons": 25.65,
+   "tech": 18.87,
+   "prod": 20.16
+  },
+  "names": {
+   "fs": "Financial Services",
+   "cons": "Consumer",
+   "tech": "Technology & Services",
+   "prod": "Production"
+  },
+  "growthPct": {
+   "fs": [
+    2,
+    5,
+    6
+   ],
+   "cons": [
+    10,
+    8,
+    7.5
+   ],
+   "tech": [
+    7.5,
+    7.5,
+    7.5
+   ],
+   "prod": [
+    4,
+    7,
+    7.5
+   ]
+  },
+  "inrPerUsd": [
+   95.44,
+   96.87,
+   98.32
+  ],
+  "inrPerUsdFy26": 88.81,
+  "_why": "FY26 mix is the revenue-weighted average of LTM's restated quarterly mix for the four new segments (Q1-Q4FY26 US$1,153 / 1,180 / 1,208 / 1,222 m; Q1FY27 fact sheet). USD growth, cross-currency held flat. FY27E +5.5% (CC FY26 +5.3%): Q1FY27 US$1,223.5 m annualised is +2.7% on FY26 already, and management expects FY27 growth 'better than FY26' with Q2 better than Q1 and H2 stronger; we add ~1.5-2% QoQ in Q2-Q4, below the guide because Q1 was +0.3% QoQ CC, new deals are priced ~15% lower for the same scope and the CBDT (income-tax) deal ramp slipped. By segment: Financial Services +2% (Q1 -2.5% YoY CC; the productivity pass-through at its largest clients is 'behind us', and Q1 grew +3.2% QoQ); Consumer +10% (Q1 +18.2% YoY on vendor-consolidation wins, slowing as they annualise); Technology & Services +7.5% (Q1 +10.0% YoY); Production +4% (Q1 -5.7% QoQ, +5.3% YoY; Middle East disruption, CBDT delay). FY28E +6.7% and FY29E +7.0%: order inflow of US$6.6 bn in FY26 (1.4x revenue) and large deals doubling, against 2-4% a year of AI-led price deflation on renewals. Well below the Lakshya 2031 aim (~13% organic CAGR FY26-31) and close to the street (MOSL CC +6.6%/+7.9%, PL CC +6.0%/+7.0%). Randstad (US$500 m+ revenue, closing expected end-Q2 or early Q3FY27) is not included.",
+  "_fxWhy": "INR/USD (LTM's effective rate = INR revenue / USD revenue): FY26 88.81; Q1FY27 94.87 (period-end 94.66). FY27E 95.44 = Q1 actual, Q2 ~95.3 and H2 at ~95.8, the 30-Sep-2026 spot (same path as our TCS report). FY28E-29E: 1.5% a year depreciation. LTM books the result of its cash-flow hedges in other income, not revenue, so the rupee's fall lifts EBIT but the hedge book gives much of it back below EBIT (see _otherIncomeWhy)."
+ },
+ "revenueGrowth": [
+  13.367,
+  8.279,
+  8.597
+ ],
+ "_revenueWhy": "INR revenue growth from usdBuild: US$5,025 m x 95.44 = Rs47,963 cr (+13.4%: +5.5% USD, +7.5% rupee); US$5,361 m x 96.87 = Rs51,934 cr (+8.3%); US$5,736 m x 98.32 = Rs56,399 cr (+8.6%).",
+ "ebitdaMargin": [
+  18.05,
+  18.3,
+  18.45
+ ],
+ "_marginWhy": "EBIT margin 15.8% / 16.0% / 16.1% plus engine depreciation of ~2.3% of revenue. FY27E 15.8%: Q1 15.5% after the ~100 bp wage hike (offset by the rupee) and +40 bp from New Horizons efficiencies; no wage hike in Q2-Q4, utilisation 86-87% target, SG&A ~10.2%, so ~15.9-16.0% in Q2-Q4; held back by rising subcontracting on vendor-consolidation deals (+320 bp YoY in Q1) and lower-priced renewals. FY28E 16.0% and FY29E 16.1%: a slow step towards Lakshya 2031's ~+200 bp by FY31; we give +70 bp by FY29 because AI deflation is passed to clients. Street FY28E EBIT: MOSL 16.0%, Emkay 16.2%, ICICI Direct 15.0% (with Randstad).",
+ "capex": [
+  1100,
+  1200,
+  1300
+ ],
+ "_capexWhy": "Screener cash-flow capex Rs843 / 950 / 931 cr in FY24-26 (AR FY26 additions Rs1,023 cr; ~2.2% of revenue); campuses and AI infrastructure keep it near 2.3% of revenue.",
+ "depRateOnGrossBlock": 10.3,
+ "_depWhy": "FY26 depreciation Rs1,054 cr = 11.1% of average Screener gross block (Rs9,502 cr); Q1FY27 Rs261 cr (Rs1,045 cr annualised, 2.25% of revenue). 10.3% gives ~Rs1,080 cr in FY27E.",
+ "otherTreasury": {
+  "base": 0,
+  "_why": "Screener cash (Rs2,812 cr) + investments (Rs12,568 cr) = Rs15,380 cr vs LTM's reported cash and investments of Rs14,828 cr at Mar-26 (AR FY26 treasury table); the Rs552 cr gap is strategic stakes (Uniphore, Voicing.AI and others) that earn no interest, handled in otherIncome."
+ },
+ "treasuryYield": [
+  7.5,
+  7.5,
+  7.5
+ ],
+ "_treasuryWhy": "Applied to Screener cash + investments - lease liabilities (Rs2,310 cr; LTM has no other debt) = Rs13,070 cr at Mar-26. LTM reports a return on investments of 7.7% in FY25 and 7.8% in FY26 (AR FY26); FY26 treasury income (interest Rs295 + Rs200 + Rs36 cr, FVTPL gains Rs432 cr incl. Rs508 cr realised on mutual funds, dividends Rs5 cr) was Rs969 cr, ~6.9% of average cash and investments (Rs13,980 cr); Q1FY27 investment income ~Rs324 cr (ex the Voicing.AI gain) is ~8.5% annualised. We use 7.5%.",
+ "otherIncome": [
+  -778,
+  -317,
+  -59
+ ],
+ "_otherIncomeWhy": "Non-treasury items, built from sourced parts: (1) 7.5% on the slice of treasury that offsets lease liabilities (the engine applies the yield to net cash): +Rs173 / 180 / 188 cr; (2) strategic stakes inside Screener investments earn nothing: -Rs41 cr a year (7.5% x Rs552 cr); (3) recurring other items (lease-modification gains, rent, miscellaneous: Rs31 cr FY25, Rs60 cr FY26): +Rs40 / 44 / 44 cr; (4) foreign exchange, the big swing: -Rs950 / 500 / 250 cr. LTM's cash-flow hedge reserve was a loss of Rs1,746 cr after tax (~Rs2,330 cr pre-tax) at Mar-26 against a gain of Rs224 cr a year earlier (AR FY26 note 19 VII): the rupee fell from 85.5 to 94.8 against hedges of US$4.71 bn. That loss moves to the P&L as hedged revenue is billed, over up to 60 months; 48% of the derivatives' notional (Rs20,203 cr of Rs42,260 cr) matures within twelve months. FY26 already carried Rs393 cr of hedge losses (offset by revaluation gains, net FX +Rs66 cr) and Q1FY27 an FX loss of Rs266 cr with the rupee flat. FY27E -Rs950 cr = Q1 actual plus ~Rs228 cr a quarter; FY28E -Rs500 cr and FY29E -Rs250 cr as hedges roll to rates near spot. The Q1FY27 Voicing.AI gain (Rs198 cr) is left out. Total other income ~Rs200 / 1,000 / 1,380 cr vs Rs1,094 cr in FY26 (gross, AR) and Q1FY27's Rs58 cr ex the gain (Rs255 cr reported). The street (Emkay Rs1,076 / 1,286 cr; MOSL net of finance costs Rs831 / 933 cr) does not show the hedge losses; this is the main reason our FY27E EPS is below consensus.",
+ "interest": [
+  310,
+  330,
+  350
+ ],
+ "_interestLabel": "Finance costs (interest on lease liabilities)",
+ "_interestWhy": "FY26 Rs276 cr, Q1FY27 Rs76 cr (Rs305 cr annualised); lease liabilities Rs2,431 cr at Jun-26 (Rs2,008 + Rs423 cr) rising with new offices.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Q1FY27 25.8%, Q4FY26 26.3%; FY26 26.6% incl. the Labour Codes charge. Minorities (the Saudi JV, ~0) not modelled.",
+ "payout": [
+  45,
+  45,
+  45
+ ],
+ "_payoutWhy": "Dividends were Rs65 (FY24), Rs65 (FY25) and Rs75 a share (FY26: Rs22 interim + Rs53 final) = 42%, 42% and 41% of EPS before one-offs; no buybacks since listing. We use 45% as cash builds.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 2.2,
+  "depPctOfSales": 2.3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net cash and an L&T parent, but a mid-tier vendor with more client concentration than TCS or Infosys (top client >10% of revenue) and AI-deflation risk: 0.95 (Ke 12.2%), above our TCS 0.85.",
+  "_tgWhy": "In rupees: ~3-3.5% long-run USD growth plus ~1.5-2% rupee depreciation, as in our other IT reports.",
+  "_fadeGrowthWhy": "INR revenue growth fades from ~8.6% (FY29E) to 6% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin ~18.45% in FY29E (EBIT ~16.1%) eases to 18% as pricing pressure offsets efficiency.",
+  "_fadeCapexWhy": "Capex at ~2.2% of revenue, LTM's history."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "LTM's deal engine delivers: FY27 growth lands near the street (CC 6.5-7%), Financial Services recovers with the top clients' pass-through behind it, AI revenue (~US$600 m run-rate) grows 30%+ and the Randstad-style vendor consolidations keep coming; USD growth reaches 9-10% by FY29 and EBIT margin moves to 16.8-17% on the way to the Lakshya target.",
+   "revenueGrowthDelta": 2,
+   "marginDelta": 0.8,
+   "fadeMarginTo": 19
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "AI deflation and client concentration bite: renewals reprice 15% lower at the top clients, Financial Services keeps shrinking, the CBDT ramp slips again and growth stalls at 2-4% in USD; subcontracting and hedge losses keep margins near 14.5-15%.",
+   "revenueGrowthDelta": -2.5,
+   "marginDelta": -1.2,
+   "fadeMarginTo": 16.5
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21.5,
+      "bull": 23.5,
+      "bear": 19
+     },
+     "why": "How the street values LTM: every broker that discloses a method uses P/E (Jul-2026, after Q1FY27: MOSL 21x FY28E, ICICI Direct 22x FY28E, PL 18x FY28E, Emkay 18x Jun-28E, BOBCAPS 14.8x Jun-28E, Nuvama 19x FY27E). Derived on the house rule (PLAYBOOK 7c), on the since-merger window: Screener's history before Nov-2022 is LTI alone (FY21 revenue Rs12,370 cr; FY22 restated to the combined Rs26,109 cr; FY22 EPS Rs225 divides combined profit by LTI's ~17.5 cr shares; trailing P/E swings from 45x to 23x and back in Oct-Nov 2022 with no price move), so the base window starts at the merger's effective date, 14-Nov-2022. (1) LTM's median one-year-forward P/E since then is 29.7x on EPS before the FY26 Labour Codes charge (30.4x on reported EPS; 41 points, no trough years); (2) the eight IT-services peers traded a median 27.8% below their own median P/E over the same window on 30-Sep-2026 (TCS -51%, Infosys -46%, Wipro -39%, LTTS -30%, Mphasis -25%, HCLTech -21%, Persistent -21%, Coforge -14%; LTM itself -37%, excluded; Tech Mahindra excluded for its FY24 trough) = 29.7x x 0.722 = 21.45x, rounded to 21.5x. Sensitivities, not the base: five-year window (median 30.2x x 0.711) 21.5x; reported-EPS median 22.0x. Bull 23.5x (75th percentile 32.9x x 0.722); bear 19x (25th percentile 26.3x x 0.722)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 14,
+      "bull": 15,
+      "bear": 11.5
+     },
+     "why": "Counts net cash at face value. LTM's median one-year-forward EV/EBITDA since the merger (EV at each close with net cash at the latest March, next-year EBITDA) is 20.0x; the IT peers' EV/EBITDA move over the same window (-30.1%) gives 14.0x. Bull 15x and bear 11.5x from LTM's 75th and 25th percentiles (21.6x and 16.2x) x 0.699."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, Ke 12.2%, terminal growth 5%, plus net cash."
+    }
+   ]
+  }
+ }
+}

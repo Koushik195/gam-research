@@ -124,7 +124,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 
 ### Information Technology (18)
 
-- A31 · in progress (A, 7-Dec-2026; one of five for now) · LTM; PERSISTENT, COFORGE, OFSS, MPHASIS not started
+- A31 · in progress (A, 7-Dec-2026; one of five for now) · LTM published (BUY, 5,100); PERSISTENT, COFORGE, OFSS, MPHASIS not started
 - A32 · queued · LTTS, HEXT, IKS, TATATECH, NETWEB
 - A33 · queued · TATAELXSI, SAGILITY, AFFLE, KPITTECH, CYIENT
 - A34 · queued · ZENSARTECH, BSOFT, INTELLECT

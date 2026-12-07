@@ -1,0 +1,66 @@
+// LTM report, part 4: street view and valuation (street table, derivation with the per-peer factor table, forward
+// P/E history, cross-checks, sensitivities, scenarios, DCF, peers). Risks, glossary and notes in part4b.
+const X = require('./LTM.ctx2');
+const { streetBlocks } = require('./valuation-blend');
+const { D, V, n0, n1, pc1, rup, ASOF_TXT, MERGER, price, mv, eps, epsSep28, peMult, evMult, ebitdaSep28, FA, FAR, F5A, FEV, FEV5, byFy, preMergerPe, fwdAdj, fwdNow, FW, F5, KW, KWEV, K5, MULT, SENS, RAND, P, PEERS, shortName, justified, impliedG, rating, ST, withTp, medTp, avgTp, tps, nBuy, nHold, shortDate, epsCagrFwd, epsCagr3, CONS, usdGrowth, ebitM } = X;
+const fr = r => `${shortName(r.s)} ${pc1(r.move)}`;
+const used = f => f.rows.filter(r => !['LTM', 'TECHM'].includes(r.s));
+const gNeed = (() => { let lo = 0, hi = V.ke - 0.5; for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; if (justified(m) < peMult) lo = m; else hi = m; } return (lo + hi) / 2; })();
+
+const street = {
+  id: 'street', nav: 'Street view', kicker: 'Street', title: `The street: mostly positive, targets ₹3,960-5,100, all on P/E at 15-22x`,
+  blocks: [
+    { p: `After the Q1FY27 results (11-Jul-2026) we count ${ST.length} brokers with a published view: ${nBuy} Buy/Add/Accumulate and ${nHold} Hold. The ${tps.length} targets have a median of ₹${n0(medTp)} and an average of ₹${n0(avgTp)} (range ₹${n0(tps[0])}-${n0(tps.at(-1))}), set with the stock at ~₹4,040; it was ₹${n0(price)} on ${ASOF_TXT}. Every house that discloses a method uses **P/E**: MOSL raised its multiple to 21x FY28E (from 19x), ICICI Direct 22x FY28E, PL and Emkay 18x, BOBCAPS 14.8x Jun-28E; before Q1, Nuvama had ₹6,200 at 25x FY28E (Apr-2026). Broker FY27E EPS ranges ₹${n1(Math.min(...X.withEps.map(s => s.eps.FY27E)))}-${n1(Math.max(...X.withEps.map(s => s.eps.FY27E)))} (consensus ₹${CONS.epsFY27E}); two of the five (BOBCAPS, ICICI Direct) already include Randstad. We found no new broker notes with estimates dated Aug-Sep 2026.` },
+    { exhibit: { type: 'table', title: 'Critiques we take seriously', head: ['Argument', 'Who'], wide: [0], rows: D.critiques.map(r => r.map(rup)), source: 'Broker notes, calls and filings to 30-Sep-2026' } },
+  ],
+};
+
+const factorTable = { exhibit: { type: 'table', title: 'The IT sector factor, peer by peer (trailing multiples at the 30-Sep-2026 close vs each peer\'s own median)', head: ['Peer', 'P/E now', 'Median since 14-Nov-22', 'Move', 'Median since 30-Sep-21', 'Move', 'EV/EBITDA now', 'EV move since merger', 'EV move, five years'], rows: [
+  ...FW.rows.map((r, i) => { const r5 = F5.rows[i], ex = r.s === 'LTM' ? ' (excluded: subject)' : r.s === 'TECHM' ? ' (excluded: FY24 trough)' : '';
+    return [shortName(r.s) + ex, n1(r.cur), n1(r.med), pc1(r.move), n1(r5.med), pc1(r5.move), n1(r.curEv), pc1(r.moveEv), pc1(r5.moveEv)]; }),
+  { hl: true, cells: ['**Factor: median of the eight peers**', '', '', `**${pc1(FW.pe)}**`, '', `**${pc1(F5.pe)}**`, '', `**${pc1(FW.ev)}**`, `**${pc1(F5.ev)}**`] },
+], source: 'Screener.in P/E and EV/EBITDA history; current multiples from asof-peers at the NSE close on 30-Sep-2026; same method as tools/authoring/sector-factor.js (PLAYBOOK 7c). Tech Mahindra shown for reference only.' } };
+
+const valuation = {
+  id: 'valuation', nav: 'Valuation', kicker: 'Valuation', title: `Valuation: ${peMult}x Sep-28E earnings gives {{dcf.tp|inr}}`,
+  blocks: [
+    ...streetBlocks('LTM', {
+      rating,
+      streetIntro: 'Every broker that discloses a method values LTM on **P/E**, on FY28E or Jun-28E. We use the same method, applied to the earnings the market will look at in September 2027 (Sep-28E: half FY28E, half FY29E). The "At our EPS" column applies each broker\'s multiple to our EPS for its year: our FY28E EPS is below the street\'s, so at the same multiple our value is lower.',
+      street: ST.map(s => [`${s.broker} (${shortDate(s.date)})`, s.rating, s.tp, s.method || 'n.d.', s.multiple || '–', s.on || '–', rup(s.thesis || '')]),
+      ourThesis: 'Share-gainer at a de-rated price; FY27 EPS dented by hedge losses the street does not show',
+      streetSource: 'Broker PDFs (MOSL, PL, Emkay via investmentguruindia.com; BOBCAPS; ICICI Direct) and Business Today (13-Jul-2026) for Nuvama. n.d. = not disclosed.',
+      derivationIntro: `We start from LTM's own one-year-forward P/E and adjust it only for how far the IT sector has de-rated (PLAYBOOK 7c): own median × (1 + the peers' median move over the same window). The window starts at the merger because Screener's history before it is LTI alone. LTM's own, larger de-rating is shown as a sensitivity, not blended in; growth, returns and the street are tests of the result.`,
+      derivation: [
+        ['1. Which history (the merger check)', `Screener's pre-merger series is LTI alone, not restated: FY21 revenue ₹12,370 cr (LTI) vs FY22 ₹26,109 cr (restated combined); FY22 EPS ₹225 = combined profit ÷ LTI's ~17.5 cr shares; the price series is LTI's; Screener's trailing P/E jumps between ${n1(Math.min(...preMergerPe.map(x => x[1])))}x and ${n1(Math.max(...preMergerPe.map(x => x[1])))}x in Oct-Nov 2022 with no matching price move; ICICI Direct: "numbers prior to FY23 are not comparable". From 14-Nov-2022 every forward EPS used (FY24 onwards) is the combined company on ~29.6 cr shares, so no months need dropping`, 'Base window: 14-Nov-2022 to 30-Sep-2026 (41 points). Five years shown as a sensitivity'],
+        ['2. Its own history', `House forwardMedian since the merger: ${n1(FAR.med)}x on reported EPS (no trough years). FY26 carried a ₹386 cr after-tax Labour Codes charge (~7% of profit), so the base uses EPS before it: ${n1(FA.med)}x (25th-75th percentile ${n1(FA.p25)}-${n1(FA.p75)}x; range ${n1(FA.min)}-${n1(FA.max)}x). By year: ${byFy.map(([k, m]) => `${k} ${n1(m)}x`).join(', ')}. ${n1(fwdNow)}x on ${ASOF_TXT} on our FY28E`, `Starting point: ${n1(FA.med)}x`],
+        ['3. Sector factor, same window', `The eight IT peers' trailing P/E on ${ASOF_TXT} vs their own median since 14-Nov-2022: ${used(FW).map(fr).join(', ')}: median ${pc1(FW.pe)}. LTM itself (${pc1(FW.own.move)}) and Tech Mahindra (FY24 trough) excluded. Five-year factor ${pc1(F5.pe)}`, `${n1(FA.med)}x × ${KW.toFixed(3)} = ${n1(FA.med * KW)}x → **${peMult}x** (nearest half-turn)`],
+        ['4. Sensitivities (not the base)', SENS.slice(1).map(s => `${s.k}: ${s.how} = ${s.m}x (₹${n0(s.v)}, ${pc1(s.up)})`).join('; '), 'The five-year window gives the same multiple; only LTM\'s own move gives a lower one'],
+        ['5. Growth and returns (test)', `We forecast ~${n1(epsCagrFwd)}% EPS growth a year in FY26-29E from ₹182.3 before one-offs (FY23-26: ${n1(epsCagr3)}%). A Gordon-growth P/E at a ${n1(V.ke)}% cost of equity and ~${n1(X.roeFwd)}% ROE: ${n1(justified(6))}x for 6%, ${n1(justified(7))}x for 7%, ${n1(justified(8))}x for 8% long-run growth`, `${peMult}x needs ~${n1(gNeed)}% long-run rupee earnings growth: below our FY26-29E pace (${n1(epsCagrFwd)}%, from a hedge-hit FY27) but above FY23-26's ${n1(epsCagr3)}%. Demanding: this is the stretch in our target`],
+        ['6. The street and the price', `Street 14.8-22x (MOSL 21x, ICICI Direct 22x, PL and Emkay 18x). At ₹${n0(price)} LTM trades at ${n1(price / epsSep28)}x our Sep-28E, consistent with ~${n1(impliedG)}% a year rupee earnings growth forever`, `Our ${peMult}x sits inside the street's range, near MOSL and ICICI Direct`],
+      ],
+      derivationSource: `Screener.in (P/E history, peers at the ${ASOF_TXT} close), LTM EPS before the FY26 Labour Codes charge, broker notes, GAM Research`,
+      history: { field: 'eps', from: MERGER, median: Math.round(FAR.med), label: `Median since the merger (reported EPS): ${n1(FAR.med)}x`, title: `One-year-forward P/E since the merger: our ${peMult}x vs history`, yearStep: 1 },
+      crossNote: `**What the cross-checks tell us.** EV/EBITDA at ${evMult}x Sep-28E EBITDA (₹${n0(ebitdaSep28)} cr) plus net cash gives ₹${n0(mv('ev').value)}, ${Math.abs(Math.round(mv('ev').vsTarget))}% ${mv('ev').vsTarget < 0 ? 'below' : 'above'} the P/E target: ${evMult}x is LTM's ${n1(FEV.med)}x median forward EV/EBITDA since the merger × (1 ${pc1(FW.ev)}), the peers' EV/EBITDA move over the same window. It is higher than the P/E value because EV/EBITDA is not hit by the hedge losses below EBIT. The DCF (₹${n0(mv('dcf').value)}) is ${Math.abs(Math.round(mv('dcf').vsTarget))}% ${mv('dcf').vsTarget < 0 ? 'below' : 'above'} the target at a ${n1(V.ke)}% cost of equity, 5% terminal growth and EBITDA margin easing to 18%: cash flows support the current price but not all of the multiple-based target. The three methods span ₹${n0(Math.min(...X.BMV))}-${n0(Math.max(...X.BMV))}.`,
+    }),
+    factorTable,
+    { exhibit: { type: 'line', title: 'One-year-forward P/E: before the merger the series mixes LTI-alone prices with combined EPS', unit: 'Price ÷ next full-year EPS before the FY26 one-off (x)', x: fwdAdj.map(x => x[0]), series: [{ name: 'Forward P/E (GAM, EPS before one-off)', values: fwdAdj.map(x => x[1]), fmt: 'x', thin: true }], labels: 'last', yearTicks: true, yearStep: 1, lines: [{ v: FA.med, text: `Median since 14-Nov-2022: ${n1(FA.med)}x` }, { v: peMult, text: `Our multiple: ${peMult}x`, color: '#cf8f1f' }], source: 'Screener.in prices; GAM EPS before the FY26 Labour Codes charge; GAM estimates FY27-29E' } },
+    { exhibit: { type: 'table', title: 'Multiple sensitivities on our Sep-28E EPS (₹' + n1(epsSep28) + ')', head: ['Case', 'Arithmetic', 'Multiple', 'Value (₹)', 'vs CMP'], wide: [0], rows: SENS.map((s, i) => (i === 0 ? { hl: true, cells: [`**${s.k}**`, s.how, `**${s.m}x**`, `**${n0(s.v)}**`, `**${pc1(s.up)}**`] } : [s.k, s.how, `${s.m}x`, n0(s.v), pc1(s.up)])).concat([['EV/EBITDA, five-year window (cross-check)', `${n1(FEV5.med)}x × ${(1 + F5.ev / 100).toFixed(3)}`, `${MULT.ev.base}x since merger`, '–', '–']]), source: 'GAM Research (LTM.ctx2.js)' } },
+    { exhibit: { type: 'table', title: 'Randstad 360 sensitivity (excluded from the base; not closed at 30-Sep-2026)', head: ['Randstad EBIT margin', 'Revenue added, FY28E (₹ cr)', 'EBIT added (₹ cr)', 'Net profit added after lost treasury income (₹ cr)', 'EPS added (₹)', 'Group EBIT margin FY28E'], rows: RAND.map(r => [`${Math.round(r.m * 100)}%`, n0(r.rev), n0(r.ebit), n0(r.pat), n1(r.epsAdd), `${n1(r.groupMargin)}% (base ${n1(ebitM[1])}%)`]), source: 'GAM Research: US$480 m run-rate (BOBCAPS, 13-Jul-2026); onsite gross margin 19-20% and "no material margin impact in FY27" (Q1FY27 call); EV up to EUR160 m (~Rs1,750 cr) paid from cash at a 7.5% yield' } },
+    { exhibit: { type: 'table', title: 'Scenarios', head: ['Scenario', 'Target', 'vs CMP', 'What has to happen'], wide: [3], rows: [
+      ['**Bull**', '{{scen.bull.tp|inr}}', '{{scen.bull.upside|chg}}', `{{as.scenarios.bull.narrative}} Revenue growth +2 pts and margin +0.8 pt a year vs base; multiple ${MULT.pe.bull}x (LTM's 75th-percentile forward P/E since the merger, ${n1(FA.p75)}x, × ${KW.toFixed(3)}).`],
+      { hl: true, cells: ['**Base (GAM)**', '{{dcf.tp|inr}}', '{{dcf.upside|chg}}', `USD revenue +${usdGrowth.map(g => n1(g)).join('% / +')}% (FY27-29E, organic), rupee ₹95.4 → ₹98.3; EBIT margin ${ebitM.map(m => n1(m)).join('% / ')}%; hedge losses ₹950 / 500 / 250 cr; ${peMult}x Sep-28E EPS of ₹${n1(epsSep28)}.`] },
+      ['**Bear**', '{{scen.bear.tp|inr}}', '{{scen.bear.upside|chg}}', `{{as.scenarios.bear.narrative}} Revenue growth −2.5 pts and margin −1.2 pts a year vs base; multiple ${MULT.pe.bear}x (25th percentile, ${n1(FA.p25)}x, × ${KW.toFixed(3)}).`],
+    ], source: 'GAM Research' } },
+    { h: 'The DCF cross-check in detail' },
+    { exhibit: { type: 'table', title: 'DCF summary', head: ['', '₹ crore / ₹ per share'], rows: [
+      ['Present value of FY28-42E free cash flow', '{{dcf.pvExplicit|num}}'], ['Present value of terminal value', '{{dcf.pvTv|num}}'], ['Enterprise value', '{{dcf.ev|num}}'],
+      ['Add: net cash at Mar-27 (after leases)', '{{dcf.netCash|num}}'], ['Equity value', '{{dcf.equity|num}}'], ['Value per share (Mar-27)', '{{dcf.perShare|num}}'],
+      { hl: true, cells: ['**12-month DCF value (rounded)**', '**{{dcf.intrinsicTp|inr}}**'] }, ['Terminal value share of EV', '{{dcf.tvShare|pct}}'],
+    ], source: 'GAM Research. Ke 12.2% (rf 6.5%, beta 0.95, ERP 6%), terminal growth 5%.' } },
+    { exhibit: { type: 'table', title: 'DCF value sensitivity (₹): cost of capital down the side, terminal growth across', grid: 'dcf.sens.grid', rowsRef: 'dcf.sens.waccs', colsRef: 'dcf.sens.gs', corner: 'WACC \\ g', source: 'GAM Research' } },
+    { exhibit: { type: 'table', title: 'Listed IT-services peers (30-Sep-2026 close)', head: ['Company', 'Market value (₹ cr)', 'FY26 revenue (₹ cr)', 'EBITDA margin', 'P/E (x)', 'vs median P/E since merger', 'EV/EBITDA (x)', 'ROE'], rows: PEERS.map(p => { const r = FW.rows.find(x => x.s === p.symbol); return [p.symbol === 'LTM' ? '**LTM**' : shortName(p.symbol), n0(p.mcapCr), n0(p.revenue), p.ebitdaMargin + '%', n1(p.pe), r ? pc1(r.move) : '–', n1(p.evEbitda), p.roe + '%']; }), source: `Screener.in, trailing multiples at the NSE close on ${ASOF_TXT} (consolidated). Tech Mahindra shown for reference; excluded from the factor (FY24 trough).` } },
+  ],
+};
+
+module.exports = { street, valuation, ...require('./LTM.part4b') };
