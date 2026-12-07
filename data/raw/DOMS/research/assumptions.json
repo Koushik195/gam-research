@@ -1,0 +1,178 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for DOMS Industries (consolidated; FY = April-March; Rs crore). Revenue and EBITDA come from a two-segment build (Stationery incl. art, office supplies, paper stationery, kits and Reynolds; Hygiene = Uniclan baby diapers and wipes), the company's two reportable segments (AR FY26 note 41). DOMS.val.js turns the build into the engine's revenueGrowth and ebitdaMargin, writes the other-income build and the derived multiples; DOMS.ctx.js checks all three against the model. EBITDA is before other income (FY26 Rs402.6 cr = company figure). Net profit is attributable to DOMS shareholders (DOMS.patch.js); forecast minorities sit in the tax line. Screener counts lease liabilities as borrowings, so the engine's net treasury is after leases (net debt Rs77 cr at Mar-26, Screener basis).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  19.1975,
+  19.5464,
+  19.0907
+ ],
+ "_revenueWhy": "Set by DOMS.val.js from segmentBuild (sum of Stationery and Hygiene, less inter-segment sales of Rs0.3 cr; growth on Screener's FY26 Rs2,326 cr).",
+ "segmentBuild": {
+  "_note": "Segment revenue and results from AR FY26 note 41: Stationery Rs2,123.6 cr (FY25 Rs1,800.6 cr), Hygiene Rs203.1 cr (FY25 Rs112.2 cr, part year after the Uniclan purchase); inter-segment -Rs0.3 cr. Segment 'operating profit' includes other income: Stationery Rs403.6 cr, Hygiene Rs17.6 cr. Ex other income (Rs18.6 cr, almost all Stationery) Stationery EBITDA ~Rs385 cr (18.1%) and Hygiene Rs17.5 cr (8.6%; Uniclan Rs17.45 cr operating profit, Board's report). Q1FY27 (PL Capital 4-Aug-2026 from the results): Stationery Rs625.9 cr (+18.9%), margin 13.4% incl. other income; Hygiene Rs44.6 cr (+23.7%), 6.7%.",
+  "stationery": {
+   "base": 2123.6,
+   "baseMargin": 18.1,
+   "growth": [
+    19,
+    19.5,
+    19
+   ],
+   "margin": [
+    14.2,
+    16.7,
+    17.2
+   ],
+   "_why": "Growth: FY27E +19%: Q1FY27 +18.9%; guidance 18-20% consolidated (Q1 call, 4-Aug-2026), a 4-5% price increase already taken, H2 helped by the first ~3 lakh sq ft of the 50-acre Umbergaon plant (wood pencils, pens, erasers; commercial production from end-Q2FY27), exports flat in Q1 (Europe, West Asia freight). FY28E +19.5%: management 'similar trajectory' (Q1 call); full year of the new building (18-24 months to optimal use, Rs3 of sales per Rs1 of capex), Reynolds pens at higher price points (Rs10-100) made in the new plant, pencil capacity 5.8 mn -> ~8 mn a day. FY29E +19%: the next phases of the 50-acre site and the 11-acre parcel next to the flagship plant. PL Capital FY28E +21.7%, Axis +22%. Margin (EBITDA before other income): FY26 18.1%. Q1FY27 ~12.8% ex other income after ~20% raw-material inflation (West Asia war; ~40% of the basket crude-linked) against a 4-5% price rise, a new ESOP tranche (+0.2pp) and a one-off channel-partner meet (0.4pp). FY27E 14.2%: Q2 no further price rise, raw materials off their highs then up again in late July; H2 better as prices settle, offset by start-up costs of the new plant and Reynolds cost absorption. FY28E 16.7%: back to management's '16-odd percent' target once prices are passed on (Q1 call: FY26 margins 'the sweet spot... FY28'), still below FY26's 18.1% because the new plant runs below optimal use. FY29E 17.2%."
+  },
+  "hygiene": {
+   "base": 203.1,
+   "baseMargin": 8.6,
+   "growth": [
+    21,
+    20,
+    20
+   ],
+   "margin": [
+    7.5,
+    9,
+    9.5
+   ],
+   "_why": "Uniclan (51.77% since 16-Sep-2024; diapers under Wowper, wipes). FY26 Rs203 cr (+22%), EBITDA 8.6% (Q4 6.3%). Q1FY27 +23.7% at 6.7% (seasonally weak quarter; imported superabsorbent polymer and non-woven fabric bought on long-term orders, so the raw-material hit lands in Q2). Management: ~20% growth and ~10% long-term margin, acquired at 4-5% (Q4FY26 call, 19-May-2026). We model 21/20/20% growth and 7.5/9/9.5% margin."
+  },
+  "interSegment": -0.3
+ },
+ "ebitdaMargin": [
+  13.6077,
+  16.0164,
+  16.511
+ ],
+ "_marginWhy": "Set by DOMS.val.js from segmentBuild (sum of segment EBITDA before other income / revenue). FY26 17.3% (FY25 18.2%), Q1FY27 12.3%. PL Capital 14.2% / 16.8% (4-Aug-2026); Axis 13.4% / 14.1% / 14.9% (5-Aug-2026).",
+ "capex": [
+  265,
+  260,
+  250
+ ],
+ "_capexWhy": "FY27E Rs265 cr: guidance Rs250-275 cr (Q4FY26 call, 19-May-2026; raised from Rs225-250 cr); ~Rs100 cr already spent in Q1FY27 (Q1 call). FY28E Rs260 cr and FY29E Rs250 cr: management expects 'a similar level of capex for the next few years' to build out the ~50-acre Umbergaon site (whole project Rs850-1,000 cr including land bought in Jan-2023), the 11-acre parcel next to the flagship plant and a Jammu building. FY26 Rs292.8 cr, FY25 Rs213 cr. No acquisition assumed (Reynolds, US$3.7 mn plus inventory, closed on 1-Jul-2026 and sits inside FY27 capex).",
+ "depRateOnGrossBlock": 8.4,
+ "_depWhy": "FY26 D&A Rs88.1 cr on an average Screener gross block of Rs1,031 cr (Mar-25 Rs934 cr, Mar-26 Rs1,127 cr) = 8.5%. Q1FY27 Rs23.4 cr before the new building is capitalised. The engine depreciates capex at once (CWIP Rs162 cr held flat) and much of the spend is land and buildings, so 8.4% on the growing block gives Rs106 / 128 / 149 cr (PL Capital Rs108 / 128 cr; Axis Rs106 / 124 / 143 cr).",
+ "treasuryYield": [
+  5.5,
+  5.5,
+  5.5
+ ],
+ "_treasuryWhy": "Applies only to positive net treasury; DOMS is in net debt (borrowings Rs89.6 cr + leases Rs51.6 cr - cash and bank Rs61.8 cr - investments Rs1.5 cr = Rs77 cr at Mar-26) and stays there on our numbers while capex runs ahead of operating cash, so the engine adds nothing here. 5.5% = FY26 deposit interest Rs7.57 cr on average cash and bank balances of ~Rs144 cr (Mar-25 Rs225 cr, Mar-26 Rs62 cr).",
+ "otherIncome": [
+  14.1,
+  14.1,
+  14.1
+ ],
+ "_otherIncomeLabel": "Other income built from sourced parts: interest on cash and bank balances + other interest + foreign-exchange gain + miscellaneous",
+ "_otherIncomeWhy": "Built, not plugged (DOMS.val.js writes it; DOMS.ctx.js checks it). AR FY26 note 28: FY26 Rs18.57 cr = deposit interest Rs7.57 cr + other interest Rs1.27 cr + foreign-exchange gain Rs8.34 cr + miscellaneous Rs1.09 cr + PPE sale gain Rs0.20 cr + lease termination Rs0.10 cr. Forecast: (1) 5.5% on Rs61.8 cr of working cash and bank balances (the Mar-26 level; IPO deposits of Rs165 cr at Mar-25 were spent on capex) = Rs3.4 cr; (2) other interest Rs1.3 cr; (3) foreign-exchange gain at the FY26 level, Rs8.3 cr (export receivables, ~12-15% of sales; FY25 Rs3.7 cr, so this is the swing item); (4) miscellaneous Rs1.1 cr; not forecast: asset-sale and lease gains. Total ~Rs14 cr a year vs Rs18.6 cr in FY26 (Rs22.6 cr in FY25) and Rs18.1 cr in the twelve months to Jun-26 (Screener quarters, before exceptional items); the gap to FY26 is the Rs4.2 cr of deposit interest lost as the IPO cash was spent. Q1FY27 was Rs4.0 cr. PL Capital Rs19.6 cr, Axis Rs20 cr.",
+ "interest": [
+  10,
+  10,
+  8
+ ],
+ "_interestLabel": "Finance cost: interest on bank and director loans + lease interest",
+ "_interestWhy": "FY26 Rs10.8 cr (FY25 Rs15.0 cr), of which Rs5.5 cr to promoter-directors on unsecured loans (Rs26.4 cr outstanding at Mar-26 after Rs39.6 cr was repaid; AR FY26 related parties); Q1FY27 Rs2.0 cr. Net debt rises on our numbers as capex (Rs250-265 cr a year) runs ahead of operating cash, so interest rises: ~8.5% on the extra borrowing.",
+ "taxRate": [
+  28.5,
+  28.5,
+  28.5
+ ],
+ "_taxWhy": "This line is tax PLUS minorities, as % of profit before tax (the engine has no minority line; our net profit is attributable to DOMS shareholders; UPL/TATACHEM practice). FY26: tax Rs82.7 cr (25.7%) + minorities Rs9.4 cr = 28.6% of PBT (FY25: 25.6% + Rs11.2 cr = 29.5%). Forecast: tax ~25.7% plus minorities ~4% of profit after tax (Uniclan 48.23%, Pioneer 36%, Micro Wood 25%, Skido and Super Treads 49%; Q1FY27 1.8% in a weak Uniclan quarter) = 28.5%.",
+ "payout": [
+  10,
+  10,
+  10
+ ],
+ "_payoutWhy": "Dividend policy ~10% of standalone profit (Q4FY26 call); FY26 final Rs3.65 a share (9.6% of EPS; record date 27-Aug-2026), FY25 Rs3.15. Management prefers to fund capex from free cash before paying more.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 17,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net debt is small (Rs77 cr incl. leases at Mar-26, ~0.6% of market value), so cost of equity ~ WACC: 6.5% + 0.9 x 6% = 11.9%. 0.9: a consumer brand, but a young listing with crude-linked input costs and a capex-heavy growth plan; FMCG staples sit nearer 0.7.",
+  "_tgWhy": "6%: the top of the house range. School and office stationery in India grows with enrolment, premiumisation and the shift from unorganised to branded supply; nominal GDP growth is ~10%.",
+  "_fadeGrowthWhy": "From ~19% in FY29E to 8% by year 15: capacity-led high-teens growth while the 50-acre site fills (to ~FY31), then a mature branded-stationery pace.",
+  "_fadeMarginWhy": "From 16.5% (FY29E) to 17%: the pre-war 16.5-17.5% guidance band, below FY25's 18.2% because Hygiene (8-10%) grows faster and competition from Flair, Linc, Cello and Chinese imports caps pricing.",
+  "_fadeCapexWhy": "Capex ~6% of sales at maturity (depreciation 4% + growth investment at ~3x asset turns, management's target); FY29E 6.3%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Raw materials ease in H2FY27, price increases stick, the new plant fills in 18 months, Reynolds becomes a Rs300 cr+ office brand and exports to FILA recover: growth in the low 20s and margins back above 17.5% by FY29E.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1,
+   "fadeMarginTo": 18.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Crude stays high, DOMS keeps prices low to defend share, the new plant ramps slowly and Hygiene stalls: growth in the mid-teens and margins stuck near 14-15%.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -2,
+   "fadeMarginTo": 15
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 50.5,
+      "bull": 54,
+      "bear": 35
+     },
+     "why": "How the street values DOMS: of the brokers with notes after the Q1FY27 results, PL Capital (50x FY28E EPS, 4-Aug-2026) and Axis Securities (55x Jun-28E EPS, 5-Aug-2026) use P/E on forward EPS; ICICI Securities uses a DCF (stating the implied P/E, 43x FY28E in its Mar-2026 note) and Antique a DCF (initiation, Dec-2025). 50.5x Sep-28E EPS = DOMS's own median one-year-forward P/E since 1-Apr-2024 (listed 20-Dec-2023 at Rs790; the listing move had worked through by mid-March 2024, when the 90-day anchor lock-in ended and the stock was back at its Rs1,400 listing price; 131 weekly closes on attributable FY26 EPS Rs37.93, then our FY27-28E; no trough years), 70.8x, x (1 - 29.00%), the move of the 11-name FMCG set against its own medians over the same window at the 30-Sep-2026 close = 50.3x, nearest half-turn. The FMCG set is used under the thin-peer rule: of the four listed stationery names, Kokuyo Camlin (loss quarters, P/E 90-220x) and Navneet (exceptional gains) are distorted, leaving Linc and Flair (-24.5%, a sensitivity row). Bull 54x / bear 35x = 75th / 25th percentile (76.4x / 49.5x) x the same factor. Set by DOMS.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 26.5,
+      "bull": 28,
+      "bear": 19
+     },
+     "why": "Cross-check. 26.5x = DOMS's own 38.1x median one-year-forward EV/EBITDA since 1-Apr-2024 (DOMS.mult.js; EV after net debt incl. leases) x (1 - 31.10%), the FMCG set's EV/EBITDA move over the same window, nearest half-turn (bull/bear: 75th/25th percentile x factor), on Sep-28E EBITDA less Sep-28E net debt. Set by DOMS.val.js."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "15-year FCFF at 11.9% (cost of equity ~ WACC; small net debt), 6% terminal growth, less Mar-27 net debt."
+    }
+   ]
+  }
+ }
+}

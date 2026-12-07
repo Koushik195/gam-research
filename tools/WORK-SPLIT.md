@@ -118,7 +118,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - A26 · published (A, 1-Dec-2026) · MARICO published (SELL, 630), TATACONSUM published (HOLD, 1,060), UNITDSPR published (SELL, 1,180), GODREJCP published (BUY, 1,050), DABUR published (BUY, 530)
 - A27 · published (A, 1-Dec-2026) · RADICO published (SELL, 3,100), COLPAL published (HOLD, 1,720), PATANJALI published (BUY, 480), UBL published (BUY, 1,810), GODFRYPHLP published (SELL, 680)
 - A28 · published (A, 3-Dec-2026) · GILLETTE published (HOLD, 7,340), AWL published (BUY, 225), ABDL published (SELL, 590), EMAMILTD published (HOLD, 430), ZYDUSWELL published (SELL, 420)
-- A29 · in progress (A, 7-Dec-2026) · HONASA published (SELL, 310), BALRAMCHIN published (BUY, 845), LTFOODS published (SELL, 220), CCL, DOMS
+- A29 · published (A, 7-Dec-2026) · HONASA published (SELL, 310), BALRAMCHIN published (BUY, 845), LTFOODS published (SELL, 220), CCL published (SELL, 890), DOMS published (BUY, 2,720)
 - A30 · queued · EIDPARRY
 
 ### Information Technology (18)
@@ -168,7 +168,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - B01 · claimed (B, 04-Dec-2026) · HAL published (HOLD, 4,490), BEL published (SELL, 310), TMCV published (HOLD, 455), BHEL published (HOLD, 420), ABB (blocked: December year-end)
 - B02 · claimed (B, 04-Dec-2026) · CGPOWER published (HOLD, 820), CUMMINSIND published (SELL, 3,010), POWERINDIA published (SELL, 28,255), SIEMENS published (HOLD, 4,135), POLYCAB published (SELL, 7,225)
 - B03 · claimed (B, 07-Dec-2026) · ENRIN (blocked: September year-end), GVT&D published (SELL, 3,265), ASHOKLEY published (HOLD, 155), MAZDOCK published (SELL, 890), WAAREEENER published (BUY, 3,350)
-- B04 · claimed (B, 07-Dec-2026) · WELCORP published (SELL, 1,285), APARINDS published (SELL, 7,910), APLAPOLLO published (BUY, 3,060), SUZLON, CPPLUS published (SELL, 2,470)
+- B04 · claimed (B, 07-Dec-2026) · WELCORP published (SELL, 1,285), APARINDS published (SELL, 7,910), APLAPOLLO published (BUY, 3,060), SUZLON published (BUY, 69), CPPLUS published (SELL, 2,470)
 - B05 · claimed (B, 07-Dec-2026) · SUPREMEIND, PREMIERENE, PTCIL, BDL, ASTRAL
 - B06 · queued · THERMAX, KEI, AIAENG, SHYAMMETL, COCHINSHIP
 - B07 · queued · ESCORTS, HONAUT, SYRMA, KIRLOSENG, SCHNEIDER

@@ -1,0 +1,252 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for CCL Products (consolidated; FY = April-March; ₹ crore). Two business lines: B2B instant coffee (private label and bulk, exports plus Indian clients) and B2C (Continental Coffee in India). B2B revenue and EBITDA come from a volume build (volumeBuild: volume growth, realisation change, EBITDA-per-kg change; CCL.mult.js writes the segment growth and margin from it and CCL.ctx.js checks it). Segment EBITDA is on Screener's basis (before other income, after the FX line inside other expenses), so nothing is unallocated. Finance cost is built on the model's own debt path (CCL.mult.js).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "volumeBuild": {
+  "volumeGrowth": [
+   15,
+   13,
+   11
+  ],
+  "realisationChange": [
+   -4,
+   0,
+   0
+  ],
+  "ebitdaPerKgChange": [
+   0,
+   2,
+   2
+  ],
+  "fy26B2bEbitda": 712,
+  "_why": "Volume: FY26 +18-20%, Q1FY27 ~+20%; management guides ~15% for FY27 and ~15% a year for 3-4 years, ICRA 10-12% for FY27. We take 15% for FY27E, then 13% and 11% as utilisation (ICRA ~60%, management 65-70%) approaches 85-90% by FY29E on 77,000 t with no capacity capex in the books for two years. Realisation: revenue follows green coffee under cost-plus pricing; Q1FY27 net realisation −6% YoY (IDBI) as robusta fell from FY26's high levels (ICO Robustas 263 US c/lb in Feb-2025, 167-185 since mid-2025); −4% for FY27E (July 2026 rally +9%), flat thereafter (no coffee-price view). EBITDA per kg: ~₹140 in FY26 and Q1FY27, guided flat for FY27 ('sustain at these levels only for this year'); +2% a year in FY28-29E from freeze-dried, small packs and direct clients, below management's 3-4% aspiration. FY26 B2B EBITDA ₹712 cr = Screener EBITDA ₹734 cr less B2C ₹22 cr (5%)."
+ },
+ "segments": [
+  {
+   "key": "b2b",
+   "name": "B2B instant coffee (private label, exports)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 4017.37,
+   "growth": [
+    10.4,
+    13,
+    11
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    18.46,
+    18.83,
+    19.21
+   ],
+   "hist": {
+    "driver": "b2bRev",
+    "revenue": "b2bRev",
+    "adjEbitda": "b2bEbitda"
+   },
+   "_why": "Growth = (1 + volume growth) × (1 + realisation change) − 1 from volumeBuild.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Margin = B2B EBITDA (FY26 ₹712 cr × volume × EBITDA per kg) ÷ B2B revenue: 17.7% in FY26 (19.3% in FY25, when coffee prices and so revenue per kg were lower). Includes FX gains as in FY26 (₹78 cr); the bear case takes most of that out."
+  },
+  {
+   "key": "b2c",
+   "name": "B2C (Continental Coffee, India)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 440,
+   "growth": [
+    25,
+    22,
+    20
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    5,
+    5.5,
+    6
+   ],
+   "hist": {
+    "driver": "b2cRev",
+    "revenue": "b2cRev",
+    "adjEbitda": "b2cEbitda"
+   },
+   "_why": "FY26 ₹440 cr (+47%: ~25-30% volume plus GST cut and coffee prices); Q1FY27 ₹125 cr (+26%). Guidance ₹550-600 cr in FY27 (25-30%); we take the bottom (+25%), then 22% and 20% as the base grows and the North and West are entered.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Management runs the brand at a 5-6% EBITDA margin and ploughs the rest into growth (Q1FY27 call); 5% / 5.5% / 6%."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated (none: segment EBITDA is on Screener's basis)",
+ "_unallocWhy": "The two derived segment EBITDAs add to Screener's EBITDA before other income in FY26 (₹712 + ₹22 = ₹734 cr).",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  40,
+  60,
+  300
+ ],
+ "_capexWhy": "Capex ₹190 / 332 / 513 / 418 / 70 cr in FY22-26 (the 55,000 → 77,000 t expansion). Guidance: ₹25-50 cr in FY27, no capacity capex for two years; expansion planned above ~75% utilisation and needed at 85-90%, brownfield in 9-12 months (Q1FY27 call). FY27E ₹40 cr, FY28E ₹60 cr (maintenance), FY29E ₹300 cr for a brownfield addition as utilisation nears 90% (our assumption; not guided).",
+ "depRateOnGrossBlock": 5.7,
+ "_depWhy": "FY26 D&A ₹151.9 cr on average Screener gross block of ₹2,450 cr = 6.2%, but the Vietnam expansion was capitalised during FY26; Q1FY27 D&A ₹39.0 cr (~₹156 cr a year). 5.7% on gross block gives ~₹158 cr in FY27E; CWIP is ₹3 cr so the engine's flat-CWIP limit does not bite.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Net debt throughout (engine treasury negative), so no treasury yield; interest on cash is in the other-income build.",
+ "otherIncome": [
+  9.5,
+  9.5,
+  9.5
+ ],
+ "otherIncomeBuild": {
+  "interestOnCash": [
+   4.5,
+   4.5,
+   4.5
+  ],
+  "miscIncome": [
+   5,
+   5,
+   5
+  ]
+ },
+ "_otherIncomeWhy": "AR FY26 note 2.19: other income ₹8.43 cr = interest income ₹3.29 cr (2.1% on average cash of ~₹158 cr) + miscellaneous income ₹5.14 cr (₹6.36 cr in FY25). Interest on cash ₹4.5 cr = ~2% on the ₹220 cr of cash and investments held at Mar-26 (kept flat in the debt path); miscellaneous ₹5.0 cr. Total ₹9.5 cr vs ₹8.4 cr in FY26 and ₹9 cr in the twelve months to Jun-26 (Screener quarters). FX gains are not other income: CCL books them inside other expenses (₹78.2 cr in FY26), so they sit in EBITDA.",
+ "interest": [
+  97.9,
+  67.3,
+  39.8
+ ],
+ "_interestLabel": "Finance cost (interest on borrowings incl. leases, other borrowing costs)",
+ "_interestWhy": "Built on the debt path (CCL.ctx.js), not plugged. FY26 finance cost ₹128.75 cr = interest on borrowings ₹121.96 cr (7.8% on average borrowings incl. leases of ₹1,570 cr; ~₹25-30 cr was capitalised in FY25 while Vietnam was being built, none in FY26) + other borrowing costs ₹6.79 cr. Q1FY27 ₹28.7 cr (₹34 cr a year earlier) on gross debt of ₹1,268 cr; the CFO puts the cost of borrowing at 7-7.5%. Forecast: 8% on average borrowings incl. leases, where borrowings follow the model's own net debt with Mar-26 cash and investments of ₹221 cr held flat: ₹961 / 558 / 276 cr at year-end (management: ~₹200 cr of term-loan repayment a year, gross ~₹1,000 cr and net ~₹800 cr in FY27); other borrowing costs ₹6.5 cr. Total ₹98 / 67 / 40 cr.",
+ "taxRate": [
+  14,
+  14,
+  14
+ ],
+ "_taxWhy": "Effective tax 7% / 9% / 12% / 16% in FY23-26 and 9.5% in Q1FY27. Ngon Coffee (Vietnam; ₹314 cr of profit in FY26 against ₹388 cr for the group) is exempt from Vietnamese corporate income tax on its main production income for the project's 50-year life from 2015; India pays normal rates/MAT (17.47% statutory in the reconciliation), including on dividends repatriated from Vietnam (₹162.8 cr in FY26, which lifted FY26). 14%: between Q1FY27 and FY26, assuming some repatriation each year.",
+ "payout": [
+  20,
+  20,
+  20
+ ],
+ "_payoutWhy": "₹5.75 a share for FY26 (interim ₹2.75 + final ₹3) = 19.8% of EPS; ₹5 for FY25 (21.5%).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.93,
+  "terminalGrowth": 5.5,
+  "years": 12,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 16.5,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Blended cost of capital ~12.1%: cost of equity 12.5% (beta 1.0: an exporter with commodity, currency and single-product risk) on ~92% equity and post-tax debt cost ~6.9% (8% × (1 − 14%)) on ~8% net debt at the 30-Sep market value. The engine discounts at the cost of equity, so beta is set at 0.93 to equal that rate (PLAYBOOK §7).",
+  "_tgWhy": "5.5%: global instant-coffee volumes grow low-to-mid single digits; CCL keeps taking share of the contract market and adds Indian branded sales; below nominal GDP.",
+  "_fadeGrowthWhy": "Revenue growth fades to 7% by FY39E.",
+  "_fadeMarginWhy": "EBITDA margin (before other income) 16.5%: FY24-26 average ~17% includes FX gains; more B2C at 5-6% dilutes.",
+  "_fadeCapexWhy": "Capex 3% of revenue (a brownfield block every few years; FY22-25 averaged ~13% during the expansion), depreciation 3%; working capital ~32% of revenue throughout."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Volume runs at the Q1FY27 pace (~18%), freeze-dried and small packs lift EBITDA per kg ~4% a year, capacity is added on time and Continental grows 30%.",
+   "fadeMarginTo": 17.5,
+   "segments": {
+    "b2b": {
+     "growthDelta": 3,
+     "marginDelta": 0.7
+    },
+    "b2c": {
+     "growthDelta": 5,
+     "marginDelta": 1
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Volume growth slows to ICRA's ~10% as clients 'wait and watch' and capacity tightens, the ₹78 cr FX gain does not recur and lower-margin contracts return (EBITDA per kg toward ₹125-130), and the brand's growth halves.",
+   "fadeMarginTo": 15,
+   "segments": {
+    "b2b": {
+     "growthDelta": -5,
+     "marginDelta": -1.5
+    },
+    "b2c": {
+     "growthDelta": -10,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 16.5,
+      "bull": 19,
+      "bear": 14.5
+     },
+     "why": "How the street values CCL: of the four notes standing on 30-Sep-2026 that disclose a method, two use P/E (Axis Securities 23x Jun'28E, Buy ₹1,425, 29-Jul-2026; IDBI Capital 25x FY28E, Hold ₹1,142, 28-Jul-2026), Choice uses a DCF that it cross-checks on P/E (Buy ₹1,420) and Keynote uses 21x FY27E EV/EBITDA (Buy ₹1,269, 14-May-2026). We apply P/E to Sep-28E EPS (½ FY28E + ½ FY29E). 16.5x = CCL's 23.1x median one-year-forward P/E since 1-Apr-2021 (house forwardMedian: every 5th weekly close, 58 points, Screener reported EPS and our FY27E-28E for the latest dates; 25th-75th percentile 20.0-26.3x; by forward year FY23 18.1x, FY24 26.6x, FY25 27.0x, FY26 22.3x, FY27E 22.5x, FY28E 23.1x; no trough years: forward EPS was never below half its prior three-year peak, the lowest ratio being 0.88x in FY24) times the FMCG set's five-year P/E move for names outside the set (−28.30%, PLAYBOOK §7c; our reproduction −28.30%; there is no listed instant-coffee peer with a usable history, and Tata Consumer's move of −24.7% is a sensitivity row) = 16.6x, rounded to the nearest half-turn. Exceptional items are immaterial (₹1 cr in FY26, nil before). Post-2023 windows with the peers' same-window moves are sensitivity rows (since Apr-2024: 22.5x x −29.0% = 16x). No blend with CCL's own move and no growth uplift. Bull 19x (75th percentile 26.3x x factor); bear 14.5x (25th percentile 20.0x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 11,
+      "bull": 12,
+      "bear": 10
+     },
+     "why": "Relative cross-check on enterprise value (Keynote's method). CCL's median one-year-forward EV/EBITDA since 1-Apr-2021 is 15.6x (same 58 weekly points; EV = price x 13.35 cr shares + net debt incl. leases from the last published balance sheet; EBITDA before other income, the next full year's; no trough years) times the FMCG set's five-year EV/EBITDA move (−27.90%; reproduction −27.90%) = 11.2x, rounded to 11x and applied to Sep-28E EBITDA less Sep-28E net debt. Bull 12x / bear 10x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage DCF at ~12.1% with 5.5% terminal growth; cross-check only."
+    }
+   ]
+  }
+ }
+}
