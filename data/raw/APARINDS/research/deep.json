@@ -1,0 +1,81 @@
+{
+ "asOf": "2026-09-30",
+ "street": {
+  "_note": "Latest note per broker found in our sources, dated on or before 30-Sep-2026. 'current' = published after the Q1FY27 results (24-Jul-2026).",
+  "brokers": [
+   { "broker": "PL Capital", "rating": "Accumulate", "tp": 14720, "method": "SoTP on P/E", "multiple": "40x conductors, 40x cables, 16x oils", "on": "Mar-28E", "date": "2026-07-25", "current": true, "eps": { "FY27E": 361.1, "FY28E": 403.7 },
+     "thesis": "Premium conductor mix (50%), Rs10,190 cr order book incl. Rs2,800 cr US/Europe utility orders, US data-centre cable approvals; Q1 oil margin from low-cost inventory; P/E 38.5x/34.4x FY27/28E at Rs13,889", "src": "https://plindia.com/ResReport/APR-25-7-26-PL.pdf (read in full)" },
+   { "broker": "Nomura", "rating": "Buy", "tp": 15400, "method": "n.d.", "multiple": null, "on": null, "date": "2026-07-24", "current": true,
+     "thesis": "Q1 EBITDA 48% above its estimate (oils); cables +29%, copper-cable exports to US data centres; total order book Rs10,200 cr +31%; 19% EBITDA CAGR FY26-29F; trades at 22x FY28 EV/EBITDA", "src": "https://www.tradingview.com/news/moneycontrol:19b4616ba094b:0-apar-industries-q1-beats-estimates-nomura-retains-buy-raises-target-price-to-rs-15-400/ (Moneycontrol summary; exact date not shown, published after the 24-Jul results)" },
+   { "broker": "ICICI Securities", "rating": "Buy", "tp": 12750, "method": "P/E", "multiple": "35x", "on": "FY28E", "date": "2026-02-26", "current": false,
+     "thesis": "Initiation: revenue CAGR ~18% FY26-28E; transmission and cable growth", "src": "Trendlyne research-reports list (https://trendlyne.com/research-reports/stock/88/APARINDS/apar-industries-ltd); ICICI Direct summary (35x FY28E)" },
+   { "broker": "Antique", "rating": "Buy", "tp": 10740, "method": "P/E", "multiple": "27x", "on": "FY28E", "date": "2025-12-17", "current": false,
+     "thesis": "Initiation: trades at a discount to cable peers; conductor premiumisation and cables growth", "src": "https://www.businesstoday.in/markets/stocks/story/stock-to-buy-apar-industries-shares-trade-at-discount-to-cable-peers-offer-20-upside-says-antique-506954-2025-12-17" },
+   { "broker": "Ventura", "rating": "Buy", "tp": 12508, "method": "n.d.", "multiple": null, "on": null, "date": "2025-11-10", "current": false, "thesis": "Long-term transmission and cables growth", "src": "Trendlyne research-reports list" }
+  ],
+  "superseded": "PL Capital Hold Rs13,309 (29-May-2026) and Accumulate Rs9,629 (16-Mar-2026); Nomura Buy Rs14,240 (1-Jun-2026, Business Upturn)"
+ },
+ "peers": {
+  "natural": ["POLYCAB", "KEI", "FINCABLES", "RRKABEL"],
+  "used": ["POLYCAB", "KEI", "FINCABLES", "HAVELLS", "BLUESTARCO", "WHIRLPOOL"],
+  "tnd": ["CGPOWER", "THERMAX", "LT", "CUMMINSIND", "KPIL", "TRITURBINE"],
+  "excluded": {
+   "APARINDS": "the company itself",
+   "RRKABEL": "listed Sep-2023: no five-year P/E history (sensitivity only, vs its median since Jan-2024)",
+   "VOLTAS": "trough earnings: FY26 EPS below half of FY25 (as in the Polycab and LG Electronics reports)",
+   "CROMPTON": "FY26 loss, no meaningful trailing P/E (as in the Polycab report)",
+   "LGEINDIA": "listed Oct-2025: no five-year history",
+   "KEC": "trough-distorted (FY23 EPS Rs6.85 vs Rs21.5-22.0 in FY20-21; BHEL set)"
+  },
+  "_why": "Brokers group Apar with the cable makers: PL applies the same 40x to Apar's conductor and cable profits as to cable companies, and Antique's initiation (Dec-2025) framed Apar as trading at a discount to cable peers. We therefore use the published cables set (POLYCAB.ctx.js: KEI, Finolex Cables widened with Havells, Blue Star, Whirlpool) and add Polycab itself, which becomes a usable peer here. The capital-goods / T&D set published by BHEL (CG Power, Thermax, L&T, Cummins, Kalpataru, Triveni Turbine) is shown as a sensitivity row, as is the narrow cables-only set (Polycab, KEI, Finolex)."
+ },
+ "ownership": {
+  "asOf": "Jun-2026", "promoters": 57.76, "fiis": 10.76, "diis": 23.02, "public": 8.47, "shareholders": 95279,
+  "named": "Kushal N. Desai 22.70% and Chaitanya N. Desai 22.70% (Mar-2026, AR FY26 note 16); the rest of the promoter stake sits with other family members and family trusts; no pledge. Mutual funds held 21.55% at Mar-2026 (PL Capital, 25-Jul-2026).",
+  "afterQip": "The Aug-2026 QIP added 4.2% to the share count, so the promoter stake falls to ~55.4% (Sep-2026 pattern filed in October; not used)",
+  "src": "BSE shareholding pattern via Screener.in; AR FY26", "published": "2026-07-21"
+ },
+ "industry": {
+  "demand": "India: the National Electricity Plan takes the transmission network from ~5 lakh to ~6.5 lakh circuit km and transformation capacity from 1,429 GVA to 2,354 GVA by 2032; inter-regional capacity from 120 GW to 143 GW by 2027 and 168 GW by 2032. FY26 added 113,000 MVA of transformation capacity (+30%), 11% short of the 126,000 MVA plan, and a record ~50 GW of non-fossil capacity. Data centres: 1.5-1.7 GW today, 5 GW (base) to 7-8 GW by 2030. HVDC links have been awarded to Hitachi Energy, GE and Siemens, for which Apar is the only transformer-oil supplier so far; conductor and oil orders follow in FY27-FY28 (all Q4FY26 call, 28-May-2026). US: utilities and data centres are spending heavily; ~70% of US conductor demand is reserved for local production, Apar competes in the ~30% import share (Q1FY27 call).",
+  "tariffs": "US Section 232: 50% duty on aluminium, rod and bare conductors, now assessed on the full product value; Section 301 for India appears to be 10%; base duty 2.5-5% (Q1FY27 call, 24-Jul-2026). US revenue +50% in FY26 despite tariffs, but -11.1% YoY in Q1FY27 (conductors -34%, cables +2.5%).",
+  "src": "Q4FY26 and Q1FY27 calls (BSE)"
+ },
+ "competition": [
+  { "who": "Domestic conductor makers", "what": "Adding capacity and pressing prices (Q4FY26 call); TBCB developers delayed conventional-conductor clearances when aluminium spiked (Q1FY27)" },
+  { "who": "Chinese conductor makers", "what": "Severe competition outside the US; Shanghai aluminium ~$330-360/t below LME (Q4FY26 call); conductor exports fell to 19% of the division in Q2FY25 (Q2FY25 update)" },
+  { "who": "Cable makers (Polycab, KEI, Finolex, R R Kabel, Havells)", "what": "Apar's cables are speciality-heavy (elastomeric, solar, railway, defence, data centres); its house wires (B2C/B2B) are small and new" },
+  { "who": "Transformer-oil rivals (global refiners and blenders)", "what": "Base oil bought ~65% on contract and ~35% spot; contract prices lag, so margins swing with gas oil (Q1FY27 call)" }
+ ],
+ "events": [
+  { "date": "2024-12-27", "what": "Stock at ~Rs10,050 (weekly close), then fell ~45% to ~Rs5,540 by late Mar-2025 on US tariff fears and a weak Q3FY25 (conductor EBITDA Rs29,593/MT)" },
+  { "date": "2026-05-28", "what": "Q4FY26: record revenue; FY27 capex raised to Rs1,500 cr" },
+  { "date": "2026-06-30", "what": "Board approves raising up to Rs2,500 cr" },
+  { "date": "2026-07-24", "what": "Q1FY27: EBITDA +63%, PAT +78%; stock up to 9.4% intraday to Rs14,685" },
+  { "date": "2026-08-13", "what": "QIP closes at Rs14,805 (Rs2,500 cr)" },
+  { "date": "2026-09-09", "what": "CARE upgrades the long-term rating to AA (Stable)" },
+  { "date": "2026-09-30", "what": "Close Rs17,384, up ~108% from Rs8,360 a year earlier" }
+ ],
+ "critiques": [
+  "Q1FY27 is not a run-rate: oil EBITDA of Rs329 cr (Rs25,482/KL) was a stock gain on contract-priced base oil when gas oil spiked; the division earned Rs84-105 cr a quarter in FY26. CARE (9-Sep-2026) calls it not sustainable and management would not say it repeats.",
+  "Conductor volume fell 6.7% in Q1FY27; the record Rs53,418/MT came from a 50% premium mix. Management's own medium-term guide is Rs35,000-36,000/MT plus tailwinds, a third below Q1.",
+  "LC acceptances are debt in all but name: Rs5,014 cr at Mar-2026 (Rs4,080 cr a year earlier) against Rs956 cr of borrowings; their interest (Rs253 cr) is 58% of finance cost. Cash from operations was 50% of EBITDA in FY26 (70% before tax, Screener) and negative in FY24.",
+  "The US is a policy market: 50% Section 232 duty on aluminium conductors, ~70% of US conductor demand reserved for local production, and US conductor revenue -34% in Q1FY27.",
+  "Equity issuance: two QIPs in three years (Nov-2023 Rs1,000 cr; Aug-2026 Rs2,500 cr) added ~9.5% to the share count; the second came at Rs14,805, 15% below the 30-Sep price.",
+  "The bull's point against us: the order book rose a third in a quarter, US data-centre and HVDC approvals widen the market, and the house rule includes FY22-FY23 when the stock traded at 4-7x forward earnings that nobody foresaw (EPS rose 2.5x in FY23)."
+ ],
+ "gaps": [
+  "Nomura's Q1FY27 note: only a Moneycontrol summary (no method, multiple or EPS; exact date not shown).",
+  "No post-Q1FY27 notes found from ICICI Securities, Antique, Ventura, Motilal Oswal, Nuvama, Axis or JM Financial; their latest notes predate the Q4FY26 and Q1FY27 results.",
+  "US revenue as a share of sales is not disclosed (growth rates only).",
+  "FY21-FY22 'Others' division EBITDA not published: statutory segment results used as a proxy (Rs3.5 cr / Rs4.5 cr).",
+  "Named institutional holders at Jun-2026 not available; promoter split is Mar-2026 (AR).",
+  "QIP deployment by 30-Sep-2026 not known at the as-of date (the monitoring report for the September quarter was filed later and is not used).",
+  "Oil-division prices and margins after June 2026: no company data before Q2FY27 results."
+ ],
+ "conflicts": [
+  "Q1FY27 oil provision: Rs93 cr (earnings-call update) vs 'approximately Rs94 cr' (transcript); we use Rs93 cr.",
+  "Screener FY26 EBITDA Rs1,922 cr (annual) vs Rs1,865 cr summing the four quarters; Screener FY26 interest Rs474 cr vs Rs437 cr reported (forex reclassification). The engine uses Screener annual figures.",
+  "Inventories at Mar-2026: Rs3,186 cr (CARE) vs Rs4,153 cr (Screener balance sheet); we use Screener.",
+  "Q3FY26 company EBITDA: Rs483 cr (Q3 update) vs Rs484 cr (Q4 update comparatives)."
+ ]
+}
