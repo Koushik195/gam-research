@@ -120,7 +120,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - A27 · published (A, 1-Dec-2026) · RADICO published (SELL, 3,100), COLPAL published (HOLD, 1,720), PATANJALI published (BUY, 480), UBL published (BUY, 1,810), GODFRYPHLP published (SELL, 680)
 - A28 · published (A, 3-Dec-2026) · GILLETTE published (HOLD, 7,340), AWL published (BUY, 225), ABDL published (SELL, 590), EMAMILTD published (HOLD, 430), ZYDUSWELL published (SELL, 420)
 - A29 · published (A, 7-Dec-2026) · HONASA published (SELL, 310), BALRAMCHIN published (BUY, 845), LTFOODS published (SELL, 220), CCL published (SELL, 890), DOMS published (BUY, 2,720)
-- A30 · in progress (A, 7-Dec-2026) · EIDPARRY
+- A30 · published (A, 8-Dec-2026) · EIDPARRY published (BUY, 840)
 
 ### Information Technology (18)
 

@@ -1,0 +1,377 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for EID Parry (India), consolidated, Rs crore. History is attributable to EID shareholders (Screener Net Profit replaced by Profit for EPS, tools/authoring/EIDPARRY.patch.js). The consolidated P&L is built from four blocks that sum to reported revenue and EBITDA: Coromandel International (100%, from our published Coromandel model), EID standalone sugar + cogeneration + distillery, consumer products, and a residual (nutraceuticals, corporate costs, the closed refinery). Numbers below are written by tools/authoring/EIDPARRY.mult.js from the operating build in tools/authoring/EIDPARRY.build.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "cil",
+   "name": "Coromandel International (100%)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 31480,
+   "growth": [
+    12.519,
+    8.862,
+    7.741
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    9.164,
+    10.851,
+    11.154
+   ],
+   "hist": {
+    "driver": "cilRev",
+    "revenue": "cilRev",
+    "adjEbitda": "cilEbitda"
+   },
+   "_why": "Fertilisers (phosphatic DAP/NPK, single super phosphate), crop protection, retail; 55.58%-owned listed subsidiary, consolidated line by line.",
+   "_revWhy": "Revenue and EBITDA are our published Coromandel model (SELL, target Rs1,310, 30-Sep-2026) unchanged.",
+   "_marginWhy": "Coromandel EBITDA margin from our Coromandel model."
+  },
+  {
+   "key": "sugar",
+   "name": "Sugar, distillery & cogeneration (EID standalone)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2480.52,
+   "growth": [
+    0.859,
+    4.168,
+    3.979
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    5.258,
+    6.902,
+    8.063
+   ],
+   "hist": {
+    "driver": "sugarRev",
+    "revenue": "sugarRev",
+    "adjEbitda": "sugarEbitda"
+   },
+   "_why": "Six sugar plants (40,800 TCD: Nellikuppam, Pugalur, Sankili in TN/AP; Haliyal, Bagalkot, Ramdurg in Karnataka), 582 KLPD of distilleries, 140 MW cogeneration.",
+   "_revWhy": "External revenue = sugar (cane crushed x sugar sold x realisation) + alcohol (volume x realisation) + exported power.",
+   "_marginWhy": "EBITDA bridge from FY26 (Rs94.8 cr): sugar price, FRP, alcohol price and volume, crush, power tariff, fixed-cost savings."
+  },
+  {
+   "key": "cpd",
+   "name": "Consumer products (Parry's brand)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 607.15,
+   "growth": [
+    -30.824,
+    14.286,
+    14.583
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    -9.524,
+    -2.083,
+    1.818
+   ],
+   "hist": {
+    "driver": "cpdRev",
+    "revenue": "cpdRev",
+    "adjEbitda": "cpdEbitda"
+   },
+   "_why": "Branded sweeteners (white, brown, jaggery, sugar-free), rice, dals and millets under the Parry's brand in south India (2 lakh+ outlets).",
+   "_revWhy": "Revenue falls in FY27 as low-margin commodity sugar retail is exited (Q1FY27 Rs94 cr vs Rs188 cr), then grows ~14%.",
+   "_marginWhy": "Losses narrow towards the quarterly breakeven management targets in 4-5 quarters (Q1FY27 call)."
+  },
+  {
+   "key": "oth",
+   "name": "Nutraceuticals, corporate & refinery (residual)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 3966.3,
+   "growth": [
+    -93.949,
+    10.417,
+    9.434
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    8.333,
+    -4.528,
+    -3.103
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbitda"
+   },
+   "_why": "Consolidated revenue and EBITDA less the three blocks: the Kakinada refinery (PSRIPL, closed 31-Mar-2026; FY26 revenue Rs3,814 cr), nutraceuticals (Parry Nutraceuticals, US Nutraceuticals/Valensa), EID corporate costs and consolidation differences.",
+   "_revWhy": "From FY27 revenue is consolidated nutraceuticals only (Q1FY27 Rs61 cr; FY26 Rs200 cr).",
+   "_marginWhy": "Nutraceuticals EBITDA (steady-state 12-15% margin, call) less ~Rs45 cr of corporate costs; Q1FY27 +Rs31 cr included refinery wind-down sales."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Corporate costs not in any block (inside the residual)",
+ "_unallocWhy": "Unallocated corporate costs and eliminations are inside the residual block, defined so that the four blocks sum to reported consolidated revenue and EBITDA.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1010,
+  710,
+  710
+ ],
+ "depRateOnGrossBlock": 6.78,
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Other income is built from its parts (Coromandel's from our Coromandel model plus EID's own sourced items) and entered separately.",
+ "otherIncome": [
+  244,
+  301,
+  422
+ ],
+ "interest": [
+  490,
+  452,
+  450
+ ],
+ "_interestLabel": "Interest (Coromandel + EID)",
+ "taxRate": [
+  62.7,
+  61.2,
+  60.2
+ ],
+ "payout": [
+  0,
+  3,
+  5
+ ],
+ "_payoutWhy": "EID paid no dividend for FY25 and FY26 (standalone losses after the refinery write-downs; AR FY26 ten-year table: 1100% FY22, 950% FY23, 400% FY24, nil FY25-26). With Coromandel dividends of Rs178-272 cr a year and the refinery gone, the standalone books return to profit in FY27E-28E; we assume a token resumption: 3% of consolidated EPS in FY28E (~Rs2 a share) and 5% in FY29E (~Rs4).",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Sugar prices hold near the Aug-2026 level (Rs45/kg) while the FRP rises ~3% a year, distillery prices recover and consumer products break even by FY28; the market values sugar like its listed peers' 75th-percentile history (14.5x) and EID's discount narrows to its 25th percentile since 2021 (46.9%). Coromandel stake held at its 30-Sep-2026 price.",
+   "segments": {
+    "sugar": {
+     "marginDelta": 1.5
+    },
+    "cpd": {
+     "marginDelta": 3
+    },
+    "cil": {
+     "marginDelta": 1.1
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Sugar prices fall back to ~Rs40/kg once the new season's crush arrives while the FRP keeps rising, Tamil Nadu cane stays short and consumer products keep losing money; sugar valued at peers' 25th-percentile history (9.5x) and the discount at its 75th percentile since 2021 (53.9%). Coromandel stake still at its 30-Sep-2026 price: the bigger downside, Coromandel falling to our Rs1,310 target, is a separate sensitivity.",
+   "segments": {
+    "sugar": {
+     "marginDelta": -2.5
+    },
+    "cpd": {
+     "marginDelta": -3
+    },
+    "cil": {
+     "marginDelta": -1.4
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Coromandel International: 55.58% stake at market",
+    "adj": {
+     "base": 28827,
+     "bull": 28827,
+     "bear": 28827
+    },
+    "metricLabel": "16.40 cr shares x Rs1,758.20 (NSE close, 30-Sep-2026)",
+    "note": "16,39,55,580 shares after selling 15,00,000 on 10-Mar-2026 at Rs1,991 (AR FY26). Held at market in every case; our own Coromandel target (Rs1,310) is a sensitivity."
+   },
+   {
+    "name": "Sugar, distillery & cogeneration (EID standalone)",
+    "seg": "sugar",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) x EV/EBITDA",
+    "multiple": {
+     "base": 11.5,
+     "bull": 14.5,
+     "bear": 9.5
+    },
+    "note": "No broker discloses a value for EID's sugar business, and EID has no traded history of it on its own, so the anchor is the sugar peers' own five-year history (house sugar peer set). Peer-median five-year EV/EBITDA (30-Sep-2021 to 30-Sep-2026): Triveni Engineering 8.1x, Dalmia Bharat Sugar 7.2x, Dhampur Sugar Mills 7.3x, Balrampur Chini 13.3x: median 7.7x; times (1 + the set's five-year EV/EBITDA move, +47.1%: TRIVENI +69.1%, DALMIASUG +33.3%, DHAMPURSUG +32.9%, BALRAMCHIN +60.9%) = 11.3x, rounded to 11.5x. Bull 14.5x (peer-median 75th percentile 9.9x x factor), bear 9.5x (25th percentile 6.5x x factor). Applied to Sep-28E EBITDA (sugar, cogeneration and distillery; exceptional items sit below EBITDA)."
+   },
+   {
+    "name": "Consumer products: book less losses to breakeven",
+    "adj": {
+     "base": 68,
+     "bull": 83,
+     "bear": 43
+    },
+    "metricLabel": "Segment net assets ~Rs96 cr (AR FY26 note 46) less PV of losses from Oct-2026 to breakeven (base Rs28 cr, bull Rs13 cr, bear Rs53 cr)",
+    "note": "Loss-making start-up brand (FY26 result -Rs108.5 cr): valued at book less the losses still to come, not on a multiple."
+   },
+   {
+    "name": "Nutraceuticals (book)",
+    "adj": {
+     "base": 184,
+     "bull": 184,
+     "bear": 184
+    },
+    "metricLabel": "Segment assets Rs270 cr less segment liabilities Rs86 cr (AR FY26 consolidated note 41)",
+    "note": "Small (FY26 revenue Rs200 cr, EBITDA ~Rs27 cr): at book, ~7x FY26 EBITDA."
+   },
+   {
+    "name": "Indian Potash and other investments (book)",
+    "adj": {
+     "base": 433,
+     "bull": 433,
+     "bear": 433
+    },
+    "metricLabel": "Indian Potash 12.11 lakh shares Rs400 cr at fair value (half held for sale) + other unlisted holdings and Parry Infrastructure ~Rs33 cr",
+    "note": "EID consolidated investments less Coromandel's at Mar-26."
+   },
+   {
+    "name": "Kakinada refinery (PSRIPL): nil",
+    "adj": {
+     "base": 0,
+     "bull": 0,
+     "bear": 0
+    },
+    "metricLabel": "Closed 31-Mar-2026; accounts on a realisable basis; SEZ land and plant sale not yet priced",
+    "note": "Any sale proceeds are upside."
+   },
+   {
+    "name": "Less: net debt outside Coromandel (Mar-26)",
+    "adj": {
+     "base": -1207,
+     "bull": -1207,
+     "bear": -1207
+    },
+    "metricLabel": "EID consolidated borrowings Rs3,528 cr - cash Rs1,309 cr, less Coromandel's (Rs1,506 cr - Rs494 cr)",
+    "note": "Includes the refinery's bank debt that EID settled in Q1FY27 (Rs610 cr equity + Rs55 cr loan). Standalone gross debt ~Rs1,130 cr at Jun-26 (Q1FY27 call)."
+   },
+   {
+    "name": "Less: remaining refinery support commitment",
+    "adj": {
+     "base": -65,
+     "bull": -65,
+     "bear": -65
+    },
+    "metricLabel": "Rs65 cr of the Rs130 cr committed to PSRIPL still to be paid \"as needed\" (Q1FY27 call)",
+    "note": "Closure costs and creditors."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -15540,
+     "bull": -14877,
+     "bear": -15888
+    },
+    "metricLabel": "Discount x look-through value (base 50.9%, bull 46.9%, bear 53.9%)",
+    "note": "Median / 25th / 75th percentile of EID's own discount at 21 quarter-ends since Jun-2021 (see Valuation)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "No broker that discloses a method was found in the two years to 30-Sep-2026 (coverage is thin and mostly technical); the last fundamental notes we could read (Axis Direct, 2017) used a sum of the parts with Coromandel at a holding-company discount. Over 90% of the look-through value is one listed stake, so a sum of the parts less EID's own historical discount is the natural frame; a thin-coverage P/E default would just re-price Coromandel through EID's consolidated EPS."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on consolidated EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 14.4,
+      "bull": 20.2,
+      "bear": 10.6
+     },
+     "why": "Relative cross-check. EID's own one-year-forward P/E median since Apr-2021 on EPS before exceptional items (FY25 +Rs583 cr and FY26 -Rs208 cr after tax are material): 14.4x (reported EPS: 10.9x; trough years left out: none). No sugar factor: EID's consolidated EPS is ~95% Coromandel. Bull/bear = 75th/25th percentile."
+    }
+   ]
+  }
+ },
+ "_derived": {
+  "stakeValue": 28827,
+  "e28": 199.2,
+  "rev28": 2657.9,
+  "ltv": {
+   "base": 30531,
+   "bull": 31721,
+   "bear": 29476
+  },
+  "disc": {
+   "base": 50.9,
+   "bull": 46.9,
+   "bear": 53.9
+  },
+  "mult": {
+   "base": 11.5,
+   "bull": 14.5,
+   "bear": 9.5
+  },
+  "cpd": {
+   "base": 68,
+   "bull": 83,
+   "bear": 43
+  }
+ },
+ "_peHist": {
+  "reported": 10.9,
+  "preExc": 14.4,
+  "all": 10.9,
+  "trough": [],
+  "p25": 10.6,
+  "p75": 20.2,
+  "n": 58
+ }
+}
