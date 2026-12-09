@@ -1,0 +1,106 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "_rule": "Defence / aerospace peer set as set by HAL (top of HAL.ctx.js, 04-Dec-2026): HAL, BEL, BDL, MAZDOCK, GRSE, SOLARINDS, MIDHANI; BDL excludes itself. Excluded as in HAL: COCHINSHIP, BEML (trough-distorted), DATAPATTNS (listed Dec-2021). Sector move = median over the set (excluding BDL) of trailing P/E at the 30-Sep-2026 close vs the five-year median (from 30-Sep-2021); `node tools/authoring/sector-factor.js --set HAL,BEL,BDL,MAZDOCK,GRSE,SOLARINDS,MIDHANI --exclude BDL` gives +11.65%.",
+  "set": ["HAL", "BEL", "MAZDOCK", "GRSE", "SOLARINDS", "MIDHANI"],
+  "excluded": {
+   "COCHINSHIP": "trough-distorted: FY23 EPS Rs 11.6 against Rs 21-23 in FY21-22 (P/E up to 95x inside the window)",
+   "BEML": "trough-distorted: FY26 EPS Rs 17.0 against Rs 35.1 in FY25; loss-making quarters; defence a minority of sales",
+   "DATAPATTNS": "listed 24-Dec-2021: no full five-year P/E history",
+   "BDL": "the company itself"
+  }
+ },
+ "ownership": {
+  "asOf": "Jun-2026", "promoter": 74.93, "fii": 1.69, "dii": 11.53, "public": 11.85, "others": 0, "shareholders": 560750,
+  "named": [
+   ["President of India (Government of India)", 74.93, "Mar-2026"],
+   ["Life Insurance Corporation of India", 1.71, "Mar-2026"],
+   ["Motilal Oswal Large and Midcap Fund", 0.87, "Mar-2026"],
+   ["NPS Trust (SBI Pension Fund scheme)", 0.87, "Mar-2026"],
+   ["HDFC Defence Fund", 0.82, "Mar-2026"],
+   ["SBI Life Insurance", 0.58, "Mar-2026"],
+   ["HDFC Balanced Advantage Fund", 0.57, "Mar-2026"],
+   ["Nippon India Small Cap Fund", 0.42, "Mar-2026"],
+   ["Vanguard Total International Stock Index Fund", 0.37, "Mar-2026"],
+   ["Vanguard Emerging Markets Stock Index Fund", 0.35, "Mar-2026"]
+  ],
+  "trend": "Government 74.93% since the FY21 offer for sale (87.75% after the 2018 IPO). Foreign funds 3.77% (Jun-2025) to 1.69% (Jun-2026); Indian institutions 11.53%; shareholders 2.06 lakh (Dec-2023) to 5.61 lakh (Jun-2026).",
+  "ofsNote": "there was no BDL offer for sale or DIPAM statement about one between Apr-2026 and 30-Sep-2026; at 74.93% the government could sell up to ~24 percentage points and keep control.",
+  "src": "AR FY26 corporate governance report (top ten shareholders at 31-Mar-2026); BSE shareholding pattern Jun-2026 via Screener.in"
+ },
+ "critiques": [
+  ["Execution, not orders, is the constraint: revenue fell 27% in FY26 with a record order book, and BDL has missed its execution targets seven years running.", "Goldman Sachs (Jun-2026), Nuvama, MOSL"],
+  ["BDL integrates other people's subsystems: late radars (Akash) and seekers (Astra) from outside vendors stopped deliveries; importing seekers raises cost.", "MOSL (May/Aug-2026), ICICI Securities (May-2026)"],
+  ["Margins are thin for a near-monopoly: EBITDA margin 9-14% in FY25-26; import content and bought-out parts rise.", "Goldman Sachs, Elara (Aug-2026)"],
+  ["Private companies are entering missiles; BDL's DRDO-licensed franchise is not guaranteed for the next generation.", "Elara (Aug-2026), Nuvama"],
+  ["Other income made 75% of FY26 pre-tax profit; at 78x trailing earnings the stock prices a recovery that has not yet shown up.", "GAM"]
+ ],
+ "moat": [],
+ "stockEvents": [
+  { "date": "2018-03-23", "event": "Listed (government IPO)" },
+  { "date": "2021-03", "event": "Government offer for sale during FY21; stake 74.93% at Mar-2021" },
+  { "date": "2024-05-24", "event": "1:2 share split (record date); stock up ~45% in the six days before" },
+  { "date": "2026-05-28", "event": "Q4FY26: revenue −27% for the year; several brokers cut to Neutral/Reduce" },
+  { "date": "2026-08-14", "event": "Q1FY27: revenue +131% on Akash deliveries" },
+  { "date": "2026-09-28", "event": "56th AGM" }
+ ],
+ "industry": {
+  "title": "Industry: a bigger capital budget, air defence at the top of the list, and private companies at the door",
+  "p1": "India's Ministry of Defence was allocated ₹7,84,678 cr for 2026-27 (+15.2%), of which capital outlay was ₹2,19,306 cr (+21.8%) and modernisation ₹1,85,467 cr (+24.6%), with 75% of modernisation (₹1,39,100 cr) earmarked for domestic industry (IDSA, 13-Feb-2026). Missiles and air defence sit high on the list after an FY25 operation in which, BDL says, its products \"proved their mettle\" in live use (AR FY26). The Defence Acquisition Council approved ~₹52,000 cr of proposals on 3-Jul-2026 including MRSAM, VSHORADS and the MPATGM anti-tank missile (MOSL, 14-Aug-2026). In FY25 the ministry signed a record 193 contracts worth ₹2,09,050 cr, 177 with Indian companies (AR FY26 MD&A).",
+  "rows": [
+   ["MoD total allocation, 2026-27 BE", "₹7,84,678 cr (+15.2%)", "IDSA, 13-Feb-2026"],
+   ["Capital outlay", "₹2,19,306 cr (+21.8%)", "IDSA, 13-Feb-2026"],
+   ["Modernisation for domestic industry", "₹1,39,100 cr (75% of ₹1,85,467 cr)", "IDSA, 13-Feb-2026"],
+   ["Contracts signed by MoD in FY25", "193 worth ₹2,09,050 cr; 177 with Indian firms", "AR FY26 MD&A 1.4"],
+   ["DAC approvals (AoN), 3-Jul-2026", "~₹52,000 cr incl. MRSAM, VSHORADS, MPATGM", "MOSL, 14-Aug-2026"],
+   ["Self-reliance target", "70% of defence equipment made in India by 2027; private share of production to 50% (from 23%)", "AR FY26 MD&A 1.4"]
+  ],
+  "p2": "BDL is the government's missile production house: DRDO designs (Akash, Astra, Nag, Helina, QRSAM) and licensed foreign missiles (Milan 2T, Konkurs-M, Invar) are given to it to build, mostly on nomination. That is changing at the edges. The government wants private industry to supply half of defence production; Elara (Aug-2026) and Nuvama name private entry into missiles as a risk, and Bharat Electronics, a sister PSU, is the system integrator for several air-defence programmes in which BDL supplies the missile. Exports are the other lever: ₹1,270 cr in FY25 but ₹702 cr in FY26, with only ₹417 cr of export orders in hand at Mar-2026.",
+  "tailwind": [
+   ["Bigger capital budget", "Yes", "Capital outlay ₹2,19,306 cr in FY27 BE (+21.8%); 75% of modernisation for Indian industry.", "Funds BDL's orders and advances."],
+   ["Air-defence priority", "Yes, in orders", "Order book ₹19,434 cr (Mar-24) to ₹26,176 cr (Mar-26); QRSAM (~₹10,000-12,000 cr BDL share) awaiting Cabinet approval.", "Visibility for 4-5 years."],
+   ["Faster deliveries", "Not yet", "Revenue −27% in FY26; Q1FY27 ₹572 cr against a plan for ~₹1,300 cr of Akash alone.", "The tailwind is stuck at clearances and vendor parts."],
+   ["Exports", "Fading for now", "₹1,270 cr (FY25) → ₹702 cr (FY26); export order book ₹417 cr.", "Management wants 25% of revenue by FY31; nothing signed to show it."],
+   ["Private-sector opening", "Against BDL", "Policy target of 50% private share in production.", "Erodes nomination for the next generation of missiles."]
+  ]
+ },
+ "gaps": [
+  "Company primer (primers/bharat-dynamics.html) returns 404 on the live site (checked 9-Dec-2026); not used.",
+  "No Q4FY26 or Q1FY27 earnings-call transcript read; management commentary taken from broker notes (MOSL, ICICI Securities, ICICI Direct) dated May-Aug 2026.",
+  "AGM (28-Sep-2026) remarks known only from aggregator reports (psuconnect, whalesbook): FY27 revenue ~₹5,500 cr, ₹10,000 cr by FY2029-30, new CMD approved. Medium confidence; not used in forecasts.",
+  "Goldman Sachs (Sell, ₹1,275, 25-Jun-2026), Antique (Buy, ₹1,558, 1-Jun-2026) and DAM Capital (Buy, ₹1,415, ~29-May-2026) known only from press; valuation methods not disclosed.",
+  "Revenue by programme (Akash, Astra, ATGMs, torpedoes) is not disclosed (segment-reporting exemption).",
+  "Order book at 30-Jun-2026 (~₹26,500 cr) from ICICI Direct, not a company filing.",
+  "The FY25 onerous-contract provision (₹141 cr) relates to a contract 'aimed at gaining exposure to niche technology' with 'a leading defence manufacturer'; the counterparty is not named.",
+  "Screener's share count (FY26 profit ÷ EPS, 36.62 cr) is 0.1% below the actual 36.66 cr; left unpatched (effect on EPS and target < ₹2)."
+ ],
+ "conflicts": [
+  "FY27 revenue: ~₹4,500 cr at 14-15% margin (MOSL's account of the Q4 call, 28-May-2026) vs ~₹5,500 cr (AGM press reports, 28-Sep-2026). We forecast ₹4,500 cr.",
+  "₹10,000 cr revenue target: 'by FY31E' (ICICI Direct, 18-Aug-2026) vs 'by FY2029-30' (AGM press reports).",
+  "Trade receivables at Mar-2026: ₹423 cr (Screener) vs ₹727 cr (company presentation; includes other receivables).",
+  "Nuvama (28-Aug-2026) cites a ₹22,600 cr backlog vs ₹26,176 cr in the AR (Mar-2026) and ~₹26,500 cr (ICICI Direct, Jun-2026).",
+  "ICICI Securities: a ₹1,225 target reported by TopNews is from a 16-Nov-2026 note (after our as-of date) and is not used."
+ ],
+ "street": {
+  "_note": "Latest note per broker dated 1-Apr to 30-Sep-2026; current = standing on 30-Sep-2026. ICICI Direct (retail) and ICICI Securities (institutional) are separate desks.",
+  "brokers": [
+   { "broker": "Choice Institutional", "date": "2026-08-16", "rating": "BUY", "tp": 1600, "method": "P/E", "multiple": "40x", "on": "FY28E", "current": true, "eps": { "FY27E": 24.1, "FY28E": 39.8 }, "thesis": "Recovery from a low FY26 base; QRSAM the trigger (6-7 year execution); MRSAM, Astra, Akash-NG, VL-SRSAM, Nag/Helina add streams", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/99e38e36_research-report%20-%202026-08-18T091053.571.pdf", "srcType": "broker PDF" },
+   { "broker": "ICICI Direct", "date": "2026-08-18", "rating": "BUY", "tp": 1585, "method": "P/E", "multiple": "50x", "on": "FY28E", "current": true, "eps": { "FY27E": 23.2, "FY28E": 31.7 }, "thesis": "Akash deliveries resumed after clearances; order book ~Rs 26,500 cr (9.6x TTM revenue); revenue CAGR ~60% FY26-28E", "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_bharatdynamics_coupdate_aug26.pdf", "srcType": "broker PDF" },
+   { "broker": "Antique", "date": "2026-06-01", "rating": "BUY", "tp": 1558, "method": null, "multiple": null, "on": null, "current": true, "eps": null, "thesis": "Deferred deliveries, not weak demand; ~6 years of visibility; expects ~Rs 20,000 cr of FY27 wins incl. QRSAM", "src": "https://www.businesstoday.in/ (1-Jun and 12-Jun-2026)", "srcType": "press (Business Today)" },
+   { "broker": "DAM Capital", "date": "2026-05-29", "rating": "BUY", "tp": 1415, "method": null, "multiple": null, "on": null, "current": true, "eps": null, "thesis": "Supply issues ease by Q2FY27", "src": "multibagg.ai summary (29-May-2026)", "srcType": "press summary; low-medium confidence" },
+   { "broker": "Elara", "date": "2026-08-16", "rating": "REDUCE", "tp": 1360, "method": "P/E", "multiple": "38x", "on": "Jun-28E", "current": true, "eps": { "FY27E": 25.8, "FY28E": 34.6 }, "thesis": "Q1 revenue 19% below estimate; margin pressure; private entry into missiles", "src": "https://insights.dsij.in/markets/reports/report-details/bharat-dynamics-ltd/45296", "srcType": "DSIJ summary of broker note; EPS from PAT ÷ 36.65 cr shares" },
+   { "broker": "ICICI Securities", "date": "2026-05-29", "rating": "ADD", "tp": 1360, "method": "P/E", "multiple": "40x", "on": "FY28E", "current": true, "eps": { "FY27E": 24.8, "FY28E": 34.0 }, "thesis": "Akash deliveries stalled on clearances; strong orders, all eyes on execution (downgraded from Buy)", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-05/17800325010.04483400.pdf", "srcType": "broker PDF" },
+   { "broker": "Goldman Sachs", "date": "2026-06-25", "rating": "SELL", "tp": 1275, "method": null, "multiple": null, "on": null, "current": true, "eps": null, "thesis": "Seven straight years of missed execution targets; inventory +75%; more bought-out content; Helina revenue only from FY28", "src": "multibagg.ai summary (25-Jun-2026)", "srcType": "press summary; medium confidence" },
+   { "broker": "Motilal Oswal", "date": "2026-08-14", "rating": "NEUTRAL", "tp": 1270, "method": "P/E", "multiple": "42x", "on": "Sep-28E", "current": true, "eps": { "FY27E": 18.2, "FY28E": 26.7 }, "thesis": "Q1 beat as Akash restarted; import and vendor dependence keeps delay and margin risk", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/58d4e87c_BDL-20260814-MOFSL-RU-PG010.pdf", "srcType": "broker PDF" },
+   { "broker": "Nuvama", "date": "2026-08-28", "rating": "REDUCE", "tp": 1150, "method": "P/E", "multiple": "40x", "on": "FY28E", "current": true, "eps": null, "thesis": "Growth as Advanced Akash ramps up, but competition, margin pressure and execution uncertainty", "src": "https://www.businesstoday.in/markets/stocks/story/bel-solar-industries-shares-remain-nuvamas-top-defence-picks-heres-what-it-said-on-bdl-data-patterns-hal-551968-2026-08-28", "srcType": "press (Business Today); method from its 29-May-2026 note" }
+  ],
+  "consensus": [
+   { "item": "Simple median of nine broker targets in this file", "value": "Rs 1,360 (range 1,150-1,600); 4 Buy, 1 Add, 1 Neutral, 3 Reduce/Sell", "date": "notes dated <= 2026-09-30", "src": "derived", "confidence": "high for the PDFs, medium for press-only targets" }
+  ],
+  "notes": [
+   "Superseded in the window: MOSL 28-May-2026 Neutral TP 1,150 (42x Jun-28E); Elara 3-Jun-2026 Accumulate TP 1,315 (38x Mar-28E); Nuvama 29-May-2026 downgrade Buy 1,900 -> Reduce 1,150 (40x FY28E, EPS cut 48%/40%); Choice previous TP 1,500; Goldman 1,375 -> 1,260 after Q4, then 1,275.",
+   "All six brokers that disclose a method use P/E (38-50x, median 40x) on FY28E, Jun-28E or Sep-28E earnings. None uses EV/EBITDA or DCF as the primary method.",
+   "Not found for 2026: Kotak, JM Financial, PL Capital, HDFC Securities, Axis, BOB Caps, Anand Rathi, Jefferies, Nomura, Citi, CLSA, Morgan Stanley, Emkay."
+  ]
+ }
+}
