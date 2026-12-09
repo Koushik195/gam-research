@@ -1,0 +1,206 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore",
+ "industry": {
+  "demand": "Industrial capex in India held up through Q1FY27: manufacturing PMI 54.7 (Apr), 55.0 (May), 54.2 (Jun-2026) (Q1FY27 presentation). Thermax's order book spans chemicals (17-18%), engineering (13%), metals and mining (11%), F&B (10%), pharma and power; data centres became a new sector in FY26 (Q1FY27 presentation). India has turned back to thermal power: \"one of our biggest pipelines is from thermal, not only supercritical, even subcritical captive power plants\" (Q1FY27 call).",
+  "cost": "Input costs rose after the West Asia conflict: steel plate prices jumped ~18% in two months (Rs52-53 to Rs61+ a kg), structural steel, tubes and non-ferrous metals hardened, freight to the Middle East spiked and the rupee weakened (Q1FY27 call and presentation). Projects carry back-to-back buying; the products business has shorter cover and takes the hit (Q4FY26 call).",
+  "green": "Bio-CNG: the government target is 5,000 plants against ~150 operating, most earning low returns; an expected 20-30% price increase and blending mandates could revive ordering (Q1FY27 call). Green methanol: SECI tenders for port bunkering; Thermax's Kandla project uses its own syngas-to-methanol technology. Hydrogen: alkaline (HydrogenPro) and SOEC (Ceres Power) partnerships; first order expected, SOEC demo plant by end-FY27 (Q1FY27 call).",
+  "dataCentres": "Data centres touch four businesses: absorption and hybrid cooling (the most differentiated; \"maximum one to two\" global competitors; MoUs with two US solution providers), boiler pressure parts for gas-fired captive power in the US (a Rs400 cr+ order in Q1FY27), raw-water treatment and treatment chemicals (standard, competitive) (Q1FY27 call).",
+  "src": "q1ppt, q1call, q4call (company.json src)"
+ },
+ "peers": {
+  "set": "Electrical-equipment / capital-goods set written by BHEL at the top of tools/authoring/BHEL.ctx.js (04-Dec-2026): CGPOWER, THERMAX, LT, CUMMINSIND, KPIL, TRITURBINE. Thermax excludes itself; BHEL was tested as an addition and fails the distortion test (FY21 loss; FY24 EPS Rs0.81 vs Rs1.88 in FY22-23, i.e. a trough year; 34 negative P/E points since 2021), as BHEL.ctx.js and CGPOWER.ctx.js record. Base move = median of CGPOWER, LT, CUMMINSIND, KPIL, TRITURBINE.",
+  "moves5y": {
+   "CGPOWER": 26.7,
+   "LT": -9.5,
+   "CUMMINSIND": 28.5,
+   "KPIL": -20,
+   "TRITURBINE": -10.5,
+   "median": -9.5
+  },
+  "excluded": "ABB (broken Screener P/E series), SIEMENS (energy demerger, 18-month year), POWERINDIA (trough), GVT&D (losses FY22-23), SCHNEIDER (FY21 loss), BHEL (loss/trough), ENRIN (listed Jun-2025), KEC (trough): see BHEL.ctx.js.",
+  "closest": "No listed Indian company matches Thermax's mix. Brokers compare it with capital-goods names (L&T, Cummins, Triveni Turbine, BHEL, ISGEC) for boilers and projects, and with chemicals peers for resins.",
+  "src": "node tools/authoring/sector-factor.js --set CGPOWER,THERMAX,LT,CUMMINSIND,KPIL,TRITURBINE --exclude THERMAX (Screener P/E series to 30-Sep-2026)"
+ },
+ "street": {
+  "_note": "Latest note per broker published on or before 30-Sep-2026. Notes after the as-of date (Kotak 9-Oct, MOSL Nov, later Investing.com rows) are excluded. EPS as disclosed; MOSL and PL use all 119.16 mn shares (same as our basis); ICICI Securities uses 112.7 mn shares net of employee-trust shares (its Rs93.4 FY28E = ~Rs88.4 on our basis).",
+  "brokers": [
+   {
+    "broker": "ICICI Securities",
+    "date": "2026-07-31",
+    "rating": "Buy",
+    "tp": 5140,
+    "method": "P/E",
+    "multiple": "55x",
+    "on": "FY28E",
+    "eps": {
+     "FY27E": 50.3,
+     "FY28E": 88.4
+    },
+    "epsNote": "Rs53.2 / Rs93.4 on 112.7 mn shares; converted",
+    "thesis": "Legacy issues near their end; backlog of Rs14,045 cr and US data-centre orders drive revenue +20.7% and PAT +17.3% a year FY26-28E; EBITDA margin 8.0% / 10.5%. Reiterated on 3-Aug.",
+    "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_thermax_q1fy27.pdf"
+   },
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-08-01",
+    "rating": "Sell",
+    "tp": 4000,
+    "prior": 4300,
+    "method": "SOTP (P/E)",
+    "multiple": "40x core",
+    "on": "Sep-28E",
+    "eps": {
+     "FY27E": 56.8,
+     "FY28E": 88.8,
+     "FY29E": 109.3
+    },
+    "thesis": "Sharp miss (Rs91 cr overrun, Rs300 cr unshipped); FY27/28 EPS cut 20%/3%; revenue CAGR 19% and EBITDA margin to ~10.9% by FY29E; Sell on valuation and the risk of further legacy surprises.",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/69bec93c_MORNING_INDIA-20260803-MOFSL-MI-PG108.pdf"
+   },
+   {
+    "broker": "Prabhudas Lilladher",
+    "date": "2026-08-01",
+    "rating": "Reduce",
+    "tp": 3952,
+    "prior": 3969,
+    "method": "SOTP (P/E)",
+    "multiple": "40x core; Green at 5x P/B",
+    "on": "Mar-28E",
+    "eps": {
+     "FY27E": 58,
+     "FY28E": 76.1
+    },
+    "thesis": "Core (ex Green Solutions) PAT Rs1,072 cr at 40x Mar-28E plus Green Solutions book Rs841 cr at 5x P/B; FY27/28 EPS cut 13%/3%; execution and supply-chain risk near term.",
+    "src": "https://plindia.com/ResReport/TMX-1-8-26-PL.pdf"
+   },
+   {
+    "broker": "JM Financial",
+    "date": "2026-07-31",
+    "rating": "Sell",
+    "tp": 3075,
+    "method": "n.d.",
+    "multiple": "",
+    "on": "",
+    "thesis": "Order inflow Rs2,809 cr vs its Rs4,100 cr estimate; PAT 86% below its estimate.",
+    "src": "https://www.businesstoday.in/markets/stocks/story/thermax-share-price-sinks-16-most-since-april-2025-heres-why-target-prices-546436-2026-07-31"
+   },
+   {
+    "broker": "UBS",
+    "date": "2026-07-31",
+    "rating": "Buy",
+    "tp": 5600,
+    "method": "n.d.",
+    "multiple": "",
+    "on": "",
+    "thesis": "Buy maintained after Q1FY27 (BusinessToday).",
+    "src": "https://www.businesstoday.in/markets/stocks/story/thermax-share-price-sinks-16-most-since-april-2025-heres-why-target-prices-546436-2026-07-31"
+   },
+   {
+    "broker": "Kotak Institutional Equities",
+    "date": "2026-07",
+    "rating": "Sell",
+    "tp": 4250,
+    "prior": 4000,
+    "method": "n.d.",
+    "multiple": "",
+    "on": "",
+    "thesis": "Sell with fair value raised to Rs4,250 (aggregator).",
+    "src": "https://www.investing.com/equities/thermax-consensus-estimates",
+    "caveat": "aggregator; note date given as 8-Jul-2026, pre-Q1"
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2026-06",
+    "rating": "Buy",
+    "tp": 5930,
+    "method": "n.d.",
+    "multiple": "",
+    "on": "",
+    "thesis": "Pre-Q1FY27 (aggregator, 8-Jun-2026).",
+    "src": "https://www.investing.com/equities/thermax-consensus-estimates",
+    "caveat": "aggregator; pre-Q1"
+   },
+   {
+    "broker": "Geojit BNP Paribas",
+    "date": "2026-05-13",
+    "rating": "Accumulate",
+    "tp": 4965,
+    "method": "n.d.",
+    "multiple": "",
+    "on": "",
+    "thesis": "Post-Q4FY26 note (Trendlyne).",
+    "src": "https://trendlyne.com/research-reports/stock/1387/THERMAX/thermax-ltd"
+   },
+   {
+    "broker": "Goldman Sachs",
+    "date": "2026-05",
+    "rating": "Sell",
+    "tp": 3490,
+    "method": "n.d.",
+    "multiple": "",
+    "on": "",
+    "thesis": "Pre-Q1FY27 (aggregator, 11-May-2026).",
+    "src": "https://www.investing.com/equities/thermax-consensus-estimates",
+    "caveat": "aggregator; pre-Q1"
+   }
+  ],
+  "older": "Feb-2026 (post-Q3FY26, Trendlyne): ICICI Direct Buy Rs3,400; MOSL Sell Rs2,900. The stock then rallied ~70% to a weekly close of Rs4,983 (29-May-2026) on data-centre and supercritical orders, and was Rs4,306 the day after Q1FY27 results.",
+  "consensusCount": "S&P Global count for Sep-2026 (stockanalysis.com): 21 analysts, 8 Buy/Strong Buy, 8 Hold, 5 Sell/Strong Sell."
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": {
+   "promoter": 61.99,
+   "fii": 11.46,
+   "dii": 15.22,
+   "public": 5.88,
+   "others": 5.46
+  },
+  "shareholders": 91857,
+  "pledge": "nil",
+  "named": "RDA Holdings Pvt Ltd (Bhathena-Aga family holding company) 53.99% (Mar-2026); employee ESOP and welfare trusts 5.46% (65.1 lakh shares, counted as treasury shares in reported EPS).",
+  "src": "Screener.in (BSE shareholding pattern, Jun-2026); AR FY26 (RDA 53.99%, trusts 5.46%, category split at 31-Mar-2026)"
+ },
+ "moat": "Brand and installed base in industrial boilers and heaters, absorption chillers and heat pumps (decades of Indian market leadership), own engineering for most products, TBWES large-boiler capability (supercritical with B&W as engineering partner), and a 10-year-contract annuity business in TOESL. No moat in water, air-pollution control or EPC, where pricing is competitive; project execution has been weak since FY22.",
+ "critiques": [
+  "Execution: two years of overruns on legacy government projects (NRL, FGD), Bio-CNG performance guarantees and FEPL contractor failure; management admits \"the commentary and finally what comes out\" have diverged (Q1FY27 call).",
+  "Valuation: 56x trailing EPS and 47x our FY28E at Rs3,392 for a business that earned a 9-10% EBITDA margin at best and a 13-14% ROCE.",
+  "Green Solutions ties up capital (Rs3,398 cr of segment assets, Rs1,643 cr of secured term loans) for a segment that broke even in FY26 and lost Rs17 cr in Q1FY27.",
+  "Revenue grew only 4% in FY26; the order book is 1.3x revenue, so growth depends on fast conversion of large, long orders (the supercritical order runs 40-45 months).",
+  "Input costs: Industrial Products and Chemicals have short cost cover; steel, freight and styrene spiked in 2026."
+ ],
+ "stockEvents": [
+  [
+   "2026-02-06",
+   "Post-Q3FY26 low ~Rs2,870"
+  ],
+  [
+   "2026-03-31",
+   "Rs1,600 cr supercritical order"
+  ],
+  [
+   "2026-05-29",
+   "Weekly-close peak Rs4,983"
+  ],
+  [
+   "2026-07-31",
+   "Q1FY27: -16% intraday"
+  ]
+ ],
+ "gaps": [
+  "Company primer (GAM NSE-750 site) shows a refresh date of 13-Oct-2026, after the as-of date: not used at all.",
+  "Full-year FY26 segment data on the new basis (Bio-CNG in Green Solutions) not published by 30-Sep-2026; only Q1FY26 was restated. We estimate the move at ~Rs250 cr of revenue a year.",
+  "Segment margin targets, NRL project loss to date and Bio-CNG exposure in rupees beyond what the Q1FY27 call gave; quarterly segment depreciation not published.",
+  "FEPL partner terms (stake, valuation) unknown; deconsolidation not modelled.",
+  "Thermax website (thermaxglobal.com) blocks automated access (Cloudflare); transcripts were read from the company's public S3 mirror. Q2FY26 and Q3FY26 transcripts not read.",
+  "Broker methods not disclosed for JM Financial, UBS, Kotak, Jefferies, Goldman Sachs and Geojit; Kotak, Jefferies and Goldman dates and targets from an aggregator (Investing.com) and are pre-Q1FY27.",
+  "Named institutional holders beyond the promoter (BSE shareholding API blocks automated access); category split only."
+ ],
+ "conflicts": [
+  "FY26 revenue: Screener Rs10,774 cr vs reported Rs10,694 cr (AR FY26); the model uses Screener and carries an Rs80 cr reconciling line in the segment build.",
+  "EPS basis: Screener and our model divide by 11.92 cr shares (Rs60.47 FY26); Thermax reports Rs63.95 on 11.27 cr (employee-trust shares excluded). ICICI Securities uses the latter; MOSL and PL the former.",
+  "FY26 other income: Rs267 cr (AR) vs Rs317 cr (Screener, which nets in part of the Rs61 cr exceptional gain).",
+  "Q1FY27 profit: Rs22 cr (group) vs Rs25 cr (owners); press reports quote both."
+ ]
+}
