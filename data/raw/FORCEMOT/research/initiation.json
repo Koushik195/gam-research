@@ -1,0 +1,2815 @@
+{
+ "symbol": "FORCEMOT",
+ "listing": "NSE: FORCEMOT · BSE: 500033",
+ "date": "30 September 2026",
+ "rating": "HOLD",
+ "analysts": "GAM Research — Automobiles",
+ "cover": {
+  "headline": "A great turnaround, now fairly priced: the re-rating has happened",
+  "lead": "Force Motors makes India's dominant passenger van (the Traveller, 70%+ of its segment), the premium Urbania, the Trax and the Gurkha, and builds engines and axles for Mercedes-Benz and BMW in India. From losses in FY21-22 it reached a 16.4% EBITDA margin and ₹1,212 cr of net profit in FY26, with no debt and ~₹1,800 cr of cash. But ~₹244 cr of that profit was one-off (Madhya Pradesh incentives for earlier years and a tax-regime credit): recurring EPS was ~₹735, not ₹920. We forecast EPS of ₹803 / ₹922 / ₹1,037 for FY27-29E. At ₹17,054 the stock trades at 18.5x FY28E. Earnings broke structurally upward after FY23, so we measure the stock's own forward P/E from Apr-2024: median 19.0x (EPS before one-offs); auto peers trade 6.4% below their own medians over the same window. That gives **18x Sep-28E EPS of ₹980 = {{dcf.tp|inr}} ({{dcf.upside|chg}}): we initiate with HOLD.** Cross-checks: EV/EBITDA ₹19,315, DCF ₹14,921 (below the price). The since-2021 median (9.8x, dragged down by the loss years) would give ~₹8,820. Bull {{scen.bull.tp|inr}}; bear {{scen.bear.tp|inr}}.",
+  "arguments": [
+   {
+    "h": "The business is good and getting better",
+    "p": "Vehicle volumes rose 17% to 37,619 in FY26 and 17% again in Apr-Aug 2026 (July +37%, August +58%). Urbania volumes doubled in FY26, the Gurkha entered the Army, and vehicle revenue per unit rose ~10%. Margin has moved from 13.6% (FY25) to 16.4% (FY26). We model {{F.volume.0|num}} vehicles in FY27E (+{{as.volume.growth.0|n1}}%) and EBITDA margins of {{F.ebitdaMargin.0|pct}}-{{F.ebitdaMargin.2|pct}}."
+   },
+   {
+    "h": "Reported profit overstates the run-rate",
+    "p": "FY25 and FY26 include ₹395 cr and ₹211 cr of exceptional items (MP investment incentives for FY23-FY25, less a Labour Code charge) and FY26 an ₹85 cr tax credit. Before them, EPS was ₹413 (FY25) and ₹735 (FY26). Our FY27E EPS of ₹803 is 9% above recurring FY26, but below reported FY26."
+   },
+   {
+    "h": "Engines for Mercedes and BMW: a quarter of revenue, and shrinking",
+    "p": "Contract-manufactured engines were 24.8% of FY26 turnover (~₹2,250 cr), down from 32.4% (~₹2,610 cr) in FY25 on the annual report's own percentages. The business is steady and capital-light, but it depends on two customers' India volumes; we hold it flat in FY27E."
+   },
+   {
+    "h": "Valuation: the market already pays for the new Force",
+    "p": "18.5x FY28E and 17.9x trailing reported EPS, against an own forward median of 19.0x since Apr-2024 (after the turnaround became visible; 25th-75th percentile 10.8-21.7x). Peers' move over the same window is −6.4%, so 18x. The stock is priced in line with its post-turnaround history: no discount for the one-offs in reported profit, no premium for growth. The two listed broker targets (median ₹21,470) disclose no method."
+   }
+  ],
+  "keyRows": [
+   [
+    "Revenue (₹ cr)",
+    "sales",
+    "num"
+   ],
+   [
+    "growth",
+    "salesGrowth",
+    "chg"
+   ],
+   [
+    "EBITDA margin",
+    "ebitdaMargin",
+    "pct"
+   ],
+   [
+    "Net profit (₹ cr)",
+    "pat",
+    "num"
+   ],
+   [
+    "EPS (₹)",
+    "eps",
+    "n1"
+   ],
+   [
+    "EPS growth",
+    "epsGrowth",
+    "chg"
+   ],
+   [
+    "ROE",
+    "roe",
+    "pct"
+   ]
+  ],
+  "flags": [
+   {
+    "k": "Accounting (one-offs in reported profit)",
+    "v": "AMBER"
+   },
+   {
+    "k": "Governance (related parties, disclosure)",
+    "v": "AMBER"
+   },
+   {
+    "k": "Earnings momentum",
+    "v": "GREEN"
+   },
+   {
+    "k": "Competitive position",
+    "v": "GREEN"
+   },
+   {
+    "k": "Valuation",
+    "v": "AMBER"
+   }
+  ],
+  "catalysts": [
+   "Q2FY27 results (due by mid-November 2026): margin recovery after Q1's 13.4%, the effect of July-August volumes (+47%).",
+   "Monthly volumes against the GST-lifted base from Oct-2025 onward (Oct-Mar FY26 averaged ~3,430 a month).",
+   "A sanction of the FY2025-26 Madhya Pradesh incentive (FY25 entitlement ₹289 cr was booked in Q3FY26): a one-off that would lift reported, not recurring, profit.",
+   "Use of cash: the ₹2,000 cr capex plan, the purpose of Veera Tanneries, any payout change.",
+   "Defence (Gurkha) and export orders; Mercedes-Benz and BMW India volumes for the engine business."
+  ]
+ },
+ "sections": [
+  {
+   "id": "narrative",
+   "nav": "The story in charts",
+   "kicker": "The story in 8 exhibits",
+   "title": "The story in charts",
+   "blocks": [
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Vehicles: 32k in FY24-25, 37.6k in FY26, ~52k by FY29E",
+       "unit": "Vehicles sold (domestic + exports)",
+       "x": "fin.labels",
+       "from": "FY24",
+       "to": "FY29E",
+       "series": [
+        {
+         "name": "Vehicles",
+         "ref": "kpi.units",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "AR FY25-26 MD&A; GAM estimates FY27-29E"
+      },
+      {
+       "type": "stacked",
+       "title": "Revenue mix: vehicles up, engines down",
+       "unit": "Revenue (₹ crore), BRSR shares of turnover",
+       "x": [
+        "FY25",
+        "FY26",
+        "FY27E",
+        "FY28E",
+        "FY29E"
+       ],
+       "series": [
+        {
+         "name": "Vehicles",
+         "values": [
+          4475,
+          5764,
+          6768,
+          7737,
+          8724
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Engines (Mercedes, BMW)",
+         "values": [
+          2612,
+          2248,
+          2248,
+          2360,
+          2478
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Parts and other",
+         "values": [
+          985,
+          1046,
+          1108,
+          1197,
+          1293
+         ],
+         "fmt": "num"
+        }
+       ],
+       "minLabel": 600,
+       "source": "AR FY25-26 BRSR; GAM estimates"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Quarterly EBITDA margin: 13-14% to 17-18%, then 13.4% in Q1FY27",
+       "unit": "EBITDA margin (%)",
+       "x": [
+        "Q1FY25",
+        "Q2FY25",
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "EBITDA margin",
+         "values": [
+          13,
+          14.3,
+          12.3,
+          14,
+          14.1,
+          17.4,
+          17.6,
+          16.2,
+          13.4
+         ],
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 10,
+       "max": 20,
+       "source": "Screener.in (consolidated)"
+      },
+      {
+       "type": "column",
+       "title": "Quarterly vehicles: the GST step-up from Q3FY26",
+       "unit": "Vehicles sold",
+       "x": [
+        "Q1FY25",
+        "Q2FY25",
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Vehicles",
+         "values": [
+          7769,
+          7335,
+          6067,
+          10897,
+          9232,
+          7768,
+          8766,
+          11853,
+          9295
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Monthly business updates"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "EPS before one-offs: ₹413 (FY25), ₹735 (FY26), ₹1,037 (FY29E)",
+       "unit": "EPS (₹)",
+       "x": [
+        "FY24",
+        "FY25",
+        "FY26",
+        "FY27E",
+        "FY28E",
+        "FY29E"
+       ],
+       "series": [
+        {
+         "name": "Reported",
+         "values": [
+          295,
+          608,
+          920,
+          803,
+          922,
+          1037
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Before one-offs",
+         "values": [
+          295,
+          413,
+          735,
+          803,
+          922,
+          1037
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "AR FY25-26 (exceptional items, tax note); GAM estimates"
+      },
+      {
+       "type": "column",
+       "title": "Net cash builds: ~₹1,650 cr pro-forma to ~₹4,000 cr",
+       "unit": "Net treasury (₹ crore)",
+       "x": [
+        "Mar-26 (pro-forma)",
+        "FY27E",
+        "FY28E",
+        "FY29E"
+       ],
+       "series": [
+        {
+         "name": "Net treasury",
+         "values": [
+          1645,
+          2287,
+          3066,
+          4077
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "AR FY26; GAM estimates (after the ₹162 cr Veera Tanneries payment)"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Forward P/E (EPS before one-offs): 18.5x now vs 19.0x median since Apr-2024",
+       "unit": "Price ÷ next full-year EPS (x)",
+       "x": [
+        "2022-04-22",
+        "2022-05-27",
+        "2022-07-01",
+        "2022-08-05",
+        "2022-09-09",
+        "2022-10-14",
+        "2022-11-18",
+        "2022-12-23",
+        "2023-01-27",
+        "2023-03-03",
+        "2023-04-06",
+        "2023-05-12",
+        "2023-06-16",
+        "2023-07-21",
+        "2023-08-25",
+        "2023-09-29",
+        "2023-11-03",
+        "2023-12-08",
+        "2024-01-12",
+        "2024-02-16",
+        "2024-03-22",
+        "2024-04-26",
+        "2024-05-31",
+        "2024-07-05",
+        "2024-08-09",
+        "2024-09-13",
+        "2024-10-18",
+        "2024-11-22",
+        "2024-12-27",
+        "2025-02-01",
+        "2025-03-07",
+        "2025-04-11",
+        "2025-05-16",
+        "2025-06-20",
+        "2025-07-25",
+        "2025-08-29",
+        "2025-10-03",
+        "2025-11-07",
+        "2025-12-12",
+        "2026-01-16",
+        "2026-02-20",
+        "2026-03-27",
+        "2026-04-30",
+        "2026-06-05",
+        "2026-07-10",
+        "2026-08-14",
+        "2026-09-18"
+       ],
+       "series": [
+        {
+         "name": "Forward P/E",
+         "values": [
+          3.8,
+          3.5,
+          3.4,
+          3.6,
+          4.5,
+          4.6,
+          5.2,
+          4.5,
+          5,
+          4.3,
+          3.1,
+          3.3,
+          5.4,
+          6.2,
+          8.3,
+          9.3,
+          8.7,
+          9.2,
+          8.9,
+          12.7,
+          17.4,
+          13.1,
+          11.9,
+          11.6,
+          11.4,
+          9.8,
+          9.4,
+          9.1,
+          9,
+          8.9,
+          10.4,
+          10.8,
+          13.6,
+          17.8,
+          22.3,
+          24.3,
+          20.9,
+          22.7,
+          21.7,
+          25.6,
+          30.5,
+          25.4,
+          21.6,
+          19.8,
+          19.7,
+          19.9,
+          19
+         ],
+         "fmt": "x",
+         "thin": true
+        }
+       ],
+       "labels": "last",
+       "yearTicks": true,
+       "yearStep": 1,
+       "lines": [
+        {
+         "v": 18,
+         "text": "Our multiple: 18x",
+         "color": "#cf8f1f"
+        }
+       ],
+       "source": "Screener.in prices; EPS before exceptional items and one-off tax; GAM estimates FY27-28E"
+      },
+      {
+       "type": "hbar",
+       "title": "Our {{dcf.tp|inr}} vs the street and the price",
+       "unit": "₹ per share; CMP ₹17,054",
+       "x": [
+        "JM Financial",
+        "Kotak Securities",
+        "IDBI Capital (technical)",
+        "GAM (base)"
+       ],
+       "series": [
+        {
+         "name": "Target",
+         "values": [
+          22360,
+          20580,
+          25529,
+          17620
+         ],
+         "fmt": "inr"
+        }
+       ],
+       "labels": "all",
+       "highlight": "GAM (base)",
+       "lines": [
+        {
+         "v": "P.last",
+         "axis": "x",
+         "text": "CMP",
+         "color": "#b4232a"
+        }
+       ],
+       "source": "Univest listing (19-Jun-2026), Trendlyne (IDBI technical pick, 17-Feb-2026), GAM Research"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "nav": "What it does",
+   "kicker": "The business",
+   "title": "A van-and-bus maker with an engine plant for Mercedes and BMW attached",
+   "blocks": [
+    {
+     "p": "Force Motors (formerly Bajaj Tempo, renamed in 2005) is the flagship of the Abhay Firodia group. It designs and builds its own vehicles and the main aggregates in them (engines, gearboxes, axles) at a 300+ acre plant in Pithampur, Madhya Pradesh, and sells through ~200 dealerships and 70 service centres, plus distributors in ~30 countries. It has four businesses:"
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Four businesses, FY26",
+      "head": [
+       "Business",
+       "Products",
+       "Share of FY26 turnover",
+       "What drives it"
+      ],
+      "wide": [
+       1,
+       3
+      ],
+      "rows": [
+       [
+        "Light commercial passenger vehicles",
+        "Traveller (vans and buses; 70%+ of the van segment; school bus, ambulance, delivery van), Urbania (premium monocoque van, volumes +100% in FY26), Monobus",
+        "63.6% (with Trax and Gurkha: \"commercial vehicles\")",
+        "Tour and travel, schools, staff transport, ambulances; GST and fleet economics"
+       ],
+       [
+        "Utility vehicles",
+        "Trax (rural passenger, ambulance, school van; +70% in FY26), Gurkha 4x4 (civil; first lot to the Indian Army in FY26)",
+        "inside the 63.6%",
+        "Tier-2/3 demand, defence orders"
+       ],
+       [
+        "Contract manufacturing",
+        "Engines and axles for every Mercedes-Benz car made in India (Chakan, since 2016); engines and cooling modules for every BMW made in India (Chennai, since 2015)",
+        "24.8% (engines)",
+        "Luxury-car volumes in India and the two customers' sourcing choices"
+       ],
+       [
+        "Parts, spares and other",
+        "Parts and accessories (5.4%), spares, services, other operating revenue",
+        "11.5%",
+        "Installed base of vehicles"
+       ]
+      ],
+      "source": "AR FY26 (Board's Report; BRSR Q16 shares of standalone turnover); Q1FY27 investor presentation"
+     }
+    },
+    {
+     "p": "Force also owns 51% of Force MTU Power Systems, a joint venture with Rolls-Royce Power Systems (49%) that makes Series 1600 MTU engines and gensets at Chakan (FY26 revenue ₹260.3 cr, profit ₹0.22 cr; equity-accounted), and since Apr-2026 Veera Tanneries (₹162 cr, purpose not disclosed). Exports are only 2.11% of turnover. The company holds no earnings calls and publishes no product-level volumes or capacity, so much of what follows is built from the annual report, the monthly sales releases and its BRSR disclosures."
+    },
+    {
+     "pair": [
+      {
+       "type": "donut",
+       "title": "FY26 turnover: vehicles 64%, engines 25%",
+       "unit": "% of standalone turnover",
+       "x": [
+        "Vehicles",
+        "Engines",
+        "Parts & accessories",
+        "Spares, services, other"
+       ],
+       "series": [
+        {
+         "name": "Share",
+         "values": [
+          63.64,
+          24.82,
+          5.4,
+          6.14
+         ],
+         "fmt": "pct"
+        }
+       ],
+       "source": "AR FY26 BRSR"
+      },
+      {
+       "type": "column",
+       "title": "Vehicle realisation up ~10% in FY26",
+       "unit": "Vehicle revenue per unit (₹ lakh)",
+       "x": [
+        "FY25",
+        "FY26"
+       ],
+       "series": [
+        {
+         "name": "Realisation",
+         "values": [
+          14,
+          15.3
+         ],
+         "fmt": "n1"
+        }
+       ],
+       "labels": "all",
+       "source": "GAM from BRSR vehicle share × revenue ÷ vehicles sold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "nav": "History & corporate actions",
+   "kicker": "History",
+   "title": "Seventy years of Tempo, Mercedes and Firodia: the events that shaped the numbers",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Key events and what they did to the numbers",
+      "head": [
+       "When",
+       "Event",
+       "Impact on the numbers"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "1958",
+        "Bajaj Tempo founded by N.K. Firodia; Tempo three-wheelers, then the Matador and the Traveller",
+        "The van franchise that still drives most of the business"
+       ],
+       [
+        "2005",
+        "Bajaj Tempo renamed Force Motors",
+        "Firodia group (Jaya Hind Industries, 57.4%) in control"
+       ],
+       [
+        "2015-2016",
+        "Dedicated engine plants for BMW India (Chennai) and Mercedes-Benz India (Chakan)",
+        "Contract manufacturing: ~25-32% of turnover in FY25-26"
+       ],
+       [
+        "2018",
+        "Force MTU Power Systems JV with Rolls-Royce Power Systems",
+        "Small; equity-accounted (₹260 cr revenue in FY26)"
+       ],
+       [
+        "FY21-FY22",
+        "Covid shuts tour, school and staff transport",
+        "Losses of ₹124 cr and ₹91 cr; borrowings up to ₹1,069 cr"
+       ],
+       [
+        "FY23-FY24",
+        "Recovery; exceptional items of ₹208 cr in FY23",
+        "EBITDA margin 6% → 13%"
+       ],
+       [
+        "FY25",
+        "MP incentive for FY23-FY24 sanctioned (₹395 cr exceptional, Feb-2025)",
+        "Reported PAT ₹801 cr; ~₹544 cr before it"
+       ],
+       [
+        "FY26",
+        "GST rationalisation; new tax regime; MP incentive for FY25 (₹289 cr) less Labour Code charge (₹77 cr); debt-free",
+        "Reported PAT ₹1,212 cr; ~₹968 cr recurring; ₹85 cr tax credit"
+       ],
+       [
+        "Nov-2025",
+        "MD announces ~₹2,000 cr capex over three years; export goal 20-30% of volume",
+        "Capex ₹540 cr in FY26 vs ₹367 cr in FY25"
+       ],
+       [
+        "Apr-2026",
+        "Buys Veera Tanneries for ₹162 cr; FY26 dividend ₹50 (FY25 ₹40)",
+        "Cash down ₹162 cr; payout ~6%"
+       ]
+      ],
+      "source": "Q1FY27 investor presentation (history pages); AR FY25 and FY26; press (Nov-2025)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "nav": "Industry",
+   "kicker": "Industry",
+   "title": "Commercial vehicles crossed one million in FY26; passenger vans are a niche Force dominates",
+   "blocks": [
+    {
+     "p": "India sold 10,79,871 commercial vehicles in FY26 (+12.6%), the first year above one million; the GST rationalisation during the year improved affordability. Force plays in one corner of that market: passenger vans and small buses for tour operators, schools, companies (staff and GCC transport), hospitals and the armed forces. It says the Traveller holds over 70% of the van segment and that it is the country's most preferred ambulance maker; neither the company nor SIAM data we could source split the van segment, so we cannot check the share independently."
+    },
+    {
+     "p": "Two forces shape the next five years. First, demand: Force expects its end-markets (education, hospitality, tourism, healthcare) to grow 1.5-2x over five years, and better highways and office transport favour larger, more comfortable vans such as the Urbania. Second, technology: EVs are 2-3% of medium-to-heavy passenger carriers. Force has an electric Traveller and the first homologated electric ambulance, and is developing an electric Urbania, but fixed-route electric buses are where new entrants are likely to compete hardest."
+    },
+    {
+     "callout": "**So what:** a niche with a dominant incumbent is a good place to be, but it is a small niche: ~37,600 Force vehicles in FY26 against a million-plus commercial vehicles. Growth above the market needs new segments (premium vans, defence, exports), not just more Travellers."
+    }
+   ]
+  },
+  {
+   "id": "tailwind",
+   "nav": "Tailwind test",
+   "kicker": "Tailwind test",
+   "title": "Does the GST and travel tailwind reach Force? Yes in volumes, less in margins",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Tailwind test",
+      "head": [
+       "Tailwind",
+       "Evidence it reaches Force",
+       "Verdict"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "GST rationalisation (FY26)",
+        "Monthly volumes +32% (Oct-25), +53% (Nov), +50% (Dec) YoY; Q4FY26 11,853 vehicles (+9% on a strong Q4FY25); Jul-Aug 2026 +47%",
+        "Reaches it: volumes stepped up"
+       ],
+       [
+        "Tourism, schools, staff transport",
+        "Urbania volumes doubled; Traveller N-range and Urbania DX launched; customer advances ₹595 cr",
+        "Reaches it"
+       ],
+       [
+        "Defence localisation",
+        "First lot of Gurkha vehicles to the Army in FY26; Force-made engines power the Army's Bofors guns and its light strike vehicles use the Gurkha platform (company presentation)",
+        "Small but real; lumpy"
+       ],
+       [
+        "Luxury-car growth (engines)",
+        "Engine revenue ~₹2,612 cr (FY25) → ~₹2,248 cr (FY26) on BRSR shares",
+        "Did not reach it in FY26"
+       ],
+       [
+        "Exports",
+        "2.11% of turnover; export units fell from 1,537 (FY25) to 1,082 (FY26) and 135 in Q1FY27",
+        "Not yet"
+       ],
+       [
+        "Margins",
+        "EBITDA margin 13.6% → 16.4% in FY26, but 13.4% in Q1FY27 (costs, Labour Codes)",
+        "Partly; FY26 may be near a peak"
+       ]
+      ],
+      "source": "Monthly business updates; AR FY25-26; Screener.in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vehicles",
+   "nav": "Vehicles",
+   "kicker": "Segment: vehicles",
+   "title": "Vehicles: 37,619 sold in FY26 (+17%), ~64% of revenue and the profit engine",
+   "blocks": [
+    {
+     "p": "Force sold 32,068 vehicles in FY25 and 37,619 in FY26 (domestic 36,537, exports 1,082). Volumes were flat in FY25 (FY24: 32,991) and rose in FY26 mainly in H2, after the GST rationalisation: Q3FY26 +44% and Q4FY26 +9% YoY. Vehicle revenue (BRSR share × revenue) rose from ~₹4,475 cr to ~₹5,764 cr, so realisation per vehicle rose ~10% to ~₹15.3 lakh: Urbania, priced well above the Traveller, doubled its volumes, and the Traveller N-range and Urbania DX moved the range upmarket. FY27 started slowly (April -4%, May -15% on supply-chain and labour problems) and then accelerated: June +24%, July +37%, August +58%; Apr-Aug +17%."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Quarterly vehicles, domestic vs exports",
+       "unit": "Vehicles sold",
+       "x": [
+        "Q1FY25",
+        "Q2FY25",
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Domestic",
+         "values": [
+          7145,
+          7043,
+          5723,
+          10620,
+          9013,
+          7481,
+          8427,
+          11616,
+          9160
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Exports",
+         "values": [
+          624,
+          292,
+          344,
+          277,
+          219,
+          287,
+          339,
+          237,
+          135
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "none",
+       "source": "Monthly business updates"
+      },
+      {
+       "type": "line",
+       "title": "Exports have shrunk to ~1-3% of units",
+       "unit": "Exports, % of vehicles sold",
+       "x": [
+        "Q1FY25",
+        "Q2FY25",
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Export share",
+         "values": [
+          8,
+          4,
+          5.7,
+          2.5,
+          2.4,
+          3.7,
+          3.9,
+          2,
+          1.5
+         ],
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 0,
+       "max": 10,
+       "source": "Monthly business updates"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Our vehicle build",
+      "head": [
+       "",
+       "FY25",
+       "FY26",
+       "FY27E",
+       "FY28E",
+       "FY29E"
+      ],
+      "rows": [
+       [
+        "Vehicles sold",
+        "32,068",
+        "37,619",
+        "42,886",
+        "47,603",
+        "52,363"
+       ],
+       [
+        "growth",
+        "−3%",
+        "+17%",
+        "+14%",
+        "+11%",
+        "+10%"
+       ],
+       [
+        "Realisation per vehicle (₹ lakh)",
+        "14.0",
+        "15.3",
+        "15.8",
+        "16.3",
+        "16.7"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "Vehicle revenue (₹ cr)",
+         "4,475",
+         "5,764",
+         "6,768",
+         "7,737",
+         "8,724"
+        ]
+       }
+      ],
+      "source": "AR FY25-26 (MD&A volumes; BRSR shares); GAM estimates. FY27E: Apr-Aug 16,867 (+17%), Sep-Mar +12% on a GST-lifted base."
+     }
+    },
+    {
+     "callout": "**What we do not know:** Force does not split volumes by model, so we cannot see how much of FY26 was Urbania vs Traveller vs Trax/Gurkha, or how close Pithampur is to capacity. The MD spoke in Nov-2025 of exports reaching 20-30% of volume; export units actually fell in FY26 and Q1FY27, so we assume little from exports."
+    }
+   ]
+  },
+  {
+   "id": "engines",
+   "nav": "Contract manufacturing",
+   "kicker": "Segment: engines",
+   "title": "Engines for Mercedes and BMW: a quarter of revenue, steady but shrinking in FY26",
+   "blocks": [
+    {
+     "p": "Force builds engines and axles for every Mercedes-Benz car assembled in India (dedicated plant at Chakan, Pune, since 2016; the 200,000th engine rolled out in FY26) and engines and cooling modules for every BMW assembled in India (Chennai, since 2015; 100,000th engine in FY26). On the annual report's BRSR percentages, engines were 32.4% of turnover in FY25 (~₹2,612 cr) and 24.8% in FY26 (~₹2,248 cr), a fall of ~14%. The company gives no reason; the percentages are of standalone turnover by product code, so some of the change may be classification, but the direction is clear. Margins are not disclosed; dedicated plants built to the customers' specifications usually earn steady, lower-risk returns."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Contract manufacturing at a glance",
+      "head": [
+       "",
+       "Mercedes-Benz India",
+       "BMW India"
+      ],
+      "rows": [
+       [
+        "Plant",
+        "Chakan, Pune (2016)",
+        "Chennai (2015)"
+       ],
+       [
+        "What Force makes",
+        "Engines and axles for all Mercedes cars and SUVs made in India",
+        "Engines and cooling (CRFM) modules for all BMW cars and SUVs made in India"
+       ],
+       [
+        "Milestone in FY26",
+        "200,000th engine",
+        "100,000th engine"
+       ],
+       [
+        "Relationship",
+        "Over 50 years (AR FY26)",
+        "A decade"
+       ],
+       [
+        "Risk",
+        "Customer volumes, import vs local assembly, EV shift (no engine)",
+        "Same"
+       ]
+      ],
+      "source": "AR FY26 Board's Report; Q1FY27 investor presentation"
+     }
+    },
+    {
+     "p": "We hold engine revenue flat in FY27E (₹2,248 cr) and grow it 5% a year after that. The bigger long-term risk is electrification: an electric Mercedes or BMW needs no engine from Force. Force MTU (51%, with Rolls-Royce Power Systems) is a separate, small business making large engines and gensets (₹260 cr revenue, near break-even in FY26) with new railway and 500-1,010 kVA genset products."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "nav": "Competitive advantage",
+   "kicker": "Moat",
+   "title": "A real niche moat in vans; not much elsewhere",
+   "blocks": [
+    {
+     "verdicts": [
+      [
+       "Van franchise (Traveller)",
+       "Strong",
+       "Over 70% share of India's van segment; school bus, ambulance, tour-and-travel variants; Urbania volumes doubled in FY26",
+       "Lets Force price ahead of costs: vehicle revenue per unit rose ~10% in FY26"
+      ],
+      [
+       "Vertical integration",
+       "Moderate",
+       "Own engines, gearboxes and axles at Pithampur; 4% of revenue spent on R&D",
+       "Lower cost and control of the driveline, but scale is small (37,619 vehicles a year)"
+      ],
+      [
+       "Contract-manufacturing relationships",
+       "Moderate",
+       "Sole engine supplier for BMW cars made in India (since 2015) and for Mercedes-Benz (since 2016); 50-year Mercedes relationship",
+       "Sticky, but revenue fell ~14% in FY26 and depends on two customers' India volumes and sourcing choices"
+      ],
+      [
+       "Distribution",
+       "Weak",
+       "~200 dealerships and 70 service centres (Q1FY27 presentation); exports only 2% of turnover",
+       "Not a barrier to a well-funded entrant"
+      ]
+     ],
+     "head": [
+      "Source",
+      "Verdict",
+      "Evidence",
+      "So what"
+     ],
+     "title": "Competitive advantage scorecard",
+     "source": "AR FY26; Q1FY27 investor presentation; GAM Research"
+    },
+    {
+     "callout": "**Honest verdict:** Force has a narrow but real moat in passenger vans: dominant share, an integrated driveline and a reputation with fleet buyers, schools and hospitals. It shows in pricing (realisation +10% in FY26) and margins. Outside vans the moat is thin: the engine contracts depend on two customers, exports are tiny and the Gurkha competes with much larger SUV makers. The moat is narrow in the literal sense: one platform family carries most of the profit."
+    }
+   ]
+  },
+  {
+   "id": "trajectory",
+   "nav": "Financial trajectory",
+   "kicker": "Financials",
+   "title": "From losses in FY21-22 to a 16% margin in FY26: revenue up 4.6x in five years",
+   "blocks": [
+    {
+     "p": "Force Motors made losses in FY21 and FY22 (revenue ₹1,988 cr and ₹3,240 cr; EBITDA margin 1-2%) as Covid shut its travel, school and staff-transport customers and BS-VI costs hit. Then everything turned at once: revenue reached ₹5,029 cr in FY23, ₹6,992 cr in FY24, ₹8,072 cr in FY25 and ₹9,057 cr in FY26 (35% a year from FY21), and EBITDA margin rose to 16.4% as the Traveller and Urbania filled the Pithampur plant and prices rose faster than costs. Reported net profit went from a loss of ₹124 cr to ₹1,212 cr (EPS ₹920). That headline flatters the run-rate: FY25 and FY26 include ₹395 cr and ₹211 cr of exceptional items (mostly Madhya Pradesh investment incentives for earlier years) and FY26 a ₹85 cr tax credit; before them, EPS was ~₹413 in FY25 and ~₹735 in FY26."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Revenue: ₹1,988 cr in FY21, ₹9,057 cr in FY26",
+       "unit": "Revenue (₹ crore)",
+       "x": "fin.labels",
+       "from": "FY19",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "Revenue",
+         "ref": "fin.sales",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      },
+      {
+       "type": "column",
+       "title": "Net profit: losses to ₹1,212 cr (incl. one-offs)",
+       "unit": "Net profit (₹ crore)",
+       "x": "fin.labels",
+       "from": "FY19",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "Net profit",
+         "ref": "fin.pat",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "EBITDA margin: 1.2% in FY21, 16.4% in FY26",
+       "unit": "EBITDA margin (%)",
+       "x": "fin.labels",
+       "from": "FY19",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "EBITDA margin",
+         "ref": "fin.ebitdaMargin",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 0,
+       "max": 18,
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      },
+      {
+       "type": "column",
+       "title": "Other income (incl. exceptional items) swung profit in FY23 and FY25",
+       "unit": "Other income, % of profit before tax",
+       "x": "fin.labels",
+       "from": "FY23",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "Share of PBT",
+         "ref": "fin.otherIncomeShare",
+         "fmt": "pct0"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in (adds exceptional items to other income)"
+      }
+     ]
+    },
+    {
+     "callout": "**Our view:** FY21-FY26 was a recovery from a deep trough plus a real product and pricing story (Urbania, new Traveller, Gurkha, Trax) and a step-up in demand after the FY26 GST rationalisation. The base we forecast from is FY26 recurring profit (~₹968 cr), not the reported ₹1,212 cr. The MP incentives may recur (they have been sanctioned for FY23, FY24 and FY25 in turn), but their size, timing and remaining life are not disclosed, so we leave them out of forecasts and treat any new sanction as upside."
+    }
+   ]
+  },
+  {
+   "id": "q1fy27",
+   "nav": "Q1FY27 and what we know of FY27",
+   "kicker": "Latest quarter",
+   "title": "Q1FY27: revenue +6%, margin 13.4%; then July-August volumes +47%",
+   "blocks": [
+    {
+     "p": "In the Jun-2026 quarter revenue was ₹2,440 cr (+6.2%) on 9,295 vehicles (+0.7%): April and May fell on supply-chain and labour problems before June recovered. EBITDA was ₹328 cr, a 13.4% margin (14.1% a year earlier, 16.2% in Q4FY26) as employee and other costs rose. Net profit was ₹216.6 cr (EPS ₹164.4), +23% YoY only because Q1FY26 was taxed at the old ~35% rate (26% now). There was no exceptional item. Force holds no earnings call and gives no guidance; the presentation carries only the financial summary."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Q1FY27 at a glance (consolidated, ₹ crore)",
+      "head": [
+       "",
+       "Q1FY26",
+       "Q4FY26",
+       "Q1FY27",
+       "YoY"
+      ],
+      "rows": [
+       [
+        "Vehicles sold",
+        "9,232",
+        "11,853",
+        "9,295",
+        "+1%"
+       ],
+       [
+        "Revenue",
+        "2,297",
+        "2,550",
+        "2,440",
+        "+6.2%"
+       ],
+       [
+        "EBITDA",
+        "323",
+        "414",
+        "328",
+        "+2%"
+       ],
+       [
+        "EBITDA margin",
+        "14.1%",
+        "16.2%",
+        "13.4%",
+        "−60bp"
+       ],
+       [
+        "Other income",
+        "25",
+        "39",
+        "43",
+        ""
+       ],
+       [
+        "Net profit",
+        "176",
+        "279",
+        "216.6",
+        "+23%"
+       ]
+      ],
+      "source": "Screener.in (consolidated); monthly business updates; Q1FY27 investor presentation (7-Aug-2026)"
+     }
+    },
+    {
+     "p": "What happened next (known by 30-Sep-2026): July 3,770 vehicles (+37%) and August 3,802 (+58%), so Apr-Aug was 16,867 (+17%). Our FY27E of {{F.volume.0|num}} vehicles needs Sep-Mar to grow ~12% on a base that the GST change had already lifted from October 2025."
+    }
+   ]
+  },
+  {
+   "id": "capital",
+   "nav": "Capex & returns",
+   "kicker": "Capital allocation",
+   "title": "Debt-free since FY26: cash flow went to repaying ₹1,069 cr of debt, not to dividends",
+   "blocks": [
+    {
+     "p": "Force funded its loss years with debt (borrowings peaked at ₹1,069 cr in Mar-2022) and used the recovery to repay it: borrowings were ₹17 cr at Mar-2025 and nil at Mar-2026. Over FY24-FY26 cash from operations was ₹3,857 cr against capex of ₹1,115 cr and dividends of ₹92 cr. Working capital is light because customers pay advances (₹595 cr at Mar-2026) and suppliers are paid in ~59 days. Returns are now high: ROCE 36% and ROE 34% in FY26 on Screener's basis (~27% ROE on recurring profit). Capex is rising: ₹540 cr in FY26 (incl. ₹192 cr of capitalised R&D) and a ~₹2,000 cr three-year plan announced in Nov-2025."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Cash from operations now covers capex 2-4 times",
+       "unit": "₹ crore",
+       "x": "A.labels",
+       "from": "FY21",
+       "series": [
+        {
+         "name": "Cash from operations",
+         "ref": "A.cfo",
+         "fmt": "num"
+        },
+        {
+         "name": "Capex",
+         "ref": "A.capex",
+         "fmt": "num"
+        }
+       ],
+       "labels": "none",
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      },
+      {
+       "type": "line",
+       "title": "ROCE: negative in FY21-22, 36% in FY26",
+       "unit": "Return on capital employed (%), Screener basis",
+       "x": [
+        "FY15",
+        "FY16",
+        "FY17",
+        "FY18",
+        "FY19",
+        "FY20",
+        "FY21",
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "series": [
+        {
+         "name": "ROCE",
+         "values": [
+          10,
+          18,
+          14,
+          11,
+          10,
+          5,
+          -5,
+          -3,
+          5,
+          24,
+          30,
+          36
+         ],
+         "fmt": "pct0"
+        }
+       ],
+       "labels": "all",
+       "min": -10,
+       "max": 40,
+       "source": "Screener.in"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Where the cash went (₹ crore)",
+      "head": [
+       "",
+       "FY21-23",
+       "FY24-26",
+       "Six years"
+      ],
+      "rows": [
+       [
+        "Cash from operations",
+        "557",
+        "3,857",
+        "4,414"
+       ],
+       [
+        "Capex",
+        "1,112",
+        "1,115",
+        "2,227"
+       ],
+       [
+        "Dividends paid",
+        "33",
+        "92",
+        "125"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Left over**",
+         "**-588**",
+         "**2,650**",
+         "**2,062**"
+        ]
+       },
+       [
+        "Memo: borrowings at the end",
+        "955 (Mar-23)",
+        "0 (Mar-26)",
+        ""
+       ]
+      ],
+      "source": "Screener.in cash flow (consolidated); capex = purchase of fixed assets incl. capitalised R&D."
+     }
+    },
+    {
+     "callout": "**The capital question:** with no debt, ~₹1,800 cr of cash and deposits and a payout of only ~6%, Force will build cash quickly (we estimate ~₹2,300 cr of net treasury by Mar-2027 and ~₹4,000 cr by Mar-2029) unless the ₹2,000 cr plan grows, acquisitions follow (it bought Veera Tanneries for ₹162 cr in Apr-2026, purpose undisclosed) or payouts rise. Cash at ~6.5% pre-tax dilutes ROE over time."
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "nav": "Earnings quality",
+   "kicker": "Accounting",
+   "title": "Earnings quality: clean accounts, but a quarter of FY26 profit was one-off",
+   "blocks": [
+    {
+     "p": "The accounts are simple and unqualified (Kirtane & Pandit LLP). The issue is what sits in reported profit. Madhya Pradesh pays Force investment-promotion assistance for its Pithampur investment under a 2010 state scheme. The state sanctions it a year or more late, and Force books it as an exceptional item when sanctioned: ₹140 cr for FY23 and ₹254 cr for FY24 (both booked in FY25) and ₹289 cr for FY25 (booked in Q3FY26). FY26 also carried a ₹77 cr past-service charge for the new Labour Codes and an ₹85 cr tax credit from moving to the 25.17% regime. Screener adds the exceptional items to \"other income\", which is why its other income is ₹446 cr (FY25) and ₹321 cr (FY26) against ₹57 cr and ₹110 cr in the accounts."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Reported vs recurring profit (₹ crore)",
+      "head": [
+       "",
+       "FY23",
+       "FY25",
+       "FY26"
+      ],
+      "rows": [
+       [
+        "Reported net profit",
+        "134",
+        "801",
+        "1,212"
+       ],
+       [
+        "Exceptional items (pre-tax)",
+        "208",
+        "395",
+        "211"
+       ],
+       [
+        "Tax on them (statutory rate of the year)",
+        "−73",
+        "−138",
+        "−53"
+       ],
+       [
+        "One-off tax credit (new regime)",
+        "–",
+        "–",
+        "85"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Recurring net profit**",
+         "**-2**",
+         "**544**",
+         "**968**"
+        ]
+       },
+       [
+        "EPS reported / recurring (₹)",
+        "101.4 / -1.4",
+        "607.7 / 412.9",
+        "919.6 / 734.6"
+       ]
+      ],
+      "source": "AR FY25 note 28 and five-year summary; AR FY26 notes 29 and tax note; GAM Research. FY24 had no exceptional items. FY23 item not verified by nature (gap)."
+     }
+    },
+    {
+     "callout": "**Our approach:** forecasts carry no incentives or other exceptional items, and we value the stock on recurring EPS, consistent with the house practice for material exceptional items. The incentive is not a pure one-off: it has been sanctioned for three years running, and FY26's entitlement could be sanctioned in FY27. If the scheme pays ~₹250-300 cr a year for several more years, that is worth ~₹160 a share a year before discounting (~17% of our FY28E EPS); but the scheme's remaining life and caps are not disclosed, so we do not count it. Other flags: capitalised R&D (₹192 cr in FY26, ~36% of capex), which lifts EBITDA; related-party purchases (see governance)."
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "nav": "Balance sheet & cash",
+   "kicker": "Balance sheet",
+   "title": "Net cash of ~₹1,800 cr (₹1,370 a share) and ₹389 cr of incentives still to be received",
+   "blocks": [
+    {
+     "p": "At Mar-2026 Force held ₹830 cr of cash and ₹975 cr of fixed deposits with financial institutions (inside other financial assets) and no borrowings: ~₹1,806 cr of net cash, ~₹1,370 a share (8% of the market value); ₹162 cr went on Veera Tanneries in Apr-2026. A further ₹389 cr of government incentives was receivable (₹50 cr received in Apr-2026). Customer advances (₹595 cr) and trade payables (₹1,040 cr) fund inventory (₹1,258 cr, ~72 days). Deferred tax liability fell to ₹228 cr after the move to the lower tax regime. Contingent liabilities are modest (taxes ₹79 cr, other claims ₹45 cr), plus an undisclosed arbitration over a technology-transfer agreement with a counterclaim against Force."
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Inventory is the big working-capital item; customers pay fast",
+       "unit": "Days (of revenue)",
+       "x": [
+        "FY15",
+        "FY16",
+        "FY17",
+        "FY18",
+        "FY19",
+        "FY20",
+        "FY21",
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "series": [
+        {
+         "name": "Inventory days",
+         "values": [
+          87,
+          92,
+          73,
+          68,
+          66,
+          91,
+          136,
+          89,
+          77,
+          83,
+          73,
+          72
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Receivable days",
+         "values": [
+          17,
+          18,
+          14,
+          26,
+          17,
+          20,
+          23,
+          21,
+          14,
+          5,
+          8,
+          8
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Payable days",
+         "values": [
+          87,
+          70,
+          80,
+          81,
+          52,
+          95,
+          108,
+          72,
+          69,
+          61,
+          48,
+          59
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "last",
+       "source": "Screener.in"
+      },
+      {
+       "type": "column",
+       "title": "Borrowings repaid: ₹1,069 cr (Mar-22) to nil (Mar-26)",
+       "unit": "Borrowings (₹ crore)",
+       "x": "A.labels",
+       "from": "FY20",
+       "series": [
+        {
+         "name": "Borrowings",
+         "ref": "A.borrowings",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Balance sheet snapshot (₹ crore)",
+      "head": [
+       "",
+       "Mar-22",
+       "Mar-24",
+       "Mar-25",
+       "Mar-26"
+      ],
+      "rows": [
+       [
+        "Net worth",
+        "{{A.netWorth.7|num}}",
+        "{{A.netWorth.9|num}}",
+        "{{A.netWorth.10|num}}",
+        "{{A.netWorth.11|num}}"
+       ],
+       [
+        "Borrowings",
+        "{{A.borrowings.7|num}}",
+        "{{A.borrowings.9|num}}",
+        "{{A.borrowings.10|num}}",
+        "{{A.borrowings.11|num}}"
+       ],
+       [
+        "Cash and bank balances (excl. deposits with financial institutions)",
+        "{{A.cash.7|num}}",
+        "{{A.cash.9|num}}",
+        "{{A.cash.10|num}}",
+        "{{A.cash.11|num}}"
+       ],
+       [
+        "Fixed deposits with financial institutions",
+        "–",
+        "–",
+        "575",
+        "975"
+       ],
+       [
+        "Net fixed assets",
+        "{{A.fixedAssets.7|num}}",
+        "{{A.fixedAssets.9|num}}",
+        "{{A.fixedAssets.10|num}}",
+        "{{A.fixedAssets.11|num}}"
+       ],
+       [
+        "Capital work in progress",
+        "{{A.cwip.7|num}}",
+        "{{A.cwip.9|num}}",
+        "{{A.cwip.10|num}}",
+        "{{A.cwip.11|num}}"
+       ],
+       [
+        "Inventories",
+        "{{A.inventories.7|num}}",
+        "{{A.inventories.9|num}}",
+        "{{A.inventories.10|num}}",
+        "{{A.inventories.11|num}}"
+       ],
+       [
+        "Trade payables",
+        "{{A.payables.7|num}}",
+        "{{A.payables.9|num}}",
+        "{{A.payables.10|num}}",
+        "{{A.payables.11|num}}"
+       ]
+      ],
+      "source": "Company filings, Screener.in (consolidated), GAM Research. Deposits: AR FY26 note 13 (Mar-24 split not read: –). Contingent liabilities: AR FY26 standalone note 31."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ownership",
+   "nav": "Who owns it",
+   "kicker": "Ownership",
+   "title": "Ownership: the Firodia family 61.6%; foreign funds ~10%, Indian funds almost absent",
+   "blocks": [
+    {
+     "p": "The Firodia family controls 61.63% (Jun-2026), almost all through Jaya Hind Industries (57.4%); no pledge is reported. Foreign portfolio investors hold 9.51% (up from 2.6% in Mar-2022, but down from 10.9% in Mar-2026); Indian funds hold only 1.46%; 94,439 retail and other holders own 27.39%. With a small float (~51 lakh shares) and little institutional ownership, the stock is thinly held and volatile."
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Foreign funds rose to ~11% by Mar-26; Indian funds stay below 2%",
+       "unit": "% of shares",
+       "x": "SH.periods",
+       "series": [
+        {
+         "name": "FIIs",
+         "ref": "SH.rows.FIIs",
+         "fmt": "pct"
+        },
+        {
+         "name": "DIIs",
+         "ref": "SH.rows.DIIs",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "last",
+       "source": "BSE shareholding pattern, Screener.in"
+      },
+      {
+       "type": "column",
+       "title": "Shareholders: ~48,000 in Mar-24, ~94,000 in Jun-26",
+       "unit": "Number of shareholders",
+       "x": "SH.periods",
+       "series": [
+        {
+         "name": "Shareholders",
+         "ref": "SH.rows.No. of Shareholders",
+         "fmt": "num"
+        }
+       ],
+       "labels": "ends",
+       "source": "BSE shareholding pattern, Screener.in"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Shareholding (30-Jun-2026)",
+      "head": [
+       "Holder",
+       "Stake"
+      ],
+      "wide": [
+       0
+      ],
+      "rows": [
+       [
+        "Jaya Hind Industries Pvt Ltd (holding company, Firodia family)",
+        "57.38%"
+       ],
+       [
+        "Other promoter-group holders",
+        "4.25%"
+       ],
+       [
+        "Foreign portfolio investors",
+        "9.51%"
+       ],
+       [
+        "Domestic institutions",
+        "1.46%"
+       ],
+       [
+        "Retail and others",
+        "27.39%"
+       ]
+      ],
+      "source": "BSE shareholding pattern via Screener.in (Jun-2026); Jaya Hind stake from AR FY26. Named non-promoter holders above 1% not retrieved (gap)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "nav": "Management & governance",
+   "kicker": "Governance",
+   "title": "Governance: a family company that has executed well, with related-party ties and thin disclosure",
+   "blocks": [
+    {
+     "p": "Chairman Dr Abhay Firodia (promoter) and MD Prasan Firodia (promoter family); executive director Prashant Inamdar; independent directors include Vallabh Bhanshali, Nitin Kareer, Sonia Prashar, Mukesh Patel, Gautam Bambawale and Lt Gen Vinod Khandare (Retd.) (Q1FY27 presentation)."
+    },
+    {
+     "verdicts": [
+      [
+       "Audit and accounts",
+       "Strong",
+       "Kirtane & Pandit LLP; no qualifications (ar26). Single segment; simple balance sheet.",
+       "No accounting red flags; one-offs are disclosed."
+      ],
+      [
+       "Board",
+       "Moderate",
+       "Chairman and MD from the promoter family; six independent directors (three appointed during FY26).",
+       "Family-run, as most Indian auto groups are."
+      ],
+      [
+       "Related parties",
+       "Watch",
+       "FY26 purchases from the holding company Jaya Hind Rs246 cr (FY25 Rs179 cr) and from Pinnacle Industries (controlled by KMP of the parent) Rs397 cr (Rs335 cr): together ~9% of material spend. Donations of Rs18 cr to Amar Prerana Trust (Rs10 cr in FY25). KMP pay (incl. KMP of the holding company) Rs51 cr, up 41%, ~4% of net profit. All stated to be at arm's length (ar26 note 36).",
+       "Material in size; needs monitoring."
+      ],
+      [
+       "Pay",
+       "Watch",
+       "KMP pay ₹51.38 cr in FY26 (₹36.34 cr in FY25), incl. KMP of the holding company; commission to non-executive directors ₹1.2 cr.",
+       "Rising faster than profit; high for a company of this size."
+      ],
+      [
+       "Disclosure",
+       "Weak",
+       "No earnings calls; investor presentations carry only financial summaries; no volume split by product, no capacity, no guidance.",
+       "Investors model a ₹22,000 cr company almost blind."
+      ],
+      [
+       "Capital allocation",
+       "Moderate",
+       "Repaid all debt; payout ~6%; ₹162 cr spent on Veera Tanneries without stated purpose; ₹20 cr loan approved to a vendor.",
+       "Prudent, but cash is piling up with little return to minorities."
+      ]
+     ],
+     "head": [
+      "Area",
+      "Verdict",
+      "Evidence",
+      "So what"
+     ],
+     "title": "Governance scorecard",
+     "source": "AR FY26 (Board's Report, notes 31, 36, 39); Q1FY27 presentation"
+    }
+   ]
+  },
+  {
+   "id": "forecasts",
+   "nav": "Our forecasts",
+   "kicker": "Earnings model",
+   "title": "Our forecasts: EPS ₹803 in FY27E, ₹1,037 by FY29E (recurring EPS +12% a year)",
+   "blocks": [
+    {
+     "p": "We forecast vehicles × revenue per vehicle (built from three lines: vehicles at a realisation per unit, engines, and parts and other), an EBITDA margin of {{F.ebitdaMargin.0|pct}} / {{F.ebitdaMargin.1|pct}} / {{F.ebitdaMargin.2|pct}}, capex of ₹650 / 700 / 650 cr with depreciation at 6% of gross block, other income of 6.5% on opening net cash plus ~₹32-36 cr of rent and other items, tax of 25.8% and a 6% payout. No exceptional items. Every assumption, with our reasoning, is in the Excel model's Assumptions sheet."
+    },
+    {
+     "exhibit": {
+      "type": "rows",
+      "title": "P&L and cash flow summary (₹ crore)",
+      "from": "FY23",
+      "rowsRef": [
+       {
+        "name": "Vehicles sold",
+        "ref": "kpi.units"
+       },
+       {
+        "name": "Revenue",
+        "ref": "fin.sales",
+        "hl": true
+       },
+       {
+        "name": "growth",
+        "ref": "fin.salesGrowth",
+        "fmt": "chg"
+       },
+       {
+        "name": "EBITDA",
+        "ref": "fin.ebitda",
+        "hl": true
+       },
+       {
+        "name": "EBITDA margin",
+        "ref": "fin.ebitdaMargin",
+        "fmt": "pct"
+       },
+       {
+        "name": "Depreciation",
+        "ref": "fin.dep"
+       },
+       {
+        "name": "Other income (actuals incl. exceptional)",
+        "ref": "fin.otherIncome"
+       },
+       {
+        "name": "Net profit",
+        "ref": "fin.pat",
+        "hl": true
+       },
+       {
+        "name": "EPS (₹)",
+        "ref": "fin.eps",
+        "fmt": "n1"
+       },
+       {
+        "name": "EPS growth",
+        "ref": "fin.epsGrowth",
+        "fmt": "chg"
+       },
+       {
+        "name": "Capex",
+        "ref": "fin.capex"
+       },
+       {
+        "name": "Free cash flow",
+        "ref": "fin.fcf"
+       },
+       {
+        "name": "ROE",
+        "ref": "fin.roe",
+        "fmt": "pct"
+       }
+      ],
+      "source": "Company, GAM Research estimates. FY27E EPS growth is against reported FY26 EPS, which includes one-offs."
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "GAM vs the street (estimates standing on 30-Sep-2026)",
+      "head": [
+       "",
+       "GAM",
+       "Street",
+       "Comment"
+      ],
+      "wide": [
+       3
+      ],
+      "rows": [
+       [
+        "FY27E / FY28E EPS (₹)",
+        "{{F.eps.0|n1}} / {{F.eps.1|n1}}",
+        "not published",
+        "No broker EPS for Force could be found in public sources dated Jul-Sep 2026"
+       ],
+       [
+        "Targets",
+        "{{dcf.tp|inr}}",
+        "JM Financial ₹22,360 (Buy); Kotak Securities ₹20,580 (Neutral); median ₹21,470",
+        "As listed on 19-Jun-2026; methods not disclosed"
+       ],
+       [
+        "What the street median implies",
+        "–",
+        "21.9x our Sep-28E EPS",
+        "A re-rated multiple, not a different earnings view, on our numbers"
+       ]
+      ],
+      "source": "Univest (19-Jun-2026); Trendlyne; GAM Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "nav": "Street view",
+   "kicker": "Street",
+   "title": "The street: two public targets (₹20,580-22,360), no published method, no dated notes",
+   "blocks": [
+    {
+     "p": "Force is barely covered. The only targets we could find in public sources by 30-Sep-2026 are two listed on a Univest page updated 19-Jun-2026: JM Financial Buy ₹22,360 and Kotak Securities Neutral ₹20,580 (median ₹21,470, +26% vs the 30-Sep-2026 close of ₹17,054); neither the dates of the calls nor the methods are given, and we could not find the notes. Trendlyne lists an IDBI Capital technical pick (Buy ₹25,529, 17-Feb-2026), which is a chart call, not a valuation; its last fundamental note on Force is from 2018. No broker EPS estimates are public. With no stated method, we use P/E, the way the market quotes the stock and the house method for auto OEMs."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Critiques we take seriously",
+      "head": [
+       "Argument",
+       "Who"
+      ],
+      "wide": [
+       0
+      ],
+      "rows": [
+       [
+        "Earnings quality: FY25 and FY26 profit include Rs395 cr and Rs211 cr of exceptional government incentives and a Rs85 cr FY26 tax credit; recurring EPS was ~Rs735 in FY26, not Rs920",
+        "GAM Research from ar26"
+       ],
+       [
+        "Single product family: the Traveller/Urbania platform carries most of the vehicle revenue; demand is tied to tour-and-travel, school and staff transport",
+        "GAM Research"
+       ],
+       [
+        "Contract-manufacturing revenue (engines) fell from ~Rs2,612 cr to ~Rs2,248 cr in FY26 (BRSR shares), a drag hidden by vehicle growth",
+        "GAM Research from ar25/ar26 BRSR"
+       ],
+       [
+        "Thin disclosure and no earnings calls make the stock hard to model; few brokers publish on it",
+        "GAM Research"
+       ]
+      ],
+      "source": "GAM Research from the annual reports; no broker critiques were public"
+     }
+    }
+   ]
+  },
+  {
+   "id": "valuation",
+   "nav": "Valuation",
+   "kicker": "Valuation",
+   "title": "Valuation: 18x Sep-28E EPS gives {{dcf.tp|inr}}; the stock trades at 18.5x FY28E",
+   "blocks": [
+    {
+     "h": "How the street values Force Motors"
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "How the street values the stock",
+      "head": [
+       "Broker",
+       "Rating",
+       "Target (₹)",
+       "Method",
+       "Multiple",
+       "On",
+       "Implied on our Sep-28E EPS",
+       "Note"
+      ],
+      "wide": [
+       7
+      ],
+      "rows": [
+       [
+        "JM Financial",
+        "Buy",
+        "22,360",
+        "n.d.",
+        "–",
+        "–",
+        "22.8x",
+        "Listed by Univest, 19-Jun-2026; call date and method not disclosed"
+       ],
+       [
+        "Kotak Securities",
+        "Neutral",
+        "20,580",
+        "n.d.",
+        "–",
+        "–",
+        "21.0x",
+        "Listed by Univest, 19-Jun-2026; call date and method not disclosed"
+       ],
+       [
+        "IDBI Capital (technical)",
+        "Buy",
+        "25,529",
+        "Technical",
+        "–",
+        "–",
+        "–",
+        "Technical pick (Trendlyne, 17-Feb-2026)"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**GAM Research**",
+         "**HOLD**",
+         "**{{dcf.tp|num}}**",
+         "**P/E**",
+         "**18x**",
+         "**Sep-28E**",
+         "**18x**",
+         "Good business, fairly priced after the re-rating"
+        ]
+       }
+      ],
+      "source": "https://univest.in/blogs/force-motors-stock-prediction-2026 (19-Jun-2026); Trendlyne research reports; n.d. = not disclosed"
+     }
+    },
+    {
+     "h": "Our target multiple: 18x, and why"
+    },
+    {
+     "p": "House rule: start from the stock's own one-year-forward P/E (price ÷ next full year's EPS), leaving out trough years, and adjust for how far the sector trades from its own medians over the same window. Because exceptional items are material, we use EPS before them (and before the FY26 tax-regime credit). Force is a turnaround: EPS before one-offs went from a loss in FY23 to ₹294 (FY24), ₹413 (FY25) and ₹735 (FY26), and in FY23-FY25 the market priced it at 3-9x the earnings it went on to deliver. The trough rule only removes FY23, so a since-2021 median (9.8x) is dragged down by the pre-turnaround years. Under the house rule for turnarounds (PLAYBOOK §7c) the own window starts at the break, 1-Apr-2024 (the first date after a full year of profit, FY24, following the FY23 loss), and the peers' move is measured over the same window."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Deriving the multiple (house rule, PLAYBOOK §4 and §7c)",
+      "head": [
+       "Yardstick",
+       "Evidence",
+       "What it implies"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "1. Own history since the break (Apr-2024)",
+        "Forward P/E on the house grid (every fifth weekly close), EPS before one-offs, 1-Apr-2024 to 30-Sep-2026: median 19.0x (25th-75th percentile 10.8-21.7x, 26 points). By forward year: FY26 10.1x, FY27 22.3x, FY28 19.8x. No trough years in this window",
+        "Starting point 19.0x"
+       ],
+       [
+        "2. Sector move (same window)",
+        "Auto-OEM peers' trailing P/E on 30-Sep-2026 vs their own medians since 1-Apr-2024: Maruti Suzuki −7%, Mahindra & Mahindra −29%, Eicher Motors +0%, Hero MotoCorp −8%, TVS Motor −6%, Ashok Leyland −5%; median −6%. Excluded as distorted: Bajaj Auto (−20%), Escorts Kubota (−37%); with them −7%. Force itself is not in the set. (Against five-year medians: −7%.)",
+        "× 0.936"
+       ],
+       [
+        "3. Result (nearest half-turn)",
+        "19.0x × 0.936 = 17.8x",
+        "**18x**"
+       ],
+       [
+        "4. Bull / bear",
+        "Bull: own post-break median, no sector move (19.0x). Bear: post-break 25th percentile × the move (10.8x × 0.936)",
+        "19x / 10x"
+       ],
+       [
+        "Memo: since Apr-2021 (sensitivity)",
+        "Median 9.8x (47 points; trough year left out: FY23) × five-year sector move 0.931",
+        "9x (not used)"
+       ],
+       [
+        "5. Growth vs the price",
+        "Recurring EPS grows ~12% a year FY26-29E (₹735 → ₹1,037); 18x on ~12% growth is a full price, not a cheap one",
+        "Shown, not applied"
+       ],
+       [
+        "6. Returns",
+        "ROE ~20-23% on our forecasts (cash builds) vs cost of equity 12.5%",
+        "Shown, not applied"
+       ]
+      ],
+      "source": "Screener.in prices to 30-Sep-2026; AR FY23-26 for one-offs; GAM estimates for FY27-28E EPS in the forward series"
+     }
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Forward P/E (EPS before one-offs): the break in 2024",
+       "unit": "Price ÷ next full-year EPS (x)",
+       "x": [
+        "2022-04-22",
+        "2022-05-27",
+        "2022-07-01",
+        "2022-08-05",
+        "2022-09-09",
+        "2022-10-14",
+        "2022-11-18",
+        "2022-12-23",
+        "2023-01-27",
+        "2023-03-03",
+        "2023-04-06",
+        "2023-05-12",
+        "2023-06-16",
+        "2023-07-21",
+        "2023-08-25",
+        "2023-09-29",
+        "2023-11-03",
+        "2023-12-08",
+        "2024-01-12",
+        "2024-02-16",
+        "2024-03-22",
+        "2024-04-26",
+        "2024-05-31",
+        "2024-07-05",
+        "2024-08-09",
+        "2024-09-13",
+        "2024-10-18",
+        "2024-11-22",
+        "2024-12-27",
+        "2025-02-01",
+        "2025-03-07",
+        "2025-04-11",
+        "2025-05-16",
+        "2025-06-20",
+        "2025-07-25",
+        "2025-08-29",
+        "2025-10-03",
+        "2025-11-07",
+        "2025-12-12",
+        "2026-01-16",
+        "2026-02-20",
+        "2026-03-27",
+        "2026-04-30",
+        "2026-06-05",
+        "2026-07-10",
+        "2026-08-14",
+        "2026-09-18"
+       ],
+       "series": [
+        {
+         "name": "Forward P/E",
+         "values": [
+          3.8,
+          3.5,
+          3.4,
+          3.6,
+          4.5,
+          4.6,
+          5.2,
+          4.5,
+          5,
+          4.3,
+          3.1,
+          3.3,
+          5.4,
+          6.2,
+          8.3,
+          9.3,
+          8.7,
+          9.2,
+          8.9,
+          12.7,
+          17.4,
+          13.1,
+          11.9,
+          11.6,
+          11.4,
+          9.8,
+          9.4,
+          9.1,
+          9,
+          8.9,
+          10.4,
+          10.8,
+          13.6,
+          17.8,
+          22.3,
+          24.3,
+          20.9,
+          22.7,
+          21.7,
+          25.6,
+          30.5,
+          25.4,
+          21.6,
+          19.8,
+          19.7,
+          19.9,
+          19
+         ],
+         "fmt": "x",
+         "thin": true
+        }
+       ],
+       "labels": "last",
+       "yearTicks": true,
+       "yearStep": 1,
+       "lines": [
+        {
+         "v": 9.8,
+         "text": "Since-2021 median 9.8x"
+        },
+        {
+         "v": 18,
+         "text": "Our multiple: 18x",
+         "color": "#cf8f1f"
+        }
+       ],
+       "source": "Screener.in prices; GAM"
+      },
+      {
+       "type": "hbar",
+       "title": "Target and cross-checks vs the share price",
+       "unit": "₹ per share (base case)",
+       "x": [
+        "P/E (target)",
+        "EV/EBITDA",
+        "DCF",
+        "Street median target",
+        "Share price"
+       ],
+       "series": [
+        {
+         "name": "Value",
+         "values": [
+          17624,
+          19315,
+          14921,
+          21470,
+          17054
+         ],
+         "fmt": "inr"
+        }
+       ],
+       "labels": "all",
+       "highlight": "P/E (target)",
+       "source": "GAM Research"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Target price and cross-checks",
+      "head": [
+       "Method",
+       "Role",
+       "Basis",
+       "Multiple",
+       "Value / share (₹)",
+       "vs target",
+       "Bull (₹)",
+       "Bear (₹)"
+      ],
+      "rows": [
+       [
+        "**P/E**",
+        "**Target**",
+        "Sep-28E EPS ₹979.5",
+        "18x (bull 19x, bear 10x)",
+        "**{{dcf.blend.methods.0.value|num}}**",
+        "–",
+        "{{scen.bull.blend.methods.0.value|num}}",
+        "{{scen.bear.blend.methods.0.value|num}}"
+       ],
+       [
+        "EV/EBITDA",
+        "Cross-check",
+        "Sep-28E EBITDA ₹1,903 cr + net cash",
+        "11.5x (bull 12x, bear 8.5x)",
+        "{{dcf.blend.methods.1.value|num}}",
+        "+10%",
+        "{{scen.bull.blend.methods.1.value|num}}",
+        "{{scen.bear.blend.methods.1.value|num}}"
+       ],
+       [
+        "DCF",
+        "Cross-check",
+        "FCFF FY28-37E, Ke {{dcf.ke|n1}}%, g 5.5%",
+        "–",
+        "{{dcf.blend.methods.2.value|num}}",
+        "−15%",
+        "{{scen.bull.blend.methods.2.value|num}}",
+        "{{scen.bear.blend.methods.2.value|num}}"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**12-month target (rounded)**",
+         "",
+         "",
+         "",
+         "**{{dcf.tp|inr}}**",
+         "{{dcf.upside|chg}} vs CMP",
+         "{{scen.bull.tp|inr}}",
+         "{{scen.bear.tp|inr}}"
+        ]
+       }
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "callout": "**What the cross-checks tell us.** EV/EBITDA: Force's median trailing EV/EBITDA since Apr-2024 was 14.3x; moved by the same −6% and restated from trailing EBITDA (₹1,616 cr, Screener basis incl. other income) to Sep-28E EBITDA (₹1,903 cr, ratio 0.85): 11.5x, worth ₹19,315, +10% vs the target. The DCF gives ₹14,921 (−15%): even with ~11% growth for years and a 15% long-run margin, cash flows support less than the price. Together they say the stock is fully valued: the P/E target assumes the market keeps paying its post-turnaround multiple."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Views we did not put in the base (sensitivity rows only)",
+      "head": [
+       "View",
+       "What it changes",
+       "Value / share (₹)"
+      ],
+      "wide": [
+       0,
+       1
+      ],
+      "rows": [
+       [
+        "Since Apr-2021 (pre-turnaround years included)",
+        "9.8x × 0.931 (five-year move −7%) = 9x",
+        "8,820"
+       ],
+       [
+        "Since Apr-2021 on reported EPS (house forwardMedian)",
+        "10.5x × 0.931 = 10x",
+        "9,800"
+       ],
+       [
+        "Only the last 12 months",
+        "21.6x × 0.899 (peers' 12-month move −10%) = 19.5x",
+        "19,100"
+       ],
+       [
+        "No sector move (bull multiple)",
+        "19x on base earnings",
+        "18,610"
+       ],
+       [
+        "Street median target",
+        "₹21,470 = 21.9x our Sep-28E EPS",
+        "21,470"
+       ],
+       [
+        "MP incentives recur (~₹275 cr a year pre-tax)",
+        "~₹155 more EPS a year, at 18x",
+        "17,630 + 2,790"
+       ]
+      ],
+      "source": "GAM Research. Per PLAYBOOK §7c, alternative windows, growth and returns views are shown, not used for the target."
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Scenarios",
+      "head": [
+       "Scenario",
+       "Target",
+       "vs CMP",
+       "What has to happen"
+      ],
+      "wide": [
+       3
+      ],
+      "rows": [
+       [
+        "**Bull**",
+        "{{scen.bull.tp|inr}}",
+        "{{scen.bull.upside|chg}}",
+        "{{as.scenarios.bull.narrative}} Multiple 19x (no sector move)."
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Base (GAM)**",
+         "{{dcf.tp|inr}}",
+         "{{dcf.upside|chg}}",
+         "Vehicles +{{as.volume.growth.0|n1}}% / +{{as.volume.growth.1|n1}}% / +{{as.volume.growth.2|n1}}%; EBITDA margin {{F.ebitdaMargin.0|pct}} → {{F.ebitdaMargin.2|pct}}; 18x Sep-28E."
+        ]
+       },
+       [
+        "**Bear**",
+        "{{scen.bear.tp|inr}}",
+        "{{scen.bear.upside|chg}}",
+        "{{as.scenarios.bear.narrative}} Multiple 10x (25th percentile, de-rated)."
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "h": "The DCF cross-check in detail"
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "DCF summary",
+      "head": [
+       "",
+       "₹ crore / ₹ per share"
+      ],
+      "rows": [
+       [
+        "Present value of explicit free cash flow",
+        "{{dcf.pvExplicit|num}}"
+       ],
+       [
+        "Present value of terminal value",
+        "{{dcf.pvTv|num}}"
+       ],
+       [
+        "Enterprise value",
+        "{{dcf.ev|num}}"
+       ],
+       [
+        "Add: net cash",
+        "{{dcf.netCash|num}}"
+       ],
+       [
+        "Equity value",
+        "{{dcf.equity|num}}"
+       ],
+       [
+        "Value per share",
+        "{{dcf.perShare|num}}"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**12-month DCF value (rounded)**",
+         "**{{dcf.intrinsicTp|inr}}**"
+        ]
+       },
+       [
+        "Terminal value share of EV",
+        "{{dcf.tvShare|pct}}"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "DCF value sensitivity (₹): cost of capital down the side, terminal growth across",
+      "grid": "dcf.sens.grid",
+      "rowsRef": "dcf.sens.waccs",
+      "colsRef": "dcf.sens.gs",
+      "corner": "WACC \\ g",
+      "source": "GAM Research"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Listed auto peers",
+      "head": [
+       "Company",
+       "Market value (₹ cr)",
+       "FY26 revenue (₹ cr)",
+       "EBITDA margin",
+       "P/E (x)",
+       "vs median since Apr-24",
+       "EV/EBITDA (x)",
+       "ROE"
+      ],
+      "rows": [
+       [
+        "Maruti Suzuki",
+        "3,76,246",
+        "1,83,316",
+        "11.7%",
+        "26.3",
+        "−7%",
+        "14.5",
+        "14.4%"
+       ],
+       [
+        "Mahindra & Mahindra",
+        "3,66,799",
+        "1,47,765",
+        "15.2%",
+        "22.5",
+        "−29%",
+        "13.4",
+        "23%"
+       ],
+       [
+        "Bajaj Auto (excluded)",
+        "2,98,815",
+        "62,905",
+        "20.8%",
+        "25.4",
+        "−20%",
+        "17.9",
+        "28.6%"
+       ],
+       [
+        "Eicher Motors",
+        "1,96,299",
+        "23,408",
+        "24.7%",
+        "33.7",
+        "+0%",
+        "23.1",
+        "23.8%"
+       ],
+       [
+        "Hero MotoCorp",
+        "1,04,914",
+        "47,411",
+        "14.9%",
+        "19.0",
+        "−8%",
+        "12.6",
+        "28.3%"
+       ],
+       [
+        "TVS Motor",
+        "1,95,071",
+        "47,270",
+        "12.9%",
+        "48.2",
+        "−6%",
+        "29.6",
+        "34.2%"
+       ],
+       [
+        "Ashok Leyland",
+        "90,485",
+        "56,362",
+        "19.1%",
+        "24.3",
+        "−5%",
+        "12.1",
+        "28.1%"
+       ],
+       [
+        "Escorts Kubota (excluded)",
+        "30,376",
+        "11,540",
+        "13%",
+        "21.3",
+        "−37%",
+        "13.9",
+        "21.1%"
+       ],
+       [
+        "**Force Motors**",
+        "22,476",
+        "9,057",
+        "16.4%",
+        "20.4",
+        "–",
+        "13.4",
+        "33.5%"
+       ]
+      ],
+      "source": "Screener.in, trailing multiples at the NSE close on 30-Sep-2026. Force's trailing P/E is on reported EPS including one-offs (₹950 TTM; 17.9x on the as-of close)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks & honest summary",
+   "kicker": "Summary",
+   "title": "Our honest summary: a good business at a price that leaves no room for error; HOLD at 18.5x FY28E",
+   "blocks": [
+    {
+     "callout": "**What you are buying:** India's dominant passenger-van maker (Traveller 70%+ share, Urbania growing fast), a steady contract-manufacturing business for Mercedes-Benz and BMW, a 16% EBITDA margin, no debt, ~₹1,650 cr of net cash after the Veera Tanneries purchase, and 37,619 vehicles a year growing in the mid-teens."
+    },
+    {
+     "callout": "**What you are paying:** 21.2x our FY27E and 18.5x FY28E EPS, ~23.2x recurring FY26 EPS. The stock's own forward median since the Apr-2024 break (EPS before one-offs) is 19.0x and auto peers trade 6.4% below their own medians over the same window. On the house rule the target is {{dcf.tp|inr}} ({{dcf.upside|chg}}): HOLD. EV/EBITDA gives ₹19,315 and the DCF ₹14,921, below the price: there is no margin of safety if the multiple slips back toward the since-2021 median (9.8x)."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What would make us more positive",
+      "head": [
+       "Trigger",
+       "Likelihood",
+       "What we watch"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "Price below ~₹15,320 (BUY on our rule)",
+        "Medium",
+        "The stock would have to fall ~10%"
+       ],
+       [
+        "Volumes keep growing 15%+ beyond the GST base (from Oct-2026)",
+        "Medium",
+        "Monthly business updates; Urbania and Gurkha mix"
+       ],
+       [
+        "MP incentive confirmed as recurring with a known life",
+        "Medium",
+        "Sanction of the FY26 entitlement; scheme terms in the AR"
+       ],
+       [
+        "Exports or defence become material (20-30% of volume target)",
+        "Low-Medium",
+        "Export units (1,082 in FY26); Army orders"
+       ],
+       [
+        "Better disclosure (volumes by model, capacity, calls) or a higher payout",
+        "Low",
+        "Investor presentations; dividend policy"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What could make it worse",
+      "head": [
+       "Risk",
+       "Likelihood",
+       "Impact"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "The GST step-up fades; volumes return to FY25-like growth",
+        "Medium",
+        "Operating deleverage; FY28E EPS 15-25% below ours"
+       ],
+       [
+        "Margins revert to 13-14% (commodities, Labour Codes, competition)",
+        "Medium",
+        "Each 1pp of EBITDA margin ≈ ₹64 of FY28E EPS"
+       ],
+       [
+        "Engine contracts shrink (Mercedes/BMW volumes, EV shift, re-sourcing)",
+        "Medium",
+        "A quarter of revenue; fell ~14% in FY26"
+       ],
+       [
+        "New entrants in vans and electric buses",
+        "Low-Medium",
+        "Share and price pressure on the Traveller"
+       ],
+       [
+        "Related-party and capital-allocation choices (cash piles up; unexplained acquisitions)",
+        "Medium",
+        "Lower ROE; minority holders gain little from the cash"
+       ],
+       [
+        "Thin float and coverage: sharp moves both ways",
+        "High",
+        "The stock fell from ~₹25,800 (Feb-2026) to ₹17,054 by 30-Sep-2026"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "h": "How we would act"
+    },
+    {
+     "bullets": [
+      "**Rating: HOLD, target {{dcf.tp|inr}} ({{dcf.upside|chg}}).** Our ratings follow the upside to our 12−month target: BUY at +15% or more, HOLD between −5% and +15%, SELL below −5%.",
+      "**We would move to BUY below ~₹15,320** and to SELL above ~₹18,550 on today's numbers.",
+      "**This is a multiple call, not an earnings call.** Our Sep-28E EPS (₹980) assumes good growth. The market pays 18.5x FY28E; the street median target (₹21,470) is 21.9x our Sep-28E EPS. Our 18x is close to what the market pays; the risk is the multiple, not the earnings: if volumes slow after the GST base or margins slip, a stock with a 9.8x since-2021 median can de-rate fast.",
+      "**Biggest swing factor:** the multiple. Each 1x on the P/E is ~₹980 a share; the since-2021 median (9x) would give ~₹8,820."
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "tiles",
+      "title": "The case in five numbers",
+      "tiles": [
+       {
+        "k": "Van segment share (Traveller)",
+        "v": "70%+",
+        "d": "company claim; not independently sourced"
+       },
+       {
+        "k": "EBITDA margin, FY26",
+        "v": "16.4%",
+        "d": "FY25 13.6%; Q1FY27 13.4%"
+       },
+       {
+        "k": "Recurring EPS, FY26",
+        "v": "₹735",
+        "d": "reported ₹920 incl. one-offs"
+       },
+       {
+        "k": "Price ÷ our FY28E EPS",
+        "v": "18.5x",
+        "d": "own forward median since Apr-2024 19.0x"
+       },
+       {
+        "k": "Target",
+        "v": "{{dcf.tp|inr}}",
+        "d": "bull {{scen.bull.tp|inr}} · bear {{scen.bear.tp|inr}}"
+       }
+      ],
+      "source": "GAM Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "statements",
+   "nav": "Annotated financials",
+   "kicker": "Appendix",
+   "title": "Annotated financials",
+   "blocks": [
+    {
+     "statement": {
+      "title": "Profit & loss, FY19–FY29E",
+      "rows": [
+       {
+        "key": "sales",
+        "name": "Revenue",
+        "flag": {
+         "type": "pct",
+         "th": 15
+        },
+        "hl": true
+       },
+       {
+        "key": "ebitda",
+        "name": "EBITDA",
+        "hl": true
+       },
+       {
+        "key": "ebitdaMargin",
+        "name": "EBITDA margin %",
+        "fmt": "pct",
+        "flag": {
+         "type": "bps",
+         "th": 150
+        }
+       },
+       {
+        "key": "dep",
+        "name": "Depreciation"
+       },
+       {
+        "key": "otherIncome",
+        "name": "Other income (Screener: incl. exceptional items)"
+       },
+       {
+        "key": "pbt",
+        "name": "Profit before tax"
+       },
+       {
+        "key": "pat",
+        "name": "Net profit",
+        "hl": true,
+        "flag": {
+         "type": "pct",
+         "th": 20
+        }
+       },
+       {
+        "key": "eps",
+        "name": "EPS (₹)",
+        "fmt": "n1"
+       },
+       {
+        "key": "cfo",
+        "name": "Cash from operations"
+       },
+       {
+        "key": "capex",
+        "name": "Capex"
+       }
+      ]
+     }
+    },
+    {
+     "statement": {
+      "quarterly": true,
+      "title": "Quarterly P&L",
+      "rows": [
+       {
+        "key": "sales",
+        "name": "Revenue",
+        "yoy": true,
+        "flag": {
+         "type": "pct",
+         "th": 15
+        },
+        "hl": true
+       },
+       {
+        "key": "ebitda",
+        "name": "EBITDA"
+       },
+       {
+        "key": "opm",
+        "name": "EBITDA margin %",
+        "fmt": "pct0"
+       },
+       {
+        "key": "otherIncome",
+        "name": "Other income (incl. exceptional)"
+       },
+       {
+        "key": "dep",
+        "name": "Depreciation"
+       },
+       {
+        "key": "pat",
+        "name": "Net profit",
+        "hl": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "glossary",
+   "nav": "Glossary",
+   "kicker": "Appendix",
+   "title": "Glossary",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Terms used in this report",
+      "head": [
+       "Term",
+       "What it means"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "LCV, UV",
+        "Light commercial vehicle (vans, small buses); utility vehicle (Trax, Gurkha)."
+       ],
+       [
+        "Monocoque",
+        "A body that is also the structure (no separate chassis), as in the Urbania and Monobus."
+       ],
+       [
+        "Contract manufacturing",
+        "Making parts (here engines and axles) to another company's design for its vehicles."
+       ],
+       [
+        "Wholesales",
+        "Factory dispatches to dealers: what Force reports each month."
+       ],
+       [
+        "BRSR",
+        "Business Responsibility and Sustainability Report, part of the annual report; it gives the share of turnover by product."
+       ],
+       [
+        "Exceptional items",
+        "Large, unusual gains or charges shown separately in the accounts (here state incentives and a Labour Code charge)."
+       ],
+       [
+        "MP incentive",
+        "Investment-promotion assistance from the Madhya Pradesh government under its 2010 scheme, sanctioned a year or more after it is earned."
+       ],
+       [
+        "New tax regime (s.115BAA)",
+        "An optional 25.17% corporate tax rate without most exemptions; Force moved to it from FY26."
+       ],
+       [
+        "Recurring EPS",
+        "Earnings per share before exceptional items and one-off tax credits."
+       ],
+       [
+        "Related-party transactions",
+        "Deals with companies controlled by the same promoters (here Jaya Hind Industries, Pinnacle Industries)."
+       ],
+       [
+        "P/E, EV/EBITDA",
+        "Share price ÷ EPS; enterprise value (market value less net cash) ÷ EBITDA."
+       ],
+       [
+        "Forward P/E",
+        "Price ÷ the next full fiscal year's EPS (actual for past dates, our estimates for recent dates)."
+       ],
+       [
+        "Sep-28E",
+        "Half of FY28E plus half of FY29E: the 12-month-forward earnings the market will look at in September 2027."
+       ],
+       [
+        "Sector de-rating",
+        "How far comparable stocks trade from their own median P/E over the same window as the stock’s own history, on the valuation date."
+       ],
+       [
+        "DCF / WACC",
+        "Discounted cash flow valuation; WACC is the required annual return (here the cost of equity, as Force has net cash)."
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    }
+   ]
+  }
+ ],
+ "statementNotes": {
+  "sales@FY21": "−35%: Covid shut tour, school and staff transport.",
+  "pat@FY21": "Loss of ₹124 cr.",
+  "pat@FY22": "Loss of ₹91 cr; borrowings peaked at ₹1,069 cr.",
+  "sales@FY23": "+55%: recovery in travel and schools.",
+  "pat@FY23": "₹134 cr, incl. ₹208 cr of exceptional items; a small loss before them.",
+  "sales@FY24": "+39%: volumes 32,991; prices and mix.",
+  "ebitdaMargin@FY24": "12.8%: operating leverage at Pithampur.",
+  "pat@FY25": "+106% to ₹801 cr, incl. ₹395 cr MP incentive for FY23-24 (~₹544 cr before it).",
+  "sales@FY26": "+12%: vehicles 37,619 (+17%), realisation +10%; engines ~−14%.",
+  "ebitdaMargin@FY26": "16.4%: Urbania mix, GST-led volumes in H2.",
+  "pat@FY26": "₹1,212 cr incl. ₹211 cr net exceptional and ₹85 cr tax credit; ~₹968 cr recurring.",
+  "pat@Q4FY25": "Includes the ₹395 cr MP incentive (exceptional).",
+  "pat@Q2FY26": "Includes the ₹91 cr deferred-tax reversal (new tax regime).",
+  "pat@Q3FY26": "Includes the ₹289 cr MP incentive less the ₹77 cr Labour Code charge.",
+  "opm@Q1FY27": "13.4%: April-May volumes fell (supply chain, labour); employee costs up.",
+  "sales@FY27E": "GAM: vehicles +14% (Apr-Aug +17%), engines flat.",
+  "ebitdaMargin@FY27E": "GAM: 15.8% after Q1's 13.4%.",
+  "pat@FY27E": "GAM: below reported FY26 (no one-offs), +11% on recurring FY26."
+ }
+}
