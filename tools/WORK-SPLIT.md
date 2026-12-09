@@ -124,7 +124,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 
 ### Information Technology (18)
 
-- A31 · in progress (A, 7-Dec-2026) · LTM published (BUY, 5,100), PERSISTENT, COFORGE; OFSS, MPHASIS not started
+- A31 · in progress (A, 7-Dec-2026) · LTM published (BUY, 5,100), PERSISTENT published (SELL, 4,260), COFORGE published (SELL, 1,650); OFSS, MPHASIS not started
 - A32 · queued · LTTS, HEXT, IKS, TATATECH, NETWEB
 - A33 · queued · TATAELXSI, SAGILITY, AFFLE, KPITTECH, CYIENT
 - A34 · queued · ZENSARTECH, BSOFT, INTELLECT
@@ -171,7 +171,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - B03 · claimed (B, 07-Dec-2026) · ENRIN (blocked: September year-end), GVT&D published (SELL, 3,265), ASHOKLEY published (HOLD, 155), MAZDOCK published (SELL, 890), WAAREEENER published (BUY, 3,350)
 - B04 · claimed (B, 07-Dec-2026) · WELCORP published (SELL, 1,285), APARINDS published (SELL, 7,910), APLAPOLLO published (BUY, 3,060), SUZLON published (BUY, 69), CPPLUS published (SELL, 2,470)
 - B05 · claimed (B, 07-Dec-2026) · SUPREMEIND published (SELL, 3,035), PREMIERENE published (BUY, 1,050), PTCIL published (HOLD, 24,140), BDL, ASTRAL
-- B06 · queued · THERMAX, KEI, AIAENG, SHYAMMETL, COCHINSHIP
+- B06 · claimed (B, 09-Dec-2026) · THERMAX, KEI, AIAENG, SHYAMMETL, COCHINSHIP
 - B07 · queued · ESCORTS, HONAUT, SYRMA, KIRLOSENG, SCHNEIDER
 - B08 · queued · RRKABEL, KAYNES, GRSE, DATAPATTNS, HBLENGINE
 - B09 · queued · TIMKEN, JYOTICNC, CARBORUNIV, FINCABLES, EMMVEE

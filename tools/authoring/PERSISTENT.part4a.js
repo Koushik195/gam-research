@@ -1,0 +1,31 @@
+// Persistent report, part 4a: valuation blocks after the derivation: the Nagarro pro-forma sensitivity, scenarios,
+// the DCF cross-check and the peer table. Spread into the valuation chapter by PERSISTENT.part4.js.
+const X = require('./PERSISTENT.ctx2');
+const { V, F, n0, n1, pc1, ASOF_TXT, price, eps, epsSep28, peMult, F5A, K5, MULT, NAG, NG, eurInr, P, PEERS, F5, shortName, usdGrowth, ebitM, UB, mcap } = X;
+const nagRow = (r, label) => [label, `EUR${n0(r.ebitdaEur)} m`, `${n1(r.rate)}%`, r.equity ? `US$450 m (${n1(r.newSh)} cr shares)` : 'None', n0(r.pat), `${n1(r.epsPf)} (${pc1(r.accretion)})`, n1(r.cashEps), `${n1(r.ebitG)}%`, `${n1(r.lev)}x`, n0(Math.round(V.tp * (1 + r.accretion / 100) / 10) * 10)];
+
+const blocks = [
+  { h: 'Nagarro: what the pending acquisition would do (excluded from the base)' },
+  { p: `The Nagarro offer had met its 50%+1 minimum acceptance by 17-Sep-2026 but had not closed at ${ASOF_TXT} (additional acceptance period to 6-Oct-2026; RBI and two FDI approvals outstanding; closing expected Q4CY26/Q1CY27), so our base is organic, as for LTM's Randstad deal and TCS's MHP. Terms: EUR81 a share for ~12.4 m shares (equity ~EUR1.0 bn) plus ~EUR267 m of net debt, EV ~EUR1.27 bn = ${NG.offer.evSalesCY25}x CY25 revenue and ${NG.offer.evEbitdaCY25}x CY25 adjusted EBITDA (~7.7x CY26), a ~140% premium to the undisturbed price. Funding: a committed EUR1.4 bn Barclays bridge at Euribor +175-250 bp, and an equity raise of up to US$450 m put to an October 2026 EGM. The table shows FY28E (the first full year) on our illustrative inputs: Nagarro revenue ~EUR1.08 bn, D&A 3% of revenue, acquired intangibles of ~EUR330 m amortised over 8 years (management: ~30% of the excess price), 25% tax, EUR at ₹${n1(eurInr)}.` },
+  { exhibit: { type: 'table', title: 'Nagarro pro-forma, FY28E (illustrative; not in our base or target)', head: ['Case', 'Nagarro EBITDA', 'Debt cost', 'Equity raised', 'Net profit added (₹ cr)', 'Group EPS (₹, vs base)', 'Cash EPS (₹, ex acquired-intangible amortisation)', 'Group EBIT margin', 'Net debt / EBITDA (Mar-27 cash)', 'Our target scaled by EPS change (₹)'], rows: [
+    nagRow(NAG[0], 'Low: CY25 EBITDA, top of the spread, all debt'),
+    nagRow(NAG[1], 'Mid: CY26-implied EBITDA, mid spread, all debt'),
+    nagRow(NAG[2], 'Mid, with US$450 m equity at the 30-Sep price'),
+    { hl: true, cells: ['**Base (organic)**', '–', '–', '–', '–', `**${n1(eps[1])}**`, '–', `**${n1(ebitM[1])}%**`, '**net cash**', '**{{dcf.tp|num}}**'] },
+  ], source: 'Nagarro deal call (28-Jun-2026) and Sep-2026 investor presentation (terms, financing, 70/30 goodwill/intangibles, 8-year amortisation); Nagarro CY25 results (revenue EUR999.3 m, adjusted EBITDA EUR138.2 m); GAM illustrative assumptions (nagarro.json). Transaction costs and synergies excluded.' } },
+  { callout: `**Reading the table:** the deal is EPS-accretive on paper only because Persistent borrows at ~4-5% to buy earnings at ~9x EBITDA; on CY25 EBITDA and expensive debt it is roughly neutral (${pc1(NAG[0].accretion)}). It lowers group EBIT margin by ~2.5 points (to ~${n1(NAG[1].ebitG)}%), adds ~${n1(NAG[1].lev)}x net debt to EBITDA, and swaps ~15% organic growth for a blend with a business that grew 2.8% in CY25. Even the best case moves our target only to ~₹${n0(Math.round(V.tp * (1 + NAG[1].accretion / 100) / 10) * 10)}, still below the price, and a lower-growth, levered group would not deserve the same multiple. Execution (German works councils, 18,000 people, a different client base) is the risk the street spends least time on.` },
+  { exhibit: { type: 'table', title: 'Scenarios', head: ['Scenario', 'Target', 'vs CMP', 'What has to happen'], wide: [3], rows: [
+    ['**Bull**', '{{scen.bull.tp|inr}}', '{{scen.bull.upside|chg}}', `{{as.scenarios.bull.narrative}} Revenue growth +3 pts and EBIT margin +0.7 pt a year vs base; multiple ${MULT.pe.bull}x (Persistent's 75th-percentile forward P/E since Apr-2021, ${n1(F5A.p75)}x, × ${K5.toFixed(4)}).`],
+    { hl: true, cells: ['**Base (GAM)**', '{{dcf.tp|inr}}', '{{dcf.upside|chg}}', `USD revenue +${usdGrowth.map(g => n1(g)).join('% / +')}% (FY27-29E, organic), rupee ₹${UB.inrPerUsd[0]} → ₹${UB.inrPerUsd[2]}; EBIT margin ${ebitM.map(m => n1(m)).join('% / ')}%; ${peMult}x Sep-28E EPS of ₹${n1(epsSep28)}.`] },
+    ['**Bear**', '{{scen.bear.tp|inr}}', '{{scen.bear.upside|chg}}', `{{as.scenarios.bear.narrative}} Revenue growth −5 pts and EBIT margin −1.2 pts a year vs base; multiple ${MULT.pe.bear}x (25th percentile, ${n1(F5A.p25)}x, × ${K5.toFixed(4)}).`],
+  ], source: 'GAM Research' } },
+  { h: 'The DCF cross-check in detail' },
+  { exhibit: { type: 'table', title: 'DCF summary', head: ['', '₹ crore / ₹ per share'], rows: [
+    ['Present value of FY28-42E free cash flow', '{{dcf.pvExplicit|num}}'], ['Present value of terminal value', '{{dcf.pvTv|num}}'], ['Enterprise value', '{{dcf.ev|num}}'],
+    ['Add: net cash at Mar-27 (after leases)', '{{dcf.netCash|num}}'], ['Equity value', '{{dcf.equity|num}}'], ['Value per share (Mar-27)', '{{dcf.perShare|num}}'],
+    { hl: true, cells: ['**12-month DCF value (rounded)**', '**{{dcf.intrinsicTp|inr}}**'] }, ['Terminal value share of EV', '{{dcf.tvShare|pct}}'],
+  ], source: 'GAM Research. Ke 12.5% (rf 6.5%, beta 1.0, ERP 6%), terminal growth 5%; organic (Nagarro excluded).' } },
+  { exhibit: { type: 'table', title: 'DCF value sensitivity (₹): cost of capital down the side, terminal growth across', grid: 'dcf.sens.grid', rowsRef: 'dcf.sens.waccs', colsRef: 'dcf.sens.gs', corner: 'WACC \\ g', source: 'GAM Research' } },
+  { exhibit: { type: 'table', title: 'Listed IT-services peers (30-Sep-2026 close)', head: ['Company', 'Market value (₹ cr)', 'FY26 revenue (₹ cr)', 'EBITDA margin', 'P/E (x)', 'vs five-year median P/E', 'EV/EBITDA (x)', 'ROE'], rows: PEERS.map(p => { const r = F5.rows.find(x => x.s === p.symbol), me = p.symbol === 'PERSISTENT'; return [me ? '**Persistent**' : shortName(p.symbol), n0(me ? mcap : p.mcapCr), n0(p.revenue), p.ebitdaMargin + '%', n1(p.pe), r ? pc1(r.move) : '–', n1(p.evEbitda), p.roe + '%']; }), source: `Screener.in, trailing multiples at the NSE close on ${ASOF_TXT} (consolidated). Persistent's market value on the 15.775 cr shares in issue at 30-Sep-2026. Tech Mahindra shown for reference (excluded from the factor).` } },
+];
+module.exports = { blocks };
