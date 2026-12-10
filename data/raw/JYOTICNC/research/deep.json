@@ -1,0 +1,73 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "base": ["CGPOWER", "THERMAX", "LT", "CUMMINSIND", "KPIL", "TRITURBINE"],
+  "_baseWhy": "No listed close peer: the Indian CNC makers brokers name (Ace Micromatic/ACE Designers, Bharat Fritz Werner, Lokesh Machines) are unlisted or too small, and the global makers (DMG Mori, Makino) are not in our data (Nirmal Bang initiation 24-Jun-2026; YES Securities 1-Oct-2025: 'we couldn't find any direct listed peer'). Nirmal Bang lists Jyoti as its only Capital Goods stock. Thin-peer rule: we use the capital-goods set published by BHEL (top of BHEL.ctx.js), as AIAENG did. Jyoti is not in it, so all six count.",
+  "sensitivity": { "defence": ["HAL", "BEL", "BDL", "MAZDOCK", "GRSE", "SOLARINDS", "MIDHANI"], "engineering": ["AIAENG", "GRINDWELL", "ELGIEQUIP"] },
+  "_sensWhy": "Defence set (HAL.ctx.js): ~38% of Jyoti's order book is aerospace and defence, but Jyoti sells machines to defence suppliers; it does not run defence programmes, and no broker values it on defence multiples. Engineering products (AIA, Grindwell, Elgi) are industrial-consumables and equipment makers with five-year histories. Both shown as sensitivity rows.",
+  "excluded": { "JYOTICNC": "the company itself", "TIMKEN": "Screener P/E series negative before Feb-2026 (AIAENG.ctx.js)", "KIRLOSENG": "trailing P/E 80% above its own median in the window (a sharp re-rating), and not in any published set; not used" },
+  "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-07/17846070290.45628500.pdf",
+  "published": "2026-07-21"
+ },
+ "street": {
+  "_note": "Notes standing on 30-Sep-2026: latest note per broker published on or before that date. Few houses covered Jyoti in Aug-Sep 2026; Keynote and BP Wealth PDFs sit behind a login, so only their targets are known. YES Securities (Oct-2025) is shown for reference only. Anand Rathi (40x Sep-28E, Rs1,275) and Minerva published on 4-Nov-2026, after our as-of date, and are excluded.",
+  "brokers": [
+   { "broker": "Bajaj Broking", "rating": "Buy", "tp": 984, "method": "P/E", "multiple": "39x", "on": "FY28E", "date": "2026-08-13", "current": true, "eps": { "FY27E": 19.15, "FY28E": 25.22 }, "thesis": "Only Indian 5-axis maker; capacity to 16,000 machines; Rs4,848 cr order book; 25-30% growth at ~25% margin; Huron licences delay revenue, not orders", "src": "https://www.bajajbroking.in/content/dam/bfsl/blog-banner/29-7-26/High-Conviction-MTF-Pick-Jyoti-CNC-Automation-Ltd.pdf (full note)" },
+   { "broker": "Keynote Capitals", "rating": "Buy", "tp": 1108, "method": null, "multiple": null, "on": null, "date": "2026-08-10", "current": true, "thesis": "Q1FY27 update; target kept from the 24-Jul initiation (note behind a login)", "src": "https://trendlyne.com/posts/5813837/jyoti-cnc-automation-ltd (listing only)" },
+   { "broker": "BP Wealth", "rating": "Buy", "tp": 888, "method": null, "multiple": null, "on": null, "date": "2026-06-26", "current": true, "thesis": "Post-Q4FY26 report (behind a login)", "src": "https://trendlyne.com/posts/5707822/jyoti-cnc-automation-limited-tgt-888 (listing only)" },
+   { "broker": "Nirmal Bang", "rating": "Buy", "tp": 976, "method": "P/E", "multiple": "34x", "on": "Jun-28E", "date": "2026-06-24", "current": true, "eps": { "FY27E": 19.5, "FY28E": 26.6 }, "thesis": "Initiation: ~50% gross margin from in-house spindles and tool changers; domestic share 21% to 28-31.5% by FY29; PAT CAGR ~34% FY26-28", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-07/17846070290.45628500.pdf (coverage table, 21-Jul-2026)" },
+   { "broker": "Bajaj Broking", "rating": "Buy", "tp": 736, "method": "P/E", "multiple": "33x", "on": "FY28E", "date": "2026-06-12", "current": false, "eps": { "FY27E": 17.54, "FY28E": 22.29 }, "thesis": "Post-Q4FY26 (superseded by the 13-Aug note)", "src": "https://www.bajajbroking.in (High Conviction MTF Pick, 12-Jun-2026)" },
+   { "broker": "YES Securities", "rating": "Buy", "tp": 1090, "method": "P/E", "multiple": "35x", "on": "FY28E", "date": "2025-10-01", "current": false, "thesis": "Initiation (reference only): no direct listed peer; 25-35% growth; FCF from FY27", "src": "https://rakesh-jhunjhunwala.in/wp-content/uploads/Jyoti-CNC-Yes-Securities.pdf" }
+  ]
+ },
+ "consensus": { "note": "No verifiable consensus table dated by 30-Sep-2026; we use the two EPS sets in notes we could read (Bajaj 13-Aug, Nirmal Bang 24-Jun)." },
+ "ownership": {
+  "asOf": "2026-06-30", "promoters": 62.55, "fiis": 6.29, "diis": 12.59, "mfs": 9.78, "insurance": 2.62, "public": 18.58, "shareholders": 89711,
+  "named": "Promoters: Parakramsinh Jadeja 26.91%, Jyoti International LLP 16.16%, Anilkumar Virani 14.45%, Sahdevsinh Jadeja 2.94%, Vikramsinh Rana 2.00%. Others above 1%: Kotak Multicap Fund 2.84%, Paresh Parekh 2.39%, Vijay Parekh 2.39%, ICICI Prudential Life 2.07%, Invesco India Flexi Cap 2.06%, HSBC Small Cap 1.62%.",
+  "pledge": "2.98 crore shares pledged, all held by promoter Anilkumar Virani: 20.92% of promoter holding (13.1% of the company); a further 19 lakh shares pledged to Tata Capital on 12-Aug-2026.",
+  "src": "https://trendlyne.com/equity/share-holding/1873481/JYOTICNC/30-06-2026/jyoti-cnc-automation-ltd",
+  "published": "2026-07-21"
+ },
+ "industry": {
+  "demand": "Machine tools are the machines that make other machines' parts, so demand follows manufacturing capex. India's market is ~US$4 bn against ~US$85-90 bn globally, with China the largest consumer (Jyoti, Q1FY27 call). IMTMA data for FY26: Indian production ₹16,478 cr, domestic consumption above ₹35,000 cr for the first time, imports 60-65% of consumption (IBEF, 24-Sep-2026). Management says imports reached 62% because Indian makers ran out of capacity, and that consumption has grown 20%+ a year for three years (Q4FY26 and Q1FY27 calls). Nirmal Bang estimates Jyoti's domestic share at ~21% (24-Jun-2026); YES Securities put it near 10% of the Indian CNC market on IMTMA 2025 data. The industry is cyclical: Jyoti's own revenue fell 45% from FY19 to FY21.",
+  "src": "https://www.ibef.org/blogs/how-machine-tool-manufacturing-is-powering-india-s-industrial-modernisation",
+  "published": "2026-09-24"
+ },
+ "competition": [
+  { "who": "Ace Micromatic / ACE Designers (Bengaluru, unlisted)", "what": "Largest Indian CNC group; Nirmal Bang puts its gross margin at 30-40% vs Jyoti's ~50%" },
+  { "who": "Bharat Fritz Werner (BFW, Bengaluru, unlisted)", "what": "Has set up 10,000-machine capacity at Hosur (raised on the Q1FY27 call); same entry-level and mid-range market" },
+  { "who": "Importers: DMG Mori, Makino, Mazak, Okuma, Doosan/DN Solutions, Taiwanese and Chinese makers", "what": "~60% of Indian demand; strongest in high-end and large machines (e.g. 5m+ double-column machines from Taiwan and Korea; India imported 300+ in a year, Q1FY27 call)" },
+  { "who": "Lokesh Machines, smaller listed and unlisted Indian makers", "what": "Niche, small scale" },
+  { "who": "Huron's European rivals (DMG Mori, Hermle, GF Machining, Fooke)", "what": "High-end 5-axis and large aerospace machines" }
+ ],
+ "events": [
+  { "date": "2026-04-11", "what": "French authorities open a judicial investigation into Huron Graffenstaden and some employees over dual-use exports; Director General barred from duties; ~EUR3-4 mn of funds and two Jyoti SAS homes seized; French press reports suspected shipments to Russia via India since 2022", "src": "https://nsearchives.nseindia.com/corporate/JYOTICNC_NSE_12042026135019_NSEBSEINtimation12042026.pdf; https://www.lejournaldesentreprises.com/breve/le-dirigeant-dhuron-mis-en-examen-dans-une-affaire-dexportations-vers-la-russie-2140872" },
+  { "date": "2026-04-13", "what": "Stock falls as much as 15.5% to Rs692 intraday (previous close Rs819.20)", "src": "https://businesstoday.in/markets/stocks/story/jyoti-cnc-automation-shares-tumble-16-today-here-is-why-525340-2026-04-13" },
+  { "date": "2026-05-29", "what": "Q4FY26: Rs67 cr of Huron revenue reversed; FY26 PAT +6%", "src": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=02fd1d96-4106-481f-b392-617c4a6392d7.pdf" },
+  { "date": "2026-08-07", "what": "Q1FY27: revenue +24%, PAT -20%; stock down over 10% intraday to Rs738.90", "src": "https://investmentguruindia.com/newsdetail/jyoti-cnc-q1-profit-falls-20-pc-to-rs-57-crore-shares-drop-over-10-pc125174" },
+  { "date": "2026-08-17", "what": "MeitY approves a Rs1,020.65 cr investment at Rajkot under the Electronics Component Manufacturing Scheme (backward-integrated CNC electronics; capex incentive up to 25%); stock +5% next day", "src": "https://www.angelone.in/news/stocks/jyoti-cnc-automation-share-price-surges-over-5-receives-meity-approval-for-1-020-65-crore-expansion" },
+  { "date": "2026-08-25", "what": "Investor and analyst visit to the Rajkot plant (hosted by Sunidhi Securities); stock ~Rs1,030 by 28-Aug from ~Rs827 on 14-Aug", "src": "https://univest.in/blogs/why-jyoti-cnc-automation-ltd-share-price-rise-2026-08-21" }
+ ],
+ "critiques": [
+  "**The French investigation is open-ended.** Huron's Director General is under formal investigation, funds are seized, and French press reports allege shipments to Russia via India since 2022. Management says no machines went to Russia after 2022-23 and that 50+ European firms face similar probes with none concluded; it gives no timeline. Penalties, lost licences or reputational damage with Western defence customers are possible and cannot be sized.",
+  "**Profit has not become cash.** Operating cash flow was −₹48 cr, −₹105 cr and +₹54 cr in FY24-FY26 against ₹1,319 cr of EBITDA; inventory is 453 days and unbilled revenue ₹613 cr. Management has promised better cash flow before.",
+  "**Realisation is falling.** Average revenue per machine is drifting from ₹35.6 lakh toward ~₹30 lakh as entry-level machines fill the new plant; margins must be held by scale.",
+  "**Capacity risk.** The 16,000-machine target needs ~2.7x FY26 output; BFW is adding 10,000 machines too, and the EMS orders that were meant to fill part of the new plant have not come (EMS order book static at ~₹700 cr).",
+  "**Disclosure.** Huron's quarterly numbers are not reported separately; the revenue-recognition change at Huron makes quarters lumpy and hard to compare; analysts on the Q1FY27 call asked for better disclosure and a change of auditor.",
+  "**Pledge.** 20.92% of the promoter group's shares (all held by co-promoter Anilkumar Virani) were pledged at Jun-2026, with more pledged in August."
+ ],
+ "gaps": [
+  "Only two broker notes in Aug-Sep 2026 found (Bajaj, Keynote); Keynote and BP Wealth notes behind a login, so method and EPS unknown. No consensus table dated by 30-Sep-2026.",
+  "Nirmal Bang's multiple (34x Jun-28E) is from a search snippet of a Business Standard article (page blocked); the target and EPS are from its 21-Jul-2026 coverage table.",
+  "Huron's standalone quarterly P&L is not disclosed; implied from consolidated less standalone (includes eliminations).",
+  "FY25 machines sold and quarterly machine counts before Q1FY26 not found in documents we read.",
+  "The exchange intimation of 12-Apr-2026 could not be downloaded (NSE timeout); contents from press reports and AR FY26 note 42 (which says EUR3.02 mn seized; press said ~EUR4 mn).",
+  "Closing prices on event days (13-Apr, 29-May/1-Jun, 7-Aug) are from press/aggregators, not NSE.",
+  "IMTMA FY26 figures conflict between sources (IBEF ₹16,478 cr production vs Business Standard ₹17,387 cr, undated); we use IBEF (dated 24-Sep-2026).",
+  "Named holders from Trendlyne; a MarketsMojo snippet shows different June-2026 fund holdings (Kotak Multicap 3.05%, Axis Midcap 2.97%); BSE filing not checked (automated access not permitted)."
+ ],
+ "conflicts": [
+  "Seized funds: EUR3.02 mn (AR FY26 note 42, Sep-2026) vs ~EUR4 mn (press, Apr-2026). We use the annual report.",
+  "Russia timing: management says Jyoti dispatched to Russia only in 2022-23 (Q4FY26 call); French press says 'since 2022'."
+ ]
+}

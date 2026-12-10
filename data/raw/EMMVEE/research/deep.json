@@ -1,0 +1,91 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "demand": "India had ~140 GW of solar capacity installed in Jan-2026 (PIB/CEA, in Emmvee's Q1FY27 deck) and the National Generation Adequacy Plan projects 509 GW by 2035-36, 45% of the capacity mix. Government schemes that require domestic cells and modules (CPSU Phase II ~12 GW, PM-KUSUM ~35 GW, PM Surya Ghar ~30 GW targets) add up to at least 40 GW of DCR orders; ~10 GW each of KUSUM and Surya Ghar was installed by the deck date (Q1FY27 presentation, slide 16).",
+  "supply": "Module making in India is in glut (Premier Energies: ~250 GW of module lines against ~60 GW of demand, Q1FY27 call). Cells are the bottleneck: ALMM List-II (cells) applies from 1-Jun-2026, so projects covered by ALMM must use Indian cells; utility projects bid before the cut-off are partly grandfathered, and C&I may see a brief transition (Emmvee Q1FY27 deck slide 8). ALMM List-III (wafers) is expected from Jun-2028. Many makers are adding cell lines; Ambit (24-Sep-2026) argues cell oversupply 'has arrived earlier than expected'.",
+  "pricing": "DCR modules Rs21-22/W against Rs14-15/W for modules with imported cells (Emmvee Q4FY26 call); non-DCR modules 15-16 US cents/Wp in Q1FY27 (Q1FY27 call); Emmvee's deck puts DCR module prices ~60% above non-DCR. Selling prices are set in US dollars, so rupee moves largely pass through. EBITDA per watt (management): non-DCR modules Rs2-2.5, cells Rs6-6.5, DCR modules Rs8.5-9.",
+  "us": "Emmvee is a domestic story: India was 99.7% of FY26 revenue (AR FY26 note 22.1); the US AD/CVD case on Indian modules (final rates 11-Sep-2026) matters to Waaree and Vikram, not to Emmvee directly, except that it pushes Indian exporters back into the domestic market.",
+  "src": "Q1FY27 presentation (15-Jul-2026) and call (16-Jul-2026); Q4FY26 call (29-Apr-2026); AR FY26; Premier Energies Q1FY27 call (7-Aug-2026); Business Today on Ambit (24-Sep-2026)"
+ },
+ "peers": {
+  "set": ["WAAREEENER", "PREMIERENE", "CGPOWER", "THERMAX", "LT", "CUMMINSIND", "KPIL", "TRITURBINE"],
+  "solar": ["WAAREEENER", "PREMIERENE"],
+  "capGoods": ["CGPOWER", "THERMAX", "LT", "CUMMINSIND", "KPIL", "TRITURBINE"],
+  "excluded": {
+   "EMMVEE": "the company itself",
+   "VIKRAMSOLR": "Vikram Solar listed 26-Aug-2025, under three months before Emmvee's window starts: its median over the window is set inside its own IPO-premium months (P/E 87x at listing, 16x at 30-Sep-2026). Sensitivity row only",
+   "SAATVIKGL": "Saatvik Green listed 26-Sep-2025, under two months before the window starts: same problem. Sensitivity row only",
+   "WEBELSOLAR": "loss/turnaround-distorted (losses FY23-FY24); Screener's multiple series starts only in Feb-2026 (as in WAAREEENER.ctx.js)",
+   "WAAREERTL": "a 74.46% subsidiary of Waaree Energies and an EPC firm, not a maker"
+  },
+  "widenWhy": "Only two usable listed solar manufacturers (Waaree Energies, Premier Energies) have a multiple history that is not distorted over Emmvee's window, below the three-name minimum, so per the thin-peer rule the set is widened to the electrical / capital-goods set at the top of BHEL.ctx.js, exactly as WAAREEENER.ctx.js and PREMIERENE.ctx.js did. Full widened set = base; solar-only (2), solar-four (with Vikram and Saatvik) and capital-goods-only = sensitivity rows.",
+  "src": "Screener.in (price, EPS, EBITDA and multiple history); BHEL.ctx.js; WAAREEENER.ctx.js and PREMIERENE.ctx.js (published Dec-2026)",
+  "rivals": [
+   ["Waaree Energies", "Largest Indian module maker (~26 GW incl. 1.6 GW in Texas), 5.4 GW of cells going to 15.4 GW; US exposure"],
+   ["Premier Energies", "Hyderabad; integrated cells (3.6 GW) and modules (11.1 GW) at FY26; DCR-focused; ~30% EBITDA margin"],
+   ["Vikram Solar", "Kolkata/Chennai; module maker adding cells; listed Aug-2025"],
+   ["Saatvik Green", "Ambala; module maker adding cells; listed Sep-2025"],
+   ["Tata Power Solar, Adani (Mundra), ReNew, Avaada, Rayzon, Goldi", "Unlisted or inside large groups; large integrated cell programmes"]
+  ]
+ },
+ "street": {
+  "summary": "Six brokers had a dated view before 30-Sep-2026: five positive (Jefferies Buy Rs440, HDFC Securities Buy Rs360, JM Financial Buy Rs341, Anand Rathi Buy Rs307, Kotak Add Rs250) and one negative (Ambit Sell Rs333, 24-Sep-2026). LSEG data on 16-Jul-2026: all five covering analysts Buy, median target Rs345. Four of the five that disclose a method use EV/EBITDA (Anand Rathi 8.4x FY28E, JM 7.5x FY28E, HDFC Securities 8x FY28E, Jefferies ~9x forward at initiation); Ambit uses a DCF (implied 14x FY28E P/E).",
+  "src": "JM Financial note (29-Apr-2026); HDFC Securities note (9-Aug-2026); Business Today (13-Mar-2026, 24-Sep-2026); Reuters via Zerodha (6-Jan, 30-Mar, 16-Jul-2026); CNBC-TV18 (20-Aug-2026)",
+  "brokers": [
+   { "broker": "Jefferies", "rating": "Buy", "tp": 440, "method": "EV/EBITDA", "multiple": "~9x forward at initiation (Rs320, Jan-2026); n.d. for Rs440", "on": "Forward", "date": "2026-08-20", "thesis": "Early TOPCon cell entrant, net-debt-free, set for ingot-wafer integration; ~50% discount to peers", "src": "https://pro.edgex.exchange/en-US/news/article/jefferies-emmvee-price-target-solar-stock-jumps", "published": "2026-08-20" },
+   { "broker": "HDFC Securities", "rating": "Buy", "tp": 360, "method": "EV/EBITDA", "multiple": "8x (bull Rs400)", "on": "FY28E", "date": "2026-08-09", "thesis": "Industry-leading margins, marquee IPP/C&I order book; 6 GW line is the swing factor", "eps": { "FY27E": 20.0, "FY28E": 33.2 }, "ebitda": { "FY27E": 2347, "FY28E": 3937 }, "revenue": { "FY27E": 7322, "FY28E": 12489 }, "src": "https://static.hdfcsky.com/research/reports/019fe56bc8807cb28b3d810f7686eb29.pdf", "published": "2026-08-09" },
+   { "broker": "JM Financial", "rating": "Buy", "tp": 341, "method": "EV/EBITDA", "multiple": "7.5x", "on": "FY28E", "date": "2026-04-29", "thesis": "Q4FY26 beat; 50% cell share of orders; EBITDA/W cut to Rs5.04 / 4.24 in FY27-28E ('clouds cyclical, sunlight secular')", "eps": { "FY27E": 22.4, "FY28E": 27.1 }, "ebitda": { "FY27E": 2511, "FY28E": 3330 }, "revenue": { "FY27E": 9067, "FY28E": 13158 }, "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-04/17774444960.99046200.pdf", "published": "2026-04-29" },
+   { "broker": "Anand Rathi", "rating": "Buy", "tp": 307, "method": "EV/EBITDA", "multiple": "8.4x", "on": "FY28E", "date": "2026-03-13", "thesis": "Advanced cell technology, DCR and merchant-cell exposure; 30% discount to leaders for scale and no wafers/BESS", "src": "https://www.businesstoday.in/markets/stocks/story/renewable-energy-stocks-vikram-solar-emmvee-photo-offer-upto-53-gains-says-anand-rathi-520455-2026-03-13", "published": "2026-03-13" },
+   { "broker": "Kotak Institutional Equities", "rating": "Add", "tp": 250, "method": "n.d.", "multiple": "–", "on": "–", "date": "2026-03-30", "thesis": "Initiation; target driven by valuation (Reuters)", "src": "https://zerodha.com/markets/stocks/NSE/EMMVEE/", "published": "2026-03-30" },
+   { "broker": "Ambit Capital", "rating": "Sell", "tp": 333, "method": "DCF", "multiple": "implied 14x FY28E P/E", "on": "FY28E", "date": "2026-09-24", "thesis": "Cell oversupply has arrived earlier than expected; low entry barriers erode early movers' returns; no adjacencies, small cap", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-premier-energies-emmvee-saatvik-green-shares-target-prices-557538-2026-09-24", "published": "2026-09-24" }
+  ],
+  "consensus": { "date": "2026-07-16", "analysts": 5, "allBuy": true, "medianTp": 345, "src": "LSEG via Reuters (Zerodha news page)" }
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": { "promoter": 80.03, "fii": 2.92, "dii": 9.8, "public": 7.24 },
+  "shareholders": 132931,
+  "pledge": "nil",
+  "named": [["Manjunatha Donthi Venkatarathnaiah (CMD, promoter)", 38.46], ["Shubha Manjunatha Donthi (promoter, director)", 38.46], ["Suhas Donthi Manjunatha (CEO)", 1.56], ["Sumanth Donthi Manjunatha", 1.56]],
+  "namedAsOf": "Mar-2026 (AR FY26 note 14.6)",
+  "src": "Screener.in (BSE shareholding pattern, Jun-2026); AR FY26"
+ },
+ "moat": [
+  ["Early TOPCon cells (ALMM-II listed)", "Moderate, eroding", "2.94 GW of TOPCon cells since FY24 at 83% utilisation; one of few ALMM-II listed makers when the rule started (Jun-2026). Rivals are adding cells fast; the head start is two to three years, not permanent."],
+  ["Policy rent (DCR, ALMM, duties)", "Strong but temporary", "DCR modules earn Rs8.5-9/W of EBITDA against Rs2-2.5/W for non-DCR (management). The rent goes to whoever owns ALMM-II cells and shrinks as cell capacity rises."],
+  ["Cost and efficiency", "Moderate", "Highest EBITDA margin among listed peers (34% FY26 vs 22% Waaree, 30% Premier); German equipment, G12R cells; all plants in one Bengaluru cluster."],
+  ["Customers and bankability", "Weak-moderate", "Repeat customers 57% of Q1FY27 order book, but the top customer was 28% and the top five 53% of FY26 revenue."],
+  ["Scale", "Weak", "10.3 GW modules / 2.94 GW cells against Waaree's ~26 GW; no wafers, glass, storage or exports to spread costs or risks."]
+ ],
+ "critiques": [
+  ["Cell oversupply has arrived earlier than expected; low entry barriers mean early movers' returns fade; a 14x FY28E P/E is enough for a small company without adjacencies", "Ambit Capital (Sell, 24-Sep-2026)"],
+  ["The margin is a DCR rent: Rs8.5-9/W on DCR modules vs Rs2-2.5/W on non-DCR; every new ALMM-II cell line in India erodes it", "Q1FY27 call; GAM Research"],
+  ["Customer concentration: largest customer 28% and top five 53% of FY26 revenue", "Q1FY27 presentation slide 18"],
+  ["Working capital ballooned in FY26: inventory Rs758 cr to Rs1,711 cr and receivables Rs190 cr to Rs695 cr; operating cash only Rs200 cr (12% of EBITDA)", "AR FY26; Screener cash flow; Q4FY26 call"],
+  ["Free float only ~20%: promoters hold 80.03% and must sell down to 75% under minimum-public-shareholding rules; thin liquidity", "BSE shareholding (Jun-2026); SCRR 1957 Rule 19A"],
+  ["Execution: the 6 GW line (Rs5,500 cr, more than the FY26 gross block) roughly doubles the asset base in one step", "Q1FY27 deck; GAM Research"]
+ ],
+ "stockEvents": [
+  ["18-Nov-2025", "Listed at Rs219.40 (issue price Rs217)"],
+  ["18-Dec-2025", "Rs172.93: lowest close since listing (−21% from listing)"],
+  ["6-Jan-2026", "Jefferies initiates with Buy, Rs320: stock +17% in two sessions"],
+  ["Apr-May 2026", "FY26 results (28-Apr) beat; stock from ~Rs220 to ~Rs265"],
+  ["Jun-Jul 2026", "ALMM-II effective 1-Jun; Q1FY27 PAT +103% (15-Jul): Rs365 high (52-week)"],
+  ["Sep-2026", "Rs316 at 30-Sep after Ambit's Sell (24-Sep)"]
+ ],
+ "gaps": [
+  "Company primer (GAM NSE-750 site): the live page shows a refresh of 13-Oct-2026 (after the as-of date), so it was not used at all.",
+  "Quarterly results before Q2FY25 are not published (listed Nov-2025); quarterly production only for Q1FY26, Q4FY26 and Q1FY27.",
+  "No split of revenue between modules and cells, or DCR and non-DCR (management declines to disclose); per-watt economics only from calls.",
+  "Jefferies' Rs440 target (20-Aug-2026) and Rs400 (16-Jul-2026) from press reports; the multiple for those updates is not disclosed. Kotak's method not disclosed. Anand Rathi's multiple reported as 8.4x FY28E EV/EBITDA by Business Today (another outlet said 6.6x).",
+  "No Jun-2026 balance sheet (half-yearly only); net debt at Jun-2026 not disclosed.",
+  "Reason for the ~19% effective tax rate (FY26, Q1FY27) not found in what we read; we hold 20%.",
+  "Two more analysts covered the stock by Aug-2026 (six in total per CNBC-TV18), whose names and targets we did not find dated before 30-Sep-2026 (beyond those listed)."
+ ],
+ "conflicts": [
+  "Anand Rathi multiple: 8.4x FY28E EV/EBITDA (Business Today, 13-Mar-2026) vs 6.6x in another report; we use Business Today's.",
+  "Ambit: Sell with a Rs333 target, above the 30-Sep close of Rs316 (the stock was Rs333-341 on 21-23 Sep, before the note).",
+  "FY26 tax rate: Screener shows 24% in its ratio row, but tax was Rs256 cr on Rs1,338 cr PBT (19.1%) in the AR and the Q1FY27 deck."
+ ]
+}
