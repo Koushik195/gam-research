@@ -1,0 +1,68 @@
+{
+ "_meta": { "symbol": "ESCORTS", "asOf": "2026-09-30", "note": "Industry, peers, street, ownership, moat, critiques, gaps and conflicts. Sources dated on or before 30-Sep-2026." },
+ "industry": {
+  "tractorsFY26": { "domestic": 1160000, "growthPct": 23.5, "exports": 105600, "exportGrowthPct": 6.9, "note": "Domestic industry crossed one million tractors for the first time; Sep-Mar FY26 +31% after the Sep-2025 GST cut on tractors.", "src": "q4ppt p.21; M&M AR FY26 MD&A (data/raw/M&M/research/deep.json)", "published": "2026-05-07" },
+  "q1fy27": { "domestic": 339000, "growthPct": 18.6, "exports": 29778, "exportGrowthPct": 17.7, "note": "Record Q1; south +33%; exports grew in >40HP where Escorts is small, <40HP exports -8%.", "src": "q1call", "published": "2026-08-06" },
+  "shares": { "_note": "Domestic share FY26 (company-derived for Escorts: 1,26,994 / 11.60 lakh); M&M 43.6% (M&M AR FY26). Other brands' shares are not taken from a dated primary source (gap).", "escortsFY25": 11.8, "escortsFY26": 10.9, "escortsQ1FY27": 10.5, "escortsQ1FY26": 10.1, "mmFY26": 43.6 },
+  "monsoon2026": { "pctLpa": 87, "south": 76, "nwIndia": 94.1, "central": 97, "note": "4th lowest since 2001 (IMD, 30-Sep-2026); June 65%, July 101%, August 84%, September 92%.", "src": "https://mausam.imd.gov.in/Forecast/marquee_data/Salient_Features_SW_MONSOON%20_2026_30_sep.pdf", "published": "2026-09-30" },
+  "cycle": "Tractor volumes are cyclical: Escorts sold 94,228 (FY22), 1,03,290 (FY23), 1,14,396 restated (FY24, when industry volumes fell), 1,15,554 (FY25) and 1,33,670 (FY26).",
+  "ce": { "servedFY26": 69700, "servedGrowthPct": -6.9, "q1fy27GrowthPct": 22.8, "fy27Guide": "+12-15% (management)", "src": "q4ppt p.24; q1ppt p.19; q1call" }
+ },
+ "peers": {
+  "set": ["MARUTI", "M&M", "BAJAJ-AUTO", "EICHERMOT", "HEROMOTOCO", "TVSMOTOR", "ASHOKLEY"],
+  "excluded": {
+   "BAJAJ-AUTO": "Earnings distorted: KTM consolidated from the Mar-2026 quarter with a ~Rs1,894 cr other-income gain, so its trailing P/E at 30-Sep-2026 sits on inflated earnings (as in the HYUNDAI, EICHERMOT, FORCEMOT, TMCV and ASHOKLEY reports)."
+  },
+  "notSelf": "ESCORTS itself is left out of the sector move (PLAYBOOK 7c).",
+  "tractorSubset": ["M&M"],
+  "tractorNote": "M&M (the market leader, ~44% share) is the only listed tractor peer, and its standalone Screener file mixes autos and tractors; shown as a sensitivity row, not the base.",
+  "shownOnly": { "HYUNDAI": "Listed Oct-2024; no five-year history.", "TMCV": "Listed Nov-2025.", "FORCEMOT": "Turnaround; outside the settled set." }
+ },
+ "street": {
+  "_note": "Three brokers published after the Q1FY27 results (3-Aug-2026) and before 30-Sep-2026; the latest pre-August targets of four others are shown and marked. All three that disclose a method use P/E on FY28E (Motilal ~24x FY28E, Axis 26x FY28E, BOB Caps 20x Jun-28E). Notes published in Nov-2026 (after Q2FY27) are excluded.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-08-03", "rating": "Neutral", "tp": 3348, "metric": "P/E", "multiple": "24x", "on": "FY28E", "eps": [125.2, 139.5], "thesis": "Beat came from other income; tractor guidance raised to mid-single digits; margin pressure in Q2; Kubota synergies medium-term; fairly valued", "postQ1": true, "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/94a20f2a_ESCORTS-20260803-MOFSL-RU-PG012.pdf" },
+   { "broker": "BOB Capital Markets", "date": "2026-08-04", "rating": "Sell", "tp": 2869, "metric": "P/E", "multiple": "20x", "on": "Jun-28E", "eps": [121.3, 136.3], "thesis": "Competition, weak exports, cost inflation and a small presence in the south; new capacity helps only from FY29", "postQ1": true, "src": "https://www.barodaetrade.com/Reports/EscortsKubota-Q1FY27ResultReview4Aug26-Research.pdf" },
+   { "broker": "JPMorgan", "date": "2026-08-04", "rating": "Hold", "tp": 3400, "metric": null, "multiple": null, "on": null, "thesis": "n.d. (aggregator row only)", "postQ1": true, "src": "https://www.investing.com/equities/escorts-consensus-estimates" },
+   { "broker": "Macquarie (pre-Q1)", "date": "2026-07-13", "rating": "Buy", "tp": 3485, "metric": null, "multiple": null, "on": null, "thesis": "n.d. (aggregator row only)", "postQ1": false, "src": "https://www.investing.com/equities/escorts-consensus-estimates" },
+   { "broker": "Kotak Institutional Equities (pre-Q1)", "date": "2026-07-06", "rating": "Add", "tp": 3400, "metric": null, "multiple": null, "on": null, "thesis": "Tractor industry 5-6% CAGR; healthy reservoirs; CE recovering; margins improve from H2FY27", "postQ1": false, "src": "https://www.kotakneo.com/uploads/Opportune_One_pager_Escorts_Kubota_6_July_2026_aecf931fb0.pdf" },
+   { "broker": "Geojit BNP Paribas (pre-Q1)", "date": "2026-06-15", "rating": "Accumulate", "tp": 3090, "metric": null, "multiple": null, "on": null, "thesis": "New launches, CE recovery, strong balance sheet; FY26 a high base and rising costs", "postQ1": false, "src": "https://trendlyne.com/posts/5691719/escorts-kubota-limited" },
+   { "broker": "Axis Securities (pre-Q1)", "date": "2026-05-08", "rating": "Hold", "tp": 3530, "metric": "P/E", "multiple": "26x", "on": "FY28E", "eps": [124.6, 135.7], "thesis": "Strong fundamentals, but a flat FY27 industry, commodity costs and full valuation cap upside", "postQ1": false, "src": "https://simplehai.axisdirect.in/app/index.php/insights/reports/downloadReport/file/Escorts+Kubota+Ltd+-+Q4FY26+Result+Update+-+08052026_08-05-2026_10.pdf" }
+  ],
+  "consensus": { "epsFY27": 124.1, "epsFY28": 140.9, "src": "Bloomberg consensus quoted in the BOB Capital Markets note (4-Aug-2026)", "ratings": "19 analysts in Aug and Sep-2026: 5 buy/strong buy, 9 hold, 5 sell/strong sell (stockanalysis.com monthly table, S&P Global)" },
+  "methodView": "P/E on FY28E is the street's method (3 of 3 brokers that disclose one). We apply it on Sep-28E EPS (house basis)."
+ },
+ "ownership": { "date": "2026-06-30", "promoters": 68.04, "kubota": 54.07, "nandaFamily": 13.97, "fiis": 6.36, "diis": 10.65, "public": 13.29, "others": 1.65, "shareholders": 138521, "trend": "FIIs 5.2% (Jun-25) to 6.4%; DIIs 12.2% (Dec-25) to 10.7%.", "src": "Screener shareholding (BSE pattern, Jun-2026); promoter split ar26 note 15(g) at Mar-2026 (unchanged at 68.04%)" },
+ "moat": {
+  "verdict": "Narrow at best. Brands, a dense north-India dealer network and Kubota's technology are real advantages, but Escorts is a distant #4 in a market led by M&M (~44%), it lost share in FY26 (11.8% to 10.9%), its south and west presence is thin, and its returns on capital are high only on operating assets (Agri segment ROCE 46%) because ~Rs9,800 cr of cash dilutes group ROE to ~11-12%.",
+  "items": [
+   ["Brand and distribution", "Farmtrac, Powertrac and now Kubota brands; strong in Punjab, Haryana, UP, Rajasthan, MP; weak in the south (~6% three-brand share)"],
+   ["Technology and parent", "Kubota supplies product (Kubota-brand tractors, engines, harvesters) and an export channel (~60% of exports)"],
+   ["Cranes", "Leader in pick-and-carry cranes (41% share FY26), a niche with real share but low margins in downturns"],
+   ["Scale", "~1.3-1.4 lakh tractors vs M&M's ~5 lakh: a cost and network gap"]
+  ]
+ },
+ "critiques": [
+  "Share loss in FY26: domestic volumes +14.9% vs industry +23.5% (south-led growth where Escorts is small). Q1FY27 regained 0.4pt.",
+  "Exports are small and falling (-11.6% Apr-Aug 2026) despite the Kubota channel; the export thesis is mostly a FY28-29 promise.",
+  "The cash pile (~Rs9,800 cr, ~32% of market value) earns ~6.5% pre-tax; a buyback is constrained by the 68% promoter holding.",
+  "Reported FY26 EPS (Rs218) includes Rs94 of one-offs; continuing EPS was Rs124.",
+  "Related-party purchases from Kubota (Rs883 cr in FY26, up to Rs1,500 cr approved for FY27) and the royalty need watching."
+ ],
+ "events": [
+  { "date": "2026-05-07", "event": "Q4FY26 results: FY26 continuing PAT Rs1,366 cr; dividend Rs51 incl. Rs18 special." },
+  { "date": "2026-08-03", "event": "Q1FY27: revenue +28%, EBITDA margin 11.1% (-180bp), PAT +27% ex one-offs; industry guidance raised to mid-single digits." },
+  { "date": "2026-09-01", "event": "August volumes 10,072 (+19.1%); Apr-Aug 55,665 (+20.5%)." },
+  { "date": "2026-09-30", "event": "IMD: monsoon 87% of LPA; stock closes at Rs2,715.2, its 52-week low (-24% in a year)." }
+ ],
+ "gaps": [
+  "Only two post-Q1 broker notes could be read in full (Motilal Oswal, BOB Caps); JPMorgan known from an aggregator row; Kotak's possible post-Q1 move to Rs3,450 is undated, so its 6-Jul target is kept.",
+  "No dated mean consensus target at 30-Sep-2026.",
+  "TAFE, Sonalika, John Deere shares not taken from a dated primary source."
+ ],
+ "conflicts": [
+  "Primer: FY26 share 'up from ~9.9% to ~10.9%'. Company data (q4ppt p.21) show 11.8% in FY25 and 10.9% in FY26: a fall. We use the company figures.",
+  "BOB Caps: text says 20x on Jun-28E, a chart caption says 20x FY27E; we record Jun-28E.",
+  "Screener EPS FY21-FY23 includes the welfare-trust treasury shares in the count; the company's reported EPS excludes them. We use the company's."
+ ]
+}

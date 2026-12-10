@@ -179,8 +179,8 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - B04 · claimed (B, 07-Dec-2026) · WELCORP published (SELL, 1,285), APARINDS published (SELL, 7,910), APLAPOLLO published (BUY, 3,060), SUZLON published (BUY, 69), CPPLUS published (SELL, 2,470)
 - B05 · published (B, 09-Dec-2026) · SUPREMEIND published (SELL, 3,035), PREMIERENE published (BUY, 1,050), PTCIL published (HOLD, 24,140), BDL published (BUY, 1,550), ASTRAL published (BUY, 2,365)
 - B06 · published (B, 10-Dec-2026) · THERMAX published (BUY, 3,940), KEI published (HOLD, 4,625), AIAENG published (SELL, 3,560), SHYAMMETL published (SELL, 855), COCHINSHIP published (HOLD, 1,410)
-- B07 · queued · ESCORTS, HONAUT, SYRMA, KIRLOSENG, SCHNEIDER
-- B08 · queued · RRKABEL, KAYNES, GRSE, DATAPATTNS, HBLENGINE
+- B07 · claimed (B, 10-Dec-2026) · ESCORTS published (BUY, 3,390), HONAUT, SYRMA, KIRLOSENG, SCHNEIDER
+- B08 · claimed (B, 10-Dec-2026) · RRKABEL, KAYNES, GRSE, DATAPATTNS, HBLENGINE
 - B09 · queued · TIMKEN, JYOTICNC, CARBORUNIV, FINCABLES, EMMVEE
 - B10 · queued · ELGIEQUIP, BEML, JINDALSAW, TRITURBINE, USHAMART
 - B11 · queued · ZENTEC, GRAPHITE, GPIL, GALLANTT, KIRLOSBROS
