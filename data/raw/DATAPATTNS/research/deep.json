@@ -1,0 +1,90 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "themes": [
+   ["Defence capital budget and indigenisation", "Up", "FY27 capital acquisition budget up ~25%, 75% earmarked for domestic industry; Data Patterns sells almost only to Indian defence and space (MoD, DRDO, DPSUs, BrahMos, ISRO)"],
+   ["Electronics content per platform", "Up", "Radars, EW, seekers and avionics are where imports are being replaced; management sizes its addressable market at ~Rs40,000 cr (Rs30,000 cr new products + Rs10,000-12,000 cr repeat)"],
+   ["Counter-drone and EW after 2025's conflicts", "Up", "MoD trialling 10-20 systems per vendor; Data Patterns received first counter-drone orders in Q1FY27; DAC cleared anti-drone EW (Akash Tarang) on 3-Jul-2026"],
+   ["Procurement timing", "Slow", "A large negotiated programme slipped ~1.5 years; customer inspections delayed Q1FY27 revenue; Rs1,726 cr negotiated but unsigned at July-2026"],
+   ["Competition", "Rising", "BEL (also a customer), Astra Microwave (DcPP partner on DRDO radars), L&T, Tata Advanced Systems, Adani and start-ups bid for radars, EW and counter-drone; DRDO can pick another development partner"],
+   ["Exports", "Small", "UK radar signal processors, one European precision-approach radar; export order book Rs39 cr at Jun-2026; management sees Europe's capacity shortage as an opening"]
+  ],
+  "src": "Data Patterns Q4FY26 (May-2026) and Q1FY27 (Jul-2026) calls and presentations; AR FY26",
+  "budgetText": "India's defence budget for FY27 (Union Budget, Feb-2026) is Rs7.85 lakh crore (+15.2%), of which capital outlay is Rs2.19 lakh crore (+~22%) and modernisation (capital acquisition) Rs1.85 lakh crore (+24.6%), with 75% (Rs1.39 lakh crore) earmarked for domestic industry. The Defence Acquisition Council cleared ~Rs52,000 cr of proposals on 3-Jul-2026 (incl. Akash Tarang anti-drone EW) and ~Rs1.10 lakh crore on 7-Sep-2026 (incl. naval radars and a ground-based jammer).",
+  "budgetSrc": "IDSA issue brief (13-Feb-2026); DAC press coverage (3-Jul-2026, 7-Sep-2026), as used in the published BEL report (data/raw/BEL/research/deep.json)"
+ },
+ "peers": {
+  "set": ["HAL", "BEL", "BDL", "MAZDOCK", "GRSE", "SOLARINDS", "MIDHANI"],
+  "used": ["HAL", "BEL", "BDL", "MAZDOCK", "GRSE", "SOLARINDS", "MIDHANI"],
+  "excluded": { "DATAPATTNS": "the company itself", "COCHINSHIP": "trough-distorted: FY23 EPS below half of FY21-22 (HAL.ctx.js)", "BEML": "trough-distorted: FY26 EPS half of FY25 (HAL.ctx.js)" },
+  "closest": ["BEL", "Astra Microwave (not in our data)", "Paras Defence (not in our data)"],
+  "src": "Final defence/aerospace set at the top of tools/authoring/HAL.ctx.js (04-Dec-2026); Screener.in P/E series. Data Patterns is not itself in the set (listed Dec-2021); it uses all seven names."
+ },
+ "street": {
+  "brokers": [
+   { "broker": "Jefferies", "date": "2026-08-04", "rating": "Buy", "tp": 5545, "prior": 4875, "method": "n.d.", "multiple": "", "on": "", "thesis": "Maintains Buy after Q1FY27: 20-25% FY27 revenue growth guidance on a healthy order book, 35-40% margins; drones/counter-drones and European defence capacity needs could drive growth and exports.", "src": "https://tradebrains.in/defence-stock-to-buy-now-for-an-upside-of-25-recommended-by-jefferies-2/", "caveat": "Press report; method not disclosed" },
+   { "broker": "ICICI Direct (ICICI Securities)", "date": "2026-08-02", "rating": "Buy", "tp": 4920, "prior": 4000, "method": "P/E", "multiple": "65x", "on": "FY28E EPS", "eps": { "FY27E": 60.4, "FY28E": 75.7 }, "thesis": "Upgrade to Buy: order book incl. negotiated Rs2,654 cr (2.8x TTM revenue), Rs2,000 cr more inflow expected in FY27; revenue/PAT CAGR ~25% FY26-28E; margin 39.8%/40.0%.", "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_datapatterns_q1fy27.pdf", "caveat": "" },
+   { "broker": "Motilal Oswal", "date": "2026-07-31", "rating": "Neutral", "tp": 4000, "prior": 4000, "method": "P/E", "multiple": "50x", "on": "FY28E EPS", "eps": { "FY27E": 62.5, "FY28E": 80.4 }, "epsDerived": true, "thesis": "Muted Q1FY27 (revenue Rs1.2 bn vs Rs2.6 bn expected) on customer-approval delays; estimates unchanged (FY27E/28E revenue Rs11.6/14.5 bn, EBITDA Rs4.5/5.7 bn, PAT Rs3.5/4.5 bn); valuation full.", "src": "https://insights.dsij.in/markets/reports/report-details/data-patterns-india-ltd/44879", "caveat": "EPS derived from PAT / 5.60 cr shares" },
+   { "broker": "JM Financial", "date": "2026-05-20", "rating": "Add", "tp": 4080, "prior": null, "method": "P/E", "multiple": "~52x", "on": "FY28E EPS (Rs78)", "eps": { "FY28E": 78 }, "thesis": "Resumed coverage: order inflows tripled to Rs1,130 cr in FY26; ~Rs1,100 cr negotiated orders; 30% inflow CAGR and 25%/26% revenue/EPS CAGR FY26-28E.", "src": "https://www.whalesbook.com/news/English/industrial-goods-and-services/Data-Patterns-Stock-Jumps-12percent-as-Analysts-Upgrade-on-Defence-Boom/6a0d9bf1920520825bc6bfb4", "caveat": "Multiple implied (target / FY28E EPS)" },
+   { "broker": "Nuvama", "date": "2026-05-19", "rating": "Buy", "tp": 4500, "prior": 3570, "method": "P/E", "multiple": "55x", "on": "FY28E EPS", "thesis": "FY28E EPS raised 16%; Rs1,090 cr negotiated orders, potential order book Rs2,060 cr (2.2x FY26 sales); ~Rs900 cr repeat orders in FY27.", "src": "https://www.businesstoday.in/markets/stocks/story/data-patterns-shares-gain-72-percent-from-52-week-low-here-are-fresh-price-targets-532250-2026-05-19", "caveat": "Press report" },
+   { "broker": "Choice Institutional Equities", "date": "2026-05-18", "rating": "Add", "tp": 4060, "prior": 3600, "method": "P/E", "multiple": "45x", "on": "FY28E EPS", "thesis": "Embedded in long-cycle platforms; ~Rs1,900 cr repeat system-level opportunities; no structural margin pressure; FY27-29E revenue/EBITDA/PAT CAGR 20%/20%/19%.", "src": "https://investmentguruindia.com/newsdetail/add-data-patterns-ltd-for-the-target-rs-4-060-by-choice-institutional-equities651323", "caveat": "Downgraded to Add from Buy" }
+  ],
+  "superseded": [
+   { "broker": "ICICI Direct", "date": "2026-05-15", "rating": "Hold", "tp": 4000, "method": "P/E 55x FY28E (EPS Rs72.7)", "src": "https://trendlyne.com/research-reports/stock/755079/DATAPATTNS/data-patterns-india-ltd" },
+   { "broker": "Jefferies", "date": "2026-05-19", "rating": "Buy", "tp": 4500, "method": "n.d.", "src": "https://www.multibagg.ai/market-pulse/articles/data-patterns-jefferies-target-4500-cmpchb0uzpn49nv0j64etzlb1" },
+   { "broker": "Motilal Oswal", "date": "2026-02-06", "rating": "Neutral", "tp": 3000, "method": "P/E", "src": "https://trendlyne.com/research-reports/stock/755079/DATAPATTNS/data-patterns-india-ltd" }
+  ],
+  "src": "Broker notes and press reports dated May-Aug 2026 (each row's src); no target found dated Sep-2026",
+  "notFound": "No notes found from Axis, Antique, PhillipCapital, Systematix, IIFL or Anand Rathi dated on or before 30-Sep-2026; Nuvama's and JM Financial's post-Q1FY27 notes (if any) not found.",
+  "summary": "Six targets standing on 30-Sep-2026: four Buy/Add-equivalent above ₹4,050, one Neutral at ₹4,000; every broker that discloses a method uses P/E on FY28E EPS (45-65x, median 52x).",
+  "forecastNote": "Street FY27E revenue Rs1,147-1,160 cr and FY28E Rs1,433-1,450 cr (ICICI Direct, Motilal Oswal); margins 39-40%."
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": { "promoter": 42.41, "fii": 12.50, "dii": 11.98, "public": 33.11 },
+  "shareholders": 214100,
+  "categoriesMar26": { "promoters": 42.41, "mutualFunds": 9.20, "insurance": 2.08, "fpi": 12.48, "directors": 2.88, "kmp": 1.00, "residentIndividuals": 26.66, "others": 3.29 },
+  "history": "Promoters 45.62% at Mar-2022, 42.41% since the Mar-2023 QIP (diluted, no sales). FIIs 1.5% (Mar-22) to 14.6% (Mar-24) to 12.5% (Jun-26); DIIs 8.0% to 12.0%.",
+  "pledge": "Not disclosed in our sources (no pledge mentioned in AR FY26)",
+  "src": "Screener.in (BSE shareholding pattern, Jun-2026); AR FY26 corporate governance report (pattern at 31-Mar-2026)"
+ },
+ "moat": [
+  ["Own IP and design depth", "Strong", "Designs boards, FPGA/firmware, RF, antennas, mechanics, cooling and software in-house; ~1,112 engineers; full air-defence radar delivered 'first in India' by a private firm (CMD)", "Lets it win development contracts and keep 60-80% gross margins"],
+  ["Qualification and incumbency", "Moderate-strong", "Products qualified on BrahMos, LCA, DRDO radars; 'not easy to change the supplier, redevelop and qualify' (CMD)", "Repeat production orders follow development, but only after years"],
+  ["Customer power", "Weak", "Government and DPSUs set prices and timing; BEL and HAL are customers and competitors; inspections and approvals decide when revenue lands", "Revenue lumpy; 288 receivable days"],
+  ["Scale", "Weak", "Rs925 cr revenue vs BEL Rs27,610 cr; the order book is ~1x revenue (firm)", "Cannot yet bid as prime on large programmes"],
+  ["Switching cost for DRDO", "Moderate", "DRDO often develops with two partners in parallel (e.g. Astra Microwave on DcPP radars)", "Development wins do not guarantee production share"]
+ ],
+ "critiques": [
+  ["The order book is thin for the multiple: firm book Rs928 cr = ~1.0x FY26 revenue, and 37% of it is long-dated services/AMC; the 'Rs2,654 cr' includes Rs1,726 cr of unsigned negotiated orders.", "GAM; Motilal Oswal (risk of slow conversion)"],
+  ["Earnings depend on Q4 and on mix: Q4 was 55% of FY25 and 37% of FY26 revenue; quarterly EBITDA margins ranged 22-56% in FY26.", "GAM; Motilal Oswal (volatile timing and margins)"],
+  ["Cash conversion is poor: cumulative CFO FY22-26 Rs162 cr vs net profit Rs893 cr; receivables Rs728 cr (288 days).", "GAM; ICICI Direct (high working capital)"],
+  ["Development cost is capitalised (Rs71.6 cr in FY25; Rs60.9 cr under development at Mar-26), lifting reported EBITDA.", "GAM (AR FY26)"],
+  ["Margin guidance was cut from 38-40% (May) to 35-40% (July) as employee costs rise.", "GAM (calls)"],
+  ["Big upside options (Su-30 jammer pod, BrahMos seeker, Hawk radar, exports) have no signed production contracts yet.", "GAM; CMD's own caveats"]
+ ],
+ "stockEvents": [
+  ["2021-12-24", "Listed on NSE/BSE at ₹585 issue price (119.6x subscribed); closed day one at ₹750.50 (+28%)", "Rs240 cr fresh issue; shares 5.19 cr"],
+  ["2023-03-13", "QIP of 40.97 lakh shares at ₹1,220.31 (Rs500 cr)", "Shares 5.19 cr to 5.60 cr (+7.9%); promoter 45.6% to 42.4%"],
+  ["2026-01-27", "52-week low ₹2,131", "Before the Q3FY26 results and the Feb-2026 budget"],
+  ["2026-05-15", "Q4FY26 results; FY27 guidance 20-25% growth", "Stock ₹3,646-4,103 in May; brokers raised targets to ₹4,000-4,500"],
+  ["2026-07-31", "Q1FY27: revenue +17%, PAT -14%; margin guidance 35-40%", "Stock ₹4,281 on 31-Jul; ₹4,287 on 30-Sep-2026"]
+ ],
+ "gaps": [
+  "Company primer (GAM NSE-750 site) shows a refresh date of 13-Oct-2026, after the as-of date: not used at all.",
+  "No disclosed revenue split by customer in numbers for FY26 (only a Q1FY27 customer pie); product split for FY26 only (no earlier years).",
+  "Named shareholders at Jun-2026 not available from our sources; AR gives categories at 31-Mar-2026 only.",
+  "Nuvama and JM Financial notes after Q1FY27 not found; Jefferies' method not disclosed; JM's multiple implied.",
+  "R&D expensed through the P&L is not disclosed as a single figure; only product development spend (Rs22.81 cr FY26) and capitalised amounts are.",
+  "Monthly order announcements after July 2026 (Aug-Sep) not found in our sources; the order book on 30-Sep-2026 is unknown.",
+  "Pledge status of promoter shares not stated in our sources.",
+  "DATAPATTNS listed 24-Dec-2021: no five-year own P/E history; the own window starts 1-Apr-2022 (IPO months skipped)."
+ ],
+ "conflicts": [
+  "FY27 margin guidance: 38-40% in the CMD's opening remarks on 15-May-2026 vs 35-40% in the Q1FY27 presentation and call (and in press reports of the May guidance, Business Today 19-May-2026). We use 35-40%, the latest.",
+  "Negotiated orders: Rs1,726 cr (Q1FY27 call; Motilal Oswal Rs17.26 bn) vs Rs1,734 cr (ICICI Direct); we use Rs1,726 cr.",
+  "FY26 EBITDA: Rs371 cr / 40.1% (company) vs Rs374 cr / 40.4% (Screener, which classifies some items differently); the model uses Screener.",
+  "Cash: company counts Rs517 cr (Mar-26) incl. Rs93 cr margin money under lien; Screener shows Rs94 cr cash + Rs329 cr investments. We add the margin money as treasury (otherTreasury) and say it is restricted."
+ ]
+}
