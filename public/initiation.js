@@ -341,7 +341,7 @@ function cover(R) {
     <h1>${rich(c.headline)}</h1>
     <div class="lead">${rich(c.lead)}</div>
     ${c.arguments.map(a => `<div class="arg"><h4>${rich(a.h)}</h4><p>${rich(a.p)}</p></div>`).join('')}
-    <table class="kf"><thead><tr><th>Year to March</th>${cols.map(i => `<th class="${isEst(fin.labels[i]) ? 'e' : ''}">${fin.labels[i]}</th>`).join('')}</tr></thead><tbody>
+    <table class="kf"><thead><tr><th>Year to ${/^(Dec|CY)/.test(fin.labels[cols[cols.length - 1]] || '') ? 'December' : 'March'}</th>${cols.map(i => `<th class="${isEst(fin.labels[i]) ? 'e' : ''}">${fin.labels[i]}</th>`).join('')}</tr></thead><tbody>
       ${kfRows.map(([n, k, f]) => { const src = k.startsWith('kpi.') ? CTX.kpi[k.slice(4)] || [] : fin[k] || []; return `<tr><td>${n}</td>${cols.map(i => `<td class="${isEst(fin.labels[i]) ? 'e' : ''}">${fmt(src[i], f)}</td>`).join('')}</tr>`; }).join('')}
       <tr><td>P/E (x)</td>${pe.map((v, j) => `<td class="${isEst(fin.labels[cols[j]]) ? 'e' : ''}">${fmt(v, 'n1')}</td>`).join('')}</tr></tbody></table>
     <div class="src">Source: Company, GAM Research estimates. ${m.basis === 'standalone' ? 'Standalone' : 'Consolidated'}. P/E at CMP ₹${nf(P.last)}.</div>

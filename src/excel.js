@@ -140,6 +140,7 @@ async function buildWorkbook(symbol) {
   if (!raw || !M) throw new Error(`No data for ${symbol}`);
   const notes = M.research?.initiation?.statementNotes || {};
   const A = M.annual, Q = M.quarterly, fin = M.fin, F = M.forecast?.F;
+  const DEC = /^(Dec|CY)/.test(A.labels.at(-1) || ''); // calendar-year companies (VBL, HEXT)
   const wb = new ExcelJS.Workbook();
   wb.creator = 'GAM Research'; wb.created = new Date();
 
@@ -218,8 +219,8 @@ async function buildWorkbook(symbol) {
     { label: 'Dividend payout (%)', values: [...A.payout, ...est.map(() => (M.forecast ? M.forecast.assumptions.payout[0] : null))], fmt: 'pct' },
     { label: 'Shares outstanding (crore)', values: A.shares, fmt: 'd2', noteKey: 'equityShares' },
   ];
-  statementSheet(wb, 'P&L' + DET, `${M.meta.name}: Profit & Loss (annual)`, 'Consolidated, ₹ crore. FY = year to March. Shaded columns are GAM Research estimates.', cols, plRows, notes, A.labels.length);
-  contents.push(['P&L' + DET, 'Annual profit & loss with cost structure, FY' + A.labels[0].slice(2) + ' onward, plus estimates']);
+  statementSheet(wb, 'P&L' + DET, `${M.meta.name}: Profit & Loss (annual)`, `Consolidated, ₹ crore. ${DEC ? 'Year to December (calendar year)' : 'FY = year to March'}. Shaded columns are GAM Research estimates.`, cols, plRows, notes, A.labels.length);
+  contents.push(['P&L' + DET, 'Annual profit & loss with cost structure, ' + (DEC ? A.labels[0] : 'FY' + A.labels[0].slice(2)) + ' onward, plus estimates']);
 
   // ---------- Balance sheet ----------
   const bs = raw.tables['balance-sheet'];
@@ -277,7 +278,7 @@ async function buildWorkbook(symbol) {
     { label: 'CFO / net profit (%)', values: A.cfoToPat, fmt: 'pct' },
     { label: 'Capex / depreciation (x)', values: A.capexToDep, fmt: 'x' },
   ];
-  statementSheet(wb, 'Cash Flow' + DET, `${M.meta.name}: Cash Flow (annual)`, 'Consolidated, ₹ crore, year to March.', A.labels, cfRows, notes);
+  statementSheet(wb, 'Cash Flow' + DET, `${M.meta.name}: Cash Flow (annual)`, `Consolidated, ₹ crore, year to ${DEC ? 'December' : 'March'}.`, A.labels, cfRows, notes);
   contents.push(['Cash Flow' + DET, 'Annual cash flow with operating, investing and financing breakdowns; free cash flow']);
 
   // ---------- Ratios ----------
