@@ -1,0 +1,289 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for KEI Industries (consolidated = standalone plus a small South African associate; Rs crore). Segment model on the three reported segments (Cables & Wires, Stainless Steel Wire, EPC Projects) plus an inter-segment line. KEI reports segment results as profit before interest and tax, i.e. AFTER depreciation, so each margin here is an EBIT margin; EBITDA = segment EBIT + D&A - corp, where corp (unallocated expenditure net of unallocated income plus non-interest other income that sits inside segment results; Rs201 cr in FY26) is the gap. The engine computes EBITDA = segments - unallocated, so unallocated = corp MINUS our depreciation forecast; KEI.val.js keeps it in step. FY26 base: net segment EBIT Rs1,338.7 cr + D&A Rs91 cr - corp Rs200.7 cr = Screener EBITDA Rs1,229 cr. No minorities; share count 9.56 cr (after the Nov-2024 QIP). Valued on P/E on Sep-28E EPS, as the street does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "segments": [
+  {
+   "key": "cw",
+   "name": "Cables & Wires",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBIT (after depreciation)",
+   "base": 11220.6,
+   "growth": [
+    22,
+    20,
+    17
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    12.6,
+    12.4,
+    12.3
+   ],
+   "hist": {
+    "driver": "cwRev",
+    "revenue": "cwRev",
+    "adjEbitda": "cwRes"
+   },
+   "_why": "LT, HT and EHV power cables, control and instrumentation, house wires and winding wires; 95% of FY26 gross segment revenue. Revenue (gross, incl. cable supplied to KEI's own EPC jobs) +22% FY25, +22% FY26, +24.7% in Q1FY27 (domestic +29%, exports -7%: Middle East orders held up by the Iran war and US duty issues; Q1FY27 call, 4-Aug-2026). FY26 volume grew only 6.2% (copper volume +15%, aluminium flat; plants full; Q4FY26 call, 5-May-2026); the rest was metal prices (average copper +16.9%, aluminium +9.9%). Management guides 17-18% volume growth in FY27 from the Sanand plant (phase 1 from Dec-2025, 50% utilised by Aug-2026; Rs1,500-2,000 cr of revenue in FY27) and >20% revenue growth for 2-3 years. Peers grew 33-35% in Q1FY27 (analyst on the call), so KEI lost share in value terms. FY27E +22% (Q1 +25%; metal prices off their June peak), FY28E +20% (Sanand at 70-75% utilisation, EHV from Mar-2027: ~Rs4,000 cr of Sanand revenue), FY29E +17% (Salarpur brownfield from FY29; metal flat).",
+   "_marginWhy": "Segment EBIT margin 11.1% (FY20), 11.5% (FY21), 9.5% (FY22), 9.1% (FY23), 10.3% (FY24), 10.6% (FY25), 11.6% (FY26); quarters 10.8/10.9/12.0/12.4% in FY26 and 13.6% in Q1FY27 (EHV mix, dealer share 59% vs 51%, operating leverage; Q1FY27 call). Management now guides an 11-12% company operating margin (Q1FY27 call); EHV earns ~15%, retail 11%, institutional LT/HT 10.5%, exports >11% (call). FY27E 12.6% (Q1 13.6%, then Sanand ramp-up costs and lower metal prices), FY28E 12.4% (Sanand depreciation in full; Ultravolt in house wires), FY29E 12.3%."
+  },
+  {
+   "key": "ss",
+   "name": "Stainless Steel Wire",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBIT (after depreciation)",
+   "base": 216.5,
+   "growth": [
+    4,
+    5,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    6,
+    6,
+    6
+   ],
+   "hist": {
+    "driver": "ssRev",
+    "revenue": "ssRev",
+    "adjEbitda": "ssRes"
+   },
+   "_why": "Stainless steel wire (9,000 MT capacity, 91% utilised in Q1FY27); Rs216-253 cr a year since FY22, flat in FY25-26. +4% / +5% / +5%.",
+   "_marginWhy": "EBIT margin 2.2-8.4% over FY20-FY26 (7.9% FY26; 9.1% Q1FY27). 6%."
+  },
+  {
+   "key": "epc",
+   "name": "EPC Projects",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBIT (after depreciation)",
+   "base": 561.4,
+   "growth": [
+    -10,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    3,
+    3.5,
+    3.5
+   ],
+   "hist": {
+    "driver": "epcRev",
+    "revenue": "epcRev",
+    "adjEbitda": "epcRes"
+   },
+   "_why": "Turnkey power transmission/distribution projects, increasingly EHV cable laying. KEI is deliberately shrinking it (working capital): gross segment revenue Rs1,397 cr (FY20), Rs1,215 cr (FY24), Rs656 cr (FY25), Rs561 cr (FY26); EPC sales other than cable Rs311 cr in FY26, Rs43 cr in Q1FY27 (Rs61 cr a year earlier); EPC order book Rs271 cr at Jun-2026 (Q1FY27 call). -10% in FY27E, then flat.",
+   "_marginWhy": "EBIT margin 11.7% (FY20), 9.3% (FY21), 9.4% (FY22), 9.5% (FY23), 11.8% (FY24), 9.3% (FY25), 3.5% (FY26); a loss of Rs5 cr in Q1FY27. 3% / 3.5% / 3.5%."
+  },
+  {
+   "key": "elim",
+   "name": "Inter-segment sales (eliminated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "margin (nil)",
+   "base": -250.7,
+   "growth": [
+    0,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elimRev",
+    "revenue": "elimRev",
+    "adjEbitda": "elimRes"
+   },
+   "_why": "Segment revenue is gross: it includes cable that Cables & Wires sells to KEI's own EPC projects. Revenue from operations = segments less inter-segment revenue (Rs260 cr in FY26) net of a small elimination line: -Rs251 cr in FY26, -Rs313 cr in FY25, -Rs87 cr in Q1FY27. Held at the FY26 level.",
+   "_marginWhy": "Zero: inter-segment profit is small (Rs0.8 cr in FY26) and is left in corp."
+  }
+ ],
+ "corpCost": [
+  205,
+  225,
+  245
+ ],
+ "_corpWhy": "Corp = net segment EBIT + D&A - Screener EBITDA: Rs146 cr (FY20), Rs52 cr (FY21), Rs25 cr (FY22), Rs19 cr (FY23), Rs102 cr (FY24), Rs119 cr (FY25), Rs201 cr (FY26), Rs52 cr in Q1FY27 (Rs206 cr annualised). It is unallocated expenditure net of unallocated income (Rs132 cr in FY26, AR FY26 note 38) plus non-interest other income that KEI books inside segment or unallocated lines but Screener shows as other income (exchange gains Rs56 cr and insurance claims Rs10 cr in FY26; AR FY26 note 25). Rs205 / 225 / 245 cr, rising with the business; the non-interest income part (Rs40 cr a year) is added back below EBITDA in otherIncome.",
+ "unallocated": [
+  66,
+  49,
+  31
+ ],
+ "_unallocLabel": "Corp items less depreciation (segment results are after D&A)",
+ "_unallocWhy": "Corp (corpCost) minus our depreciation forecast, because KEI charges depreciation inside segment results. Kept in step with the engine depreciation by KEI.val.js.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "No material share-based pay; zero (the Excel export needs the line).",
+ "capex": [
+  650,
+  700,
+  700
+ ],
+ "_capexWhy": "Sanand greenfield (Rs2,000 cr): Rs1,722 cr spent by Jun-2026, Rs300 cr more in FY27 (EHV tower and lines; EHV commissioning by Mar-2027). New Salarpur (Bhiwadi) plant Rs700 cr over two years, Rs300-350 cr of it in FY27. Management guides Rs600-700 cr of capex a year for the next 3-4 years (Q1FY27 call, 4-Aug-2026). Capex was Rs388 cr (FY24), Rs1,084 cr (FY25) and ~Rs1,250 cr (FY26) (Screener cash flow / fixed assets). Rs650 / 700 / 700 cr.",
+ "depRateOnGrossBlock": 5.5,
+ "_depWhy": "FY26 D&A Rs91 cr on average gross block of ~Rs1,809 cr (Screener: Rs1,419 cr Mar-2025, Rs2,199 cr Mar-2026) = 5.0%; Q1FY27 Rs28.6 cr (Rs114 cr annualised) as Sanand phase 1 is depreciated. The engine depreciates capex at once while Rs1,002 cr sat in CWIP at Mar-2026 (mostly Sanand phase 2, due by Mar-2027), so we use 5.5%: ~Rs139 / 176 / 214 cr in FY27-29E, rising as Sanand EHV and Salarpur are capitalised.",
+ "treasuryYield": [
+  4.5,
+  4.5,
+  4.5
+ ],
+ "_treasuryWhy": "Interest income Rs90.0 cr in FY26 (AR FY26 note 25) on average cash of ~Rs1,714 cr (Rs1,915 cr Mar-2025, Rs1,513 cr Mar-2026) = 5.3%; Q1FY27 Rs14.6 cr (Rs28.8 cr a year earlier) as QIP deposits are spent on Sanand (cash Rs1,054 cr, net cash Rs850 cr at Jun-2026; call). 4.5% on the engine net-cash base (Rs1,262 cr at Mar-2026) gives ~Rs57 cr in FY27E, in line with the Q1 run-rate.",
+ "otherIncome": [
+  40,
+  40,
+  40
+ ],
+ "_otherIncomeWhy": "Non-interest other income: exchange gains Rs56.1 cr, insurance claims Rs10.1 cr and miscellaneous items in FY26 (Rs68.6 cr in all; Rs20.2 cr in FY25; AR FY26 note 25). We take Rs40 cr a year (exports grow, but FY26 exchange gains were unusually large); it is inside corp and added back here. Check: FY27E other income ~Rs97 cr vs FY26 Rs159 cr and the four quarters to Jun-2026 Rs139 cr (Screener); the gap is falling interest on QIP cash and lower exchange gains.",
+ "interest": [
+  75,
+  82,
+  88
+ ],
+ "_interestLabel": "Interest (channel finance, acceptances, bank charges)",
+ "_interestWhy": "Finance cost Rs56 cr (FY25), Rs64 cr (FY26), Rs17.7 cr in Q1FY27 (0.55% of sales; presentation). Gross debt is small (Rs204 cr at Jun-2026 incl. Rs166 cr channel finance) but acceptances (Rs565 cr) and bank charges on export and institutional business rise with sales. Rs75 / 82 / 88 cr.",
+ "taxRate": [
+  25.6,
+  25.6,
+  25.6
+ ],
+ "_taxWhy": "Effective tax 25.5% in FY26 (Rs313.9 cr on PBT Rs1,232 cr), 25.7% in Q1FY27 (results). New regime 25.17% plus disallowances. 25.6%.",
+ "payout": [
+  5,
+  5,
+  5
+ ],
+ "_payoutWhy": "Dividend Rs4.50 a share for FY26 (interim, treated as final; AR FY26) = 4.7% of EPS; Rs4.00 for FY25 (Screener payout 5%). KEI retains cash for capacity. 5%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 11,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 1.2,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net cash, but volumes follow construction, power and government capex, prices follow copper and aluminium, and well-funded entrants (UltraTech, Adani) are arriving: beta 1.0, cost of equity 12.5%. No debt to speak of, so the cost of equity is the discount rate.",
+  "_tgWhy": "Top of the house 5-6% range: cable demand grows with power transmission, housing, industry and data centres; nominal GDP ~10%.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~17% to 9% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin fades from ~12% (FY29E) to 11%, the middle of management's 11-12% guidance, as competition in wires rises.",
+  "_fadeCapexWhy": "Capex falls from ~3.5% of revenue (FY29E) to 3%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "fadeMarginTo": 12,
+   "narrative": "Sanand fills faster (75%+ in FY28), EHV starts on time in Mar-2027 and wins share from imports, exports return to 20% of sales, Ultravolt stays in low-end house wires, and the C&W EBIT margin holds Q1FY27 levels (~13%).",
+   "segments": {
+    "cw": {
+     "growthDelta": 4,
+     "marginDelta": 0.6
+    },
+    "epc": {
+     "growthDelta": 5,
+     "marginDelta": 1
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "fadeMarginTo": 10,
+   "narrative": "Metal prices fall and cut reported growth; Ultravolt and other entrants start a price war in house wires; Sanand ramps slowly and EHV slips again; the C&W EBIT margin falls back to the FY25 level (~11%) and EPC keeps losing money.",
+   "segments": {
+    "cw": {
+     "growthDelta": -6,
+     "marginDelta": -1.4
+    },
+    "epc": {
+     "growthDelta": -10,
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 29.5,
+      "bull": 32,
+      "bear": 20
+     },
+     "why": "How the street values KEI: every post-Q1 broker that discloses a method uses P/E (40x FY28E/Jun-28E/Sep-28E: PL, BOB, Jefferies; 45x FY28E: Motilal Oswal). Multiple derived in tools/authoring/KEI.ctx.js (own one-year-forward P/E median since Apr-2021, no trough years, times the cables and electricals peers' move against their five-year medians, excluding KEI; nearest half-turn); written by KEI.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 17.5,
+      "bull": 19,
+      "bear": 12
+     },
+     "why": "Separates the business from the cash. Multiple derived in KEI.ctx.js from the stock's own trailing EV/EBITDA median over five years and the same sector move, restated from trailing to Sep-28E EBITDA."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, cost of equity 12.5%, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ }
+}
