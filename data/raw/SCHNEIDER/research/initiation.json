@@ -1,0 +1,2933 @@
+{
+ "symbol": "SCHNEIDER",
+ "listing": "NSE: SCHNEIDER · BSE: 534139",
+ "date": "30 September 2026",
+ "rating": "HOLD",
+ "analysts": "GAM Research — Capital Goods & Electricals",
+ "cover": {
+  "headline": "Schneider Electric Infrastructure: record orders, a collapsing margin and a multiple that already assumes the recovery",
+  "lead": "Schneider Electric Infrastructure, 75% owned by France's Schneider Electric, makes medium-voltage switchgear, ring main units, breakers, distribution transformers and grid software for utilities, industry and data centres. After seven loss years to FY21 it earned a 14.5% EBITDA margin in FY25; orders then rose 27% in FY26 and hit a record ₹915 cr in Q1FY27 (backlog ~₹2,100 cr, +33%), but copper and aluminium costs on fixed-price orders cut the margin to 5.2% in Q1FY27 and EPS to ₹0.52 for the quarter. We forecast EPS of ₹8.4 / ₹13.5 / ₹17.8 for FY27-29E, well below the two brokers that cover it. Coverage is thin: Goldman Sachs (DCF, target implies 45x FY28E) and Ambit, median target ₹1,438; we value it on **P/E**, the sector's method. Applying **83.5x** (its 87.7x one-year-forward median since earnings broke out of losses, Apr-2023, adjusted -4.8% for the peer set's move over the same window) to **Sep-28E EPS of ₹15.6** gives **{{dcf.tp|inr}} ({{dcf.upside|chg}}): we initiate with HOLD.** Flags: the since-2021 house median (37.0x) would give ₹560; the DCF gives only ₹330. Bull {{scen.bull.tp|inr}}; bear {{scen.bear.tp|inr}}.",
+  "arguments": [
+   {
+    "h": "Demand is not the problem",
+    "p": "Orders ₹2,693 cr (FY25), ₹3,430 cr (FY26, +27%) and ₹915 cr in Q1FY27, the best quarter ever; data centres are 10-12% of the backlog and emerging segments more than a fifth. A ₹477 cr capacity programme (Vadodara, Kolkata) lands mostly in calendar 2027."
+   },
+   {
+    "h": "Margins are the problem",
+    "p": "Gross margin 39.1% (FY25), 37.5% (FY26), ~36% (Q1FY27). Only 20-25% of contracts carry price-variation clauses; orders booked before Dec-2025 are at fixed prices. EBITDA margin 14.5% → 12.8% → 5.2% (Q1FY27). We model {{F.ebitdaMargin.0|pct}} / {{F.ebitdaMargin.1|pct}} / {{F.ebitdaMargin.2|pct}}."
+   },
+   {
+    "h": "The parent takes first",
+    "p": "Schneider holds 75%, funds the company (₹443 cr of group loans and preference shares) and charges ~7% of revenue in trademark, data, management-support and shared-service fees (₹208 cr in FY26; management support nearly doubled). No equity dividend has ever been paid."
+   },
+   {
+    "h": "Valuation: rich on any earnings",
+    "p": "At ₹1,203: 156.5x trailing and 89.4x our FY28E EPS. Forward P/E was ~21x in FY22-23, ~30x in FY24 and 90x+ since Apr-2024. The rule gives 83.5x and {{dcf.tp|inr}}; Goldman's ₹1,475 needs FY28E EPS of ~₹33 (ours ₹13.5)."
+   }
+  ],
+  "keyRows": [
+   [
+    "Revenue (₹ cr)",
+    "sales",
+    "num"
+   ],
+   [
+    "growth",
+    "salesGrowth",
+    "chg"
+   ],
+   [
+    "EBITDA margin",
+    "ebitdaMargin",
+    "pct"
+   ],
+   [
+    "Net profit (₹ cr)",
+    "pat",
+    "num"
+   ],
+   [
+    "EPS (₹)",
+    "eps",
+    "n2"
+   ],
+   [
+    "EPS growth",
+    "epsGrowth",
+    "chg"
+   ],
+   [
+    "ROE",
+    "roe",
+    "pct"
+   ]
+  ],
+  "flags": [
+   {
+    "k": "Accounting",
+    "v": "AMBER"
+   },
+   {
+    "k": "Predictability",
+    "v": "RED"
+   },
+   {
+    "k": "Earnings momentum",
+    "v": "RED"
+   },
+   {
+    "k": "Competitive position",
+    "v": "AMBER"
+   },
+   {
+    "k": "Valuation",
+    "v": "RED"
+   }
+  ],
+  "catalysts": [
+   "Q2FY27 results (due by mid-November 2026): does the margin recover from 5.2% as legacy fixed-price orders run off and price increases flow through?",
+   "Order intake vs the record ₹915 cr of Q1FY27; conversion of data-centre and semiconductor orders into revenue.",
+   "Copper and aluminium prices and the rupee (imports 10-15% of material cost).",
+   "Commissioning of the Kolkata vacuum-interrupter and breaker lines and the Vadodara panel expansion (mostly calendar 2027).",
+   "Any first dividend, a change in group charges, or a group restructuring involving the unlisted Schneider companies in India."
+  ]
+ },
+ "sections": [
+  {
+   "id": "narrative",
+   "nav": "The story in charts",
+   "kicker": "The story in 8 exhibits",
+   "title": "The story in charts",
+   "blocks": [
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Revenue: +19% a year FY21-25, +10% in FY26; FY27-29E +16-20%",
+       "unit": "Revenue (₹ crore); FY27-29E = GAM",
+       "x": "fin.labels",
+       "from": "FY19",
+       "to": "FY29E",
+       "series": [
+        {
+         "name": "Revenue",
+         "ref": "fin.sales",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in; GAM estimates"
+      },
+      {
+       "type": "column",
+       "title": "Orders grew faster than revenue: +27% in FY26",
+       "unit": "Orders booked (₹ crore); FY24 derived",
+       "x": [
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "series": [
+        {
+         "name": "Orders",
+         "values": [
+          2375,
+          2693,
+          3430
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Revenue",
+         "values": [
+          2207,
+          2637,
+          2891
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "AR FY25, AR FY26; Screener.in"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Quarterly EBITDA margin: 17% in Q3FY26, 5% in Q1FY27",
+       "unit": "EBITDA margin (%, Screener basis)",
+       "x": [
+        "Q1FY25",
+        "Q2FY25",
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Margin",
+         "values": [
+          13.8,
+          12.3,
+          16.3,
+          14.8,
+          11.1,
+          12.9,
+          16.8,
+          7.6,
+          5.2
+         ],
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 0,
+       "max": 20,
+       "source": "Screener.in"
+      },
+      {
+       "type": "column",
+       "title": "Quarterly orders: a record ₹915 cr in Q1FY27",
+       "unit": "Orders booked (₹ crore); some quarters derived",
+       "x": [
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Orders",
+         "values": [
+          568,
+          761,
+          910,
+          838,
+          909,
+          772,
+          915
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company calls and presentations; GAM derivations"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Exports are small (12%) and fell in FY26",
+       "unit": "Revenue by geography (₹ crore); FY27-29E = GAM",
+       "x": [
+        "FY25",
+        "FY26",
+        "FY27E",
+        "FY28E",
+        "FY29E"
+       ],
+       "series": [
+        {
+         "name": "India",
+         "values": [
+          2236,
+          2554,
+          2981,
+          3583,
+          4227
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Outside India",
+         "values": [
+          400,
+          337,
+          373,
+          442,
+          523
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "none",
+       "source": "AR FY26 note 36; GAM estimates"
+      },
+      {
+       "type": "column",
+       "title": "EPS: losses to FY21, ₹11.2 peak in FY25, ₹8.9 in FY26",
+       "unit": "EPS (₹); FY27-29E = GAM",
+       "x": "fin.labels",
+       "from": "FY19",
+       "to": "FY29E",
+       "series": [
+        {
+         "name": "EPS",
+         "ref": "fin.eps",
+         "fmt": "n1"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in; GAM estimates"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Forward P/E: ~21x in FY22-23, 87.7x median since Apr-2023",
+       "unit": "Price ÷ next full-year EPS (x)",
+       "x": [
+        "2021-04-30",
+        "2021-06-04",
+        "2021-07-09",
+        "2021-08-13",
+        "2021-09-17",
+        "2021-10-22",
+        "2021-11-26",
+        "2021-12-31",
+        "2022-02-04",
+        "2022-03-11",
+        "2022-04-13",
+        "2022-05-20",
+        "2022-06-24",
+        "2022-07-29",
+        "2022-09-02",
+        "2022-10-07",
+        "2022-11-11",
+        "2022-12-16",
+        "2023-01-20",
+        "2023-02-24",
+        "2023-03-31",
+        "2023-05-05",
+        "2023-06-09",
+        "2023-07-14",
+        "2023-08-18",
+        "2023-09-22",
+        "2023-10-27",
+        "2023-12-01",
+        "2024-01-05",
+        "2024-02-09",
+        "2024-03-15",
+        "2024-04-19",
+        "2024-05-24",
+        "2024-06-28",
+        "2024-08-02",
+        "2024-09-06",
+        "2024-10-11",
+        "2024-11-14",
+        "2024-12-20",
+        "2025-01-24",
+        "2025-02-28",
+        "2025-04-04",
+        "2025-05-09",
+        "2025-06-13",
+        "2025-07-18",
+        "2025-08-22",
+        "2025-09-26",
+        "2025-10-31",
+        "2025-12-05",
+        "2026-01-09",
+        "2026-02-13",
+        "2026-03-20",
+        "2026-04-24",
+        "2026-05-29",
+        "2026-07-03",
+        "2026-08-07",
+        "2026-09-11"
+       ],
+       "series": [
+        {
+         "name": "Forward P/E",
+         "values": [
+          17.5,
+          23.8,
+          24.7,
+          23.8,
+          23.1,
+          21.3,
+          20.7,
+          20.5,
+          20.8,
+          21.1,
+          17.5,
+          17.1,
+          13.5,
+          15.4,
+          20,
+          26.4,
+          22.9,
+          21.7,
+          27.1,
+          23.5,
+          21.7,
+          15.8,
+          21.6,
+          24.9,
+          29.6,
+          31.1,
+          28.8,
+          30.3,
+          37,
+          53.1,
+          55.3,
+          80.8,
+          98,
+          97.3,
+          90.5,
+          91.1,
+          96.8,
+          81.5,
+          88.8,
+          78.2,
+          68.8,
+          74.2,
+          65.4,
+          86.1,
+          107.7,
+          102.2,
+          99.2,
+          99.3,
+          89.5,
+          76.5,
+          96.4,
+          105.7,
+          87.7,
+          97.2,
+          110.1,
+          100.7,
+          91.2
+         ],
+         "fmt": "x",
+         "thin": true
+        }
+       ],
+       "labels": "last",
+       "yearTicks": true,
+       "yearStep": 1,
+       "lines": [
+        {
+         "v": 87.7,
+         "text": "Since Apr-2023: 87.7x"
+        },
+        {
+         "v": 83.5,
+         "text": "Our target: 83.5x",
+         "color": "#cf8f1f"
+        }
+       ],
+       "source": "Screener.in prices (every fifth week); actual EPS, GAM estimates FY27-28E"
+      },
+      {
+       "type": "hbar",
+       "title": "Our {{dcf.tp|inr}} vs the street (Jun-Aug 2026)",
+       "unit": "₹ per share; CMP ₹1,203",
+       "x": [
+        "Goldman Sachs",
+        "Ambit Capital",
+        "GAM (base)"
+       ],
+       "series": [
+        {
+         "name": "Target",
+         "values": [
+          1475,
+          1400,
+          1305
+         ],
+         "fmt": "inr"
+        }
+       ],
+       "labels": "all",
+       "highlight": "GAM (base)",
+       "lines": [
+        {
+         "v": "P.last",
+         "axis": "x",
+         "text": "CMP",
+         "color": "#b4232a"
+        }
+       ],
+       "source": "Goldman Sachs (17-Aug-2026), Ambit (18-Jun-2026); median target ₹1,438"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "nav": "What it does",
+   "kicker": "The business",
+   "title": "Medium-voltage distribution equipment and grid software, sold mostly in India, under the Schneider brand",
+   "blocks": [
+    {
+     "p": "Schneider Electric Infrastructure (SEIL) is the listed Indian company that holds Schneider Electric's medium-voltage distribution business, demerged from Areva T&D India at incorporation in 2011. It makes the equipment that takes power from a substation to a factory, a data centre or a housing estate: **distribution and power transformers** (Vadodara; 5,500 MVA a year, going to 7,000), **medium-voltage switchgear panels, air- and gas-insulated** (Vadodara; 8,000 panels, going to 14,000), **ring main units** (RMUs), **vacuum circuit breakers** (Kolkata; used, among others, in Vande Bharat trains) and now **vacuum interrupters**, plus **protection relays, control and relay panels, substation automation, SCADA and EcoStruxure grid software**, and services. It does not make 400 kV+ transformers or transmission lines. It reports one segment."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "How revenue splits (₹ crore)",
+      "head": [
+       "Split",
+       "FY25",
+       "FY26",
+       "Share of FY26",
+       "Growth"
+      ],
+      "rows": [
+       [
+        "India",
+        "2,236",
+        "2,554",
+        "88%",
+        "+14%"
+       ],
+       [
+        "Outside India",
+        "400",
+        "337",
+        "12%",
+        "−16%"
+       ],
+       [
+        "Products (finished and traded goods)",
+        "2,151",
+        "2,081",
+        "72%",
+        "−3%"
+       ],
+       [
+        "Services",
+        "153",
+        "221",
+        "8%",
+        "+44%"
+       ],
+       [
+        "Projects (recognised over time)",
+        "315",
+        "568",
+        "20%",
+        "+80%"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Total revenue** (incl. scrap and export incentives)",
+         "**2,637**",
+         "**2,891**",
+         "100%",
+         "**+10%**"
+        ]
+       }
+      ],
+      "source": "AR FY26 notes 19, 36 and 41 (FY25 comparatives)"
+     }
+    },
+    {
+     "p": "**Customers.** Power & Grid (utilities, including large private utilities in Mumbai and elsewhere) is the largest end market; others are industry and buildings, metals and mining, energy and chemicals, transport (metro SCADA, rail breakers), renewables and, increasingly, data centres and semiconductor fabs. Data centres were ~10% of orders in FY26 (Q3FY26 call) and 10-12% of the backlog (Q4FY26 call); \"more than a fifth\" of the backlog is in emerging segments (Q1FY27 call). Exports are 10-12% of revenue. Only a fifth of revenue is long-cycle project work recognised over time; most is products shipped within about six months of order."
+    },
+    {
+     "callout": "**So what:** this is a mid-sized, mostly domestic assembler of medium-voltage equipment inside a global group, selling a technology-rich product range into markets that are bought largely on price. Demand is broad and growing; the economics depend on passing on metal costs, which it has done poorly in the last year, and on what the parent charges."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "nav": "History",
+   "kicker": "History & corporate actions",
+   "title": "From a loss-making Areva carve-out to record profit in FY25, funded by the parent along the way",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Key events",
+      "head": [
+       "When",
+       "What happened",
+       "Source"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "At incorporation (2011)",
+        "The distribution business of Areva T&D India (now GE Vernova T&D India) is demerged into this company under a scheme of arrangement; the excess of net assets over consideration became a capital reserve, and ₹149 cr of general reserve came across (CIN L31900GJ2011PLC064420)",
+        "Annual Report FY2025-26 (dispatched with the AGM notice on 18-Aug-2026; AGM 10-Sep-2026) (2026-08-18)"
+       ],
+       [
+        "Mar-2012",
+        "Listed on NSE and BSE (Screener price history starts 23-Mar-2012 at ₹68.75)",
+        "Screener.in standalone financials and prices (data to the as-of date) (2026-09-30)"
+       ],
+       [
+        "FY15-FY21",
+        "Seven straight loss years (FY17 loss ₹176 cr); reserves turned negative, so net worth on Screener's basis was negative at Mar-2018 to Mar-2022",
+        "Screener.in standalone financials and prices (data to the as-of date) (2026-09-30)"
+       ],
+       [
+        "2015-2016",
+        "Group funding: 8% cumulative redeemable preference shares (20-year) issued to Energy Grid Automation Transformers and Switchgears India and Schneider Electric IT Business India; inter-corporate deposits from group companies",
+        "Annual Report FY2025-26 (dispatched with the AGM notice on 18-Aug-2026; AGM 10-Sep-2026) (2026-08-18)"
+       ],
+       [
+        "FY22-FY23",
+        "Return to profit: PAT ₹28 cr (FY22), ₹124 cr (FY23); operating EBITDA margin 6.3% to 10.1%",
+        "Annual Report FY2025-26 (dispatched with the AGM notice on 18-Aug-2026; AGM 10-Sep-2026) (2026-08-18)"
+       ],
+       [
+        "FY24-FY25",
+        "PAT ₹172 cr and ₹268 cr (the best year); FY25 operating EBITDA margin 15.4%; tax losses used up; capacity programme announced (Vadodara panels ₹110 cr, Kolkata breakers ₹91 cr)",
+        "Annual Report FY2024-25 (2025-08-12)"
+       ],
+       [
+        "May-2026",
+        "Board re-appoints Udai Singh as MD & CEO for three years from 15-Sep-2026 (approved at the 10-Sep-2026 AGM notice)",
+        "Annual Report FY2025-26 (dispatched with the AGM notice on 18-Aug-2026; AGM 10-Sep-2026) (2026-08-18)"
+       ],
+       [
+        "FY26",
+        "Orders +27.4% to ₹3,430 cr, revenue +9.6%; commodity inflation cuts gross margin to 37.5% and PAT 21% to ₹213 cr; ₹14.2 cr labour-code charge; programme raised to ₹477 cr incl. a ₹184 cr vacuum-interrupter plant in Kolkata",
+        "Annual Report FY2025-26 (dispatched with the AGM notice on 18-Aug-2026; AGM 10-Sep-2026) (2026-08-18)"
+       ],
+       [
+        "Q1FY27",
+        "Record orders ₹915 cr but EBITDA margin 5.2% and PAT ₹12 cr on legacy fixed-price orders and commodity costs",
+        "Q1FY27 earnings call transcript (call 17-Aug-2026) (2026-08-20)"
+       ]
+      ],
+      "source": "Company filings as cited"
+     }
+    },
+    {
+     "p": "**Impact on the numbers.** No equity has been issued since listing (23.91 cr shares of ₹2): the losses of FY15-FY21 were funded with group money instead, through 8% preference shares and inter-corporate deposits that still sit on the balance sheet and cost ~₹30 cr a year. Screener's net worth was negative at Mar-2018 to Mar-2022 (−₹83 cr at Mar-2020). Exceptional items are small: a ₹17.7 cr gain in FY25 (interest provisions reversed after a tax settlement under Vivad se Vishwas) and a ₹14.2 cr labour-code charge in FY26 (EPS ₹8.89 reported, ₹9.33 before it)."
+    },
+    {
+     "callout": "**Why it matters for valuation:** EPS went from losses (to FY21) and ₹1.16 (FY22) to ₹5.17 (FY23), ₹7.19 (FY24) and ₹11.20 (FY25). The market did not price that jump in advance: forward P/E on realised EPS was 21.3x in FY22 and 21.7x in FY23 (medians), against 90.5x since Apr-2024. Following the house turnaround rule we start the own-multiple window at the break, Apr-2023 (median 87.7x), and show the since-2021 median (37.0x) as a sensitivity."
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "nav": "Industry",
+   "kicker": "Industry",
+   "title": "Distribution spending is broad and rising; the equipment is crowded and bought on price",
+   "blocks": [
+    {
+     "p": "Management's macro case (Q4FY26 call, 29-May-2026; Q1FY27 presentation, 17-Aug-2026): government capex budgeted at ~₹12.2 lakh crore for FY27 (+11.5%), central power utilities' FY27 outlays up ~20%, per-capita power use from ~1.5 MWh toward 2 MWh by 2030, non-fossil capacity from ~300 GW to the 500 GW target, data-centre capacity from ~1.6 GW to ~8 GW by 2030, battery storage from ~13 GWh to 200+ GWh, and the ₹3 lakh crore Revamped Distribution Sector Scheme (RDSS) for distribution companies."
+    },
+    {
+     "p": "The company sells into distribution, not long-distance transmission: it makes equipment up to 33 kV switchgear and distribution/power transformers, control and relay panels and grid software, and does NOT make 400 kV+ transformers or line conductors (MD, Q1FY27 call). It sees RDSS money mainly where substations are upgraded or digitalised, not in underground cabling and civil works, and is 'choosy' on state tenders (Q1FY27 call). Core segments: Power & Grid (the largest; utilities, including large private utilities), industry and buildings, mining, metals & minerals, energy & chemicals, transportation (metro SCADA, Vande Bharat breakers from Kolkata). Emerging: data centres (10-12% of the backlog), semiconductors (largest front-end fab order in Q1FY27), renewables and battery storage, e-mobility (AR FY26; Q4FY26 and Q1FY27 calls)."
+    },
+    {
+     "p": "MV switchgear, RMUs and distribution transformers are crowded: listed MNCs (ABB India, Siemens, Hitachi Energy India, GE Vernova T&D) and Indian makers (CG Power and many smaller firms) compete, and utility and EPC tenders are won at the lowest price (L1). Goldman Sachs (17-Aug-2026) flags rising competition from Hitachi Energy and GE T&D as a margin risk. Management says the modernisation/retrofit services market is now also bought on L1 (Q4FY26 call). Copper, aluminium and steel are the main inputs: copper and aluminium were up 30%+ between Apr-2025 and Mar-2026 and steel ~10% (Q4FY26 call); the rupee fell ~8% in the first months of FY27 and imports are 10-15% of material cost (Q1FY27 call)."
+    },
+    {
+     "callout": "**Our read:** demand for medium-voltage equipment in India will keep growing over our forecast period on utility upgrades, industrial capex and data centres. Unlike high-voltage transmission equipment, this is not a market with a capacity shortage: many suppliers, many tenders bought at L1, and metal costs that customers pay for only when contracts allow it. That is why orders and margins can move in opposite directions, as they did in FY26."
+    }
+   ]
+  },
+  {
+   "id": "tailwind",
+   "nav": "Tailwind test",
+   "kicker": "Does the tailwind reach Schneider Infra?",
+   "title": "Yes in orders; not yet in profit",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Tailwind test",
+      "head": [
+       "Tailwind",
+       "Evidence it reaches the company",
+       "Verdict"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "Distribution upgrades (RDSS, private utilities)",
+        "Orders ₹3,430 cr in FY26 (+27%); Power & Grid the largest market; but legacy fixed-price utility orders are what hurt Q4FY26-Q1FY27 margins",
+        "**Orders yes; margin no**"
+       ],
+       [
+        "Data centres and semiconductors",
+        "Data centres 10-12% of the backlog; largest front-end fab order in Q1FY27; \"more than a fifth\" of the backlog in emerging segments; scope now includes installation (longer execution)",
+        "**Real, growing**"
+       ],
+       [
+        "Renewables and battery storage",
+        "33 kV AIS/GIS substations, transformers for solar parks; \"one of the largest switchgear panel orders\" of FY26 for a solar project",
+        "**Real, competitive**"
+       ],
+       [
+        "Exports / India as a group hub",
+        "Exports fell 16% to ₹337 cr in FY26 (12% of revenue); the Kolkata plant is built largely for exports but \"still at ramp-up stage\"",
+        "**Not yet**"
+       ],
+       [
+        "Transmission (400 kV+, HVDC)",
+        "Not in its product range (MD, Q1FY27 call)",
+        "**Does not reach it**"
+       ]
+      ],
+      "source": "AR FY26; Q3FY26, Q4FY26 and Q1FY27 calls (13-Feb, 29-May, 17-Aug-2026)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "orders",
+   "nav": "Orders & backlog",
+   "kicker": "Orders",
+   "title": "Orders: +27% in FY26 and a record Q1FY27, but the backlog is still only ~8 months of revenue",
+   "blocks": [
+    {
+     "p": "Orders were ~₹2,375 cr in FY24 (derived), ₹2,693 cr in FY25 (+13%) and ₹3,430 cr in FY26 (+27%); Q1FY27 brought a record ₹915 cr, flat on a strong Q1FY26 but up sharply on Q4FY26, when management turned down orders without price protection. The backlog rose to ₹1,911 cr at Mar-2026 (+50%) and ~₹2,100 cr at Jun-2026 (+33%). Even so, it is ~8.7 months of FY26 revenue: most of the business is products turned in weeks or months, so revenue depends on orders booked during the year, not on a long backlog. Revenue also lagged orders: in Q4FY26 customers deferred 10-12% of deliveries (MD), and in FY26 revenue grew 10% against orders +27%."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Order backlog at period end",
+       "unit": "₹ crore (Mar-25 and Jun-25 derived)",
+       "x": [
+        "Q4FY25",
+        "Q1FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Backlog",
+         "values": [
+          1273,
+          1580,
+          1700,
+          1911,
+          2100
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company calls; GAM derivations from stated growth"
+      },
+      {
+       "type": "column",
+       "title": "Book-to-bill above 1 in five of the last six quarters",
+       "unit": "Orders ÷ revenue (x)",
+       "x": [
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Book-to-bill",
+         "values": [
+          0.66,
+          1.3,
+          1.46,
+          1.29,
+          0.88,
+          1.31,
+          1.41
+         ],
+         "fmt": "n2"
+        }
+       ],
+       "labels": "all",
+       "source": "Company calls; Screener.in; GAM"
+      }
+     ]
+    },
+    {
+     "callout": "**What we take from it:** the order book supports our revenue growth of {{F.salesGrowth.0|pct}} / {{F.salesGrowth.1|pct}} / {{F.salesGrowth.2|pct}} (FY27-29E), with capacity arriving in calendar 2027. We stay below the street on revenue because FY26 showed conversion lags and because management has stopped taking orders it cannot price."
+    }
+   ]
+  },
+  {
+   "id": "margins",
+   "nav": "The margin squeeze",
+   "kicker": "Margins",
+   "title": "Why the margin fell from 17% to 5% in two quarters, and what it takes to recover",
+   "blocks": [
+    {
+     "p": "Gross margin (company) was 39.1% in FY25, 37.5% in FY26, 36.6% in Q4FY26 and about 36% in Q1FY27 (down ~2.7 points year on year, Goldman Sachs). Management gives four reasons. (1) **Metals:** copper and aluminium rose 30%+ and steel ~10% in FY26 (Q4 call); orders booked before Dec-2025 were at firm prices with ~6-month execution, and only 20-25% of contracts carry price-variation clauses; utility tenders often do not allow them. (2) **Rupee:** ~8% weaker in early FY27; imports are 10-15% of material cost, partly hedged by exports of a similar size. (3) **Mix:** low-margin modernisation projects grew faster than spares and maintenance contracts. (4) **Operating leverage:** fixed costs rise in April, and FY26 Q4 and FY27 Q1 revenue was flat to +5%, so EBITDA margin fell to 7.6% and 5.2% (Screener basis)."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "The margin bridge FY25 → FY26 → Q1FY27 (% of revenue)",
+      "head": [
+       "",
+       "FY25",
+       "FY26",
+       "Q4FY26",
+       "Q1FY27"
+      ],
+      "rows": [
+       [
+        "Gross margin (company)",
+        "39.1",
+        "37.5",
+        "36.6",
+        "~36"
+       ],
+       [
+        "Employee cost",
+        "11.4",
+        "11.6",
+        "15.1",
+        "higher (April increments)"
+       ],
+       [
+        "Other expenses (incl. group charges)",
+        "12.2",
+        "12.4",
+        "13.0",
+        "higher (FX on group recharges)"
+       ],
+       [
+        "Operating EBITDA (company, incl. other income)",
+        "15.4",
+        "13.4",
+        "8.4",
+        "n.d."
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**EBITDA (Screener, excl. other income)**",
+         "**14.5**",
+         "**12.8**",
+         "**7.6**",
+         "**5.2**"
+        ]
+       }
+      ],
+      "source": "Q4FY26 presentation (FY and Q4 P&L slides); Q1FY27 call; Goldman Sachs (17-Aug-2026); Screener.in"
+     }
+    },
+    {
+     "callout": "**What has to happen:** legacy fixed-price orders (booked before Dec-2025) run off, price increases taken in Q1FY27 stick, and metal prices stop rising. We assume that, and model ~12% for Q2-Q4FY27 and {{F.ebitdaMargin.1|pct}} / {{F.ebitdaMargin.2|pct}} for FY28-29E. The risk is that the 20-25% share of price-protected contracts does not change because utility tenders do not allow it."
+    }
+   ]
+  },
+  {
+   "id": "parent",
+   "nav": "The parent",
+   "kicker": "Schneider Electric and the minority",
+   "title": "The parent charges ~₹208.5 cr a year, funds the balance sheet and supplies the technology",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What the company pays the Schneider group (₹ crore)",
+      "head": [
+       "Item",
+       "FY25",
+       "FY26",
+       "Change"
+      ],
+      "rows": [
+       [
+        "Trademark fees",
+        "43.2",
+        "44.6",
+        "3%"
+       ],
+       [
+        "Data management charges",
+        "33.9",
+        "33.2",
+        "-2%"
+       ],
+       [
+        "Management support charges",
+        "21.8",
+        "40.4",
+        "+85%"
+       ],
+       [
+        "Shared services costs",
+        "79.6",
+        "90.3",
+        "+13%"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Total (other expenses)**",
+         "**178.5**",
+         "**208.5**",
+         "**+17%** (revenue +10%)"
+        ]
+       },
+       [
+        "as % of revenue",
+        "6.8%",
+        "7.2%",
+        ""
+       ],
+       [
+        "Royalty",
+        "0.5",
+        "0.6",
+        ""
+       ]
+      ],
+      "source": "AR FY26 note 27 (other expenses); management support and shared services are group recharges, not all of which are separately described"
+     }
+    },
+    {
+     "p": "Other links: Material related-party contracts approved Feb-2025 on cost-plus terms: Schneider Electric India Pvt Ltd ₹509 cr, Schneider Electric IT Business India ₹492 cr (incl. loans and the cash pool), Schneider Electric Industries SAS ₹276 cr in FY26. Cash-pooling arrangement with Schneider Electric IT Business India: the bank sweeps funds from it to the company when needed, up to approved limits; the ultimate parent has given banks a letter of comfort (not a guarantee). Funding: ₹242 cr ICD and ₹201 cr of 8% preference shares from group companies (AR note 12). The promoter group holds exactly 75%, the most allowed under minimum public shareholding rules, so it cannot buy more shares without a delisting or a merger."
+    },
+    {
+     "callout": "**So what:** the parent is both the reason the company exists (brand, technology, export channel) and the largest claim on its gross profit. Group charges grew 17% in FY26 against revenue +10%, and management support charges nearly doubled. Minority shareholders have had no dividend; the value they hold is a claim on future profit after these charges."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "nav": "Competitive advantage",
+   "kicker": "Moat scorecard",
+   "title": "A strong brand and range in a crowded market: no moat that shows in the margin",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Competitive advantage scorecard",
+      "head": [
+       "Source",
+       "Score",
+       "Evidence"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "Brand and parent technology",
+        "Moderate",
+        "Schneider Electric is a global leader in electrical distribution; the company sells EcoStruxure digital products and SF6-free switchgear it did not develop. But it pays the parent ₹44.6 cr of trademark fees and ~₹164 cr of data, management-support and shared-service charges (together ~7% of revenue)."
+       ],
+       [
+        "Product range and installed base",
+        "Moderate",
+        "Transformers, MV switchgear, RMUs, breakers, relays, automation and services from one supplier; a services and retrofit business (₹221 cr in FY26, +44%) on its installed base."
+       ],
+       [
+        "Scale and cost",
+        "Weak",
+        "Revenue ₹2,891 cr against much larger rivals (ABB India, Siemens, Hitachi Energy, CG Power); utility and EPC tenders are bought at L1; gross margin fell 1.6 points in FY26 when commodities rose."
+       ],
+       [
+        "Customer relationships",
+        "Moderate",
+        "Private utilities, data-centre and semiconductor developers pick it for technology and digital content (Q1FY27 wins); state utilities less so (management is 'choosy')."
+       ],
+       [
+        "Pricing power",
+        "Weak",
+        "Only 20-25% of contracts carry price-variation clauses; legacy fixed-price orders cut Q4FY26-Q1FY27 margins to 5-8%."
+       ]
+      ],
+      "source": "GAM Research based on company filings and calls"
+     }
+    },
+    {
+     "callout": "**Verdict:** no economic moat. The Schneider name and digital range win specifications in data centres and private industry, but most volume is sold in competitive tenders, the best margin in the company's history is 14.5%, and the company lost 1.6 points of gross margin in one year of metal inflation. Returns are good today (ROCE 30% in FY26) because the asset base is small, not because pricing is protected."
+    }
+   ]
+  },
+  {
+   "id": "trajectory",
+   "nav": "Financial trajectory",
+   "kicker": "Financials",
+   "title": "Seven loss years, a four-year recovery to a 14.5% margin in FY25, then commodity costs took half of it back",
+   "blocks": [
+    {
+     "p": "Revenue was ₹1,310 cr in FY15 and ₹1,297 cr in FY21: six years without growth, and a loss in every one of the seven years to FY21 (₹176 cr in FY17). Then revenue grew 18%, 16%, 24% and 19% a year to ₹2,637 cr in FY25, material cost fell from 71% of revenue (FY22) to 62% and employee cost from 14% to 11%, so EBITDA (Screener basis, excluding other income) rose from ₹64 cr to ₹383 cr (14.5%) and EPS from a loss to ₹11.20. FY26 broke the run: revenue +10% to ₹2,891 cr, but gross margin fell from 39.1% to 37.5% as copper, aluminium and steel rose on fixed-price orders, EBITDA fell to ₹371 cr (12.8%) and EPS to ₹8.89."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Revenue: flat to FY21, then +19% a year (FY21-25)",
+       "unit": "Revenue (₹ crore)",
+       "x": "fin.labels",
+       "from": "FY15",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "Revenue",
+         "ref": "fin.sales",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company filings, Screener.in (standalone), GAM Research"
+      },
+      {
+       "type": "line",
+       "title": "EBITDA margin: from −10% (FY17) to 14.5% (FY25), 12.8% in FY26",
+       "unit": "EBITDA margin (%, Screener basis)",
+       "x": "fin.labels",
+       "from": "FY15",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "EBITDA margin",
+         "ref": "fin.ebitdaMargin",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": -12,
+       "max": 18,
+       "source": "Company filings, Screener.in (standalone), GAM Research"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Net profit: losses FY15-21, peak ₹268 cr in FY25",
+       "unit": "Net profit (₹ crore)",
+       "x": "fin.labels",
+       "from": "FY15",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "Net profit",
+         "ref": "fin.pat",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company filings, Screener.in (standalone), GAM Research"
+      },
+      {
+       "type": "line",
+       "title": "Material cost fell to 62-63% of revenue; it stopped falling in FY26",
+       "unit": "% of revenue",
+       "x": "A.labels",
+       "from": "FY17",
+       "series": [
+        {
+         "name": "Material cost",
+         "ref": "A.materialPct",
+         "fmt": "pct0"
+        },
+        {
+         "name": "Employee cost",
+         "ref": "A.employeePct",
+         "fmt": "pct0"
+        }
+       ],
+       "labels": "last",
+       "source": "Screener.in"
+      }
+     ]
+    },
+    {
+     "callout": "**Our view:** the recovery from losses is real (seven years of profit growth in volume and mix), but the margin is thin and exposed. FY25's 14.5% is the best in the company's history; Q4FY26 (7.6%) and Q1FY27 (5.2%) show how fast commodity costs on fixed-price orders eat it. We forecast EBITDA margin of {{F.ebitdaMargin.0|pct}} / {{F.ebitdaMargin.1|pct}} / {{F.ebitdaMargin.2|pct}} for FY27-29E: a recovery, not a new high."
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "nav": "Q1FY27 & outlook",
+   "kicker": "Latest quarter",
+   "title": "Q1FY27: record orders, revenue +5%, EBITDA margin 5.2%, profit −70%",
+   "blocks": [
+    {
+     "p": "Revenue ₹651 cr (+4.7%), EBITDA ₹34 cr (5.2% vs 11.1% a year earlier), EBIT ₹32 cr, finance cost ₹15 cr (the Q1FY26 figure was flattered by a fair-value gain), PBT ₹17 cr, profit ₹12.4 cr (₹41 cr a year earlier), EPS ₹0.52; PAT margin 1.9%. Orders ₹915 cr, the highest ever (+0.5%), backlog ~₹2,100 cr (+33%). Goldman Sachs called it \"a weak start\": Q1 revenue was 16% and orders 21% of its FY27 estimates, and gross margin was down ~270 bp year on year. Management blamed commodities on legacy orders, the weaker rupee, April cost increases on a soft revenue quarter, and Kolkata depreciation starting."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What management said (May and Aug 2026)",
+      "head": [
+       "Topic",
+       "Comment",
+       "Source"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "Outlook",
+        "No numerical guidance. 'The forward-looking 3 quarters ... is good for us'; pipeline 'healthy'; pricing actions initiated and 'will take some time to really fructify'",
+        "q1call"
+       ],
+       [
+        "Margins",
+        "Legacy orders booked before Dec-2025 are at firm prices (~6-month execution); price-variation clauses now mandatory where tenders allow, but only 20-25% of contracts carry them and utility tenders often cannot",
+        "q1call"
+       ],
+       [
+        "Commodities",
+        "Copper, aluminium, steel and labour up; rupee ~8% weaker since the start of the year; commodity hedged 50-60%, forex hedged order by order",
+        "q1call, q4call"
+       ],
+       [
+        "Capex",
+        "₹477 cr programme (as on 31-Jul-2026) on track; staggered completions, many in calendar 2027, a few by 2028, then ramp-up",
+        "ar26, q1call"
+       ],
+       [
+        "Exports",
+        "10-12% of revenue; Kolkata capacity largely for export; 'still at ramp-up stage'",
+        "q1call"
+       ],
+       [
+        "Mix",
+        "Data centres 10-12% of the backlog and rising; emerging segments (data centres, semiconductors) more than a fifth of the backlog; Power & Grid the largest end market",
+        "q4call, q1call"
+       ],
+       [
+        "Disclosure",
+        "Asked for the products / systems / services split: \"we can try to give you from next quarter\"; no revenue guidance (\"forward-looking statements\")",
+        "q1call"
+       ],
+       [
+        "Competition",
+        "Asked why its margins lag peers': \"we have not delayed the price action\"; \"I would not like to comment upon how the competition is doing\"",
+        "q1call"
+       ]
+      ],
+      "source": "Q4FY26 call (29-May-2026), Q1FY27 call (17-Aug-2026), AR FY26"
+     }
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Quarterly revenue: Q3 is the big quarter",
+       "unit": "Revenue (₹ crore)",
+       "x": [
+        "Q1FY25",
+        "Q2FY25",
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Revenue",
+         "values": [
+          593,
+          600,
+          857,
+          587,
+          622,
+          650,
+          1029,
+          590,
+          651
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in"
+      },
+      {
+       "type": "column",
+       "title": "Quarterly profit: ₹97 cr in Q3FY26, ₹12 cr in Q1FY27",
+       "unit": "Net profit (₹ crore)",
+       "x": [
+        "Q1FY25",
+        "Q2FY25",
+        "Q3FY25",
+        "Q4FY25",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Net profit",
+         "values": [
+          48,
+          54,
+          111,
+          55,
+          41,
+          52,
+          97,
+          22,
+          12
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capital",
+   "nav": "Capex & returns",
+   "kicker": "Capital allocation",
+   "title": "A ₹477 cr capacity programme funded from cash flow; no dividend has ever been paid",
+   "blocks": [
+    {
+     "p": "Capex was ₹58 cr in FY24, ₹63 cr in FY25 and ₹104 cr in FY26 (CWIP ₹102 cr at Mar-2026) against net fixed assets of ₹462 cr: a light-asset assembler. The programme as on 31-Jul-2026 is ₹477 cr: a new vacuum-interrupter plant in Kolkata (₹184 cr; 80,000 to 2,50,000 units), Kolkata breakers (₹107 cr; 5,000 to 45,000), Vadodara MV panels (₹156 cr; 8,000 to 14,000), RMUs (₹16 cr) and transformers (₹14 cr; 5,500 to 7,000 MVA). Most completes in calendar 2027, a few lines in 2028. Return on capital employed was 30% in FY26 (Screener; 41% in FY25); ROE is not meaningful before FY24 because net worth was negative or tiny. On our numbers ROE is {{F.roe.0|pct}} / {{F.roe.1|pct}} / {{F.roe.2|pct}} in FY27-29E."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Operating cash ran ahead of profit in FY22-25, not in FY26",
+       "unit": "₹ crore",
+       "x": "A.labels",
+       "from": "FY19",
+       "series": [
+        {
+         "name": "Cash from operations",
+         "ref": "A.cfo",
+         "fmt": "num"
+        },
+        {
+         "name": "Net profit",
+         "ref": "A.pat",
+         "fmt": "num"
+        }
+       ],
+       "labels": "none",
+       "source": "Company filings, Screener.in (standalone), GAM Research"
+      },
+      {
+       "type": "line",
+       "title": "ROCE: from −25% (FY17) to 41% (FY25), 30% in FY26",
+       "unit": "Return on capital employed (%)",
+       "x": [
+        "FY15",
+        "FY16",
+        "FY17",
+        "FY18",
+        "FY19",
+        "FY20",
+        "FY21",
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "from": "FY17",
+       "series": [
+        {
+         "name": "ROCE",
+         "values": [
+          4,
+          6,
+          -25,
+          -4,
+          10,
+          3,
+          12,
+          14,
+          26,
+          38,
+          41,
+          30
+         ],
+         "fmt": "pct0"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Where the cash went (₹ crore)",
+      "head": [
+       "",
+       "FY22-23",
+       "FY24-26",
+       "Five years"
+      ],
+      "rows": [
+       [
+        "Cash from operations",
+        "208",
+        "721",
+        "929"
+       ],
+       [
+        "Net profit",
+        "152",
+        "653",
+        "805"
+       ],
+       [
+        "Capex",
+        "64",
+        "225",
+        "289"
+       ],
+       [
+        "Dividends paid",
+        "0",
+        "0",
+        "0"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Left over (to cash and debt repayment)**",
+         "**144**",
+         "**496**",
+         "**640**"
+        ]
+       }
+      ],
+      "source": "Screener.in cash flow (standalone); no equity dividend declared since listing (AR FY26 Board's report)"
+     }
+    },
+    {
+     "callout": "**The capital question:** the company has never paid an equity dividend. Retained earnings only turned positive in FY25 (−₹64 cr at Mar-2024, +₹414 cr at Mar-2026), and the board kept FY26's profit \"to conserve resources\" for capex. Meanwhile it pays the parent ~7% of revenue in trademark, data, management-support and shared-service charges and ~₹30 cr a year of interest on group loans and preference shares. Minorities get growth, if it comes, and nothing else yet."
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "nav": "Earnings quality",
+   "kicker": "Accounting",
+   "title": "Earnings quality: simple accounts; watch group charges, working capital and fixed-price contracts",
+   "blocks": [
+    {
+     "p": "One company, no subsidiaries, small exceptional items (₹17.7 cr gain in FY25, ₹14.2 cr charge in FY26). Cash from operations was ₹224 cr in FY26 (105% of profit) and ₹308 cr in FY25 (115%). Things to watch: (1) **group charges** of ₹209 cr (7.2% of revenue), set inside the group on a cost-plus basis; (2) **receivables** up 22% and inventory up 24% in FY26 on revenue +10%; trade receivables carry 30-120 day terms, and the FY25 other-expense line was helped by ₹12 cr of impairment reversals; (3) **project accounting**: ₹568 cr of revenue (20%) is recognised over time on a cost-based input method; (4) **warranty provisions** ₹33 cr non-current; (5) contingent liabilities of ~₹117 cr (income tax ₹40 cr; indirect tax ₹77 cr) are small."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Selected FY26 items (₹ crore)",
+      "head": [
+       "Item",
+       "FY25",
+       "FY26",
+       "Note"
+      ],
+      "rows": [
+       [
+        "Exceptional items (gain) / charge",
+        "(17.7)",
+        "14.2",
+        "Tax-interest reversal; labour-code gratuity"
+       ],
+       [
+        "Warranty expense",
+        "32.3",
+        "22.9",
+        "Other expenses"
+       ],
+       [
+        "Impairment allowance on receivables (reversal)",
+        "(12.1)",
+        "(1.9)",
+        "Other expenses"
+       ],
+       [
+        "FX loss / (gain) and mark-to-market",
+        "3.0",
+        "(1.5)",
+        "Other expenses"
+       ],
+       [
+        "Employee share-based payments (parent shares)",
+        "9.1",
+        "11.4",
+        "Employee cost"
+       ],
+       [
+        "Contract liabilities (customer advances, advance billing)",
+        "92.3",
+        "117.0",
+        "Note 41.2"
+       ]
+      ],
+      "source": "AR FY26 notes 24, 27, 28, 34 and 41"
+     }
+    },
+    {
+     "callout": "**Accounting flag: AMBER.** Nothing suggests aggressive accounting, and the auditor issued a clean report. The flag reflects related-party dependence (charges, loans, preference shares and cash pooling are all set inside the group) and the thin margin: on ₹2,900 cr of revenue, a one-point change in material cost moves profit by ~₹29 cr, more than a tenth of FY26 profit."
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "nav": "Balance sheet & cash",
+   "kicker": "Balance sheet",
+   "title": "Group-funded: ₹443 cr of loans and preference shares from Schneider companies, ₹358 cr of cash",
+   "blocks": [
+    {
+     "p": "At Mar-2026 the company owed ₹242 cr on an inter-corporate deposit from Schneider Electric IT Business India (5.9-6.3%, due 27-Jun-2028) and ₹201 cr on 8% cumulative redeemable preference shares held by two group companies (20-year, issued 2015-16), plus ₹104 cr of leases; it held ₹358 cr of cash. Screener shows borrowings of ₹633 cr (it carries the preference capital at face value plus accrual). Net debt is small next to a market value of ~₹28,800 cr, but the funding is all from the parent group, and a cash-pooling arrangement with the same group company covers daily needs. Receivables rose to ₹813 cr (+22%) and inventory to ₹421 cr (+24%) on 10% revenue growth; payables (+26%) funded part of it."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Receivables and inventory grew faster than revenue in FY26",
+       "unit": "₹ crore (year end)",
+       "x": [
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "series": [
+        {
+         "name": "Trade receivables",
+         "values": [
+          454,
+          546,
+          656,
+          667,
+          813
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Inventories",
+         "values": [
+          226,
+          297,
+          297,
+          339,
+          421
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Trade payables",
+         "values": [
+          459,
+          483,
+          462,
+          500,
+          628
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "none",
+       "source": "Screener.in (balance-sheet schedules)"
+      },
+      {
+       "type": "line",
+       "title": "Cash conversion cycle: −15 days (FY15) to ~60 days now",
+       "unit": "Days (of revenue)",
+       "x": [
+        "FY15",
+        "FY16",
+        "FY17",
+        "FY18",
+        "FY19",
+        "FY20",
+        "FY21",
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "from": "FY19",
+       "series": [
+        {
+         "name": "Debtor days",
+         "values": [
+          192,
+          174,
+          138,
+          110,
+          109,
+          111,
+          120,
+          108,
+          112,
+          108,
+          92,
+          103
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Inventory days",
+         "values": [
+          79,
+          83,
+          92,
+          106,
+          88,
+          81,
+          90,
+          76,
+          90,
+          78,
+          76,
+          84
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Payable days",
+         "values": [
+          286,
+          264,
+          204,
+          251,
+          172,
+          166,
+          174,
+          155,
+          146,
+          121,
+          112,
+          126
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "last",
+       "source": "Screener.in"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Balance sheet snapshot (₹ crore)",
+      "head": [
+       "",
+       "Mar-22",
+       "Mar-23",
+       "Mar-24",
+       "Mar-25",
+       "Mar-26",
+       "Mar-27E",
+       "Mar-28E"
+      ],
+      "rows": [
+       [
+        "Net worth (Screener basis)",
+        "-48",
+        "67",
+        "212",
+        "478",
+        "690",
+        "{{F.netWorth.0|num}}",
+        "{{F.netWorth.1|num}}"
+       ],
+       [
+        "Net worth (company basis, AR KPIs)",
+        "36",
+        "151",
+        "296",
+        "562",
+        "774",
+        "",
+        ""
+       ],
+       [
+        "Borrowings incl. preference shares and leases (Screener)",
+        "590",
+        "618",
+        "575",
+        "606",
+        "633",
+        "",
+        ""
+       ],
+       [
+        "Cash and bank",
+        "36",
+        "20",
+        "47",
+        "258",
+        "358",
+        "",
+        ""
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Net cash / (net debt) (forecasts: engine)**",
+         "**-554**",
+         "**-598**",
+         "**-528**",
+         "**-348**",
+         "**-275**",
+         "**{{F.treasury.0|num}}**",
+         "**{{F.treasury.1|num}}**"
+        ]
+       }
+      ],
+      "source": "Screener.in (standalone); AR FY26 KPIs and notes 9, 11, 12; GAM estimates for Mar-27E/28E"
+     }
+    },
+    {
+     "callout": "**Two balance-sheet points:** (1) the gap between the two net-worth lines is the equity component of the group preference shares and loans, which the company counts and Screener does not; on either basis shareholders' equity was close to nil until FY23; (2) our model holds operating working capital at FY26's 13.9% of revenue and keeps the group loans in place (we assume the ICD is rolled over in 2028), so net debt turns to net cash only in FY29E."
+    }
+   ]
+  },
+  {
+   "id": "ownership",
+   "nav": "Who owns it",
+   "kicker": "Ownership",
+   "title": "Ownership: Schneider holds the maximum 75%; institutions own only 8%, retail investors 17%",
+   "blocks": [
+    {
+     "p": "At Jun-2026 the Schneider group held 75%, foreign investors 3.42%, domestic institutions 4.65% and the public 16.91% across 1,17,705 shareholders. Promoter group: Energy Grid Automation Transformers and Switchgears India Pvt Ltd 70.57% and Schneider Electric Singapore Pte Ltd 4.43% (together exactly 75%, the maximum allowed under minimum public shareholding rules). No pledge. At Mar-2026 mutual funds held 3.28%, foreign portfolio investors 3.18%, insurers 0.21% and individuals 14.35%. With only ~8% held by institutions and a 25% free float, the stock is driven largely by retail and momentum flows; it is in the Nifty Smallcap 250 and several momentum-quality indices (Screener)."
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Foreign and domestic funds edged up from ~2% each to 3-5%",
+       "unit": "% of shares",
+       "x": "SH.periods",
+       "series": [
+        {
+         "name": "FIIs",
+         "ref": "SH.rows.FIIs",
+         "fmt": "pct"
+        },
+        {
+         "name": "DIIs",
+         "ref": "SH.rows.DIIs",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "last",
+       "source": "BSE shareholding pattern, Screener.in"
+      },
+      {
+       "type": "column",
+       "title": "Public (mostly individuals): 17% of the company",
+       "unit": "Public holding (%)",
+       "x": "SH.periods",
+       "series": [
+        {
+         "name": "Public",
+         "ref": "SH.rows.Public",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "ends",
+       "min": 0,
+       "max": 25,
+       "source": "BSE shareholding pattern, Screener.in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "nav": "Management & governance",
+   "kicker": "Governance",
+   "title": "Governance: a small, refreshed board, a parent that sets the terms, and thin disclosure",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Management and governance scorecard",
+      "head": [
+       "Area",
+       "Evidence",
+       "View"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "Promoter",
+        "Schneider Electric (via Energy Grid Automation Transformers and Switchgears India 70.57% and Schneider Electric Singapore 4.43%) holds 75%; funded the loss years with preference shares and loans; no pledge",
+        "Supportive owner; minority comes second"
+       ],
+       [
+        "Management",
+        "Udai Singh (MD & CEO; re-appointed for three years from 15-Sep-2026); CFO Omkar Prasad (from 16-Sep-2025); Company Secretary Sumit Goel. MD pay 9.3x the median employee (FY26; +14%)",
+        "Execution on orders good; on pricing, weak in FY26"
+       ],
+       [
+        "Board",
+        "Six directors at Mar-2026: Chairperson Pravin Kumar Purang (independent; chair from 6-Nov-2025), D. Sundaram and Dr Shalini Sarin (independent, from 24-Oct-2025), Deepak Sharma (non-executive, Schneider group), Udai Singh (MD) and Chinmoy Das (whole-time director; resigned 30-Jun-2026). Namrata Kaul (independent, former chair) completed her term on 5-Nov-2025; Anil Chaudhry resigned 30-Oct-2025",
+        "Half independent; independent chair"
+       ],
+       [
+        "Related parties",
+        "Group charges ₹208 cr (7.2% of revenue); material RPT contracts on cost-plus terms (₹509 cr, ₹492 cr, ₹276 cr in FY26); group ICD and preference shares",
+        "Watch"
+       ],
+       [
+        "Capital allocation",
+        "No equity dividend since listing; capex ₹477 cr funded internally",
+        "Negative for minorities"
+       ],
+       [
+        "Disclosure",
+        "No guidance, no end-market or product split, gross margin on image slides; an investor called answers \"gol-gol\" on the Q4 call",
+        "Poor"
+       ],
+       [
+        "Audit",
+        "S N Dhawan & Co LLP (second and final term)",
+        "Neutral"
+       ]
+      ],
+      "source": "AR FY26; Q4FY26 and Q1FY27 calls"
+     }
+    }
+   ]
+  },
+  {
+   "id": "forecasts",
+   "nav": "Our forecasts vs the street",
+   "kicker": "Forecasts",
+   "title": "Our EPS is far below Goldman Sachs: we do not assume the margin returns to a new high",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "GAM forecasts",
+      "head": [
+       "₹ crore",
+       "FY26",
+       "FY27E",
+       "FY28E",
+       "FY29E"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "2,891",
+        "{{F.sales.0|num}}",
+        "{{F.sales.1|num}}",
+        "{{F.sales.2|num}}"
+       ],
+       [
+        "growth",
+        "10%",
+        "{{F.salesGrowth.0|pct}}",
+        "{{F.salesGrowth.1|pct}}",
+        "{{F.salesGrowth.2|pct}}"
+       ],
+       [
+        "EBITDA",
+        "371",
+        "{{F.ebitda.0|num}}",
+        "{{F.ebitda.1|num}}",
+        "{{F.ebitda.2|num}}"
+       ],
+       [
+        "EBITDA margin",
+        "12.8%",
+        "{{F.ebitdaMargin.0|pct}}",
+        "{{F.ebitdaMargin.1|pct}}",
+        "{{F.ebitdaMargin.2|pct}}"
+       ],
+       [
+        "Other income",
+        "4 (18 before the labour-code charge)",
+        "{{F.otherIncome.0|num}}",
+        "{{F.otherIncome.1|num}}",
+        "{{F.otherIncome.2|num}}"
+       ],
+       [
+        "Finance cost",
+        "51",
+        "{{F.interest.0|num}}",
+        "{{F.interest.1|num}}",
+        "{{F.interest.2|num}}"
+       ],
+       [
+        "Net profit",
+        "213",
+        "{{F.pat.0|num}}",
+        "{{F.pat.1|num}}",
+        "{{F.pat.2|num}}"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**EPS (₹)**",
+         "**8.9**",
+         "**{{F.eps.0|n2}}**",
+         "**{{F.eps.1|n2}}**",
+         "**{{F.eps.2|n2}}**"
+        ]
+       }
+      ],
+      "source": "Screener.in; GAM estimates"
+     }
+    },
+    {
+     "p": "**Versus the street.** Neither broker's EPS estimates were available to us. Goldman Sachs' ₹1,475 target \"implies 45x FY28E P/E\", i.e. FY28E EPS of about ₹33, 2.4x ours (₹13.5); its Q1 note also implies FY27E revenue of ~₹4,070 cr (Q1 = 16%), against our {{F.sales.0|num}} cr. Ambit expects revenue to grow ~24% a year to FY29 with margins improving. We are lower because (1) we keep the margin at or below FY25's 14.5% peak ({{F.ebitdaMargin.0|pct}} / {{F.ebitdaMargin.1|pct}} / {{F.ebitdaMargin.2|pct}}) given only 20-25% of contracts are price-protected and group charges rise with revenue; (2) revenue grows 16-20%, not 24-41%, because FY26 showed orders convert slowly. EPS grows ~26% a year from FY26's ₹8.9 to FY29E on our numbers: fast, from a depressed base."
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "nav": "Street view",
+   "kicker": "Street",
+   "title": "The street: 2 Buy, 0 Hold, 0 Sell; median target ₹1,438",
+   "blocks": [
+    {
+     "p": "Coverage is thin. Two brokers had a standing published view on 30-Sep-2026, both Buy: Goldman Sachs at ₹1,475 (raised from ₹970 on 1-Jul-2026; kept after Q1FY27 on 17-Aug-2026) and Ambit Capital at ₹1,400 (initiation, 18-Jun-2026). Goldman values the stock on a DCF and says its target implies 45x FY28E P/E; Ambit's method was not disclosed in the reports we could read. Goldman's first take on Q1FY27 called it 'a weak start' (revenue +5%, orders +1%, only 16% and 21% of its FY27E) with operating deleverage, but kept Buy on the backlog (+33%). Older notes on Trendlyne (Geojit BNP Paribas Jun-2023 Hold ₹274, LKP Feb-2023 Buy ₹245) are stale and not counted. Goldman had a Sell at ₹470 before upgrading to Buy at ₹910 in Jun-2025."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Critiques we take seriously",
+      "head": [
+       "Argument",
+       "Who / source"
+      ],
+      "wide": [
+       0
+      ],
+      "rows": [
+       [
+        "Margins went the wrong way while orders boomed: EBITDA margin (Screener) 14.5% in FY25, 12.8% in FY26, 7.6% in Q4FY26 and 5.2% in Q1FY27; only 20-25% of contracts carry price-variation clauses.",
+        "Q4FY26 and Q1FY27 calls; Goldman Sachs (17-Aug-2026)"
+       ],
+       [
+        "Revenue lags orders: orders +27% in FY26 but revenue +10%; Q1FY27 revenue +5% with a record backlog; 10-12% of Q4FY26 deliveries were deferred by customers.",
+        "Q4FY26 and Q1FY27 calls"
+       ],
+       [
+        "Disclosure is thin: an investor on the Q4 call said management had been giving 'gol-gol' (evasive) answers for two to three years; no end-market split, no data-centre revenue, no guidance.",
+        "Q4FY26 call (29-May-2026)"
+       ],
+       [
+        "Group charges keep rising: management support charges almost doubled to ₹40.4 cr in FY26; trademark, data and shared-service fees add ~₹168 cr; no dividend has ever been paid to minorities.",
+        "AR FY26 note 27; Board's report"
+       ],
+       [
+        "Valuation: at ₹1,203 the stock trades at ~135x FY26 EPS and ~157x trailing EPS; even Goldman's ₹1,475 needs FY28E EPS of ~₹33, nearly four times FY26.",
+        "Screener.in; GAM arithmetic on Goldman's implied multiple"
+       ]
+      ],
+      "source": "Broker notes, company filings and calls to 30-Sep-2026; GAM Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "valuation",
+   "nav": "Valuation",
+   "kicker": "Valuation",
+   "title": "Valuation: 83.5x Sep-28E earnings gives {{dcf.tp|inr}}; every method except the post-2024 multiple says the price is full",
+   "blocks": [
+    {
+     "h": "How the street values Schneider Electric Infrastructure"
+    },
+    {
+     "p": "Coverage is thin. Goldman Sachs values the stock on a **DCF** and states the implied multiple (45x FY28E P/E); Ambit did not disclose its method in the reports we could read. Brokers value the Indian electrical-equipment set on **P/E** (GE Vernova T&D, Hitachi Energy, CG Power), and Goldman translates its own value into P/E, so we use P/E on Sep-28E earnings (half FY28E, half FY29E), with EV/EBITDA and a DCF as cross-checks. The \"At our EPS\" column applies each broker's multiple to our EPS for its year."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "How the street values the stock",
+      "head": [
+       "Broker",
+       "Rating",
+       "Target (₹)",
+       "Method",
+       "Multiple",
+       "On",
+       "At our EPS (₹)",
+       "Thesis"
+      ],
+      "wide": [
+       7
+      ],
+      "rows": [
+       [
+        "Goldman Sachs (17-Aug-26)",
+        "Buy",
+        "1,475",
+        "DCF",
+        "45x (implied)",
+        "FY28E EPS",
+        "–",
+        "Weak Q1 start (operating deleverage) but order backlog +33%; watch data-centre and semiconductor conversion and margin pressure from Hitachi Energy and GE T&D. The implied 45x FY28E P/E means FY28E EPS of ~₹33 (GAM arithmetic), far above ours."
+       ],
+       [
+        "Ambit Capital (18-Jun-26)",
+        "Buy",
+        "1,400",
+        "n.d.",
+        "–",
+        "–",
+        "–",
+        "Data centres 10-12% of revenue growing ~50% a year FY26-29E to 18-20%; exports from ~12% to 14-15% of revenue as India becomes a Schneider manufacturing hub; margins improve by FY29 on new capacity and mix; commodity costs a near-term risk."
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**GAM Research**",
+         "**HOLD**",
+         "**{{dcf.tp|num}}**",
+         "**P/E**",
+         "**83.5x**",
+         "**Sep-28E**",
+         "**{{dcf.tp|num}}**",
+         "Demand is strong but margins are not protected; the price already assumes a sharp profit recovery"
+        ]
+       }
+      ],
+      "source": "Goldman Sachs first take on Q1FY27 (17-Aug-2026, via reportify.cn listing); Whalesbook (18-Jun-2026) on Ambit's initiation; Trendlyne research-report list"
+     }
+    },
+    {
+     "h": "Our target multiple: 83.5x, and why"
+    },
+    {
+     "p": "Schneider Infra is a turnaround: EPS was a loss every year FY15-FY21 and ₹1.16 in FY22, then ₹5.17 (FY23), ₹7.19 (FY24), ₹11.20 (FY25) and ₹8.89 (FY26). The market did not anticipate the jump, so forward P/E on realised EPS was ~21.3x in FY22 and 21.7x in FY23; no year is a trough under the house rule, so the since-2021 median (37.0x) keeps those pre-turnaround dates and is dragged down. Following the house turnaround rule (GVT&D and POWERINDIA precedents) we start the own window at the break, 1-Apr-2023 (the first date whose last full year, FY23, was at the new level after the losses and the near-zero FY22), and pair it with the peers' move over the same window. Growth, peers and returns are checks only (§7c)."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Deriving the target multiple",
+      "head": [
+       "Yardstick",
+       "Evidence",
+       "What it implies"
+      ],
+      "wide": [
+       1,
+       2
+      ],
+      "rows": [
+       [
+        "1. Its own history (from the break)",
+        "One-year-forward P/E since 1-Apr-2023: median 87.7x (25th-75th 55.3-97.3x; 36 points). By forward year: FY25 30.3x, FY26 90.5x, FY27 96.4x, FY28 97.2x. Since Apr-2021 (house): 37.0x",
+        "Starting point: 87.7x"
+       ],
+       [
+        "2. Sector move (same window)",
+        "Peers (BHEL.ctx.js set) vs their own median since 1-Apr-2023 on 30-Sep-2026: CG Power +4.0%, Thermax +5.6%, Larsen & Toubro −13.8%, Cummins India +8.9%, Kalpataru Projects −38.1%, Triveni Turbine −13.5%; median −4.8%. Five-year move −2.5%. Schneider Infra itself: +84.5%",
+        "87.7x × 0.952 = 83.5x → **83.5x**"
+       ],
+       [
+        "3. Growth (check)",
+        "EPS ~26% a year FY26-29E on our numbers, from a depressed FY26; FY23-25 growth came from margin, which then fell",
+        "83.5x is ~3.2x growth: very full"
+       ],
+       [
+        "4. Peers (check)",
+        "Trailing P/E: CG Power 105.8x, Thermax 73.4x, Larsen & Toubro 29.4x, Cummins India 54.1x, Kalpataru Projects 21.2x, Triveni Turbine 49.4x; Schneider Infra 148.5x trailing, 89.4x our FY28E",
+        "83.5x Sep-28E = 96.9x our FY28E: the top of the set by far"
+       ],
+       [
+        "5. Returns (check)",
+        "ROCE 30% in FY26 (Screener); ROE {{F.roe.0|pct}} in FY27E and {{F.roe.2|pct}} in FY29E on our numbers vs a 12.5% cost of equity",
+        "Good returns on a small asset base; they do not explain a 80x+ multiple"
+       ]
+      ],
+      "source": "Screener.in (prices, EPS and P/E history to 30-Sep-2026); peer set at the top of BHEL.ctx.js; GAM Research"
+     }
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "One-year-forward P/E: our 83.5x vs history",
+       "unit": "Price ÷ next full-year EPS (x)",
+       "x": [
+        "2021-04-30",
+        "2021-06-04",
+        "2021-07-09",
+        "2021-08-13",
+        "2021-09-17",
+        "2021-10-22",
+        "2021-11-26",
+        "2021-12-31",
+        "2022-02-04",
+        "2022-03-11",
+        "2022-04-13",
+        "2022-05-20",
+        "2022-06-24",
+        "2022-07-29",
+        "2022-09-02",
+        "2022-10-07",
+        "2022-11-11",
+        "2022-12-16",
+        "2023-01-20",
+        "2023-02-24",
+        "2023-03-31",
+        "2023-05-05",
+        "2023-06-09",
+        "2023-07-14",
+        "2023-08-18",
+        "2023-09-22",
+        "2023-10-27",
+        "2023-12-01",
+        "2024-01-05",
+        "2024-02-09",
+        "2024-03-15",
+        "2024-04-19",
+        "2024-05-24",
+        "2024-06-28",
+        "2024-08-02",
+        "2024-09-06",
+        "2024-10-11",
+        "2024-11-14",
+        "2024-12-20",
+        "2025-01-24",
+        "2025-02-28",
+        "2025-04-04",
+        "2025-05-09",
+        "2025-06-13",
+        "2025-07-18",
+        "2025-08-22",
+        "2025-09-26",
+        "2025-10-31",
+        "2025-12-05",
+        "2026-01-09",
+        "2026-02-13",
+        "2026-03-20",
+        "2026-04-24",
+        "2026-05-29",
+        "2026-07-03",
+        "2026-08-07",
+        "2026-09-11"
+       ],
+       "series": [
+        {
+         "name": "Forward multiple",
+         "values": [
+          17.5,
+          23.8,
+          24.7,
+          23.8,
+          23.1,
+          21.3,
+          20.7,
+          20.5,
+          20.8,
+          21.1,
+          17.5,
+          17.1,
+          13.5,
+          15.4,
+          20,
+          26.4,
+          22.9,
+          21.7,
+          27.1,
+          23.5,
+          21.7,
+          15.8,
+          21.6,
+          24.9,
+          29.6,
+          31.1,
+          28.8,
+          30.3,
+          37,
+          53.1,
+          55.3,
+          80.8,
+          98,
+          97.3,
+          90.5,
+          91.1,
+          96.8,
+          81.5,
+          88.8,
+          78.2,
+          68.8,
+          74.2,
+          65.4,
+          86.1,
+          107.7,
+          102.2,
+          99.2,
+          99.3,
+          89.5,
+          76.5,
+          96.4,
+          105.7,
+          87.7,
+          97.2,
+          110.1,
+          100.7,
+          91.2
+         ],
+         "fmt": "x",
+         "thin": true
+        }
+       ],
+       "labels": "last",
+       "yearTicks": true,
+       "yearStep": 1,
+       "min": 0,
+       "lines": [
+        {
+         "v": 87.7,
+         "text": "Median since Apr-2023: 87.7x"
+        },
+        {
+         "v": 83.5,
+         "text": "Our target: 83.5x",
+         "color": "#cf8f1f"
+        }
+       ],
+       "source": "Screener.in prices; actual earnings, GAM estimates for forecast years"
+      },
+      {
+       "type": "hbar",
+       "title": "Target and cross-checks vs the share price",
+       "unit": "₹ per share (base case)",
+       "x": [
+        "P/E (target)",
+        "EV/EBITDA",
+        "DCF",
+        "Share price today"
+       ],
+       "series": [
+        {
+         "name": "Value",
+         "values": [
+          1304,
+          1192,
+          332,
+          1203.4
+         ],
+         "fmt": "inr"
+        }
+       ],
+       "labels": "all",
+       "highlight": "P/E (target)",
+       "source": "GAM Research"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Target price and cross-checks",
+      "head": [
+       "Method",
+       "Role",
+       "Basis",
+       "Multiple",
+       "Value / share (₹)",
+       "vs target",
+       "Bull (₹)",
+       "Bear (₹)"
+      ],
+      "rows": [
+       [
+        "**P/E**",
+        "**Target**",
+        "EPS Sep-28E ₹15.6",
+        "83.5x (bull 87.5x, bear 52.5x)",
+        "**{{dcf.blend.methods.0.value|num}}**",
+        "–",
+        "{{scen.bull.blend.methods.0.value|num}}",
+        "{{scen.bear.blend.methods.0.value|num}}"
+       ],
+       [
+        "EV/EBITDA",
+        "Cross-check",
+        "EBITDA Sep-28E ₹594 cr",
+        "48x (bull 52x, bear 35.5x)",
+        "{{dcf.blend.methods.1.value|num}}",
+        "-9%",
+        "{{scen.bull.blend.methods.1.value|num}}",
+        "{{scen.bear.blend.methods.1.value|num}}"
+       ],
+       [
+        "DCF",
+        "Cross-check",
+        "DCF (cash flows)",
+        "–",
+        "{{dcf.blend.methods.2.value|num}}",
+        "-75%",
+        "{{scen.bull.blend.methods.2.value|num}}",
+        "{{scen.bear.blend.methods.2.value|num}}"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**12-month target (rounded)**",
+         "",
+         "",
+         "",
+         "**{{dcf.tp|inr}}**",
+         "{{dcf.upside|chg}} vs CMP",
+         "{{scen.bull.tp|inr}}",
+         "{{scen.bear.tp|inr}}"
+        ]
+       }
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "callout": "**What the cross-checks tell us.** EV/EBITDA (48x Sep-28E EBITDA less net debt) gives ₹1,192: 48x is the stock's 52.2x median one-year-forward EV/EBITDA since 1-Apr-2023 times the peers' EV/EBITDA move over the same window (−8.4%), so it tells the same story as P/E. The DCF is far lower (₹330): at a 12.5% discount rate, 6% terminal growth and a margin fading to 12%, cash flows support about a quarter of the price. Goldman reaches ₹1,475 on a DCF only with FY28E EPS of ~₹33, a margin far above anything the company has earned. The price is a bet on a much more profitable business than the one in the accounts."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What else the multiple could be (sensitivities; the base follows the rule)",
+      "head": [
+       "Approach",
+       "Derivation",
+       "Multiple",
+       "Target (₹)",
+       "vs CMP"
+      ],
+      "wide": [
+       0
+      ],
+      "rows": [
+       {
+        "hl": true,
+        "cells": [
+         "**Base: own median since the 1-Apr-2023 break × same-window peer move (turnaround rule)**",
+         "87.7x × 0.952",
+         "83.5x",
+         "1,305",
+         "+8%"
+        ]
+       },
+       [
+        "Own median since Apr-2021 (house window; no trough years) × five-year move",
+        "37.0x × 0.975",
+        "36x",
+        "560",
+        "−53%"
+       ],
+       [
+        "Break dated 1-Apr-2022 (first date after the FY21 loss; FY22 EPS ₹1.16) × same-window move",
+        "74.2x × 0.955",
+        "71x",
+        "1,110",
+        "−8%"
+       ],
+       [
+        "Post-re-rating window from 1-Apr-2024 × same-window move (1-Dec rule: sensitivity, flagged)",
+        "91.2x × 0.943",
+        "86x",
+        "1,345",
+        "+12%"
+       ],
+       [
+        "Window from 1-Apr-2025 × same-window move",
+        "97.2x × 0.985",
+        "95.5x",
+        "1,490",
+        "+24%"
+       ],
+       [
+        "Last 12 months (all weekly closes) × same-window move",
+        "94.7x × 0.967",
+        "91.5x",
+        "1,430",
+        "+19%"
+       ],
+       [
+        "Base window on every weekly close",
+        "86.1x × 0.952",
+        "82x",
+        "1,280",
+        "+6%"
+       ],
+       [
+        "Base window on EPS before exceptional items (FY25 ₹10.63, FY26 ₹9.33)",
+        "86.1x × 0.952",
+        "82x",
+        "1,280",
+        "+6%"
+       ],
+       [
+        "Peer move: electrical names only (CG Power, Thermax)",
+        "87.7x × 1.048",
+        "92x",
+        "1,435",
+        "+19%"
+       ],
+       [
+        "Peer move: capital-goods names only",
+        "87.7x × 0.864",
+        "75.5x",
+        "1,180",
+        "−2%"
+       ],
+       [
+        "Peer move incl. the excluded names (ABB, Siemens, Hitachi, GE Vernova T&D, BHEL, KEC)",
+        "87.7x × 0.826",
+        "72.5x",
+        "1,130",
+        "−6%"
+       ],
+       [
+        "No sector move (own median only; = bull multiple)",
+        "87.7x × 1.000",
+        "87.5x",
+        "1,365",
+        "+13%"
+       ],
+       [
+        "Goldman Sachs' implied 45x FY28E on our Sep-28E EPS",
+        "",
+        "45x",
+        "705",
+        "−41%"
+       ]
+      ],
+      "source": "GAM Research; Screener.in P/E series; peers per BHEL.ctx.js"
+     }
+    },
+    {
+     "callout": "**Window flag (turnaround and re-rating).** The stock re-rated inside the window: 30.3x on FY25 EPS (Apr-23 to Mar-24), then 90.5x on FY26, 96.4x on FY27E and 97.2x on FY28E, while EPS fell in FY26. The rule takes the median of the whole post-break window (87.7x). The plain since-2021 rule gives ₹560 (SELL); the post-Apr-2024 window gives ₹1,345. We publish on the rule and flag that the target rests on the market continuing to pay a ~90x forward multiple for a business that has never earned more than a 14.5% EBITDA margin."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Scenarios",
+      "head": [
+       "Scenario",
+       "Target",
+       "vs CMP",
+       "What has to happen"
+      ],
+      "wide": [
+       3
+      ],
+      "rows": [
+       [
+        "**Bull**",
+        "{{scen.bull.tp|inr}}",
+        "{{scen.bull.upside|chg}}",
+        "{{as.scenarios.bull.narrative}} Multiple 87.5x (own post-break median, no sector move) on Sep-28E EPS of ₹20.7."
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Base (GAM)**",
+         "{{dcf.tp|inr}}",
+         "{{dcf.upside|chg}}",
+         "Revenue {{F.sales.0|num}} / {{F.sales.1|num}} / {{F.sales.2|num}} cr (FY27-29E); EBITDA margin {{F.ebitdaMargin.0|pct}} → {{F.ebitdaMargin.2|pct}}; 83.5x Sep-28E EPS of ₹15.6."
+        ]
+       },
+       [
+        "**Bear**",
+        "{{scen.bear.tp|inr}}",
+        "{{scen.bear.upside|chg}}",
+        "{{as.scenarios.bear.narrative}} Multiple 52.5x (25th percentile since the break × the sector move) on Sep-28E EPS of ₹10.4."
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "h": "The DCF cross-check in detail"
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "DCF summary",
+      "head": [
+       "",
+       "₹ crore / ₹ per share"
+      ],
+      "rows": [
+       [
+        "Present value of FY28-42E free cash flow",
+        "{{dcf.pvExplicit|num}}"
+       ],
+       [
+        "Present value of terminal value",
+        "{{dcf.pvTv|num}}"
+       ],
+       [
+        "Enterprise value",
+        "{{dcf.ev|num}}"
+       ],
+       [
+        "Less: net debt at Mar-27 (group loans, preference shares, leases, less cash)",
+        "{{dcf.netCash|num}}"
+       ],
+       [
+        "Equity value",
+        "{{dcf.equity|num}}"
+       ],
+       [
+        "Value per share (Mar-27)",
+        "{{dcf.perShare|num}}"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**12-month DCF value (rounded)**",
+         "**{{dcf.intrinsicTp|inr}}**"
+        ]
+       },
+       [
+        "Terminal value share of EV",
+        "{{dcf.tvShare|pct}}"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "DCF value sensitivity (₹): discount rate down the side, terminal growth across",
+      "grid": "dcf.sens.grid",
+      "rowsRef": "dcf.sens.waccs",
+      "colsRef": "dcf.sens.gs",
+      "corner": "Rate \\ g",
+      "source": "GAM Research"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Electrical-equipment and capital-goods peers at the 30-Sep-2026 close",
+      "head": [
+       "Company",
+       "Market value (₹ cr)",
+       "FY26 revenue (₹ cr)",
+       "EBITDA margin",
+       "P/E (x)",
+       "Median since Apr-23",
+       "vs that median",
+       "5-yr median",
+       "EV/EBITDA (x)",
+       "ROE"
+      ],
+      "rows": [
+       [
+        "**Schneider Electric Infra**",
+        "28,771",
+        "2,891",
+        "12.8%",
+        "148.5",
+        "80.5",
+        "+84.5%",
+        "79.5",
+        "81.6",
+        "36.5%"
+       ],
+       [
+        "CG Power",
+        "1,34,569",
+        "12,418",
+        "13.2%",
+        "105.8",
+        "101.8",
+        "+4.0%",
+        "83.5",
+        "68.9",
+        "20.3%"
+       ],
+       [
+        "Thermax",
+        "40,406",
+        "10,774",
+        "9.6%",
+        "73.4",
+        "69.5",
+        "+5.6%",
+        "70.2",
+        "36.5",
+        "13.7%"
+       ],
+       [
+        "Larsen & Toubro",
+        "5,17,652",
+        "2,85,874",
+        "12.7%",
+        "29.4",
+        "34.1",
+        "−13.8%",
+        "32.5",
+        "14.4",
+        "18.3%"
+       ],
+       [
+        "Cummins India",
+        "1,31,750",
+        "12,143",
+        "21.4%",
+        "54.1",
+        "49.7",
+        "+8.9%",
+        "42.1",
+        "38.1",
+        "29.5%"
+       ],
+       [
+        "Kalpataru Projects",
+        "23,545",
+        "27,143",
+        "9%",
+        "21.2",
+        "34.3",
+        "−38.1%",
+        "26.5",
+        "10.3",
+        "14.4%"
+       ],
+       [
+        "Triveni Turbine",
+        "17,125",
+        "2,181",
+        "20.7%",
+        "49.4",
+        "57.1",
+        "−13.5%",
+        "55.2",
+        "33.2",
+        "26.2%"
+       ],
+       [
+        "ABB India (excl.)",
+        "1,43,580",
+        "–",
+        "–",
+        "93.9",
+        "n.m.",
+        "n.m.",
+        "n.m.",
+        "61.5",
+        "–"
+       ],
+       [
+        "Siemens (excl.)",
+        "1,32,817",
+        "–",
+        "–",
+        "88.2",
+        "63.7",
+        "+38.5%",
+        "50.6",
+        "54.8",
+        "–"
+       ],
+       [
+        "Hitachi Energy India (excl.)",
+        "1,36,735",
+        "8,148",
+        "15.6%",
+        "114.6",
+        "241.6",
+        "−52.6%",
+        "199.3",
+        "77.3",
+        "21%"
+       ],
+       [
+        "GE Vernova T&D (excl.)",
+        "1,07,812",
+        "6,206",
+        "27.5%",
+        "79.7",
+        "100.9",
+        "−21.0%",
+        "98.2",
+        "56.6",
+        "55.3%"
+       ],
+       [
+        "BHEL (excl.)",
+        "1,44,693",
+        "33,782",
+        "7.6%",
+        "59.5",
+        "156.2",
+        "−61.9%",
+        "129.7",
+        "32.8",
+        "6.3%"
+       ],
+       [
+        "KEC International (excl.)",
+        "10,036",
+        "23,506",
+        "8%",
+        "16.7",
+        "54.7",
+        "−69.4%",
+        "40.4",
+        "8.8",
+        "10.5%"
+       ]
+      ],
+      "source": "Screener.in, trailing multiples at the NSE close on 30-Sep-2026; ABB and Siemens report on non-March years; n.m. = not meaningful (Screener's ABB P/E history is broken). Excluded from the sector move: ABB India (Screener P/E series broken before Dec-2025); Siemens (energy demerger, 18-month year and a Q1FY27 one-off distort the EPS series); Hitachi Energy India (trough-distorted: FY23 EPS below half of FY22); GE Vernova T&D (loss-distorted: losses in FY22-23); BHEL (loss/trough-distorted (FY21 loss, FY24 EPS ₹0.81)); KEC International (trough-distorted: FY23 EPS ₹6.85); Siemens Energy India (listed Jun-2025)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks & honest summary",
+   "kicker": "Summary",
+   "title": "Our honest summary: a good order story at a price that already pays for the margin recovery",
+   "blocks": [
+    {
+     "callout": "**What you are buying:** a mid-sized maker of medium-voltage switchgear, RMUs, breakers, transformers and grid software, 75% owned by Schneider Electric, with record orders (₹915 cr in Q1FY27, backlog ~₹2,100 cr), a ₹477 cr capacity programme and exposure to data centres and semiconductors, but an EBITDA margin that fell to 5% in Q1FY27, ~7% of revenue paid to the parent and no dividend history."
+    },
+    {
+     "callout": "**What you are paying:** 142.9x our FY27E and 89.4x FY28E EPS for ~26% EPS growth a year from FY26's ₹8.9. Our target of {{dcf.tp|inr}} (83.5x Sep-28E) is {{dcf.upside|chg}} from ₹1,203: HOLD. Our ratings follow the upside to our 12−month target: BUY at +15% or more, HOLD between −5% and +15%, SELL below −5%."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What would make us more positive",
+      "head": [
+       "Trigger",
+       "Likelihood",
+       "What we watch"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "Margin back above 12% in Q2-Q3FY27 as legacy orders run off and price increases stick",
+        "Medium",
+        "Quarterly gross margin vs ~36% in Q1FY27"
+       ],
+       [
+        "Price-variation clauses spread beyond 20-25% of contracts",
+        "Low-medium",
+        "Management disclosure; margin stability when metals move"
+       ],
+       [
+        "Data-centre and semiconductor orders convert to revenue; exports ramp up from Kolkata",
+        "Medium",
+        "Revenue growth vs orders; export share above 12%"
+       ],
+       [
+        "A first dividend or lower group charges",
+        "Low",
+        "Board decisions; note 27 of the FY27 accounts"
+       ],
+       [
+        "A fall in the price",
+        "n.a.",
+        "We would turn positive below ₹1,135 (BUY threshold on our target)"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What would make us more negative",
+      "head": [
+       "Risk",
+       "Likelihood",
+       "Impact"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "Copper and aluminium keep rising; utility tenders stay fixed-price",
+        "Medium",
+        "Each point of EBITDA margin ≈ 9.2% of FY28E EPS"
+       ],
+       [
+        "Revenue keeps lagging orders (customer deferrals, longer project scope)",
+        "Medium",
+        "Operating deleverage; the bear case ({{scen.bear.tp|inr}})"
+       ],
+       [
+        "Larger rivals (Hitachi Energy, GE Vernova T&D, ABB, Siemens, CG Power) price aggressively in MV",
+        "Medium",
+        "Margin capped near FY26 levels"
+       ],
+       [
+        "The multiple normalises toward its pre-2024 level",
+        "Medium",
+        "The since-2021 median gives ₹560"
+       ],
+       [
+        "Group charges rise faster than revenue; group loans repriced",
+        "Low-medium",
+        "Minority value leakage"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "p": "**How we would act:** HOLD at ₹1,203, with a bias to sell into strength. The demand case is real and the order book is the best the company has had. But the stock trades at 89.4x our FY28E EPS after a quarter with a 5% margin, its DCF value is a fraction of the price, and the only broker targets above it (₹1,438 median) need EPS several times higher (Goldman's implies ~₹33 for FY28E). The rule gives 83.5x (median 87.7x since the break, adjusted for the sector move) and a modest upside; on the pre-break history (36x) the stock would be worth ₹560. We would sell above ₹1,375 (SELL threshold on our target) and want proof of the margin recovery in Q2-Q3FY27 before turning positive."
+    }
+   ]
+  },
+  {
+   "id": "statements",
+   "nav": "Annotated financials",
+   "kicker": "Appendix",
+   "title": "Annotated financials",
+   "blocks": [
+    {
+     "statement": {
+      "title": "Profit & loss, FY15–FY29E",
+      "rows": [
+       {
+        "key": "sales",
+        "name": "Revenue",
+        "flag": {
+         "type": "pct",
+         "th": 25
+        },
+        "hl": true
+       },
+       {
+        "key": "ebitda",
+        "name": "EBITDA",
+        "hl": true
+       },
+       {
+        "key": "ebitdaMargin",
+        "name": "EBITDA margin %",
+        "fmt": "pct",
+        "flag": {
+         "type": "bps",
+         "th": 400
+        }
+       },
+       {
+        "key": "dep",
+        "name": "Depreciation"
+       },
+       {
+        "key": "otherIncome",
+        "name": "Other income (incl. exceptional items in history)"
+       },
+       {
+        "key": "pbt",
+        "name": "Profit before tax"
+       },
+       {
+        "key": "pat",
+        "name": "Net profit",
+        "hl": true,
+        "flag": {
+         "type": "pct",
+         "th": 60
+        }
+       },
+       {
+        "key": "eps",
+        "name": "EPS (₹)",
+        "fmt": "n1"
+       },
+       {
+        "key": "cfo",
+        "name": "Cash from operations"
+       },
+       {
+        "key": "capex",
+        "name": "Capex"
+       }
+      ]
+     }
+    },
+    {
+     "statement": {
+      "quarterly": true,
+      "title": "Quarterly P&L",
+      "rows": [
+       {
+        "key": "sales",
+        "name": "Revenue",
+        "yoy": true,
+        "flag": {
+         "type": "pct",
+         "th": 40
+        },
+        "hl": true
+       },
+       {
+        "key": "ebitda",
+        "name": "EBITDA"
+       },
+       {
+        "key": "opm",
+        "name": "EBITDA margin %",
+        "fmt": "pct0"
+       },
+       {
+        "key": "otherIncome",
+        "name": "Other income"
+       },
+       {
+        "key": "dep",
+        "name": "Depreciation"
+       },
+       {
+        "key": "pat",
+        "name": "Net profit",
+        "hl": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "glossary",
+   "nav": "Glossary",
+   "kicker": "Appendix",
+   "title": "Glossary",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Terms used in this report",
+      "head": [
+       "Term",
+       "What it means"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "Medium voltage (MV)",
+        "Roughly 1-36 kV: the part of the grid that feeds factories, buildings, data centres and local substations."
+       ],
+       [
+        "Switchgear / AIS / GIS",
+        "Equipment that switches and protects circuits; air-insulated (larger, cheaper) or gas-insulated (compact, sealed)."
+       ],
+       [
+        "RMU",
+        "Ring main unit: compact switchgear used in urban distribution networks."
+       ],
+       [
+        "Vacuum interrupter / VCB",
+        "The core of a vacuum circuit breaker (VCB), which breaks the current inside a vacuum."
+       ],
+       [
+        "SCADA / EcoStruxure",
+        "Software that monitors and controls a grid; EcoStruxure is Schneider's platform."
+       ],
+       [
+        "RDSS",
+        "Revamped Distribution Sector Scheme: a ₹3 lakh crore government scheme to cut distribution losses and modernise distribution networks."
+       ],
+       [
+        "Price-variation clause (PVC)",
+        "A contract term that passes changes in metal costs on to the customer."
+       ],
+       [
+        "L1",
+        "The lowest bidder in a tender, usually the winner."
+       ],
+       [
+        "Backlog / book-to-bill",
+        "Orders not yet executed / orders booked ÷ revenue in a period."
+       ],
+       [
+        "ICD",
+        "Inter-corporate deposit: here, a loan from a Schneider group company."
+       ],
+       [
+        "Group charges",
+        "Trademark fees, data-management, management-support and shared-service charges paid to Schneider group companies."
+       ],
+       [
+        "Forward P/E",
+        "Share price ÷ the next full fiscal year's EPS."
+       ],
+       [
+        "Sep-28E EPS",
+        "The 12 months to Sep-2028: half FY28E plus half FY29E."
+       ],
+       [
+        "EBITDA",
+        "Earnings before interest, tax, depreciation and amortisation (Screener basis, excluding other income)."
+       ],
+       [
+        "DCF",
+        "Discounted cash flow: the present value of future free cash flows."
+       ],
+       [
+        "Sector move",
+        "How far the peer set's P/E at the as-of date sits above or below its own median over the window."
+       ],
+       [
+        "Turnaround rule",
+        "House rule (GAM Research, 2026): when earnings break out of losses inside the window, the own-multiple window starts at the break."
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    }
+   ]
+  }
+ ],
+ "statementNotes": {
+  "pat@FY17": "Loss ₹176 cr; EBITDA −₹126 cr.",
+  "pat@FY21": "Loss ₹1 cr: the last loss year.",
+  "pat@FY23": "₹124 cr: the break out of losses; margin 9.5%.",
+  "ebitdaMargin@FY25": "14.5%: the best year (gross margin 39.1%).",
+  "otherIncome@FY25": "Includes a ₹17.7 cr reversal of interest on tax litigation (exceptional).",
+  "pat@FY26": "−21%: commodity costs on fixed-price orders; ₹14.2 cr labour-code charge.",
+  "otherIncome@FY26": "₹18 cr of other income less the ₹14.2 cr labour-code exceptional charge.",
+  "cfo@FY26": "₹224 cr: receivables and inventory up ~22-24% on revenue +10%.",
+  "capex@FY26": "₹104 cr: Kolkata breakers and vacuum interrupters, Vadodara panels.",
+  "otherIncome@Q3FY26": "Includes the ₹24.6 cr draft labour-code charge (exceptional).",
+  "otherIncome@Q4FY26": "Includes a ₹10.4 cr write-back of the labour-code charge.",
+  "opm@Q4FY26": "7.6%: gross margin 36.6%; deliveries deferred.",
+  "opm@Q1FY27": "5.2%: legacy fixed-price orders, metals, rupee, April cost increases.",
+  "sales@Q3FY26": "First ₹1,000 cr quarter."
+ }
+}

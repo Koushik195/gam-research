@@ -1,0 +1,77 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "production": "India's electronics production rose from Rs1.9 lakh cr in FY15 to Rs11.3 lakh cr in FY25 (17% CAGR over FY21-FY25); mobiles ~44% of production. MeitY's target: USD 500 bn of production by FY31.",
+  "ems": "The Indian EMS market (third-party manufacturing and design) was roughly USD 40-45 bn in FY25, about 5-6% of global output, and is projected to approach USD 150 bn by FY30, 25%+ a year.",
+  "policy": "PLI schemes (telecom, IT hardware 2.0, white goods); Electronics Components Manufacturing Scheme (ECMS, notified 2025; capital and turnover incentives for PCBs, laminates and other components; Syrma's PCB and CCL/HDI/flex projects approved); India Semiconductor Mission 2.0; India-EU FTA.",
+  "competition": "Listed peers Dixon (mobiles, consumer), Kaynes (industrial/auto/aerospace, OSAT), Amber (RAC components, PCBA via IL JIN), PG Electroplast (ACs), Avalon, Centum, SFO; MNC EMS (Flex, Jabil, Sanmina) in India for decades; new entrants such as L&T (Rs5,000 cr electronics capex plan mentioned on the Q4FY26 call).",
+  "src": "AR FY26 MD&A pp74-77 (citing Economic Survey 2025-26, MeitY, P&S Intelligence, IBEF); Q4FY26 call (12-May-2026)"
+ },
+ "peers": {
+  "_rule": "Electronics-manufacturing set fixed in DIXON.ctx.js (BRIEF B42/B43): DIXON, AMBER, PGEL, KAYNES, SYRMA; widened under the thin-peer rule to the appliances and electricals set of LGEINDIA.ctx.js, as DIXON, AMBER and PGEL did. For a report on Syrma SGS the company itself is excluded. Used (as DIXON and AMBER): PGEL, HAVELLS, BLUESTARCO, WHIRLPOOL, POLYCAB. Syrma listed on 26-Aug-2022, so its own window starts on 1-Dec-2022 (IPO months skipped) and, per PLAYBOOK §7c (A21), the peers' move is measured against their own medians over that same window. KAYNES (listed 22-Nov-2022) has a history over that window but is not a member of the published set (no five-year median; HYUNDAI/§7c: names without a five-year P/E history are not peers); it is shown as a sensitivity row. KAYNES's own report was in progress in the same batch and no KAYNES.ctx.js existed when this report was finalised, so the published DIXON/AMBER/PGEL set governs.",
+  "set": ["DIXON", "AMBER", "PGEL", "KAYNES", "HAVELLS", "BLUESTARCO", "WHIRLPOOL", "POLYCAB", "VOLTAS", "CROMPTON"],
+  "used": ["PGEL", "HAVELLS", "BLUESTARCO", "WHIRLPOOL", "POLYCAB"],
+  "excluded": {
+   "DIXON": "one-off gains: Aditya Infotech fair-value gains (Rs665 cr FY26, Rs519 cr Q1FY27) inflate reported trailing EPS, so its Screener P/E (42.8x) overstates its de-rating (DIXON.ctx.js, PGEL.ctx.js); sensitivity row",
+   "AMBER": "trough: trailing EPS at the as-of date below half of FY25's after two loss quarters (DIXON.ctx.js)",
+   "KAYNES": "listed Nov-2022: no five-year median, so not in the published set; same-window move shown as a sensitivity",
+   "VOLTAS": "trough: FY26 EPS below half of FY25 (LGEINDIA.ctx.js)",
+   "CROMPTON": "Q4FY26 net loss, FY26 EPS negative (LGEINDIA.ctx.js)"
+  },
+  "notInSet": "SYRMA itself; LGEINDIA (listed Oct-2025).",
+  "note": "Trailing P/E from each peer's Screener file scaled to the 30-Sep-2026 NSE close (asof-peers.js); medians from Screener's weekly 'Price to Earning' series from 1-Dec-2022 (base, same window as Syrma's own), 30-Sep-2021 (five-year, shown) and 1-Oct-2025 (12 months, shown)."
+ },
+ "street": {
+  "_note": "Latest note per broker standing on 30-Sep-2026. 'current' = published after the Q1FY27 results (29-Jul-2026). Earlier notes kept with current=false. Notes read in full: PL, BOB Capital, ICICI Direct; Motilal Oswal from the Trendlyne listing (method not visible).",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-07-30", "rating": "BUY", "tp": 1770, "method": null, "multiple": null, "on": null, "current": true, "thesis": "Strong execution continues; EBITDA +87% YoY in Q1FY27, margin +100bp on operating leverage and higher ODM share; robust order book (Trendlyne summary; method not visible)", "src": "https://trendlyne.com/posts/5760880/strong-execution-continues-robust-order-book-supports-growth-outlook" },
+   { "broker": "ICICI Direct", "date": "2026-07-31", "rating": "BUY", "tp": 1680, "method": "P/E", "multiple": "52x", "on": "FY28E", "current": true, "eps": { "FY27E": 21.8, "FY28E": 32.3 }, "revenue": { "FY27E": null, "FY28E": null }, "margin": { "FY27E": 11.1, "FY28E": 12.0 }, "thesis": "Strong start to FY27; structural story strengthening (exports, ODM, PCB backward integration)", "src": "https://www.icicidirect.com/mailcontent/idirect_syrmasgs_q1fy27.pdf" },
+   { "broker": "BOB Capital", "date": "2026-07-31", "rating": "HOLD", "tp": 1460, "method": "P/E", "multiple": "45x", "on": "Jun-28E", "current": true, "eps": { "FY27E": 20.5, "FY28E": 29.9 }, "revenue": { "FY27E": 6679, "FY28E": 8983 }, "margin": { "FY27E": 9.8, "FY28E": 10.6 }, "thesis": "Higher-value mix drives Q1 outperformance; strategic inventory keeps working capital elevated; valuation full (Jun-27 target)", "src": "https://www.barodaetrade.com/Reports/SyrmaSGS-Q1FY27ResultReview31Jul26-Research.pdf" },
+   { "broker": "PL Capital", "date": "2026-07-30", "rating": "HOLD", "tp": 1409, "method": "P/E", "multiple": "45x", "on": "FY28E", "current": true, "eps": { "FY27E": 25.1, "FY28E": 31.3 }, "revenue": { "FY27E": 7224, "FY28E": 9005 }, "margin": { "FY27E": 10.5, "FY28E": 10.5 }, "thesis": "Healthy order book underpins multi-year growth; revenue/EBITDA/PAT CAGR 37%/32%/37% FY26-28E; fairly valued", "src": "https://plindia.com/ResReport/SYRMA-30-7-26-PL.pdf" },
+   { "broker": "ICICI Direct (earlier)", "date": "2026-06-18", "rating": "BUY", "tp": 1550, "method": null, "multiple": null, "on": null, "current": false, "thesis": "Superseded by the 31-Jul-2026 note", "src": "https://trendlyne.com/research-reports/stock/995074/SYRMA/syrma-sgs-technology-ltd/" },
+   { "broker": "Motilal Oswal (earlier)", "date": "2026-05-27", "rating": "BUY", "tp": 1300, "method": null, "multiple": null, "on": null, "current": false, "thesis": "'Climbing up the value curve'; superseded by the 30-Jul-2026 note", "src": "https://trendlyne.com/research-reports/stock/995074/SYRMA/syrma-sgs-technology-ltd/" },
+   { "broker": "BOB Capital (earlier)", "date": "2026-05-13", "rating": "HOLD", "tp": 1020, "method": "P/E", "multiple": "35x", "on": "Mar-28E", "current": false, "thesis": "Strong Q4, capex on track; superseded by the 31-Jul-2026 note", "src": "https://www.barodaetrade.com/Reports/SyrmaSGS-Q4FY26ResultReview13May26-Research.pdf" },
+   { "broker": "Geojit BNP Paribas", "date": "2026-03-24", "rating": "BUY", "tp": 940, "method": null, "multiple": null, "on": null, "current": false, "thesis": "Pre-FY26 results; no later note found", "src": "https://trendlyne.com/research-reports/stock/995074/SYRMA/syrma-sgs-technology-ltd/" }
+  ],
+  "unverified": "Aggregators list further targets without notes we could read: JPMorgan Sell Rs1,300 (24-Sep-2026, Investing.com), Kotak Sell Rs1,450 and ICICI Securities Buy Rs1,550 (prior targets shown on Investing.com, dates not shown). Investing.com showed an average 12-month target of ~Rs1,570 on 28-Sep-2026. Not used in our median.",
+  "consensus": "Median of the four post-Q1 targets read: Rs1,570 (range Rs1,409-1,770); all below the 30-Sep-2026 close of Rs1,782.9 after a ~20% rise in September."
+ },
+ "ownership": {
+  "asOf": "Jun-2026", "promoter": 42.28, "fii": 7.51, "dii": 15.90, "mf": 9.56, "public": 34.17, "others": 0.11, "shareholders": 204149,
+  "trend": "Promoters 47.27% (Mar-23), 46.89% (Mar-24), 46.43% (Jun-25), 42.98% (Sep-25, after the Rs1,000 cr QIP diluted them), 42.28% (Mar-26 and Jun-26). Domestic institutions 7.7% (Mar-25) to 16.4% (Sep-25, QIP) and 15.9% (Jun-26); foreign institutions 13.0% (Mar-24), 6.2% (Mar-25), 7.5% (Jun-26). Shareholders 1.12 lakh (Mar-24) to 2.04 lakh (Jun-26). No promoter pledge (PL, 30-Jul-2026).",
+  "promoterGroup": "Tandon family (Sandeep Tandon, Executive Chairman, and relatives/entities) and J.S. Gujral (Managing Director) and family",
+  "src": "BSE shareholding pattern via Screener.in (quarterly to Jun-2026); PL Q1FY27 note (MF 9.56%)"
+ },
+ "moat": [
+  ["Customer relationships and qualification", "Moderate", "350+ active customers; global clients take ~2 years to qualify and a third year to scale (Q1FY27 call); 18 new clients in Q1FY27, 32 in FY26"],
+  ["Design / ODM capability", "Moderate", "ODM Rs825 cr in FY26 (17%), MedTech almost all ODM; design centres in India and Stuttgart"],
+  ["Diversification", "Strong for an Indian EMS", "No vertical above ~30% of revenue; exports ~25%"],
+  ["Scale and cost", "Weak", "~USD 0.6 bn revenue vs Dixon and global tier-1 EMS; 25% gross margin, material pass-through without mark-up"],
+  ["Backward integration", "Emerging", "Bare PCB from Apr-2027 (75% JV), CCL/HDI/flex later; ECMS support ~half of capex"],
+  ["Switching costs", "Moderate", "Mature products move in 12-18 months, new ones in 18-30 months; customers dual-source"]
+ ],
+ "critiques": [
+  "Bull (Motilal Oswal, ICICI Direct): Syrma is moving up the value curve (exports, ODM, MedTech, defence, PCB) and margins of 11-12% are structural; ICICI Direct pays 52x FY28E.",
+  "Measured (PL, BOB Capital): growth is strong but the stock already prices it; both HOLD at 45x one-year-forward EPS.",
+  "Working capital: NWC rose from 63 to 71 days in Q1FY27 as inventory became a 'strategic asset'; FY23-FY24 operating cash flow was negative. Strong growth plus component shortages can absorb the QIP cash quickly.",
+  "Margin quality: FY26's 11.3% included ~Rs38 cr net PLI (~0.8pp) and a richer mix; management itself guides 10.5-11% for FY27, and Q1FY27 was 10.2%.",
+  "Minorities: an increasing share of the growth sits in partly owned units (Johari 51%, Elcome 60%, PCB 75%, Elemaster and Kaga 60%); minorities took 8% of FY26 profit and Syrma owes ~Rs152 cr for the rest of Elcome.",
+  "Execution on PCB: a new, capital-heavy business (Rs1,600 cr over 3-5 years) with year-one utilisation of 40-50% and sub-10% EBITDA; subsidies arrive with a lag."
+ ],
+ "gaps": [
+  "No vertical margins are disclosed; our margin is a group figure.",
+  "PCB external revenue (Rs250 cr FY28E, Rs550 cr FY29E) is our assumption from management's asset-turn and utilisation comments; split between captive and external sales not disclosed.",
+  "PLI after FY26: the IT-hardware PLI 2.0 runs to FY29 but the FY27 accrual and the sharing with customers are not guided; we assume margins include a smaller net PLI.",
+  "Motilal Oswal's method, multiple and estimates: note not readable without login (Trendlyne summary only).",
+  "Named institutional holders at Jun-2026: not found in our sources.",
+  "Elcome buy-out tranches: amounts and dates of the three milestone payments not disclosed beyond the Rs152 cr fair value.",
+  "FY25 exports back-calculated from 41% growth to FY26's ~Rs1,200 cr (approximate).",
+  "Johari Digital acquisition date and price: AR FY26 places it in the FY24 'building the base' phase; exact terms not re-checked.",
+  "Company primer refreshed 13-Oct-2026 (after the as-of date): not used."
+ ],
+ "conflicts": [
+  "Order book at Mar-2026: Rs6,600 cr (Q4FY26 call, Bijay Agrawal after correction) vs 'INR600 crores' in the transcript text (transcription error); Q1FY27 call cites Rs6,400 cr at end-March in one answer and Rs6,600 cr in another. We use Rs6,600 cr.",
+  "FY27 margin guidance: 'at least 10-10.5%' (CFO, Q4FY26 call) vs '10.5-11%' (MD, same call and Q1FY27 call). We cite 10.5-11%.",
+  "Operating EBITDA growth Q1FY27: +69% (company, vs Rs96 cr operating EBITDA in Q1FY26) vs +87% (PL/BOB, vs Rs87 cr): different Q1FY26 bases (Screener shows Rs87 cr)."
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Kirloskar Oil Engines, STANDALONE (Rs crore, Screener standalone basis). Since 11-Oct-2025 standalone KOEL is the B2B engines and gensets business only (Powergen, Industrial, Distribution & aftermarket, International); the B2C pumps business sits in KOEL Fluid Dynamics (KFD, 100%) and the NBFC in Arka Financial Holdings (AFHPL, 100%). The street values KOEL as a sum of the parts: the core (standalone) business on P/E, KFD on P/E and Arka on P/B (Motilal Oswal 07-Aug-2026; IDBI Capital's SOTP). We therefore model the standalone business and value KFD and Arka as separate parts in KIRLOSENG.ctx.js; the SOTP value per share is carried into the engine as an implied multiple of standalone Sep-28E EPS by KIRLOSENG.sotp.js (TVSMOTOR precedent). The model is single-segment (revenue growth x EBITDA margin); the business-line build is in businessLines and is checked against model revenue by the authoring script. No minorities in standalone, so no patch.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Standalone revenue by business line (Rs crore). FY26 from the Q4FY26 presentation (14-May-2026): Powergen Rs2,598 cr, Industrial Rs1,444 cr, Distribution & aftermarket Rs968 cr, International Rs593 cr (net sales Rs5,604 cr) plus other operating income (Rs44 cr, to Screener's revenue from operations of Rs5,647 cr). Sum = model revenue (checked by the authoring script).",
+  "FY26": {
+   "pg": 2598,
+   "ind": 1444,
+   "dist": 968,
+   "intl": 593,
+   "ooi": 44
+  },
+  "FY27E": {
+   "pg": 3248,
+   "ind": 1704,
+   "dist": 1142,
+   "intl": 593,
+   "ooi": 45
+  },
+  "FY28E": {
+   "pg": 3898,
+   "ind": 1977,
+   "dist": 1336,
+   "intl": 682,
+   "ooi": 50
+  },
+  "FY29E": {
+   "pg": 4600,
+   "ind": 2274,
+   "dist": 1550,
+   "intl": 784,
+   "ooi": 55
+  },
+  "_pgWhy": "Powergen +25% / +20% / +18%. FY26 +32%, Q1FY27 +18% (Rs720 cr) with price increases and market-share gains below 750 kVA; KOEL sold 50,000+ gensets in FY26 (+41%) in a market up 18% (Q4FY26 call). FY27E includes delivery of the 192 MW HyperNext data-centre order (96 x 2,500 kVA; genset revenue in FY27, Q1FY27 call) and the NPCIL order (milestone-based). Kagal capacity (+50,000 engines) arrives by Apr-2027 and the Rs1,400 cr HHP expansion over FY27-28. MOSL: 33% CAGR FY26-29; we are lower because HHP data-centre orders beyond HyperNext are not yet visible and Cummins India holds most of that niche.",
+  "_indWhy": "Industrial +18% / +16% / +15%. FY26 +22% (construction +44% in Q4 after the CEV BS-V change), Q1FY27 +19% (marine +125%, railways +62%, double-digit construction; first ONGC gas-genset order). Management warns railway and marine billing is lumpy. MOSL: 27% CAGR.",
+  "_distWhy": "Distribution & aftermarket +18% / +17% / +16%. FY26 +15%, Q4FY26 +20%, Q1FY27 +20%; double-digit growth for 12 straight quarters; more of the installed base under service contracts (Q1FY27 call). MOSL: 18% CAGR.",
+  "_intlWhy": "International flat in FY27E (Q1FY27 -11%, Middle East shipping disrupted; management expects normalisation in 3-6 months), then +15% a year. FY26 +21%. MOSL: 14% CAGR.",
+  "_ooiWhy": "Other operating income (Rs43 cr FY26; Rs9.9 cr Q1FY27) grows slowly."
+ },
+ "revenueGrowth": [
+  19.214,
+  17.989,
+  16.618
+ ],
+ "_revenueWhy": "Sum of the business lines: FY27E Rs6,732 cr (+19.2%), FY28E Rs7,943 cr (+18.0%), FY29E Rs9,263 cr (+16.6%). Q1FY27 standalone revenue +16%; FY26 +25% (continuing operations). Management's aspiration is ~Rs16,600 cr of group revenue by FY30 (US$2 bn, incl. KFD and Arka), with no year-wise guidance. Motilal Oswal (07-Aug-2026) has Rs6,799 / 8,950 / 11,587 cr: we match FY27E but are 11% / 20% lower for FY28-29E because we do not assume a second large data-centre win or full use of the new capacity by FY29.",
+ "ebitdaMargin": [
+  12.6,
+  13.4,
+  13.8
+ ],
+ "_marginWhy": "Screener basis (excludes other income): 8.2% FY22, 10.4% FY23, 11.6% FY24, 13.1% FY25, 13.0% FY26; Q1FY27 11.2% (13.5% a year earlier): commodity inflation ahead of staggered price increases, weak exports and employee cost +40% (increments, ESOPs, hiring). Management is 'committed to our EBITDA delivery for the full year' and wants a 'higher double-digit' margin by FY30 (Q1FY27 call). We assume 12.6% in FY27E (Q1 11.2%, recovering in H2 as prices flow through), 13.4% in FY28E and 13.8% in FY29E on operating leverage and a richer HHP and aftermarket mix; Motilal Oswal has 13.5% / 14.8% / 15.0%.",
+ "capex": [
+  800,
+  750,
+  350
+ ],
+ "_capexWhy": "Rs700 cr Kagal expansion (50,000 engines, online by Apr-2027; not yet in gross block at Mar-2026) plus Rs1,400 cr of new HHP capacity over FY27-28 (Q4FY26 call, 14-May-2026): ~Rs2,100 cr over FY27-29 less what was spent in FY26 (CWIP Rs144 cr). FY26 capex Rs317 cr (Screener). We assume Rs800 / 750 / 350 cr (Motilal Oswal: Rs600 / 650 / 250 cr).",
+ "depRateOnGrossBlock": 5.6,
+ "_depWhy": "FY26 depreciation Rs143 cr = 6.1% of average gross block (Rs2,242 cr Mar-25, Rs2,426 cr Mar-26, Screener); Q1FY27 Rs40 cr. The engine depreciates capex at once (CWIP held flat), so we use a slightly lower 5.6% while the new plants ramp up.",
+ "treasuryYield": [
+  2,
+  2,
+  2
+ ],
+ "_treasuryWhy": "The engine's treasury is cash + investments - borrowings (Rs2,070 cr at Mar-2026), but Rs1,538 cr of the investments are subsidiaries at cost (AFHPL Rs1,053 cr, KFD Rs422 cr, others; AR FY26 note 3) that pay no interest; the liquid net cash is ~Rs552 cr (Q4FY26 call). FY26 other income Rs40.7 cr before exceptional items = 2.0% of the average engine treasury (Rs1,994 cr). We keep 2.0%.",
+ "otherIncome": [
+  3,
+  3,
+  3
+ ],
+ "_otherIncomeWhy": "Dividend on KOEL's Rs40 cr of 8.25% preference shares in KFD (AR FY26 note 3). Total FY27E other income ~Rs38 cr vs Rs40.7 cr in FY26 (before exceptional items) and Rs10.8 cr in Q1FY27.",
+ "interest": [
+  10,
+  10,
+  10
+ ],
+ "_interestWhy": "Finance cost Rs11 cr in FY26 and FY25, Rs2.1 cr in Q1FY27; borrowings Rs131 cr at Mar-2026 (Screener).",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "FY26 tax Rs152 cr on PBT Rs594 cr from continuing operations (25.7%); Q1FY27 25.7%. Statutory 25.17% plus disallowances.",
+ "payout": [
+  22,
+  22,
+  22
+ ],
+ "_payoutWhy": "FY26 dividend Rs7.00 a share (interim Rs2.50 + final Rs4.50) = 22% of EPS (AR FY26); Screener payout 22-34% since FY21.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 13.5,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 2.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Cost of equity 12.5%: debt-free core, but genset demand follows the capex cycle, the data-centre push is new and execution-heavy, and the group carries an NBFC and a family dispute.",
+  "_tgWhy": "Power-backup, infrastructure and farm-mechanisation demand grows with nominal GDP; diesel faces a slow energy transition.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~17% to 8% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin fades to 13.5%: the FY26 level, below our FY29E 13.8% as competition from Cummins India, Mahindra Powerol and others caps pricing.",
+  "_fadeCapexWhy": "Capex ~3% of revenue after the FY27-28 build-out (FY22-26: 2.5-6%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "More hyperscale data-centre orders follow HyperNext, the new Kagal and HHP capacity fills by FY29 (revenue ~22% a year, close to Motilal Oswal), exports recover and price increases plus operating leverage lift the EBITDA margin to ~15%. Arka is sold or listed at the street's 1.3x book.",
+   "revenueGrowthDelta": 5,
+   "marginDelta": 1.2,
+   "fadeMarginTo": 15
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "HyperNext stays a one-off, CPCB IV+ price competition and commodity inflation hold the margin near 11-12%, exports stay weak and the new capacity runs well below full use; Arka's ROE stays near 2-5% and it needs more capital.",
+   "revenueGrowthDelta": -5,
+   "marginDelta": -1.5,
+   "fadeMarginTo": 12
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "SOTP (standalone P/E + KFD P/E + Arka P/B)",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 22.74,
+      "bull": 35.87,
+      "bear": 15.06
+     },
+     "why": "How the street values KOEL: core (standalone) business on P/E plus KOEL Fluid Dynamics on P/E plus Arka on P/B (Motilal Oswal 07-Aug-2026: core 35x two-year-forward EPS + KFD 12x + Arka 1.3x book; IDBI Capital SOTP). The engine cannot add parts to a P/E, so this multiple is the SOTP value per share divided by standalone Sep-28E EPS, written by KIRLOSENG.sotp.js. The parts and the derivation of each multiple are in the valuation chapter."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10,
+      "bull": 17.5,
+      "bear": 4
+     },
+     "why": "Counts net cash (incl. subsidiaries at cost) at face value. Own one-year-forward EV/EBITDA median since Apr-2021 x the capital-goods peers' five-year EV/EBITDA move; written by KIRLOSENG.sotp.js."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests cash-flow support: 15-year FCFF of the standalone business, Ke 12.5%, terminal growth 6%, plus net treasury (which includes the subsidiaries at cost)."
+    }
+   ]
+  }
+ },
+ "sotpParts": {
+  "_why": "Inputs for the two parts valued outside the engine (KIRLOSENG.ctx.js). The engine models standalone KOEL only.",
+  "kfd": {
+   "fy26": {
+    "rev": 1138.5,
+    "ebit": 106.2
+   },
+   "fy25": {
+    "rev": 1018.7,
+    "ebit": 65.3
+   },
+   "revGrowth": [
+    8,
+    10,
+    10
+   ],
+   "ebitMargin": [
+    9,
+    9.5,
+    10
+   ],
+   "interest": 6,
+   "taxRate": 25.17,
+   "_why": "KOEL Fluid Dynamics = the consolidated B2C segment (pumps). FY26 revenue Rs1,138.5 cr (+12%), PBIT Rs106.2 cr (9.3%); FY25 Rs1,018.7 cr, Rs65.3 cr (6.4%); Q1FY27 Rs301 cr (+3%), PBIT Rs25.8 cr (8.6%) (Q4FY26 and Q1FY27 presentations). Revenue +8% / +10% / +10% (domestic growth, exports hit by West Asia in Q1); PBIT margin 9.0% / 9.5% / 10.0%. KFD borrowings cut to Rs77 cr (Q1FY27 call): interest ~Rs6 cr a year. KFD standalone FY26 PAT Rs67.2 cr on turnover Rs1,121.6 cr (AR FY26 Form AOC-1; B2C from KOEL only from 11-Oct-2025).",
+   "peers": [
+    "KIRLOSBROS",
+    "SHAKTIPUMP"
+   ],
+   "bearMultiple": 12,
+   "_multWhy": "Base = median trailing P/E of the listed pump makers at the 30-Sep-2026 close (Kirloskar Brothers, Shakti Pumps; Screener), applied to KFD earnings in the twelve months to the target date (Sep-27E = half FY27E + half FY28E), nearest half-turn. Bull = Kirloskar Brothers alone (the closest, branded peer). Bear = Motilal Oswal's 12x (07-Aug-2026)."
+  },
+  "arka": {
+   "bookMar26": 1363.1,
+   "pat": [
+    35,
+    60,
+    85
+   ],
+   "ke": 14,
+   "roeStep": 1.5,
+   "bullPb": 1.3,
+   "_why": "AFHPL consolidated net worth Rs1,363 cr at Mar-2026 (share capital Rs1,052.65 cr + reserves Rs310.49 cr; AR FY26 Form AOC-1); FY26 PAT Rs67.7 cr, which the presentations footnote as including a Rs53 cr holding-structure gain; Q1FY27 PAT Rs6.9 cr (Rs10.1 cr a year earlier) while Arka invests in branches (137) and secured retail. We assume PAT Rs35 / 60 / 85 cr in FY27-29E (ROE ~2.5% / 4% / 6%) and no dividends; no new equity from KOEL is assumed.",
+   "_pbWhy": "Base = residual income: book plus the present value of (ROE - cost of equity) x book, with ROE rising from FY29E by 1.5 points a year until it reaches the 14% cost of equity (beta ~1.25 for a mid-size NBFC), then no excess return; nearest 0.05x. Bear = FY29E ROE held for ten years. Bull = the street's 1.3x (Motilal Oswal, two-year-forward book)."
+  }
+ }
+}
