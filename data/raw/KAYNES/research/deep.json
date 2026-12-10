@@ -1,0 +1,87 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "ems": "The Indian EMS market (third-party electronics manufacturing) was about USD 40 bn in FY25 and is projected at about USD 150 bn by FY30; India's electronics market was ~USD 185 bn in FY25 (KPMG, 'India's EMS opportunity', reproduced in Kaynes' Aug-2026 presentation p6). Management puts the EMS segment Kaynes serves at 15-17% growth (Q4FY26 and Q1FY27 calls).",
+  "policy": "India Semiconductor Mission (50% central capital support for OSAT/ATMP, plus state top-ups: Gujarat 20% for Kaynes' Sanand plant); Electronics Components Manufacturing Scheme (ECMS) for bare PCBs; PLI schemes; railway safety (Kavach) and defence localisation; RDSS smart-meter programme for state discoms (the AMISP model).",
+  "supply": "Component shortages in 2026: lead times of 26-52 weeks for MCUs and power devices, DRAM/NAND prices +40-105%, MLCCs +15-60%, bare PCB prices up as much as 3x, rupee ~11% weaker year on year (Kaynes Aug-2026 presentation p4-5; Q1FY27 call).",
+  "competition": "Listed Indian EMS peers: Dixon (mobiles, consumer), Syrma SGS (diversified, PCB from Apr-2027), Amber and PG Electroplast (air-conditioner components), Avalon, Centum, Cyient DLM, Data Patterns (defence). In OSAT: CG Semi (CG Power-Renesas), Micron's ATMP and Tata Electronics are also building in India. In smart meters: Genus Power, HPL and others under RDSS.",
+  "src": "Kaynes Q1FY27 presentation (7-Aug-2026); Q4FY26 and Q1FY27 calls; AR FY26"
+ },
+ "peers": {
+  "_rule": "Electronics-manufacturing set (BRIEF: DIXON, AMBER, PGEL, KAYNES, SYRMA), widened under the thin-peer rule to the appliances and electricals set exactly as SYRMA.ctx.js (finalised in this batch), DIXON, AMBER and PGEL applied it. For a report on Kaynes the company itself is excluded. Used: PGEL, HAVELLS, BLUESTARCO, WHIRLPOOL, POLYCAB. Kaynes listed on 22-Nov-2022, so its own window starts on 1-Dec-2022 (IPO month skipped) and, per PLAYBOOK §7c (A21), the peers' move is measured against their own medians over that same window. SYRMA (listed 26-Aug-2022) has no five-year median and is not a member of the published set; it is shown as a sensitivity row, as SYRMA's report showed Kaynes.",
+  "set": ["DIXON", "AMBER", "PGEL", "SYRMA", "HAVELLS", "BLUESTARCO", "WHIRLPOOL", "POLYCAB", "VOLTAS", "CROMPTON"],
+  "used": ["PGEL", "HAVELLS", "BLUESTARCO", "WHIRLPOOL", "POLYCAB"],
+  "excluded": {
+   "DIXON": "one-off gains: Aditya Infotech fair-value gains inflate reported trailing EPS, so its Screener P/E overstates its de-rating (DIXON.ctx.js, PGEL.ctx.js, SYRMA.ctx.js); sensitivity row",
+   "AMBER": "trough: trailing EPS at the as-of date below half of FY25's after two loss quarters (DIXON.ctx.js)",
+   "SYRMA": "listed Aug-2022: no five-year median, so not in the published set; same-window move shown as a sensitivity",
+   "VOLTAS": "trough: FY26 EPS below half of FY25 (LGEINDIA.ctx.js)",
+   "CROMPTON": "Q4FY26 net loss, FY26 EPS negative (LGEINDIA.ctx.js)"
+  },
+  "notInSet": "KAYNES itself; LGEINDIA (listed Oct-2025).",
+  "note": "Trailing P/E from each peer's Screener file scaled to the 30-Sep-2026 NSE close (asof-peers.js); medians from Screener's weekly 'Price to Earning' series from 1-Dec-2022 (base, same window as Kaynes' own), 30-Sep-2021 (five-year, shown) and 1-Oct-2025 (12 months, shown)."
+ },
+ "street": {
+  "_note": "Latest note per broker standing on 30-Sep-2026. 'current' = published after the Q1FY27 results (7-Aug-2026). Notes read in full: Motilal Oswal, PL, ICICI Direct. Aditya Birla Money from the Trendlyne listing (note behind a login). Ten more targets from a Business Today round-up of 10-Aug-2026 (secondary source; methods mostly not stated). No note dated after 10-Aug-2026 and before 1-Oct-2026 was found.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-08-08", "rating": "BUY", "tp": 5000, "method": "P/E", "multiple": "40x", "on": "FY28E", "current": true, "read": true, "eps": { "FY27E": 75.5, "FY28E": 125.5 }, "revenue": { "FY27E": 5190, "FY28E": 7190 }, "margin": { "FY27E": 16.1, "FY28E": 16.5 }, "thesis": "Core EMS drives growth (+48%); OSAT and PCB from Q3/Q4FY27; FY26-28E adj. PAT CAGR 52%; working capital to normalise as inventory is consumed", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/9c2e55b0_KAYNES-20260808-MOFSL-RU-PG010.pdf" },
+   { "broker": "PL Capital", "date": "2026-08-10", "rating": "ACCUMULATE", "tp": 4390, "method": "DCF", "multiple": "implies 50x", "on": "Mar-28E", "current": true, "read": true, "eps": { "FY27E": 62.6, "FY28E": 87.0 }, "revenue": { "FY27E": 5111, "FY28E": 7270 }, "margin": { "FY27E": 15.5, "FY28E": 15.5 }, "thesis": "Core EMS delivers; new businesses poised to accelerate; FY26-28E revenue/EBITDA/PAT CAGR 42%/40%/24%", "src": "https://plindia.com/ResReport/KAYNES-10-8-26-PL.pdf" },
+   { "broker": "ICICI Direct", "date": "2026-08-11", "rating": "HOLD", "tp": 3590, "method": "P/E", "multiple": "45x", "on": "FY28E", "current": true, "read": true, "eps": { "FY27E": 55.3, "FY28E": 80.1 }, "revenue": { "FY27E": 4820, "FY28E": 6771 }, "margin": { "FY27E": 15.0, "FY28E": 15.5 }, "thesis": "Steady EMS growth; balance-sheet discipline and receivables remain key; execution on OSAT/PCB to be watched", "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_kaynes_q1fy27.pdf" },
+   { "broker": "Aditya Birla Money", "date": "2026-08-10", "rating": "BUY", "tp": 4500, "method": null, "multiple": null, "on": null, "current": true, "thesis": "Healthy topline beat led by core EMS (Trendlyne summary; method not visible)", "src": "https://trendlyne.com/research-reports/stock/1124672/KAYNES/kaynes-technology-india-ltd/" },
+   { "broker": "Jefferies", "date": "2026-08-10", "rating": "BUY", "tp": 4480, "method": null, "current": true, "roundup": true, "thesis": "As reported in the Business Today round-up", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "IIFL Capital", "date": "2026-08-10", "rating": "ADD", "tp": 4449, "method": null, "current": true, "roundup": true, "thesis": "As reported in the Business Today round-up", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "Axis Capital", "date": "2026-08-10", "rating": "ADD", "tp": 4136, "method": null, "current": true, "roundup": true, "thesis": "As reported in the Business Today round-up", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "Nomura", "date": "2026-08-10", "rating": "NEUTRAL", "tp": 4094, "method": "P/E + OSAT/PCB", "multiple": "35x (EMS)", "on": "Sep-27E", "current": true, "roundup": true, "thesis": "'Target PE at 35 times for EMS', rolled to Sep-27F, plus Rs695 a share for OSAT/PCB (as quoted in the round-up; attribution not explicit)", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "JM Financial", "date": "2026-08-10", "rating": "REDUCE", "tp": 3850, "method": null, "current": true, "roundup": true, "thesis": "As reported in the Business Today round-up", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "JPMorgan", "date": "2026-08-10", "rating": "NEUTRAL", "tp": 3600, "method": null, "current": true, "roundup": true, "thesis": "As reported in the Business Today round-up", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "CLSA", "date": "2026-08-10", "rating": "HOLD", "tp": 3580, "method": null, "current": true, "roundup": true, "thesis": "As reported in the Business Today round-up", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "Equirus", "date": "2026-08-10", "rating": "REDUCE", "tp": 3500, "method": null, "current": true, "roundup": true, "thesis": "As reported in the Business Today round-up", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "Nuvama", "date": "2026-08-10", "rating": "REDUCE", "tp": 3450, "method": null, "on": "Jun-27E", "current": true, "roundup": true, "thesis": "Rolled valuation to Jun-2027 estimates (as reported in the round-up)", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "Investec", "date": "2026-08-10", "rating": "n.d.", "tp": 2790, "method": null, "current": true, "roundup": true, "thesis": "Lowest target in the round-up; rating not stated", "src": "https://businesstoday.in/markets/stocks/story/kaynes-tech-share-price-jefferies-jpmorgan-investec-clsa-highest-lowest-targets-548211-2026-08-10" },
+   { "broker": "ICICI Direct (earlier)", "date": "2026-05-18", "rating": "HOLD", "tp": 3590, "method": "P/E", "multiple": "43x", "on": "FY28E", "current": false, "thesis": "'Execution and cashflow concerns weigh'; superseded by the 11-Aug-2026 note", "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_kaynestech_q4fy26.pdf" },
+   { "broker": "PL Capital (earlier)", "date": "2026-05-14", "rating": "ACCUMULATE", "tp": 3506, "method": "DCF", "multiple": "implies 40x", "on": "Mar-28E", "current": false, "thesis": "'Metering challenges offset EMS growth'; downgraded from Buy, EPS cut ~28%; superseded", "src": "https://plindia.com/ResReport/KAYNES-14-5-26-PL.pdf" }
+  ],
+  "consensus": "Fourteen targets standing after the Q1FY27 results: median about Rs3,970 (range Rs2,790-5,000); Bloomberg consensus Rs3,659 as quoted on 10-Aug-2026 (Business Today). Ratings: five Buy, two Add/Accumulate, four Hold/Neutral, three Reduce, one not stated."
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "promoter": 53.46, "fii": 5.82, "dii": 11.78, "mf": 10.50, "public": 28.93, "shareholders": 449428,
+  "named": [["Ramesh Kunhikannan (promoter)", 53.43], ["Nippon India Small Cap Fund", 3.56], ["HDFC Balanced Advantage Fund", 3.55], ["Freny Firoze Irani", 1.60], ["Axis Small Cap Fund", 1.19], ["Savitha Ramesh (promoter)", 0.03]],
+  "trend": "Promoters 63.57% (Mar-23), 57.83% (Mar-24), 53.52% (Jun-25, after the Rs1,600 cr QIP), 53.46% (Jun-26). Foreign institutions 14.92% (Sep-24) to 5.82% (Jun-26); domestic institutions 23.66% (Sep-25) to 11.78% (Jun-26); retail and others 12.17% (Sep-25) to 28.93% (Jun-26). Shareholders 2.19 lakh (Sep-25) to 4.49 lakh (Jun-26): institutions sold the governance and guidance scare and retail bought it. ESOPs outstanding 5.43 lakh shares (0.8%). No promoter pledge.",
+  "src": "Shareholding pattern at 30-Jun-2026 (company website, Regulation 46); earlier quarters from the BSE pattern via Screener.in"
+ },
+ "moat": [
+  ["High-mix, high-reliability qualification", "Moderate", "35+ years of defence, rail (Kavach), aerospace and industrial programmes; 78 quality certifications; long approval cycles keep customers once won"],
+  ["Design and product capability", "Moderate", "Own products in metering, rail signalling (Sensonic) and EV electronics; target ~30% of revenue from new products (Q4FY26 call)"],
+  ["Backward integration (OSAT, bare PCB)", "Emerging, unproven", "Rs1,200 cr invested; 70% capital subsidy on OSAT; first commercial revenue only from Q3FY27"],
+  ["Scale and cost", "Weak", "~USD 0.4 bn revenue; components passed through with a lag; Q1FY27 gross margin −690bp"],
+  ["Working capital and balance sheet", "Weak", "163 NWC days; metering receivables Rs1,311 cr; bills discounted Rs455 cr; operating cash flow negative in four of the last five years"],
+  ["Customer diversification", "Strong", "500+ customers across six verticals; but one EV two-wheeler client cut its orders ~90% in FY26"]
+ ],
+ "critiques": [
+  "Bull (Motilal Oswal, Jefferies, PL): core EMS is growing ~50%, the order book is Rs8,900 cr, and OSAT/PCB start in H2FY27; on FY28E earnings (EPS Rs87-125) the stock is cheap against its history. Motilal Oswal pays 40x FY28E.",
+  "Bear (Nuvama, JM Financial, Equirus): repeated guidance misses (FY26 revenue 20% below the start-of-year target, OCF −Rs600 cr vs 'near neutral'), smart-meter receivables of Rs1,311 cr, and FY27 earnings falling despite 40% revenue growth.",
+  "Governance and disclosure: the Dec-2025 Kotak report on the Iskraemeco accounting, related-party notes and cash flow, followed by the company's admission of 'errors in reporting of disclosure in notes'; a change of auditor to Walker Chandiok from FY27 is a positive step.",
+  "Earnings quality: FY26 profit included Rs100 cr of interest on QIP cash (~20% of PBT) that is now going; depreciation and amortisation more than doubled in Q1FY27; tax rate 36% because new subsidiaries lose money.",
+  "OSAT and PCB targets were cut from ~Rs1,500 cr to Rs550-700 cr for the first year in May-2026 and to Rs450-500 cr in Aug-2026; the businesses are capital-heavy and start at low utilisation.",
+  "Cash: bills discounted rose from Rs115 cr to Rs455 cr in FY26 (off-balance-sheet), so reported receivables understate the funding need."
+ ],
+ "gaps": [
+  "No margins by vertical or by business line are disclosed; our margin is a group figure.",
+  "OSAT and PCB external revenue (Rs200/650/1,050 cr in FY27-29E) is our assumption; captive vs external split, pricing and margins not disclosed.",
+  "Metering EBITDA and the value of a possible divestment of the installation/service business: not disclosed; not modelled.",
+  "Capex net of subsidies: timing of the 70% OSAT subsidy (Rs170 cr received by Jul-2026) and the ECMS support for PCB is our assumption.",
+  "Q1FY27 net debt: the MD gave 'around INR800 crores' of debt; the Jun-2026 balance sheet was not published by 30-Sep-2026.",
+  "Ten of the fourteen post-Q1 targets come from a press round-up; their methods and estimates could not be read. Aditya Birla Money's note is behind a login.",
+  "IPO: fresh-issue and offer-for-sale amounts are only partly legible in the results notes we read (scanned PDF); we cite the net fresh-issue proceeds (~Rs626 cr) and the pre-IPO placement.",
+  "Kaynes' primer on the GAM primers site shows a refresh after 30-Sep-2026 (13-Oct-2026), so it was not used at all.",
+  "Screener has back-filled restated Q2FY26 and Q1FY27 figures from a filing made after our as-of date; KAYNES.patch.js restores the figures reported by 30-Sep-2026."
+ ],
+ "conflicts": [
+  "Q1FY26 business-line split: the MD's comparatives (standalone EMS Rs480 cr, overseas Rs24 cr, metering Rs231 cr) add to Rs735 cr vs Rs673.5 cr reported; his FY26 quarterly EMS figures (Rs442 cr in Q1) imply metering Rs231 cr. We use reported revenue less metering (Rs442 cr EMS incl. overseas), so our standalone EMS growth for Q1FY27 is lower than the +53% he quoted.",
+  "Order book at Jun-2026: Rs8,904 cr (presentation) vs 'more than about INR8,900 crores' (call); Mar-2026 Rs8,366 cr (ICICI Direct) vs 'INR9,000 crores plus' (Q4FY26 call) vs Rs84 bn (PL).",
+  "OSAT/PCB FY27 revenue: Rs550-700 cr (Q4FY26 call, separate ranges) vs Rs450-500 cr combined (Q1FY27 call).",
+  "FY26 EPS: basic Rs54.85 (audited results) vs Rs54.28 on Screener (weighted shares). Our model uses Screener's series.",
+  "Working-capital days: 163 (company, rolling 12 months, Jun-2026) vs 172 (ICICI Direct, FY26)."
+ ]
+}
