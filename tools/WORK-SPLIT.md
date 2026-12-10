@@ -141,7 +141,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 ### Information Technology (18)
 
 - A31 · published (A, 10-Dec-2026) · LTM published (BUY, 5,100), PERSISTENT published (SELL, 4,260), COFORGE published (SELL, 1,650), OFSS published (SELL, 5,530), MPHASIS published (HOLD, 2,260)
-- A32 · in progress (A, 10-Dec-2026; two of five for now) · LTTS published (BUY, 3,720), HEXT published (HOLD, 520); IKS, TATATECH, NETWEB not started
+- A32 · in progress (A, 10-Dec-2026) · LTTS published (BUY, 3,720), HEXT published (HOLD, 520), IKS, TATATECH; NETWEB not started
 - A33 · queued · TATAELXSI, SAGILITY, AFFLE, KPITTECH, CYIENT
 - A34 · queued · ZENSARTECH, BSOFT, INTELLECT
 
@@ -190,7 +190,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - B06 · published (B, 10-Dec-2026) · THERMAX published (BUY, 3,940), KEI published (HOLD, 4,625), AIAENG published (SELL, 3,560), SHYAMMETL published (SELL, 855), COCHINSHIP published (HOLD, 1,410)
 - B07 · published (B, 10-Dec-2026) · ESCORTS published (BUY, 3,390), HONAUT published (BUY, 55,910), SYRMA published (SELL, 1,125), KIRLOSENG published (SELL, 1,150), SCHNEIDER published (HOLD, 1,305)
 - B08 · published (B, 10-Dec-2026) · RRKABEL published (SELL, 2,205), KAYNES published (BUY, 4,385), GRSE published (SELL, 1,000), DATAPATTNS published (SELL, 3,750), HBLENGINE published (SELL, 525)
-- B09 · queued · TIMKEN, JYOTICNC, CARBORUNIV, FINCABLES, EMMVEE
+- B09 · claimed (B, 10-Dec-2026) · TIMKEN, JYOTICNC, CARBORUNIV, FINCABLES, EMMVEE
 - B10 · queued · ELGIEQUIP, BEML, JINDALSAW, TRITURBINE, USHAMART
 - B11 · queued · ZENTEC, GRAPHITE, GPIL, GALLANTT, KIRLOSBROS
 - B12 · queued · ACE, INOXWIND, ELECON, TARIL, TITAGARH
