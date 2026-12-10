@@ -1,0 +1,196 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Finolex Cables, STANDALONE (Rs crore, Screener standalone basis; data/raw/FINCABLES/screener.json is the standalone fetch, consolidated copy in research/screener-consolidated.json). Finolex Industries (FIL, 32.39%, 20,09,62,985 shares, carried at cost Rs151.85 cr) is an associate and Finolex J-Power Systems (FJPS, 49%, EHV cables) a joint venture; both are equity-accounted only in the consolidated accounts. The street values the cable business on standalone P/E and adds the FIL stake (Geojit 21-Aug-2026; Anand Rathi 14-Feb-2026), so we model standalone and value the FIL stake as a separate SOTP part (FINCABLES.ctx2.js); the SOTP value per share is carried into the engine as an implied multiple of standalone Sep-28E EPS by FINCABLES.sotp.js. Single-segment model (revenue growth x EBITDA margin); the business-line build is in businessLines and checked against model revenue by FINCABLES.ctx.js. No minorities, no patch.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Standalone revenue by segment (external sales, Rs crore). FY26 from the Q1FY27 investor presentation (13-Aug-2026): Electrical cables Rs5,490 cr, Communication cables Rs500 cr, Others (mainly traded FMEG: fans, lighting, switches, water heaters, conduit) Rs262 cr; Copper rod external sales = revenue from operations Rs6,321 cr less the three (Rs69 cr). Sum = model revenue (checked by the authoring script).",
+  "FY26": {
+   "ec": 5490,
+   "cc": 500,
+   "rod": 69,
+   "oth": 262
+  },
+  "FY27E": {
+   "ec": 7027,
+   "cc": 750,
+   "rod": 20,
+   "oth": 270
+  },
+  "FY28E": {
+   "ec": 7870,
+   "cc": 900,
+   "rod": 60,
+   "oth": 311
+  },
+  "FY29E": {
+   "ec": 8814,
+   "cc": 1008,
+   "rod": 60,
+   "oth": 357
+  },
+  "_ecWhy": "Electrical cables +28% / +12% / +12%. FY26 +22% (Rs4,499 cr to Rs5,490 cr), Q1FY27 +47% to Rs1,767 cr: copper pass-through plus high double-digit volume growth in auto, solar, agri and flexible cables, while building wire (about 60% of the segment) grew only low single digits on channel destocking (Q1FY27 call, 13-Aug-2026). FY27E assumes ~Rs1,750 cr a quarter for Q2-Q4 (copper held near Q1 levels; price raised ~3% in May): +28%. FY28-29E +12% a year: ~10% volume (solar, auto, power cables; utilisation about 70% before greenfield) and ~2% price. Geojit has total revenue of Rs7,844 / 8,918 cr.",
+  "_ccWhy": "Communication cables +50% / +20% / +12%. FY26 Rs500 cr (-1%: optical fibre volume up but prices low); Q1FY27 Rs176 cr (+62%; OFC volume ~+30%, fibre G.652.D up from $5-6/km in Dec-2025 to $17-18 then ~$11-13; exports Rs35-40 cr). Fibre draw capacity 4 to 8 mn km by end-Q2FY27, preform plant commissioned (~4 mn km, captive), cabling 8 to 10 mn km later (Q1FY27 call). Management: ~Rs300 cr a quarter is \"not a difficult number\" if all capacity is sold; Trade Brains (18-Jun-2026) reports a Rs750 cr FY28 target. We assume Rs750 cr in FY27E (Q1 x ~4.3), Rs900 cr in FY28E and Rs1,008 cr in FY29E: volume from the new capacity offsets fibre prices easing from their peak.",
+  "_rodWhy": "Copper rod external sales Rs69 cr in FY26 (derived), Rs8 cr in Q1FY27 (rod plant shut by the LPG shortage; Q1FY27 call). Rs20 cr in FY27E, then Rs60 cr.",
+  "_othWhy": "Others (FMEG) +3% / +15% / +15%. Rs256 cr (FY25), Rs262 cr (FY26), Rs61 cr in Q1FY27 (-2%; fan supply hit by the LPG shortage, lighting price erosion). Management keeps a Rs500 cr FMEG target for FY28 (Q1FY27 call); revenue has been flat for three years, so we assume Rs270 / 311 / 357 cr."
+ },
+ "revenueGrowth": [
+  27.622,
+  13.313,
+  12.012
+ ],
+ "_revenueWhy": "Sum of the business lines: FY27E Rs8067 cr, FY28E Rs9141 cr, FY29E Rs10239 cr. Q1FY27 revenue +44% (Rs2,013 cr); FY26 +18.8%. Geojit (21-Aug-2026): Rs7,844 / 8,918 cr; we are 3% / 2% higher on copper held at Q1 levels and the fibre ramp-up.",
+ "ebitdaMargin": [
+  11.5,
+  10.7,
+  10.8
+ ],
+ "_marginWhy": "Screener basis (before other income): 12.8% FY21, 11.0-11.6% FY22-FY24, 9.7% FY25, 10.0% FY26; 9.4% Q1FY26, 10.4% Q4FY26, 12.3% Q1FY27. Q1 included a ~30% EBIT margin in communication cables from low-cost fibre inventory, which management says will fall to low double digits as that stock is used (\"we would refrain from annualising\"); the electrical-cables EBIT margin of ~10.3% \"should be sustainable\" (Q1FY27 call). Build: EC EBIT 10.0% (FY27E) and 9.8% (FY28-29E, UltraTech and Adani entering house wires), CC EBIT ~19% in FY27E then 12%, Others 2-4%, plus depreciation, less ~Rs10-12 cr unallocated: 11.5% / 10.7% / 10.8%. Geojit 11.0% / 11.1%.",
+ "capex": [
+  300,
+  250,
+  250
+ ],
+ "_capexWhy": "FY27 capex ~Rs300 cr (Q1FY27 call: unchanged from the May guidance; fibre draw 4 to 8 mn km in one go, preform stabilisation, cabling to 10 mn km). FY24-FY26 capex Rs219 / 236 / 154 cr (Screener). FY28-29E Rs250 cr a year (cabling expansion, possible preform phase 2 not yet approved, solar cable capacity). Geojit: Rs245 / 200 cr.",
+ "depRateOnGrossBlock": 6.3,
+ "_depWhy": "FY26 depreciation Rs59 cr = 5.4% of average gross block (Rs941 cr Mar-25, Rs1,240 cr Mar-26, Screener); Q1FY27 Rs22 cr (Rs88 cr annualised) as the preform and fibre lines were capitalised. 6.3% of average gross block gives ~Rs88 cr in FY27E.",
+ "treasuryYield": [
+  5.5,
+  5.5,
+  5.5
+ ],
+ "_treasuryWhy": "The engine treasury is cash + investments - borrowings (Rs3,007 cr at Mar-2026), but ~Rs400 cr of it earns no interest: FIL at cost Rs151.85 cr, FJPS at cost net of impairment Rs110.91 cr and FVOCI equities Rs137.56 cr (AR FY26 notes 6-7). FY26 other income Rs238 cr = interest Rs20.1 cr + FIL dividend Rs72.35 cr + other dividends Rs0.6 cr + FVTPL gains on debt and arbitrage funds Rs138.7 cr + other Rs6.2 cr (AR FY26 note 25). Excluding the FIL dividend, Rs165.6 cr = 5.6% of the engine treasury; the four quarters to Jun-2026 give ~Rs163 cr. We use 5.5%.",
+ "otherIncome": [
+  55.3,
+  55.3,
+  55.3
+ ],
+ "_otherIncomeWhy": "Dividend from Finolex Industries: 20,09,62,985 shares x Rs2.75 (FY26 final Rs2 + special Rs0.75, recommended 26-May-2026, record date 11-Sep-2026, paid after the 22-Sep-2026 AGM) = Rs55.3 cr in FY27E, held flat. Received: nil (FY21), Rs80.4 cr (FY22, FY23), Rs30.1 cr (FY24), Rs50.2 cr (FY25), Rs72.35 cr (FY26) (ARs FY22, FY24, FY26). Total FY27E other income ~Rs220 cr vs Rs238 cr in FY26 (Geojit Rs223 cr).",
+ "interest": [
+  2,
+  2,
+  2
+ ],
+ "_interestWhy": "Finance cost Rs1.8 cr in FY26 (lease interest), Rs0.45 cr in Q1FY27.",
+ "taxRate": [
+  23,
+  23,
+  23
+ ],
+ "_taxWhy": "FY26 tax Rs184 cr on PBT Rs807 cr (22.8%); Q1FY27 20.2%; FY25 23.7%. The FIL dividend is largely sheltered under section 80M because FCL pays out more than it receives; arbitrage and debt-fund gains are taxed at lower rates. 23%.",
+ "payout": [
+  22,
+  22,
+  22
+ ],
+ "_payoutWhy": "FY26 dividend Rs9 a share (recommended May-2026) = 22% of EPS Rs40.73; Screener payout 15-22% since FY21.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 10.5,
+  "fadeCapexPctTo": 2.5,
+  "depPctOfSales": 1.2,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Cost of equity 12.2%: debt-free, but copper-driven working capital, a family dispute and new deep-pocketed entrants in house wires.",
+  "_tgWhy": "Electrification, housing and data networks grow with nominal GDP.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~12% to 7% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin fades to 10.5%: the FY22-FY26 average (10.7%), below the Q1FY27 peak, as competition caps house-wire pricing and fibre prices normalise.",
+  "_fadeCapexWhy": "Capex ~2.5% of revenue (FY21-FY26 average 2.6%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Fibre stays tight for two more years and the 8 mn km fibre capacity sells out at double-digit margins, power and solar cables keep growing 20%+, FMEG reaches the Rs500 cr target and the electrical-cables margin holds at 10.5% despite UltraTech and Adani.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1,
+   "fadeMarginTo": 11.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Fibre prices fall back toward 2025 levels as global capacity responds, copper retreats (revenue and inventory losses), new entrants force house-wire price cuts and the electrical-cables margin drops to ~8.5%; FMEG stays flat.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -1.5,
+   "fadeMarginTo": 9.5
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "SOTP (core P/E + Finolex Industries stake)",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 14.45,
+      "bull": 15.61,
+      "bear": 12.14
+     },
+     "why": "How the street values Finolex Cables: standalone (core) EPS on P/E plus the 32.39% Finolex Industries stake (Geojit 21-Aug-2026: 24x FY28E + stake Rs113 a share; Anand Rathi 14-Feb-2026: 20x FY28E core PAT + stake at a 40% holding discount). The engine cannot add a listed stake to a P/E, so this multiple is the SOTP value per share divided by standalone Sep-28E EPS, written by FINCABLES.sotp.js. Core multiple: own core forward P/E median since Apr-2021 x the cables and electricals peers' five-year move; stake: 30-Sep-2026 market value less 20% (§7c)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 11.5,
+      "bull": 13,
+      "bear": 9
+     },
+     "why": "Own trailing EV/EBITDA five-year median (Screener, standalone) x the same peer move, restated to Sep-28E EBITDA; adds the engine treasury (incl. FIL at cost, so the stake is undervalued here). Written by FINCABLES.sotp.js."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests cash-flow support: 15-year FCFF of the standalone business, Ke 12.2%, terminal growth 5.5%, plus net treasury (FIL at cost Rs152 cr, not market)."
+    }
+   ]
+  }
+ },
+ "sotpParts": {
+  "_why": "Inputs for the Finolex Industries stake, valued outside the engine (FINCABLES.ctx.js).",
+  "fil": {
+   "sharesHeldCr": 20.0962985,
+   "pct": 32.39,
+   "costCr": 151.85,
+   "close30Sep": 151.48,
+   "discount": 20,
+   "divTax": 0,
+   "dividendReceived": {
+    "FY21": 0,
+    "FY22": 80.39,
+    "FY23": 80.39,
+    "FY24": 30.14,
+    "FY25": 50.24,
+    "FY26": 72.35,
+    "FY27": 55.27,
+    "FY28": 55.27,
+    "FY29": 55.27
+   },
+   "_why": "20,09,62,985 FIL shares (32.39%), carried at cost Rs151.85 cr; market value Rs2,999 cr at Mar-2026 (AR FY26 note 6). FINPIPE NSE close Rs151.48 on 30-Sep-2026 (data/market/closes). Discount 20%: PLAYBOOK §7c (a listed stake inside an operating company's SOTP: market value less 20%). Geojit (21-Aug-2026) and Anand Rathi (14-Feb-2026) apply a 40% holding discount: sensitivity row. Dividends received from the associate by FCL fiscal year (AR FY22 / FY24 / FY26 note on other income); FY27-29E = Rs2.75 a share (FIL board, 26-May-2026). divTax 0: dividends received are deducted under section 80M as FCL distributes more than it receives (FY26: Rs137.6 cr paid vs Rs72.35 cr received)."
+  }
+ }
+}
