@@ -1,0 +1,231 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for R R Kabel (consolidated = standalone plus a 35% Bangladesh JV, RR-Imperial Electricals, equity-accounted; Rs crore). Segment model on the two reported segments, Wires & Cables (W&C) and FMEG. R R Kabel reports segment results as profit before finance cost and tax, AFTER depreciation and INCLUDING non-finance other income (FY26: exchange gains Rs47.8 cr of Rs56.4 cr other income, AR FY26 note 22), so each margin here is a segment EBIT margin; EBITDA = segment EBIT + D&A - corp, where corp (Rs48.9 cr in FY26) is the other income inside segment results. The engine computes EBITDA = segments - unallocated, so unallocated = corp MINUS our depreciation forecast; RRKABEL.val.js keeps it in step. FY26 base: segment EBIT Rs742.6 cr + D&A Rs92.3 cr - corp Rs48.9 cr = Screener EBITDA Rs786 cr. No minorities; 11.31 cr shares (Rs56.5 cr paid-up / Rs5 face value). Valued on P/E on Sep-28E EPS, as the street does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "segments": [
+  {
+   "key": "wc",
+   "name": "Wires & Cables",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBIT (after depreciation)",
+   "base": 8763.7,
+   "growth": [
+    32,
+    16,
+    15
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    9.6,
+    10,
+    10.2
+   ],
+   "hist": {
+    "driver": "wcRev",
+    "revenue": "wcRev",
+    "adjEbitda": "wcRes"
+   },
+   "_why": "House wires (~73% of W&C revenue), power, control, solar and special cables (~27%, \"can become 31%\"; Q4FY26 call, 30-Apr-2026); ~30% of W&C revenue is exported, ~40% of that to the Middle East (Q4FY26 call). Revenue +14.7% (FY25), +31.0% (FY26; volume ~16%), +57% in Q1FY27 (volume +17%: cables >25%, wires ~12%; metal +~40% YoY; Q1FY27 call, 27-Jul-2026). Management guides 16-18% volume growth in FY27 (Project RRise: 18% volume CAGR FY25-28) and, \"mathematically\", ~30% revenue growth in FY27 if metal prices hold (Q4FY26 call); Q2FY27 metal pricing ~+30% YoY (Q1FY27 call). Cable capacity ~90% used, wires 65-70%; Rs1,200 cr capex FY26-28 (80% cables) adds capacity every six months. FY27E +32% (Q1 +57%; price effect fades in H2 against a higher base), FY28E +16% (volume ~15%, metal flat), FY29E +15%.",
+   "_marginWhy": "Segment EBIT margin 7.1% (FY23), 8.7% (FY24), 7.4% (FY25), 8.9% (FY26); quarters 7.6/9.2/8.7/9.6% in FY26 and 9.9% in Q1FY27 (scale, mix, cost; \"no inventory gain\", Q1FY27 call). Guidance: ~9.5% in FY27 (Q4FY26 call) and 10.5% by FY28 (Project RRise, reiterated 27-Jul-2026). Domestic cables earn only 6-7% vs 11-12% for domestic wires and export cables (Q1FY27 call), so the margin depends on wires, where UltraTech (Ultravolt, production from 1-Sep-2026) is entering. We stay below guidance: 9.6% (FY27E), 10.0% (FY28E), 10.2% (FY29E)."
+  },
+  {
+   "key": "fm",
+   "name": "FMEG",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBIT (after depreciation)",
+   "base": 958.6,
+   "growth": [
+    20,
+    20,
+    18
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    -0.5,
+    1.5,
+    3
+   ],
+   "hist": {
+    "driver": "fmRev",
+    "revenue": "fmRev",
+    "adjEbitda": "fmRes"
+   },
+   "_why": "Fans (Luminous fans and lights business bought May-2022, rebranded RR Signature), lighting, switches and switchgear, water heaters and small appliances; ~1/3 made in-house (ceiling fans, switchgear), 2/3 outsourced (Q1FY27 call). Revenue Rs641 cr (FY23), Rs765 cr (FY24), Rs930 cr (FY25), Rs959 cr (FY26, +3%: weak summer), +28% in Q1FY27. Management targets ~20% a year (Q1FY27 call; Project RRise 25% CAGR). 20% / 20% / 18%.",
+   "_marginWhy": "Segment EBIT -10.9% (FY23), -9.0% (FY24), -4.9% (FY25), -3.4% (FY26); breakeven (0.0%) in Q1FY27 for the first time. Management: Q2 is seasonally weak so breakeven may not hold in Q2, but breakeven for FY27 as a whole, then profitable in 2-3 years (Q1FY27 call). The breakeven target was first set for Q4FY26 and missed. -0.5% / 1.5% / 3.0%."
+  }
+ ],
+ "corpCost": [
+  70,
+  52,
+  56
+ ],
+ "_corpWhy": "Corp = segment EBIT + D&A - Screener EBITDA: Rs19 cr (FY23), Rs39 cr (FY24), Rs34 cr (FY25), Rs49 cr (FY26), Rs32 cr in Q1FY27 alone. It is the non-finance other income that R R Kabel books inside segment results: mainly foreign-exchange gains on its export book (Rs47.8 cr in FY26, Rs32.8 cr in FY25; AR FY26 note 22), plus rent, mutual-fund gains and write-backs. Q1FY27 other income of Rs32.9 cr was driven by the weak rupee; management said it is \"not the normal run rate\" but \"part of our business\" (Q1FY27 call). Rs70 cr in FY27E (Q1 Rs32 cr plus ~Rs13 cr a quarter), then Rs52 / 56 cr. Added back below EBITDA in otherIncome.",
+ "unallocated": [
+  -48,
+  -96,
+  -111
+ ],
+ "_unallocLabel": "Corp items less depreciation (segment results are after D&A)",
+ "_unallocWhy": "Corp (corpCost) minus our depreciation forecast, because R R Kabel charges depreciation inside segment results. Kept in step with the engine depreciation by RRKABEL.val.js.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based pay Rs0.13 cr in FY26 (AR FY26 note 24): immaterial; zero (the Excel export needs the line).",
+ "capex": [
+  650,
+  350,
+  300
+ ],
+ "_capexWhy": "Project RRise: Rs1,200 cr of capex over FY26-28, ~80% for cables (capability up to 220kV from 66kV): ~Rs300 cr spent in FY26 (Screener capex Rs291 cr), Rs600-650 cr planned in FY27 (Q1FY27 call, 27-Jul-2026; Silvassa wires and Waghodia cables lines this year). FY28E Rs350 cr (the rest of the plan plus maintenance), FY29E Rs300 cr.",
+ "depRateOnGrossBlock": 6,
+ "_depWhy": "FY26 D&A Rs92.3 cr on average gross block of ~Rs1,394 cr (Screener: Rs1,153 cr Mar-2025, Rs1,635 cr Mar-2026) = 6.6%; Q1FY27 Rs29.7 cr (Rs119 cr annualised). Capex is depreciated at once in the engine while CWIP is small (Rs72 cr at Mar-2026), so 6.0% on the growing gross block: ~Rs118 / 148 / 167 cr in FY27-29E, in line with the Q1FY27 run-rate.",
+ "treasuryYield": [
+  4,
+  4,
+  4
+ ],
+ "_treasuryWhy": "Finance income is small: Rs5.4 cr in FY26, Rs15.7 cr in FY25 (AR FY26 note 38), as cash and mutual funds were run down (cash Rs91 cr, mutual funds Rs50 cr at Mar-2026). Engine net cash at Mar-2026 is close to zero (cash + investments incl. the Rs163 cr Ram Ratna Wires stake, less Rs337 cr of debt incl. leases), so 4% on it adds almost nothing; the finance-income run-rate (~Rs5 cr) sits in otherIncome.",
+ "otherIncome": [
+  81,
+  63,
+  68
+ ],
+ "_otherIncomeWhy": "Corp add-back (Rs70 / 52 / 56 cr, the exchange gains and other non-finance income inside segment results) + Bangladesh JV share (Rs5.3 cr in FY26, Rs2.1 cr in Q1FY27; Rs6 / 6 / 7 cr) + finance income (~Rs5 cr). Check: FY27E Rs81 cr vs FY26 Rs56 cr other income + Rs5 cr JV, and Rs83 cr in the four quarters to Jun-2026 on Screener (incl. the JV and the Q1FY27 exceptional reversal).",
+ "interest": [
+  105,
+  110,
+  110
+ ],
+ "_interestLabel": "Interest (working-capital loans, leases, bill discounting)",
+ "_interestWhy": "Finance cost Rs58.9 cr (FY25), Rs75.3 cr (FY26), Rs26.3 cr in Q1FY27 (Rs105 cr annualised) as working-capital borrowing rose with copper prices (borrowings Rs231 cr current + Rs105 cr leases at Mar-2026; AR FY26). Rs105 / 110 / 110 cr.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Effective tax 25.3% in FY26 (Rs166.8 cr on PBT Rs659.0 cr), 25.7% in Q1FY27 (results). 25.5%.",
+ "payout": [
+  20,
+  20,
+  20
+ ],
+ "_payoutWhy": "FY26 dividend Rs9.50 a share (interim Rs4.00 + final Rs5.50; AR FY26) = 22% of EPS; Rs6.00 for FY25 (Screener payout 22-23%). 20% while capex is heavy.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 9.5,
+  "fadeCapexPctTo": 2,
+  "depPctOfSales": 1,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Close to no net debt, but volumes follow construction and exports, prices follow copper, and well-funded entrants (UltraTech, Adani) target house wires, R R Kabel's biggest product: beta 1.0, cost of equity 12.5%, used as the discount rate.",
+  "_tgWhy": "Top of the house 5-6% range: wire and cable demand grows faster than GDP with electrification, housing and exports.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~15% to 9% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin fades from ~10.5% (FY29E) to 9.5% as competition in wires rises.",
+  "_fadeCapexWhy": "Capex falls from ~2% of revenue (FY29E) to 2%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "fadeMarginTo": 10.5,
+   "narrative": "Volume keeps growing 18%+ as cable capacity comes on stream, exports recover fully, Ultravolt stays at the low end of house wires, the W&C margin beats the 10.5% FY28 guidance and FMEG reaches a 4-5% margin by FY29.",
+   "segments": {
+    "wc": {
+     "growthDelta": 4,
+     "marginDelta": 0.5
+    },
+    "fm": {
+     "growthDelta": 5,
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "fadeMarginTo": 8,
+   "narrative": "Metal prices fall and cut reported growth; Ultravolt and others start a price war in house wires (most of R R Kabel's W&C sales); Middle East exports are disrupted again; the W&C margin falls back to the FY25-26 level (~8.5-9%) and FMEG slips back into losses.",
+   "segments": {
+    "wc": {
+     "growthDelta": -6,
+     "marginDelta": -1.2
+    },
+    "fm": {
+     "growthDelta": -8,
+     "marginDelta": -2.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 24,
+      "bull": 27.5,
+      "bear": 18
+     },
+     "why": "How the street values R R Kabel: the post-Q1 notes that disclose a method use P/E on FY28E (Motilal Oswal 35x, PL Capital 35x Mar-28; Choice's DCF implies 40x FY28E). Multiple derived in tools/authoring/RRKABEL.ctx.js (recently listed: own one-year-forward P/E median since 1-Jan-2024 on every weekly close, times the cables and electricals peers' move against their own medians over the same window, excluding R R Kabel; nearest half-turn); written by RRKABEL.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 15,
+      "bull": 17.5,
+      "bear": 12.5
+     },
+     "why": "Separates the business from the balance sheet. Multiple derived in RRKABEL.ctx.js from the stock's own trailing EV/EBITDA median since 1-Jan-2024 and the same sector move, restated from trailing to Sep-28E EBITDA."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, cost of equity 12.5%, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ }
+}
