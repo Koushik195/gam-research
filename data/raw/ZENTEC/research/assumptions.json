@@ -1,0 +1,171 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Zen Technologies (consolidated; profit after minorities via ZENTEC.patch.js). One reported segment (Defence and Homeland), so the model is single-segment (revenue growth x EBITDA margin on Screener's basis). The revenue build by business line (equipment from the order book and new orders, AMC, subsidiaries) is in businessLines; the authoring script checks it sums to model revenue. Valued on P/E on Sep-28E EPS, the street's method.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Revenue by source (Rs crore). FY26: AMC/services Rs76.6 cr (services revenue, AR FY26 note 41), subsidiaries ~Rs260 cr (consolidated Rs688 cr less standalone Rs423 cr, CFO 4-May-2026, less services already counted: we put subsidiaries at Rs255 cr), standalone equipment the rest. FY27E: equipment = most of the Rs920.6 cr Jun-26 equipment book plus the Rs177.5 cr July order (CFO: ~Rs1,000 cr of the Mar-26 book dispatched in FY27, mostly Q2-Q3), less what sits in subsidiaries; subsidiaries at ~Rs300 cr vs the Rs365 cr ARI+UTS guide (UTS order book only Rs35 cr at Mar-26). FY28-29E: equipment needs new orders (management targets a Rs2,500 cr book at end-FY27).",
+  "FY26": {
+   "equipment": 356,
+   "amc": 77,
+   "subsidiaries": 255
+  },
+  "FY27E": {
+   "equipment": 575,
+   "amc": 85,
+   "subsidiaries": 300
+  },
+  "FY28E": {
+   "equipment": 940,
+   "amc": 100,
+   "subsidiaries": 360
+  },
+  "FY29E": {
+   "equipment": 1160,
+   "amc": 115,
+   "subsidiaries": 425
+  }
+ },
+ "revenueGrowth": [
+  39.53,
+  45.83,
+  21.43
+ ],
+ "_revenueWhy": "Sum of the business lines: FY27E Rs960 cr (+40%): Q1 was Rs142 cr, so Q2-Q4 need ~Rs818 cr against an executable book of ~Rs1,100 cr of equipment (Rs920.6 cr at Jun-26 plus Rs177.5 cr in July) and Rs318 cr of AMC spread over years; ICICI Direct Rs949 cr, Antique ~Rs1,000 cr. FY28E Rs1,400 cr (+46%) assumes FY27 inflows of ~Rs1,700-2,000 cr (FY26: Rs1,175 cr; FY25: Rs221 cr), below management's Rs2,500 cr year-end book goal; ICICI Direct Rs1,708 cr. Management's Rs4,000 cr for FY27-28 together would need ~Rs3,000 cr in FY28: we do not model it. FY29E Rs1,700 cr (+21%).",
+ "ebitdaMargin": [
+  33,
+  35,
+  35
+ ],
+ "_marginWhy": "Screener basis (FY26 35.6%, FY25 39.2%, FY24 41.1%; company operational EBITDA 35.95% in FY26; Q4FY26 28.6% and Q1FY27 27.3%). Guidance: FY27 \"mid-30s\" and 35% long term. Q1 was hit by fixed costs on low revenue, warranty provisions (+Rs2.9 cr) and R&D (+Rs4.3 cr); management plans higher R&D \"going forward\". We take 33% for FY27E (a slow Q1 and the R&D step-up) and 35% for FY28-29E as volumes return; Motilal Oswal ~36%, ICICI Direct 35-36%.",
+ "capex": [
+  60,
+  60,
+  60
+ ],
+ "_capexWhy": "FY26 capex Rs59 cr (Screener), FY25 Rs32 cr; CWIP rose to Rs13.3 cr at Mar-26 (AR). No capex guidance in our sources; we hold ~Rs60 cr a year (facilities for drones, propulsion and robotics; Vector capacity raised to ~3 lakh units).",
+ "depRateOnGrossBlock": 9,
+ "_depWhy": "FY26 depreciation Rs24 cr (7.5% of average gross block), Q1FY27 Rs7.9 cr (Rs31 cr annualised) as acquired subsidiaries' assets and new capex are depreciated: 9% of gross block gives ~Rs34 cr in FY27E.",
+ "otherTreasury": {
+  "base": 951.69,
+  "_why": "Bank deposits with original maturity over 12 months held in other financial assets: Rs318.13 cr non-current + Rs633.56 cr current at Mar-26 (AR FY26 notes 6A/6B). Screener's cash (Rs355 cr = cash Rs78.9 cr + other bank balances Rs275.8 cr) excludes them. With them, treasury matches the company's Rs1,308 cr of \"cash and bank balances\" at Mar-26."
+ },
+ "treasuryYield": [
+  5.8,
+  5.8,
+  5.8
+ ],
+ "_treasuryWhy": "FY26 interest income Rs72.7 cr (AR FY26 note 26) on average cash and deposits of ~Rs1,250 cr (Rs1,181 cr at Mar-25, Rs1,308 cr at Mar-26): ~5.8%. Q1FY27 other income Rs19.2 cr before the exceptional loss.",
+ "otherIncome": [
+  8,
+  8,
+  8
+ ],
+ "_otherIncomeWhy": "Non-treasury other income (forex, provisions written back, misc.): FY26 Rs12.8 cr (Rs85.4 cr total less Rs72.7 cr interest); we carry Rs8 cr. FY27E total other income ~Rs83 cr vs Rs85 cr in FY26 and Rs83 cr TTM to Jun-2026.",
+ "interest": [
+  6,
+  6,
+  6
+ ],
+ "_interestLabel": "Finance cost (leases, small working-capital lines; debt-free)",
+ "_interestWhy": "FY26 Rs10.3 cr incl. Rs0.9 cr on a term loan repaid during the year; Q1FY27 Rs1.1 cr. Leases Rs15 cr at Mar-26.",
+ "taxRate": [
+  27.5,
+  27.5,
+  27.5
+ ],
+ "_taxWhy": "This line is tax PLUS minority interests, as % of PBT (engine workaround as UPL/AEGISLOG; our net profit is attributable to Zen's owners). FY26: tax ~26% of PBT plus minorities Rs24 cr (ARI was 24% outside-owned until Oct-2025, UTS 24%, Vector 49%) = 35% of PBT. From FY27 ARI is wholly owned and Vector's losses fall partly on its minority (Q1FY27 minority share was a credit of Rs3 cr): tax 25.5% plus ~2% for minorities.",
+ "payout": [
+  5,
+  5,
+  5
+ ],
+ "_payoutWhy": "FY26 final dividend Rs1 per share (Rs9 cr, ~5% of EPS); Rs1-2 in earlier years. Cash is kept for acquisitions (Rs178.6 cr of the QIP's acquisition allocation unspent at Mar-26).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.2,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 10,
+  "fadeMarginTo": 30,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 2.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Above market: a ~Rs14,500 cr company whose revenue swings 30-120% a year on a few government orders (three customers 57% of FY26 revenue) and whose stock fell 59% from Jan-2025 to Feb-2025 lows. Cost of equity 13.7%, used as the discount rate (no debt).",
+  "_tgWhy": "Top of the house 5-6% range: training and counter-drone spending should outgrow GDP.",
+  "_fadeGrowthWhy": "From 21% in FY29E to 10% by year 15.",
+  "_fadeMarginWhy": "From 35% toward 30%: more hardware (drones, robotics) and more competition in counter-drone.",
+  "_fadeCapexWhy": "Capex ~3% of revenue long term (FY24-26 ~6% while acquiring and building).",
+  "_depWhy": "Depreciation ~2.5% of revenue (FY26 3.5%, falling with scale)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Simulator orders of ₹700-800 cr and a couple of thousand crores of counter-drone orders land in FY27, exports return and management's ₹4,000 cr two-year revenue target is broadly met: revenue grows ~10pp a year faster and the margin holds at ~37%.",
+   "revenueGrowthDelta": 10,
+   "marginDelta": 2,
+   "fadeMarginTo": 33
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Tenders stay slow, as in FY25-26 (FY25 inflows were ₹221 cr), counter-drone competition takes share and R&D keeps rising: revenue grows ~13pp a year slower and the margin settles near 30%.",
+   "revenueGrowthDelta": -13,
+   "marginDelta": -4,
+   "fadeMarginTo": 26
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 43.5,
+      "bull": 46,
+      "bear": 25
+     },
+     "why": "Set by ZENTEC.val.js (derived; see the valuation chapter)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 33,
+      "bull": 34,
+      "bear": 16
+     },
+     "why": "Set by ZENTEC.val.js (derived; see the valuation chapter)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, cost of equity 13.7%, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ }
+}
