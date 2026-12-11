@@ -1,0 +1,236 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Graphite India (consolidated, Rs crore). The company reports Graphite and Carbon, Steel and Others, but only segment results after depreciation, so we model the group as one line: revenue growth and operating EBITDA margin (Screener basis, before other income). The revenue build by segment (revenueBuild) is checked against the model in GRAPHITE.ctx.js. EBITDA forecasts carry no inventory write-downs or releases and no fair-value items (those sit in other income).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueBuild": {
+  "_why": "FY26 consolidated segment revenue: Graphite and Carbon Rs2,594 cr, Steel Rs257 cr, Others Rs4 cr (after a Rs18 cr negative Q4), less inter-segment Rs3 cr (Q4FY26 presentation p.15). Q1FY27: 687 / 111 / 45 (Q1FY27 presentation p.13).",
+  "ge": [
+   2900,
+   3335,
+   3602
+  ],
+  "_geWhy": "FY27E +11.8%: Q1 Rs687 cr x 4 = Rs2,748 cr at 97% utilisation and flat prices (~USD3,728/t, Emkay), plus a little price in H2 after GrafTech's 30%+ increase announcement (management: 'announcements rather than confirmations') and the first 13,000 t phase from Q4 (AR FY26: 'operational by fourth quarter of FY 2026-27'). FY28E +15%: volume +12% as the new phase fills (80,000 to 93,000 t of capacity) and realisation +3% (Emkay's base case FY28 realisation USD3,800/t vs USD3,728/t in Q1; we do not assume the 30% hike sticks). FY29E +8%: volume +6% (second 12,000 t phase, timing not given) and price +2%.",
+  "steel": [
+   400,
+   440,
+   484
+  ],
+  "_steelWhy": "Powmex high-speed and alloy steel: Rs257 cr in FY26, Rs111 cr in Q1FY27 (Rs51 cr a year earlier). FY27E Rs400 cr (below Q1 x 4 as Q1 was unusually strong), +10% a year after.",
+  "others": [
+   100,
+   100,
+   100
+  ],
+  "_othersWhy": "Power sales, impervious-graphite equipment and the German speciality/coating units (being closed): Rs88 cr in FY25, Rs4 cr in FY26 (after a negative Q4), Rs45 cr in Q1FY27. Rs100 cr a year; the German closure removes some of it."
+ },
+ "segments": [
+  {
+   "key": "gil",
+   "name": "Graphite India (graphite electrodes and carbon, Powmex steel, power and others)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2852,
+   "growth": [
+    19.21,
+    13.97,
+    8.03
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    15,
+    20,
+    21
+   ],
+   "hist": {
+    "driver": "consRev",
+    "revenue": "consRev",
+    "adjEbitda": "ebitdaScreener"
+   },
+   "_why": "Sum of the revenue build: Rs3,400 / 3,875 / 4,186 cr in FY27-29E (+19% / +14% / +8%). Emkay (15-Sep-2026) has Rs3,355 / 4,335 / 5,054 cr with higher prices and capacity.",
+   "_revWhy": "All external revenue.",
+   "_marginWhy": "Operating EBITDA margin was 7.1% in FY26 (4.7% before the Rs66 cr write-down release), 17.1% in Q1FY27 (14.4% before the Rs23 cr release; Emkay: adjusted EBITDA USD781/t vs USD300/t a year earlier, on better fixed-cost absorption at 97% utilisation). FY27E 15% (Rs510 cr): Q1's underlying level plus some cost savings in H2. FY28E 20% and FY29E 21% (Rs775 / 879 cr): the cost programme management expects to cut FY28 costs further (power ~3,500 kWh/t, newer furnaces) and a modest price recovery; GrafTech's 51 kt exit removes high-cost supply. That is ~USD900-950/t of EBITDA at Rs95/USD. Emkay is higher (24.6% / 27.6%, Rs1,066 / 1,397 cr). FY19's 64% shows what a real shortage does; we do not assume one."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated (none: the one line is operating EBITDA)",
+ "_unallocWhy": "The single model line is the group's operating EBITDA.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  450,
+  600,
+  600
+ ],
+ "_capexWhy": "FY26 capex Rs250 cr (standalone, AR FY26), FY25 Rs166 cr. FY27E Rs450 cr: the 13,000 t first phase, furnace upgrades, renewable power and anode pilot. FY28-29E Rs600 cr: second electrode phase, renewables (Rs12 bn plan) and early anode spend. Management's full plan (Rs46.5 bn incl. Rs34.5 bn for anodes over ~2.5 years, Emkay NDR 15-Sep-2026) is not approved in phases we can date; we leave the anode build-out (and any EBITDA from it) out, and show it as a risk to net cash.",
+ "depRateOnGrossBlock": 4.6,
+ "_depWhy": "FY26 depreciation Rs95 cr on an average gross block of ~Rs1,800 cr (Emkay gross block Rs1,618 cr at Mar-25 and Rs1,842 cr at Mar-26): ~5.2%. Q1FY27 Rs23 cr. We use 4.6% because the engine depreciates capex as soon as it is spent: ~Rs95-150 cr in FY27-29E as the new phases are capitalised.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Other income is built from its parts, not from a yield on net cash.",
+ "otherIncome": [
+  290,
+  260,
+  240
+ ],
+ "_otherIncomeWhy": "Treasury of ~Rs4,100 cr (Jun-2026: Rs4,205 cr of cash and investments, Rs266 cr of debt). FY26 other income Rs174 cr (AR note 23: interest Rs70 cr, dividends Rs7 cr, net fair-value gains Rs47 cr after the Rs242 cr GrafTech loss, FX Rs29 cr, other Rs20 cr); FY25 Rs438 cr (fair-value gains Rs336 cr). Q1FY27 Rs97 cr. A ~6.5-7% return on the portfolio plus FX and dividends gives ~Rs290 cr in FY27E; Rs260 / 240 cr as capex draws cash. No GrafTech gain or loss assumed.",
+ "interest": [
+  16,
+  20,
+  25
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 Rs25 cr including a one-off Rs15 cr of interest on Maharashtra electricity duty (AR note 27); Q1FY27 Rs4 cr. Rs16 cr in FY27E, rising a little with working-capital debt.",
+ "taxRate": [
+  24,
+  24,
+  24
+ ],
+ "_taxWhy": "Effective tax 22% (FY25), 30% (FY26, the GrafTech loss was not tax-deductible in full), 20% in Q1FY27 (treasury gains taxed lower). 24%.",
+ "payout": [
+  40,
+  40,
+  40
+ ],
+ "_payoutWhy": "Dividend Rs7 for FY26 (78% of EPS), Rs11 for FY25 (47%). 40% gives ~Rs11-15 a share; Emkay assumes Rs10.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 5,
+  "years": 8,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 19,
+  "fadeCapexPctTo": 4,
+  "depPctOfSales": 3.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Cost of equity 13.1% (beta 1.1): a commodity spread business, but with net cash it carries no financial risk; equity cost is the discount rate.",
+  "_tgWhy": "5%: EAF steel grows faster than steel overall (India, decarbonisation); electrode prices flat in real terms over a cycle.",
+  "_fadeGrowthWhy": "Revenue growth fades to 7% by FY35E: capacity growth beyond the 25,000 t programme is not planned.",
+  "_fadeMarginWhy": "EBITDA margin to 19%: a mid-cycle level between the FY23-26 trough (5-11%) and FY22 (15%) / Q1FY27 (17%) and the FY19 boom (64%).",
+  "_fadeCapexWhy": "Capex 4% of revenue in steady state (maintenance and furnace upgrades; anode spend excluded).",
+  "_yearsWhy": "Eight years (FY28E-FY35E)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "GrafTech's 30%+ price increase largely sticks after its 51 kt exit, US duties on Chinese electrodes hold, the cost programme delivers and EBITDA approaches Emkay's estimates.",
+   "fadeMarginTo": 24,
+   "segments": {
+    "gil": {
+     "growthDelta": 4,
+     "marginDelta": 4
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The announced price rises fade as Chinese supply fills the gap, needle coke and freight stay dear, the US imposes duties on Indian electrodes, and margins fall back towards the FY25-26 underlying level.",
+   "fadeMarginTo": 13,
+   "segments": {
+    "gil": {
+     "growthDelta": -5,
+     "marginDelta": -6
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Operating business (consolidated EBITDA)",
+    "seg": "gil",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 15.5,
+     "bull": 15.5,
+     "bear": 13
+    },
+    "note": "Own one-year-forward EV/EBITDA from 1-Apr-2021, 131 weekly closes kept: EV = 19.54 cr shares × price + borrowings − cash − investments at the latest published March book; forward consolidated operating EBITDA before inventory write-downs and their release (PLAYBOOK §4 one-offs); trough years FY24, FY25, FY26 left out (forward EBITDA below half the best of the previous three). Median 15.4x × the steel set's move vs five-year medians (JSW Steel −0.9%, Tata Steel −13.7%, SAIL +2.9%, Jindal Stainless +3.8%; median +1.0%; Jindal Steel and Lloyds Metals excluded as distorted; HEG, the only electrode peer, is a sensitivity row) = 15.5x → 15.5x (bull 15.5x; bear 13x = 25th percentile 13.0x × move). On reported EBITDA the median is 23.8x (sensitivity)."
+   },
+   {
+    "name": "Net cash at Sep-27E (investments at book)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: cash and investments at book less borrowings incl. leases",
+    "note": "Model forecast"
+   },
+   {
+    "name": "GrafTech stake: market less 20%, less book",
+    "adj": {
+     "base": -45,
+     "bull": -15,
+     "bear": -45
+    },
+    "metricLabel": "9.79% of GrafTech at Emkay's 15-Sep-2026 value (Rs148.8 cr) less the 20% holding discount (PLAYBOOK §7c) = Rs119 cr, against Rs163.9 cr at book inside net cash (Mar-26). Bull: no discount."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Graphite India (Emkay: 13.5x Sep-27E EBITDA plus net cash and the GrafTech stake; Jefferies' method not disclosed). Consolidated EBITDA on Sep-28E × 15.5x, plus net cash at Sep-27E, plus the GrafTech stake re-marked to market less 20%. Own one-year-forward EV/EBITDA from 1-Apr-2021, 131 weekly closes kept: EV = 19.54 cr shares × price + borrowings − cash − investments at the latest published March book; forward consolidated operating EBITDA before inventory write-downs and their release (PLAYBOOK §4 one-offs); trough years FY24, FY25, FY26 left out (forward EBITDA below half the best of the previous three). Median 15.4x × the steel set's move vs five-year medians (JSW Steel −0.9%, Tata Steel −13.7%, SAIL +2.9%, Jindal Stainless +3.8%; median +1.0%; Jindal Steel and Lloyds Metals excluded as distorted; HEG, the only electrode peer, is a sensitivity row) = 15.5x → 15.5x (bull 15.5x; bear 13x = 25th percentile 13.0x × move). On reported EBITDA the median is 23.8x (sensitivity)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 18,
+      "bull": 20.5,
+      "bear": 16
+     },
+     "why": "Own one-year-forward P/E from 1-Apr-2021 on EPS before exceptional items, trough years left out (FY23, FY24, FY26): median 20.5x, × the steel set's P/E move vs five-year medians (−12.3%): 18x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Eight-year FCFF (FY28E-FY35E) at 13.1% (cost of equity; net cash), terminal growth 5%; capex Rs450 / 600 / 600 cr in FY27-29E fading to 4% of revenue; revenue growth to 7% and EBITDA margin to 19%."
+    }
+   ]
+  }
+ }
+}

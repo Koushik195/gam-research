@@ -1,0 +1,72 @@
+{
+ "_meta": { "symbol": "GPIL", "asOf": "2026-09-30", "note": "Industry, peers, street, ownership, governance, moat, critiques, gaps and conflicts. Sources published on or before 30-Sep-2026 only." },
+ "industry": {
+  "ore": "India mined ~316 MnT of iron ore in FY26 and is expected to mine 340-345 MnT in FY27 (+8%), most of the increase from captive mines. NMDC 64% Fe fines averaged ~₹4,700/t in Q1FY27, flat QoQ; seaborne ore traded at US$95-105/t, with Guinea's Simandou ramp-up the main downside risk (Q1FY27 presentation p.34-35, BigMint data).",
+  "pellet": "Pellet output rose to ~120 MnT in FY26 (provisional) from 109 MnT, led by Odisha and Maharashtra, but the industry runs at ~65% of capacity: weak exports, scarce high-grade ore and thin margins for merchant pelletisers who buy ore. Pellets traded at ₹8,900-11,000/t in FY27 to date, ~₹10,200 in early August; prices follow steel sentiment more than ore (Q1FY27 presentation p.34-35; Q1 call).",
+  "steel": "Crude steel output rose ~3% YoY in Q1FY27; long-product and sponge-iron prices softened ~10% from late April and recovered ~10% in late July-August (Q4 and Q1 calls). Imported coking/thermal coal rose from ~₹10,500 to ~₹13,000/t after the West Asia conflict; gas for pellet firing rose 40-45% under new PNGRB pricing (Q1 call).",
+  "bess": "India is tendering grid-scale battery storage at scale; containers were quoted at ~₹70 lakh per MWh in late 2025 and ~₹85 lakh by May-2026 as lithium-cell prices rose from ~$37 to ~$55 per kWh (Q4FY26 call). Many Indian groups have announced BESS assembly; the government requires ~20% domestic content (Q1 call).",
+  "src": "q1ppt; q1call; q4call"
+ },
+ "competition": "In pellets GPIL is a mid-sized merchant seller next to integrated giants (JSW Group 28 MnT, AM/NS India 14, Tata 13, Jindal Steel 10 MnT in FY26; Q1FY27 presentation p.34). Its closest listed rivals in the central-India merchant chain are Sarda Energy, Shyam Metalics and, in captive ore and pellets, Lloyds Metals (Surjagarh, Maharashtra). 90% of its pellets are sold in Chhattisgarh, where management says Lloyds has not yet competed (Q4 call).",
+ "peers": {
+  "set": ["JSWSTEEL", "TATASTEEL", "SAIL", "JSL", "JINDALSTEL", "LLOYDSME"],
+  "excluded": {
+   "JINDALSTEL": "Distorted, as in JSWSTEEL.ctx.js: trailing EBITDA flat since FY23 while debt-funded Angul capacity sits in EV.",
+   "LLOYDSME": "Distorted, as in JSWSTEEL.ctx.js: an iron-ore miner whose EBITDA rose ~5x in two years; its five-year median prices a small company's growth."
+  },
+  "midcap": ["SHYAMMETL", "SARDAEN"],
+  "_midcapNote": "Mid-cap integrated central-India producers (Shyam Metalics, Sarda Energy) are a sensitivity row only: the house steel set is fixed by JSWSTEEL.ctx.js. Sarda earns two-thirds of EBITDA from power. GPIL itself is excluded from every set."
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "categories": { "promoters": 63.18, "fii": 6.0, "dii": 3.1, "public": 27.72, "shareholders": 150509 },
+  "named": [["Vinay Agrawal (promoter group)", 5.72], ["B.L. Agrawal HUF (promoter group)", 5.39], ["Hira Infra-tek Ltd (promoter group)", 5.06], ["Hira Ferro Alloys Ltd (GPIL subsidiary)", 3.54], ["GPIL Beneficiaries Trust (ESOP/treasury)", 3.36], ["Alok Ferro Alloys Ltd (GPIL subsidiary)", 1.43]],
+  "namedNote": "Holdings at 31-Mar-2026 (AR FY26 consolidated note 17). The two subsidiaries and the trust (8.3% together) sit inside the 63.18% promoter-group figure; outside holders own ~37%.",
+  "src": "AR FY26 note 17; Q1FY27 presentation p.33; BSE shareholding pattern via Screener"
+ },
+ "governance": {
+  "board": "Founder B.L. Agrawal is CMD; three family members (Abhishek, Siddharth and Dinesh Agrawal) and Dinesh Gandhi are executive directors; independent directors include Sunil Duggal (ex-CEO Vedanta and Hindustan Zinc), Roma Balwani, Hukam Chand Daga, Raj Kamal Bindal and Samir Agrawal (Q1FY27 presentation p.30). Auditor Singhi & Co (FY23-FY27 term).",
+  "capital": "Two buybacks (₹305 cr in Apr-2023, ₹372 cr in Jul-2024 incl. tax) and ₹1 a share dividends; ₹255 cr for 49% of Jammu Pigments in Dec-2024 and partial sale back to its promoters in Q1FY27; exit from Ardent Steel; 2.04 cr warrants at ₹245 to promoter-group and other investors (Nov-2025).",
+  "treasury": "GPIL Beneficiaries Trust holds 2.25 cr shares (3.36%) and two subsidiaries hold 3.335 cr (4.97%); all are counted in the promoter group. Loans of ₹206 cr were outstanding to parties other than group companies at Mar-26 (₹171 cr given in FY26), counterparties not named in the CARO annexure.",
+  "pay": "CMD pay is 91x the median employee (AR FY26 annexure); total ESOP grants 50 lakh options."
+ },
+ "moat": [
+  ["Captive iron ore (two mines, 165 MnT reserves)", "Real", "Captive landed cost ~₹3,000-3,300/t vs ~₹5,500/t market ore (Q1FY27 presentation p.28); ₹100/t on ore = ₹45-50 cr of EBITDA (Q1 call). Lost in Q1FY27 when mined volume fell and 25-30% of ore was bought."],
+  ["High-grade pellets (~65% Fe)", "Real but small", "₹1,000-1,500/t premium over market pellets when own ore feeds the plant; it disappeared in Q4FY26 when commercial 63% grade had to be made (Q4 call)."],
+  ["Captive power (solar, WHRB, thermal)", "Real, shared", "190 MW solar and 49 MW waste-heat; most central-India peers (Sarda, Shyam) have the same edge."],
+  ["Scale and pricing power", "None", "Mid-sized merchant pellet seller; prices follow steel sentiment (Q1 call). Pellets touched ₹8,700/t in July-2026."],
+  ["New businesses (BESS, CRM)", "Not yet", "Assembly of imported cells and rolling of bought-in hot-rolled coil: no own technology; 7-8% planned margins; no BESS orders by Aug-2026."]
+ ],
+ "critiques": [
+  ["Projects slip and change shape: the mine expansion waited for its consent until Feb-2026, then for dumping land; the CRM moved state and slipped to Dec-2027; the ₹7,000 cr steel plant was approved, re-costed and then put in abeyance within a year.", "Q4FY26 and Q1FY27 calls; MNCL (11-Aug-2026)"],
+  ["BESS is a different business (cells from China, assembly, tenders, warranties) entered by many Indian groups at once; GPIL had no orders when it started quoting in August-2026, yet BESS is most of the Vision 2030 revenue.", "Q1 call; Q4 call"],
+  ["Capital allocation wobbles: 49% of Jammu Pigments bought in Dec-2024 is being sold back to its promoters 18 months later; Ardent Steel exited; ₹206 cr lent to unnamed third parties.", "Q1 call; AR FY26"],
+  ["Earnings are a pellet-price call: ₹100/t on pellets moves EBITDA ~₹40 cr a year; Q1FY27 EBITDA fell 24% QoQ when ore and coal costs rose.", "Q1 call"],
+  ["8.3% of the equity sits with two subsidiaries and an employee trust, all counted as promoter holdings; the free float is ~37%.", "AR FY26 note 17"]
+ ],
+ "street": {
+  "_note": "Fundamental targets standing on 30-Sep-2026, verified from the broker's note or a dated press report.",
+  "brokers": [
+   { "broker": "Monarch Networth (MNCL)", "date": "2026-08-11", "rating": "Buy", "tp": 350, "method": "EV/EBITDA", "multiple": "8x (9x in May-2026)", "on": "Jun-28E", "thesis": "Captive ore and the 4.7 MTPA pellet chain plus BESS and CRM; cut multiple for repeated project delays.", "ebitda": { "FY27E": 1646, "FY28E": 2418, "FY29E": 2971 }, "eps": { "FY27E": 16.4, "FY28E": 25.6 }, "sales": { "FY27E": 6532, "FY28E": 12525, "FY29E": 18560 }, "shares": 61.5, "priceAtNote": 237, "src": "https://www.mnclgroup.com/storage/godawari-power-1qfy27-company-update.pdf" },
+   { "broker": "YES Securities", "date": "2025-12-19", "rating": "Add", "tp": 277, "method": "EV/EBITDA", "multiple": "7x (6.5x before)", "on": "FY28E", "thesis": "Volume visibility from the mine expansion and pellet ramp-up; BESS doubled to 20 GWh. Written before the Q4FY26/Q1FY27 results; no later note found.", "src": "https://www.business-standard.com/markets/news/yes-sec-turns-bullish-on-godawari-power-and-ispat-upgrades-to-add-raises-target-125121900116_1.html" }
+  ],
+  "notCounted": ["GEPL Capital's Oct-2025 'Buy, ₹299' is a short-term technical call (not counted).", "MNCL's 20-May-2026 note (Buy, ₹350, 9x FY28E) is superseded by its Aug-2026 note.", "Aggregator 'consensus' figures (Trendlyne, Simply Wall St) are not counted."],
+  "consensus": "Two dated fundamental targets: ₹350 (MNCL, Aug-2026) and ₹277 (YES, Dec-2025); median ₹313.5. Both value GPIL on EV/EBITDA, on FY28E or Jun-28E."
+ },
+ "events": [],
+ "gaps": [
+  "The GAM primer page shows 'last refreshed 13 Oct 2026', after the as-of date, so it was not used.",
+  "GPIL reports one segment (Iron & Steel). Product revenue is our arithmetic (sales volume × realisation); product-level EBITDA is not disclosed, so the model has one core line plus BESS and CRM.",
+  "YES Securities' Dec-2025 estimates (EBITDA, EPS) were not available in the press report; its PDF did not download.",
+  "Q2FY27 pellet output is guided only as '~500 kt if the plant stays shut'; the revised FY27 volume guidance was not published by 30-Sep.",
+  "Counterparties of the ₹206 cr of loans to 'others' are not named in AR FY26.",
+  "Promoter pledge at Jun-2026 not checked from the shareholding pattern itself (Screener shows none).",
+  "BESS revenue, margin and working capital are management guidance only; no orders by Aug-2026."
+ ],
+ "conflicts": [
+  "EBITDA basis: company FY26 EBITDA ₹1,253 cr includes other income and excludes other operating income differently; Screener operating profit is ₹1,263 cr. We use Screener.",
+  "BESS Phase I cost: ₹1,425 cr (Q1FY27 presentation) vs ₹1,625 cr including working-capital margin (AR FY26).",
+  "Share count: 67.31 cr issued (Jun-2026) vs 61.4 cr net of treasury and subsidiary-held shares (company basic EPS) and 61.5 cr used by MNCL. We use the issued count, as market capitalisation does, and show the other as a sensitivity.",
+  "FY27 capex: '~₹2,000 cr' (Q4 call) vs ₹470 cr spent in Q1 plus ₹1,651 cr for 9MFY27 in the project table (Q1FY27 presentation p.23)."
+ ]
+}

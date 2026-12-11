@@ -1,0 +1,24 @@
+{
+ "asOf": "2026-09-30",
+ "note": "Graphite India reports three segments: Graphite and Carbon (graphite electrodes, calcined petroleum coke, carbon paste, impervious graphite equipment, speciality carbon), Steel (Powmex high-speed and alloy steel) and Others (power and the German speciality/coating businesses). Segment results are reported before depreciation is split out, so there is no segment EBITDA: we model the group as one line and keep the segment revenue build in assumptions.json. ebitdaScreener = Screener's consolidated operating profit (before other income), which equals the audited P&L (FY26: revenue 2,852 less materials 1,152, traded goods 22, inventory change 175, employees 267 and other expenses 1,034 = 202). nrvBal = the consolidated balance-sheet write-down of inventory to net realisable value at the year end (AR FY24 note 51: Mar-23 36.58, Mar-24 328.41; AR FY25 note 51: Mar-25 113.00; Q4FY26 presentation: Mar-26 47; Q1FY27 presentation: Jun-26 24). nrvCharge = the increase in that balance during the year (a charge inside EBITDA; negative = a release that flatters EBITDA). ebitdaAdj = ebitdaScreener + nrvCharge: EBITDA before inventory write-downs and their reversal (the one-off strip used in our multiple). FY22: no write-down was disclosed (AR FY23 has no NRV note), taken as nil. Consolidated Rs crore.",
+ "annual": [
+  {"fy": "FY22", "consRev": 3027, "ebitdaScreener": 458, "nrvBal": 0, "nrvCharge": 0, "ebitdaAdj": 458},
+  {"fy": "FY23", "consRev": 3181, "ebitdaScreener": 312, "nrvBal": 36.58, "nrvCharge": 36.58, "ebitdaAdj": 348.6},
+  {"fy": "FY24", "consRev": 2950, "ebitdaScreener": -143, "nrvBal": 328.41, "nrvCharge": 291.83, "ebitdaAdj": 148.8},
+  {"fy": "FY25", "consRev": 2560, "ebitdaScreener": 253, "nrvBal": 113.0, "nrvCharge": -215.41, "ebitdaAdj": 37.6, "geRev": 2248, "steelRev": 227, "othRev": 88, "geEbit": 146, "steelEbit": 28, "othEbit": 66, "exportRevSa": 791},
+  {"fy": "FY26", "consRev": 2852, "ebitdaScreener": 202, "nrvBal": 47, "nrvCharge": -66, "ebitdaAdj": 136, "geRev": 2594, "steelRev": 257, "othRev": 4, "geEbit": 164, "steelEbit": 42, "othEbit": -24, "exportRevSa": 1139, "prodGeCarbonT": 92889, "prodCpcT": 46362, "prodHssT": 3193, "utilQ4": 104}
+ ],
+ "quarterly": [
+  {"q": "Q1FY26", "consRev": 665, "ebitdaScreener": 43, "otherIncome": 150, "pat": 133, "util": 82, "geRev": 595, "steelRev": 51, "othRev": 20, "nrvBal": 77},
+  {"q": "Q2FY26", "consRev": 729, "ebitdaScreener": 43, "otherIncome": 89, "pat": 76},
+  {"q": "Q3FY26", "consRev": 642, "ebitdaScreener": 42, "otherIncome": 81, "pat": 67, "nrvBal": 77},
+  {"q": "Q4FY26", "consRev": 816, "ebitdaScreener": -139, "fvLossGraftech": 242, "ebitdaExFv": 103, "otherIncome": 55, "pat": -105, "util": 104, "geRev": 758, "steelRev": 76, "othRev": -18, "nrvBal": 47},
+  {"q": "Q1FY27", "consRev": 842, "ebitdaScreener": 144, "otherIncome": 97, "pat": 171, "eps": 8.82, "util": 97, "geRev": 687, "steelRev": 111, "othRev": 45, "nrvBal": 24, "ebitdaAdj": 121, "realUsdT": 3728, "ebitdaPerTUsd": 781}
+ ],
+ "_quarterlyNote": "Screener quarterly figures (consolidated). Q4FY26 operating profit carries a Rs242 cr fair-value loss on the GrafTech shares (Q4FY26 presentation p.4 note: 'Includes Fair Value Loss of Rs. 242 Cr on investments'; Emkay 4-Aug-2026 attributes it to the GrafTech investment); for the full year the loss nets inside other income (AR FY26 note 23: net fair-value gain Rs46.66 cr), so FY26 operating EBITDA (202) is clean of it. Q1FY27 realisation (USD 3,728/t) and adjusted EBITDA per tonne (USD 781/t) are Emkay's figures (4-Aug-2026); the company does not publish them.",
+ "kpiBlocks": [
+  ["1   CONSOLIDATED", [["consRev", "Revenue", "₹ cr", 1], ["ebitdaScreener", "Operating EBITDA (Screener)", "₹ cr", 0, "consRev"], ["ebitdaAdj", "EBITDA before inventory write-downs", "₹ cr", 0, "consRev"]]],
+  ["2   INVENTORY WRITE-DOWN (NRV)", [["nrvBal", "Write-down at year end", "₹ cr", 1], ["nrvCharge", "Charge (release) in the year", "₹ cr", 1]]],
+  ["3   SEGMENTS", [["geRev", "Graphite and Carbon revenue", "₹ cr", 1], ["steelRev", "Steel revenue", "₹ cr", 1], ["geEbit", "Graphite and Carbon PBIT", "₹ cr", 1], ["steelEbit", "Steel PBIT", "₹ cr", 1]]]
+ ]
+}

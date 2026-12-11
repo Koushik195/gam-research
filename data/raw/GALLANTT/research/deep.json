@@ -1,0 +1,80 @@
+{
+ "_meta": {"symbol": "GALLANTT", "asOf": "2026-09-30", "note": "Industry, peers, street, ownership, governance, gaps. Sources dated on or before 30-Sep-2026. The GAM primer page for Gallantt Ispat showed a refresh date of 13-Oct-2026 (after the as-of date), so it was not used."},
+ "industry": {
+  "demand": "India's finished-steel consumption reached 164 mt in FY26, growing 7-8% a year; crude-steel output 165 mt in CY2025 (+10.4%); National Steel Policy target 300 mt of capacity by FY30-31 (Q1FY27 presentation p.7, citing JPC/World Steel). Management expects 7-9% demand growth in FY27 (Q1 call, 28-Jul-2026).",
+  "rebar": "Rebar (TMT) goes into housing and infrastructure, so prices are seasonal: they fall in the monsoon (Q1-Q2) and recover from September-October (Q1 call). Long-product prices 'corrected quite meaningfully' through Q1FY27 while flat products held better (vice-chairman, Q1 call).",
+  "imports": "Imports rose to 2.06 mt in Q1FY27 from 1.59 mt a year earlier and India briefly turned net importer; a safeguard duty has been in force since Apr-2025 and the industry has sought anti-dumping duties (Q1FY27 presentation p.6-7; Q1 call).",
+  "route": "Gallantt uses the coal-based DRI + induction-furnace route (sponge iron, then billets). It needs no coking coal, but iron-ore and thermal-coal prices drive cost, and the route is more carbon-intensive than gas DRI (company: 2.5 tCO2e/t, q1ppt p.22).",
+  "region": "Uttar Pradesh and Gujarat: both above-average infrastructure spenders (management). Gorakhpur is inland (no exports, freight advantage in eastern UP); Kutch is 50-60 km from Kandla/Mundra ports (Q1 call)."
+ },
+ "competition": "Regional rebar is fragmented: Gallantt competes in eastern UP with secondary (induction-furnace) mills and with branded primary producers (JSW Neosteel, Tata Tiscon, SAIL, Jindal Panther) and in Gujarat with Kamdhenu-licensed and other regional brands. It claims ~25% of its addressable market and the largest rebar output in UP (Q1FY27 presentation p.4). Integrated mid-cap peers with captive power and pellets are in central/east India: Shyam Metalics, Sarda Energy & Minerals, Godawari Power & Ispat, Jai Balaji.",
+ "peers": {
+  "set": ["JSWSTEEL", "TATASTEEL", "SAIL", "JSL", "JINDALSTEL", "LLOYDSME"],
+  "excluded": {"JINDALSTEL": "Distorted, as in JSWSTEEL.ctx.js: trailing EBITDA flat since FY23 while debt-funded Angul capacity sits in EV.", "LLOYDSME": "Distorted, as in JSWSTEEL.ctx.js: an iron-ore miner whose EBITDA rose ~5x in two years; its five-year median prices a small company's growth."},
+  "midcap": ["SHYAMMETL", "SARDAEN", "GPIL"],
+  "_midcapNote": "Mid-cap integrated producers (Shyam Metalics, Sarda Energy, Godawari Power & Ispat) are a sensitivity row only: the house steel set is fixed by JSWSTEEL.ctx.js (SHYAMMETL.ctx.js used the same base and the mid-caps as sensitivity). GPIL's own report was being built in parallel; no GPIL.ctx.js existed when this report was finalised, so we used the SHYAMMETL treatment."
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "categories": {"promoters": 70.03, "fii": 0.02, "dii": 0.08, "public": 29.85, "shareholders": 29986},
+  "named": [["Gallantt Trust (promoter family trust: shares of Chandra Prakash and Prem Prakash Agrawal)", 35.0]],
+  "namedNote": "Gallantt Trust holds the 8.45 cr shares moved in by Chandra Prakash Agrawal (7.04 cr) and Prem Prakash Agrawal (1.40 cr) under the FY26 family arrangement (AR FY26), 35.0% of 24.13 cr shares. Other named holders: gap (we did not obtain the Jun-2026 holder-level pattern).",
+  "trend": "Promoters crept up from 68.9% (FY24-25) to 70.0% (Jun-2026); institutions own almost nothing (FII 0.02%, DII 0.08%); shareholders rose from ~18,000 (Mar-2025) to ~30,000 (Jun-2026) as the stock ran (Screener, BSE shareholding pattern)."
+ },
+ "governance": {
+  "board": "Family-run (Agrawal, Jalan and Kandoi families): Chandra Prakash Agrawal (CMD), Dindayal Jalan (Vice Chairman), Prem Prakash Agrawal, Dinesh R. Agrawal and Nitin Kandoi (whole-time directors), Mayank Agrawal (CEO). Five independent directors joined in 2026, including a former UP chief secretary and a former RBI regional director (Q1FY27 presentation p.24; Q4 call).",
+  "flags": [
+   "Treasury loans of Rs297 cr at Mar-2026 (Rs260 cr to Shalimar Corp. Ltd at 11.5%), from nil a year earlier; Shalimar is the group's partner in the Lucknow real-estate venture whose associates Gallantt sold in FY26 (AR FY26 Annexure D; Q4 call).",
+   "A real-estate venture (hotels, mall, housing in Lucknow and Gorakhpur) with the Shalimar Group sits beside a steel business (AR FY26, MD&A).",
+   "Income-tax search in Apr-2023; assessments to AY2024-25 closed with no addition; the auditor still carries it as an emphasis of matter (AR FY26 note 50).",
+   "CFO change within a quarter of the first earnings call: P.K. Satpathy resigned 15-Jul-2026 (effective 15-Aug-2026); Amit Jalan, from the promoter Jalan family's side of management, appointed 27-Jul-2026 (exchange filings via Reuters).",
+   "Promoters waive most of their dividend (FY26 cash payout ~Rs17 cr on Rs484 cr profit), keeping cash in the company rather than paying minorities more (AR FY26).",
+   "Small, little-known auditor (Maroti & Associates) for a ~Rs13,000 cr market cap; first earnings call only in May-2026; no institutional research coverage."
+  ],
+  "positives": "No term debt; IND AA-/Stable (upgraded in FY26); no auditor qualification; related-party loans only 1.3% of loans (AR FY26 BRSR)."
+ },
+ "moat": [
+  ["Captive power and waste-heat recovery", "Real but shared", "129 MW of own thermal and waste-heat power runs both plants; 85 MW of solar is being added (Rs30-40 cr a year of savings). Every integrated DRI producer (Shyam, Sarda, Godawari) has the same edge."],
+  ["Pellet-to-TMT integration at Gorakhpur", "Real", "The pellet plant (from 2023) is the main reason operating margin moved from 9-10% (FY23-H1FY24) to 16-22% (FY25-Q1FY27, Q1FY27 presentation p.15); Kutch has no pellet plant and buys pellets."],
+  ["Regional brand and dealer network", "Modest", "3,000+ dealers, ~25% share of its addressable market, celebrity endorsement; management claims a 2-3% price premium. Rebar is a near-commodity: the premium is small and copyable."],
+  ["Location", "Modest", "Gorakhpur is the only sizeable integrated plant in eastern UP (freight advantage); Kutch is near ports. Neither is near iron ore today."],
+  ["Captive iron ore (from FY28 at the earliest)", "Not yet", "Three blocks won (Rajasthan ~85 mt; two in UP); production targeted FY28, ~Rs1,500 cr of capex; management: ~Rs2,000/t of EBITDA. Unproven until mined."]
+ ],
+ "critiques": [
+  ["The stock has re-rated about tenfold in three years: forward EV/EBITDA ~4-5x in 2021-23, ~15-26x in 2025-26. Earnings rose about 2.4x over FY23-FY26; the rest is multiple.", "GAM; Screener prices and accounts"],
+  ["Volume has stalled: TMT sales 754 kt (FY25) and 766 kt (FY26), +1.6%; FY26 revenue +2.9%. Growth needs the H2FY27 expansion.", "Q1FY27 presentation p.16"],
+  ["Margins already fell back: company EBITDA/t Rs11,068 in Q1FY26, Rs8,787 in Q1FY27; other operating revenue (state incentives inside it) fell from Rs196 cr to Rs115 cr in FY26, and the UP SGST reimbursement covered the period only up to Jun-2025.", "Q1FY27 presentation p.14; AR FY26 note 26; press, 1-Apr-2026"],
+  ["Rs2,225 cr of the Rs3,000 cr programme is still to be spent, half of it on mines that need forest and environment clearances; management itself calls the FY28 target 'aggressive'.", "Q1 call; Q1FY27 presentation p.19"],
+  ["Treasury loans of Rs297 cr to third parties (mostly Shalimar Corp.) sit oddly with a capex programme said to be self-funded.", "AR FY26 Annexure D"]
+ ],
+ "street": {
+  "_note": "No institutional broker coverage with a dated, readable note found as of 30-Sep-2026. Trendlyne lists no research reports. One aggregator page (Univest, updated 19-Jun-2026) shows 'JM Financial Neutral Rs880' and 'Kotak Securities Neutral Rs811' with no dates, methods or links; neither broker's note could be found, so we do not use them (gaps). TipRanks shows one unnamed analyst (Hold, Rs675) without a date we could verify. The only calls are investor/family-office calls (Q4 and Q1 transcripts; Q4 call hosted by Ashika Institutional Equities, which published no target we could find). Method therefore follows how the street values Indian steel: EV/EBITDA on FY28E (JSWSTEEL.ctx.js; SHYAMMETL brokers 6.5-10x).",
+  "brokers": []
+ },
+ "events": {
+  "merger": "20-May-2022 NCLT New Delhi order completes the merger of Gallantt Ispat and four promoter holding companies into Gallantt Metal (renamed Gallantt Ispat); shares 8.13 cr → 24.13 cr (allotment 10-Jun-2022).",
+  "pellet": "2023: 7.92 lakh t pellet plant at Gorakhpur starts (commercial operation planned from Jul-2023, AR FY23). The stock went from ~Rs54 (Jun-2023) to ~Rs180 (Dec-2023).",
+  "itSearch": "Apr-2023: income-tax search; no addition through AY2024-25.",
+  "mines": "FY25-26: preferred bidder for Todupura (Rajasthan) and two Sonbhadra (UP) iron-ore blocks.",
+  "sgst": "1-Apr-2026: Rs233.55 cr UP SGST reimbursement received; stock +55% over April to ~Rs860 (Screener weekly closes).",
+  "firstCall": "6-May-2026: first earnings call; Rs3,000 cr capex programme and medium-term plan 'in Q2FY27'.",
+  "cfo": "15-Jul-2026: CFO resigns; 27-Jul-2026: Amit Jalan appointed CFO; Q1FY27 results the same day.",
+  "price": "Stock Rs711 (end-Jun-2026) → Rs537.5 (30-Sep-2026), -24% in the quarter."
+ },
+ "gaps": [
+  "No dated broker note with a target or method found (see street note). Street median target: not available.",
+  "The split of 'other operating revenue' (Rs115 cr FY26, Rs196 cr FY25) between state incentives, scrap/by-products and other items is not disclosed; we cannot measure how much incentive income ended in Jun-2025.",
+  "Plant-wise and product-wise realisation and cost per tonne are not disclosed; company EBITDA per tonne includes other income.",
+  "Pre-merger history: Screener's FY15-FY21 are the old Gallantt Metal alone; restated merged FY21 is in AR FY22 but not FY20 or earlier, so the model's history starts in FY22.",
+  "Holder-level shareholding for Jun-2026 (names above 1%) not obtained beyond Gallantt Trust.",
+  "Iron-ore block economics (reserve grade, strip ratio, premium payable: 175.05% for Todupura) beyond the headline figures are not disclosed; the Rs2,000/t benefit is management's figure.",
+  "The Rs3,000 cr capex phasing by year is not given; we phase it ourselves."
+ ],
+ "conflicts": [
+  "Company 'EBITDA' includes other income (FY26 Rs776 cr, Q1FY27 Rs203 cr); Screener's operating profit excludes it (Rs717 cr; Rs185 cr). We use operating EBITDA.",
+  "Steel capacity after the expansion: '1.3 million' (Q4 call) vs 12.29 lakh t (Q1FY27 presentation, Q1 call). We use 1.23 mt.",
+  "Solar: 78 MW (Q4 call, AR) vs 85 MW (Q1 call, including the 7 MW trial plant); Gorakhpur solar 60 MW vs 67 MW in the Q1 call text.",
+  "Borrowings at Mar-2026: Rs548 cr (balance sheet) vs 'Rs440 cr' (Q4 call). We use the balance sheet.",
+  "Merger date in the company's 'journey' slide is 2022 (order 20-May-2022) while the appointed date is 1-Apr-2019."
+ ]
+}
