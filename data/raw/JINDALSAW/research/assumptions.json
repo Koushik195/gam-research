@@ -1,0 +1,267 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Jindal Saw (consolidated, Rs crore). One segment (the group reports none: iron and steel pipes of all kinds plus pellets, AR FY26 note 42). Revenue grows at the rate the business-line build below implies (JINDALSAW.ctx.js checks it); EBITDA is operating EBITDA excluding other income (Screener basis). Net profit is to owners (JINDALSAW.patch.js: Screener Profit for EPS); minorities (mainly the 43.58% outside holders of loss-making Jindal ITF, so negative) sit in the tax line. Valued on EV/EBITDA on Sep-28E (the street's method): EBITDA x multiple, less net debt at Sep-27E and positive minorities at book.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "revenueBuild": {
+  "_why": "Rs crore. FY26 actuals from AR FY26 note 42(b) (consolidated revenue from contracts by product: iron and steel pipes Rs14,698 cr incl. services; pellets Rs1,479 cr; others Rs1,099 cr) plus other operating revenue (export incentives, scrap; Rs619 cr = Screener revenue Rs17,895 cr less the three lines).",
+  "lines": [
+   {
+    "key": "pipes",
+    "name": "Iron and steel pipes (SAW, DI, seamless, stainless; India, Abu Dhabi, US coating)",
+    "fy26": 14698,
+    "values": [
+     14800,
+     16130,
+     17420
+    ],
+    "_why": "Standalone pipe sales 1,716 kt (FY24), 1,698 kt (FY25), 1,376 kt (FY26); Q1FY27 production 371 kt. Management (15-Jul-2026): FY27 volumes 'at the same level' as FY26, H2 better than H1; MENA shipments suspended since Mar-2026 (Saudi 0.6 Mt job-work order on hold), Abu Dhabi DI plant limited to trucking range (34 kt in Q1FY27 vs 48 kt in Q4FY26). FY27E +0.7%; FY28E +9% (part of the deferred export book ships, domestic water recovers from a low base; still below FY24-25's ~Rs17,300 cr); FY29E +8% (first months of the Abu Dhabi seamless plant, COD guided in FY29)."
+   },
+   {
+    "key": "pellets",
+    "name": "Iron-ore pellets (Bhilwara, external sales)",
+    "fy26": 1479,
+    "values": [
+     1350,
+     1450,
+     1500
+    ],
+    "_why": "Pellet sales 1,650 kt (FY25), 1,456 kt (FY26), 282 kt in Q1FY27 (222 kt in Q1FY26). FY25 pellet revenue Rs1,787 cr. FY27E -9%, then a modest recovery."
+   },
+   {
+    "key": "others",
+    "name": "Others (precision stainless strips at Jindal Metals & Alloys, BPO, services)",
+    "fy26": 1099,
+    "values": [
+     1130,
+     1180,
+     1230
+    ],
+    "_why": "Rs334 cr (FY25) to Rs1,099 cr (FY26) as the 'others' line widened (AR FY26 note 42(b)); Jindal Metals & Alloys revenue Rs377 cr (FY26, note 50). ~+3-4% a year."
+   },
+   {
+    "key": "otherop",
+    "name": "Other operating revenue (export incentives, scrap)",
+    "fy26": 619,
+    "values": [
+     620,
+     670,
+     720
+    ],
+    "_why": "Balancing item between Screener revenue and the product lines in FY26; grows with pipe revenue."
+   }
+  ]
+ },
+ "segments": [
+  {
+   "key": "pipes",
+   "name": "Pipes and pellets (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "operating EBITDA",
+   "base": 17895,
+   "growth": [
+    0.0279,
+    8.5475,
+    7.4112
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    10.3,
+    13,
+    13.5
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "From the business-line build: Rs17,900 / 19,430 / 20,870 cr. FY27E flat (volume guidance); FY28-29E +8.5% / +7.4% as exports resume and domestic water orders recover; still below the FY24-25 revenue of ~Rs20,900 cr until FY29E.",
+   "_marginWhy": "Operating EBITDA excl. other income (Screener basis): 11% (FY22), 9% (FY23), 16% (FY24), 17% (FY25), 12.5% (FY26; 13.3% before the Rs156 cr Jindal ITF write-off), 10.3% in Q4FY26 and 8.8% in Q1FY27. Management (15-Jul-2026): Q2 'may also be similar', H2 better than H1; utilisation ~60-65%; DI over-capacity in India. FY27E 10.3% (H1 ~9%, H2 ~11.5%); FY28E 13.0% and FY29E 13.5%: halfway between the FY20-26 median (12%) and FY26 before the write-off (13.3%), rising as exports resume and plants refill; we do not assume a return to FY24-25's 16-17% (export-heavy mix, full plants), which is what the street models (Arihant 16.9% FY28E)."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None (single segment)",
+ "_unallocWhy": "Single-segment model: consolidated operating EBITDA is the segment EBITDA.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1350,
+  1850,
+  1050
+ ],
+ "_capexWhy": "India: Rs500-600 cr in FY27 and Rs400-500 cr in FY28 (management, 28-Apr-2026; FY26 capex ~Rs800 cr, Screener cash-flow investing outflow Rs947 cr); no new Indian capacity (15-Jul-2026). Abu Dhabi seamless plant (300 ktpa, ~US$300 mn, 100% subsidiary, COD in FY29; LCs opened and advances paid): ~Rs2,800 cr at ~Rs94/US$, phased Rs800 / 1,400 / 600 cr. The Saudi SAW JV (51%, Jindal Saw and Buhur Altavision) is a joint venture, equity-accounted: its capex is outside consolidated capex; our equity contribution is not disclosed (gap).",
+ "depRateOnGrossBlock": 4.2,
+ "_depWhy": "FY26 depreciation Rs630 cr; Q1FY27 Rs164 cr (~Rs656 cr a year). The engine depreciates capex at once (CWIP held flat), so Abu Dhabi spending is depreciated before the plant runs (from FY29); 4.2% of gross block gives ~Rs670 / 735 / 800 cr, a little above the run-rate for that reason.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Jindal Saw is net-debt (company net institutional debt Rs2,528 cr at Mar-2026, Rs2,472 cr at Jun-2026), so no treasury yield is applied; recurring other income is in otherIncome.",
+ "otherIncome": [
+  100,
+  105,
+  110
+ ],
+ "_otherIncomeWhy": "Screener other income (incl. the share of the Jindal Hunting JV): Rs155 cr (FY23), Rs162 cr (FY24), Rs130 cr (FY25), Rs97 cr (FY26), Rs24 cr in Q1FY27 (Jindal Hunting made its first loss, Rs5.3 cr, during the API suspension). Rs100 / 105 / 110 cr.",
+ "interest": [
+  440,
+  470,
+  520
+ ],
+ "_interestWhy": "Rs623 cr (FY25), Rs620 cr (FY26, incl. FX losses: Rs48 cr in Q4FY26 alone as the rupee fell from 88.88 to 94.84), Rs108 cr in Q1FY27; management: ~Rs70-75 cr a quarter on working capital and term loans when the rupee is stable (15-Jul-2026). FY27E Rs440 cr; term debt rises from ~Rs500 cr to ~Rs3,500 cr as the Middle East projects are built (management), part capitalised during construction: Rs470 / 520 cr.",
+ "taxRate": [
+  20,
+  22.5,
+  22.9
+ ],
+ "_taxWhy": "Tax plus minorities as % of PBT (engine has no minority line). Statutory ~25.2%; consolidated 26% before minorities (losses at Jindal ITF get no tax credit). Minorities are negative: the 43.58% outside holders of Jindal ITF absorb ~Rs50 cr a year of its losses (Q1FY27: profit to owners Rs104 cr vs Rs91 cr). Each year = (26% x PBT - Rs50 cr) / PBT on our PBT: 20.0% / 22.5% / 22.9% (checked in JINDALSAW.ctx.js).",
+ "payout": [
+  19,
+  12,
+  10
+ ],
+ "_payoutWhy": "Dividend Rs2 a share for FY25 and FY26 (Rs128 cr; 13% of FY26 profit to owners). We assume Rs2 a share continues: ~19% / 12% / 10% of our EPS.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 12,
+  "fadeCapexPctTo": 3.5,
+  "depPctOfSales": 3.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Jindal Saw carries net debt, so beta is set so the rate equals our WACC: cost of equity ~13.1% (beta 1.1, a cyclical project business), post-tax cost of debt ~7% (finance cost ~Rs440 cr on ~Rs4,700 cr of borrowings = ~9.4%, x (1-25%)), debt ~23% of capital at the 30-Sep-2026 market value -> WACC ~11.7%; beta 0.95 gives 12.2%, rounded up for the Middle East execution risk.",
+  "_tgWhy": "5%: bottom of the house range; pipe demand follows oil, gas and water capex cycles.",
+  "_fadeGrowthWhy": "Revenue growth fades to 6% by FY37.",
+  "_fadeMarginWhy": "EBITDA margin fades to 12%, the FY20-26 median of Screener-basis margins (13, 12, 11, 9, 16, 17, 12%).",
+  "_fadeCapexWhy": "Capex fades to 3.5% of revenue (FY22-26 Screener investing outflow averaged ~4% of revenue incl. acquisitions)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The Strait of Hormuz reopens in H2FY27, the 0.6 Mt Saudi job-work order and the deferred MENA exports ship, Jal Jeevan Mission 2.0 releases funds, and seamless volumes recover to 70-80 kt a quarter after the API reinstatement.",
+   "fadeMarginTo": 14,
+   "segments": {
+    "pipes": {
+     "growthDelta": 4,
+     "marginDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The MENA disruption lasts into FY28, domestic DI over-capacity keeps prices down, and the Abu Dhabi project adds debt before it adds profit.",
+   "fadeMarginTo": 10,
+   "segments": {
+    "pipes": {
+     "growthDelta": -5,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Pipes and pellets (consolidated operating EBITDA)",
+    "seg": "pipes",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E operating EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 6,
+     "bull": 6,
+     "bear": 4.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = price x 63.95 cr shares + Screener borrowings less cash and investments at the last published year-end; forward Screener operating EBITDA, our FY27-29E for recent dates; no trough year under the rule): median 5.6x, x the steel-pipe peers' EV/EBITDA move vs five-year medians (Welspun Corp +119.4%, Maharashtra Seamless +28.2%, Ratnamani Metals +5.5%, APL Apollo Tubes −5.8%, Man Industries +98.4%, Surya Roshni −13.5%, Hi-Tech Pipes −28.0%; median +5.5%; Jindal Saw itself excluded) = 5.9x -> 6x (bull 6x; bear 4.5x = 25th percentile 4.4x x move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and investments at book (incl. the Jindal Hunting and Saudi JVs)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities with positive book value (Mar-26)",
+    "adj": {
+     "base": -80,
+     "bull": -80,
+     "bear": -80
+    },
+    "metricLabel": "Jindal Metals & Alloys (19.29% outside; NCI ₹52.6 cr) and others (₹27 cr); the negative NCI of Jindal ITF (−₹371.7 cr) is not added back",
+    "note": "AR FY26 consolidated balance sheet: total NCI −₹291.5 cr, of which Jindal ITF −₹371.7 cr (note 50). Outside holders of Jindal ITF do not owe the group its losses, so we give no credit for the negative balance (PLAYBOOK §7c: deduct minorities in parts valued at 100%)."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Jindal Saw: Elara 6.5x FY28E EV/EBITDA (28-Apr-2026); Sushil Finance 3.5x EV/EBITDA with 8x P/E (Dec-2025); Arihant uses a DCF. Consolidated operating EBITDA on Sep-28E x 6x, less net debt at Sep-27E (all Screener borrowings incl. leases) and positive minorities at book. Own one-year-forward EV/EBITDA since Apr-2021 (EV = price x 63.95 cr shares + Screener borrowings less cash and investments at the last published year-end; forward Screener operating EBITDA, our FY27-29E for recent dates; no trough year under the rule): median 5.6x, x the steel-pipe peers' EV/EBITDA move vs five-year medians (Welspun Corp +119.4%, Maharashtra Seamless +28.2%, Ratnamani Metals +5.5%, APL Apollo Tubes −5.8%, Man Industries +98.4%, Surya Roshni −13.5%, Hi-Tech Pipes −28.0%; median +5.5%; Jindal Saw itself excluded) = 5.9x -> 6x (bull 6x; bear 4.5x = 25th percentile 4.4x x move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7.5,
+      "bull": 7.5,
+      "bear": 4
+     },
+     "why": "Cross-check: house forwardMedian (one-year-forward P/E since Apr-2021 on reported EPS to owners; FY27 dates left out as a trough): 6.0x, x the peers' P/E move vs five-year medians (Welspun Corp +77.7%, Maharashtra Seamless +36.7%, Ratnamani Metals +23.2%, APL Apollo Tubes −9.7%, Man Industries +109.4%, Surya Roshni −4.3%, Hi-Tech Pipes −23.1%; median +23.2%) = 7.4x -> 7.5x Sep-28E EPS. Bear = 25th percentile 3.1x x move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at ~12.2% (WACC via beta), terminal growth 5%, EBITDA margin fading to the 12% FY20-26 median; less net debt at Mar-27E."
+    }
+   ]
+  }
+ }
+}
