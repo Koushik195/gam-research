@@ -98,7 +98,7 @@ function rewrite(src, name) {
   // Quarterly Movement: rebuilt from the models for the exported companies only (held or unchecked reports stay off).
   if (fs.existsSync(path.join(PUB, 'quarterly.html')) && !NEWPUB.includes('quarterly.html')) {
     const QM = require('./quarterly-movement.js');
-    const D = QM.build();
+    const D = QM.build({ include: syms });
     D.companies = D.companies.filter(c => syms.includes(c.sym));
     D.behind = D.behind.filter(s => syms.includes(s));
     write('static/quarterly-movement.json', JSON.stringify(D));

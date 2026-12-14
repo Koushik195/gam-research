@@ -38,6 +38,38 @@ function workSplitSectors() {
   return out;
 }
 
+// NSE industry -> NSE sector, for companies outside the Nifty 500 headings (Screener's sector path now
+// leads with index names; the NSE industry sits further down the raw list).
+const IND = {
+  'Automobiles': 'Automobile and Auto Components', 'Auto Components': 'Automobile and Auto Components',
+  'Aerospace & Defense': 'Capital Goods', 'Agricultural, Commercial & Construction Vehicles': 'Capital Goods',
+  'Electrical Equipment': 'Capital Goods', 'Industrial Manufacturing': 'Capital Goods', 'Industrial Products': 'Capital Goods',
+  'Chemicals & Petrochemicals': 'Chemicals', 'Fertilizers & Agrochemicals': 'Chemicals', 'Construction': 'Construction',
+  'Cement & Cement Products': 'Construction Materials', 'Other Construction Materials': 'Construction Materials',
+  'Consumer Durables': 'Consumer Durables', 'Leisure Services': 'Consumer Services', 'Other Consumer Services': 'Consumer Services',
+  'Retailing': 'Consumer Services', 'Diversified': 'Diversified',
+  'Agricultural Food & other Products': 'Fast Moving Consumer Goods', 'Beverages': 'Fast Moving Consumer Goods',
+  'Cigarettes & Tobacco Products': 'Fast Moving Consumer Goods', 'Diversified FMCG': 'Fast Moving Consumer Goods',
+  'Food Products': 'Fast Moving Consumer Goods', 'Household Products': 'Fast Moving Consumer Goods', 'Personal Products': 'Fast Moving Consumer Goods',
+  'Banks': 'Financial Services', 'Capital Markets': 'Financial Services', 'Finance': 'Financial Services',
+  'Financial Technology (Fintech)': 'Financial Services', 'Insurance': 'Financial Services',
+  'Paper, Forest & Jute Products': 'Forest Materials', 'Healthcare Equipment & Supplies': 'Healthcare',
+  'Healthcare Services': 'Healthcare', 'Pharmaceuticals & Biotechnology': 'Healthcare',
+  'IT - Hardware': 'Information Technology', 'IT - Services': 'Information Technology', 'IT - Software': 'Information Technology',
+  'Entertainment': 'Media, Entertainment & Publication', 'Media': 'Media, Entertainment & Publication',
+  'Printing & Publication': 'Media, Entertainment & Publication', 'Ferrous Metals': 'Metals & Mining',
+  'Metals & Minerals Trading': 'Metals & Mining', 'Minerals & Mining': 'Metals & Mining', 'Non - Ferrous Metals': 'Metals & Mining',
+  'Gas': 'Oil, Gas & Consumable Fuels', 'Oil': 'Oil, Gas & Consumable Fuels', 'Petroleum Products': 'Oil, Gas & Consumable Fuels',
+  'Consumable Fuels': 'Oil, Gas & Consumable Fuels', 'Power': 'Power', 'Realty': 'Realty',
+  'Commercial Services & Supplies': 'Services', 'Transport Infrastructure': 'Services', 'Transport Services': 'Services',
+  'Telecom - Equipment & Accessories': 'Telecommunication', 'Telecom - Services': 'Telecommunication',
+  'Textiles & Apparels': 'Textiles', 'Other Utilities': 'Utilities',
+};
+function industrySector(sym) {
+  const sp = (readJson(path.join(DATA, 'raw', sym, 'screener.json'))?.sectorPath || []).map(x => x?.name || x);
+  return sp.find(x => NSE.includes(x)) || IND[sp.find(x => IND[x])] || null;
+}
+
 // Quarter columns, latest first: month key "2026-06" -> { label "Q1FY27", fy "FY27", q "Q1" }.
 const ym = (y, m) => `${y}-${String(m).padStart(2, '0')}`;
 function quarterInfo(key) {
@@ -57,9 +89,29 @@ function growth(cur, prev) {
   return cur > 0 ? 'LP' : 'LL';
 }
 
-function build() {
+// Sector (macro) figures: aggregate YoY growth = sum over the companies that report both quarters of this
+// quarter's figure vs the same companies' figure a year earlier (how brokers report sector growth, so the big
+// companies weigh most); aggregate margin = summed operating profit / summed revenue.
+const num = v => typeof v === 'number' && isFinite(v);
+function aggregate(list, quarters) {
+  const g = k => quarters.map(c => {
+    const p = list.filter(r => num(r.at[c.key]?.[k]) && num(r.at[back(c.key, 12)]?.[k]));
+    return p.length ? growth(p.reduce((a, r) => a + r.at[c.key][k], 0), p.reduce((a, r) => a + r.at[back(c.key, 12)][k], 0)) : null;
+  });
+  const opm = quarters.map(c => {
+    const p = list.filter(r => num(r.at[c.key]?.sales) && num(r.at[c.key]?.ebitda));
+    const s = p.reduce((a, r) => a + r.at[c.key].sales, 0);
+    return s > 0 ? Math.round(p.reduce((a, r) => a + r.at[c.key].ebitda, 0) / s * 1000) / 10 : null;
+  });
+  const cnt = quarters.map(c => list.filter(r => num(r.at[c.key]?.sales) && num(r.at[back(c.key, 12)]?.sales)).length);
+  return { n: list.length, cnt, mcap: list.reduce((a, r) => a + (r.mcap || 0), 0), rev: g('sales'), ebitda: g('ebitda'), pat: g('pat'), opm };
+}
+
+// opts.include: only these symbols (the website export passes the companies it publishes).
+function build(opts = {}) {
   const WS = workSplitSectors();
-  const syms = fs.readdirSync(path.join(DATA, 'raw')).filter(s => readJson(path.join(DATA, 'raw', s, 'research', 'history.json'))?.events?.length);
+  const inc = opts.include ? new Set(opts.include) : null;
+  const syms = fs.readdirSync(path.join(DATA, 'raw')).filter(s => (!inc || inc.has(s)) && readJson(path.join(DATA, 'raw', s, 'research', 'history.json'))?.events?.length);
   const latestCounts = {};
   const rows = [];
   for (const sym of syms) {
@@ -75,7 +127,7 @@ function build() {
     latestCounts[last] = (latestCounts[last] || 0) + 1;
     const sp = (M.meta?.sectorPath || []).map(x => x?.name || x);
     rows.push({ sym, name: M.meta?.name || sym, at,
-      sector: sp.find(x => NSE.includes(x)) || WS[sym] || sp.at(-1) || 'Other',
+      sector: sp.find(x => NSE.includes(x)) || WS[sym] || industrySector(sym) || 'Other',
       rating: M.coverage?.rating || null, mcap: M.meta?.marketCap ?? null });
   }
   // The latest quarter most companies have (the reports' basis quarter).
@@ -86,6 +138,8 @@ function build() {
     const opm = quarters.map(c => { const v = r.at[c.key]; return v && v.sales > 0 && v.ebitda != null ? Math.round(v.ebitda / v.sales * 1000) / 10 : null; });
     return { sym: r.sym, name: r.name, sector: r.sector, rating: r.rating, mcap: r.mcap, rev: g('sales'), ebitda: g('ebitda'), pat: g('pat'), opm };
   }).sort((a, b) => a.sector.localeCompare(b.sector) || a.name.localeCompare(b.name));
+  const sectors = [...new Set(rows.map(r => r.sector))].sort()
+    .map(s => ({ sector: s, ...aggregate(rows.filter(r => r.sector === s), quarters) }));
   return {
     built: new Date().toISOString(), asOf: '2026-09-30', latest: quarterInfo(latest).label,
     behind: rows.filter(r => !r.at[latest]).map(r => r.sym),
@@ -96,6 +150,8 @@ function build() {
       { id: 'pat', title: 'PAT growth', sheet: 'Quarterly PAT Growth', kind: 'growth' },
       { id: 'opm', title: 'Operating margin', sheet: 'Quarterly Profit Margin', kind: 'level' },
     ],
+    all: aggregate(rows, quarters),
+    sectors,
     companies,
   };
 }
@@ -105,44 +161,72 @@ module.exports = { build, growth, quarterInfo, writeXlsx };
 // Excel in the template layout: row 1 the FY over its quarters (merged), row 2 S.No | Companies | Sector |
 // quarters (latest first); one row per company; % format; red-yellow-green colour scale on each row.
 const CODE = { LP: 'L→P', PL: 'P→L', LL: 'L→L' };
+const bold = { bold: true, size: 11, name: 'Calibri' };
+// Row r: FY over its quarters (merged); row r+1: the quarters. Quarter columns start at c0.
+function quarterHeader(ws, D, r, c0) {
+  D.quarters.forEach((q, i) => { const c = ws.getCell(r + 1, c0 + i); c.value = q.q; c.font = bold; c.alignment = { horizontal: 'center' }; });
+  let i = 0;
+  while (i < D.quarters.length) {
+    let j = i;
+    while (j + 1 < D.quarters.length && D.quarters[j + 1].fy === D.quarters[i].fy) j++;
+    if (j > i) ws.mergeCells(r, c0 + i, r, c0 + j);
+    const c = ws.getCell(r, c0 + i);
+    c.value = D.quarters[i].fy; c.font = bold; c.alignment = { horizontal: 'center' };
+    i = j + 1;
+  }
+}
+function valueRow(ws, D, row, c0, vals) {
+  vals.forEach((v, k) => {
+    const c = ws.getCell(row, c0 + k);
+    if (typeof v === 'number') { c.value = v / 100; c.numFmt = '0%'; }
+    else if (v) { c.value = CODE[v] || v; c.alignment = { horizontal: 'center' }; c.font = { color: { argb: 'FF6B7280' } }; }
+  });
+  const ref = `${ws.getColumn(c0).letter}${row}:${ws.getColumn(c0 + D.quarters.length - 1).letter}${row}`;
+  ws.addConditionalFormatting({ ref, rules: [{ type: 'colorScale', priority: 1,
+    cfvo: [{ type: 'min' }, { type: 'percentile', value: 50 }, { type: 'max' }],
+    color: [{ argb: 'FFF8696B' }, { argb: 'FFFFEB84' }, { argb: 'FF63BE7B' }] }] });
+}
+// Macro first: one block per metric, sectors down (all companies on top), quarters across.
+function sectorSheet(wb, D) {
+  const ws = wb.addWorksheet('Sector Summary', { views: [{ state: 'frozen', xSplit: 3 }] });
+  ws.getColumn(1).width = 6; ws.getColumn(2).width = 36; ws.getColumn(3).width = 11;
+  const c0 = 4;
+  D.quarters.forEach((_, i) => { ws.getColumn(c0 + i).width = 9; });
+  let r = 1;
+  for (const m of D.metrics) {
+    const t = ws.getCell(r, 1);
+    t.value = `${m.title}${m.kind === 'growth' ? ' (YoY, aggregate: sum of companies vs the same companies a year earlier)' : ' (aggregate: summed operating profit / summed revenue)'}`;
+    t.font = { bold: true, size: 12, color: { argb: 'FF1F3A5F' } };
+    quarterHeader(ws, D, r + 1, c0);
+    ['S.No', 'Sector', 'Companies'].forEach((x, k) => { ws.getCell(r + 2, k + 1).value = x; ws.getCell(r + 2, k + 1).font = bold; });
+    let row = r + 3;
+    ws.getCell(row, 2).value = 'All companies'; ws.getCell(row, 2).font = bold; ws.getCell(row, 3).value = D.all.n;
+    valueRow(ws, D, row, c0, D.all[m.id]);
+    D.sectors.forEach((s, k) => {
+      row++;
+      ws.getCell(row, 1).value = k + 1; ws.getCell(row, 2).value = s.sector; ws.getCell(row, 3).value = s.n;
+      valueRow(ws, D, row, c0, s[m.id]);
+    });
+    r = row + 3;
+  }
+}
 async function writeXlsx(D, file) {
   const wb = new ExcelJS.Workbook();
   wb.creator = 'GAM Research';
-  const bold = { bold: true, size: 11, name: 'Calibri' };
+  if (D.sectors) sectorSheet(wb, D);
   for (const m of D.metrics) {
     const ws = wb.addWorksheet(m.sheet, { views: [{ state: 'frozen', xSplit: 3, ySplit: 2 }] });
     ws.getColumn(1).width = 6; ws.getColumn(2).width = 34; ws.getColumn(3).width = 30;
     const c0 = 4;
-    D.quarters.forEach((q, i) => {
-      ws.getColumn(c0 + i).width = 9;
-      ws.getCell(2, c0 + i).value = q.q;
-      ws.getCell(2, c0 + i).font = bold; ws.getCell(2, c0 + i).alignment = { horizontal: 'center' };
-    });
-    // FY header over its quarters
-    let i = 0;
-    while (i < D.quarters.length) {
-      let j = i;
-      while (j + 1 < D.quarters.length && D.quarters[j + 1].fy === D.quarters[i].fy) j++;
-      if (j > i) ws.mergeCells(1, c0 + i, 1, c0 + j);
-      const c = ws.getCell(1, c0 + i);
-      c.value = D.quarters[i].fy; c.font = bold; c.alignment = { horizontal: 'center' };
-      i = j + 1;
-    }
+    D.quarters.forEach((_, i) => { ws.getColumn(c0 + i).width = 9; });
+    quarterHeader(ws, D, 1, c0);
     ['S.No', 'Companies', 'Sector'].forEach((t, k) => { ws.getCell(2, k + 1).value = t; ws.getCell(2, k + 1).font = bold; });
     D.companies.forEach((co, r) => {
       const row = r + 3;
       ws.getCell(row, 1).value = r + 1;
       ws.getCell(row, 2).value = co.name;
       ws.getCell(row, 3).value = co.sector;
-      co[m.id].forEach((v, k) => {
-        const c = ws.getCell(row, c0 + k);
-        if (typeof v === 'number') { c.value = v / 100; c.numFmt = '0%'; }
-        else if (v) { c.value = CODE[v] || v; c.alignment = { horizontal: 'center' }; c.font = { color: { argb: 'FF6B7280' } }; }
-      });
-      const ref = `${ws.getColumn(c0).letter}${row}:${ws.getColumn(c0 + D.quarters.length - 1).letter}${row}`;
-      ws.addConditionalFormatting({ ref, rules: [{ type: 'colorScale', priority: 1,
-        cfvo: [{ type: 'min' }, { type: 'percentile', value: 50 }, { type: 'max' }],
-        color: [{ argb: 'FFF8696B' }, { argb: 'FFFFEB84' }, { argb: 'FF63BE7B' }] }] });
+      valueRow(ws, D, row, c0, co[m.id]);
     });
   }
   const n = wb.addWorksheet('Notes');
@@ -153,6 +237,7 @@ async function writeXlsx(D, file) {
     'Growth is year on year: each quarter against the same quarter a year earlier. Revenue = Screener "Sales" (lenders: total revenue).',
     'Operating profit = Screener "Operating Profit" (EBITDA before other income; lenders: financing profit). PAT = reported net profit, including exceptional items.',
     'Operating margin = operating profit / revenue.',
+    'Sector Summary (macro view): a sector\'s growth is the sum of its companies\' figure this quarter vs the same companies\' sum a year earlier (only companies that report both quarters), so larger companies weigh more. Sector margin = summed operating profit / summed revenue.',
     'L→P: loss a year ago, profit now. P→L: profit a year ago, loss now. L→L: loss in both. No % is shown when the year-ago figure is a loss.',
     'Colours: red (lowest) to yellow (middle) to green (highest) within each company row, as in the template.',
     `Built ${D.built.slice(0, 10)} from tools/quarterly-movement.js.`,

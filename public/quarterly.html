@@ -30,7 +30,18 @@
   table.qt td.code { text-align: center; color: #6b7280; font-size: 11.5px; }
   table.qt .stick { position: sticky; left: 0; background: #fff; z-index: 1; }
   table.qt th.stick { z-index: 3; background: var(--navy); }
-  table.qt td.n { color: var(--muted); text-align: right; width: 34px; }
+  table.qt td.n { color: var(--muted); text-align: right; width: 34px; min-width: 34px; box-sizing: border-box; }
+  table.qt .c0, table.qt td.n.stick { left: 0; }
+  table.qt .c1, table.qt td.co.stick { left: 34px; }
+  table.qt tr.secrow td { background: var(--paper); font-weight: 700; color: var(--navy); border-top: 2px solid var(--line); cursor: pointer; }
+  table.qt tr.secrow td.stick { background: var(--paper); }
+  table.qt tr.secrow:hover td.co { text-decoration: underline; }
+  table.qt tr.secrow td.tog { color: var(--navy); font-size: 13px; text-align: center; }
+  table.qt tr.secrow .cnt { color: var(--muted); font-weight: 400; font-size: 11.5px; margin-left: 4px; }
+  table.qt tr.med td { color: var(--muted); font-style: italic; font-size: 12px; }
+  table.qt tr.med td.co { padding-left: 22px; }
+  table.qt tr.co.sub td.co { padding-left: 22px; }
+  button.lnk { background: none; border: 0; padding: 0; color: var(--navy3); font-size: 13px; cursor: pointer; text-decoration: underline; }
   table.qt td.co a { color: var(--navy3); text-decoration: none; font-weight: 600; }
   table.qt td.co a:hover { text-decoration: underline; }
   table.qt td.co .sec { color: var(--muted); font-size: 11px; margin-left: 6px; }
@@ -62,15 +73,24 @@
   <div class="ctl">
     <input type="search" id="q" placeholder="Search company or symbol">
     <label>Sector <select id="sector"><option value="">All sectors</option></select></label>
+    <label>View <select id="view">
+      <option value="sectors">Sectors first, then companies</option>
+      <option value="grouped">All companies, grouped by sector</option>
+      <option value="flat">All companies, one list</option>
+    </select></label>
+    <label class="only-sec">Sector figure <select id="stat">
+      <option value="agg">Aggregate (sum of companies)</option>
+      <option value="med">Median company</option>
+    </select></label>
     <label>Sort <select id="sort">
-      <option value="name">Company A–Z</option>
-      <option value="latestDesc">Latest quarter: highest first</option>
+      <option value="latestDesc" selected>Latest quarter: highest first</option>
       <option value="latestAsc">Latest quarter: lowest first</option>
+      <option value="name">Name A–Z</option>
       <option value="mcap">Market cap: largest first</option>
     </select></label>
-    <label><input type="checkbox" id="group" checked> Group by sector</label>
+    <span class="only-sec"><button class="lnk" id="openAll" type="button">Expand all</button> · <button class="lnk" id="closeAll" type="button">Collapse all</button></span>
     <label>Colours <select id="colour">
-      <option value="row">Within each company (as in template)</option>
+      <option value="row">Within each row (as in template)</option>
       <option value="fixed">Same scale for every company</option>
     </select></label>
     <span class="legend"><i></i><span id="legendTxt">low → high</span></span>
