@@ -1,0 +1,75 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "structure": "A freight wagon is a steel fabrication worth Rs35-40 lakh. Two groups buy it: Indian Railways, through large tenders every few years that are split among the private makers (Titagarh, Jupiter, Texmaco and a few smaller ones), and private companies (steel, cement, logistics, car makers) that order a few rakes at a time. The 2022 tender for about one lakh wagons (~Rs32,000 cr) produced the FY23-25 boom. Jupiter had only ~2,000 Railways wagons left to deliver at Mar-2026, and we found no report of the next large tender being floated by 30-Sep-2026.",
+  "economics": "The wagon maker earns ~12-14% EBITDA and has little say on price. The part that has held back output is the wheelset: Indian Railways supplies them to wagon makers from its own Rail Wheel Factory, and the rest is largely imported. In FY26 a shortage of wheelsets, above all for 25-tonne axle-load wagons, cut Jupiter's output by 37%. That is why both Jupiter (Odisha) and Titagarh with Ramkrishna Forgings (Chennai) are building forged-wheel plants. If both run, wheels will stop being scarce.",
+  "policy": "Union Budget FY27 set Railways capital spending at Rs2,93,030 cr (+10.5% on the FY26 revised estimate), of which Rs2,78,030 cr is budget support (PRS India). Freight loading was 1,670 mt in FY26 (+3.25%) against a target of 3,000 mt. Press reports in May-2026 (Mint, via Angel One) said the Railways was preparing a ~Rs40,000 cr tender for about one lakh wagons over three to four years, 35,000-40,000 a year. Jupiter's management expected it 'within the next 2 quarters' in June 2026 and gave no date in August.",
+  "src": "AR FY26 MD&A; PRS India, Demand for Grants 2026-27 (Railways); Angel One (25-May-2026); Q4FY26 and Q1FY27 calls"
+ },
+ "peers": {
+  "set": ["RITES","CONCOR","IRCON","RVNL","RAILTEL"],
+  "setSrc": "Same base set as the Titagarh report (TITAGARH.ctx.js): the natural rolling-stock names (Titagarh, Texmaco, BEML) are all distorted, so the set is widened to the listed railway names.",
+  "excluded": {
+   "TITAGARH": "losses to FY22, then one-off Firema write-offs in FY25-26",
+   "TEXRAIL": "near-zero EPS (Rs0.51-0.81) in FY21-23: P/E up to 141x inside the window",
+   "BEML": "FY26 EPS Rs17.0 against Rs35.1 in FY25"
+  },
+  "capGoods": ["CGPOWER","THERMAX","LT","CUMMINSIND","KPIL","TRITURBINE"],
+  "rolling": ["TITAGARH","TEXRAIL","BEML"]
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": {"promoter":68.31,"fii":3.47,"dii":0.79,"public":27.43},
+  "shareholders": 383497,
+  "promoters": [["Karisma Goods (Lohia family)","20.96%"],["Tatravagonka a.s. (Slovakia)","19.24%"],["Jupiter Metal Spring","10.15%"],["Anish Consultants & Credits","3.59%"],["Murari Lal Lohia (and HUF)","5.28%"],["Jupiter Forging & Steel","3.50%"],["Vikash and Vivek Lohia","4.49%"],["Other family and group holders","~1.1%"]],
+  "note": "The promoter stake fell from 74.62% (Mar-2023) to 68.31% (Jun-2026) only because new shares were issued; the promoters' own share count did not fall, and Tatravagonka's rose when it converted 28.72 lakh warrants at Rs470 in Dec-2025, well above the market price.",
+  "src": "AR FY26 note 20 (holdings at Mar-2026); Screener.in shareholding (Jun-2026)"
+ },
+ "moat": [
+  ["Scale in wagons","Medium","One of three large private makers; ~1,000 wagons a month of capacity, 8,718 built in FY25. But orders are won on price in open tenders"],
+  ["Making its own parts","Medium","Bogies, couplers, draft gear, brake discs, wheelsets (JTRWF) and now freight brakes (Stone India, approved by the Railways' research body RDSO). It lifts margin per wagon, but did not prevent the FY26 wheel shortage"],
+  ["Forged wheels (Odisha)","Potentially strong","First private integrated wheel plant with a 10-year off-take from Tatravagonka and Lucchini's know-how. Not yet built; Titagarh-Ramkrishna should start earlier"],
+  ["Private customers","Medium","~80% of wagons on order are for private buyers; repeat orders from JSW. Smaller, lumpier orders than the Railways'"],
+  ["Pricing power","Weak","EBITDA margin fell from 14.6% (FY25) to 12.4% (FY26) and 9.7% (Q1FY27) as volumes dropped and material cost rose to 74% of revenue"]
+ ],
+ "stockEvents": [["2022-05","Merger effective; shares ~Rs57"],["2023-12","QIP at Rs315"],["2024-07","Peak weekly close Rs730 (5-Jul-2024); QIP at Rs655.50 a week later"],["2025-12","Warrants converted at Rs470; shares ~Rs340"],["2026-09-30","Close Rs233.12 (NSE)"]],
+ "conflicts": [
+  "Odisha plant cost: Rs2,500 cr (calls to Jun-2026), Rs2,600 cr (Q1FY27 call), Rs3,000 cr (AR FY26). We use Rs2,600 cr.",
+  "FY26 EBITDA: company Rs362.6 cr (before JV losses) vs Screener Rs354 cr (after them). Margins in our model are on Screener's basis.",
+  "FY21-22 EPS: Screener Rs5.97 / Rs5.55 on 8.95 cr pre-merger shares; AR FY22 Rs1.49 / Rs1.28 on weighted post-merger shares. We restate to Rs1.38 / Rs1.29 on 38.74 cr shares.",
+  "FY26 dividend payout: Screener 14%; Rs1 a share on EPS of Rs4.0 is 25%.",
+  "Odisha margin: 'over 20%' (May-2025 call), 18%+ (press), 'at least 50%' (one press transcript of the Q1FY27 call, probably an error). We use ~18%.",
+  "Order-book mix on the Q1FY27 call adds to ~Rs4,700 cr against Rs4,550 cr reported: the parts are rounded."
+ ],
+ "gaps": [
+  "Company primer (GAM NSE-750 site, refreshed 20-Jul-2026): used for orientation only, never cited.",
+  "No official Q1FY27 call transcript was found; we use two press write-ups (Investing.com, 18-Aug-2026).",
+  "CRISIL's rating page blocks automated access and the exchange's QIP monitoring-agency reports did not load, so neither was read. Ratings are from the annual report (CRISIL AA-/Stable, Acuite AA/Stable).",
+  "Brokers: Jefferies' and Antique's notes were read through press reports, so their full EPS tables are missing; implied EPS is our arithmetic.",
+  "JTRWF's balance sheet after the Lucchini/SIMEST deal and the completion of that deal were not disclosed by 30-Sep-2026.",
+  "The split of intercompany sales by subsidiary is not disclosed; our Rs182 cr elimination for FY26 is derived."
+ ],
+ "street": {
+  "brokers": [
+   {"broker":"Jefferies","date":"2026-08-19","rating":"Underperform","tp":185,"prior":210,"method":"P/E","multiple":"24x","on":"Sep-28E EPS (core) + wheel JV at 3.5x book","thesis":"Core business at 24x Sep-28E EPS plus the wheel plant at 3.5x the money invested. EPS cut 6-20% for FY27-29E after Q1; EPS growth 23% a year over FY26-30E; stock at 43x Sep-27E EPS; 68% of FY28E EBITDA still from wagons.","src":"https://www.businesstoday.in/markets/stocks/story/jupiter-wagons-jefferies-cuts-railway-stocks-target-sees-27-downside-heres-why-550059-2026-08-19"},
+   {"broker":"Antique","date":"2026-06-02","rating":"Hold","tp":264,"prior":272,"method":"P/E","multiple":"26x","on":"FY28E EPS","eps":{"FY28E":10.15},"epsDerived":true,"thesis":"Weak Q4 and no Railways tender; 26x FY28E EPS (implies EPS of ~Rs10.2).","src":"https://www.businesstoday.in/markets/stocks/story/jupiter-wagons-vs-titagarh-rail-which-railway-stock-to-buy-12-month-targets-534441-2026-06-02"}
+  ],
+  "older": [
+   ["Jefferies","Underperform",210,"After Q4FY26 (Jun-2026); replaced by Rs185"],
+   ["Jefferies","Underperform",200,"6-Apr-2026 initiation: 20x Mar-28E EPS + wheel JV at 3.5x book"],
+   ["Dalal & Broacha","Neutral",306,"18-Nov-2025: 30x FY27E EPS of Rs10.2"],
+   ["Systematix","Buy",430,"13-Aug-2025: 35x (cut from 40x); FY28E EPS Rs12.3"],
+   ["Antique","n.d.",431,"May-2025, before the FY26 slump"]
+  ],
+  "summary": "Only two brokers had a dated view after the FY26 results that still stood on 30-Sep-2026: Jefferies (Underperform, Rs185) and Antique (Hold, Rs264). Neither says buy. Both value Jupiter on P/E: 24x Sep-28E plus the wheel plant at 3.5x book, and 26x FY28E. The median target is Rs225, just below the market. A year earlier the same stock had targets of Rs430-517 on EPS of Rs10-12 for FY27-28; those estimates have been roughly halved.",
+  "src": "Business Today (2-Jun and 19-Aug-2026); Dalal & Broacha (18-Nov-2025); press reports as dated"
+ },
+ "critiques": [
+  ["The order book has shrunk for nine quarters","Rs7,102 cr (Mar-2024) to Rs4,550 cr (Jun-2026). New orders were Rs475 cr in Q1FY27 against revenue of Rs671 cr."],
+  ["Guidance has been far off","FY26: ~10,000 wagons guided, 5,498 made. JEM: Rs100 cr guided, Rs36 cr made. The FY28 revenue target of Rs8,000-10,000 cr moved to 2030."],
+  ["Odisha adds cost before profit","~Rs2,600 cr, 65% borrowed. In its first full year we estimate that depreciation and interest take almost all of the plant's EBITDA."],
+  ["A quarter of the wheel profit now belongs to others","Lucchini and SIMEST get 25% of JTRWF for ~Rs290 cr, which values the whole of it at ~Rs1,160 cr after the money: useful know-how and cash, at about 1x the equity being invested."],
+  ["The new businesses lose money","JEM and Stone India lost Rs54 cr together in FY26, and the Dako brake JV Rs28 cr (half is Jupiter's share)."]
+ ]
+}
