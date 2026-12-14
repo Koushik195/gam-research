@@ -1,0 +1,226 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "NTPC forecasts as of 30-Sep-2026 (Q1FY27 results basis). Consolidated; net profit attributable to owners (NTPC.patch.js). The engine has no minority or joint-venture lines: other income carries the share of JV profit (oiBuild) and taxRate is 'tax plus minorities' on PBT including that share (taxBuild); both are synced by NTPC.build.js and checked in NTPC.ctx.js. Forecasts carry no regulatory-deferral movements, prior-period tariff true-ups or tax-regime one-offs.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  6.5,
+  7,
+  7.5
+ ],
+ "_revenueWhy": "FY26 revenue Rs1,87,385 cr fell 0.4% (coal PLF 72.0% vs 77.4%, lower fuel cost passed through, ~Rs1,567 cr of fly-ash sales now shown gross). Q1FY27 +7.8% YoY (standalone coal PLF 76.7%, PVUNL unit 1 and Tehri PSP units added, NGEL revenue +63%). About 60% of revenue is fuel cost passed through, so revenue tracks generation and coal prices; capacity charges grow with commissioned regulated equity. FY27E +6.5%, FY28E +7%, FY29E +7.5% as 1.1/1.5/3.1 GW of thermal and ~8 GW a year of renewables are commissioned (company plan 9.6/10.0/11.5 GW; we assume ~85% delivery).",
+ "ebitdaMargin": [
+  32.6,
+  33.2,
+  33.8
+ ],
+ "_marginWhy": "Screener basis. FY26 29.6% (Q4FY26 carried Rs784 cr of exchange-rate variation recovered in sales and Rs478 cr of one-time provisions). Q1FY27 32.0%. Under cost-plus tariffs the fixed charge (return on equity grossed up for tax, depreciation, interest, O&M) rises as plants are commissioned while fuel is a pass-through, and the new tax regime (Sec 115BAA from FY26) lifts the tax gross-up in tariffs; NGEL (87% EBITDA margin) grows its share. FY27E 32.6%, FY28E 33.2%, FY29E 33.8% (bull +0.8 pt, bear -1.0 pt).",
+ "capex": [
+  58000,
+  66000,
+  72000
+ ],
+ "_capexWhy": "Consolidated cash capex (excludes JVs' own capex): FY26 Rs44,050 cr (Screener cash flow; group incl. JVs Rs49,068 cr). Plan: Rs1.08 lakh cr for FY26-27 group (Rs56,000 cr done in FY26), Rs5.97 lakh cr for FY28-32 (Rs1.19 lakh cr a year), with NGEL alone guiding Rs35,800 / 46,000 / 48,000 cr for FY27-29 (80:20 debt:equity, incl. its JVs). We take 58,000 / 66,000 / 72,000 (Q1FY27 group capex Rs11,591 cr; FY28-29 below the corporate plan's run-rate given transmission-constrained RE and slipping thermal units).",
+ "depRateOnGrossBlock": 4.25,
+ "_depWhy": "D&A / average gross block: FY26 Rs19,629 cr. The engine adds all capex to gross block (CWIP held flat), so the rate is set below the FY26 ratio so that D&A matches our build: FY27E ~Rs21,300 cr (Q1FY27 Rs5,234 cr a quarter plus new units), ~Rs23,800 cr in FY28E and ~Rs26,600 cr in FY29E.",
+ "treasuryYield": 0,
+ "_treasuryWhy": "NTPC has net debt (Rs2.39 lakh cr at Mar-26), so the engine's yield on positive net treasury never applies. Interest on bank deposits is built inside oiBuild instead.",
+ "otherIncome": [
+  4770,
+  4970,
+  5320
+ ],
+ "_otherIncomeWhy": "From parts (oiBuild, NTPC.build.js): AR FY26 note 43 other income Rs2,414 cr (deposit interest Rs441 cr, other interest Rs359 cr, income-tax refunds Rs347 cr, late-payment surcharge Rs551 cr, scrap/misc/write-backs/dividends Rs822 cr, less Rs105 cr transferred to construction) plus the share of JV profit (Rs2,864 cr in FY26, Rs628 cr in Q1FY27).",
+ "interest": [
+  14400,
+  15900,
+  17500
+ ],
+ "_interestLabel": "Finance cost (after interest capitalised during construction)",
+ "_interestWhy": "FY26 Rs13,801 cr (incl. exchange differences treated as borrowing cost); Q1FY27 Rs3,386 cr. Gross debt Rs2.72 lakh cr at Jun-26 rising ~Rs25,000-30,000 cr a year with capex; weighted average cost 5.98% in FY26 (6.61% in FY25), a larger share of interest capitalised on CWIP. FY27E Rs14,400 cr, FY28E Rs15,900 cr, FY29E Rs17,500 cr.",
+ "taxRate": [
+  26.71,
+  26.46,
+  26.11
+ ],
+ "_taxWhy": "Tax plus minorities (engine workaround), from taxBuild: tax at 27.0% / 26.5% / 26.0% of PBT excluding the JV share (Q1FY27 28.2%; standalone 25.17% under Sec 115BAA from FY26) plus minorities (THDC 25.5%, BRBCL and PVUNL 26%, NGEL 10.99%, others).",
+ "payout": [
+  37,
+  37,
+  37
+ ],
+ "_payoutWhy": "FY26 DPS Rs9.00 (interim Rs5.50 + final Rs3.50) = 37% of EPS before one-offs (32% of reported); management's guide 36-40% of profit. GoI owns 51.1% and sets the dividend floor for central PSUs (30% of PAT or 4% of net worth, whichever is higher).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.27,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 33.5,
+  "fadeCapexPctTo": 20,
+  "depPctOfSales": 11,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. NTPC carries debt of ~46% of its enterprise value, so we set beta so that the rate equals our WACC: equity 54% at Ke 11.3% (beta 0.8) and debt 46% at 6.0% pre-tax (4.5% after 25.17% tax) = 8.1% (PLAYBOOK §7).",
+  "_tgWhy": "Nominal rupee growth: power demand ~5-6% a year, regulated equity grows with capacity.",
+  "_fadeGrowthWhy": "Revenue growth fades from 7.5% (FY29E) to 6% by FY42E.",
+  "_fadeMarginWhy": "EBITDA margin held near 33.5% (regulated fixed charges plus a rising renewable share).",
+  "_fadeCapexWhy": "Capex 20% of revenue long run: depreciation (~11% of revenue) plus growth capex for 5-6% growth at ~2x capital per rupee of revenue. At these returns (post-tax operating return ~7% on ~Rs4.8 lakh cr of capital employed incl. ~Rs85,000 cr of CWIP, against an 8.1% WACC) growth adds little value, so the DCF lands well below book value; it excludes the JVs and values NGEL at its share of cash flows."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Thermal units come on time (Patratu, Lara-II, Talcher-III), coal PLF stays above 75% with incentives, NGEL delivers 8 GW a year as transmission frees up, and tariffs keep the tax gross-up.",
+   "revenueGrowthDelta": 1.5,
+   "marginDelta": 0.8,
+   "fadeMarginTo": 34.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Solar-hour demand keeps thermal PLF near 70%, the 55% technical minimum is cut to 40% without full compensation, units slip a year, NGEL stays transmission-constrained and CERC trims allowed returns in the 2029-34 regulations.",
+   "revenueGrowthDelta": -1.5,
+   "marginDelta": -1,
+   "fadeMarginTo": 32
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "SOTP (P/B-led)",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.425,
+      "bull": 1.608,
+      "bear": 1.014
+     },
+     "why": "How the street values NTPC: a sum of the parts (Axis, MOSL, PL and JM, Jul-Sep 2026): the power business at 1.9-2.3x book or regulated equity (FY28E/Sep-28E) plus the NGEL stake at market less 20-25%. Ours, on the house rule: the core (consolidated owners' book less NTPC's share of NGEL's book, Rs232.14 a share at Sep-28E) at 1.3x = NTPC's own median one-year-forward P/B since Apr-2021 (1.40x, exact book, 58 points) x the nine power peers' five-year P/B move (-6.53%, exact book), to 0.05x; plus NGEL at 750 cr shares x Rs93.37 less 20% (Rs58 a share). Total Rs360 = 1.425x consolidated Sep-28E BVPS (Rs252.26). Bull/bear: core at 1.5x / 0.85x (75th / 25th percentile x factor) on scenario book; NGEL unchanged."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 11.5,
+      "bull": 13,
+      "bear": 7
+     },
+     "why": "Cross-check. 11.5x = NTPC's own median one-year-forward P/E since Apr-2021 on EPS before one-offs (12.4x; 11.8x on reported EPS) x the power set's five-year P/E move (-5.4%), half-turn; bull/bear 13x / 7x. Consolidated EPS, so NGEL counts at its share of profit, not at market."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests cash-flow support: 15-year FCFF on consolidated cash flows at a WACC of 8.1% (beta set so rf + beta x ERP = WACC), terminal growth 5%. Excludes the JVs (their profit sits in other income, which the engine's FCFF leaves out) and values NGEL at its share of consolidated cash flows, not at market."
+    }
+   ]
+  }
+ },
+ "oiBuild": {
+  "depositInterest": [
+   470,
+   490,
+   510
+  ],
+  "otherInterest": [
+   360,
+   370,
+   380
+  ],
+  "taxRefunds": [
+   50,
+   50,
+   50
+  ],
+  "lps": [
+   450,
+   400,
+   400
+  ],
+  "scrapMisc": [
+   800,
+   820,
+   840
+  ],
+  "transfers": [
+   -110,
+   -110,
+   -110
+  ],
+  "jvShare": [
+   2750,
+   2950,
+   3250
+  ],
+  "_why": "AR FY26 note 43 (consolidated): interest on bank deposits Rs441 cr (cash ~Rs8,000-11,000 cr at ~5.5%); interest from employees' loans, contractors' advances, JV loans and receivables Rs359 cr; income-tax refunds Rs347 cr (Rs16 cr in FY25: we assume Rs50 cr); late-payment surcharge Rs551 cr (Rs427 cr in FY25; receivables fell from 31 to 15 days, so lower); scrap, miscellaneous, provisions written back and dividends Rs822 cr; less Rs105 cr transferred to construction. JV share Rs2,864 cr in FY26 included ~Rs500 cr of one-offs (APCPL CERC order, NSPCL deferred-tax revision; EESL -Rs209 cr); Q1FY27 Rs628 cr; FY27E Rs2,750 cr, rising with Meja, NTECL and the Sinnar revival."
+ },
+ "taxBuild": {
+  "etrExJv": [
+   27,
+   26.5,
+   26
+  ],
+  "mi": {
+   "thdc": [
+    319,
+    357,
+    383
+   ],
+   "brbcl": [
+    125,
+    127,
+    130
+   ],
+   "pvunl": [
+    78,
+    117,
+    156
+   ],
+   "ngel": [
+    93,
+    137,
+    187
+   ],
+   "others": [
+    30,
+    30,
+    30
+   ]
+  },
+  "_why": "Tax on PBT excluding the JV share (already post-tax): Q1FY27 28.2% (tax Rs2,263 cr on Rs8,011 cr before JVs and regulatory deferral), standalone 25.17% under Sec 115BAA; subsidiaries still on the old regime pull it up. Minorities FY26 Rs493 cr, Q1FY27 Rs175 cr: THDC 25.5% of PAT (Rs1,029 cr FY26; Rs1,250/1,400/1,500 cr), BRBCL 26% (Rs465 cr), PVUNL 26% (Rs127 cr; Rs300/450/600 cr as its 3x800 MW come on), NGEL 10.99% (ngelBuild PAT), others ~Rs30 cr."
+ },
+ "ngelBuild": {
+  "shares": 842.6,
+  "ntpcShares": 750,
+  "stakePct": 89.01,
+  "price": 93.37,
+  "haircut": 0.2,
+  "bookMar26": 18965,
+  "pat": [
+   850,
+   1250,
+   1700
+  ],
+  "_why": "NTPC Green Energy: 842.6 cr shares, NTPC 750 cr (89.01%, unchanged since the Nov-2024 IPO). 30-Sep-2026 close Rs93.37. Net worth Rs18,965 cr at Mar-26 (Screener). PAT Rs521 cr in FY26, Rs305 cr in Q1FY27 (+39% YoY); we assume Rs850 / 1,250 / 1,700 cr as operating capacity roughly doubles by FY29 (NGEL capex FY27-29 Rs35,800 / 46,000 / 48,000 cr). No NTPC equity infusion assumed (GoI raised NTPC's investment limit in NGEL to Rs20,000 cr; terms not announced by 30-Sep-2026)."
+ }
+}

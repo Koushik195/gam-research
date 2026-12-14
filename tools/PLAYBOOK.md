@@ -229,7 +229,7 @@ close: for short histories compute the series on all weekly closes in your ctx (
   478x). NTPCGREEN and ACMESOLAR (listed Nov-2024) have no five-year history. Five-year factors at 30-Sep-2026
   (sector-factor.js): names outside the set P/E −5.90%, EV/EBITDA −0.75%; NTPC (excluding self) P/E −5.40%,
   EV/EBITDA −1.50%. All 15 names: P/E −6.40%, EV/EBITDA −1.50% (sensitivity only). Screener's P/B chart is
-  rounded to 0.1x, so compute any P/B factor on exact book values in your ctx; the rough chart read is ~0%.
+  rounded to 0.1x, so compute any P/B factor on exact book values in your ctx: NTPC (excluding self) −6.53% (A35).
 - Turnarounds (decided 24-Nov-2026, FORCEMOT): when earnings break structurally upward inside the
   window (loss or near-zero EPS to a much higher level) and the trough rule doesn't catch it, the
   since-2021 forward median (on realised forward EPS) is dragged down by the pre-turnaround years.

@@ -179,7 +179,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 
 ### Power (17)
 
-- A35 · claimed (A, 14-Dec-2026; NTPC in progress, the rest not started) · ADANIPOWER published (SELL, 149), NTPC, POWERGRID, ADANIGREEN, ADANIENSOL
+- A35 · claimed (A, 14-Dec-2026; the rest not started) · ADANIPOWER published (SELL, 149), NTPC published (HOLD, 360), POWERGRID, ADANIGREEN, ADANIENSOL
 - A36 · queued · TATAPOWER, JSWENERGY, NHPC, NTPCGREEN, TORNTPOWER
 - A37 · queued · NLCINDIA, ACMESOLAR, SJVN, CESC, NAVA
 - A38 · queued · JPPOWER, RPOWER
