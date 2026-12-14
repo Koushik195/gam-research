@@ -85,14 +85,25 @@ function rewrite(src, name) {
   } catch (e) { console.warn(`git status failed (${e.message}); exporting page files as they are`); }
   if (NEWPUB.length) console.log(`Uncommitted page files, left off the website: ${NEWPUB.join(', ')}`);
   if (EDITED.length) console.log(`Pages with uncommitted edits, exported as last committed: ${EDITED.join(', ')}`);
+  const GENERATED = /^quarterly-movement\./;           // local build of the Quarterly Movement data; rebuilt below
   for (const f of fs.readdirSync(PUB)) {
-    if (NEWPUB.includes(f)) continue;
+    if (NEWPUB.includes(f) || GENERATED.test(f)) continue;
     const txt = EDITED.includes(f) ? cp.execSync(`git show HEAD:public/${f}`, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }) : fs.readFileSync(path.join(PUB, f), 'utf8');
     const out = /\.(js|html)$/.test(f) ? rewrite(txt, f) : txt;
     if (f === 'index.html') write('index.html', out);
     else if (f === 'library.html') write('library/index.html', out);
     else if (f === 'initiation.html') { for (const s of syms) write(`company/${s}/initiation/index.html`, out); }
     write(`static/${f}`, out);
+  }
+  // Quarterly Movement: rebuilt from the models for the exported companies only (held or unchecked reports stay off).
+  if (fs.existsSync(path.join(PUB, 'quarterly.html')) && !NEWPUB.includes('quarterly.html')) {
+    const QM = require('./quarterly-movement.js');
+    const D = QM.build();
+    D.companies = D.companies.filter(c => syms.includes(c.sym));
+    D.behind = D.behind.filter(s => syms.includes(s));
+    write('static/quarterly-movement.json', JSON.stringify(D));
+    await QM.writeXlsx(D, path.join(OUT, 'static', 'quarterly-movement.xlsx'));
+    console.log(`Quarterly Movement: ${D.companies.length} companies`);
   }
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   for (const f of fs.readdirSync(path.join(ROOT, 'assets'))) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(OUT, 'assets', f));
