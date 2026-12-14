@@ -222,6 +222,14 @@ close: for short histories compute the series on all weekly closes in your ctx (
   sugar trades **above** its five-year medians: EV/EBITDA +33.3%, P/E +36.65% (excluding Balrampur).
   Much of this is the earnings cycle (peers' trailing EBITDA 68-79% of peak); the peak-EBITDA view is a
   sensitivity row and a method-review item.
+- Power peer set (set 14-Dec-2026, A34/A35): NTPC, POWERGRID, TATAPOWER, JSWENERGY, NHPC, TORNTPOWER,
+  NLCINDIA, SJVN, CESC, NAVA; one set for P/E, EV/EBITDA and P/B. Excluded as distorted (pharma rule: loss
+  years, or P/E above 100x, inside the window): RPOWER (losses through most of the window), ADANIPOWER (loss
+  points FY22, P/E up to 173x), JPPOWER (P/E up to 227x), ADANIGREEN (P/E up to 1,074x), ADANIENSOL (up to
+  478x). NTPCGREEN and ACMESOLAR (listed Nov-2024) have no five-year history. Five-year factors at 30-Sep-2026
+  (sector-factor.js): names outside the set P/E −5.90%, EV/EBITDA −0.75%; NTPC (excluding self) P/E −5.40%,
+  EV/EBITDA −1.50%. All 15 names: P/E −6.40%, EV/EBITDA −1.50% (sensitivity only). Screener's P/B chart is
+  rounded to 0.1x, so compute any P/B factor on exact book values in your ctx; the rough chart read is ~0%.
 - Turnarounds (decided 24-Nov-2026, FORCEMOT): when earnings break structurally upward inside the
   window (loss or near-zero EPS to a much higher level) and the trough rule doesn't catch it, the
   since-2021 forward median (on realised forward EPS) is dragged down by the pre-turnaround years.
