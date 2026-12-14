@@ -1,0 +1,228 @@
+{
+ "_meta": {
+  "symbol": "ADANIPOWER",
+  "asOf": "2026-09-30",
+  "note": "Only sources published on or before 30-Sep-2026. Company documents are defined in company.json `sources`."
+ },
+ "industry": {
+  "demand": "India needs ~97 GW of additional thermal capacity to meet a projected 388 GW peak demand alongside the 500 GW non-fossil target (ar26 MD&A, citing revised government estimates). States awarded 19.3 GW of new thermal PPAs in two years at capacity charges of ₹3.60-4.30/kWh (invppt).",
+  "economics": "Regulated-style returns on PPA capacity (capacity charge covers debt service and equity return if the plant is available), merchant upside or downside on untied capacity. New supercritical capacity costs ~₹10 cr/MW greenfield (NTPC Sipat ~₹12.2 cr/MW) vs ~₹3.5 cr/MW for the stressed assets APL bought (MOFSL, 3-Sep-2026).",
+  "risks": "Coal-fired plants face tighter environmental rules, renewable competition and investor scrutiny (ar26 SWOT); discom payment discipline varies by state, and receivables from discoms and BPDB were 85% of APL's trade receivables at Mar-26 (ar26 note on credit risk).",
+  "src": "ar26; invppt; mofsl"
+ },
+ "competition": "NTPC (state-owned) is the main builder of new thermal capacity; private rivals such as JSW Energy, Tata Power and Torrent Power also bid. APL won 12.6 GW of the 19.3 GW of thermal PPAs awarded by states in two years (invppt).",
+ "peers": {
+  "set": [
+   "NTPC",
+   "POWERGRID",
+   "TATAPOWER",
+   "JSWENERGY",
+   "NHPC",
+   "TORNTPOWER",
+   "NLCINDIA",
+   "SJVN",
+   "CESC",
+   "NAVA"
+  ],
+  "excluded": {},
+  "selfExcluded": "Adani Power itself is outside the set (distorted: losses in FY20, P/E up to 173x inside the five-year window) (Power peer set settled 14-Dec, PLAYBOOK §7c).",
+  "windowFrom": "2024-04-01",
+  "note": "Turnaround rule (PLAYBOOK §7c; FORCEMOT/LTF precedent): Adani Power's own window starts 1-Apr-2024, after FY24, its first full year at the new earnings level (Godda COD Apr/Jun-2023; continuing EBITDA ₹8,540 cr in FY23 → ₹18,789 cr in FY24). It is paired with the ten peers' EV/EBITDA move over the same window (current vs median since 1-Apr-2024). Five-year factors (from 30-Sep-2021): P/E −5.90%, EV/EBITDA −0.75%; reproduced with tools/authoring/sector-factor.js."
+ },
+ "ownership": {
+  "date": "2026-06-30",
+  "shares": 1928.4695,
+  "categories": {
+   "promoters": 74.96,
+   "fii": 11.76,
+   "dii": 4.07,
+   "public": 9.2
+  },
+  "shareholders": 2116256,
+  "named": [
+   [
+    "Adani family and promoter entities (S B Adani Family Trust has significant influence)",
+    74.96
+   ]
+  ],
+  "mps": "Promoters hold 74.96%, at the 75% ceiling allowed by the minimum public shareholding rule; SEBI show-cause notices alleging that certain 'public' holders were wrongly categorised were still pending at Mar-26 (ar26 note 69).",
+  "history": "Promoters 74.97% (Mar-23) → 71.75% (Dec-23/Mar-24) → 72.71% (Jun-24) → 74.96% (Sep-24 onward); FIIs 15.9% (Dec-23) → 11.8% (Jun-26); DIIs 1.2% → 4.1%; shareholders 14.6 lakh → 21.2 lakh (BSE shareholding via Screener). The transactions behind the FY24 dip and FY25 rebuild are not in our sources.",
+  "src": "BSE shareholding pattern (Screener.in); ar26"
+ },
+ "governance": {
+  "board": "Promoter-chaired (Gautam Adani); MD Anil Sardana; CEO S B Khyalia; four independent directors (invppt).",
+  "auditor": "Unqualified opinion on FY26 consolidated accounts; notes 69 (short-seller report and SEBI SCNs) and 70 (US DOJ/SEC) disclose the matters (ar26).",
+  "relatedParties": "Group companies supply coal logistics, port handling, fuel trading and O&M services; Dahanu sells to Adani Electricity Mumbai; promoter entities held ₹13,215 cr of perpetual securities (fully redeemed by Mar-26) (ar26 note 75; invppt).",
+  "src": "ar26; invppt"
+ },
+ "moat": "Scale (18.3 GW, largest private thermal fleet), sites with land, water and rail/port access for brownfield expansion (60% of the pipeline), group logistics for coal, and a record of reviving stressed plants cheaply (Raipur, Raigarh, Mahan, Korba). No moat on tariffs: capacity is won in competitive state auctions.",
+ "critiques": [
+  "Growth is capital-hungry: >₹2 lakh cr over seven years against ~₹20,000 cr of annual operating cash; net debt rises from ₹45,022 cr (Mar-26) towards ~₹1 lakh cr (MOFSL FY29E ₹86,400 cr).",
+  "About 60% of IIFL's fair value comes from projects not yet built (IIFL, 7-Jul-2026).",
+  "Earnings quality: FY20-FY26 profits included ₹30,500 cr of prior-period regulatory income; continuing EBITDA has been flat at ~₹21,300-21,600 cr since FY25.",
+  "Bangladesh: a single foreign buyer for 1,600 MW with a history of overdue payments (~US$400 mn overdue at end-Jun-2026).",
+  "Group governance overhang: the US DOJ/SEC case against a non-executive director and the pending SEBI MPS show-cause notices."
+ ],
+ "gaps": [
+  "Plant-wise PLF, tariff and EBITDA are not disclosed (only the acquired-plant EBITDA for Mahan, Raipur and Raigarh); our build is fleet-level (sales MU × revenue per kWh; EBITDA per kWh).",
+  "One-time (prior-period) split between revenue and other income for FY20-FY22 not found; FY22 continuing other income unknown. The since-Apr-2021 sensitivity uses continuing EBITDA less continuing other income for FY23-FY26 only (forward years in that window).",
+  "Perpetual securities at Mar-21 not sourced; we use the Mar-22 figure (₹13,215 cr) for EV on dates before 30-May-2022 (sensitivity only).",
+  "Sales volume for FY20-FY22 and quarterly PLF other than Q1FY26/Q1FY27 not sourced.",
+  "Split of the ₹1,200 cr Churk + 11.49% Prayagraj Power package not disclosed; the Prayagraj stake is given no separate value.",
+  "Business Standard page on JM Financial's Jan-2026 initiation returned HTTP 403 to our tool; not bypassed; Business Today coverage used instead.",
+  "Broker notes other than MOFSL were read through press coverage (Business Today), not the brokers' own PDFs; methods not disclosed for Jefferies, Antique (current note), ICICI Securities, Bernstein, Cantor Fitzgerald and Macquarie."
+ ],
+ "conflicts": [
+  "Continuing EBITDA vs Screener operating profit: the company's 'continuing EBITDA' (FY26 ₹21,285 cr) includes continuing other income (₹1,801 cr) and excludes one-time items; Screener's operating profit (₹19,806 cr) excludes other income but includes ₹459 cr of one-time revenue and the ₹137 cr one-time expense. We value continuing operating EBITDA before other income (FY26 ₹19,484 cr), the MOFSL basis.",
+  "EPS: company FY26 ₹6.62 (after perpetual distributions) vs Screener ₹6.66 vs ours ₹6.65 (owners' profit ÷ 1,928.47 cr shares).",
+  "Cash: company 'cash and cash equivalents' ₹8,534 cr (Mar-26) includes current investments; Screener splits it into cash ₹6,926 cr and investments ₹1,516 cr; gross debt ₹53,556 cr (company) vs ₹54,670 cr (Screener, incl. leases and other items).",
+  "Jefferies' ₹270 already appears in an 8-Sep-2026 press listing; Business Today reports the 18-Sep-2026 note at ₹270 (earlier ₹255 on 8-Jun-2026)."
+ ],
+ "street": {
+  "_note": "Standing on 30-Sep-2026: latest note per broker. Methods from the broker's PDF (MOFSL) or press coverage. Consensus (Bloomberg via Business Today) ₹252.30 on 8-Sep-2026.",
+  "brokers": [
+   {
+    "broker": "PL Capital",
+    "date": "2026-09-25",
+    "rating": "Buy",
+    "tp": 259,
+    "method": "EV/EBITDA less net debt",
+    "multiple": "18x",
+    "on": "Sep-28E",
+    "thesis": "Initiation: EBITDA CAGR 21% FY26-29E; capacity +1.3/1.6/4.0 GW in FY27/28/29; 18x Sep-28E ≈ 10.5x FY32E at 12.5%",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-target-strong-earnings-despite-elevated-capex-pl-capital-says-valuation-to-sustain-557774-2026-09-25"
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2026-09-18",
+    "rating": "Buy",
+    "tp": 270,
+    "method": "n.d.",
+    "multiple": "n.d.",
+    "on": "–",
+    "thesis": "EBITDA CAGR 22% FY26-30E; free cash flow positive by FY30E",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-adani-green-adani-ports-adani-energy-jefferies-shares-target-prices-556323-2026-09-18"
+   },
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-09-03",
+    "rating": "Buy",
+    "tp": 250,
+    "method": "EV/EBITDA less net debt",
+    "multiple": "16x",
+    "on": "FY29E",
+    "ebitda": {
+     "FY27E": 22240,
+     "FY28E": 27870,
+     "FY29E": 35310
+    },
+    "eps": {
+     "FY27E": 6.8,
+     "FY28E": 7.1,
+     "FY29E": 8.6
+    },
+    "thesis": "Initiation: 16x FY29E EBITDA ₹35,310 cr less FY29E net debt ₹86,400 cr; bull ₹305 (18x), bear ₹140 (11x)",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/246db658_APL-20260903-MOFSL-IC-PG034.pdf"
+   },
+   {
+    "broker": "JM Financial",
+    "date": "2026-09-01",
+    "rating": "Buy",
+    "tp": 257,
+    "method": "SOTP on EV/EBITDA",
+    "multiple": "18x",
+    "on": "Sep-28E",
+    "thesis": "Healthy portfolio execution; ₹257 (from ₹253, 24-Jul); initiated 5-Jan-2026 at ₹178 on 13x FY28E",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-share-price-target-30-upside-likely-on-healthy-portfolio-execution-says-jm-552462-2026-09-01"
+   },
+   {
+    "broker": "Antique",
+    "date": "2026-09-08",
+    "rating": "Buy",
+    "tp": 282,
+    "method": "n.d.",
+    "multiple": "n.d.",
+    "on": "–",
+    "thesis": "95% of the operating fleet tied; 2.3x capacity build-out; initiated 16-Dec-2025 at ₹187 on 15x FY28E EBITDA with a DCF",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-adani-enterprises-adani-ports-share-price-targets-rise-from-52-week-lows-553826-2026-09-08"
+   },
+   {
+    "broker": "Macquarie",
+    "date": "2026-09-08",
+    "rating": "n.d.",
+    "tp": 230,
+    "method": "n.d.",
+    "multiple": "n.d.",
+    "on": "–",
+    "thesis": "Press listing only",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-adani-enterprises-adani-ports-share-price-targets-rise-from-52-week-lows-553826-2026-09-08"
+   },
+   {
+    "broker": "ICICI Securities",
+    "date": "2026-07-24",
+    "rating": "Add",
+    "tp": 233,
+    "method": "n.d.",
+    "multiple": "n.d.",
+    "on": "–",
+    "thesis": "Post-Q1FY27",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-shares-flat-return-in-3-months-what-should-investors-do-544976-2026-07-24"
+   },
+   {
+    "broker": "Bernstein",
+    "date": "2026-07-23",
+    "rating": "Outperform",
+    "tp": 220,
+    "method": "n.d.",
+    "multiple": "n.d.",
+    "on": "–",
+    "thesis": "Post-Q1FY27",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-share-price-target-targets-by-bernstein-morgan-stanley-cantor-fitzgerald-post-q1-results-544638-2026-07-23"
+   },
+   {
+    "broker": "Cantor Fitzgerald",
+    "date": "2026-07-23",
+    "rating": "Overweight",
+    "tp": 266,
+    "method": "n.d.",
+    "multiple": "n.d.",
+    "on": "–",
+    "thesis": "Post-Q1FY27",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-share-price-target-targets-by-bernstein-morgan-stanley-cantor-fitzgerald-post-q1-results-544638-2026-07-23"
+   },
+   {
+    "broker": "IIFL",
+    "date": "2026-07-07",
+    "rating": "Buy",
+    "tp": 240,
+    "method": "SOTP (DCF of projects)",
+    "multiple": "implied 20x",
+    "on": "FY28E",
+    "thesis": "Initiation: pipeline larger than NTPC's; EBITDA CAGR 20% FY26-29E; ~60% of value from unexecuted projects",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-iifl-says-growth-pipeline-larger-than-ntpcs-sets-target-price-541424-2026-07-07"
+   },
+   {
+    "broker": "Morgan Stanley",
+    "date": "2026-06-24",
+    "rating": "Overweight",
+    "tp": 275,
+    "method": "EV/EBITDA (discounted back)",
+    "multiple": "14x",
+    "on": "FY32E",
+    "thesis": "Target from ₹173; EBITDA CAGR 23-24% FY26-32E at ~₹10 cr/MW; excludes JPVL and Bhutan",
+    "src": "https://www.businesstoday.in/markets/stocks/story/adani-power-shares-why-morgan-stanley-ups-target-price-by-60-on-it-538990-2026-06-24"
+   }
+  ],
+  "consensus": {
+   "tp": 252.3,
+   "date": "2026-09-08",
+   "src": "Bloomberg via Business Today (553826)"
+  }
+ },
+ "events": {
+  "hindenburg": "24-Jan-2023: short-seller report on the Adani group. APL fell from ₹55.01 (20-Jan-2023) to ₹29.33 (24-Feb-2023), split-adjusted weekly closes (Screener); the Supreme Court disposed of the matters on 3-Jan-2024 (ar26 note 69).",
+  "usdoj": "Nov-2024: US DOJ indictment and SEC civil complaint in the EDNY against a non-executive director of APL; APL not named (ar26 note 70). Weekly closes ₹109.82 (14-Nov-2024) → ₹92.09 (22-Nov) → ₹110.96 (29-Nov), split-adjusted (Screener).",
+  "funding": "Neither episode cut off funding: borrowings rose from ₹34,862 cr (Mar-24) to ₹54,670 cr (Mar-26, Screener), mostly after the US case, and APL was upgraded to AA/Stable by four agencies (8 notches in six years, invppt); net debt had fallen from ₹39,400 cr (FY23) to ₹26,545 cr (FY24) as regulatory dues were collected. The company lists group-level reputation as a threat that could complicate capital raising (ar26 SWOT).",
+  "split": "1:5 split, record date 22-Sep-2025 (ar26)."
+ }
+}

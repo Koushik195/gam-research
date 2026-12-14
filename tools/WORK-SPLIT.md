@@ -122,6 +122,10 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - (B, 14-Dec) **TVSHLTD published BUY ₹15,870 (+31.1%); no broker coverage found. Fragile: at our own TVSMOTOR target (₹3,330, SELL) it is ₹12,940, HOLD; above a 71.9% discount also HOLD.** Holdco SOTP: TVS Motor 50.26% at the 30-Sep close ₹4,106 (₹98,044 cr), Home Credit India at the last price paid ₹26.78 (₹3,655 cr), less net debt ₹446 cr (our roll-forward) and own 6% preference shares ₹931 cr, less 68% (median of 13 quarter-ends since the Aug-2023 die-casting demerger; 75.6% at 30-Sep). CARE's 74.45% Home Credit stake equals the promoters' holding in TVSHLTD and may be a misprint; stated in the report, base not affected. Added TVSMOTOR→TVSHLTD to CONSOLIDATED_BY in src/financials.js.
 - (B, 14-Dec) **PGHH published BUY ₹12,910 (+89.9%) vs Motilal Oswal Neutral ₹9,500 (29-Jul, the only dated broker); stock-specific de-rating flagged (HAVELLS / CLEAN / RHIM pattern).** Own forward P/E median since Apr-2021 65.2x × ten FMCG peers −27.4% → 47.5x on Sep-28E EPS ₹271.9. PGHH's own trailing P/E is 63% below its median; the report calls ₹8,560-10,600 more believable (last-12-month and since-Apr-2025 windows, still BUY). Today's multiple held ₹7,350 HOLD; DCF ₹5,598. Year-end moved June to March: PGHH.patch.js makes FY25 the 12 months Apr-24 to Mar-25 (Screener's "Mar 2025" is nine months). **Note (Team A), GILLETTE:** its report says PGHH's multiple fall "looks distorted"; rebuilt from filings on 12-month years, the fall is real.
 - (B, 14-Dec) **Financials tracker, open:** PGHH and GILLETTE show a nine-month FY25 (year-end moved June to March), so their FY26 vs FY25 growth is overstated (PGHH 4,290 vs 3,374; like for like 4,307). Quarterly figures are right. Fix would be to sum the four quarters when the year-end changed.
+- (B, 14-Dec) **GUJENERGY published BUY ₹280 (+17.9%, a thin BUY) vs street median ₹287 (12-Aug: MOSL Buy ₹360, PL Hold ₹275, BOBCAPS Hold ₹287).** Formerly Gujarat Gas; GSPC, GSPL and GSPC Energy merged in and gas transmission demerged (effective 1-May-2026, record date 2-Jul-2026), 93.82 cr shares. SOTP on Sep-28E: city gas 6.0x (own implied median 6.38x over 64 daily closes since 2-Jul × gas set −2.6%), trading 4.5x, net cash and stakes ~₹98/share. Old Gujarat Gas history since 2021 gives ₹480 (BUY); 8 of 17 sensitivity rows give HOLD. **For Team A: data/raw/GUJENERGY/screener.json is now STANDALONE** (consolidated copy in research/screener-consolidated.json, tracker copy in data/financials/GUJENERGY/). It is shown but not used in MGL, IGL, ATGL and GAIL; its row there changes if they are rebuilt.
+- (B, 14-Dec) **THELEELA published SELL ₹465 (−19.0%) vs street median ~₹600 (almost all Buy).** Own forward EV/EBITDA since 1-Sep-2025 (listed 2-Jun-2025) 17.3x × IHCL, EIH, Lemon Tree, ITC Hotels −9.4% → 15.5x on Sep-28E EBITDA ₹1,048 cr. No window or peer choice changes the rating; brokers' 20-22x would (HOLD/BUY). DCF ₹448. Promoters pledged 55.91% of the company in Jun-2026 for their own loan.
+- (B, 14-Dec) **CHALET published HOLD ₹890 (+5.3%) vs street median ₹991. Question for GAM Research: turnaround window start for hotels.** Losses FY21-22, first recovery year FY23. CHALET uses 1-Apr-2023 (as SCHNEIDER, ZENTEC, TITAGARH); published IHCL, EIH and Lemon Tree use 1-Apr-2022, which gives CHALET ₹785 (−7.1%, SELL). One start date should apply to all four.
+- (B, 14-Dec) **Engine note:** the model's fin block has no interest line, so "Finance cost" rows that read fin.interest show dashes (worked around in THELEELA and CHALET). The agent says the published LEMONTREE report uses that row; please check.
 - (B, 23-Nov) SOTP parts can only be segment metric × multiple (no P/E-on-PAT part; scenarios only change per-segment inputs); EXIDEIND computes parts in its ctx. Net cash includes strategic stakes (HDFC Life, subsidiaries). No segment-EBIT model (CRAFTSMAN reports EBIT only). Interest isn't linked to the debt path and the summary tables have no interest row; forecast ROCE is effectively pre-tax ROE.
 - (B, 23-Nov) Screener data quirks for recent listings (ATHERENERG): standalone years labelled "Mar 2024 (S)" in tables but "Mar 2024" in schedules (capex/cash blank unless patched); cash-flow rows one year late; a missing quarter. No forward EV/Sales routine; ESOP array only for segment models; the cover's implied P/E row shows for loss-makers.
 
@@ -175,7 +179,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 
 ### Power (17)
 
-- A35 · claimed (A, 14-Dec-2026; ADANIPOWER and NTPC in progress, the rest not started) · ADANIPOWER, NTPC, POWERGRID, ADANIGREEN, ADANIENSOL
+- A35 · claimed (A, 14-Dec-2026; NTPC in progress, the rest not started) · ADANIPOWER published (SELL, 149), NTPC, POWERGRID, ADANIGREEN, ADANIENSOL
 - A36 · queued · TATAPOWER, JSWENERGY, NHPC, NTPCGREEN, TORNTPOWER
 - A37 · queued · NLCINDIA, ACMESOLAR, SJVN, CESC, NAVA
 - A38 · queued · JPPOWER, RPOWER
@@ -226,8 +230,8 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 
 ### Other / not in Nifty 500 list (36)
 
-- B14 · claimed (B, 14-Dec-2026; GUJENERGY in progress) · 3MINDIA published (SELL, 29,490), GRINDWELL published (BUY, 2,615), TVSHLTD published (BUY, 15,870), PGHH published (BUY, 12,910), GUJENERGY
-- B15 · claimed (B, 14-Dec-2026; THELEELA, CHALET in progress; rest not started) · THELEELA, CHALET, ERIS, DCMSHRIRAM, TRAVELFOOD
+- B14 · published (B, 14-Dec-2026) · 3MINDIA published (SELL, 29,490), GRINDWELL published (BUY, 2,615), TVSHLTD published (BUY, 15,870), PGHH published (BUY, 12,910), GUJENERGY published (BUY, 280)
+- B15 · claimed (B, 14-Dec-2026; ERIS, DCMSHRIRAM, TRAVELFOOD not started, paused until GAM Research says go) · THELEELA published (SELL, 465), CHALET published (HOLD, 890), ERIS, DCMSHRIRAM, TRAVELFOOD
 - B16 · queued · JUBLPHARMA, 544467, INDGN, JSWDULUX, JSWHL
 - B17 · queued · MANYAVAR, BIKAJI, BLUEDART, FINPIPE, ABLBL
 - B18 · queued · CELLO, BBTC, MAHSEAMLES, MEDPLUS, EMBDL

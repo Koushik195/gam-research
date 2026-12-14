@@ -1,0 +1,270 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Adani Power (consolidated, ₹ crore). One segment: power generation (all plants, PPA and merchant sales, consolidated incl. 49%-held MPGL). Segment revenue = power sold (MU) × continuing revenue per kWh; EBITDA = power sold × continuing operating EBITDA per kWh (the build in `powerBuild`, checked against the model in ADANIPOWER.ctx.js). Forecasts carry no prior-period regulatory income (FY26 had ₹2,146 cr net; Q1FY27 ₹1,386 cr, which will sit in reported FY27 but not in our FY27E). The FY26 base (Screener revenue ₹54,241 cr) includes ₹459 cr of one-time revenue. Net Profit and EPS are attributable to owners (ADANIPOWER.patch.js); the tax line also carries minorities. Valued on EV/EBITDA (the street's method) on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "power",
+   "name": "Power generation (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 54241,
+   "growth": [
+    18.4215,
+    11.0644,
+    11.5223
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    35.7265,
+    36.7241,
+    38.4615
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "ebitdaScr"
+   },
+   "_why": "Revenue = power sold × continuing revenue per kWh (see powerBuild). FY27E ₹64,233 cr: 109,800 MU (+11%; Q1 28,777 MU at 78% PLF, then ~81,000 MU for Q2-Q4, +9% YoY, as Korba Ph-II's first unit and Churk add little before Q4) at ₹5.85/kWh (Q1 ₹6.10 with high import-coal pass-through; FY26 ₹5.42). FY28E ₹71,340 cr: 123,000 MU (Korba Ph-II 1,320 MW full year, Mahan Ph-II 1,600 MW from Q1/Q3FY28) at ₹5.80. FY29E ₹79,560 cr: 136,000 MU (part-year contribution from the 4,000 MW guided for FY29, assuming slippage of ~2 quarters) at ₹5.85 as new PPAs with ₹3.6-4.3/kWh capacity charges start.",
+   "_marginWhy": "Continuing operating EBITDA per kWh (before other income): ₹1.44 (FY23), 2.21 (FY24, Godda's first year and high merchant prices), 2.04 (FY25), 1.97 (FY26), 2.29 (Q1FY27, peak-season PLF and merchant ₹7.04/kWh after the Middle East disruption). FY27E ₹2.09: Q1 plus ~₹2.02 for Q2-Q4 (FY26 Q2-Q4: ₹1.91). FY28E ₹2.13 and FY29E ₹2.25: new units earn ~₹3+/kWh on tied capacity charges while merchant prices normalise. Street FY29E EBITDA is ~₹35,000 cr (MOFSL ₹35,310 cr); ours ₹30,600 cr is ~13% lower because we assume part of the FY29 capacity slips."
+  }
+ ],
+ "powerBuild": {
+  "_note": "Fleet build: power sold (MU) × continuing revenue per kWh = segment revenue; power sold × continuing operating EBITDA per kWh = segment EBITDA. Checked against the model in ADANIPOWER.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "salesMu": 99148,
+   "contRevenue": 53781,
+   "contOpEbitda": 19484
+  },
+  "capacityMw": [
+   18400,
+   20450,
+   22750
+  ],
+  "plf": [
+   72.9,
+   73.4,
+   73
+  ],
+  "salesMu": [
+   109800,
+   123000,
+   136000
+  ],
+  "revPerKwh": [
+   5.85,
+   5.8,
+   5.85
+  ],
+  "ebitdaPerKwh": [
+   2.09,
+   2.13,
+   2.25
+  ],
+  "revenue": [
+   64233,
+   71340,
+   79560
+  ],
+  "ebitda": [
+   22948.2,
+   26199,
+   30600
+  ],
+  "_capWhy": "Average effective capacity: FY27E 18,150 MW + Churk 180 MW (revival from ~Q3) + Korba Ph-II 1,320 MW (first unit by Dec-2026, guided); FY28E adds Korba Ph-II full year and Mahan Ph-II (U1 Q1FY28, U2 Q2/Q3FY28); FY29E adds ~1,500 MW average from the 4,000 MW guided for FY29 (Raipur and Raigarh Ph-II at 62%/54% progress in Jul-2026). PLF ~73% (FY25 71%, FY26 67%, Q1FY27 78%) with ~6.5% auxiliary use (FY26: 99,148 MU sold from ~105,600 MU generated)."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated items (none: segment EBITDA = consolidated operating EBITDA)",
+ "_unallocWhy": "One segment covers the whole company, so no bridge is needed.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "No material share-based pay.",
+ "capex": [
+  29200,
+  33000,
+  36000
+ ],
+ "_capexWhy": "Guidance (Q1FY27 call): ~₹25,000 cr in FY27, ~₹33,000 cr in FY28, then above ₹35,000 cr a year; programme >₹2 lakh cr over seven years at ~₹10 cr/MW. FY27E adds ₹4,194 cr for the Jaiprakash Associates power assets (24% of JPVL ₹2,994 cr; Churk and 11.49% of Prayagraj Power ₹1,200 cr), paid in Q1FY27 (engine workaround: the engine has no line for acquisitions or associates, so the outflow sits in capex and net debt; the JPVL stake is valued separately in the SOTP).",
+ "depRateOnGrossBlock": 3.9,
+ "_depWhy": "The engine adds capex to gross block at once (CWIP held flat at ₹35,053 cr), while plants under construction are not depreciated until commissioning. Q1FY27 depreciation ₹1,167 cr (₹4,668 cr a year) was 4.4% of the Mar-26 gross block (₹1,05,720 cr) but only ~3.3% of gross block including CWIP. 3.9% gives ₹4,690 / 5,910 / 7,250 cr, close to MOFSL (₹4,600 / 5,400 / 6,700 cr) as Korba Ph-II and Mahan Ph-II are capitalised.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Adani Power is a net borrower (borrowings ₹54,670 cr against cash and investments of ₹8,442 cr at Mar-26), so interest on deposits is built into other income below, not as a yield on net cash.",
+ "otherIncome": [
+  1800,
+  1700,
+  1700
+ ],
+ "_otherIncomeWhy": "Built from the FY26 note (continuing part only; prior-period LPS/carrying cost excluded): interest on deposits/margin money ₹458 cr → ₹450 cr a year; amortised government grant ₹400 cr (₹400.31 cr in both FY25 and FY26) → ₹400 cr; current-period LPS and other customer interest ~₹200 cr in FY26 → ₹250 / 150 / 150 cr as Bangladesh arrears (~US$400 mn) are collected; scrap, write-backs and other ~₹300 cr; FX gains (₹313 cr) not forecast; plus share of associates (JPVL from Q1FY27: ₹118 cr in Q1) ₹400 / 400 / 400 cr. Screener's Q1FY27 other income ₹538 cr = continuing ₹385.5 cr + associates ₹118 cr + one-time ₹34 cr.",
+ "interest": [
+  3800,
+  5000,
+  6400
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost ₹3,367 cr in FY26 on average borrowings of ~₹47,000 cr (~7.2% after capitalisation); Q1FY27 ₹901 cr on ₹58,381 cr gross debt. Borrowings rise with the ~₹60,000 cr funding gap (our model: ~₹64,000 cr Mar-27E, ~₹80,000 cr Mar-28E); interest on project debt is capitalised until the units start, so P&L interest steps up as Korba Ph-II (FY27-28) and Mahan Ph-II (FY28) and the FY29 units are commissioned. MOFSL: ₹4,200 / 7,400 / 9,500 cr.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "Tax line includes minorities (engine workaround). FY26 effective tax 16.3% was helped by deferred tax assets recognised in subsidiaries (one-off); FY25 22.1%; Q1FY27 tax plus minorities = 25.1% of PBT ((₹6,418 cr − ₹4,806 cr to owners) ÷ ₹6,418 cr). We use 25% (new regime 25.17%).",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No equity dividend has been paid; cash goes to the build-out (only ₹0.04 cr on preference shares).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.88,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 45,
+  "fadeCapexPctTo": 8,
+  "depPctOfSales": 8,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP; Adani Power carries ~₹46,000 cr of net debt (rising), so we set beta so that the rate equals our WACC: cost of equity 13.1% (beta 1.1: coal generator, group governance overhang), post-tax cost of debt ~6.1% (~8.1% pre-tax × 75%), debt ~12% of capital at the 30-Sep-2026 market value → WACC ~12.3%; with the share of debt rising to ~25-30% during the build-out, we use 11.8% (beta 0.88). PL Capital discounts at 12.5%.",
+  "_tgWhy": "5%: India's power demand grows ~6% a year; coal's share falls over the long run, so a coal generator's long-run nominal growth should be below demand.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~11.5% (FY29E) to 7% by FY39E over a 12-year horizon (the pipeline runs to FY32 and 25-year PPAs follow); we do not assume the whole 23.7 GW is delivered on time.",
+  "_fadeMarginWhy": "Margin rises from 38.5% (FY29E) to 45%: new PPA capacity earns ~₹3+/kWh of EBITDA (capacity charges ₹3.6-4.3/kWh) and would be over half the fleet by the mid-2030s.",
+  "_fadeCapexWhy": "Capex is ~45% of revenue during the build-out (FY29E) and fades to 8% (maintenance plus ongoing additions). The engine fades capex and growth in straight lines, so capex spent in FY29-FY32 is matched only partly by the revenue it later earns: read the DCF as a floor."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Projects come on time (4 GW in FY29, the rest of the 23.7 GW by FY32), PLF stays near Q1FY27 levels and merchant prices stay firm: EBITDA ~₹35,000 cr in FY29E (the street) and the market keeps its own upper-quartile multiple.",
+   "fadeMarginTo": 47,
+   "segments": {
+    "power": {
+     "growthDelta": 3,
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Construction slips a year, merchant prices fall back to FY26 levels (₹5.30/kWh), Bangladesh dues build again and funding costs rise as group headlines return: EBITDA stalls near ₹26,000 cr in FY29E and the stock trades at its lower-quartile multiple.",
+   "fadeMarginTo": 40,
+   "segments": {
+    "power": {
+     "growthDelta": -3,
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Power generation (consolidated)",
+    "seg": "power",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E continuing operating EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 12.5,
+     "bull": 14,
+     "bear": 10.5
+    },
+    "note": "Own one-year-forward EV/EBITDA from 1-Apr-2024 (turnaround rule: FY24 was the first full year at the new earnings level after Godda started; EV incl. perpetual securities and minorities, less cash and investments; forward continuing operating EBITDA): median 14.0x (130 weekly closes), × the ten Power peers' EV/EBITDA move over the same window (NTPC +0.0%, Power Grid +6.1%, Tata Power −11.3%, JSW Energy −21.6%, NHPC −6.5%, Torrent Power −11.1%, NLC India −12.8%, SJVN −38.9%, CESC −13.4%, Nava +7.5%; median −11.2%) = 12.4x → 12.5x (bull 14x = 75th percentile 15.8x × move; bear 10.5x = 25th percentile 11.9x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings less cash and investments",
+    "note": "Model forecast"
+   },
+   {
+    "name": "JPVL stake (24%) at market less 20%",
+    "adj": {
+     "base": 1991,
+     "bull": 2489,
+     "bear": 1742
+    },
+    "metricLabel": "164.48 cr JPVL shares × ₹15.13 = ₹2,489 cr at the 30-Sep-2026 close; less 20% (bull 0%, bear 30%). Bought for ₹2,994 cr in Q1FY27; the payment is inside our FY27E capex and net debt",
+    "note": "Associate (24%), not consolidated, so its EBITDA and debt are outside ours. PLAYBOOK §7c: listed stakes in an operating company at the 30-Sep-2026 market value less 20%. The 11.49% of Prayagraj Power (unlisted, bought with Churk for ₹1,200 cr) is given no separate value."
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -1465,
+     "bull": -1465,
+     "bear": -1465
+    },
+    "metricLabel": "Non-controlling interests ₹1,465 cr at 31-Mar-2026 (Screener balance-sheet schedule)",
+    "note": "Consolidated EBITDA includes 100% of MPGL (Tuticorin, 49% owned) and Mahan Energen; their outside shareholders are deducted at book (PLAYBOOK §7c)."
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Adani Power (EV/EBITDA: JM and PL 18x Sep-28E, MOFSL 16x FY29E). Continuing operating EBITDA on Sep-28E × 12.5x, less net debt at Sep-27E and minorities, plus the 24% JPVL stake at market less 20%. Own one-year-forward EV/EBITDA from 1-Apr-2024 (turnaround rule: FY24 was the first full year at the new earnings level after Godda started; EV incl. perpetual securities and minorities, less cash and investments; forward continuing operating EBITDA): median 14.0x (130 weekly closes), × the ten Power peers' EV/EBITDA move over the same window (NTPC +0.0%, Power Grid +6.1%, Tata Power −11.3%, JSW Energy −21.6%, NHPC −6.5%, Torrent Power −11.1%, NLC India −12.8%, SJVN −38.9%, CESC −13.4%, Nava +7.5%; median −11.2%) = 12.4x → 12.5x (bull 14x = 75th percentile 15.8x × move; bear 10.5x = 25th percentile 11.9x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 19,
+      "bull": 21.5,
+      "bear": 15.5
+     },
+     "why": "Own one-year-forward P/E from 1-Apr-2024 on EPS to owners before prior-period items: median 22.4x, × the ten peers' P/E move over the same window (−15.2%): 19x Sep-28E EPS (bull 21.5x = 75th percentile × move; bear 15.5x = 25th percentile × move)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 12-year FCFF at an 11.8% WACC, terminal growth 5%, revenue growth fading from ~11.5% to 7%, EBITDA margin rising to 45% and capex falling from ~45% to 8% of revenue; less net debt."
+    }
+   ]
+  }
+ }
+}
