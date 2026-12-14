@@ -1,0 +1,42 @@
+{
+ "asOf": "2026-09-30", "units": "Rs crore unless stated",
+ "peers": {
+  "set": ["IGL", "MGL", "ATGL", "GAIL", "PETRONET", "GUJENERGY", "GSPL"],
+  "excluded": {
+   "GUJENERGY": "Self.",
+   "GSPL": "Gujarat State Petronet was merged into Gujarat Energy under the same scheme (effective 1-May-2026) and has no price at 30-Sep-2026."
+  },
+  "notInSet": { "GSPLTRANS": "GSPL Transmission, the separated pipeline business, started trading on 30-Sep-2026: no history." },
+  "subsets": { "cgd": ["IGL", "MGL", "ATGL"] },
+  "note": "The gas set already used for GAIL, MGL, IGL, Adani Total Gas and Petronet LNG, with Gujarat Energy itself taken out."
+ },
+ "street": {
+  "coverage": "Three notes written after the pipeline shares were separated (2-Jul-2026) and still standing at 30-Sep-2026: Motilal Oswal, Prabhudas Lilladher, BOB Capital Markets (all 12-Aug-2026). June targets include the pipeline business and cannot be compared. Not found or not readable: August notes of Nomura (undated Rs379 on an aggregator), Citi, Axis, Morgan Stanley.",
+  "method": "All three use a sum of the parts on EV/EBITDA: city gas at 7.5-10x, gas trading at 4-7x, plus net cash and investments.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "short": "MOSL", "rating": "BUY", "tp": 360, "prevTp": 490, "date": "2026-08-12", "method": "FY28E: city gas 10x EBITDA of Rs1,871 cr, trading 4.5x Rs1,100 cr, net cash Rs8,184 cr, investments at 0.8x book", "multiple": "10x city gas / 4.5x trading", "earningsYear": "FY28E", "eps": "FY27E 23.4 / FY28E 23.4", "thesis": "Cash is a third of the value; gas trading is cheap optionality", "standing": "Current", "cgdX": 10, "trdX": 4.5, "ebitda": [2967, 2970], "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/GUJENERG-20270812-MOSL-RU-PG010.pdf" },
+   { "broker": "Prabhudas Lilladher", "short": "PL", "rating": "HOLD", "tp": 275, "prevTp": 293, "date": "2026-08-12", "method": "FY28E: city gas 10x EBITDA of Rs2,080 cr; trading, E&P and power 4x; net cash only Rs740 cr", "multiple": "10x city gas / 4x trading", "earningsYear": "FY28E", "eps": "FY27E 26.2 / FY28E 25.6", "thesis": "Morbi gain is temporary; trading earnings hard to predict", "standing": "Current", "cgdX": 10, "trdX": 4, "ebitda": [3081, 3100], "src": "https://plindia.com/ResReport/GUJENERG-12-8-26-PL.pdf" },
+   { "broker": "BOB Capital Markets", "short": "BOBCAPS", "rating": "HOLD", "tp": 287, "prevTp": 406, "date": "2026-08-12", "method": "Jun-28E, consolidated: city gas 7.5x Rs2,259 cr, trading 7x Rs1,512 cr, power 12x, E&P and LNG terminal 6.5x, net debt Rs1,746 cr", "multiple": "7.5x city gas / 7x trading", "earningsYear": "Jun-28E", "eps": "FY27E 24.3 / FY28E 28.8 (consolidated)", "thesis": "Needs proof that the merged company can place its cash well", "standing": "Current", "cgdX": 7.5, "trdX": 7, "ebitda": [3753, 4357], "src": "https://www.barodaetrade.com/Reports/GujaratEnergy-Q1FY27ResultReview12Aug26-Research.pdf" }
+  ],
+  "before": [
+   { "broker": "Motilal Oswal", "rating": "BUY", "tp": 490, "date": "2026-06-01", "basis": "Merged company, pipeline shares still attached", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-06/17803761560.87295500.pdf" },
+   { "broker": "ICICI Securities", "rating": "ADD", "tp": 430, "date": "2026-06-02", "basis": "Merged company, pipeline shares still attached", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-06/17803762110.96462700.pdf" },
+   { "broker": "Prabhudas Lilladher", "rating": "HOLD", "tp": 380, "date": "2026-06-02", "basis": "Merged company, pipeline shares still attached", "src": "https://www.plindia.com/ResReport/GUJGA-2-6-26-PL.pdf" },
+   { "broker": "Motilal Oswal", "rating": "BUY", "tp": 485, "date": "2026-01-21", "basis": "Old Gujarat Gas, 24x P/E", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-01/17690728100.34576900.pdf" }
+  ],
+  "consensusStale": { "tp": 450.21, "n": 29, "asOf": "2026-06-22", "note": "StockAnalysis; before the pipeline shares were separated; not used" }
+ },
+ "ownership": { "asOf": "Jun-2026 (Screener/BSE categories); named holders from AR FY26 and CARE", "promoter": 38.94, "fii": 10.85, "dii": 24.18, "government": 7.29, "public": 18.73,
+  "named": [["Governor of Gujarat / Government of Gujarat (direct)", 38.80], ["ICICI Prudential Manufacturing Fund (12-May-2026)", 5.80], ["Gujarat State Fertilizers & Chemicals", 5.08], ["Gujarat State Energy Generation (a subsidiary)", 0.14]],
+  "note": "CARE (19-Aug-2026) adds 17.16% held through other Gujarat state companies, so the state controls 55.96%." },
+ "critiques": [
+  "Our own multiple rests on three months of prices since the pipeline shares were separated (2-Jul to 30-Sep-2026). It prices today's doubt about Morbi and the cash, and it cannot show what the shares are worth in normal times. Since Apr-2021 the old Gujarat Gas traded at a median of about 17x.",
+  "The split between city gas and trading is partly a transfer price: the trading arm sells most of the city gas arm's spot LNG at a mark-up. The total matters more than the split.",
+  "Net cash and stakes are about a third of our target. If the cash is spent badly, the target falls rupee for rupee."
+ ],
+ "gaps": ["The adjusted ex-date for the pipeline shares was not seen in an exchange filing; we use the record date, 2-Jul-2026.", "Several broker notes from August (Nomura, Citi, Axis, Morgan Stanley) could not be found or read.", "No GAM company primer exists for this company."],
+ "conflicts": [
+  { "item": "Morbi/industrial volume, Q1FY27", "a": "Presentation: industrial 7.71 mmscmd (Morbi 5.67 + other 2.04)", "b": "Call transcript: 7.17", "used": "7.71; the parts add up" },
+  { "item": "FY26 EBITDA", "a": "Company Rs3,772 cr (includes other income)", "b": "Screener Rs3,186 cr; AR lines Rs3,151 cr after Rs35 cr of bank charges and asset losses", "used": "Screener for annual history and forecasts; AR basis for quarters" }
+ ]
+}

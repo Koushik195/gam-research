@@ -1,0 +1,247 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for TVS Holdings, consolidated, Rs crore; profit after minorities (see tools/authoring/TVSHLTD.patch.js). Two blocks add up to reported revenue and EBITDA: financial services (TVS Credit and Home Credit India) and automotive and other (TVS Motor and its overseas units). The target is a sum of the parts at market prices, so the forecasts matter only for the P/E cross-check. The tax line also carries minorities, because the engine has no minority line.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "auto",
+   "name": "Automotive and other (mostly TVS Motor)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 48821.9,
+   "growth": [
+    26,
+    13,
+    10.5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    10.7,
+    11.1,
+    11.1
+   ],
+   "hist": {
+    "driver": "autoRev",
+    "revenue": "autoRev",
+    "adjEbitda": "autoEbitda"
+   },
+   "_why": "TVS Motor plus its overseas and electric-bike units. Growth follows our published TVS Motor model (standalone revenue +26%, +13%, +11%). Q1FY27 segment revenue was +37% year on year, against easier comparisons than the rest of the year.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "FY26 10.4%, FY25 9.5%: below TVS Motor alone (12.9%) because Norton lost Rs723 cr and the Swiss e-bike unit Rs417 cr in FY26. Q1FY27 about 10.7%. 10.7% / 11.1% / 11.1% as those losses shrink slowly."
+  },
+  {
+   "key": "fs",
+   "name": "Financial services (TVS Credit, Home Credit India)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA before cost of funds",
+   "base": 9332.06,
+   "growth": [
+    19,
+    17,
+    15
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    44,
+    44,
+    44
+   ],
+   "hist": {
+    "driver": "fsRev",
+    "revenue": "fsRev",
+    "adjEbitda": "fsEbitda"
+   },
+   "_why": "Segment revenue grew 36% in FY26 with a full year of Home Credit India, and 22% in Q1FY27. TVS Credit book grew 19% to Rs32,053 cr in Q1FY27. 19% / 17% / 15%. The Varthana purchase (Rs967 cr, awaiting RBI approval) is not included.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Profit before interest cost and after credit losses: FY24 43%, FY25 47%, FY26 43%. 44% held flat."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Costs not in either block (inside automotive and other)",
+ "_unallocWhy": "Automotive and other is defined as the remainder, so nothing is left over.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  3600,
+  3500,
+  3500
+ ],
+ "_capexWhy": "FY26 purchase of fixed assets about Rs3,200 cr. TVS Motor guided to about Rs3,500 cr of capex in FY27.",
+ "depRateOnGrossBlock": 8.4,
+ "_depWhy": "FY26 depreciation Rs1,406 cr; Q1FY27 Rs381 cr (Rs1,524 cr a year). The rate gives about Rs1,550 cr in FY27E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Net-debt group: most of the Rs36,156 cr of borrowings funds the two lenders. Other income is entered separately.",
+ "otherIncome": [
+  40,
+  60,
+  80
+ ],
+ "_otherIncomeWhy": "FY26 Rs20 cr, Q1FY27 Rs7 cr.",
+ "interest": [
+  2950,
+  3350,
+  3750
+ ],
+ "_interestLabel": "Interest (mostly the lenders' cost of funds)",
+ "_interestWhy": "FY26 Rs2,617 cr, of which about Rs2,321 cr is the lenders' cost of funds. Q1FY27 Rs708 cr. Grows with the loan books.",
+ "taxRate": [
+  64,
+  63.5,
+  63.5
+ ],
+ "_taxWhy": "The tax line also carries minorities (49.74% of TVS Motor and the outside holders of TVS Credit and Home Credit). FY26: tax Rs1,729 cr plus minorities Rs1,694 cr = 66.9% of profit before tax; Q1FY27 63.9%.",
+ "payout": [
+  10,
+  10,
+  10
+ ],
+ "_payoutWhy": "Rs86 a share in FY26, 10% of consolidated profit (54% of the holding company's own profit).",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "TVS Motor holds its 30-Sep-2026 price, Home Credit India is worth what later investors appear to have paid (~Rs31 a share), and the discount narrows to 62%, the tightest since January 2025.",
+   "segments": {
+    "auto": {
+     "growthDelta": 2,
+     "marginDelta": 0.5
+    },
+    "fs": {
+     "growthDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "TVS Motor falls to our own Rs3,330 target, Home Credit India is worth its book value, and the discount stays at the 30-Sep-2026 level of 76%.",
+   "segments": {
+    "auto": {
+     "growthDelta": -4,
+     "marginDelta": -1
+    },
+    "fs": {
+     "growthDelta": -4,
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "TVS Motor: 50.26% stake at market",
+    "adj": {
+     "base": 98044,
+     "bull": 98044,
+     "bear": 79515
+    },
+    "metricLabel": "23.878 cr shares x Rs4,106 (NSE close, 30-Sep-2026); bear at our own Rs3,330 target",
+    "note": "Stake per FY26 annual report note 5."
+   },
+   {
+    "name": "Home Credit India stake at last transaction price",
+    "adj": {
+     "base": 3655,
+     "bull": 4277,
+     "bear": 2371
+    },
+    "metricLabel": "136.50 cr shares x Rs26.78 (price TVS Holdings paid on 2-Jul-2026); bull ~Rs31.3, bear share of Jun-26 book",
+    "note": "Unlisted. 1.5x our share of Jun-26 net worth."
+   },
+   {
+    "name": "Other small stakes",
+    "adj": {
+     "base": 26,
+     "bull": 26,
+     "bear": 26
+    },
+    "metricLabel": "TVS Digital, TVS Training and Services, TVS Shriram Growth Fund 3 at cost or fair value",
+    "note": "FY26 annual report note 5."
+   },
+   {
+    "name": "Less: holding-company net debt (before own preference shares)",
+    "adj": {
+     "base": -446,
+     "bull": -446,
+     "bear": -446
+    },
+    "metricLabel": "Mar-26 Rs1,291 cr + Home Credit Rs176 cr - Q1 profit Rs9 cr - TVS Motor preference shares redeemed Rs1,012 cr",
+    "note": "TVS Holdings standalone only; the debt of TVS Motor and the lenders sits inside their own values."
+   },
+   {
+    "name": "Less: own 6% preference shares issued 9-Sep-2026",
+    "adj": {
+     "base": -931,
+     "bull": -931,
+     "bear": -931
+    },
+    "metricLabel": "93.07 cr shares x Rs10; redeemable by 9-Dec-2027",
+    "note": "A bonus to equity holders of record on 8-Sep-2026, so the 30-Sep price no longer includes it."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -68237,
+     "bull": -62601,
+     "bear": -61207
+    },
+    "metricLabel": "Discount × look-through value (base 68%, bull 62%, bear 76%)",
+    "note": "Derived from TVS Holdings' own discount at 13 quarter-ends since the die-casting demerger (see Valuation)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "96% of gross value is a listed stake. We found no broker coverage; credit agencies look at it the same way."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on consolidated EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10,
+      "bull": 12.6,
+      "bear": 8.8
+     },
+     "why": "Median price to next-year EPS since the demerger (Sep-2023), with the 25th and 75th percentiles as bear and bull. Rough: the profit belongs to TVS Motor and the lenders and only a small part reaches TVS Holdings as cash."
+    }
+   ]
+  }
+ }
+}

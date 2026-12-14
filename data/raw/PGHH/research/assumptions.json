@@ -1,0 +1,168 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for P&G Hygiene and Health Care (standalone = the whole company; Rs crore; FY = April-March from FY26). FINANCIAL-YEAR CHANGE: the company moved from July-June to April-March; its FY2024-25 was nine months (Jul-2024 to Mar-2025). PGHH.patch.js replaces that short P&L column with the comparable 12 months April 2024 to March 2025 (sum of four reported quarters), so growth from FY25 to FY26 and into the forecasts is like for like; June years before that stay as reported (engine labels Jun22, Jun23, Jun24). One reported segment; the engine runs one revenue-growth path and one EBITDA-margin path, the product build sits in `businessLines`, and PGHH.ctx.js checks that it sums to model revenue. Other income = yield on opening cash + interest on the cash that builds up between dividends + recurring items. Valued on P/E, as the one broker with a dated note does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  1.1495,
+  4.5,
+  5.3355
+ ],
+ "_revenueWhy": "Built by product line in businessLines (checked in PGHH.ctx.js). Hygiene +0.5% / +4.5% / +5.5%, health care +2.5% / +4.5% / +5.0%. Comparable April-March growth was +4.4% in FY25, -0.4% in FY26 and -4.9% in Q1FY27; FY27E therefore needs about +2.8% over the last three quarters, against a March-2026 quarter that fell 5.1%.",
+ "businessLines": {
+  "_why": "FY26 base = AR FY26 note 27.5 revenue by product: other hygiene products Rs2,897.16 cr (67.5%; feminine care plus small lines such as Old Spice), health care Rs1,393.26 cr (32.5%; ointments and creams Rs920.28 cr, cough drops Rs376.96 cr, tablets Rs96.02 cr).",
+  "base": {
+   "hygiene": 2897.16,
+   "healthcare": 1393.26
+  },
+  "growth": {
+   "hygiene": [
+    0.5,
+    4.5,
+    5.5
+   ],
+   "healthcare": [
+    2.5,
+    4.5,
+    5
+   ]
+  },
+  "_hygieneWhy": "Hygiene revenue was Rs2,919 cr in the June-2024 year and Rs2,897 cr in FY26: flat for almost two years while management puts category growth at mid to high single digits and says Whisper lost about 2.5 points of share in three years (AGM, 8-Sep-2026). We assume share keeps slipping in FY27, then a partial catch-up with the category as period pants (10 crore sold last year, about three times the year before) and night pads grow and brand investment rises. 4.5-5.5% is still below the category growth management describes.",
+  "_healthcareWhy": "Health care grew from Rs1,329 cr (June-2022 year) to Rs1,393 cr (FY26), under 2% a year; the CFO says low single digits over three years and 6-7% over five to ten. The 2026 monsoon was poor (AGM). 2.5% in FY27E, then 4.5% and 5% with the cough syrup going offline and a normal winter."
+ },
+ "ebitdaMargin": [
+  24.5,
+  25.5,
+  26
+ ],
+ "_marginWhy": "Screener-basis EBITDA margin on comparable years: 21.4% (FY22), 18.8% (FY23), 25.9% (FY24), 23.0% (FY25), 27.3% (FY26). Of the 4.3-point rise in FY26, 1.9 points came from lower advertising and promotion (14.1% to 12.2% of revenue) and 1.5 points from gross margin (62.0% to 63.5%). Q1FY27: 19.1% against 28.4%, gross margin 57.3% against 63.6%, on resin and pulp costs. Management says investment will step up in FY27 and a price increase is 'the last thing'. FY27E 24.5%: the other three quarters need to average ~26% (27.0% a year earlier). FY28E 25.5% and FY29E 26.0%: some input-cost relief and mix, with advertising held at ~13% of revenue; we do not assume a return to FY26's 27.3%.",
+ "capex": [
+  55,
+  60,
+  60
+ ],
+ "_capexWhy": "Capex Rs49.5 cr in FY26 (1.2% of revenue) and Rs55.0 cr in the nine months to Mar-2025; capital commitments Rs6.3 cr at Mar-26. One plant (Goa); much of the output is made by contract or group manufacturers. About 1.3% of revenue.",
+ "depRateOnGrossBlock": 6.6,
+ "_depWhy": "FY26 depreciation Rs37.4 cr on an average gross block of Rs553 cr (Screener) = 6.8%; Q1FY27 Rs9.6 cr (Rs38.4 cr annualised). 6.6% gives ~Rs39 cr in FY27E (CWIP held flat).",
+ "otherTreasury": {
+  "base": -10.92,
+  "_why": "Takes the unclaimed-dividend bank accounts (Rs10.92 cr, AR FY26) out of Screener's cash. Opening net cash = Rs557.02 cr. No borrowings, no investments; lease liabilities Rs0.87 cr."
+ },
+ "treasuryYield": [
+  4.25,
+  4.25,
+  4.25
+ ],
+ "_treasuryWhy": "Applied by the engine to opening (March) net cash. 4.25% is the rate implied by group company Gillette India’s Q1FY27 deposit income after the cuts in the RBI repo rate; PGHH earned Rs38.2 cr on its deposits in FY26, ~4.9% on an implied ~Rs780 cr average balance. 4.25% on Rs557 cr = Rs23.7 cr in FY27E.",
+ "otherIncome": [
+  14.5,
+  15,
+  15.5
+ ],
+ "_otherIncomeWhy": "(a) Interest on cash that builds up between dividends: cash was Rs782 cr at Sep-2025 against Rs466 cr six months earlier and Rs557 cr at Mar-26. We assume an average Rs290 cr above the opening balance x 4.25% = Rs12.3 cr. (b) Recurring items Rs2.2 cr: interest on other financial assets Rs1.68 cr, miscellaneous Rs0.51 cr (AR FY26 note 20). The Rs2.05 cr gain on asset sales is not repeated. Total FY27E ~Rs38 cr against Rs42.5 cr in FY26; Q1FY27 was Rs9.43 cr (Rs37.7 cr a year).",
+ "interest": [
+  9.5,
+  10,
+  10
+ ],
+ "_interestLabel": "Finance cost (interest on employee-benefit and tax provisions; no borrowings)",
+ "_interestWhy": "FY26 Rs9.45 cr: defined-benefit obligations Rs7.36 cr, MSME payables Rs1.05 cr, income tax Rs0.83 cr, other Rs0.21 cr. No borrowings.",
+ "taxRate": [
+  25.8,
+  25.8,
+  25.8
+ ],
+ "_taxWhy": "Statutory 25.168% plus items that are not deductible (CSR): 26.6% in FY26 including Rs3.86 cr for earlier years (26.3% without it), 25.6% in Q1FY27.",
+ "payout": [
+  88,
+  88,
+  88
+ ],
+ "_payoutWhy": "DPS / EPS: 90% (June-2022 year), 89%, 123% (June-2024, incl. a special), 89% of nine-month EPS (nine months to Mar-2025), 97% (FY26: Rs255 incl. a Rs25 special; 87% without it). We forecast the regular payout and no special dividends.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 27,
+  "fadeCapexPctTo": 1.3,
+  "depPctOfSales": 1,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free consumer staple with net cash: 0.8 (Ke 11.3%), the house setting for FMCG (HUL, Colgate, Gillette, Dabur).",
+  "_tgWhy": "6%: long-run nominal growth for branded daily-use products with low per-capita spend.",
+  "_fadeGrowthWhy": "Revenue growth settles at 7%, Colgate's setting and above the last five years (~4.6% a year, FY21-26), because half of Indian women of menstruating age still do not use a sanitary product. This is a generous assumption for a company losing share.",
+  "_fadeMarginWhy": "EBITDA margin drifts from 26.0% (FY29E) to 27%, about the FY26 level.",
+  "_fadeCapexWhy": "Capex 1.3% and depreciation 1% of revenue, close to FY26 (1.2% and 0.9%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Whisper stops losing share, period pants and night pads lift growth to 6-7%, resin costs ease and the EBITDA margin goes back above the FY26 level of 27%. The market pays close to the multiple it paid before the de-rating, less the sector cut.",
+   "revenueGrowthDelta": 2,
+   "marginDelta": 2,
+   "fadeMarginTo": 29
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "New brands keep taking share, revenue stays flat for two more years, resin and pulp stay dear and advertising has to go back to 14-16% of revenue: the EBITDA margin settles around 21-22%, close to FY22-FY25 levels.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -3.5,
+   "fadeMarginTo": 22
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 47.5,
+      "bull": 49.5,
+      "bear": 40.5
+     },
+     "why": "How the street values the stock: P/E. Coverage is thin; the one broker with a dated note (Motilal Oswal, Neutral, 29-Jul-2026) uses 35x Mar-28E EPS, and P/E is also the house default. 47.5x = PGHH's 65.2x median one-year-forward P/E since Apr-2021 (price ÷ EPS of the next full reporting year that applied on each date: the next July-June year before the financial-year change of 23-Jan-2025, the next April-March year after it; the June-2025 and June-2026 years, never reported as years, are rebuilt from four reported quarters at ₹255.28 and ₹243.59; FY26 ₹263.86; our FY27E-28E after that; the nine-month FY25 EPS of ₹196.11 is never used; every 5th weekly close, 58 points; no trough years: forward EPS never fell below 88% of its prior three-year peak) times the FMCG sector factor for PGHH, set excluding itself (median of the other ten set names' trailing P/E at the 30-Sep close vs their five-year medians: -27.4%, PLAYBOOK §7c; our reproduction −27.40%) = 47.3x, rounded to the nearest half-turn. No blend with PGHH's own de-rating (−62.7%) and no growth or returns adjustment (sensitivity rows only). STOCK-SPECIFIC DE-RATING: the multiple fell far more than the sector's and the five-year median is mostly made of years when the market paid 55-70x. The base stays on the rule as written; the shorter windows (since 1-Apr-2025: 52.2x x the peers' same-window -25.3% = 39x; last 12 months: 38.7x x -18.4% = 31.5x) are sensitivity rows and we say in the report that they are more believable. Bull 49.5x (75th percentile 68.2x x factor); bear 40.5x (25th percentile 55.7x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 38,
+      "bull": 42.5,
+      "bear": 31.5
+     },
+     "why": "Counts net cash at face value and is unaffected by the financial-year change (it uses trailing four quarters). PGHH's own trailing EV/EBITDA since Apr-2021 (market value less cash at the last balance sheet, over trailing Screener EBITDA, each counted from its release) has a median of 51.6x (Screener's own series 49.2x); times the EV/EBITDA analogue of the sector factor (-26.4%, same ten peers; reproduction −26.40%) = 38.0x, rounded to 38x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) plus net cash at Sep-2027. No EBITDA trough years in the window. It rests on the same pre-de-rating years as the P/E, so it is not independent support for the target. Bull 42.5x / bear 31.5x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at an 11.3% cost of equity, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ }
+}

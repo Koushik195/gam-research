@@ -1,0 +1,273 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Leela Palaces Hotels & Resorts (consolidated, Rs crore; operating EBITDA as the company defines it: before other income, joint ventures and exceptional items). One operating segment; the four revenue streams are kept in businessLines.hotel and checked against the segment in THELEELA.ctx.js. Dubai (25%), Mumbai BKC (50%) and Srinagar (50%) are equity-accounted: not in revenue or EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "hotel",
+   "name": "Hotels and management fees",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 1527.3,
+   "growth": [
+    14.8344,
+    11.9838,
+    14.5295
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    49,
+    49.5,
+    50
+   ],
+   "hist": {
+    "driver": "hotelRev",
+    "revenue": "hotelRev",
+    "adjEbitda": "hotelEbitda"
+   },
+   "_why": "Sum of the four streams in businessLines.hotel. Rooms +16% / +11.5% / +13%: FY27E = ~+11% same-store (Q1FY27 same-store RevPAR +15%, FY26 +14%; management guides to double-digit RevPAR growth) plus ~Rs42 cr from Coorg (bought Mar-2026; management: Rs65-70 cr of revenue in year one); FY28E ~+8.5% same-store plus Coorg's ramp and ~35 keys at Udaipur; FY29E ~+8% plus part-year openings at Agra (99), Ayodhya (100), Ranthambore (76) and Bandhavgarh (30), all guided for CY27-28. F&B +14% / +10.5% / +11.5% (Q1 +25% incl. Coorg; FY26 +15%). Fees +10% / +25% / +45%: FY26's Rs95 cr included a lumpy Rs43 cr in Q4, the CFO did not contradict a ~Rs100 cr run-rate for FY27 on the Q1 call; Mumbai residences and Jaisalmer open in FY27, the Dubai hotel reopens as a Leela in CY28 (company: Rs55-65 cr a year of fees when stable). Others +15% / +12% / +12% (Q1 +26%).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "FY25 47.0%, FY26 48.6%, Q1FY27 40.7% (+383 bps in the weakest quarter). 49.0% / 49.5% / 50.0%: the CFO intends to hold ~50% (quarterly EBITDA incl. other income) and grow it marginally; Coorg runs near break-even in FY27 and the new hotels carry pre-opening costs, offset by fees, which are almost all margin. FY27E EBITDA grows ~16%, inside the mid-to-high-teens guidance."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Corporate costs not in any segment",
+ "_unallocWhy": "One segment: corporate costs are inside consolidated EBITDA as reported.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "businessLines": {
+  "_why": "Revenue build (Rs cr). FY26 base: rooms 772.5, F&B 549.9, management and other operating fees 95.1, others 109.8 (manpower services 21.0 + other allied services incl. retail rent 88.7) = 1,527.3 (AR FY26 note on revenue from operations).",
+  "hotel": {
+   "base": {
+    "room": 772.5,
+    "fnb": 549.9,
+    "fees": 95.1,
+    "others": 109.8
+   },
+   "growth": {
+    "room": [
+     16,
+     11.5,
+     13
+    ],
+    "fnb": [
+     14,
+     10.5,
+     11.5
+    ],
+    "fees": [
+     10,
+     25,
+     45
+    ],
+    "others": [
+     15,
+     12,
+     12
+    ]
+   }
+  }
+ },
+ "jointVentures": {
+  "_why": "Equity-accounted stakes at book, Mar-26 (AR FY26 note 43): Argon / Sofitel Dubai The Palm 25% Rs444.3 cr; Leela BKC 50% Rs187.8 cr; Lago Vue Srinagar 50% Rs13.9 cr = Rs646.0 cr. They sit in Screener's 'Investments', so the model's net cash line already counts them at cost. New money put into them (funding) moves from cash to the stake at cost and so does not change the net line; our share of their losses does.",
+  "base": 646,
+  "funding": [
+   190,
+   180,
+   180
+  ],
+  "_fundingWhy": "Rs120 cr of BKC debentures on 7-Apr-2026 (AR FY26 subsequent events), the rest of the ~Rs800 cr BKC share over about four years (Q2FY26 call), Rs57 cr still committed to Dubai and Rs10 cr to Srinagar (AR FY26 note 43).",
+  "loss": [
+   55,
+   70,
+   20
+  ]
+ },
+ "capex": [
+  500,
+  600,
+  600
+ ],
+ "_capexWhy": "Own hotels only (joint-venture funding is separate, above). CRISIL (8-Apr-2026): group capex plans of ~Rs700-800 cr a year over FY27-29; less ~Rs180-190 cr a year of joint-venture funding = ~Rs500-600 cr. Agra, Ayodhya, Ranthambore, Bandhavgarh, Tadoba (Rs120 cr to CY30), Coorg's 19 villas (Rs38 cr), Udaipur rooms, renovation.",
+ "depRateOnGrossBlock": 1.65,
+ "_depWhy": "FY26 depreciation Rs112.6 cr = 1.5% of average gross block (Screener); Q1FY27 Rs32.7 cr with Coorg (Rs131 cr annualised) = ~1.65%.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero: the model nets cash against debt, so treasury income is built in otherIncome.",
+ "otherIncome": [
+  -20,
+  -40,
+  10
+ ],
+ "_otherIncomeWhy": "Other income less our share of joint-venture losses. Other income: FY26 Rs70.5 cr was mostly interest on IPO money since spent (deposits Rs53.5 cr, BKC debentures Rs5.9 cr, Rajasthan government grant Rs9.0 cr, other Rs2.1 cr); Q1FY27 Rs8.5 cr, so Rs35 / 30 / 30 cr. Joint ventures: Q1FY27 -Rs15.6 cr, mainly Dubai, whose debt interest and depreciation run at ~Rs350 cr a year (Rs121 cr for 26-Nov-2025 to 31-Mar-2026, annualised; AR FY26 note 43), ~Rs88 cr for Leela's 25%. The hotel closes for renovation through CY27 and reopens in CY28: -Rs55 / -70 / -20 cr. Profits on the Dubai residences are not forecast.",
+ "interest": [
+  160,
+  172,
+  182
+ ],
+ "_interestLabel": "Finance cost (term loans, bonds, leases)",
+ "_interestWhy": "FY26 Rs203.4 cr, inflated by pre-IPO debt in Q1FY26; Q1FY27 Rs39.3 cr (x4 = Rs157 cr) on gross debt of ~Rs1,600 cr at ~8.25% plus lease interest of ~Rs25 cr a year. Net debt rises slightly while the pipeline and the joint ventures are built.",
+ "taxRate": [
+  24.5,
+  26,
+  26
+ ],
+ "_taxWhy": "25.17% on profit before joint-venture losses (no credit on those), less Rs12-16 cr a year in FY27-28E from tax losses and unabsorbed depreciation not yet recognised (potential benefit left at Mar-26: Rs33.8 cr; FY26 used Rs18.3 cr; AR FY26 note 32): 24.5% / 26% / 26% of profit before tax. FY26 was 17.5% (also a one-off Rs19.8 cr benefit on moratorium interest); Q1FY27 19.5% before joint-venture losses. Most of the FY26 charge was deferred (Rs58.5 of 85.7 cr), so cash tax should run lower than book: not credited in our net debt.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend declared for FY26 (AR FY26); none assumed while the pipeline is built.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.87,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 50,
+  "fadeCapexPctTo": 10,
+  "depPctOfSales": 6.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at the cost of equity; Leela carries debt, so beta 0.87 sets the rate at 11.7%, our WACC: cost of equity 12.2% (beta 0.95, as for IHCL and ITC Hotels) on ~92% of capital, post-tax debt ~6.2% (8.25% x 0.75) on ~8% (net debt incl. leases ~Rs1,590 cr vs a ~Rs19,160 cr market value).",
+  "_tgWhy": "Indian travel and luxury spending grows with nominal GDP; 6% nominal, as for the other hotel reports.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~13% to 8% by year 15 as the pipeline matures.",
+  "_fadeMarginWhy": "50%: the CFO's stated level for the portfolio; more fees, offset by new supply.",
+  "_fadeCapexWhy": "Capex fades from ~25-30% of revenue to 10%: renovation (~4-5%) and owned growth keys, as for ITC Hotels (9%) with a heavier owned pipeline."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Same-store RevPAR keeps growing in the mid-teens, the CY27-28 openings arrive on time, Dubai reopens in early 2028 and its residences sell, and hotel stocks recover their average multiples of the past year, so that Leela is worth its own median multiple since Sep-2025 without any sector cut.",
+   "fadeMarginTo": 52,
+   "segments": {
+    "hotel": {
+     "growthDelta": 2,
+     "marginDelta": 1
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Inbound luxury travel stays weak, RevPAR growth drops to mid-single digits, the new hotels slip another year and lose money on opening, the Dubai and Mumbai stakes are worth less than cost, and the stock falls back to the bottom quartile of its own range, less the sector move.",
+   "fadeMarginTo": 47,
+   "segments": {
+    "hotel": {
+     "growthDelta": -3,
+     "marginDelta": -1.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Hotels and management business (owned hotels and fees)",
+    "seg": "hotel",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E operating EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 15.5,
+     "bull": 17.5,
+     "bear": 15
+    },
+    "note": "Operating EBITDA before other income and joint ventures; multiple derived in the valuation chapter."
+   },
+   {
+    "name": "Joint ventures: change from cost (cost itself is in the net line below)",
+    "adj": {
+     "base": 0,
+     "bull": 0,
+     "bear": -194
+    },
+    "metricLabel": "Dubai 25%, Mumbai BKC 50%, Srinagar 50%: 1.0x book (bear: 30% written down)",
+    "note": "ICICI Securities also values Dubai and BKC at 1x book (Dec-2025 note)."
+   },
+   {
+    "name": "Less: minorities at book",
+    "adj": {
+     "base": -49,
+     "bull": -49,
+     "bear": -49
+    },
+    "metricLabel": "Ranthambore 49%, Bandhavgarh 26%, Ayodhya 24% held by partners",
+    "note": "AR FY26 note 44: Rs49 cr; hotels under construction, so book value."
+   },
+   {
+    "name": "Net debt at Sep-28E incl. leases, less joint-venture stakes at cost",
+    "netCash": true,
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-28E + ½ Mar-29E",
+    "note": "Mar-26: debt Rs1,557 cr + leases Rs254 cr - cash Rs286 cr = net debt Rs1,525 cr, less joint-venture stakes Rs646 cr at book."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (EV/EBITDA)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Leela: EV/EBITDA on FY28E-type EBITDA at 18-22x (JM Financial, Choice, Elara, ICICI Securities), with Dubai and BKC at 1x book (ICICI Securities)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 31.5,
+      "bull": 34.5,
+      "bear": 29.5
+     },
+     "why": "Cross-check on earnings: own forward P/E median since 1-Sep-2025 adjusted for the hotel peers' P/E move over the same window."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at an 11.7% discount rate, 6% terminal growth, less net debt."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "Gujarat Energy forecast drivers, standalone, Rs crore. Four segments (AR note 57) and unallocated costs; segment revenue = driver, EBITDA = driver x margin. City gas comes from the volume x Rs/scm build in 'cgdBuild' (checked in GUJENERGY.ctx.js). FY27E includes the reported June quarter. Multiples are written by GUJENERGY.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "cgdBuild": {
+  "base": {
+   "vol": 8.69,
+   "real": 47.81,
+   "margin": 6.17
+  },
+  "vol": [
+   10.06,
+   9.73,
+   10.46
+  ],
+  "real": [
+   60.7,
+   52,
+   52
+  ],
+  "margin": [
+   5.2,
+   5.6,
+   5.6
+  ],
+  "parts": {
+   "morbi": [
+    3.1,
+    2.2,
+    2.2
+   ],
+   "otherInd": [
+    2.1,
+    2.25,
+    2.5
+   ],
+   "cng": [
+    3.85,
+    4.25,
+    4.65
+   ],
+   "domestic": [
+    0.82,
+    0.85,
+    0.92
+   ],
+   "commercial": [
+    0.19,
+    0.18,
+    0.19
+   ]
+  },
+  "_why": "Volume (mmscmd): Q1FY27 12.34, then ~9.3 a quarter as Morbi falls back from 5.7 to ~2-3 (management: close to 3 in Q2, floor 1.8-2.0). FY28E 9.73: Morbi 2.2, other industry 2.25, CNG 4.25 (+~10%; management 12-13%), homes 0.85, shops 0.18. FY29E 10.46. Net revenue per scm: Q1FY27 Rs66.8 at crisis LNG prices; Rs60.7 for FY27E, Rs52 after (FY26 Rs47.8). EBITDA per scm: Q1FY27 Rs5.18, FY26 Rs6.17; guidance Rs5.5-6.5. We use Rs5.2 for FY27E and Rs5.6 after, near the low end, because we also count ~Rs1,150 cr of trading profit earned largely on the same gas."
+ },
+ "segments": [
+  {
+   "key": "cgd",
+   "name": "City gas",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 15165.66,
+   "growth": [
+    46.9665,
+    -17.1429,
+    7.5026
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    8.5667,
+    10.7692,
+    10.7692
+   ],
+   "hist": {
+    "driver": "cgdRev",
+    "revenue": "cgdRev",
+    "adjEbitda": "cgdEbitda"
+   },
+   "_why": "See cgdBuild. EBITDA: Rs1,956 cr in FY26; ~Rs1,910 / 1,990 / 2,140 cr. MOSL FY28E Rs1,871 cr, PL Rs2,080 cr, BOBCAPS Rs2,259 cr (Jun-28E)."
+  },
+  {
+   "key": "trd",
+   "name": "Gas trading",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 8067.26,
+   "growth": [
+    -9.1389,
+    7.558,
+    8.8914
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    17.7353,
+    14.5865,
+    13.9779
+   ],
+   "hist": {
+    "driver": "trdRev",
+    "revenue": "trdRev",
+    "adjEbitda": "trdEbitda"
+   },
+   "_why": "External sales only; EBITDA covers all gas traded (10.2 mmscmd in FY26, most of it sold to our own city gas arm at a mark-up). FY26 EBITDA Rs1,335 cr. Company EBITDA also had one-offs: Rs216 cr of take-or-pay dues from GSPC LNG (ICICI Securities: shown outside the segments) and ~Rs50 cr of customs refund. Q1FY27 was Rs731 cr on crisis prices; we add ~Rs190 cr a quarter: Rs1,300 cr in FY27E, then Rs1,150 and Rs1,200 cr. Management says Rs1,100-1,200 cr a year on a conservative basis; more long-term LNG arrives from 2028."
+  },
+  {
+   "key": "ep",
+   "name": "Oil & gas production",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 84.05,
+   "growth": [
+    30.8745,
+    -9.0909,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    13.6364,
+    15,
+    15
+   ],
+   "hist": {
+    "driver": "epRev",
+    "revenue": "epRev",
+    "adjEbitda": "epEbitda"
+   },
+   "_why": "Small onshore fields. FY26 EBITDA Rs28 cr, Q1FY27 Rs3 cr; Rs15 cr a year."
+  },
+  {
+   "key": "wind",
+   "name": "Wind power",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 70.74,
+   "growth": [
+    1.7812,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    66.6667,
+    66.6667,
+    66.6667
+   ],
+   "hist": {
+    "driver": "windRev",
+    "revenue": "windRev",
+    "adjEbitda": "windEbitda"
+   },
+   "_why": "Wind turbines; FY26 EBITDA Rs46 cr, Q1FY27 Rs18 cr (windy quarter)."
+  }
+ ],
+ "unallocated": [
+  175,
+  185,
+  195
+ ],
+ "_unallocLabel": "Central costs not allocated to a business",
+ "_unallocWhy": "Sum of segments less Screener operating profit: Rs178 cr in FY26, Rs173 cr in FY25. (The annual report shows Rs213 cr because it counts Rs27 cr of bank charges and Rs8 cr of losses on asset sales; Screener puts those below EBITDA, in interest and other income.)",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1100,
+  1100,
+  1100
+ ],
+ "_capexWhy": "CARE: Rs1,000-1,100 cr a year; management: ~Rs1,000 cr in city gas plus ~Rs100 cr in E&P. No value for an LNG or propane import project: none has been approved.",
+ "otherTreasury": {
+  "base": 5018.65,
+  "_why": "Deposits with Gujarat State Financial Services (Rs5,017.53 cr) and a bank deposit (Rs1.12 cr) that Screener shows in other assets (AR FY26 note 16)."
+ },
+ "depRateOnGrossBlock": 3.9,
+ "_depWhy": "FY26 Rs579 cr on a gross block of Rs14,384 cr without pipelines; Q1FY27 Rs142 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Other income is built below: the engine's 'treasury' includes the unlisted investments at book, which do not earn a yield.",
+ "otherIncome": [
+  680,
+  690,
+  770
+ ],
+ "_otherIncomeWhy": "FY26 Rs621 cr before exceptional items: interest Rs428 cr, dividends Rs85 cr (Sabarmati Gas Rs80 cr), other Rs107 cr. FY27E: interest ~Rs470 cr (about 7% on ~Rs6,500 cr), dividends 85, other 125 (Q1FY27 total was Rs187 cr). FY28E 510 + 85 + 95; FY29E 585 + 90 + 95. The Rs900 cr tax refund is not included.",
+ "interest": [
+  60,
+  60,
+  62
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "No bank debt. FY26 Rs65 cr on the Screener basis: lease and deposit interest Rs38 cr plus bank charges Rs27 cr.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "Statutory 25.17%. GSPC's old tax losses reduce cash tax (about Rs480 cr left) but not the tax charge, because the benefit was booked in FY25.",
+ "payout": [
+  35,
+  35,
+  35
+ ],
+ "_payoutWhy": "Rs8.90 for FY26 = 36% of EPS of Rs24.50.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6.5,
+  "fadeMarginTo": 11,
+  "fadeCapexPctTo": 3.2,
+  "depPctOfSales": 2.3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "12.2% cost of equity. Beta near 1: a utility-like CNG and home-gas base, but industrial gas and LNG trading follow world prices. No debt, so WACC = cost of equity.",
+  "_tgWhy": "5%: CNG and home gas still have years of growth; industrial gas does not.",
+  "_fadeWhy": "Growth fades to 6.5%; EBITDA margin to 11% (FY26 13.6%, FY28E ~11.4% at higher gas prices); capex to 3.2% of revenue (4.2% in FY28E)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Propane stays dear, so Morbi keeps about 3 mmscmd on gas; CNG grows 12-13% a year as guided; city gas earns about ₹6.1 per scm and trading ~₹1,400 cr. The trading arm is valued at 7x (BOB Capital Markets) and city gas at its own median with no sector cut.",
+   "segments": {
+    "cgd": {
+     "growthDelta": 3,
+     "marginDelta": 0.9
+    },
+    "trd": {
+     "marginDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Morbi goes back to propane and new licence holders win CNG outlets; city gas earns ~₹4.9 per scm, trading ~₹900 cr as price gaps close. Multiples fall to the low end of the three-month range, and investments are worth 0.4x book.",
+   "segments": {
+    "cgd": {
+     "growthDelta": -4,
+     "marginDelta": -1.4
+    },
+    "trd": {
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "City gas",
+    "seg": "cgd",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 6,
+     "bull": 6.5,
+     "bear": 5.5
+    },
+    "note": "What our own share price has implied for city gas on every daily close since the pipeline shares were separated (2-Jul to 30-Sep-2026, 64 days, FY28E EBITDA): median 6.4x. × the gas set's move over the same three months (IGL +0.0%, MGL −2.6%, Adani Total Gas −8.8%, GAIL −2.6%, Petronet LNG +0.0%; median −2.6%) = 6.2x → 6.0x. Bull 6.5x = no move; bear 5.5x = 25th percentile × move."
+   },
+   {
+    "name": "Gas trading",
+    "seg": "trd",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 4.5,
+     "bull": 7,
+     "bear": 4
+    },
+    "note": "Middle of the three brokers: MOSL 4.5x, PL 4.0x (our bear), BOB Capital Markets 7.0x (our bull). There is no listed pure gas trader in India to compare with."
+   },
+   {
+    "name": "Oil & gas production",
+    "seg": "ep",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 4
+    },
+    "note": "Between PL (4.0x) and BOB Capital Markets (6.5x). About ₹1 a share."
+   },
+   {
+    "name": "Wind power",
+    "seg": "wind",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 8,
+     "bull": 12,
+     "bear": 4
+    },
+    "note": "Between PL (4.0x) and BOB Capital Markets (12.0x). About ₹4 a share."
+   },
+   {
+    "name": "Central costs",
+    "unalloc": true,
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E unallocated costs × the city gas multiple",
+    "multiple": {
+     "base": 6,
+     "bull": 6.5,
+     "bear": 5.5
+    },
+    "note": "Same multiple as city gas, which carries most of these costs."
+   },
+   {
+    "name": "Net cash and investments at book",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "Cash, deposits and investments at book less leases, Sep-27E",
+    "note": "Mar-26: cash ₹1,070 cr + deposits ₹5,019 cr + investments ₹2,275 cr - leases ₹170 cr, plus forecast cash flow after dividends."
+   },
+   {
+    "name": "Unlisted investments cut to 0.8x book",
+    "adj": {
+     "base": -432,
+     "bull": -432,
+     "bear": -1295
+    },
+    "metricLabel": "₹2,158 cr of book × −20% (bear −60%)",
+    "note": "Motilal Oswal uses 0.8x book."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (EV/EBITDA)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "All three brokers with a standing target value the company this way. City gas at 6.0x, trading at 4.5x, plus cash and investments. What our own share price has implied for city gas on every daily close since the pipeline shares were separated (2-Jul to 30-Sep-2026, 64 days, FY28E EBITDA): median 6.4x. × the gas set's move over the same three months (IGL +0.0%, MGL −2.6%, Adani Total Gas −8.8%, GAIL −2.6%, Petronet LNG +0.0%; median −2.6%) = 6.2x → 6.0x. Bull 6.5x = no move; bear 5.5x = 25th percentile × move."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on Sep-28E EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10.5,
+      "bull": 11,
+      "bear": 10.5
+     },
+     "why": "Own P/E on FY28E EPS on every daily close since 2-Jul-2026: median 11.0x, × the gas set's P/E move over the same window (−2.7%) = 10.5x. It undervalues the cash, which earns about 5% after tax."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF (12.2% cost of equity)",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Values the cash flows of the whole company plus net cash and investments. It does not depend on three months of prices."
+    }
+   ]
+  }
+ }
+}

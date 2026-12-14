@@ -1,0 +1,353 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Chalet Hotels Ltd (consolidated, Rs crore). Three reported segments (hotels, offices, residential) less corporate costs = operating EBITDA excluding other income. Residential is a one-off project: it appears in FY27E only and carries no multiple.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "hotel",
+   "name": "Hotels",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 1731.1,
+   "growth": [
+    8.7888,
+    16.1446,
+    10.2311
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    44.5,
+    44.5,
+    45.5
+   ],
+   "hist": {
+    "driver": "hotelRev",
+    "revenue": "hotelRev",
+    "adjEbitda": "hotelEbitda"
+   },
+   "_why": "Two streams (businessLines.hotel). Existing hotels +8.5% / +9% / +8%: FY26 +13.8% with the Rishikesh resort and 129 new Bengaluru rooms; Q1FY27 +8.5% (RevPAR +6.5%: rates +8.5%, occupancy 65% vs 66%); ICRA (29-Sep-2026) sees premium-hotel revenue +7-9% in FY27; Powai, Khandala and Vashi recover as construction ends. Taj Delhi Airport (~380 rooms): Rs5 / 140 / 200 cr; 70 rooms in Q4FY27, the rest from Q1FY28; Rs200 cr is Anand Rathi's revenue potential at 70% occupancy and a Rs16,000 rate (30-Jul-2026). South Goa, Ritz-Carlton, Hyatt Airoli and Udaipur add nothing before FY30 in our numbers.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "FY25 44.7%, FY26 43.9%, Q1FY27 42.6% (41.7% a year earlier). 44.5% / 44.5% / 45.5%: resorts ramp from ~43% occupancy towards the 60% management expects; the Taj opens at low occupancy in FY28 and pays IHCL fees; guide: city margins stable, resorts to mid-40s."
+  },
+  {
+   "key": "rent",
+   "name": "Offices (rental)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 306.1,
+   "growth": [
+    16.6286,
+    12.605,
+    18.9055
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    84,
+    82,
+    83
+   ],
+   "hist": {
+    "driver": "rentRev",
+    "revenue": "rentRev",
+    "adjEbitda": "rentEbitda"
+   },
+   "_why": "businessLines.rent. Existing 2.4 msf: Rs29 cr a month in Jun-2026 and Rs30-32 cr guided in FY27 = ~Rs357 cr, then ~4% a year. CIGNUS Powai II (0.9 msf, completion Q4FY27): Rs30 / 75 cr, about 20% and 50% let on average in FY28 and FY29 (its 0.9 msf sister tower earns ~Rs130 cr of EBITDA a year at ~90%). Koramangala block (0.16 msf): Rs16 cr in FY29.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "FY26 83.1%, Q1FY27 85.0%. 84% / 82% / 83%: empty floors at CIGNUS II cost money at first."
+  },
+  {
+   "key": "resi",
+   "name": "Residential (Koramangala, one-off)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 738.3,
+   "growth": [
+    -15.7253,
+    -99.999,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    30,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "resiRev",
+    "revenue": "resiRev",
+    "adjEbitda": "resiEbitda"
+   },
+   "_zeroNote": "FY28E and FY29E are nil; -99.999% (not -100%) leaves under Rs0.01 cr so the Excel growth and margin formulas do not divide by zero.",
+   "_why": "168 Phase 2 flats (0.31 msf at Rs19,833 a sq ft = Rs615 cr) plus Rs7 cr booked in Q1FY27; handover guided for FY27 (30-Jul-2026 call). Nothing after that: the commercial block will be leased, not sold. Not valued at a multiple.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Phase 1 earned 36.9%. 30% is our estimate: Phase 2 is built at today's costs; the cost to complete is not disclosed."
+  }
+ ],
+ "businessLines": {
+  "_why": "Stream builds in Rs crore; checked against the segments in CHALET.ctx.js.",
+  "hotel": {
+   "existing": {
+    "base": 1731.1,
+    "growth": [
+     8.5,
+     9,
+     8
+    ]
+   },
+   "taj": [
+    5,
+    140,
+    200
+   ]
+  },
+  "rent": {
+   "existing": [
+    357,
+    372,
+    387
+   ],
+   "cignus2": [
+    0,
+    30,
+    75
+   ],
+   "koramangala": [
+    0,
+    0,
+    16
+   ]
+  }
+ },
+ "unallocated": [
+  95,
+  102,
+  109
+ ],
+ "_unallocLabel": "Corporate costs not in any segment",
+ "_unallocWhy": "Segment EBITDA less consolidated operating EBITDA: Rs78 cr in FY25, Rs100 cr in FY26, ~Rs21 cr in Q1FY27. Rs95 cr in FY27E, then +7% a year. Brokers value the segments before these costs.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  950,
+  925,
+  875
+ ],
+ "_capexWhy": "Management: ~Rs3,000 cr over FY27-29 including the Udaipur purchase (Rs171 cr); ICRA (29-Sep-2026): Rs800-850 cr a year. Rs2,750 cr sits between them; Chalet's projects have tended to slip.",
+ "depRateOnGrossBlock": 3.2,
+ "_depWhy": "FY26 Rs230 cr = 3.3% of average gross block; Q1FY27 Rs61 cr. 3.2%: the engine depreciates capex at once, but the hotels opening in FY29-30 will not depreciate yet.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero: net debt; interest income is built in otherIncome.",
+ "otherIncome": [
+  27,
+  35,
+  35
+ ],
+ "_otherIncomeWhy": "FY26 other income note (ar26 p324): interest Rs23.4 cr + export benefits Rs3.4 cr + gains on investments Rs4.0 cr + tax-refund interest Rs1.6 cr + write-backs Rs2.3 cr + miscellaneous Rs8.0 cr = Rs42.7 cr. Recurring (interest, export benefits, miscellaneous) ~Rs35 cr; Q1FY27 Rs9.0 cr before the Rs9.85 cr separation-scheme charge. FY27E: ~Rs37 cr less Rs9.85 cr.",
+ "interest": [
+  160,
+  180,
+  190
+ ],
+ "_interestWhy": "FY26 Rs180 cr; Q1FY27 Rs39 cr at a 7.4% cost, with interest on projects capitalised. Rs160 cr in FY27E; interest on CIGNUS II and the Taj goes to the P&L from FY28. Net debt stays near Rs2,200-2,400 cr in our model.",
+ "taxRate": [
+  32,
+  28,
+  27
+ ],
+ "_taxWhy": "Domestic rate 34.94%; FY26 21.2% because Rs101 cr of MAT credit was recognised; Q1FY27 35%. PL uses 27% / 25%. We move from 32% to 27% (30% standard deduction on rents, remaining MAT credit of ~Rs228 cr, a likely switch to the 25.17% regime once it is used). The Rs228 cr credit is not added to value.",
+ "payout": [
+  8,
+  8,
+  8
+ ],
+ "_payoutWhy": "First dividends in FY26: Rs2 a share in all (~7% of reported profit, 11% of core).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 48,
+  "fadeCapexPctTo": 11,
+  "depPctOfSales": 10,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at the cost of equity; beta 0.85 sets 11.6%, our WACC: cost of equity ~12.5% on ~90% of capital and post-tax debt ~5.4% (7.4% × 0.73) on ~10%, with a little credit for rental income (about a fifth of value).",
+  "_tgWhy": "6% nominal, as in the other hotel reports.",
+  "_fadeGrowthWhy": "From ~13% to 8% by year 15 as the pipeline opens.",
+  "_fadeMarginWhy": "48%: offices (83% margin) grow in the mix; hotels stay near 45%.",
+  "_fadeCapexWhy": "Capex falls from ~30% of revenue to 11%: an owner must keep building and renovating to grow 8% a year."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Foreign guests return after the West Asia conflict, occupancy recovers above 70%, the Taj fills quickly, CIGNUS II lets early and the market pays the top quartile of Chalet's own hotel multiple after the sector move.",
+   "fadeMarginTo": 50,
+   "segments": {
+    "hotel": {
+     "growthDelta": 2,
+     "marginDelta": 1.5
+    },
+    "rent": {
+     "growthDelta": 3,
+     "marginDelta": 1
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Occupancy stays near 65%, new supply caps rates in Mumbai and Hyderabad, the Taj and CIGNUS II open late, and the multiple falls to the bottom quartile after the sector move.",
+   "fadeMarginTo": 45,
+   "segments": {
+    "hotel": {
+     "growthDelta": -4,
+     "marginDelta": -2
+    },
+    "rent": {
+     "growthDelta": -5,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Hotels (100%)",
+    "seg": "hotel",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 19,
+     "bull": 20.5,
+     "bear": 15.5
+    },
+    "note": "Multiple from Chalet's own hotel EV/EBITDA since 1-Apr-2023 (value of the offices taken out) and the hotel peers' move; derived in the valuation chapter."
+   },
+   {
+    "name": "Less: corporate costs",
+    "unalloc": true,
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E corporate costs × the hotel multiple",
+    "multiple": {
+     "base": 19,
+     "bull": 20.5,
+     "bear": 15.5
+    },
+    "note": "The own-history multiple is measured after these costs, so they are charged at the same multiple. Brokers leave them out."
+   },
+   {
+    "name": "Offices (rental)",
+    "seg": "rent",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA × 12x (an 8.3% cap rate)",
+    "multiple": {
+     "base": 12,
+     "bull": 14,
+     "bear": 10
+    },
+    "note": "Median of four broker yardsticks: 8%, 8.5% and 10% cap rates and 14x; bull and bear are the ends of that range."
+   },
+   {
+    "name": "Koramangala flats: advances already in the bank",
+    "adj": {
+     "base": -216,
+     "bull": -216,
+     "bear": -216
+    },
+    "metricLabel": "Buyers' advances Rs463 cr less project inventory Rs247 cr (Mar-2026)",
+    "note": "The model books FY27E flat profit as cash, but most of it was collected before March 2026 and is already in net debt. No multiple on flat profit."
+   },
+   {
+    "name": "Net debt at Sep-28E (incl. leases)",
+    "netCash": true,
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-28E + ½ Mar-29E",
+    "note": "Mar-26 on Screener: borrowings Rs2,368 cr less cash and investments Rs337 cr."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Chalet: hotels on EV/EBITDA, offices on a cap rate, flats at net asset value, less net debt (ICICI Direct 19x / 8%, PL 18x / 8.5%, Anand Rathi 20x / 10%, Choice 18x / 14x)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 32.5,
+      "bull": 36,
+      "bear": 26
+     },
+     "why": "Own forward P/E since 1-Apr-2023 on EPS before one-offs (deferred-tax charge, flats), adjusted for the hotel peers' P/E move over the same window."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "15-year free cash flow at an 11.6% WACC, 6% terminal growth, less net debt."
+    }
+   ]
+  }
+ }
+}
