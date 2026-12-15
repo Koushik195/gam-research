@@ -1,0 +1,212 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "NHPC forecasts as of 30-Sep-2026 (Q1FY27 results basis). Consolidated; net profit attributable to owners (NHPC.patch.js). The engine has no minority line: taxRate is 'tax plus minorities' (taxBuild) and other income carries the regulatory-deferral income and the tiny associate share (oiBuild); both are synced by NHPC.build.js and checked in NHPC.ctx.js. Forecasts carry no tax-regime remeasurements, prior-period tariff true-ups, beneficiary interest or insurance one-offs.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  22.8,
+  42.6,
+  10.5
+ ],
+ "_revenueWhy": "FY26 revenue Rs11,615 cr (+11.9%) included Rs489 cr of interest from beneficiary states (Rs3 cr in FY25) and -Rs57 cr of earlier-year sales; Parbati-II (800 MW, COD Apr-2025) earned Rs1,320 cr at 80% of its filed tariff on half its design energy; Subansiri Lower Rs613 cr for 506 MU; Teesta-V nothing (shut Oct-2023 to Jul-2026). Q1FY27 +18.5% (Rs3,808 cr; Subansiri 1,316 MU, the group's top station). Built by plant: legacy hydro, NHDC, Parbati-II, Teesta-V and Karnisar solar ~Rs11,300 / 11,950 / 12,250 cr (Teesta-V back, Parbati-II at its final tariff from FY28E, ~2.5% escalation); Subansiri Lower ~Rs2,700 / 4,860 / 5,400 cr (AFC ~Rs5,700 cr at full commissioning on a Rs30,072 cr cost; 80% booking until CERC's order, then 90-95% allowing for some disallowance; last unit assumed one quarter late, Jun-2027); Pakal Dul and Kiru (Rs18,137 cr, AFC ~Rs3,400 cr) from Q1FY28 (guided Q4FY27), Kwar from H1FY29 (guided Mar-2028), Rangit-IV from Nov-2026, 1,190 MW of solar through FY27-28 (~Rs700 cr a year). FY27E +22.8%, FY28E +42.6%, FY29E +10.5%.",
+ "ebitdaMargin": [
+  55,
+  66,
+  67.1
+ ],
+ "_marginWhy": "Company lines (NHPC.patch.js): FY26 45.1% after Rs822 cr of Subansiri transmission charges (recovered through the regulatory account, which sits in other income) and insurance costs up Rs437 cr; ~52% without the transmission charges. Q1FY27 61.8% (the high-water quarter). Legacy plants earn ~50% (O&M and water cess are large against old, depreciated tariffs); new plants ~87% (their tariff is mostly return on equity, interest and depreciation; O&M ~11%). FY27E 55% (transmission charges continue until Subansiri is fully commissioned), FY28E 66% and FY29E 67.1% as Subansiri, Pakal Dul and Kiru reach ~45% of revenue.",
+ "capex": [
+  14500,
+  14000,
+  15000
+ ],
+ "_capexWhy": "Consolidated capex Rs13,689 cr in FY26 (Rs11,596 cr in FY25); FY27 target Rs15,000 cr (Q1FY27 presentation). Spend left on hydro under construction ~Rs50,700 cr at Jun-26 (anticipated cost Rs1,06,652 cr, spent Rs55,983 cr), plus Kamala (Rs26,070 cr, CCEA Apr-2026), Uri-I St-II and Dulhasti-II (Rs5,703 cr), 1,190 MW of solar and the pumped-storage pipeline. We take Rs14,500 / 14,000 / 15,000 cr: Dibang's Rs14,446 cr dam package ramps up as Subansiri, Pakal Dul and Kiru finish.",
+ "depRateOnGrossBlock": 4.25,
+ "_depWhy": "FY26 D&A Rs1,976 cr (incl. Rs41 cr wind impairment) = 4.0% of average Screener gross block; Q1FY27 Rs600 cr. Our plant build gives ~Rs2,620 / 4,140 / 4,560 cr as Subansiri (CERC depreciation ~Rs1,430 cr a year when complete), Pakal Dul, Kiru and Rangit-IV are capitalised. The engine adds capex to gross block at once (CWIP of Rs34,948 cr held flat) and takes one rate: 4.25% gives Rs3,088 / 3,693 / 4,310 cr, matching our FY27-28 total (so FY28 book is right) but moving ~Rs470 cr of depreciation from FY28E into FY27E (model FY27E EPS ~Rs0.35 below our plant build, FY28E ~Rs0.35 above).",
+ "treasuryYield": 0,
+ "_treasuryWhy": "NHPC has net debt (Rs48,236 cr at Mar-26 on Screener), so the engine's yield on positive net treasury never applies; deposit interest is built inside oiBuild.",
+ "otherIncome": [
+  1501,
+  946,
+  756
+ ],
+ "_otherIncomeWhy": "From parts (oiBuild, NHPC.build.js): company other income (AR FY26 note 24.2) Rs1,071 cr in FY26, of which Rs442 cr insurance claims (matched by Rs337 cr of insured losses in expenses; not forecast), plus the net regulatory-deferral income that the company shows below PBT and Screener keeps in other income (Rs983 cr in FY26 incl. Rs1,142 cr for Subansiri and -Rs368 cr of tax-linked reversals; Rs254 cr in Q1FY27) and the associate share (Rs2.5 cr).",
+ "interest": [
+  2600,
+  3900,
+  4080
+ ],
+ "_interestLabel": "Finance cost (after interest capitalised during construction)",
+ "_interestWhy": "FY26 Rs1,423 cr (FY25 Rs1,189 cr incl. Rs797 cr of arbitration interest); Q1FY27 Rs606 cr as Parbati-II, Subansiri and Karnisar interest moved from CWIP to the P&L (FY26: Rs3,261 cr gross, Rs1,838 cr capitalised). Gross debt Rs52,134 cr at Mar-26, ~7.1% gross finance cost on average debt. FY27E Rs2,600 cr (Q1 run-rate plus Subansiri units 5-8), FY28E Rs3,900 cr (all of Subansiri, Pakal Dul, Kiru, Rangit-IV and the solar plants expensed), FY29E Rs4,080 cr (Kwar; net of repayments).",
+ "taxRate": [
+  37.17,
+  35.4,
+  36.41
+ ],
+ "_taxWhy": "Tax plus minorities (engine workaround), from taxBuild: tax at 25% of PBT (Sec 115BAA, 25.17%, from FY27; Q1FY27 24.2%) plus minorities: NHDC 48.92% (Rs445 / 455 / 465 cr; FY26 Rs458 cr), CVPPL 41.84% once Pakal Dul and Kiru earn (Rs250 cr FY28E, Rs380 cr FY29E), others small.",
+ "payout": [
+  71,
+  39,
+  37
+ ],
+ "_payoutWhy": "NHPC pays the government floor for central PSUs (higher of 30% of PAT or 4% of net worth): FY26 DPS Rs1.61 = 4.0% of standalone net worth (Rs39,970 cr) and 43% of reported EPS (FY22-FY25 Rs1.81-1.91). We assume Rs1.62 / 1.70 / 1.74 (71% / 39% / 37% of our EPS).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.333,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 67,
+  "fadeCapexPctTo": 30,
+  "depPctOfSales": 19,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. We set beta so the rate equals our WACC of 8.5%: equity ~52% at Ke 11.3% (beta 0.8) and debt ~48% at 7.2% pre-tax (5.4% after 25.17% tax). Debt is 42% of EV at the 30-Sep price and rises with the capex plan (PLAYBOOK §7).",
+  "_tgWhy": "Nominal 5%: regulated equity grows with capacity; the company targets ~50 GW by 2047 from 9.3 GW.",
+  "_fadeGrowthWhy": "Revenue growth fades from 10.5% (FY29E) to 8% by FY42E as Dibang (FY32), Teesta-VI, Ratle, Kamala and pumped storage are built.",
+  "_fadeMarginWhy": "EBITDA margin held near 67%: new plants on cost-plus tariffs dominate.",
+  "_fadeCapexWhy": "Capex falls from 67% of revenue (FY29E) to 30% by FY42E: depreciation (~19%) plus ~11% for 5% growth, which is generous to NHPC (new hydro needs ~5-6x capital per rupee of revenue). FCFF stays negative into the 2030s; the DCF lands well below book because the group earns about its cost of capital on ~Rs1.1 lakh cr of capital, over a third of it CWIP earning nothing until commissioned. It counts 100% of NHDC and CVPPL cash flows, with minorities only proxied in the tax rate."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Subansiri's last four units, Pakal Dul and Kiru are all running by Mar-2027 as guided, CERC allows Subansiri's and Parbati-II's full costs, good hydrology lifts incentives, and Kamala and Etalin move into construction.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 2,
+   "fadeMarginTo": 68
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Subansiri's last units, Pakal Dul and Kiru slip a year, CERC disallows part of Subansiri's 4.8x cost overrun, an El Nino year cuts generation and incentives, and floods or silt shut plants again (Teesta-V lost 33 months).",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -3,
+   "fadeMarginTo": 66
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.55,
+      "bull": 1.85,
+      "bear": 0.8
+     },
+     "why": "How the street values NHPC: price-to-book on FY28E book (JM Financial 1.8x, Elara 2.0x, May-2026); ICICI Securities uses a sum of the parts and HDFC Securities 14x FY28E EV/EBITDA. Ours, on the house rule: 1.55x = NHPC's own median one-year-forward P/B since Apr-2021 (1.66x, exact book, 58 points) x the nine power peers' five-year P/B move (-6.61%, exact book, NHPC excluded), to 0.05x, on Sep-28E owners' book (half FY28E + half FY29E). Bull/bear 1.85x / 0.8x (75th / 25th percentile 1.97x / 0.88x x the same factor). The post-2023 re-rating window gives 1.6x (a sensitivity row and a flag)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 16.5,
+      "bull": 31,
+      "bear": 9
+     },
+     "why": "Cross-check. 16.5x = NHPC's own median one-year-forward P/E since Apr-2021 on EPS before one-offs (17.4x; 17.4x on reported EPS) x the power set's five-year P/E move (-6.40%), half-turn; bull/bear 31x / 9x."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests cash-flow support: 15-year FCFF on consolidated cash flows at an 8.5% WACC (beta set so rf + beta x ERP = WACC), terminal growth 5%. Includes 100% of the subsidiaries' cash flows; minorities are only proxied through the tax-plus-minorities rate."
+    }
+   ]
+  }
+ },
+ "oiBuild": {
+  "depositInterest": [
+   150,
+   140,
+   140
+  ],
+  "otherInterest": [
+   195,
+   190,
+   185
+  ],
+  "lps": [
+   25,
+   20,
+   20
+  ],
+  "dividends": [
+   18,
+   18,
+   18
+  ],
+  "grants": [
+   80,
+   85,
+   90
+  ],
+  "misc": [
+   230,
+   240,
+   250
+  ],
+  "transfers": [
+   -150,
+   -150,
+   -150
+  ],
+  "rda": [
+   950,
+   400,
+   200
+  ],
+  "associates": [
+   3,
+   3,
+   3
+  ],
+  "_why": "AR FY26 note 24.2 (consolidated): interest on bank deposits Rs202 cr (cash and bank Rs3,651 cr at Mar-26, Rs2,049 cr at Jun-26, so lower); other interest Rs197 cr (GoAP loan Rs94 cr, employees Rs37 cr, contractors' advances Rs46 cr, investments Rs18 cr); late-payment surcharge Rs27 cr; dividends Rs18 cr; grant amortisation Rs77 cr; write-backs and other Rs263 cr; less Rs154 cr transferred to construction. Insurance claims (Rs442 cr) are not forecast. Regulatory-deferral income: Rs950 cr in FY27E (Q1FY27 Rs254 cr: Kishanganga depreciation moderation ~Rs50 cr a quarter plus Subansiri items until full commissioning), Rs400 cr FY28E, Rs200 cr FY29E (Kishanganga only)."
+ },
+ "taxBuild": {
+  "etr": [
+   25,
+   25,
+   25
+  ],
+  "mi": {
+   "nhdc": [
+    445,
+    455,
+    465
+   ],
+   "cvppl": [
+    0,
+    250,
+    380
+   ],
+   "others": [
+    0,
+    0,
+    5
+   ]
+  },
+  "_why": "Tax at 25% of PBT: NHPC opted for Sec 115BAA (25.17%) from FY27 and remeasured deferred tax at Mar-26; Q1FY27 tax Rs376 cr on Rs1,554 cr (24.2%). Hydro tariffs gross up the return on equity for tax. Minorities: NHDC 48.92% (FY26 Rs458 cr on Rs914 cr PAT; Q1FY27 Rs82 cr), CVPPL 41.84% once Pakal Dul and Kiru earn (from FY28E), RHPCL 49% (Ratle, FY29-30), BSUL and LDHCL negligible."
+ }
+}
