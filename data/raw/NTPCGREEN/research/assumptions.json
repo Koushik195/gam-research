@@ -1,0 +1,327 @@
+{
+ "asOf": "2026-09-30",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "re",
+   "name": "Renewable power (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2858,
+   "growth": [
+    52.0359,
+    58.3928,
+    41.8384
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    87.5,
+    88,
+    88
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "ebitdaScr"
+   },
+   "_why": "Revenue = consolidated capacity build (capBuild): average operating MW × MU per MW × ₹/kWh + other operating revenue (grants released, consultancy). FY27E ₹4,345 cr: opening 7,165 MW (incl. 2,760 MW commissioned in the last week of FY26), +4,000 MW back-ended (25% of a year on average; 195 MW done in Q1) → 8,165 average MW × 1.95 MU/MW (22.3% CUF; group 22.48% in FY26, Khavda curtailment) × ₹2.66/kWh (Q1FY27 estimate; new SECI/NTPC solar at ₹2.5-2.7 dilutes the ₹3.28 older standalone fleet). Check: Q1FY27 revenue ₹1,107 cr, so Q2-Q4 need ₹1,079 cr a quarter (FY26 Q2/Q3 ran at 88-96% of Q1). FY28E +5,000 MW, 2.00 MU/MW (more wind: 4,904 MW of NREL wind under construction), ₹2.62. FY29E +5,500 MW, 2.05 MU/MW, ₹2.60.",
+   "_marginWhy": "Screener operating margin 87.5% / 88% / 88% (FY26 86.1% incl. the ₹44 cr tariff-cut reversal; Q1FY27 89.3%, seasonal peak; FY25 86.9%). O&M, land lease and insurance are fixed per MW, so the margin barely moves with scale; we do not assume Q1's 89%."
+  }
+ ],
+ "capBuild": {
+  "_note": "Consolidated (NGEL + subsidiaries; the 50% JVs are equity-accounted and sit in other income). Checked against the model in NTPCGREEN.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "consMw": 7165,
+   "groupMw": 10076,
+   "sales": 2858
+  },
+  "addMw": [
+   4000,
+   5000,
+   5500
+  ],
+  "endMw": [
+   11165,
+   16165,
+   21665
+  ],
+  "timeWeight": [
+   0.25,
+   0.35,
+   0.35
+  ],
+  "avgMw": [
+   8165,
+   12915,
+   18090
+  ],
+  "muPerMw": [
+   1.95,
+   2,
+   2.05
+  ],
+  "revPerKwh": [
+   2.66,
+   2.62,
+   2.6
+  ],
+  "otherOpRevenue": [
+   110,
+   115,
+   120
+  ],
+  "salesMu": [
+   15921.8,
+   25830,
+   37084.5
+  ],
+  "powerRevenue": [
+   4235.2,
+   6767.5,
+   9642
+  ],
+  "revenue": [
+   4345.2,
+   6882.5,
+   9762
+  ],
+  "jvAddMw": [
+   1200,
+   624,
+   600
+  ],
+  "groupEndMw": [
+   15276,
+   20900,
+   27000
+  ],
+  "_capWhy": "Consolidated additions of 4.0 / 5.0 / 5.5 GW; with the JVs (Ayana, INGEL; 1.2 / 0.6 / 0.6 GW at 100%) the group adds ~5.2 / 5.6 / 6.1 GW, against guidance of 7-8 GW for FY27 (incl. ~1.9 GW via JVs) and ~8 GW a year after. Record: FY26 was guided at 6 GW at listing, then ~5 GW; the group delivered 4.2 GW, 2.8 GW of it in the last week. Q1FY27 added 595 MW (195 MW consolidated, 350 MW at Ayana). 13,552 MW consolidated was under construction at Jun-26 and firm connectivity covers 57% of FY27 capacity, so the constraint is transmission and PPAs (79% / 71% / 66% tied), not projects. Our group capacity reaches ~27 GW by FY29E vs the 60 GW-by-FY32 target, which would need ~11 GW a year after FY29.",
+  "jvBaseMw": 2911
+ },
+ "otherTreasury": {
+  "base": -4937,
+  "label": "Capital creditors (unpaid capex), counted in net debt",
+  "_why": "Engine workaround. Screener's other liabilities (₹9,700 cr at Mar-26) include ₹4,937 cr owed to contractors for capex (AR FY26). Left in working capital, the engine scales them with revenue (working capital −240% of revenue) and the build-out would 'fund' itself by ~₹16,600 cr over FY27-29. We count them in net debt (as deferred capex payments) in the target and in the own EV/EBITDA history; working capital is then −67.5% of revenue (deferred tax, grants, retention), adding ~₹4,700 cr over three years."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  25000,
+  30000,
+  32000
+ ],
+ "_capexWhy": "Consolidated cash capex (Screener 'fixed assets purchased' ₹15,266 cr in FY26 for ~3.7 GW consolidated plus CWIP). Guidance ₹35,800 / 46,000 / 48,000 cr includes equity into the JVs and assumes ~8 GW a year; ours is scaled to 4-5.5 GW at ~₹4.5 cr/MW solar and ~₹7.5 cr/MW wind plus the next year's work in progress (~₹6 cr per MW added).",
+ "depRateOnGrossBlock": 3,
+ "_depWhy": "3.0% of average gross block incl. the year's capex = ₹1,551 / 2,390 / 3,320 cr. The engine capitalises capex at once (NGEL holds it in CWIP until COD), so a lower rate than FY26's 3.6% reproduces the Q1FY27 run-rate (₹343 cr a quarter on the ₹39,639 cr Mar-26 block) plus back-ended commissioning.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "otherIncome": [
+  170,
+  215,
+  250
+ ],
+ "oiBuild": {
+  "_src": "AR FY26 note 31; Q1FY27 results",
+  "rows": [
+   [
+    "Interest on bank deposits (ex-IPO money; cash ₹618 cr at Mar-26)",
+    [
+     25,
+     25,
+     25
+    ],
+    "FY26 ₹33.8 cr ex the ₹89.25 cr earned on unspent IPO money (used by Sep-2025)"
+   ],
+   [
+    "Interest on advances to contractors",
+    [
+     25,
+     25,
+     25
+    ],
+    "FY26 ₹32.6 cr"
+   ],
+   [
+    "Late-payment surcharge, liquidated damages, tax-refund interest, scrap, other",
+    [
+     20,
+     25,
+     25
+    ],
+    "FY26 ₹45.6 cr incl. ₹31.0 cr of LDs (lumpy; we keep ~a third)"
+   ],
+   [
+    "Share of JV profit (ONGPL/Ayana, INGEL)",
+    [
+     100,
+     140,
+     175
+    ],
+    "FY26 ₹19.9 cr; Q1FY27 ₹29.0 cr (Q1FY26 ₹18.0 cr); Ayana 3,312 MW +1,251 MW contracted; INGEL 1,671 MW under construction"
+   ]
+  ],
+  "check": "Screener other income FY26 ₹221 cr = ₹201 cr company (before ₹24.5 cr moved to CWIP) + ₹20 cr JV share; less IPO interest ₹89 cr and LDs ₹31 cr = ₹101 cr recurring. TTM to Jun-26 ₹183 cr (Q1FY27 ₹44 cr = ₹15 cr company + ₹29 cr JV). FY27E ₹170 cr.",
+  "fy26": [
+   33.75,
+   32.59,
+   45.61,
+   19.85
+  ],
+  "fy26Ipo": 89.25
+ },
+ "interest": [
+  1550,
+  2800,
+  4100
+ ],
+ "_interestWhy": "Finance cost expensed = ~6.9% on average borrowings (FY26 ₹1,713 cr gross on ~₹25,600 cr average = 6.7%; new 7.01% NCDs; floating loans 6.24-8.25%) less the part capitalised into CWIP (48% in FY26, 42% in Q1FY27, falling to ~35% as the operating block outgrows CWIP). Q1FY27 ₹322 cr a quarter.",
+ "taxRate": [
+  22,
+  22,
+  22
+ ],
+ "_taxWhy": "25.17% (Sec 115BAA) on profit before the JV share; the JV share is taxed in the JVs. All of NGEL's tax is deferred (no current tax in FY26): the engine treats it as paid, which is conservative.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend since listing; the AR FY26 says capex needs exceed internal accruals.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.3333,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 87,
+  "fadeCapexPctTo": 50,
+  "depPctOfSales": 33,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP, so beta is set to make the rate equal our WACC of 8.5%: cost of equity ~11.5% (beta ~0.85 on a 6.5% risk-free rate and 6% ERP), post-tax cost of debt ~5.2% (6.9% pre-tax, AAA), debt ~50% of capital at market values over the build-out (30% at the 30-Sep-2026 price, rising). NTPC's report uses 8.1%, Adani Green's 10.0%.",
+  "_tgWhy": "5%: 25-year fixed-tariff PPAs on assets with 30-year lives; India's power demand grows ~6% a year.",
+  "_fadeWhy": "Revenue growth fades from ~42% (FY29E) to 6% by FY39E; EBITDA margin 88% → 87%; capex from ~330% of revenue (FY29E) to 50% (a plant costs ~9 years of its revenue, so 5% terminal growth needs ~45% plus maintenance); depreciation 33% of revenue (FY29E 34%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Transmission clears and PPAs get signed: additions run at ~6.5 GW a year consolidated (towards the 8 GW plan), curtailment fades, and the market pays the upper quartile of its own multiple since 2025.",
+   "fadeMarginTo": 88,
+   "segments": {
+    "re": {
+     "growthDelta": 8,
+     "marginDelta": 0.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Additions stall at ~3 GW a year (connectivity, unsigned PSAs, wind delays), Khavda curtailment persists and new tariffs slip towards ₹2.5/kWh; the stock trades at the lower quartile of its own multiple.",
+   "fadeMarginTo": 85,
+   "segments": {
+    "re": {
+     "growthDelta": -10,
+     "marginDelta": -1.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Renewable power (consolidated)",
+    "seg": "re",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E operating EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 24,
+     "bull": 25.5,
+     "bear": 17.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Jan-2025 (listed 27-Nov-2024, IPO months skipped; no trough or turnaround; EV = market value + borrowings incl. leases + minorities + capital creditors − cash − JV equity; forward Screener operating EBITDA, FY26 actual then our FY27E/FY28E): median 25.8x (91 weekly closes), × the ten Power names' EV/EBITDA move over the same window (NTPC +4.3%, Power Grid +8.3%, Tata Power −8.9%, JSW Energy −16.2%, NHPC −5.0%, Torrent Power −7.2%, NLC India −8.9%, SJVN −34.8%, CESC −12.3%, Nava +2.4%; median −8.05%) = 23.8x → 24x (bull 25.5x = 75th percentile 27.7x × move; bear 17.5x = 25th percentile 18.8x × move). De-rating flagged: the multiple has fallen every quarter since listing; since Oct-2025 the median is 23.4x and since Jun-2026 (FY28 forward) 18.2x (sensitivity rows). Five-year outside-the-set factor (−0.75%) and the renewables pair (+8.10%) are sensitivities."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (incl. capital creditors; JV equity at book)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ]
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -224,
+     "bull": -224,
+     "bear": -224
+    }
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values NTPC Green (EV/EBITDA: HDFC Securities 14.5x FY29E EBITDA discounted to Mar-28; ICICI Securities 16x on the asset base; Centrum, Ambit and IIFL do not disclose a method). Screener operating EBITDA on Sep-28E × 24x, less net debt at Sep-27E (incl. ₹4,937 cr of capital creditors at Mar-26; JV equity at book) and minorities at Mar-26 book (₹224 cr). Own one-year-forward EV/EBITDA since 1-Jan-2025 (listed 27-Nov-2024, IPO months skipped; no trough or turnaround; EV = market value + borrowings incl. leases + minorities + capital creditors − cash − JV equity; forward Screener operating EBITDA, FY26 actual then our FY27E/FY28E): median 25.8x (91 weekly closes), × the ten Power names' EV/EBITDA move over the same window (NTPC +4.3%, Power Grid +8.3%, Tata Power −8.9%, JSW Energy −16.2%, NHPC −5.0%, Torrent Power −7.2%, NLC India −8.9%, SJVN −34.8%, CESC −12.3%, Nava +2.4%; median −8.05%) = 23.8x → 24x (bull 25.5x = 75th percentile 27.7x × move; bear 17.5x = 25th percentile 18.8x × move). De-rating flagged: the multiple has fallen every quarter since listing; since Oct-2025 the median is 23.4x and since Jun-2026 (FY28 forward) 18.2x (sensitivity rows). Five-year outside-the-set factor (−0.75%) and the renewables pair (+8.10%) are sensitivities."
+    },
+    {
+     "key": "pe",
+     "name": "P/E (own forward, since Jan-2025)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 108.5,
+      "bull": 119,
+      "bear": 85.5
+     },
+     "why": "Own one-year-forward P/E since 1-Jan-2025 (house forwardMedian: every fifth weekly close; owners' EPS on 842.63 cr shares, then our FY27E/FY28E): median 124.0x (19 points; 25th-75th percentile 98.1-136.3x) × the ten Power names' same-window P/E move (−12.70%) = 108.3x → 108.5x Sep-28E EPS (bull 119x, bear 85.5x; half-turns). Shows what the market has paid for NGEL's thin current earnings; five-year factor −5.90%, renewables pair +15.75%."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 12-year FCFF at an 8.5% WACC, terminal growth 5%, revenue growth fading from ~42% to 6%, EBITDA margin 88% → 87% and capex from ~330% to 50% of revenue; less net debt at Mar-27E (incl. capital creditors). Minorities are not deducted by the engine (₹0.3 a share)."
+    }
+   ]
+  }
+ }
+}
