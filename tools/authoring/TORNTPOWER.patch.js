@@ -1,0 +1,28 @@
+// Torrent Power: Screener's consolidated "Net Profit" is profit before minorities (FY26 ₹2,469 cr vs ₹2,416 cr to
+// owners; FY25 ₹3,059 cr vs ₹2,988 cr), while its EPS is on owners' profit. Left alone, the engine's implied share
+// count (PAT ÷ EPS) would be ~51.5 cr instead of 50.39 cr. We put Net Profit on the owners' basis (Screener's "Profit for
+// EPS" schedule) for annual and quarterly periods. Screener's EPS is already owners' profit ÷ year-end shares
+// (FY26 ₹47.95 = ₹2,416 cr ÷ 50,39,03,543 shares, unchanged since the Dec-2024 QIP; AR FY26 note 24), i.e. the share count
+// standing on 30-Sep-2026; we restate FY25/FY26 EPS as owners' profit ÷ 50,39,03,543 (3 decimals) so the engine's
+// share count is exact. The Sep-2026 quarter (published after 30-Sep-2026) is cut from the model by the engine's as-of
+// rule. Called by src/model.js before the build.
+const SHARES = 50.3903543; // crore
+
+function patchRaw(S) {
+  if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
+  const keep = { note: 'Net Profit → Profit for EPS (owners); FY25/FY26 EPS on 50.39 cr shares', fetchedAt: S.fetchedAt, original: {} };
+  for (const tab of ['profit-loss', 'quarters']) {
+    const T = S.tables[tab];
+    const pfe = S.schedules?.[tab]?.['Net Profit']?.['Profit for EPS'];
+    if (!T || !pfe) throw new Error(`TORNTPOWER.patch: no Profit for EPS schedule for ${tab}`);
+    const row = T.rows['Net Profit'];
+    keep.original[tab] = row.slice();
+    T.rows['Net Profit'] = T.periods.map((p, i) => (p === 'TTM' ? row[i] : typeof pfe[p] === 'number' ? pfe[p] : row[i]));
+  }
+  const pl = S.tables['profit-loss'], eps = pl.rows['EPS in Rs'];
+  keep.original.eps = eps.slice();
+  pl.periods.forEach((p, i) => { if (p === 'Mar 2025' || p === 'Mar 2026') eps[i] = Math.round(pl.rows['Net Profit'][i] / SHARES * 1000) / 1000; });
+  S._gamPatch = keep;
+  return S;
+}
+module.exports = { patchRaw, SHARES };
