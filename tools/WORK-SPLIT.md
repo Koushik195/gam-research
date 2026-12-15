@@ -126,6 +126,9 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - (B, 14-Dec) **THELEELA published SELL ₹465 (−19.0%) vs street median ~₹600 (almost all Buy).** Own forward EV/EBITDA since 1-Sep-2025 (listed 2-Jun-2025) 17.3x × IHCL, EIH, Lemon Tree, ITC Hotels −9.4% → 15.5x on Sep-28E EBITDA ₹1,048 cr. No window or peer choice changes the rating; brokers' 20-22x would (HOLD/BUY). DCF ₹448. Promoters pledged 55.91% of the company in Jun-2026 for their own loan.
 - (B, 14-Dec) **CHALET published HOLD ₹890 (+5.3%) vs street median ₹991. Question for GAM Research: turnaround window start for hotels.** Losses FY21-22, first recovery year FY23. CHALET uses 1-Apr-2023 (as SCHNEIDER, ZENTEC, TITAGARH); published IHCL, EIH and Lemon Tree use 1-Apr-2022, which gives CHALET ₹785 (−7.1%, SELL). One start date should apply to all four.
 - (B, 14-Dec) **Engine note:** the model's fin block has no interest line, so "Finance cost" rows that read fin.interest show dashes (worked around in THELEELA and CHALET). The agent says the published LEMONTREE report uses that row; please check.
+- (B, 15-Dec) **DCMSHRIRAM published BUY ₹1,080 (+18.0%, thin); no standing broker note (last dated: Ventura Aug-2023).** Group EV/EBITDA applied to every segment: own forward median since Apr-2021 11.66x (no EBITDA trough year; FY24 at 55% of FY22) × GRASIM chemicals set (GUJALKALI, EPIGRAL, DCW, TATACHEM, CENTENKA; CHEMPLASTS out) −18.6% → 9.5x on Sep-28E EBITDA ₹1,911 cr, less net debt, plus MAT credit at PV ₹218 cr. Leaving out FY24-forward points ₹1,020 (HOLD); since-Apr-2024 window ₹830 (SELL); DCF ₹890.
+- (B, 15-Dec) **ERIS published BUY ₹1,900 (+59.4%) vs street PL Buy ₹1,700, BOBCAPS Buy ₹1,707, MOSL Neutral ₹1,435 (all late Jul-2026); above every broker.** Own forward P/E median since Apr-2021 on EPS before one-offs 27.6x × settled pharma set +8.2% → 30x on Sep-28E EPS to shareholders ₹63.40 (engine carries 29.75x on EPS before minorities). Reported-EPS history 28.5x ₹1,810; domestic subset ₹1,620; own move ₹1,430; all BUY. DCF ₹1,770.
+- (B, 15-Dec) **TRAVELFOOD published HOLD ₹1,205 (+0.4%) vs street median ₹1,530 (Kotak Reduce ₹1,365, four Buys); below every broker.** Listed 14-Jul-2025; own forward P/E 1-Oct-2025 to 30-Sep-2026 31.2x × retail P/E set (DMART, TRENT, METROBRAND, BATAINDIA, PAGEIND; thin-peer widening, QSR P/Es not usable) −13.0% → 27x on Sep-28E EPS ₹44.72. 8 of 18 sensitivity rows change the rating (no sector cut ₹1,385 BUY; brokers' 33-42x BUY; Kotak EPS ₹1,115 SELL). DCF ₹1,095.
 - (B, 23-Nov) SOTP parts can only be segment metric × multiple (no P/E-on-PAT part; scenarios only change per-segment inputs); EXIDEIND computes parts in its ctx. Net cash includes strategic stakes (HDFC Life, subsidiaries). No segment-EBIT model (CRAFTSMAN reports EBIT only). Interest isn't linked to the debt path and the summary tables have no interest row; forecast ROCE is effectively pre-tax ROE.
 - (B, 23-Nov) Screener data quirks for recent listings (ATHERENERG): standalone years labelled "Mar 2024 (S)" in tables but "Mar 2024" in schedules (capex/cash blank unless patched); cash-flow rows one year late; a missing quarter. No forward EV/Sales routine; ESOP array only for segment models; the cover's implied P/E row shows for loss-makers.
 
@@ -179,8 +182,8 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 
 ### Power (17)
 
-- A35 · claimed (A, 14-Dec-2026; POWERGRID, ADANIGREEN and ADANIENSOL in progress) · ADANIPOWER published (SELL, 149), NTPC published (HOLD, 360), POWERGRID, ADANIGREEN, ADANIENSOL
-- A36 · claimed (A, 14-Dec-2026; TATAPOWER and JSWENERGY in progress, the rest not started) · TATAPOWER, JSWENERGY, NHPC, NTPCGREEN, TORNTPOWER
+- A35 · claimed (A, 14-Dec-2026; ADANIENSOL in progress) · ADANIPOWER published (SELL, 149), NTPC published (HOLD, 360), POWERGRID published (HOLD, 260), ADANIGREEN published (BUY, 2,960), ADANIENSOL
+- A36 · claimed (A, 14-Dec-2026; TATAPOWER and JSWENERGY paused at the research stage by the user, the rest not started) · TATAPOWER, JSWENERGY, NHPC, NTPCGREEN, TORNTPOWER
 - A37 · queued · NLCINDIA, ACMESOLAR, SJVN, CESC, NAVA
 - A38 · queued · JPPOWER, RPOWER
 
@@ -231,7 +234,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 ### Other / not in Nifty 500 list (36)
 
 - B14 · published (B, 14-Dec-2026) · 3MINDIA published (SELL, 29,490), GRINDWELL published (BUY, 2,615), TVSHLTD published (BUY, 15,870), PGHH published (BUY, 12,910), GUJENERGY published (BUY, 280)
-- B15 · claimed (B, 14-Dec-2026; ERIS, DCMSHRIRAM, TRAVELFOOD not started, paused until GAM Research says go) · THELEELA published (SELL, 465), CHALET published (HOLD, 890), ERIS, DCMSHRIRAM, TRAVELFOOD
+- B15 · published (B, 15-Dec-2026) · THELEELA published (SELL, 465), CHALET published (HOLD, 890), ERIS published (BUY, 1,900), DCMSHRIRAM published (BUY, 1,080), TRAVELFOOD published (HOLD, 1,205)
 - B16 · queued · JUBLPHARMA, 544467, INDGN, JSWDULUX, JSWHL
 - B17 · queued · MANYAVAR, BIKAJI, BLUEDART, FINPIPE, ABLBL
 - B18 · queued · CELLO, BBTC, MAHSEAMLES, MEDPLUS, EMBDL

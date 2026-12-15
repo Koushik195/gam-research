@@ -1,0 +1,306 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Adani Green Energy (consolidated, ₹ crore). One segment: renewable power and storage (all plants, PPA, C&I and merchant sales, BESS; consolidated incl. the 50:50 TotalEnergies platforms). Segment revenue = power revenue (MU sold × ₹/kWh) + BESS revenue + ~₹600 cr of other operating revenue; EBITDA = power EBITDA (93.5% of power revenue) + BESS EBITDA − ₹100 cr bridge to Screener's operating profit (the build in `powerBuild`, checked against the model in ADANIGREEN.ctx.js). Forecasts carry no exceptional items and no FX/derivative gains or losses. Net Profit and EPS are attributable to owners (ADANIGREEN.patch.js); the tax line also carries minorities. Valued on EV/EBITDA (the street's method) on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "re",
+   "name": "Renewable power and storage (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 12928,
+   "growth": [
+    24.8584,
+    31.774,
+    25.4059
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    89.2588,
+    89.9486,
+    90.3584
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "ebitdaScr"
+   },
+   "_why": "Revenue = power revenue + BESS revenue + other operating revenue (see powerBuild). FY27E ₹16,142 cr: 5,000 MW added (guided 5 GW greenfield; 848 MW done in Q1), average operating capacity 21,544 MW (opening + 45% of the year's additions, as commissioning is back-end loaded) × 2.28 MU per MW (FY24-FY26 2.29 / 2.22 / 2.24; curtailment at Khavda ends with new transmission by end-CY2026) = 49,120 MU at ₹3.05/kWh (FY26 ₹3.09, Q1FY27 ₹3.13; new SECI capacity at ₹2.42-2.54 and merchant at ~₹2.5). FY28E: +5,000 MW, 2.33 MU/MW, ₹2.98. FY29E: +5,500 MW, 2.35 MU/MW, ₹2.93 (ending at 34.8 GW vs Jefferies' 37.3 GW and the 50 GW-by-2030 target). BESS revenue ₹560 / 2,240 / 4,200 cr on ~2 / 8 / 15 GWh earning on average (10+ GWh guided by Mar-27).",
+   "_marginWhy": "Power EBITDA 93.5% of power revenue (FY24 93.4%, FY25 92.9%, FY26 93.6%, Q1FY27 96.3% seasonal); BESS EBITDA ₹25 lakh per MWh a year (management ₹25-30 lakh; AESL tariffs lower per Bernstein) = ₹500 / 2,000 / 3,750 cr; less ₹100 cr bridge (Screener operating profit was ₹80 cr below the company's power EBITDA in FY26 and ₹137 cr below in Q1FY27, net of ~₹600 cr of other operating revenue). Margin 89.3% / 89.9% / 90.4% on Screener's basis (FY26 83.4%, diluted by ₹724 cr of low-margin equipment sales we do not forecast)."
+  }
+ ],
+ "powerBuild": {
+  "_note": "Capacity build: average MW × MU per MW = MU sold; × ₹/kWh = power revenue; × 93.5% = power EBITDA; plus BESS and other operating revenue, less the ₹100 cr bridge = segment revenue and EBITDA. Checked against the model in ADANIGREEN.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "capacityMw": 19294,
+   "salesMu": 37567,
+   "revPerKwh": 3.088,
+   "ebitdaPerKwh": 2.892
+  },
+  "addMw": [
+   5000,
+   5000,
+   5500
+  ],
+  "endMw": [
+   24294,
+   29294,
+   34794
+  ],
+  "avgMw": [
+   21544,
+   26544,
+   31769
+  ],
+  "muPerMw": [
+   2.28,
+   2.33,
+   2.35
+  ],
+  "salesMu": [
+   49120.3,
+   61847.5,
+   74657.2
+  ],
+  "revPerKwh": [
+   3.05,
+   2.98,
+   2.93
+  ],
+  "powerMarginPct": 93.5,
+  "powerRevenue": [
+   14981.7,
+   18430.6,
+   21874.5
+  ],
+  "powerEbitda": [
+   14007.9,
+   17232.6,
+   20452.7
+  ],
+  "bessGwhAvg": [
+   2,
+   8,
+   15
+  ],
+  "bessRevenue": [
+   560,
+   2240,
+   4200
+  ],
+  "bessEbitda": [
+   500,
+   2000,
+   3750
+  ],
+  "otherOpRevenue": [
+   600,
+   600,
+   600
+  ],
+  "bridge": [
+   -100,
+   -100,
+   -100
+  ],
+  "revenue": [
+   16141.7,
+   21270.6,
+   26674.5
+  ],
+  "ebitda": [
+   14407.9,
+   19132.6,
+   24102.7
+  ],
+  "_capWhy": "Additions of 5.0 / 5.0 / 5.5 GW: FY26 added 5,051 MW (the best year), FY25 3,309 MW; FY27 guidance is 5 GW; Macquarie assumes 5 GW a year, Jefferies ~6 GW (37.3 GW by FY29E). The 50 GW-by-2030 target needs ~7.7 GW a year; we do not assume it."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated items (none: segment EBITDA = consolidated operating EBITDA)",
+ "_unallocWhy": "One segment covers the whole company; the ₹100 cr bridge to Screener's basis sits inside the segment.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "No material share-based pay.",
+ "capex": [
+  42000,
+  45000,
+  48000
+ ],
+ "_capexWhy": "Guidance ~₹42,000 cr for FY27 (Q1FY27 ₹8,826 cr; FY26 ₹30,365 cr; FY25 ₹28,366 cr, company basis). FY28-29E: 5-5.5 GW of renewables at ~₹4.5-5 cr/MW (~₹25,000 cr) plus ~10 GWh a year of BESS at ₹1.5 cr/MWh (~₹15,000 cr) plus pumped storage and Khavda infrastructure. The engine puts capex into gross block at once (CWIP held at ₹19,031 cr).",
+ "depRateOnGrossBlock": 3.2,
+ "_depWhy": "FY26 depreciation ₹3,372 cr was ~3.3% of average gross block; Q1FY27 ₹1,026 cr (₹4,104 cr a year). 3.2% on the engine's gross block (which includes all capex at once) gives ~₹4,300 / 5,700 / 7,200 cr. Solar plants are depreciated over 25-35 years.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "AGEL is a large net borrower, so interest on deposits is built into other income below, not as a yield on net cash.",
+ "otherIncome": [
+  1100,
+  1100,
+  1100
+ ],
+ "_otherIncomeWhy": "Built from AR FY26 note 25 and the associates note: interest on bank deposits (₹384 cr FY26, ₹524 cr FY25; deposits rise with construction funding) ₹450 cr; other interest (late-payment surcharge ₹36 cr, ICDs ₹14 cr, deposit fair value ₹53 cr, grant/change-in-law claims ₹53 cr) ₹150 cr; mutual-fund gains (₹139 cr) ₹130 cr; scrap, services and claims, misc (₹105 cr) ₹120 cr; write-backs (₹68 cr) and FX gains (₹7 cr) not forecast; = ₹850 cr, close to the ~₹930 cr run-rate of Q1FY27 (₹232 cr before exceptional items). Plus share of associates (26% of Mundra Solar Energy): ₹417 cr in FY26 but falling every quarter (₹117 cr Q1FY26 → ₹58 cr Q1FY27), so ₹250 cr a year. Total ₹1,100 cr vs ₹1,308 cr in FY26 on the same basis (₹891 cr + ₹417 cr) and ₹1,275 cr TTM to Jun-26.",
+ "interest": [
+  8200,
+  10600,
+  13200
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 finance cost ₹6,484 cr = interest ₹5,860 cr + bank charges ₹222 cr + FX loss on foreign-currency debt ₹2,343 cr − derivative gain ₹1,941 cr (AR note 27); core interest ~6.8% of average gross debt after capitalising interest on projects under construction. Q1FY27 ₹2,001 cr. We forecast ~7% on average net debt in our model (₹1.15 / 1.50 / 1.86 lakh cr) plus bank charges, and no FX or derivative items (net cost ₹402 cr in FY26, ₹508 cr in FY25: a recurring hedging cost we treat as below-the-line, see Earnings quality).",
+ "taxRate": [
+  30,
+  30,
+  30
+ ],
+ "_taxWhy": "Tax line includes minorities (engine workaround). Tax plus minorities as a share of PBT before exceptional items: FY24 29.5%, FY25 30.2%, FY26 15.6% (tax only ₹14 cr after deferred-tax credits), Q1FY27 33.5%. Minorities are TotalEnergies' 50% of three platforms (~22% of capacity); new capacity is wholly owned, so their share should drift down while the tax rate normalises. We use 30%.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend has been paid on equity; cash goes to the build-out.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.5833,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 88,
+  "fadeCapexPctTo": 40,
+  "depPctOfSales": 25,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP, so beta is set to make the rate equal our WACC of 10.0%: cost of equity 12.5% (beta 1.0), post-tax cost of debt ~6.4% (~8.5% pre-tax, hedged), debt ~33% of capital at 30-Sep market values rising towards ~45% during the build-out. Bernstein uses 8.6% (cost of equity 10%, debt 6%).",
+  "_tgWhy": "5%: contracted 25-year cash flows on assets with 30+ year lives; India's power demand grows ~6% a year.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~25% (FY29E) to 7% by FY39E: capacity additions slow as a share of a larger base.",
+  "_fadeMarginWhy": "EBITDA margin eases from 90% to 88% as storage (lower margin) and older contracts' O&M costs grow.",
+  "_fadeCapexWhy": "Capex is ~180% of revenue in FY29E (a plant costs ~6.5 years of its revenue) and fades to 40% (growth at ~5-6% plus maintenance). Depreciation 25% of revenue (FY26 26%, FY29E 27%). The straight-line fade means capex in FY30-FY33 is matched only partly by revenue: read the DCF as conservative."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Additions run at 6-7 GW a year (towards the 50 GW target), curtailment ends on time and AESL contracts hold realisation near ₹3/kWh: EBITDA ~₹27,000 cr in FY29E, and the market pays its own upper-quartile multiple since 2021 (set before the short-seller report).",
+   "fadeMarginTo": 90,
+   "segments": {
+    "re": {
+     "growthDelta": 4,
+     "marginDelta": 1
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Additions slip to ~4 GW a year, merchant prices fall towards ₹2.5/kWh and BESS earns less under AESL contracts: EBITDA ~₹21,000 cr in FY29E, and the stock trades at its lower-quartile multiple (close to where it has traded since 2024).",
+   "fadeMarginTo": 85,
+   "segments": {
+    "re": {
+     "growthDelta": -5,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Renewable power and storage (consolidated)",
+    "seg": "re",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E operating EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 30,
+     "bull": 41.5,
+     "bear": 17.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough or turnaround: EBITDA rose every year; EV incl. perpetual securities, minorities and outstanding warrants, less cash and investments; forward Screener operating EBITDA): median 30.2x (287 weekly closes), × the ten Power peers' five-year EV/EBITDA move (NTPC +7.9%, Power Grid +16.9%, Tata Power −10.5%, JSW Energy −18.1%, NHPC +2.0%, Torrent Power −1.5%, NLC India −2.4%, SJVN −27.3%, CESC +0.0%, Nava +91.1%; median −0.75%) = 30.0x → 30x (bull 41.5x = 75th percentile 41.7x × move; bear 17.5x = 25th percentile 17.7x × move). Regime break flagged (house practice: base on the rule, post-break windows as sensitivities): since Feb-2023, after the short-seller report, the median is 21.3x (× same-window move −6.85%); in the last 12 months 17.1x."
+   },
+   {
+    "name": "Less: net debt at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ]
+   },
+   {
+    "name": "Less: minorities (Mar-26 book)",
+    "adj": {
+     "base": -9914,
+     "bull": -9914,
+     "bear": -9914
+    }
+   },
+   {
+    "name": "Less: perpetual securities (promoter-held, Mar-26)",
+    "adj": {
+     "base": -675,
+     "bull": -675,
+     "bear": -675
+    }
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Adani Green (EV/EBITDA: Jefferies 20x and JM 18x Sep-28E EBITDA; Emkay EV/EBITDA; Bernstein DCF). Screener operating EBITDA on Sep-28E × 30x, less net debt at Sep-27E, minorities at Mar-26 book (₹9,914 cr) and the promoter-held perpetual securities (₹675 cr). Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough or turnaround: EBITDA rose every year; EV incl. perpetual securities, minorities and outstanding warrants, less cash and investments; forward Screener operating EBITDA): median 30.2x (287 weekly closes), × the ten Power peers' five-year EV/EBITDA move (NTPC +7.9%, Power Grid +16.9%, Tata Power −10.5%, JSW Energy −18.1%, NHPC +2.0%, Torrent Power −1.5%, NLC India −2.4%, SJVN −27.3%, CESC +0.0%, Nava +91.1%; median −0.75%) = 30.0x → 30x (bull 41.5x = 75th percentile 41.7x × move; bear 17.5x = 25th percentile 17.7x × move). Regime break flagged (house practice: base on the rule, post-break windows as sensitivities): since Feb-2023, after the short-seller report, the median is 21.3x (× same-window move −6.85%); in the last 12 months 17.1x."
+    },
+    {
+     "key": "pe",
+     "name": "P/E (power peers' median)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 20,
+      "bull": 29.5,
+      "bear": 11.5
+     },
+     "why": "AGEL's own P/E history is not meaningful (forward P/E 43-263x since Apr-2021; the Power set excludes it as distorted, P/E up to 1,074x), so the relative cross-check is P/E at the ten Power peers' median P/E at the 30-Sep-2026 close (11.3, 11.3, 11.4, 15.3, 19.3, 20.9, 27.0, 29.3, 36.5, 45.2): 20x Sep-28E EPS (bull 29.5x = 75th percentile; bear 11.5x = 25th percentile). It shows what AGEL's equity earnings are worth at a utility multiple."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 12-year FCFF at a 10.0% WACC, terminal growth 5%, revenue growth fading from ~25% to 7%, EBITDA margin 90% → 88% and capex falling from ~180% to 40% of revenue; less net debt at Mar-27E. Minorities and perpetual securities are not deducted by the engine (≈₹64 a share)."
+    }
+   ]
+  }
+ }
+}

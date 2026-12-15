@@ -1,0 +1,187 @@
+{
+  "asOf": "2026-09-30",
+  "_note": "Power Grid forecasts as of 30-Sep-2026 (Q1FY27 results basis). Consolidated; every subsidiary is wholly owned, so profit is attributable. FY26 P&L restated to the company presentation by POWERGRID.patch.js (regulatory deferral movement out of expenses). Other income carries the share of joint-venture profit and is built from sourced parts (oiBuild, synced by POWERGRID.build.js and checked in POWERGRID.ctx.js). Forecasts carry no prior-period tariff true-ups, regulatory-deferral movements or tax-regime one-offs.",
+  "years": [
+    "FY27E",
+    "FY28E",
+    "FY29E"
+  ],
+  "revenueGrowth": [
+    4,
+    7.5,
+    9
+  ],
+  "_revenueWhy": "FY26 revenue Rs46,733 cr (+2.1%) included Rs617 cr of prior-period tariff true-ups and Rs711 cr of interest on the gap between provisional and final tariffs; Q1FY27 had almost none of either (-Rs22 cr and Rs22 cr) and revenue rose 2.7% YoY. Growth comes from capitalisation (FY26 Rs28,206 cr, mostly in H2; FY27 guidance Rs30,000 cr, FY28 Rs35,000 cr) at roughly 13-15% of capital cost a year in tariff, less the step-down in tariff of assets passing 12 years (about Rs330 cr a quarter of drag in Q1FY27) and the end of the true-up income. FY27E +3.5%, FY28E +7.5%, FY29E +9%.",
+  "ebitdaMargin": [
+    81,
+    82.2,
+    83.2
+  ],
+  "_marginWhy": "Company lines (EBITDA before other income): FY26 81.3% (after the patch; FY25 85.1% on the same lines), Q1FY27 81.6%. FY26 lost about 4 points to the smart-meter service-concession business (Rs832 cr of revenue earned almost at cost), higher other expenses (Rs6,085 cr vs Rs4,123 cr incl. the EESL impairment and foreign-exchange items) and the end of true-up income. New TBCB assets are on finance-lease accounting: their tariff is income with no depreciation, which lifts the margin line as they grow. FY27E 81.5%, FY28E 82.3%, FY29E 83.0% (bull +0.5 pt, bear -1.0 pt).",
+  "capex": [
+    37000,
+    45000,
+    45000
+  ],
+  "_capexWhy": "Consolidated capex FY24 Rs12,500 cr, FY25 Rs26,255 cr, FY26 Rs39,967 cr (guidance Rs35,000 cr). Guidance FY27 Rs37,000 cr (Q1FY27 Rs7,765 cr) and FY28 Rs45,000 cr (Q1FY27 call; Kotak, PL). FY29E Rs45,000 cr (PL). Works in hand Rs1.76 lakh cr at Jun-26 (83% TBCB) plus a Rs1.19 lakh cr bidding pipeline.",
+  "depRateOnGrossBlock": 3.85,
+  "_depWhy": "D&A / average Screener gross block was 4.45% in FY26 (Rs13,030 cr). The engine adds all capex to gross block, but most new capex is TBCB built on finance-lease accounting (lease receivables rose from Rs5,680 cr to Rs17,322 cr in FY26) and is never depreciated, and assets past 12 years depreciate more slowly under CERC rules. A 3.9% rate gives Rs12,500 cr in FY27E (Q1FY27 Rs3,128 cr a quarter), ~Rs14,100 cr in FY28E and ~Rs15,800 cr in FY29E.",
+  "treasuryYield": 0,
+  "_treasuryWhy": "Power Grid has net debt (Rs1.36 lakh cr at Mar-26), so the engine's yield on positive net treasury never applies; deposit interest is built inside oiBuild.",
+  "otherIncome": [
+    840,
+    855,
+    890
+  ],
+  "_otherIncomeWhy": "From parts (oiBuild, POWERGRID.build.js): AR FY26 consolidated note 36 other income Rs952 cr (bank interest Rs259 cr; PGInvIT interest and distributions Rs128 cr; other interest incl. contractor advances Rs164 cr; other dividends Rs21 cr; finance-lease income Rs140 cr; late-payment surcharge Rs56 cr; write-backs, fair-value gains, asset sales and miscellaneous Rs327 cr) plus the share of joint-venture profit (-Rs132 cr in FY26, +Rs2 cr in Q1FY27). Q1FY27 other income Rs200 cr.",
+  "interest": [
+    8600,
+    9400,
+    10400
+  ],
+  "_interestLabel": "Finance cost (after interest capitalised during construction)",
+  "_interestWhy": "FY26 Rs8,448 cr (gross interest Rs9,521 cr plus guarantee fees and Rs632 cr of exchange differences treated as borrowing cost, less interest capitalised); Q1FY27 Rs1,990 cr (company) / Rs2,023 cr (Screener). Debt Rs1,45,586 cr at Jun-26 rising with capex (FY27E capex Rs37,000 cr against operating cash of ~Rs33,000 cr after dividends of ~Rs8,000 cr); average cost ~6.8%.",
+  "taxRate": [
+    20,
+    20,
+    20
+  ],
+  "_taxWhy": "Q1FY27 19.7% (Screener: Rs883 cr on PBT Rs4,481 cr), FY25 19.6%. Under CERC rules the tax on regulated profit is recovered in tariff (return on equity grossed up), and part of the deferred tax is recoverable from customers, so the reported rate sits below the 25.17% statutory rate. No minorities (all subsidiaries wholly owned).",
+  "payout": [
+    54.5,
+    52,
+    50
+  ],
+  "_payoutWhy": "FY26 DPS Rs9.00 (interims Rs4.50 and Rs3.25, final Rs1.25; the same as FY25) = 53% of reported EPS and 57% of EPS before one-offs; FY22-FY24 payouts were 61-67% (Screener). GoI (51.34%) sets a floor of 30% of PAT or 4% of net worth for central PSUs. We hold DPS near Rs9.0 in FY27E (54.5%) and let the payout drift to 50% as capex rises to Rs45,000 cr a year (MOSL assumes 52-54%).",
+  "dcf": {
+    "rf": 6.5,
+    "erp": 6,
+    "beta": 0.43,
+    "terminalGrowth": 5,
+    "years": 15,
+    "fadeGrowthTo": 6,
+    "fadeMarginTo": 82,
+    "fadeCapexPctTo": 45,
+    "depPctOfSales": 27,
+    "rollForwardMonths": 6,
+    "_betaWhy": "The engine discounts at rf + beta x ERP. Net debt is ~36% of enterprise value at the 30-Sep-2026 price (net debt Rs1.36 lakh cr; market value Rs2.42 lakh cr), so we set beta so that the rate equals our WACC: equity 64% at Ke 11.3% (beta 0.8, as for NTPC) and debt 36% at 6.8% pre-tax (5.1% after 25.17% tax) = 9.1% (PLAYBOOK §7).",
+    "_tgWhy": "Nominal rupee growth: transmission investment tracks power demand (~6%) and the renewable build-out.",
+    "_fadeGrowthWhy": "Revenue growth fades from 9% (FY29E) to 6% by FY42E.",
+    "_fadeMarginWhy": "EBITDA margin held near 82% (regulated tariffs; finance-lease TBCB income).",
+    "_fadeCapexWhy": "Capex fades to 45% of revenue long run: depreciation (~27% of revenue) plus growth capex for 5-6% growth at ~5x net capital per rupee of revenue. At a regulated post-tax return near 8% on capital employed against a 9.1% WACC, growth adds little value, so the DCF lands below the market price."
+  },
+  "scenarios": {
+    "bull": {
+      "label": "Bull",
+      "narrative": "Capitalisation beats guidance (₹35,000 cr in FY27, ₹45,000 cr in FY28), Power Grid keeps winning ~45% of TBCB tariffs, HVDC awards (Barmer, Pang-Kaithal) arrive and CERC keeps 15-15.5% returns in the 2029-34 regulations.",
+      "revenueGrowthDelta": 1.5,
+      "marginDelta": 0.5,
+      "fadeMarginTo": 83
+    },
+    "bear": {
+      "label": "Bear",
+      "narrative": "Right-of-way and equipment delays push capitalisation below ₹25,000 cr a year, TBCB bids are won at thinner returns, ageing assets keep cutting tariffs and CERC trims returns for 2029-34.",
+      "revenueGrowthDelta": -1.5,
+      "marginDelta": -1,
+      "fadeMarginTo": 80.5
+    }
+  },
+  "valuation": {
+    "blend": {
+      "round": 10,
+      "methods": [
+        {
+          "key": "pb",
+          "name": "P/B",
+          "method": "pb",
+          "role": "primary",
+          "year": "Sep-28E",
+          "roll": [
+            "FY28E",
+            "FY29E",
+            0.5
+          ],
+          "multiple": {
+            "base": 2.05,
+            "bull": 2.4,
+            "bear": 1.65
+          },
+          "why": "How the street values Power Grid: price-to-book on FY28E book (MOSL 2.5x, PL 2.7x, Geojit 2.4x, Aug-2026); ICICI Direct uses 17x FY28E P/E and Antique 9x FY28E EV/EBITDA. Ours, on the house rule: 2.05x = Power Grid's own median one-year-forward P/B since Apr-2021 (2.19x, exact book, 58 points) x the nine power peers' five-year P/B move (-6.61%, exact book, Power Grid excluded), to 0.05x, on Sep-28E book (half FY28E + half FY29E). Bull/bear 2.4x / 1.65x (75th / 25th percentile 2.57x / 1.75x x the same factor). The post-2023 re-rating window gives 2.1x (a sensitivity row and a flag)."
+        },
+        {
+          "key": "pe",
+          "name": "P/E",
+          "method": "pe",
+          "role": "cross-check",
+          "year": "Sep-28E",
+          "roll": [
+            "FY28E",
+            "FY29E",
+            0.5
+          ],
+          "multiple": {
+            "base": 13.5,
+            "bull": 16.5,
+            "bear": 9
+          },
+          "why": "Cross-check. 13.5x = Power Grid's own median one-year-forward P/E since Apr-2021 on EPS before one-offs (14.5x; 14.2x on reported EPS) x the power set's five-year P/E move (-6.40%), half-turn; bull/bear 16.5x / 9x."
+        },
+        {
+          "key": "dcf",
+          "name": "DCF",
+          "method": "dcf",
+          "role": "cross-check",
+          "why": "Tests cash-flow support: 15-year FCFF on consolidated cash flows at a WACC of 9.1% (beta set so rf + beta x ERP = WACC), terminal growth 5%."
+        }
+      ]
+    }
+  },
+  "oiBuild": {
+    "bankInterest": [
+      200,
+      200,
+      210
+    ],
+    "invit": [
+      120,
+      115,
+      110
+    ],
+    "otherInterest": [
+      160,
+      170,
+      180
+    ],
+    "dividends": [
+      20,
+      20,
+      20
+    ],
+    "financeLease": [
+      150,
+      160,
+      170
+    ],
+    "lps": [
+      50,
+      50,
+      50
+    ],
+    "miscWriteBacks": [
+      280,
+      280,
+      290
+    ],
+    "transfers": [
+      -140,
+      -150,
+      -160
+    ],
+    "jvShare": [
+      0,
+      10,
+      20
+    ],
+    "_why": "AR FY26 consolidated note 36 (FY26 / FY25): interest from Indian banks Rs258.91 / 407.43 cr (cash and bank Rs8,920 cr at Mar-26, lower in Q1); PGInvIT units (15% held, at fair value) interest Rs96.78 / 104.01 cr and distributions Rs31.53 / 30.17 cr, falling as the trust repays capital; other interest (contractor advances Rs100.72 cr, JV loans Rs2.03 cr, others Rs54.97 cr, unwinding Rs5.90 cr) Rs163.62 / 220.25 cr; other dividends Rs21.27 / 38.83 cr; finance-lease income Rs140.15 / 93.79 cr; late-payment surcharge Rs55.63 / 129.68 cr (receivable days down to 11); write-backs Rs55.04 cr, fair-value gains Rs75.19 cr, asset sales Rs23.87 cr and miscellaneous Rs173.10 cr = Rs327.20 cr (FY25 Rs517 cr plus a Rs245.60 cr gain on selling investments); less other income transferred to construction Rs143.53 / 119.65 cr (rises with capital work in progress). Share of JV profit -Rs132.34 / -110.26 cr (EESL losses and impairment); Q1FY27 +Rs2 cr; the Torrent Power Grid, Teesta Valley and Parbati Koldam stakes are held for sale. Q1FY27 other income Rs200 cr."
+  }
+}
