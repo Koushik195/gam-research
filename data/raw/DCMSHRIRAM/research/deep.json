@@ -1,0 +1,64 @@
+{
+ "asOf": "2026-09-30",
+ "units": "₹ crore unless stated",
+ "industry": {
+  "chlorAlkali": "India is a net exporter of caustic soda (6.11 lakh t net exports in FY26 vs 4.34 lakh t in FY25); industry utilisation ~80%; ECU (caustic + chlorine) set by import parity and Chinese oversupply; chlorine realisation negative (−₹7,000-8,000/t in Jul-2026). Power is the largest cost: captive coal and renewable power decide who is low-cost. Sources: Q4FY26 presentation p.18, Q1FY27 presentation p.14, Q1FY27 call.",
+  "pvc": "Indian PVC demand flat in Q1FY27; a customs-duty waiver let Chinese imports in until 16-Jul-2026, then duty was reinstated and a minimum import price of $766/t on suspension-grade PVC introduced from 24-Jul-2026 for six months (Q1FY27 presentation p.16).",
+  "sugar": "SS 2025-26 closing stock ~3.8 MMT (5.1 MMT a year earlier); global deficit of 0.7 MMT expected in 2026-27; ethanol blending at 20% in ESY 2025-26; ethanol prices for sugar routes unchanged for about four years (Q1FY27 presentation pp.17-19, call).",
+  "urea": "Cost-plus subsidy regime (FICC); gas cost passed through; subsidy outstanding ₹292 cr at Jun-26 (Q1FY27 presentation p.22).",
+  "src": "Company presentations and calls (see company.json srcs)"
+ },
+ "peers": {
+  "primarySet": ["GUJALKALI", "EPIGRAL", "DCW", "TATACHEM", "CENTENKA"],
+  "primarySetSource": "The chemicals set GAM Research used in the published GRASIM report (tools/authoring/GRASIM.val.js: GUJALKALI, DCMSHRIRAM, EPIGRAL, DCW, TATACHEM, CENTENKA, CHEMPLASTS), less DCM Shriram itself.",
+  "excluded": {"DCMSHRIRAM": "The company itself", "CHEMPLASTS": "Chemplast Sanmar: EBITDA a loss or below half its peak in every forward year FY23-FY26 (PVC price collapse); trailing EV/EBITDA 48.6x on depressed EBITDA (+71% vs median) is distorted (GRASIM precedent)."},
+  "sensitivitySets": {
+   "chlorOnly": {"set": ["GUJALKALI", "EPIGRAL", "DCW"], "why": "Chlor-alkali producers only (no soda ash, no fibre)"},
+   "withGhcl": {"set": ["GUJALKALI", "EPIGRAL", "DCW", "TATACHEM", "CENTENKA", "GHCL"], "why": "Adds GHCL from the TATACHEM report's commodity-chemicals set"},
+   "sugar": {"set": ["TRIVENI", "DALMIASUG", "DHAMPURSUG", "BALRAMCHIN"], "why": "PLAYBOOK §7c sugar set (EID Parry, Renuka, Bajaj Hindusthan excluded); for a name outside the set all four usable names are used"},
+   "fert": {"set": ["CHAMBLFERT", "COROMANDEL", "PARADEEP", "DEEPAKFERT", "RCF", "GSFC", "GNFC", "NFL"], "why": "Fertiliser set of the published CHAMBLFERT report"},
+   "agro": {"set": ["PIIND", "UPL", "SUMICHEM", "BAYERCROP", "DHANUKA", "RALLIS"], "why": "Agrochemical set of the COROMANDEL / SUMICHEM reports (for Shriram Farm Solutions and Bioseed)"},
+   "buildingMaterials": {"set": ["CERA", "SOMANYCERA", "ASTRAL", "SUPREMEIND", "CENTURYPLY", "STYLAMIND"], "why": "Building-materials set at the top of KAJARIACER.ctx.js, plus Kajaria itself as a name outside it (for Fenesta)"}
+  },
+  "_note": "Factors are computed in tools/authoring/DCMSHRIRAM.ctx.js the way tools/authoring/sector-factor.js does (trailing multiple at the 30-Sep-2026 close vs the five-year median of Screener's weekly series)."
+ },
+ "street": {
+  "brokers": [
+   {"broker": "Ventura Securities", "date": "2023-08-31", "rating": "Buy", "tp": 1247, "method": "EV/EBITDA", "multiple": "6.8x FY26E EV/EBITDA (search-engine summary of the PDF; not read directly)", "on": "FY26E (24-month target)", "standing": false, "standingNote": "Three years old; its target period ended in Aug-2025. Not a current view.", "thesis": "'Capex to drive growth'; bull case ₹1,350 (search summary)", "src": "https://www.ventura1.com/Calltracking/FundamentalCalls/31082023104524DCM_Shriram_Limited.pdf (listed on https://trendlyne.com/research-reports/stock/313/DCMSHRIRAM/dcm-shriram-ltd)"},
+   {"broker": "Ashika Stock Broking", "date": "2021-05-03", "rating": "Buy", "tp": 840, "method": null, "standing": false, "src": "Trendlyne research-report list"},
+   {"broker": "Emkay Global", "date": "2018-01-22", "rating": "Accumulate", "tp": 697, "method": null, "standing": false, "src": "Trendlyne research-report list"}
+  ],
+  "consensus": "None dated on or before 30-Sep-2026. Trendlyne's consensus page: 'not covered by enough analysts'; TipRanks: no ratings. Undated aggregator snippets (Stockopedia ₹436.5, AlphaSpread ₹454.5) are about half the share price and look like stale or wrong data: not used.",
+  "later": "Univest blog posts updated 22-23 Nov 2026 list JM Financial Neutral ₹1,244 and Kotak Neutral ₹1,146 without note dates: after the as-of date and unverified; not used.",
+  "src": "Web searches of Trendlyne, broker sites, business press and aggregators (15-Dec-2026), restricted to items published by 30-Sep-2026"
+ },
+ "ownership": {"period": "Jun-2026", "promoters": 66.53, "fiis": 3.89, "diis": 8.45, "government": 0, "public": 20.44, "others": 0.68, "shareholders": 54377, "pledgedPctOfPromoter": 0,
+  "trend": [["Mar-2022", 66.52, 3.02, 8.89], ["Mar-2023", 66.53, 2.67, 8.81], ["Mar-2024", 66.53, 3.76, 8.07], ["Mar-2025", 66.53, 4.10, 7.76], ["Mar-2026", 66.53, 3.97, 8.55], ["Jun-2026", 66.53, 3.89, 8.45]],
+  "promoterEntities": "Sumant Investments Pvt Ltd (holding company) 63.03%; Ajay, Vikram and Ajit Shriram and their HUFs and children 0.02-0.38% each (AR FY26 note 53)",
+  "lic": "LIC has a nominee director (Rabinarayan Mishra) on the board (AR FY26)",
+  "src": "Screener.in shareholding (BSE filings) to Jun-2026; AR FY26"},
+ "stockEvents": [["2025-03-04", "Board sets up a committee to evaluate restructuring of the Agri Inputs and Building Material businesses"], ["2025-08-26", "HSCL (epoxy) acquisition completed"], ["2026-04-01", "ECH plant fully commissioned (April 2026)"], ["2026-05-15", "Q4FY26 results: ₹239 cr deferred-tax credit; Teknor Apex JV for Shriram Polytech"], ["2026-07-28", "Q1FY27 results: ₹474 cr section 80-IA tax adjustment, ₹79 cr exceptional gain"]],
+ "stockEventsSrc": "company.json sources",
+ "critiques": [
+  "Capital allocation: ~₹4,000 cr of capex and acquisitions over FY24-FY27 has so far lifted EBITDA back only to its FY22 level (₹1,497 cr in FY26 vs ₹1,796 cr in FY22); ROCE 12.7% (Mar-26) vs 27.3% (Mar-23).",
+  "Conglomerate structure: seven segments with different cycles; the Mar-2025 restructuring review has no timetable, and the AR says its committee did not meet in FY26.",
+  "Earnings quality: two large non-cash tax items in two quarters (₹239 cr DTA credit in Q4FY26, ₹376 cr MAT credit in Q1FY27) make reported EPS a poor guide; the Gujarat incentive (₹97 cr in FY26) sits in other income but inside Chemicals PBDIT.",
+  "Executive pay: ₹62 cr to the four family executives and a whole-time director in FY26, 7% of reported and ~10% of underlying profit."
+ ],
+ "moat": "Low-cost captive power and integration (salt to caustic to chlorine derivatives; cane to sugar to ethanol and power; carbide to PVC to cement) are real cost advantages in commodities; brands only in Fenesta and Shriram Farm Solutions. No pricing power in caustic, PVC, sugar or urea.",
+ "gaps": [
+  "No sell-side note on DCM Shriram dated Apr-2025 to 30-Sep-2026 could be found on the open web; the street method could not be verified from a current note. The only dated method (Ventura, Aug-2023) is EV/EBITDA, read from a search summary, not the PDF.",
+  "No dated consensus EPS or target.",
+  "Promoter nil-encumbrance declaration for FY26: primary NSE filing could not be downloaded; relied on a secondary report (scanx.trade) plus AR FY26 (no pledge disclosed).",
+  "Split of the Q1FY27 ₹79.4 cr exceptional gain between the land sale and the Shriram Polytech stake sale, and the cash proceeds: not in the documents we read.",
+  "Shriram Polytech's revenue and EBITDA (deconsolidated into a 50:50 JV from Q1FY27): not disclosed separately; we do not adjust Chemicals & Vinyl for it.",
+  "Duration and size of the Gujarat Industrial Policy 2015 incentive after FY26: not disclosed; we assume ₹80 cr a year.",
+  "Segment PBDIT for FY21-FY24 on the current structure: only PBIT on the old structure is available.",
+  "Income-tax penalty intimation (Aug-2024) and the material-litigation update (Aug-2025): filings could not be read (one timed out, one is image-only)."
+ ],
+ "conflicts": [
+  "Net debt: the company reports ₹1,767 cr at Mar-26; Screener borrowings less cash and investments give ₹1,933 cr (includes ₹111 cr of leases and different treatment of some deposits). We use Screener's (engine) figure for valuation.",
+  "Revenue: Screener and the company's 'net revenue' are net of excise on country liquor (₹13,538 cr FY26); revenue from operations in the statutory accounts is ₹14,264 cr."
+ ],
+ "reviewFlags": ["Primary method chosen without a current street note (see gaps)."]
+}
