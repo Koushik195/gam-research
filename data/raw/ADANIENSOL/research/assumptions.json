@@ -1,0 +1,525 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Adani Energy Solutions (consolidated, ₹ crore). Five segments as the company reports them; segment revenue includes SCA construction revenue and segment EBITDA is before other income, so the five add up to Screener operating profit. Growth and margins are written by tools/authoring/ADANIENSOL.build.js from segBuild (the bottom-up build); capex too. Profit is to owners (ADANIENSOL.patch.js); the tax line carries the AEML minority (QIA 25.1%).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "trans",
+   "name": "Transmission",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 9824,
+   "growth": [
+    45.5619,
+    24.4755,
+    10.1124
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    49.1783,
+    49.0281,
+    50.773
+   ],
+   "hist": {
+    "driver": "transRev",
+    "revenue": "transRev",
+    "adjEbitda": "transEbitda"
+   },
+   "_why": "Operating (tariff) revenue + SCA construction revenue; see segBuild.trans.",
+   "_marginWhy": "Operating EBITDA at 91.5% of tariff revenue (FY26 91.4%, Q1FY27 92.5%) + SCA margin 8% (FY26 7.8%, Q1FY27 12%) − CSR."
+  },
+  {
+   "key": "dist",
+   "name": "Distribution (AEML Mumbai, MUL Mundra)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 12450,
+   "growth": [
+    5.2209,
+    4.5802,
+    4.7445
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    17.5573,
+    18.1022,
+    18.6063
+   ],
+   "hist": {
+    "driver": "distRev",
+    "revenue": "distRev",
+    "adjEbitda": "distEbitda"
+   },
+   "_why": "Revenue +4.5-5% a year: volumes +4-5% (FY26 10,584 MU; Q1FY27 +11% in a heatwave), tariffs held broadly flat (q4call).",
+   "_marginWhy": "EBITDA tracks the regulated asset base: RAB ₹10,353 cr (+10%) earning 15.5% on regulated equity; ₹1,500-2,000 cr a year of capex (q4call). FY26 ₹2,090 cr (FY25 ₹2,165 cr incl. ₹134 cr true-up); +10% FY27E (Q1 +18%), then +8%/+7.5%."
+  },
+  {
+   "key": "sm",
+   "name": "Smart metering",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 3575,
+   "growth": [
+    26.993,
+    -43.1718,
+    -34.8837
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    18.4692,
+    36.1047,
+    57.5298
+   ],
+   "hist": {
+    "driver": "smRev",
+    "revenue": "smRev",
+    "adjEbitda": "smEbitda"
+   },
+   "_why": "Operating revenue from installed meters + SCA construction revenue that falls as the 24.6 mn order book is completed (no new orders, no IntelliSmart); see segBuild.sm.",
+   "_marginWhy": "Operating EBITDA at 80% of operating revenue (FY26 82%, Q1FY27 78%) + SCA margin 4.5% (FY26 4.7%)."
+  },
+  {
+   "key": "esp",
+   "name": "Energy Solutions Platform (trading)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 1091,
+   "growth": [
+    587.4427,
+    13.3333,
+    8.2353
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    20.6667,
+    15.2941,
+    14.6739
+   ],
+   "hist": {
+    "driver": "espRev",
+    "revenue": "espRev",
+    "adjEbitda": "espEbitda"
+   },
+   "_why": "Q1FY27 revenue ₹1,906 cr; ~13,000-15,000 MU a year from ~5 GW of tied-up supply; see segBuild.esp.",
+   "_marginWhy": "EBITDA ₹1,550 cr in FY27E (Q1 ₹590 cr; Q2 merchant prices up ~14% QoQ to date per Jefferies; H2 weaker), falling to ₹1,300 cr in FY28E as more volume is sold under contract at lower spreads (Jefferies: tied-up share 57% by FY28E), ₹1,350 cr in FY29E."
+  },
+  {
+   "key": "oth",
+   "name": "Others (EPC, cooling)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 648,
+   "growth": [
+    0.3086,
+    7.6923,
+    7.1429
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    20,
+    20,
+    20
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbitda"
+   },
+   "_why": "EPC revenue ₹650-750 cr a year (FY26 ₹648 cr; Q1FY27 ₹156 cr).",
+   "_marginWhy": "20% margin (FY26 20.4%; Q1FY27 18%)."
+  }
+ ],
+ "segBuild": {
+  "_note": "Bottom-up build (₹ cr). ADANIENSOL.build.js turns it into segment growth and margins.",
+  "trans": {
+   "opRev": [
+    7100,
+    8800,
+    10100
+   ],
+   "opMarginPct": 91.5,
+   "scaRev": [
+    7200,
+    9000,
+    9500
+   ],
+   "scaMarginPct": 8,
+   "csr": [
+    40,
+    45,
+    50
+   ],
+   "_opWhy": "FY26 tariff revenue ₹5,214 cr + ~₹1,600 cr from assets commissioned in FY26 at full run-rate (incl. Mumbai HVDC, ~₹1,300 cr a year once its tariff is approved) = ~₹6,800 cr before FY27 additions (q4call); Q1FY27 ₹1,596 cr. FY27 capitalisation ~₹15,000 cr in transmission (₹21,000-22,000 cr group) at ~13% tariff yield (order book ₹71,779 cr carries ₹9,510 cr a year), back-ended: +₹300 cr in FY27E, +₹1,700 cr in FY28E with part of FY28 (~₹13,000 cr group); FY29E adds the rest plus early FY29 commissioning, before the two HVDC links (late FY29-FY30). ~10% haircut for right-of-way delays.",
+   "_scaWhy": "SCA construction revenue follows the SCA share (~45-48%) of transmission capex: FY26 ₹4,610 cr on ₹8,793 cr; FY27 guidance ₹15,500 cr → ₹7,200 cr (Q1 ₹1,740 cr); FY28 ~₹20,000 cr → ₹9,000 cr; FY29E ₹9,500 cr."
+  },
+  "dist": {
+   "rev": [
+    13100,
+    13700,
+    14350
+   ],
+   "ebitda": [
+    2300,
+    2480,
+    2670
+   ]
+  },
+  "sm": {
+   "opRev": [
+    840,
+    1080,
+    1180
+   ],
+   "opMarginPct": 80,
+   "scaRev": [
+    3700,
+    1500,
+    500
+   ],
+   "scaMarginPct": 4.5,
+   "_opWhy": "Q1FY27 operating revenue ₹161 cr on 13.4 mn meters (~₹480 per meter a year under SCA accounting); average installed base ~17.5 mn (FY27E), ~22.5 mn (FY28E), 24.6 mn (FY29E).",
+   "_scaWhy": "Smart-meter capex guidance ₹3,900 cr (FY27) and ₹1,500 cr (FY28, existing order book only); ₹500 cr in FY29E to finish it."
+  },
+  "esp": {
+   "rev": [
+    7500,
+    8500,
+    9200
+   ],
+   "ebitda": [
+    1550,
+    1300,
+    1350
+   ]
+  },
+  "oth": {
+   "rev": [
+    650,
+    700,
+    750
+   ],
+   "marginPct": 20
+  }
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated items (none: segment EBITDA adds up to consolidated operating EBITDA)",
+ "_unallocWhy": "FY26 segment sum ₹7,989 cr vs Screener operating profit ₹8,005 cr: a ₹16 cr other-income classification difference, not forecast.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "No material share-based pay.",
+ "capexGuided": [
+  22000,
+  23000,
+  24000
+ ],
+ "capex": [
+  13319,
+  20785,
+  22403
+ ],
+ "_capexWhy": "Set by ADANIENSOL.build.js so that capex + the working-capital build equals the guided spend (q4call: FY27 ₹21,000-22,000 cr; FY28 ~₹23,000 cr, range ₹22,000-25,000 cr; FY29E ₹24,000 cr, our estimate as the HVDC links peak). The engine holds working capital at FY26's share of revenue (69%), and most of that working capital is SCA financial assets, i.e. construction spend; booking the full guidance as capex as well would count it twice.",
+ "depRateOnGrossBlock": 3.6,
+ "_depWhy": "FY26 depreciation ₹1,978 cr on average gross block of ~₹55,100 cr (3.6%); Q1FY27 ₹585 cr (₹2,340 cr annualised) after Mumbai HVDC and Khavda commissioning. The engine depreciates capex at once, while HVDC work in progress is not depreciated until FY29-FY30, so FY29E depreciation is on the high side.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Net borrower (borrowings ₹49,176 cr against cash and investments of ₹6,591 cr at Mar-26), so income on cash is built into other income below.",
+ "otherIncome": [
+  680,
+  660,
+  670
+ ],
+ "_otherIncomeWhy": "Built from AR FY26 note 37 (₹737 cr): bank interest ₹267 cr → ₹300 cr in FY27E (QIP cash held for part of the year), ₹270 cr after; other interest ₹205 cr → ₹210-230 cr; gains on liquid funds ₹119 cr → ₹120 cr; scrap, recoveries, write-backs and sundry ₹74 cr → ₹50 cr; the ₹72 cr gain on a bond buy-back is one-off and left out. Q1FY27 other income ₹141 cr (company) / ₹170 cr (Screener).",
+ "interest": [
+  4800,
+  5500,
+  6100
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 ₹3,633 cr (8.2% of average borrowings after capitalised interest); Q1FY27 ₹1,152 cr (₹4,610 cr annualised) as interest on newly commissioned lines stopped being capitalised. Borrowings rise ~₹15,000 cr a year; the effective rate falls from ~8.5% to ~7.2% of gross debt by FY29E because interest on the HVDC links under construction is capitalised. FY27E is ~₹150 cr lower for the ₹3,500 cr QIP cash.",
+ "taxRate": [
+  26,
+  26,
+  26
+ ],
+ "_taxWhy": "Tax line includes minorities (engine workaround: no minority line). FY26: tax ₹722 cr + minorities ₹110 cr on PBT ₹3,115 cr = 26.7%; Q1FY27 20.3%. 25.2% corporate rate plus QIA's 25.1% of AEML profit (~₹130-150 cr a year).",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No equity dividend; cash goes to capex.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.667,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 45,
+  "fadeCapexPctTo": 10,
+  "depPctOfSales": 9,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP; AESL carries ~₹42,600 cr of net debt (Mar-26) rising to ~₹90,000 cr, so beta is set so that the rate equals our WACC of 10.5%: cost of equity 12.5% (beta 1.0), post-tax cost of debt ~6.4%, ~35% debt at market value.",
+  "_tgWhy": "5%: transmission tariffs are flat in nominal terms for 35 years (TBCB) and the RAB grows with capex; growth beyond 15 years depends on winning new bids at India's ~6% power-demand growth.",
+  "_fadeGrowthWhy": "Revenue growth moves from ~5% (FY29E, held down by falling smart-meter and SCA construction revenue) to 8% over 15 years: the ₹71,779 cr order book (₹9,510 cr a year of tariffs) and the two HVDC links commission in FY29-FY31 and new bids of ₹20,000-25,000 cr a year follow (q1call).",
+  "_fadeMarginWhy": "EBITDA margin rises from ~33% (FY29E) to 45% as tariff revenue (~91% margin) outgrows construction and ESP revenue (low margin); distribution stays at ~18%.",
+  "_fadeCapexWhy": "Capex is ~50% of revenue in FY28-FY29E (incl. the HVDC build); it fades to 10% as the build-out slows. Note the engine fades capex and growth in straight lines and keeps working capital at 69% of revenue, so it cannot show the step-up in tariffs when the HVDC links commission: the DCF is a floor-type cross-check, not a target."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Commissioning on schedule (HVDC links early FY29/FY30), new transmission wins of ₹20,000-25,000 cr a year, new smart-meter orders and IntelliSmart, and ESP spreads closer to Q1FY27: EBITDA ~₹17,000 cr in FY29E.",
+   "fadeMarginTo": 48,
+   "segments": {
+    "trans": {
+     "growthDelta": 3,
+     "marginDelta": 1
+    },
+    "sm": {
+     "growthDelta": 10
+    },
+    "esp": {
+     "marginDelta": 4
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Right-of-way and HVDC delays push capitalisation out a year, bid returns fall, the ESP spread drops to ~₹0.5/unit and a tariff reset trims Mumbai returns: EBITDA ~₹13,500 cr in FY29E.",
+   "fadeMarginTo": 40,
+   "segments": {
+    "trans": {
+     "growthDelta": -4,
+     "marginDelta": -1
+    },
+    "dist": {
+     "marginDelta": -1
+    },
+    "esp": {
+     "marginDelta": -8
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Transmission",
+    "seg": "trans",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 18.5,
+     "bull": 44,
+     "bear": 15
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround; EV incl. borrowings and minorities, less cash and investments; forward operating EBITDA before other income, our FY27E/FY28E for recent dates): median 18.5x (287 weekly closes) × the ten Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, Tata Power −10.50%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median −0.75%) = 18.4x → 18.5x (bull 44x = 75th percentile 44.3x × move; bear 15x = 25th percentile 15.4x × move). Regime break flagged: 30-80x before the Jan-2023 short-seller report, 13-22x since."
+   },
+   {
+    "name": "Distribution (AEML, MUL; 100%)",
+    "seg": "dist",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 18.5,
+     "bull": 44,
+     "bear": 15
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround; EV incl. borrowings and minorities, less cash and investments; forward operating EBITDA before other income, our FY27E/FY28E for recent dates): median 18.5x (287 weekly closes) × the ten Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, Tata Power −10.50%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median −0.75%) = 18.4x → 18.5x (bull 44x = 75th percentile 44.3x × move; bear 15x = 25th percentile 15.4x × move). Regime break flagged: 30-80x before the Jan-2023 short-seller report, 13-22x since."
+   },
+   {
+    "name": "Smart metering",
+    "seg": "sm",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 18.5,
+     "bull": 44,
+     "bear": 15
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround; EV incl. borrowings and minorities, less cash and investments; forward operating EBITDA before other income, our FY27E/FY28E for recent dates): median 18.5x (287 weekly closes) × the ten Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, Tata Power −10.50%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median −0.75%) = 18.4x → 18.5x (bull 44x = 75th percentile 44.3x × move; bear 15x = 25th percentile 15.4x × move). Regime break flagged: 30-80x before the Jan-2023 short-seller report, 13-22x since."
+   },
+   {
+    "name": "Others (EPC, cooling)",
+    "seg": "oth",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 18.5,
+     "bull": 44,
+     "bear": 15
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround; EV incl. borrowings and minorities, less cash and investments; forward operating EBITDA before other income, our FY27E/FY28E for recent dates): median 18.5x (287 weekly closes) × the ten Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, Tata Power −10.50%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median −0.75%) = 18.4x → 18.5x (bull 44x = 75th percentile 44.3x × move; bear 15x = 25th percentile 15.4x × move). Regime break flagged: 30-80x before the Jan-2023 short-seller report, 13-22x since."
+   },
+   {
+    "name": "Energy Solutions Platform (trading)",
+    "seg": "esp",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 4
+    },
+    "note": "No own history (the platform started in Q1FY27). PTC India, the listed power trader: median EV/EBITDA since Apr-2021 5.3x (Screener, trailing; 3.0x at 30-Sep-2026) × the Power move (−0.75%) = 5.3x → 5.5x (bull 6.5x, bear 4x from PTC's 75th/25th percentiles). Jefferies uses 5x for trading."
+   },
+   {
+    "name": "Less: net debt at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings less cash and investments (engine, before the QIP cash)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Add: QIP proceeds (30-Jul-2026)",
+    "adj": {
+     "base": 3500,
+     "bull": 3500,
+     "bear": 3500
+    },
+    "metricLabel": "2,16,71,826 shares × ₹1,615; raised after the Mar-26 balance sheet the model starts from",
+    "note": "Engine has no equity-issue line, so the cash is added here; the post-QIP share count is in the patch."
+   },
+   {
+    "name": "Less: minorities (QIA 25.1% of AEML, Mar-26 book)",
+    "adj": {
+     "base": -1098,
+     "bull": -1098,
+     "bear": -1098
+    },
+    "metricLabel": "Non-controlling interests ₹1,098 cr at 31-Mar-2026 (Screener balance-sheet schedule)",
+    "note": "Distribution is valued at 100%, so QIA's share is deducted (PLAYBOOK §7c). At book; a value-based deduction is a sensitivity row."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values AESL (Jefferies 22x ex-trading + 5x trading, Sep-28E; JM 15x/13x FY28E; PL 22x/10x EV/EBITDA plus P/BV and P/E parts). Sep-28E EBITDA of transmission, distribution, smart metering and others × 18.5x, the ESP × 5.5x, less net debt at Sep-27E and QIA's AEML minority at book, plus the Jul-2026 QIP cash. Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround; EV incl. borrowings and minorities, less cash and investments; forward operating EBITDA before other income, our FY27E/FY28E for recent dates): median 18.5x (287 weekly closes) × the ten Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, Tata Power −10.50%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median −0.75%) = 18.4x → 18.5x (bull 44x = 75th percentile 44.3x × move; bear 15x = 25th percentile 15.4x × move). Regime break flagged: 30-80x before the Jan-2023 short-seller report, 13-22x since."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 54,
+      "bull": 140.5,
+      "bear": 39
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on owners' EPS before one-offs (FY25 Dahanu loss, deferred-tax reversal and true-up removed): median 57.4x × the ten peers' five-year P/E move (−5.90%) = 54x Sep-28E EPS (bull 140.5x / bear 39x = 75th/25th percentile × move). The window includes the 2021-22 P/E of 90-440x."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at a 10.5% WACC, terminal growth 5%, EBITDA margin fading to 45% and capex from ~49% (FY29E) to 10% of revenue in a straight line; less Mar-27E net debt. The QIP cash is not in the DCF (engine gap). A flat 35-year tariff at 10.5% is worth only ~9-10x its first-year EBITDA, so the DCF sits far below any traded multiple: a floor-type check, not a valuation."
+    }
+   ]
+  }
+ },
+ "_capexBuild": {
+  "owcPctFY26": 69.4,
+  "sales": [
+   40090,
+   43280,
+   45580
+  ],
+  "owcBuild": [
+   8681,
+   2215,
+   1597
+  ],
+  "guided": [
+   22000,
+   23000,
+   24000
+  ],
+  "capex": [
+   13319,
+   20785,
+   22403
+  ]
+ }
+}
