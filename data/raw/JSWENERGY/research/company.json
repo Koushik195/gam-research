@@ -1,0 +1,52 @@
+{
+ "_meta": { "symbol": "JSWENERGY", "asOf": "2026-09-30", "basis": "consolidated", "note": "Fact base built only from sources published on or before 30-Sep-2026. ₹ crore unless stated; MW = megawatts; MU = million units (kWh); GWh for storage. Short source keys are defined in `sources`." },
+ "sources": {
+  "ar26": { "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/187219a3-2624-416b-aec5-9bc164690787.pdf", "what": "Integrated Annual Report FY2025-26: consolidated notes on other income (23), business combinations (JSW Mahanadi, O2 Power), share capital, related parties, deferred tax" },
+  "corp26": { "url": "BSE filing, Pname 6a12d99d-4906-4a01-b970-c3e6fbcaa47f", "what": "Corporate presentation, May-2026: strategy 1.0-3.0, acquisitions, capacity, segment data FY24-FY26" },
+  "q4res26": { "url": "BSE filing, Pname 930f9940", "what": "Q4FY26 results presentation, May-2026" },
+  "q4fy25": { "url": "BSE filing (Q4FY25 presentation, May-2025)", "what": "FY25 capacity (12,218 MW incl. O2 Power) and segment data" },
+  "q4fy24": { "url": "BSE filing (Q4FY24 presentation, May-2024)", "what": "FY23-FY24 segment data" },
+  "q1ppt": { "url": "BSE filing, Pname b7fd9d75-281d-4a7f-a249-2b913419230b", "what": "Q1FY27 results presentation, 22-Jul-2026" },
+  "q1call": { "url": "BSE filing, Pname 056ba14f-59d5-427a-acd6-b849be19df10", "what": "Q1FY27 earnings call transcript (call 22-Jul-2026; filed 27-Jul-2026)" },
+  "qip26": { "url": "https://www.angelone.in/news/stocks/jsw-energy-share-price-gains-3-percent-after-4-000-crore-qip-closure-7-62-crore-shares-allotted-at-525-each", "what": "QIP May-2026: 7,61,90,476 shares at ₹525 (₹4,000 cr); floor price ₹534.05" },
+  "pref26": { "url": "https://nsearchives.nseindia.com/corporate/AJAYJSWEL_21012026180813_JSWEL_Allotment.pdf", "what": "Preferential allotment to JTPM Metal Traders (promoter group), 21-Jan-2026: 95,23,809 shares and 4,76,19,047 warrants at ₹525 (25% paid), 18-month conversion" },
+  "call26": { "url": "https://nsearchives.nseindia.com/corporate/KRUTIKAJSWEL_09042026215312_JSWELStockExchangeIntimation26percentCallOption09042026.pdf", "what": "Call option exercised on the lenders' 26% of JSW Mahanadi, 9-Apr-2026 (consideration not disclosed)" },
+  "ratings": { "url": "https://www.icra.in/Rationale/ShowRationaleReport/?Id=145545 ; https://www.indiaratings.co.in/pressrelease/85163", "what": "ICRA AA (Stable) and IND AA (Stable); rationales of Sep-2026" }
+ },
+ "business": {
+  "capacityMw": {
+   "Mar-25": { "total": 12218, "thermal": 5658, "renewables": 6560, "note": "incl. O2 Power's 1,343 MW, acquired 9-Apr-2025" },
+   "Mar-26": { "total": 13454, "thermal": 5658, "hydro": 1631, "wind": 3656, "solar": 2058, "hybrid": 451 },
+   "Jul-26": { "total": 14535, "thermal": 5658, "hydro": 1781, "wind": 3125, "solar": 2275, "hybrid": 1696, "note": "8-Jul-2026; wind/hybrid regrouped vs Mar-26" }
+  },
+  "thermalPlants": [["Ratnagiri (Maharashtra)", 1200, "imported coal; PPA with MSEDCL", "72% (deemed 93%)"], ["Barmer (Rajasthan)", 1080, "lignite; regulated PPA", "67% (78%)"], ["Vijayanagar (Karnataka)", 860, "imported coal; JSW Steel and merchant", "75% (89%)"], ["Utkal (Odisha)", 700, "domestic coal; long-term PPA from Apr-2026 (~400 MW)", "67%"], ["JSW Mahanadi (Chhattisgarh)", 1800, "domestic coal (linkage); PPAs + merchant; 1,800 MW more under construction/optional", "78% (95%)"], ["Nandyal (Andhra Pradesh)", 18, "captive", "68%"]],
+  "underConstructionMw": { "total": 13567, "thermal": 3800, "wind": 2245, "solar": 3105, "hybrid": 4417, "thermalDetail": "Salboni 2 × 800 MW (WBSEDCL 25-year PPA at fixed charges of ₹3.60 and ₹4.06/kWh; COD FY30-32) and Mahanadi unit 4 (600 MW; COD FY28)" },
+  "pipelineMw": 4261,
+  "storage": { "targetGwh2030": 40, "lockedGwh": 29.6, "psp": "MSEDCL 12 GWh (Bhavali, FY30, ₹84.6 lakh/MW/yr), UPPCL 12 GWh (Kandhaura, FY31, ₹77.2 lakh/MW/yr), PCKL 2.4 GWh (LoI)", "bess": "3.2 GWh incl. pipeline; 1.7 GWh under construction" },
+  "contracted": "~96% of installed capacity tied up long-term; average remaining PPA life ~17 years; merchant (open) capacity <4% (q1call)",
+  "manufacturing": "Wind blades at Halol (from 8-Jun-2026; 450 blades, ~600 MW a year) and Chitradurga (by FY27); 5 GWh battery-pack assembly at Pune (first external order ~₹440 cr); Toshiba JSW Power Systems (turbines) stake raised from 2.4% to 10.7%; GE's Durgapur boiler business (acquisition announced 18-Sep-2025, completion expected Q2FY27); green hydrogen 3,800 tpa at Vijayanagar (cost-plus 7-year offtake by JSW Steel)."
+ },
+ "capacityHistory": { "FY21": 4559, "FY25": 10875, "FY25incO2": 12218, "FY26": 13454, "Jul-26": 14535 },
+ "acquisitions": [
+  ["Q2FY16", "Karcham Wangtoo and Baspa hydro (Jaypee)", "1,391 MW", "EV ₹9,275 cr"],
+  ["FY23 (Mar-2023)", "Mytrah Energy's renewable portfolio", "1,753 MW wind/solar", "EV ₹10,150 cr; average tariff ₹4.8/kWh"],
+  ["FY23", "Ind-Barath Utkal thermal (via insolvency)", "700 MW", "EV ₹1,048 cr + ₹1,650 cr to complete; unit 1 (350 MW) commissioned Q4FY24"],
+  ["Q1FY25", "Vashpet wind", "45 MW", "EV ₹132 cr"],
+  ["Jan-2025", "Hetero group renewables", "125 MW", "EV ~₹630 cr; ₹5.22/kWh"],
+  ["6-Mar-2025", "KSK Mahanadi (now JSW Mahanadi), via NCLT", "3,600 MW (1,800 operating)", "Resolution amount ₹16,084 cr for 74%; lenders hold 26% (put/call options; call exercised 9-Apr-2026)"],
+  ["9-Apr-2025", "O2 Power platform", "4.7 GW (1,343 MW operating at closing)", "EV ~₹12,468 cr; average tariff ₹3.37/kWh"],
+  ["29-Jan-2026", "Tidong hydro (from Statkraft)", "150 MW", "EV ~₹1,728 cr; 75 MW at ₹5.57 to UPPCL; COD 12-Jun-2026"],
+  ["13-Jun-2026 (agreement)", "Maruti Clean Coal & Power", "300 MW (Chhattisgarh)", "EV ₹1,410 cr; 195 MW long-term PPA with Rajasthan; FY26 EBITDA ~₹279 cr (company estimate)"]
+ ],
+ "strategy": [
+  ["Strategy 1.0 (2021)", "10 GW by 2025, 20 GW by 2030; net debt/EBITDA <4.5x (FY25), <4.0x (FY30); capex >₹75,000 cr", "10 GW passed before FY25 (with acquisitions); net debt/EBITDA 5.96x at Mar-26 (company)"],
+  ["Strategy 2.0 (2023)", "20 GW + 40 GWh storage by FY30; net debt/EBITDA 3.5-4.0x; capex >₹1,15,000 cr", "Superseded"],
+  ["Strategy 3.0 (2025)", "30 GW + 40 GWh by 2030; FY30 EBITDA 2.7-3.0x FY25 proforma (₹8,858 cr); net debt/EBITDA ~5x; capex ~₹1,30,000 cr FY26-30", "14.5 GW at Jul-2026; net leverage target now <5x by 2030"]
+ ],
+ "fy26": { "totalIncome": 19878, "ebitdaInclOI": 11041, "dep": 3185, "finance": 5816, "pbtBeforeExceptional": 2051, "exceptional": -65, "pat": 2762, "nci": 523, "patOwners": 2239, "dilutedEps": 12.74, "cashPat": 4359, "deferredTaxCredit": 1111, "dtaPastLosses": 1016, "netWorth": 30752, "netDebtCompany": 65834, "ndEbitdaCompany": 5.96, "ndEbitdaOperational": 5.23, "cashCompany": 10013, "receivables": 3240, "receivableDays": 62, "jswSteelShares": "7.0 cr shares, ~₹7,862 cr", "costOfDebt": 8.36, "capexScreener": 10310, "dps": 2 },
+ "q1fy27": { "totalRevenue": 5437, "ebitdaInclOI": 3103, "dep": 890, "finance": 1519, "pbt": 696, "pat": 533, "nci": 62, "patOwners": 471, "cashPat": 1464, "dilutedEps": 2.57, "netDebt": 61322, "netDebtOperational": 54885, "ndEbitdaTtm": 5.53, "ndEbitdaOperational": 4.95, "ndEquity": 1.70, "cash": 12881, "grossDebt": 74000, "receivables": 4151, "dso": 65, "capex": 4076, "damPrice": 5.10, "damPriceLy": 4.40, "demandGrowth": 8.5 },
+ "capitalRaise": { "total": 10150, "qip": "₹4,000 cr: 7,61,90,476 shares at ₹525 (25-May-2026)", "pref": "₹3,000 cr to promoter group (JTPM Metal Traders): ₹500 cr in shares (95,23,809 at ₹525) + 4,76,19,047 warrants at ₹525 (25% = ₹625 cr paid; ₹1,875 cr due on conversion within 18 months, i.e. by Jul-2027)", "jswSteel": "2.5 cr of 7 cr JSW Steel shares sold on 18-May-2026 for ₹3,150 cr gross; 4.5 cr kept", "earlier": "QIP ₹5,000 cr in Apr-2024 (10.31 cr shares at ₹485); US$707 mn green bond (May-2021); US$675 mn ECB (JSW Neo, FY26)" },
+ "shares": { "Mar-26": 175.7292260, "Sep-26": 183.3482736, "warrants": 4.7619047, "warrantPrice": 525, "warrantDue": 393.75 },
+ "otherIncomeNote": { "total": 976.59, "interestLoans": 86.91, "interestDeposits": 173.79, "interestOtherFinAssets": 100.96, "dividendFvtpl": 0.21, "dividendJswSteel": 19.61, "mfGains": 129.61, "fxGain": 30.32, "fvGains": 36.96, "leaseIncome": 40.44, "writeBacks": 264.25, "gbiWriteBack": 142.63, "lpsProvisionWriteBack": 84.75, "scrap": 8.37, "misc": 85.16, "fy25Total": 894.10 },
+ "governance": { "chair": "Sajjan Jindal (Chairman & Managing Director)", "ceo": "Sharad Mahendra (Joint MD & CEO)", "board": "Seven independent directors, two executive directors and one non-executive director (AR FY26)", "auditor": "Deloitte Haskins & Sells LLP (statutory auditor)", "relatedParty": "Sales of power/material to JSW Steel ₹744 cr in FY26 (₹298 cr in FY25); Vijayanagar plant and green hydrogen supply JSW Steel; JSW Steel owns 4.86% of JSW Energy while JSW Energy holds JSW Steel shares (4.5 cr after the May-2026 sale)" }
+}

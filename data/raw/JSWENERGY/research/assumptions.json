@@ -1,0 +1,516 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for JSW Energy (consolidated, ₹ crore). Three segments on the company's own split: thermal (5,658 MW: Ratnagiri, Barmer, Vijayanagar, Utkal, Mahanadi, Nandyal), renewables incl. hydro (8,877 MW at 8-Jul-2026: hydro 1,781 MW; wind, solar and hybrid 7,096 MW) and storage/others (BESS, battery packs, green hydrogen). Revenue and EBITDA come from the build in `powerBuild` (MU × ₹/kWh), checked against the model in JSWENERGY.ctx.js. EBITDA is Screener's operating profit (before other income). Forecasts carry no exceptional items, no deferred-tax credits on past losses and no write-backs. Net Profit and EPS are attributable to owners (JSWENERGY.patch.js); the tax line also carries minorities (engine workaround). Valued on EV/EBITDA (the street's method) on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "thermal",
+   "name": "Thermal power",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 13213,
+   "growth": [
+    2.0775,
+    10.0426,
+    4.9724
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    39.5181,
+    39.5122,
+    39.5122
+   ],
+   "hist": {
+    "driver": "thermalRev",
+    "revenue": "thermalRev",
+    "adjEbitda": "thermalEbitda"
+   },
+   "_why": "Net generation × realisation (powerBuild.thermal). FY27E 32,500 MU from the existing 5,658 MW (FY26 33,060 MU at 73% PLF; Q1FY27 −6% on a 17-day Mahanadi evacuation outage and Utkal's move from merchant to a long-term PPA) at ₹4.15/kWh (FY26 ₹4.00; Q1FY27 ₹4.30 as imported coal rose from $90 to $113/t, passed through). FY28E adds Mahanadi unit 4 (600 MW, COD guided FY28; half a year, 1,800 MU) and the 300 MW Maruti Clean Coal plant (agreement 13-Jun-2026, EV ₹1,410 cr; 1,900 MU a year). FY29E: unit 4 for a full year (3,600 MU). Salboni (1,600 MW) is due FY30-32: outside our window.",
+   "_marginWhy": "EBITDA ₹1.64/kWh in FY27E and ₹1.62 in FY28-29E (FY26 ₹1.69 with strong Utkal merchant sales; FY25 ₹1.12 before Mahanadi; Q1FY27 ₹1.73 in the strongest quarter). The new units earn less per kWh until their PPAs mature. Margin ~39.5% of revenue (FY26 42.2%)."
+  },
+  {
+   "key": "re",
+   "name": "Renewables (hydro, wind, solar, hybrid)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 5626,
+   "growth": [
+    27.3765,
+    31.2634,
+    24.8113
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    80.7025,
+    80.5753,
+    80.563
+   ],
+   "hist": {
+    "driver": "reRev",
+    "revenue": "reRev",
+    "adjEbitda": "reEbitda"
+   },
+   "_why": "Hydro plus wind/solar/hybrid (powerBuild.hydro and .windSolar). Hydro 1,781 MW (Karcham Wangtoo 1,091, Baspa 300, Kutehr 240, Tidong 150 from Jun-2026): 6,300 MU in FY27E (FY26 6,344; Q1FY27 −26% on weak snowfall, management expects design energy for the year) and 6,750 MU in FY28-29E, at ₹2.05/kWh (FY26 ₹1.88; Kutehr and Tidong earn more). Wind/solar/hybrid: 6,165 MW at Mar-26, + 2,850 / 3,000 / 3,500 MW (FY27 guidance 3 GW incl. Tidong; ~1.1 GW done by 8-Jul-2026; FY26 organic additions only ~1.25 GW), average capacity = opening + half the year's additions, × 2.15 / 2.18 / 2.20 MU per MW (FY26 2.10; hybrids run at higher CUF) at ₹3.60 / 3.50 / 3.42 per kWh (FY26 ₹3.74; Mytrah's legacy wind earns ₹4.8, O2 ₹3.37, new SECI/FDRE capacity ~₹3-3.5).",
+   "_marginWhy": "EBITDA ₹1.72/kWh hydro (FY26 ~₹1.70) and ₹2.88 / 2.80 / 2.74 wind/solar/hybrid (FY26 ~₹2.94): ~80.6% of segment revenue (FY26 79.8%; Q1FY27 85.3%, a seasonal high)."
+  },
+  {
+   "key": "oth",
+   "name": "Storage, battery packs and others",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 62,
+   "growth": [
+    625.8065,
+    100,
+    44.4444
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    11.1111,
+    33.3333,
+    38.4615
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbitda"
+   },
+   "_why": "Battery packs from the 5 GWh Pune assembly plant (first external order ~₹440 cr; revenue ₹450 / 670 / 840 cr) and BESS projects (1.7 GWh under construction: ~1 GWh earning on average in FY28E, 2 GWh in FY29E, at ~₹23 lakh of revenue per MWh a year). FY26 'others' is the gap between the consolidated total and the two reported segments (₹62 cr revenue).",
+   "_marginWhy": "BESS EBITDA ~90% of revenue (₹207 / 414 cr in FY28-29E); battery packs ~10-11% (management: $2.75-3 per kWh, ~₹150 cr a year at full use of 5 GWh). Green hydrogen (3,800 tpa, cost-plus to JSW Steel) is too small to model separately."
+  }
+ ],
+ "powerBuild": {
+  "_note": "Capacity build: MU × ₹/kWh = revenue; MU × EBITDA per kWh = EBITDA, per fuel; checked against the model in JSWENERGY.ctx.js. Base FY26: thermal 33,060 MU, revenue ₹13,213 cr, EBITDA ₹5,580 cr; renewables 18,217 MU (hydro 6,344), revenue ₹5,626 cr, EBITDA ₹4,492 cr (company segment data, EBITDA before other income).",
+  "thermal": {
+   "baseMu": [
+    32500,
+    32500,
+    32500
+   ],
+   "u4Mu": [
+    0,
+    1800,
+    3600
+   ],
+   "marutiMu": [
+    0,
+    1900,
+    1900
+   ],
+   "revPerKwh": [
+    4.15,
+    4.1,
+    4.1
+   ],
+   "ebitdaPerKwh": [
+    1.64,
+    1.62,
+    1.62
+   ],
+   "mu": [
+    32500,
+    36200,
+    38000
+   ],
+   "revenue": [
+    13487.5,
+    14842,
+    15580
+   ],
+   "ebitda": [
+    5330,
+    5864.4,
+    6156
+   ]
+  },
+  "hydro": {
+   "mw": [
+    1781,
+    1781,
+    1781
+   ],
+   "mu": [
+    6300,
+    6750,
+    6750
+   ],
+   "revPerKwh": [
+    2.05,
+    2.05,
+    2.05
+   ],
+   "ebitdaPerKwh": [
+    1.72,
+    1.72,
+    1.72
+   ],
+   "revenue": [
+    1291.5,
+    1383.7,
+    1383.7
+   ],
+   "ebitda": [
+    1083.6,
+    1161,
+    1161
+   ]
+  },
+  "windSolar": {
+   "openMw": 6165,
+   "addMw": [
+    2850,
+    3000,
+    3500
+   ],
+   "muPerMw": [
+    2.15,
+    2.18,
+    2.2
+   ],
+   "revPerKwh": [
+    3.6,
+    3.5,
+    3.42
+   ],
+   "ebitdaPerKwh": [
+    2.88,
+    2.8,
+    2.74
+   ],
+   "endMw": [
+    9015,
+    12015,
+    15515
+   ],
+   "avgMw": [
+    7590,
+    10515,
+    13765
+   ],
+   "mu": [
+    16318.5,
+    22922.7,
+    30283
+   ],
+   "revenue": [
+    5874.7,
+    8022.9,
+    10356.8
+   ],
+   "ebitda": [
+    4699.7,
+    6418.4,
+    8297.5
+   ]
+  },
+  "others": {
+   "bessGwhAvg": [
+    0,
+    1,
+    2
+   ],
+   "bessRevenue": [
+    0,
+    230,
+    460
+   ],
+   "bessEbitda": [
+    0,
+    207,
+    414
+   ],
+   "packRevenue": [
+    450,
+    670,
+    840
+   ],
+   "packEbitda": [
+    50,
+    93,
+    86
+   ],
+   "revenue": [
+    450,
+    900,
+    1300
+   ],
+   "ebitda": [
+    50,
+    300,
+    500
+   ]
+  },
+  "re": {
+   "revenue": [
+    7166.2,
+    9406.6,
+    11740.5
+   ],
+   "ebitda": [
+    5783.3,
+    7579.4,
+    9458.5
+   ]
+  },
+  "total": {
+   "revenue": [
+    21103.7,
+    25148.6,
+    28620.5
+   ],
+   "ebitda": [
+    11163.3,
+    13743.8,
+    16114.5
+   ]
+  }
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated items (none: the 'others' segment carries the bridge)",
+ "_unallocWhy": "Segment EBITDA (company basis, before other income) summed to ₹10,072 cr in FY26 vs Screener's ₹10,068 cr: no material bridge.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based pay is small (ESOP trust; not separately material).",
+ "capex": [
+  21410,
+  22000,
+  24000
+ ],
+ "_capexWhy": "FY27E: guidance ₹20,000 cr (Q1FY27 ₹4,076 cr) plus the Maruti Clean Coal acquisition (EV ₹1,410 cr). FY28-29E ₹22,000 / 24,000 cr: ~3-3.5 GW of renewables a year at ~₹5-5.5 cr/MW, Mahanadi unit 4, Salboni (1,600 MW), pumped storage (Bhavali, Kandhaura; ~₹5 cr/MW) and BESS. Strategy 3.0 plans ~₹1.3 lakh cr over FY26-30 (~₹33,000 cr a year in FY28-30 after FY26's ₹10,310 cr and FY27's ₹20,000 cr); we assume less, as FY26 delivered about half the additions planned. The engine puts capex into gross block at once (CWIP held at ₹17,465 cr).",
+ "depRateOnGrossBlock": 3.6,
+ "_depWhy": "FY26 depreciation ₹3,185 cr was 4.1% of average gross block (₹77,769 cr); Q1FY27 ₹890 cr (₹3,560 cr a year). 3.6% on the engine's gross block (which takes all capex at once, including long-gestation Salboni and pumped storage) gives ~₹3,600 / 4,460 / 5,430 cr; MOFSL has ₹3,616 / 4,370 cr for FY27-28E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "JSW Energy is a net borrower, so income on its cash is built into other income below, not as a yield on net cash.",
+ "otherIncome": [
+  884,
+  784,
+  784
+ ],
+ "_otherIncomeWhy": "Built from AR FY26 note 23 (consolidated other income ₹977 cr): (1) treasury income (interest on deposits ₹174 cr + mutual-fund gains ₹130 cr + fair-value gains ₹37 cr = ₹341 cr on average liquid funds of ~₹9,000 cr) at ~5% on ~₹11,000 cr in FY27E (cash ₹12,881 cr at Jun-26 after the QIP and the JSW Steel share sale) and ~₹9,000 cr in FY28-29E: ₹550 / 450 / 450 cr; (2) interest on loans and other financial assets (late-payment surcharge, deposits) ₹188 cr: ₹190 cr; (3) dividend on the 4.5 cr JSW Steel shares still held at ~₹3 a share: ₹14 cr (₹20 cr on 7 cr shares in FY26); (4) lease income ₹40 cr and scrap/misc ₹90 cr. Not forecast: write-backs (₹264 cr in FY26, incl. ₹143 cr generation-based incentive), FX gains (₹30 cr). Total ₹884 / 784 / 784 cr vs ₹859 cr (Screener, before exceptional items) in FY26 and ₹232 cr in Q1FY27.",
+ "interest": [
+  6550,
+  7250,
+  8350
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 finance cost ₹5,816 cr (₹2,269 cr in FY25: Mahanadi and O2 debt for a full year); Q1FY27 ₹1,519 cr, ~8.0% annualised on ~₹75,500 cr of average gross borrowings (company cost of debt 8.36%, after interest capitalised on projects under construction). We charge ~8.0% on average gross borrowings of ~₹82,000 cr in FY27E and ~7.6% / 7.5% on ~₹95,000 / 1,11,500 cr in FY28-29E (more interest capitalised on Salboni and pumped storage); gross borrowings = our model net debt plus ~₹10,000 cr of cash and the ₹4,000 cr QIP. No FX items.",
+ "taxRate": [
+  42.5,
+  37.2,
+  36
+ ],
+ "_taxWhy": "Tax line includes minorities (engine workaround): tax at 24% of PBT (Q1FY27 23.4%; FY24 20%; FY26 −39% after ₹1,016 cr of deferred-tax assets recognised on past losses, AR FY26 note on income taxes, which we do not forecast) plus minorities of ₹350 / 380 / 400 cr (the lenders' 26% of JSW Mahanadi and small others: ₹523 cr in FY26, ₹62 cr in Q1FY27 after the outage). The company exercised its call option on that 26% on 9-Apr-2026 (price not disclosed); we keep the minorities until the transfer is completed and deduct their book value in the valuation. As a share of PBT: 42.5% / 37.2% / 36.0%.",
+ "payout": [
+  33.8,
+  20.2,
+  17.2
+ ],
+ "_payoutWhy": "Dividend held at ₹2 a share (FY24-FY26 ₹2; ₹367 cr on 183.35 cr shares): 34% / 20% / 17% of our EPS.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.5833,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 60,
+  "fadeCapexPctTo": 30,
+  "depPctOfSales": 18,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP, so beta is set to make the rate equal our WACC of 10.0%: cost of equity 12.5% (beta 1.0: a leveraged generator with merchant exposure), post-tax cost of debt ~6.3% (8.36% pre-tax, company, Jun-26), debt ~40% of capital at 30-Sep market values → WACC ~10.0%.",
+  "_tgWhy": "5%: India's power demand grows ~6% a year; most capacity is under 25-year PPAs with a ~17-year remaining life.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~14% (FY29E) to 7% by FY39E as additions slow relative to a larger base.",
+  "_fadeMarginWhy": "EBITDA margin rises from ~56% (FY29E) to 60% as renewables and storage (80-90% margins) grow faster than thermal (~40%).",
+  "_fadeCapexWhy": "Capex is ~84% of revenue in FY29E and fades to 30% by FY39E: gross block is ~5.5x revenue, so growing revenue at ~5% needs ~28% of revenue plus maintenance. Depreciation 18% of revenue (FY26 17%, FY29E 18%). The straight-line fade matches capex in FY30-FY33 only partly with the revenue it later earns: read the DCF as a floor."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Additions reach ~4 GW a year (on the path to 30 GW by 2030), hydrology and merchant prices stay firm and Mahanadi runs at FY26 levels: EBITDA ~₹17,800 cr in FY29E (our base ₹16,100 cr), and the market pays the stock's own upper-quartile multiple since 2021.",
+   "fadeMarginTo": 62,
+   "segments": {
+    "thermal": {
+     "growthDelta": 2,
+     "marginDelta": 1.5
+    },
+    "re": {
+     "growthDelta": 4,
+     "marginDelta": 1
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Additions slip to ~2 GW a year (above FY26's ~1.25 GW, a third below our base), new contracts price lower and merchant prices fall back to FY26 levels (₹3.86/kWh): EBITDA ~₹13,900 cr in FY29E, and the stock trades at its lower-quartile multiple.",
+   "fadeMarginTo": 57,
+   "segments": {
+    "thermal": {
+     "growthDelta": -2,
+     "marginDelta": -3
+    },
+    "re": {
+     "growthDelta": -6,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Thermal power",
+    "seg": "thermal",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 11.5,
+     "bull": 14,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough or turnaround: EBITDA never fell below half its prior best; EV incl. minorities and outstanding warrants, less cash and investments; equity raised after a balance sheet counted with its cash; forward Screener operating EBITDA): median 11.4x (288 weekly closes), × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.9%, Power Grid +16.9%, Tata Power −10.5%, NHPC +2.0%, Torrent Power −1.5%, NLC India −2.4%, SJVN −27.3%, CESC +0.0%, Nava +91.1%; median +0.00%) = 11.4x → 11.5x (bull 14x = 75th percentile 13.9x × move; bear 9.5x = 25th percentile 9.7x × move). Structural break flagged (the 2023-2025 acquisitions tripled EBITDA; house practice: base on the rule, post-break window as a sensitivity): since Apr-2025 the median is 11.3x (× same-window peer move −7.20% = 10.5x)."
+   },
+   {
+    "name": "Renewables (hydro, wind, solar, hybrid)",
+    "seg": "re",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 11.5,
+     "bull": 14,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough or turnaround: EBITDA never fell below half its prior best; EV incl. minorities and outstanding warrants, less cash and investments; equity raised after a balance sheet counted with its cash; forward Screener operating EBITDA): median 11.4x (288 weekly closes), × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.9%, Power Grid +16.9%, Tata Power −10.5%, NHPC +2.0%, Torrent Power −1.5%, NLC India −2.4%, SJVN −27.3%, CESC +0.0%, Nava +91.1%; median +0.00%) = 11.4x → 11.5x (bull 14x = 75th percentile 13.9x × move; bear 9.5x = 25th percentile 9.7x × move). Structural break flagged (the 2023-2025 acquisitions tripled EBITDA; house practice: base on the rule, post-break window as a sensitivity): since Apr-2025 the median is 11.3x (× same-window peer move −7.20% = 10.5x)."
+   },
+   {
+    "name": "Storage, battery packs and others",
+    "seg": "oth",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 11.5,
+     "bull": 14,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough or turnaround: EBITDA never fell below half its prior best; EV incl. minorities and outstanding warrants, less cash and investments; equity raised after a balance sheet counted with its cash; forward Screener operating EBITDA): median 11.4x (288 weekly closes), × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.9%, Power Grid +16.9%, Tata Power −10.5%, NHPC +2.0%, Torrent Power −1.5%, NLC India −2.4%, SJVN −27.3%, CESC +0.0%, Nava +91.1%; median +0.00%) = 11.4x → 11.5x (bull 14x = 75th percentile 13.9x × move; bear 9.5x = 25th percentile 9.7x × move). Structural break flagged (the 2023-2025 acquisitions tripled EBITDA; house practice: base on the rule, post-break window as a sensitivity): since Apr-2025 the median is 11.3x (× same-window peer move −7.20% = 10.5x)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ]
+   },
+   {
+    "name": "Add: QIP proceeds (25-May-2026; not in the Mar-26 base)",
+    "adj": {
+     "base": 4000,
+     "bull": 4000,
+     "bear": 4000
+    }
+   },
+   {
+    "name": "Less: minorities (Mar-26 book; mainly lenders' 26% of JSW Mahanadi)",
+    "adj": {
+     "base": -2826,
+     "bull": -2826,
+     "bear": -2826
+    }
+   },
+   {
+    "name": "Less: promoter warrants (treasury method)",
+    "adj": {
+     "base": 0,
+     "bull": -1839,
+     "bear": 0
+    },
+    "note": "4.76 cr warrants issued to the promoter group on 21-Jan-2026 at ₹525 (25% paid; ₹1,875 cr due on conversion, within 18 months). Treasury method: where equity value per share exceeds ₹525 the warrants convert, adding ₹1,875 cr and 4.76 cr shares; the line is the resulting loss of value to existing shares (base multiple in the last run 11.5x)."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values JSW Energy (EV/EBITDA on FY28E: Jefferies 15x; PL 12-15x, HDFC Securities 11-12x and MOFSL 9.5-12.5x by segment; ICICI Securities SoTP). Screener operating EBITDA by segment on Sep-28E × 11.5x, less net debt at Sep-27E and minorities at Mar-26 book (₹2,826 cr), plus the ₹4,000 cr QIP cash of May-2026 (after our Mar-26 base), less the promoter warrants (treasury method). Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough or turnaround: EBITDA never fell below half its prior best; EV incl. minorities and outstanding warrants, less cash and investments; equity raised after a balance sheet counted with its cash; forward Screener operating EBITDA): median 11.4x (288 weekly closes), × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.9%, Power Grid +16.9%, Tata Power −10.5%, NHPC +2.0%, Torrent Power −1.5%, NLC India −2.4%, SJVN −27.3%, CESC +0.0%, Nava +91.1%; median +0.00%) = 11.4x → 11.5x (bull 14x = 75th percentile 13.9x × move; bear 9.5x = 25th percentile 9.7x × move). Structural break flagged (the 2023-2025 acquisitions tripled EBITDA; house practice: base on the rule, post-break window as a sensitivity): since Apr-2025 the median is 11.3x (× same-window peer move −7.20% = 10.5x)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E (own history)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 44.5,
+      "bull": 78,
+      "bear": 28.5
+     },
+     "why": "Own one-year-forward P/E since 1-Apr-2021 on EPS to owners before one-offs (exceptional items and the ₹1,016 cr of FY26 deferred-tax assets recognised on past losses removed; our FY27E/FY28E for recent dates): median 47.7x (288 weekly closes; range 11.4-116.3x), × the nine other Power peers' five-year P/E move (−6.40%) = 44.5x Sep-28E EPS (bull 78x = 75th percentile 83.4x × move; bear 28.5x = 25th percentile 30.6x × move)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 12-year FCFF at a 10.0% WACC, terminal growth 5%, less net debt at Mar-27E (the engine does not deduct minorities or add the QIP cash: ≈ +₹6 a share net)."
+    }
+   ]
+  }
+ }
+}
