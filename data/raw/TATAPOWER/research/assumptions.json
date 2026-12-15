@@ -1,0 +1,582 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "Tata Power, consolidated, Q1FY27 basis (results 27-Jul-2026). Segments are the company's four clusters on its own basis (EBITDA incl. other income and regulatory income); the engine's EBITDA is Screener's operating profit, so `unallocated` takes company other income and regulatory income out (TATAPOWER.build.js). Profit and EPS are owners' (TATAPOWER.patch.js); the tax line carries the minorities' share. Sources: q4ppt / q1ppt / q1call (company), MOSL and PL notes of 28-Jul-2026.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "thermal",
+   "name": "Thermal generation, coal & hydro",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 6812,
+   "growth": [
+    87.7569,
+    2.3456,
+    1.5279
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    29.4762,
+    29.7173,
+    29.7968
+   ],
+   "hist": {
+    "driver": "thExtRev",
+    "revenue": "thExtRev",
+    "adjEbitda": "thEbitda"
+   },
+   "_why": "Revenue after the group's inter-cluster eliminations (mostly group generation sold to group distribution: ₹4,824 cr in FY26, ₹1,630 cr in Q1FY27). Mundra back for a full year under the SPPA (shut 3-Jul-2025 to 31-Mar-2026): ~₹10,500 cr of revenue (Q1FY27 ₹2,732 cr); Maithon ~₹3,250 cr; Mumbai generation, hydro and Jojobera ~₹5,400 cr. See segBuild.thermal.",
+   "_marginWhy": "EBITDA ₹3,770 cr in FY27E (Q1FY27 ₹1,027 cr; FY26 ₹2,263 cr with Mundra shut for nine months; FY25 ₹4,183 cr when Mundra earned ₹2,123 cr under Section 11): Mundra, coal & shipping ₹1,750 cr (Q1 ₹473 cr; the SPPA pays normative fixed cost and actual fuel cost but no return on equity), Maithon ₹820 cr (Q1 ₹218 cr), traditional generation ₹1,050 cr (Q1 ₹296 cr; FY26 ₹913 cr)."
+  },
+  {
+   "key": "re",
+   "name": "Renewables (TPREL: generation, cells & modules, rooftop)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 15028,
+   "growth": [
+    -0.519,
+    3.3445,
+    13.2686
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    43.3579,
+    49.1521,
+    50.5486
+   ],
+   "hist": {
+    "driver": "reRev",
+    "revenue": "reRev",
+    "adjEbitda": "reEbitda"
+   },
+   "_why": "RE generation + TP Solar (4.3 GW cells and modules) + rooftop/EPC − intra-group eliminations (modules and EPC sold to the group's own projects). See segBuild.re.",
+   "_marginWhy": "RE generation EBITDA follows capacity: 6,734 MW operating at Jun-2026; we assume 1.8 / 2.2 / 2.5 GW of additions in FY27-29E (guidance 2.5-2.7 GW for FY27; 0.23 GW done in Q1, 0.8-0.9 GW planned in Q2) at ~₹0.55 cr of EBITDA per MW a year. TP Solar margins fall from 25% (Q1FY27) as module and cell prices weaken and more output goes to the group's own projects (eliminated). Third-party EPC is being wound down (no new orders)."
+  },
+  {
+   "key": "td",
+   "name": "Transmission & distribution",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 41344,
+   "growth": [
+    4.9245,
+    5.74,
+    4.5782
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    17.0816,
+    17.5932,
+    18.1989
+   ],
+   "hist": {
+    "driver": "tdRev",
+    "revenue": "tdRev",
+    "adjEbitda": "tdEbitda"
+   },
+   "_why": "Odisha (four discoms, 51%) ~₹21,000 cr, Delhi (TPDDL, 51%) ~₹11,000 cr, Mumbai distribution ~₹4,800 cr and transmission ~₹1,500 cr, TBCB lines ~₹2,400 cr, trading and others. Volumes +4-6% a year; tariffs pass through power-purchase cost. See segBuild.td.",
+   "_marginWhy": "Regulated returns on rising regulated equity (₹15,178 cr at Jun-2026, +11% in a year): Mumbai transmission +10% a year (₹10,000 cr of approved capex over five years), Odisha +8% (AT&C 15.5% in FY26 against regulator's trajectory), Delhi ₹2,150 cr in FY27E (FY26 ₹2,342 cr included a ₹320 cr regulatory true-up), TBCB lines commissioning (2,332 ckm under construction)."
+  },
+  {
+   "key": "oth",
+   "name": "Others (Tata Projects, Nelco) and inter-cluster eliminations",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 497,
+   "growth": [
+    0.6036,
+    4,
+    3.8462
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    60,
+    57.6923,
+    55.5556
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othNetEbitda"
+   },
+   "_why": "Nelco and other small businesses (Tata Projects is equity-accounted, below EBITDA).",
+   "_marginWhy": "Others' EBITDA (₹1,499 cr in FY26, mostly dividends from subsidiaries and treasury income) less inter-cluster eliminations (−₹1,014 cr): ₹485 cr net in FY26, −₹16 cr in Q1FY27. We carry ₹300 cr a year."
+  }
+ ],
+ "segBuild": {
+  "_note": "Bottom-up build, ₹ cr, FY27E / FY28E / FY29E, company basis. TATAPOWER.build.js turns it into segment growth and margins, the unallocated bridge and other income.",
+  "thermal": {
+   "mplRev": [
+    3250,
+    3350,
+    3450
+   ],
+   "mplEbitda": [
+    820,
+    840,
+    860
+   ],
+   "tradRev": [
+    5400,
+    5600,
+    5800
+   ],
+   "tradEbitda": [
+    1050,
+    1100,
+    1150
+   ],
+   "mundraRev": [
+    10500,
+    10800,
+    11000
+   ],
+   "mundraEbitda": [
+    1750,
+    1800,
+    1800
+   ],
+   "othRev": [
+    140,
+    140,
+    140
+   ],
+   "othEbitda": [
+    150,
+    150,
+    150
+   ],
+   "icRev": [
+    -6500,
+    -6800,
+    -7100
+   ]
+  },
+  "re": {
+   "reAddGw": [
+    1.8,
+    2.2,
+    2.5
+   ],
+   "regenRev": [
+    4950,
+    6350,
+    7800
+   ],
+   "regenEbitda": [
+    4250,
+    5450,
+    6700
+   ],
+   "mfgRev": [
+    9200,
+    8800,
+    8800
+   ],
+   "mfgEbitda": [
+    2200,
+    1800,
+    1600
+   ],
+   "rooftopRev": [
+    6300,
+    7600,
+    8900
+   ],
+   "rooftopMarginPct": 14,
+   "epcRev": [
+    1500,
+    200,
+    0
+   ],
+   "epcEbitda": [
+    -150,
+    -20,
+    0
+   ],
+   "elimRev": [
+    -7000,
+    -7500,
+    -8000
+   ],
+   "elimEbitda": [
+    -700,
+    -700,
+    -700
+   ]
+  },
+  "td": {
+   "mtRev": [
+    1480,
+    1620,
+    1770
+   ],
+   "mtEbitda": [
+    1180,
+    1300,
+    1420
+   ],
+   "mdRev": [
+    4800,
+    5050,
+    5300
+   ],
+   "mdEbitda": [
+    530,
+    560,
+    590
+   ],
+   "odRev": [
+    21000,
+    22300,
+    23600
+   ],
+   "odEbitda": [
+    3100,
+    3350,
+    3600
+   ],
+   "dlRev": [
+    11000,
+    11500,
+    12000
+   ],
+   "dlEbitda": [
+    2150,
+    2250,
+    2350
+   ],
+   "tbcbRev": [
+    2400,
+    2600,
+    2400
+   ],
+   "tbcbEbitda": [
+    300,
+    450,
+    600
+   ],
+   "othRev": [
+    2700,
+    2800,
+    2900
+   ],
+   "othEbitda": [
+    150,
+    160,
+    170
+   ]
+  },
+  "oth": {
+   "rev": [
+    500,
+    520,
+    540
+   ],
+   "ebitda": [
+    300,
+    300,
+    300
+   ]
+  },
+  "otherIncome": {
+   "company": [
+    1600,
+    1650,
+    1700
+   ],
+   "regulatory": [
+    800,
+    800,
+    800
+   ],
+   "jv": [
+    850,
+    950,
+    1000
+   ],
+   "_why": "Company other income (interest on ~₹13,000-15,000 cr of cash and deposits, late-payment surcharge, dividends from non-group investments): FY25 ₹1,514 cr, FY26 ₹1,743 cr, Q1FY27 ₹388 cr (Q1FY26 ₹362 cr). Regulatory (rate-regulated) income that Screener books in other income: ~₹400 cr in FY25 and ~₹1,100 cr in FY26 (Screener 'other income normal' less company other income less JV share); we carry ₹800 cr, nearer the two-year average, as the TPDDL and Odisha regulatory balances keep growing. Share of JVs and associates (Indonesian coal mines KPC 30% and BSSR 26%, PPGCL 20%, IEL 74%, Powerlinks 51%, Tata Projects, Resurgent): FY25 ₹793 cr, FY26 ₹708 cr, Q1FY27 ₹241 cr (₹130 cr) with Tata Projects' legacy losses ending in ~one more quarter (q1call)."
+  }
+ },
+ "unallocated": [
+  2400,
+  2450,
+  2500
+ ],
+ "_unallocLabel": "Company other income and regulatory income inside cluster EBITDA",
+ "_unallocWhy": "Cluster EBITDA (company basis) includes other income and regulatory income; Screener's operating profit (our EBITDA, and the basis of the EV/EBITDA history we value on) does not. FY26: ₹16,090 cr − ₹1,743 cr − ₹1,076 cr = ₹13,271 cr.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  24000,
+  24000,
+  24000
+ ],
+ "_capexWhy": "Guidance ₹25,000 cr for FY27 (~50% renewables, the rest FGD, transmission and distribution, pumped storage; q1call); Q1FY27 ₹5,375 cr (a record), Q2 '>₹6,000-6,500 cr'. We assume ₹24,000 cr a year in FY27-29E (MOSL ₹21,377 / ₹21,977 cr for FY27E / FY28E). FY26 capex was ~₹13,700 cr (MOSL cash flow).",
+ "depRateOnGrossBlock": 3.8,
+ "_depWhy": "Set so that FY27E depreciation is ~₹5,300 cr (FY26 ₹4,811 cr; Q1FY27 ₹1,260 cr, +9%), rising with the capitalised RE and T&D assets.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Net debt throughout; interest income is inside the company other-income line (otherIncome).",
+ "otherIncome": [
+  3250,
+  3400,
+  3500
+ ],
+ "_otherIncomeWhy": "Built in segBuild.otherIncome: company other income + regulatory income + share of JVs and associates; no exceptional items.",
+ "interest": [
+  5900,
+  6700,
+  7400
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 ₹5,257 cr; Q1FY27 ₹1,407 cr (+10%). Gross debt ₹74,069 cr at Jun-2026 (₹71,122 cr at Mar-2026) at ~7.3-7.5%, rising by ~₹12,000-14,000 cr a year with the capex programme (net of interest capitalised on projects under construction).",
+ "taxRate": [
+  39,
+  39,
+  39
+ ],
+ "_taxWhy": "Carries tax and minorities: tax ~24% of profit before the JV share (FY26 ₹1,518 cr on ₹6,022 cr; Q1FY27 23% of PBT) plus the outside shareholders' share of subsidiary profit, ~₹1,350 / 1,450 / 1,550 cr in FY27-29E: 49% of TPDDL and the Odisha discoms, 26% of Maithon, 11.43% of TPREL (FY26 ₹1,370 cr, 26% of profit, inflated by TPDDL's true-up; Q1FY27 ₹225 cr, 16%). Together ~39% of PBT (FY26 43%, Q1FY27 35%).",
+ "payout": [
+  20,
+  20,
+  20
+ ],
+ "_payoutWhy": "FY26 dividend ₹2.50 a share (record date 23-Jun-2026) = 21% of EPS; Screener payout 17-21% over FY23-26.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.583,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 25,
+  "fadeCapexPctTo": 12,
+  "depPctOfSales": 8.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP; Tata Power carries ~₹56,000-61,000 cr of net debt (company basis, Mar/Jun-2026), so beta is set so that the rate equals our WACC of 10.0%: cost of equity 12.5% (beta 1.0), post-tax cost of debt ~5.6% (7.5% pre-tax), ~35% debt at market value.",
+  "_tgWhy": "5%: regulated equity grows with network capex and India's ~5-6% power-demand growth; Mundra's SPPA runs only to 2038.",
+  "_fadeGrowthWhy": "Revenue growth moves from ~6% (FY29E) to 6% over 15 years: RE additions of 2-3 GW a year, pumped storage (Bhivpuri from CY29) and Bhutan hydro (FY29-FY32) offset by Mundra's end of life in 2038.",
+  "_fadeMarginWhy": "EBITDA margin (Screener basis) ~24.5% in FY29E; held near 25% as RE generation (~86% margin) grows but distribution (~15%) stays the largest revenue line.",
+  "_fadeCapexWhy": "Capex ~30% of revenue in FY29E (₹24,000 cr) fades to 12% by FY38E: maintenance capex near depreciation (~8.5% of revenue) plus network and RE growth; ~60% of revenue is distribution, where revenue grows with power-purchase cost without new capital. A 10-year explicit period (not 15) because the build-out phase is what the explicit years must capture; with 15 years and the same end-point the DCF is negative. The engine deducts no minorities in the DCF (they take ~26% of profit; the 39% tax line removes part of their share): read it as a cross-check only."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "RE additions at guidance (2.5-3 GW a year), TP Solar margins hold near 22%, Odisha losses fall faster and the stock trades back at its 75th-percentile multiple (12x): EBITDA (Screener basis) ~₹21,500 cr in FY29E.",
+   "fadeMarginTo": 27,
+   "segments": {
+    "re": {
+     "growthDelta": 6,
+     "marginDelta": 2
+    },
+    "td": {
+     "marginDelta": 0.3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "RE additions slip to ~1.2 GW a year with 5-8% curtailment, module and cell margins halve, Mundra under-recovers fuel and fixed cost, and the multiple falls to its 25th percentile (9.5x): EBITDA (Screener basis) ~₹16,800 cr in FY29E.",
+   "fadeMarginTo": 22,
+   "segments": {
+    "re": {
+     "growthDelta": -6,
+     "marginDelta": -4
+    },
+    "thermal": {
+     "marginDelta": -3
+    },
+    "td": {
+     "marginDelta": -0.3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Thermal generation, coal & hydro (100%)",
+    "seg": "thermal",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 10.5,
+     "bull": 12,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround, no regime break; EV incl. borrowings and minorities at book, less cash and investments; forward Screener operating EBITDA, our FY27E/FY28E for dates from Apr-2025): median 10.4x (288 weekly closes) × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median +0.00%) = 10.4x → 10.5x (bull 12x = 75th percentile 12.1x × move; bear 9.5x = 25th percentile 9.4x × move). No cluster has its own listed history, so each follows the company's own median."
+   },
+   {
+    "name": "Renewables: TPREL (100%)",
+    "seg": "re",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 10.5,
+     "bull": 12,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround, no regime break; EV incl. borrowings and minorities at book, less cash and investments; forward Screener operating EBITDA, our FY27E/FY28E for dates from Apr-2025): median 10.4x (288 weekly closes) × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median +0.00%) = 10.4x → 10.5x (bull 12x = 75th percentile 12.1x × move; bear 9.5x = 25th percentile 9.4x × move). No cluster has its own listed history, so each follows the company's own median."
+   },
+   {
+    "name": "Transmission & distribution (100%)",
+    "seg": "td",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 10.5,
+     "bull": 12,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround, no regime break; EV incl. borrowings and minorities at book, less cash and investments; forward Screener operating EBITDA, our FY27E/FY28E for dates from Apr-2025): median 10.4x (288 weekly closes) × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median +0.00%) = 10.4x → 10.5x (bull 12x = 75th percentile 12.1x × move; bear 9.5x = 25th percentile 9.4x × move). No cluster has its own listed history, so each follows the company's own median."
+   },
+   {
+    "name": "Others and inter-cluster eliminations",
+    "seg": "oth",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 10.5,
+     "bull": 12,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround, no regime break; EV incl. borrowings and minorities at book, less cash and investments; forward Screener operating EBITDA, our FY27E/FY28E for dates from Apr-2025): median 10.4x (288 weekly closes) × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median +0.00%) = 10.4x → 10.5x (bull 12x = 75th percentile 12.1x × move; bear 9.5x = 25th percentile 9.4x × move). No cluster has its own listed history, so each follows the company's own median."
+   },
+   {
+    "name": "Less: other income and regulatory income inside cluster EBITDA",
+    "unalloc": true,
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Company other income + regulatory income (Sep-28E), at the same multiple: brings the valued EBITDA to Screener's operating basis, on which the multiple is measured",
+    "multiple": {
+     "base": 10.5,
+     "bull": 12,
+     "bear": 9.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround, no regime break; EV incl. borrowings and minorities at book, less cash and investments; forward Screener operating EBITDA, our FY27E/FY28E for dates from Apr-2025): median 10.4x (288 weekly closes) × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median +0.00%) = 10.4x → 10.5x (bull 12x = 75th percentile 12.1x × move; bear 9.5x = 25th percentile 9.4x × move). No cluster has its own listed history, so each follows the company's own median."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings (incl. leases) less cash and investments; JVs and associates (coal mines, PPGCL, IEL, Powerlinks, Tata Projects) at book"
+   },
+   {
+    "name": "Add: pumped storage and Bhutan hydro under construction, at book",
+    "adj": {
+     "base": 3765,
+     "bull": 3765,
+     "bear": 3765
+    },
+    "metricLabel": "Earn only after FY29 (Bhivpuri CY29, Khorlochhu CY30, Dorjilung FY32): MOSL's FY28E equity figure (₹3,765 cr) at 1x"
+   },
+   {
+    "name": "Less: minorities at book (Mar-26)",
+    "adj": {
+     "base": -8071,
+     "bull": -8071,
+     "bear": -8071
+    },
+    "metricLabel": "Non-controlling interests ₹8,071 cr at 31-Mar-2026 (Screener balance-sheet schedule): TPREL 11.43%, Odisha and TPDDL 49%, Maithon 26%"
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Tata Power (MOSL, PL, ICICI Securities, Nuvama, JM: sum of the parts; renewables on 12-13x FY28E EV/EBITDA, regulated businesses on 2-2.5x regulated equity, Mundra and investments near book). Sep-28E EBITDA of each cluster (100%) × 10.5x, less other and regulatory income inside cluster EBITDA at the same multiple, less net debt at Sep-27E (investments at book), plus pumped storage and Bhutan hydro under construction at book, less minorities at Mar-26 book. Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough year, no turnaround, no regime break; EV incl. borrowings and minorities at book, less cash and investments; forward Screener operating EBITDA, our FY27E/FY28E for dates from Apr-2025): median 10.4x (288 weekly closes) × the nine other Power peers' five-year EV/EBITDA move (NTPC +7.90%, Power Grid +16.90%, JSW Energy −18.10%, NHPC +2.00%, Torrent Power −1.50%, NLC India −2.40%, SJVN −27.30%, CESC +0.00%, Nava +91.10%; median +0.00%) = 10.4x → 10.5x (bull 12x = 75th percentile 12.1x × move; bear 9.5x = 25th percentile 9.4x × move). No cluster has its own listed history, so each follows the company's own median."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 23,
+      "bull": 26,
+      "bear": 18.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on owners' EPS before one-offs (exceptional items and TPDDL's FY26 true-up removed): median 24.3x (reported EPS: 24.3x) × the nine other Power peers' five-year P/E move (−5.40%) = 23x Sep-28E EPS (bull 26x / bear 18.5x = 75th/25th percentile × move)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+// Tata Power report, part 3: the three operating stories: Mundra under the SPPA, renewables (generation, TP Solar,
+// rooftop) and the regulated T&D businesses (Odisha, Delhi, Mumbai, TBCB).
+const X = require('./TATAPOWER.ctx');
+const { AS, A25, A26, Q1, Q1P, n0, n1, MULT, mundraSep, mundraPv, segE, F } = X;
+const K = X.SG.kpi, B = AS.segBuild, yrs = ['FY25', 'FY26', ...F.years];
+const r = v => Math.round(v);
+
+const mundra = {
+  id: 'mundra', nav: 'Mundra', kicker: 'Mundra', title: 'Mundra: from a decade of losses to a cost-plus contract with no return on equity; it should now earn its keep, not create value',
+  blocks: [
+    { p: `Mundra (4,000 MW, five 800 MW units on imported Indonesian coal) was bid in 2006 at a largely fixed tariff, and lost money for years after coal prices rose. Since 2023 it has run under government Section 11 directions that let it pass through fuel cost; the cluster (Mundra, the coal holding companies and the ships) earned EBITDA of ₹${n0(A25.mundraEbitda)} cr in FY25. It was shut from 3-Jul-2025 for an overhaul and a tariff reset (FY26 EBITDA ₹${n0(A26.mundraEbitda)} cr, PAT −₹${n0(-A26.mundraPat)} cr). A supplementary PPA (SPPA) was signed with Gujarat in Mar-2026: fuel at actual cost, fixed cost on a normative basis, **no return on equity**, and the plant to run until 2038. It restarted on 1-Apr-2026 and billed under the SPPA in Q1FY27 (revenue ₹${n0(Q1.mundraRev)} cr, EBITDA ₹${n0(Q1.mundraEbitda)} cr, PAT ₹${n0(Q1.mundraPat)} cr). On the Q1 call management said approvals from Maharashtra, Punjab, Haryana and Rajasthan were expected in August and September, and admitted 'some under-recovery'; we found no confirmation of the four approvals dated on or before 30-Sep-2026.` },
+    { exhibit: { type: 'table', title: 'Mundra, coal & shipping: what changed', head: ['', 'FY25 (Section 11)', 'FY26 (shut 9 months)', 'Q1FY26', 'Q1FY27 (SPPA)', 'FY27E (GAM)'], rows: [
+      ['Revenue (₹ cr)', n0(A25.mundraRev), n0(A26.mundraRev), n0(Q1P.mundraRev), n0(Q1.mundraRev), n0(B.thermal.mundraRev[0])],
+      ['EBITDA (₹ cr)', n0(A25.mundraEbitda), n0(A26.mundraEbitda), n0(Q1P.mundraEbitda), n0(Q1.mundraEbitda), n0(B.thermal.mundraEbitda[0])],
+      ['PAT (₹ cr)', n0(A25.mundraPat), n0(A26.mundraPat), n0(Q1P.mundraPat), n0(Q1.mundraPat), '–'],
+    ], source: 'Q4FY26 and Q1FY27 presentations (cluster-wise performance); GAM estimates. Availability 94% in Q1FY27.' } },
+    { callout: `**Our view:** the SPPA ends the open-ended losses, which is worth a lot after FY26. But a contract that pays costs and no return on equity makes Mundra a cash-recycling machine until 2038, not a growth asset. We forecast EBITDA of ₹${n0(B.thermal.mundraEbitda[0])}-${n0(B.thermal.mundraEbitda[2])} cr a year and value it with the rest of the group at ${MULT.base}x Sep-28E EBITDA (~₹${n0(mundraSep * MULT.base)} cr). On its remaining life alone (~11 years of ₹${n0(mundraSep)} cr at 10%) it is worth ~₹${n0(mundraPv)} cr: ₹${n1((mundraSep * MULT.base - mundraPv) / X.shares)} a share less (Valuation, sensitivities). PL values Mundra at 1x loans plus equity (₹74 a share); MOSL does not show it separately.` },
+  ],
+};
+
+const renewables = {
+  id: 'renewables', nav: 'Renewables & manufacturing', kicker: 'Growth engine', title: `Renewables: ${n1(K.reCapacityMwJun26 / 1000)} GW operating, 2.5-2.7 GW guided for FY27 and a protected solar factory; we forecast cluster EBITDA from ₹${n0(A26.reEbitda)} cr to ₹${n0(segE('re')[2])} cr by FY29E`,
+  blocks: [
+    { p: `**Generation.** TPREL ran ${n0(K.reCapacityMwJun26)} MW at Jun-2026 (solar ${n0(K.reSolarMw)} MW, wind ${n0(K.reWindMw)} MW) and sold ${n0(K.reSalesMuQ1)} MU in Q1FY27 (solar PLF ${K.solarPlfQ1}%, wind ${K.windPlfQ1}%). EBITDA was ₹${n0(A26.regenEbitda)} cr in FY26 (+${Math.round((A26.regenEbitda / A25.regenEbitda - 1) * 100)}%) and ₹${n0(Q1.regenEbitda)} cr in Q1FY27 (+${Math.round((Q1.regenEbitda / Q1P.regenEbitda - 1) * 100)}%). The FY27 target is 2.5-2.7 GW of additions; only 226 MW came in Q1 and 800-900 MW is planned for Q2, so the year is back-ended again. We assume ${B.re.reAddGw.join(' / ')} GW in FY27-29E at ~₹0.55 cr of EBITDA per MW a year, with ~5% curtailment (the call): RE generation EBITDA ₹${B.re.regenEbitda.map(n0).join(' / ')} cr.` },
+    { p: `**TP Solar (cells and modules).** The 4.3 GW plant made ${n0(K.modulesMwQ1)} MW of modules and ${n0(K.cellsMwQ1)} MW of cells in Q1FY27, on revenue of ₹${n0(Q1.mfgRev)} cr (+${Math.round((Q1.mfgRev / Q1P.mfgRev - 1) * 100)}%) and EBITDA of ₹${n0(Q1.mfgEbitda)} cr (${K.mfgMarginQ1}% margin). 63% of modules and over half the cells went outside the group. These margins rest on protection (ALMM lists for modules and, from Jun-2026, cells; DCR rules for subsidised projects) while India adds module and cell capacity far faster than demand; management itself says external cell sales are only for 'a few quarters'. We take margins from 25% to ~18% by FY29E: EBITDA ₹${B.re.mfgEbitda.map(n0).join(' / ')} cr, with more output going to the group's own projects (eliminated on consolidation: −₹${n0(-B.re.elimEbitda[0])} cr a year).` },
+    { p: `**Rooftop and EPC.** Rooftop installed ${K.rooftopMwpQ1} MWp in Q1FY27 (${K.rooftopMwpQ1Prev} MWp a year earlier); revenue ₹${n0(Q1.rooftopRev)} cr (+${Math.round((Q1.rooftopRev / Q1P.rooftopRev - 1) * 100)}%) at a ~15% EBITDA margin, helped by the PM Surya Ghar subsidy scheme. Management guides 60-70% growth for FY27; Q1 ran at 23%, so we assume ${Math.round((B.re.rooftopRev[0] / A26.rooftopRev - 1) * 100)}% and ~14% margins. Third-party utility-scale EPC has been discontinued (no new orders; −₹57 cr EBITDA in Q1 on the wind-down).` },
+    { pair: [
+      { type: 'column', title: 'Renewables EBITDA by business (₹ crore)', unit: '₹ crore (company basis)', x: yrs, series: [
+        { name: 'RE generation', values: [A25.regenEbitda, A26.regenEbitda, ...B.re.regenEbitda], fmt: 'num' },
+        { name: 'TP Solar', values: [A25.mfgEbitda, A26.mfgEbitda, ...B.re.mfgEbitda], fmt: 'num' },
+        { name: 'Rooftop & EPC', values: [A25.epcEbitda, A26.epcEbitda, ...B.re.rooftopRev.map((v, i) => r(v * B.re.rooftopMarginPct / 100 + B.re.epcEbitda[i]))], fmt: 'num' },
+      ], labels: 'none', source: 'Q4FY26 presentation; GAM FY27-29E. Before intra-group eliminations (FY25 −₹550 cr, FY26 −₹68 cr; GAM −₹700 cr a year).' },
+      { type: 'column', title: 'TP Solar: revenue and EBITDA by quarter-equivalent', unit: '₹ crore', x: ['FY25', 'FY26', 'Q1FY26 ×4', 'Q1FY27 ×4', 'FY27E', 'FY28E', 'FY29E'], series: [{ name: 'Revenue', values: [A25.mfgRev, A26.mfgRev, Q1P.mfgRev * 4, Q1.mfgRev * 4, ...B.re.mfgRev], fmt: 'num' }, { name: 'EBITDA', values: [A25.mfgEbitda, A26.mfgEbitda, Q1P.mfgEbitda * 4, Q1.mfgEbitda * 4, ...B.re.mfgEbitda], fmt: 'num' }], labels: 'none', source: 'Company presentations; GAM estimates' },
+    ] },
+    { callout: '**So what:** renewables carry the growth case, but at different qualities. RE generation is contracted and grows only as fast as projects are commissioned (Tata Power has missed its addition targets before). TP Solar is a protected, cyclical manufacturing margin that we expect to shrink. Rooftop is a strong consumer franchise with low capital needs. The street (MOSL, PL) puts all of it on 12-13x EBITDA; we use the group\'s own 10.5x.' },
+  ],
+};
+
+const tdRows = [['Odisha (4 discoms, 51%)', 'odEbitda', B.td.odEbitda], ['Delhi (TPDDL, 51%)', 'dlEbitda', B.td.dlEbitda], ['Mumbai transmission', 'mtEbitda', B.td.mtEbitda], ['Mumbai distribution', 'mdEbitda', B.td.mdEbitda], ['TBCB lines', 'tbcbEbitda', B.td.tbcbEbitda]];
+const td = {
+  id: 'td', nav: 'Transmission & distribution', kicker: 'Regulated', title: 'T&D: Odisha\'s losses falling, Delhi a mature earner, Mumbai transmission growing; ~₹7,100 cr of EBITDA that a regulator sets',
+  blocks: [
+    { p: `**Odisha.** The four discoms (51%, GRIDCO 49%) serve the whole state. AT&C losses fell to ${K.odishaAtcFy26}% in FY26 (−2 points) and EBITDA rose from ₹${n0(A25.odEbitda)} cr to ₹${n0(A26.odEbitda)} cr (PAT ₹${n0(A25.odPat)} cr → ₹${n0(A26.odPat)} cr). Losses are seasonal (Q1FY27 ${K.odishaAtcQ1}%: central ${K.odishaAtcByDiscomQ1.TPCODL}%, southern ${K.odishaAtcByDiscomQ1.TPSODL}%, western ${K.odishaAtcByDiscomQ1.TPWODL}%, northern ${K.odishaAtcByDiscomQ1.TPNODL}%). Beating the regulator's loss trajectory is where the extra return comes from; regulated equity is ₹3,679 cr. **Delhi.** TPDDL (51%) runs at ${K.tpddlAtcQ1}% AT&C and earned PAT of ₹${n0(A26.dlPat)} cr in FY26, ₹239 cr of it a one-off regulatory true-up; ₹4,940 cr of regulatory assets await recovery through tariffs. **Mumbai.** Transmission's regulated equity rose 19% in a year to ₹2,646 cr as new lines were capitalised, with ₹10,000 cr of approved capex over five years; distribution is small (₹${n0(A26.mdEbitda)} cr EBITDA) and competes with Adani in the same city. **TBCB.** 2,332 ckm of bid-won lines are under construction (FY26 EBITDA ₹${n0(A26.tbcbEbitda)} cr).` },
+    { pair: [
+      { type: 'column', title: 'T&D EBITDA by business (₹ crore)', unit: '₹ crore (company basis)', x: yrs, series: tdRows.map(([name, k, f]) => ({ name, values: [A25[k], A26[k], ...f], fmt: 'num', ...(k === 'tbcbEbitda' ? { grey: true } : {}) })), labels: 'none', source: 'Q4FY26 presentation; GAM FY27-29E. FY26 Delhi includes a ₹320 cr pre-tax true-up.' },
+      { type: 'column', title: 'Odisha AT&C loss by discom, Q1FY27 (%)', unit: 'AT&C loss (%)', x: ['Central', 'Southern', 'Western', 'Northern', 'All four (FY26)'], series: [{ name: 'AT&C loss', values: [K.odishaAtcByDiscomQ1.TPCODL, K.odishaAtcByDiscomQ1.TPSODL, K.odishaAtcByDiscomQ1.TPWODL, K.odishaAtcByDiscomQ1.TPNODL, K.odishaAtcFy26], fmt: 'num' }], labels: 'all', source: 'Q1FY27 presentation (Q1 is seasonally high)' },
+    ] },
+    { callout: `**Our view:** this is the steady half. We forecast T&D EBITDA of ₹${segE('td').map(n0).join(' / ')} cr in FY27-29E (₹${n0(A26.tdEbitda)} cr in FY26, inflated by Delhi's true-up), growing with regulated equity (+8-10% a year) and TBCB lines. The street values these businesses on 2-2.5x regulated equity (an equity value, with their debt inside); we keep them on the group's EV/EBITDA multiple so that the group's debt, much of it in the standalone company that owns both Mumbai and Mundra, is deducted once and only once (Valuation).` },
+  ],
+};
+
+module.exports = { mundra, renewables, td };
