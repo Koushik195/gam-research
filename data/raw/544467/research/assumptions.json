@@ -1,0 +1,255 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for NSDL (consolidated, Rs crore; FY26 base). Three reported segments, each forecast as revenue x EBITDA margin (segment result + segment depreciation): Depository (NSDL standalone), Database Management (NDML) and Banking Services (NSDL Payments Bank, 95.05% owned). The payments bank is a small-profit, pass-through-heavy business (49% of FY26 revenue, 7% of segment EBITDA): we value it inside consolidated P/E, as every broker whose method we could see does. Other income = treasury income built from the investment book (see _otherIncomeWhy). Non-controlling interest (Protean's 4.95% of NPBL, Rs0.3 cr in FY26) sits in the tax line. The segment build is checked against the model in 544467.ctx.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "segments": [
+  {
+   "key": "dp",
+   "name": "Depository (NSDL standalone)",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBITDA",
+   "base": 704.69,
+   "growth": [
+    12,
+    13,
+    12
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    50.5,
+    51.5,
+    52.5
+   ],
+   "hist": {
+    "driver": "dpRev",
+    "revenue": "dpRev",
+    "adjEbitda": "dpEbitda"
+   },
+   "_why": "FY26 +13.9% (custody +36% on ~30,000 unlisted companies added; IPO/corporate-action fees -18.5% and settlement -17% in a weak market). Q1FY27 +13.2%: custody +30%, pledge +29% (margin-trading pledges), CA/IPO +20%, e-voting +31%, other transaction charges -35% (fewer joining fees). Custody is ~56% of revenue and grows with the value held and the unlisted-issuer base (3,600 added in Q1FY27 vs ~7,500 a quarter in FY26), so it slows from +30% toward the high teens; transaction lines follow markets (industry demat accounts +16% YoY at Jun-2026; IPO pipeline 'expected to pick up' for the rest of CY26, management). Net: +12% / +13% / +12%. No fee cut assumed: SEBI sets depository charges, which is a risk we show in the bear case.",
+   "_marginWhy": "Segment EBITDA margin 51.3% (FY24), 53.6% (FY25), 53.7% (FY26); standalone operating EBITDA (revenue less operating costs) 53.2% in Q1FY26, 51.0% in Q4FY26 and 49.1% in Q1FY27, after employee cost +38% (98 net hires in FY26, full-year effect in FY27) and technology cost +54%. Management (Q4FY26 call): FY26 and FY27 are the peak years of technology and manpower spend; hiring 'much, much lower' in FY27 and tech capex to decline after FY27. We take 50.5% in FY27E (Q1 plus the usual stronger Q2 for e-voting/e-AGMs), then +1 point a year as revenue outgrows a cost base that is no longer being built up."
+  },
+  {
+   "key": "dm",
+   "name": "Database Management (NDML)",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBITDA",
+   "base": 78.48,
+   "growth": [
+    8,
+    10,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    30,
+    31,
+    32
+   ],
+   "hist": {
+    "driver": "dmRev",
+    "revenue": "dmRev",
+    "adjEbitda": "dmEbitda"
+   },
+   "_why": "FY26 -3.8% after the industry-wide 20% cut in KYC registration-agency fees; Q1FY27 +13% YoY to ~Rs20.6 cr (MOSL 1-Aug-2026), helped by SEZ Online and other non-KYC lines (management). +8% in FY27E (the fee cut annualises), then +10% with demat-account growth.",
+   "_marginWhy": "44.9% (FY24), 39.7% (FY25), 31.3% (FY26): lower KYC prices on a largely fixed cost base. The insurance repository is being moved into a separate subsidiary at IRDAI's direction (Q1FY27 call), which adds some cost. 30% in FY27E, recovering one point a year."
+  },
+  {
+   "key": "bs",
+   "name": "Banking Services (NSDL Payments Bank)",
+   "driverLabel": "Revenue",
+   "marginLabel": "segment EBITDA",
+   "base": 746.79,
+   "growth": [
+    50.5,
+    7.5,
+    12
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    3.5,
+    4.5,
+    5
+   ],
+   "hist": {
+    "driver": "bsRev",
+    "revenue": "bsRev",
+    "adjEbitda": "bsEbitda"
+   },
+   "_why": "FY26 Rs746.8 cr (+3.7%): micro-ATM/AePS cash withdrawals, UPI acquiring, cash management and cards, mostly commissions passed on to business correspondents. Q1FY27 bank income Rs314.1 cr (+134% YoY) included a one-off card-onboarding project whose joining fee is 'virtually a pass through' to a partner; management expects revenue to go back to about the Q4FY26 level (Rs267 cr) from Q2FY27 (Q1FY27 call). FY27E = Q1 actual + 3 quarters at ~Rs270 cr = ~Rs1,124 cr (+50.5%); FY28E +7.5% (on a run-rate of ~Rs1,080 cr, +12% transaction growth); FY29E +12% (CASA customers 1.7x YoY to 49.5 lakh; UPI acquiring 2.9x).",
+   "_marginWhy": "1.1% (FY24), 1.6% (FY25), 4.2% (FY26). Q1FY27 margin was hit by the upfront revenue share on the card project (MOSL: 'margins disappoint in every segment'). 3.5% in FY27E, 4.5% and 5.0% as transaction income replaces joining fees. Still a thin-margin business: a payments bank cannot lend."
+  }
+ ],
+ "unallocated": [
+  4,
+  4,
+  5
+ ],
+ "_unallocLabel": "Unallocated cost (Screener EBITDA less the sum of segment EBITDA)",
+ "_unallocWhy": "Segment EBITDA less Screener's operating profit: +Rs1 cr (FY24), -Rs0.4 cr (FY25), +Rs4.4 cr (FY26); AR FY26 shows 'other unallocable income (net of unallocable expense)' of Rs21.2 cr against Rs25.5 cr of non-interest other income, i.e. ~Rs4 cr of unallocable cost.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "No ESOP charge disclosed; zero (kept for the segment engine and the Excel model).",
+ "otherTreasury": {
+  "base": -938.5,
+  "_why": "Third-party money held in NSDL's cash and investments at Mar-2026 that is not shareholders' cash: security deposits from customers Rs611.2 cr (DPs and issuers Rs229.7 cr at the parent; the rest mainly NSDL Payments Bank's customer balances, Rs380.1 cr at Mar-2026), earnest-money deposits Rs141.2 cr, stamp duty collected for states Rs108.1 cr and the advance received for the auction of Karvy's DP accounts Rs78.1 cr (sub judice in the Supreme Court). AR FY26 consolidated note 18 (p.251-252) and standalone note (p.~170). Deducted from net cash (and so out of working capital), which matters only for the EV/EBITDA and DCF cross-checks."
+ },
+ "capex": [
+  130,
+  100,
+  100
+ ],
+ "_capexWhy": "Consolidated capex Rs124.2 cr in FY26 (segments: depository Rs109.7 cr, NDML Rs1.3 cr, bank Rs13.2 cr; AR FY26 p.258) and Rs74.3 cr in FY25. Technology capitalised Rs106.1 cr at the parent in FY26; management guides a 'very similar' tech capex in FY27 and a decline after it (Q4FY26 call), but only Rs7-8 cr was capitalised in Q1FY27. Rs130 / 100 / 100 cr.",
+ "depRateOnGrossBlock": 7.7,
+ "_depWhy": "Depreciation Rs48.0 cr in FY26 (Rs35.4 cr in FY25) on a rising technology block; Q1FY27 Rs14.5 cr (Rs58 cr annualised). 7.7% of average gross block (FY26: 7.4%) gives ~Rs60 cr in FY27E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "otherIncome": [
+  152,
+  162,
+  178
+ ],
+ "_otherIncomeWhy": "Built, not plugged. FY26 other income Rs130.2 cr = interest Rs104.7 cr + Rs25.5 cr other (mainly gains on mutual funds) on a gross cash-and-investment book of ~Rs2,317 cr (Mar-2025) and ~Rs3,018 cr (Mar-2026, incl. ~Rs938 cr of third-party money that also earns interest): ~4.9% on the average. Q1FY27 Rs43.9 cr (MOSL: helped by mark-to-market gains). FY27E = Q1 actual + 3 x Rs36 cr; FY28E-29E = ~4.8% on a book growing by ~Rs350-400 cr a year (operating cash less capex and a 21% payout).",
+ "interest": [
+  7,
+  7,
+  7
+ ],
+ "_interestLabel": "Finance cost (lease interest; no borrowings)",
+ "_interestWhy": "FY26 Rs6.7 cr, Q1FY27 Rs1.7 cr (consolidated, leases).",
+ "taxRate": [
+  24.6,
+  24.6,
+  24.6
+ ],
+ "_taxWhy": "Effective tax 24.3% (FY25) and 24.8% (FY26, incl. Rs7.9 cr for earlier years); Q1FY27 23.7%. 25.17% on profit less tax-free items; plus non-controlling interest (~0.1 point). 24.6%.",
+ "payout": [
+  21,
+  21,
+  21
+ ],
+ "_payoutWhy": "FY26 final dividend Rs4 a share (AR FY26) = 21% of EPS of Rs18.99; no stated payout policy.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 25,
+  "fadeCapexPctTo": 4,
+  "depPctOfSales": 2.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt, so the cost of equity is the discount rate: beta 0.9 gives 11.9%. Market-infrastructure income rises and falls with market activity, but custody (56% of depository revenue) is an annuity.",
+  "_tgWhy": "Capital-market participation in India should keep growing faster than GDP; 6% nominal after 15 years.",
+  "_fadeGrowthWhy": "Consolidated revenue growth fades to 9% by year 15.",
+  "_fadeMarginWhy": "25%: the consolidated margin is a mix of the ~52% depository and a ~5% bank; we assume the bank keeps growing faster, so the mix keeps it near today's level.",
+  "_fadeCapexWhy": "Capex falls from ~5% of revenue to 4% after the technology refresh."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Markets recover, IPOs and new demat accounts pick up, custody keeps compounding, cost growth slows as promised and the stock keeps its own median multiple since Oct-2025 with no sector cut.",
+   "segments": {
+    "dp": {
+     "growthDelta": 4,
+     "marginDelta": 1.5
+    },
+    "bs": {
+     "marginDelta": 1
+    }
+   },
+   "fadeMarginTo": 27
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "A weak market, a regulatory cut in depository fees or a slip in custody growth, costs keep rising, the bank stays near breakeven, and the stock trades at the bottom quarter of its own range less the sector move.",
+   "segments": {
+    "dp": {
+     "growthDelta": -5,
+     "marginDelta": -2.5
+    },
+    "bs": {
+     "marginDelta": -2
+    }
+   },
+   "fadeMarginTo": 22
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 33.5,
+      "bull": 40,
+      "bear": 29.5
+     },
+     "why": "How the street values NSDL: consolidated P/E on FY28E (MOSL 40x FY28E, 1-Aug-2026; ICICI Securities 35x FY28E core EPS, May-2026), with the payments bank inside it. Multiple derived in 544467.ctx.js: own one-year-forward P/E median since 1-Oct-2025 x the capital-market-infrastructure peers' P/E move over the same window; synced by 544467.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 26,
+      "bull": 31.5,
+      "bear": 22.5
+     },
+     "why": "Own forward EV/EBITDA median since 1-Oct-2025 x the peers' EV/EBITDA move over the same window; EV excludes third-party money held in cash."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "15-year free cash flow to the firm, 11.9% discount rate, 6% terminal growth, plus net cash after third-party money."
+    }
+   ]
+  }
+ }
+}

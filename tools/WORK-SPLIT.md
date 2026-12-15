@@ -238,8 +238,8 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 
 - B14 · published (B, 14-Dec-2026) · 3MINDIA published (SELL, 29,490), GRINDWELL published (BUY, 2,615), TVSHLTD published (BUY, 15,870), PGHH published (BUY, 12,910), GUJENERGY published (BUY, 280)
 - B15 · published (B, 15-Dec-2026) · THELEELA published (SELL, 465), CHALET published (HOLD, 890), ERIS published (BUY, 1,900), DCMSHRIRAM published (BUY, 1,080), TRAVELFOOD published (HOLD, 1,205)
-- B16 · claimed (B, 15-Dec-2026; JUBLPHARMA, 544467, INDGN published 15-Dec; JSWDULUX, JSWHL later) · JUBLPHARMA published (BUY, 1,610), 544467 published (HOLD, 845), INDGN published (SELL, 550), JSWDULUX, JSWHL
-- B17 · queued · MANYAVAR, BIKAJI, BLUEDART, FINPIPE, ABLBL
+- B16 · claimed (B, 15-Dec-2026; JUBLPHARMA, 544467, INDGN published 15-Dec; JSWDULUX, JSWHL in progress from 15-Dec) · JUBLPHARMA published (BUY, 1,610), 544467 published (HOLD, 845), INDGN published (SELL, 550), JSWDULUX, JSWHL
+- B17 · claimed (B, 15-Dec-2026; MANYAVAR in progress; the rest later) · MANYAVAR, BIKAJI, BLUEDART, FINPIPE, ABLBL
 - B18 · queued · CELLO, BBTC, MAHSEAMLES, MEDPLUS, EMBDL
 - B19 · queued · SONATSOFTW, JYOTHYLAB, NEWGEN, SAPPHIRE, JKLAKSHMI
 - B20 · queued · CERA, RCF, ABFRL, LATENTVIEW, MAPMYINDIA
