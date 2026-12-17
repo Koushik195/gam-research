@@ -1,0 +1,75 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "demand": "PVC pipe demand follows the farm season (pre-monsoon peak January-May, a smaller rabi pick-up from late Q2) plus housing, plumbing and government water schemes. Jal Jeevan Mission 2.0 has an allocation of about ₹66,000-67,000 cr for FY27, below JJM 1.0, and Finolex sells it only through dealers (MD, Q1FY27 call).",
+  "q1fy27": "Industry volume fell ~8-10% in Q1FY27 on the April PVC price fall and destocking (Nuvama's analyst on the Q1FY27 call); the non-agri segment of peers fell ~18-20% (CFO, same call). Supreme's volume fell ~14-15% (SUPREMEIND report, Motilal Oswal 28-Jul-2026); Finolex's fell 26.5%.",
+  "q4fy26Peers": "Q4FY26 pipe volume: Astral +24.2%, Supreme +18.3%, Prince +23.2%, Finolex −0.5% (Anand Rathi, 27-May-2026)",
+  "pvc": "PVC averaged ~US$875/t in Q1FY27 vs ~US$707 a year earlier (ICIS, per the MD); fell from ₹96 to ₹82/kg in April; the minimum import price (MIP) on PVC resin and the end of the customs-duty exemption from mid-July 2026 lifted it ₹12-13/kg (T1). PVC-EDC delta US$501/t in Q1FY27, US$521 in Q4FY26, US$522 in Q1FY26, ~US$490 in early August 2026 (CFO).",
+  "cpvc": "CPVC is ~7-8% of the PVC pipe market by volume; Finolex is at ~7% (MD, T1)",
+  "structure": "Organised players (Supreme, Astral, Finolex, Prince, Apollo, plus Ashirvad/Aliaxis and Jain unlisted) are taking share from small regional extruders; new entrants and capacity additions (Supreme ~1 mn t of piping capacity after Wavin) keep pricing competitive (SUPREMEIND report; primer for orientation only).",
+  "src": "T1 (7-Aug-2026 call, filed 13-Aug-2026); Anand Rathi 27-May-2026; GAM SUPREMEIND report"
+ },
+ "peers": {
+  "_rule": "BUILDING MATERIALS PEER SET as set at the top of tools/authoring/KAJARIACER.ctx.js and matched by SUPREMEIND.ctx.js and ASTRAL.ctx.js. Finolex is not in that set, so we use it whole with Kajaria added (as SUPREMEIND and ASTRAL did): base = KAJARIACER, CERA, SOMANYCERA, ASTRAL, SUPREMEIND, CENTURYPLY, STYLAMIND. The pipes sub-set the brokers use for Finolex (PL and HDFC Securities cover Astral, Supreme, Prince, Apollo next to it) has two usable names (ASTRAL, SUPREMEIND), fewer than three, so it is a sensitivity row, not the base (as in the ASTRAL and SUPREMEIND reports). Five-year trailing P/E (and EV/EBITDA) move at the 30-Sep-2026 close, excluding Finolex itself.",
+  "set": ["KAJARIACER", "CERA", "SOMANYCERA", "ASTRAL", "SUPREMEIND", "CENTURYPLY", "STYLAMIND", "PRINCEPIPE", "GREENPANEL", "GREENLAM"],
+  "excluded": { "PRINCEPIPE": "trough earnings: FY26 EPS ₹6.80 and FY25 ₹3.90 below half of FY24's ₹16.51 (as KAJARIACER, SUPREMEIND, ASTRAL)", "GREENPANEL": "FY26 net loss: no meaningful trailing P/E (as KAJARIACER)", "GREENLAM": "FY26 EPS ₹2.20 below half of FY24's ₹5.42 (as KAJARIACER)" },
+  "notInSet": { "APOLLOPIPE": "FY26 EPS ₹1.70 vs ₹10.84 in FY24 (trough); P/E 298x at 30-Sep-2026", "FINPIPE": "the company itself", "FINCABLES": "group company (holds 32.39% of Finolex Industries); cables, not building materials" },
+  "pipes": ["ASTRAL", "SUPREMEIND"],
+  "src": "Screener.in (fetched Nov-Dec 2026, frozen to 30-Sep-2026 by the as-of tools); KAJARIACER.ctx.js; SUPREMEIND.ctx.js; ASTRAL.ctx.js"
+ },
+ "street": {
+  "_note": "Latest note per broker published by 30-Sep-2026. Two notes after Q1FY27 (6-Aug-2026) found in full (PL, BOBCAPS); Anand Rathi's latest found is its Q4FY26 note (27-May-2026), before Q1. Kotak Securities' Q1FY27 one-pager (ADD, fair value ₹180) refused our tool (HTTP 403) and is undated in the search result: listed in gaps, not in the table. No Q1FY27 note found from ICICI Securities (it hosted the call), Nuvama, Dolat, Jefferies, DAM or Axis; their analysts asked questions on the call. Later (Nov-2026) notes are excluded.",
+  "brokers": [
+   { "broker": "PL Capital (Prabhudas Lilladher)", "rating": "Accumulate", "tp": 197, "prevTp": 207, "method": "SOTP (P/E + FCL stake)", "multiple": "18x", "on": "Mar-28E", "eps": { "FY27E": 8.7, "FY28E": 10.0 }, "date": "2026-08-08", "current": true, "thesis": "18x Mar-28 EPS plus the Finolex Cables stake 'at 50% discount to consensus target market value'; P&F volume CAGR 3.1% FY26-28E, EBITDA margin 14.0% by FY28E; recovery as PVC stabilises", "src": "https://plindia.com/ResReport/FNXP-8-8-26-PL.pdf" },
+   { "broker": "BOBCAPS", "rating": "HOLD", "tp": 180, "prevTp": 190, "method": "P/E", "multiple": "20x", "on": "Jun-28E", "eps": { "FY27E": 7.6, "FY28E": 8.7 }, "date": "2026-08-10", "current": true, "thesis": "Cut FY27-29E EBITDA 9-10% for sustained volume weakness; volume +0.9% / +9.4% / +10.0% FY27-29E, EBITDA/kg ₹15.9-17.0; limited upside", "src": "https://www.barodaetrade.com/Reports/FinolexIndustries-Q1FY27ResultReview10Aug26-Research.pdf" },
+   { "broker": "Anand Rathi", "rating": "BUY", "tp": 240, "prevTp": 240, "method": "P/E", "multiple": "20x", "on": "FY28E", "eps": { "FY27E": 9.9, "FY28E": 12.0 }, "date": "2026-05-27", "current": true, "preQ1": true, "thesis": "Q4FY26 margin beat on a ₹35-40 cr inventory gain; rising non-agri share; 10% EPS CAGR FY26-28E; 20x vs a five-year pre-COVID average of 17.1x. Before Q1FY27; no later note found", "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/20260529060038_Finolex-Industries-2905026-anand.pdf" }
+  ],
+  "earlier": [
+   { "broker": "PL Capital", "rating": "Accumulate", "tp": 207, "date": "2026-05-28", "note": "Downgraded from Buy; same SOTP method", "src": "https://plindia.com/ResReport/FNXP-28-5-26-PL.pdf" },
+   { "broker": "BOBCAPS", "rating": "HOLD", "tp": 190, "date": "2026-05-29", "note": "20x Mar-28E", "src": "https://www.barodaetrade.com/Reports/FinolexIndustries-Q4FY26ResultReview29May26-Research.pdf" }
+  ]
+ },
+ "consensus": { "note": "S&P Global consensus via StockAnalysis: 14 analysts, average target ₹199.14, range ₹180-265 (page dated 21-Aug-2026 in the search index; not verified on the page itself). BOBCAPS' consensus EPS: FY27E ₹9.2, FY28E ₹10.4 (10-Aug-2026).", "epsFY27": 9.2, "epsFY28": 10.4, "src": "https://stockanalysis.com/quote/nse/FINPIPE/forecast/ (search result, 21-Aug-2026); BOBCAPS 10-Aug-2026" },
+ "ownership": {
+  "asOf": "Jun-2026", "promoters": 52.47, "fcl": 32.39, "orbit": 18.8, "family": 1.28, "fiis": 5.85, "diis": 11.35, "mfs": 11.27, "iepf": 2.11, "retail": 23.75, "shareholders": 245937,
+  "named": "Promoter group 52.47%: Finolex Cables 32.39% (20,09,62,985 shares), Orbit Electricals 18.80% (11,66,54,505 shares), Chhabria and Katara family members ~1.3% (Prakash Chhabria 0.14%). Funds above 1%: SBI Conservative Hybrid Fund 5.97%, Templeton India Value Fund 1.87%. FPIs 5.85% (117 Category I funds). IEPF 2.11%. Individuals 23.75%. Nothing pledged. The ESOP trust holds 21,63,000 shares (0.35%).",
+  "trend": "Promoters unchanged at 52.47% since at least Mar-2017; FIIs 6.0-6.9% in 2024-25, 5.85% now; DIIs 11-13%.",
+  "src": "https://www.finolexpipes.com/site/assets/files/150208/shareholding_pattern_june_30_2026-1.pdf (filed 6-Jul-2026); AR26 note 18; Screener.in", "published": "2026-07-06"
+ },
+ "moat": {
+  "brand": "One of the two best-known pipe brands, built in agriculture since 1981; ~22% of the top listed players' volume (MD).",
+  "integration": "Only large pipe maker that makes its own PVC (272,000 MT vs ~333,000 MT of pipe sold): captures the resin margin in good years, but it adds the PVC-EDC spread risk to the pipe-margin risk.",
+  "weakness": "Agri-heavy (63-69% of volume), lost share in FY25-Q1FY27 (Finolex −0.5% in Q4FY26 vs +18-24% at Astral, Supreme, Prince; −26.5% in Q1FY27 vs ~−8-10% for the industry); CPVC and fittings are small; no large capacity addition since 520,000 MT.",
+  "verdict": "A real brand and a cost edge in resin, but no pricing power over the cycle: EBITDA per kg ranged from ₹9.7 (FY23) to ₹46.7 (FY21). Narrow moat at best."
+ },
+ "events": [
+  { "date": "2026-05-26", "what": "Q4FY26 results: EBITDA ₹332 cr (25.3% margin), ₹2.75 dividend; stock ~₹192 (Anand Rathi, BOBCAPS)" },
+  { "date": "2026-08-06", "what": "Q1FY27 results: volume −26.5%, margin 12.1%; stock ~₹164 (PL, BOBCAPS: price 7-Aug)" },
+  { "date": "2026-09-22", "what": "45th AGM" },
+  { "date": "2026-09-30", "what": "Close ₹151.48 (52-week low on our weekly series); Finolex Cables ₹1,450.30" }
+ ],
+ "critiques": [
+  "Bull: ₹2,636 cr of net free cash (28% of the market value) and a Finolex Cables stake worth ₹3,218 cr at market (34%): the market pays ~₹3,550 cr for a pipe-and-resin business that earned ₹679 cr of EBITDA in FY26.",
+  "Bull: PVC now has a floor (MIP, duty) and the stock is near its 52-week low; any cash distribution would be a re-rating trigger.",
+  "Bear: volume fell four quarters in a row (Q2FY26 to Q1FY27) while peers grew; agri dependence and an under-invested non-agri range mean share loss, not a cycle.",
+  "Bear: earnings follow a commodity spread the company does not control; FY23 showed EPS can fall 75% in a year.",
+  "Governance: the cash pile has sat unused for years ('the Board has to take a call'), the Executive Chairman's pay rose 57% to ₹17.4 cr, and the Finolex Cables cross-holding is a weapon in a family dispute rather than a financial investment.",
+  "Valuation: 15.2x trailing EPS (Screener); ~9x trailing EPS if the net free cash, its income, the FCL stake (at market less 20%) and its dividend are all taken out (our calculation)."
+ ],
+ "gaps": [
+  "Kotak Securities' Q1FY27 one-pager (ADD, FV ₹180) could not be read (HTTP 403); its date and method are unknown, so it is left out of the street table.",
+  "No Q1FY27 note found from ICICI Securities, Nuvama, Dolat, Jefferies, DAM or Axis.",
+  "FY26 has no segment split (one segment from 1-Apr-2025): resin profit and internal resin volume are no longer disclosed.",
+  "Annual PVC-EDC delta history is shown only as charts in the presentations (images); we use the quarterly figures management read out on the calls.",
+  "FY26 'other' other income of ₹26.68 cr is not explained in the AR.",
+  "Finolex Plasson's Q1FY27 share (~₹0.2 cr, PL) is not explained.",
+  "No 2025-26 court ruling on the FIL-FCL voting MoU found; FIL's AR26 does not mention the litigation.",
+  "The Executive Chairman's FY25 pay in ₹ is not extracted (FY26 ₹17.38 cr, +57.49% per AR26)."
+ ],
+ "conflicts": [
+  "Volume: Screener-based realisation (revenue ÷ tonnes) includes ~1% external resin sales; BOBCAPS' 'pipe realisation' (₹131/kg Q1FY27) is close to ours (₹130.6).",
+  "Share count: Screener EPS uses 62.05 cr shares; the company's EPS (₹9.69 consolidated FY26) uses 61.83 cr, excluding 21,63,000 shares in the ESOP trust. We use Screener's (₹9.65) throughout.",
+  "Margin guidance: 'sub-15%' (CFO) vs 'mid to lower double digits' earlier in the same call; BOBCAPS reads it as '~15%'. We read it as 13-15%.",
+  "PL values the FCL stake at a 50% discount to its 'consensus target market value'; we use the 30-Sep-2026 market value less 20% (§7c) and show PL's basis as a sensitivity."
+ ]
+}

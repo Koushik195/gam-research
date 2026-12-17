@@ -1,0 +1,264 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "shape": "India's textile exporters sit in a chain: spinners sell yarn, knitters sell fabric, garment makers sell to global retailers. Most listed companies do one or two steps; KPR Mill does all of them for knitted cotton garments, and sells the yarn it does not use to the Tirupur cluster. In garments it is the largest listed maker by pieces (204 mn a year against about 101 mn at Pearl Global and 92 mn at Gokaldas Exports), but at about ₹160-175 a piece against ₹500-600 for those two: it makes basics in very large runs (PL Capital, 9-Sep-2026).",
+  "trade": "Three changes in 2026 (PL Capital, 9-Sep-2026): the US reciprocal tariff on Indian goods was cut from a peak of 50% to 10% in February; the India-UK agreement came into force on 15-Jul-2026 with duty-free access for ~99% of tariff lines; India-EU free-trade talks were concluded on 27-Jan-2026 and the agreement awaits ratification (start expected in 2027 or FY28). The EU and UK charged 8-12% on Indian apparel while Bangladesh paid nothing.",
+  "yarn": "Yarn is a spread business: price of yarn less price of cotton. Indian yarn prices rose ~35% between Oct-2025 and May-2026 and the industry spread ~75% as China, Bangladesh and Vietnam bought more Indian yarn; India's yarn exports rose 7% over Sep-2025 to Feb-2026 (ICICI Direct, 27-May-2026). Indian cotton prices follow the government's support price and import duties, not only world prices (PL Capital).",
+  "sugar": "Sugar is regulated at every step: the cane price, monthly sale quotas, export permission and the price oil companies pay for ethanol are set by government. The 2025-26 season saw a good monsoon, higher output and India close to its 20% ethanol-blending target (AR FY26). Listed sugar companies traded about a third above their five-year EV/EBITDA medians at 30-Sep-2026 (house sugar set, PLAYBOOK §7c).",
+  "risksNow": "The annual report warns that the conflict in the Middle East has raised energy costs and supply uncertainty. No dated third-party figure for India's share of EU or UK knitwear imports after the agreements was found; none is quoted."
+ },
+ "peers": {
+  "_rule": "TEXTILE PEER SET as set at the top of tools/authoring/ALOKINDS.ctx.js (16-Dec-2026): KPRMILL, WELSPUNLIV, VTL, TRIDENT, ARVIND, FILATEX; RSWM and INDORAMA excluded (loss years); PAGEIND sensitivity only. For KPR Mill: the set less KPR Mill itself. On P/E and EV/EBITDA we also exclude WELSPUNLIV as trough-distorted (house trough test, as KAJARIACER/CERA apply it; metric-specific exclusion as TRIVENI in the sugar set); the five-name result is a sensitivity row.",
+  "set": [
+   "WELSPUNLIV",
+   "VTL",
+   "TRIDENT",
+   "ARVIND",
+   "FILATEX"
+  ],
+  "excluded": {
+   "WELSPUNLIV": "trough earnings: FY26 EPS ₹2.13 is below half of FY24's ₹7.01 (US tariffs hit its home-textile exports), so its trailing P/E of 77x at 30-Sep-2026 is 3.4 times its five-year median"
+  },
+  "outsideSet": {
+   "RSWM": "Losses in FY24 and FY25",
+   "INDORAMA": "Losses in FY23 and FY24"
+  },
+  "sensitivityOnly": {
+   "PAGEIND": "Innerwear brand in the retail set",
+   "GOKEX": "Garment exporter brokers compare KPR with; FY26 earnings cut by US tariffs"
+  },
+  "note": "Pearl Global could not be used: Screener returned a merged, discontinued entity for the symbol PEARLGLOBL."
+ },
+ "street": {
+  "methodCount": "Of the six brokers whose method we could read in notes up to 30-Sep-2026, four use P/E (ICICI Direct, HDFC Sky, JM Financial, Antique) and two use EV/EBITDA (Motilal Oswal on the company, PL Capital by segment). The two notes written after the Q1FY27 results are the EV/EBITDA ones.",
+  "brokers": [
+   {
+    "broker": "PL Capital",
+    "rating": "ACCUMULATE",
+    "tp": 1259,
+    "method": "SOTP on EV/EBITDA",
+    "multiple": "Textile 23x, sugar 10x, others 10x (text says 27x/10x/20x); = 21x EV/EBITDA, 37.1x P/E",
+    "peMultiple": 37.1,
+    "on": "Sep-28E",
+    "eps": {
+     "FY27E": 28.6,
+     "FY28E": 31.2,
+     "FY29E": 36.8
+    },
+    "sales": {
+     "FY27E": 7461,
+     "FY28E": 8377,
+     "FY29E": 9178
+    },
+    "ebitda": {
+     "FY27E": 1479,
+     "FY28E": 1631,
+     "FY29E": 1908
+    },
+    "date": "2026-09-09",
+    "current": true,
+    "thesis": "Initiation: largest garment capacity, ~252 mn pieces by FY29; garments +17% a year; revenue/EBITDA/PAT +11%/15%/13% a year over FY26-29E; ₹2,500 cr of cash by FY29E",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/6b8a2a4a_Textiles_sector report_PL Capital.pdf"
+   },
+   {
+    "broker": "Motilal Oswal",
+    "rating": "NEUTRAL",
+    "tp": 1200,
+    "method": "EV/EBITDA",
+    "multiple": "22x",
+    "on": "FY28E",
+    "eps": {
+     "FY27E": 31.2,
+     "FY28E": 36.6
+    },
+    "sales": {
+     "FY27E": 7520,
+     "FY28E": 8463
+    },
+    "ebitda": {
+     "FY27E": 1567,
+     "FY28E": 1820
+    },
+    "date": "2026-08-10",
+    "current": true,
+    "thesis": "Revenue +13% a year, EBITDA margin to 21.5% by FY28E; 'current valuation already factors in low- to mid-teen growth, leaving limited upside'",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/7e2b9005_KPR-20260810-MOFSL-RU-PG008.pdf"
+   },
+   {
+    "broker": "HDFC Sky",
+    "rating": "BUY (base case)",
+    "tp": 1174,
+    "method": "P/E",
+    "multiple": "31.5x",
+    "on": "FY29E",
+    "date": "2026-07-25",
+    "current": true,
+    "thesis": "Largest direct beneficiary of the EU and UK agreements (~58% of garment revenue from Europe); bull case ₹1,267 at 34x; buy band ₹1,045-1,075",
+    "src": "https://static.hdfcsky.com/research/reports/019f994174147c1898c5c004a5e9d4be.pdf"
+   },
+   {
+    "broker": "ICICI Direct",
+    "rating": "BUY",
+    "tp": 1200,
+    "method": "P/E",
+    "multiple": "34x",
+    "on": "FY28E",
+    "eps": {
+     "FY27E": 29.6,
+     "FY28E": 35.1
+    },
+    "sales": {
+     "FY27E": 7769,
+     "FY28E": 8717
+    },
+    "ebitda": {
+     "FY27E": 1574,
+     "FY28E": 1855
+    },
+    "date": "2026-05-27",
+    "current": true,
+    "thesis": "Written at ₹937 after the FY26 results: yarn spreads up, garments +13% a year, utilisation to 95-96% by FY28; target repeated on 1-Jun-2026 (Trendlyne)",
+    "src": "https://www.icicidirect.com/mailcontent/idirect_kprmills_q4fy26.pdf"
+   },
+   {
+    "broker": "Avendus Spark",
+    "rating": "ADD",
+    "tp": 1254,
+    "method": null,
+    "multiple": null,
+    "on": null,
+    "date": "2026-07-15",
+    "current": false,
+    "thesis": "Downgrade from Buy reported in a MarketScreener headline (July 2026; day not known, mid-month shown); note not read, so not counted",
+    "src": "https://uk.marketscreener.com/quote/stock/K-P-R-MILL-LIMITED-46730399/valuation/"
+   },
+   {
+    "broker": "JM Financial",
+    "rating": "BUY",
+    "tp": 1215,
+    "method": "P/E",
+    "multiple": "32x",
+    "on": "FY28E",
+    "date": "2026-02-13",
+    "current": false,
+    "thesis": "After Q3FY26 (initiated Dec-2025): benefits from trade agreements; garment and fabric capacity each up ~25% in two years. Before the FY26 results: stale",
+    "src": "https://investmentguruindia.com/newsdetail/buy-kpr-mill-ltd-for-the-target-rs-1-215-by-jm-financial-services-ltd-659440"
+   },
+   {
+    "broker": "Antique",
+    "rating": "HOLD",
+    "tp": 1062,
+    "method": "P/E",
+    "multiple": "28x",
+    "on": "H1FY28E",
+    "date": "2025-12-22",
+    "current": false,
+    "thesis": "Stable FY26; garments and ethanol to drive growth (Business Standard report of the note; the page refused our reader, so this is from the search summary). Stale",
+    "src": "https://www.business-standard.com/markets/news/antique-sees-stable-fy26-for-kpr-mill-garment-ethanol-to-drive-growth-125122200204_1.html"
+   },
+   {
+    "broker": "Sharekhan",
+    "rating": "BUY",
+    "tp": 1287,
+    "method": null,
+    "multiple": null,
+    "on": "Sep-27E",
+    "date": "2025-11-14",
+    "current": false,
+    "thesis": "After Q2FY26; rolled to September 2027 earnings; note not read. Stale",
+    "src": "https://www.sharekhan.com/MediaGalary/docs/KPR_Mill-Nov14_2025-202511142008573382925.pdf"
+   }
+  ]
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "promoter": 67.52,
+  "fii": 7.02,
+  "dii": 19.25,
+  "mutualFunds": 17.67,
+  "public": 6.19,
+  "shareholders": 111866,
+  "trend": "Promoters held 73.75% until Jun-2024, 70.68% from Sep-2024 and 67.52% from Jun-2025. Domestic institutions went from 14.9% (Jun-2024) to 19.25% and foreign funds from 5.0% to 7.02%.",
+  "named": "Mutual funds 17.67%, other domestic institutions 1.58% at Jun-2026 (PL Capital, 9-Sep-2026). SBI Mutual Fund was reported at 7.7% after buying in Sep-2024 (Business Standard, 25-Sep-2024). A June-2026 list of named institutional holders was not read."
+ },
+ "moat": [
+  {
+   "source": "Integration (cotton to garment)",
+   "evidence": "One company spins, knits, dyes and sews; 25-30% of yarn is used in-house. Textile EBIT margin 17-19% in FY25-FY26; consolidated EBITDA margin above 19% in each of the last five years.",
+   "verdict": "Real: a cost and lead-time edge"
+  },
+  {
+   "source": "Scale in basic knitwear",
+   "evidence": "204 mn pieces a year, twice the next listed maker; five-year average utilisation ~89%; volume grew ~14% a year over FY17-FY26 (PL Capital).",
+   "verdict": "Real, in one product family"
+  },
+  {
+   "source": "Labour model",
+   "evidence": "~31,000 employees, 90% women, housed and educated on site; staff cost 11-12% of revenue. But staff cost rose 17% in FY26 and 19% in Q1FY27.",
+   "verdict": "Real but getting costlier"
+  },
+  {
+   "source": "Captive green power",
+   "evidence": "62 MW wind, 40 MW solar, 90 MW co-generation: meets most of the textile power need.",
+   "verdict": "Helpful; rivals can copy it"
+  },
+  {
+   "source": "Customer relationships",
+   "evidence": "Sells to retailers in 65 countries; Europe 63% of exports. Customers and their shares are not disclosed. Value per piece fell 6% in Q1FY27, so buyers have pricing power.",
+   "verdict": "Unproven: no disclosure"
+  },
+  {
+   "source": "Brand (FASO)",
+   "evidence": "Launched 2019; revenue never disclosed.",
+   "verdict": "None yet"
+  },
+  {
+   "source": "Sugar and ethanol",
+   "evidence": "Segment EBIT margin 5.1% in FY25 and 8.2% in FY26 on ₹1,795 cr of assets: a return on assets of ~5% before tax.",
+   "verdict": "No moat; regulated, low return"
+  }
+ ],
+ "critiques": [
+  "Five years of flat earnings: EPS was ₹24.47 in FY22 and ₹25.35 in FY26, while net fixed assets rose from ₹1,256 cr (FY21) to ₹2,403 cr. ROCE on Screener's basis fell from 31% to 20%.",
+  "The share price nearly doubled anyway: ₹578 in April 2023 to ₹1,103 on 30-Sep-2026, while EPS went from ₹23.82 (FY23) to ₹25.35 (FY26). The forward P/E went from about 24x to 34-37x. The street's targets assume 13-20% profit growth a year from here, which the last four years did not deliver.",
+  "Garments, the reason for the premium, went backwards in the last two quarters: volume −9.8% in Q4FY26 and −1.1% in Q1FY27, with value per piece down 6% in Q1FY27. Q1FY27's growth came from ethanol and yarn prices.",
+  "Sugar and ethanol take 26% of segment assets and earn a single-digit return. PL Capital values them at 10x EBITDA, 5% of its enterprise value.",
+  "No earnings calls since May 2024, no customer disclosure, no FASO numbers. For a ₹37,700 cr company this is thin.",
+  "The three promoters reduced their holding from 73.75% to 67.52% in two reported sales (about 3.07% in Sep-2024; 3.16% for about ₹1,231 cr in May-2025) and are each paid ₹16.7 cr a year.",
+  "Motilal Oswal, the only broker to publish right after the Q1FY27 results, is Neutral: 'current valuation already factors in low- to mid-teen growth'."
+ ],
+ "gaps": [
+  "No earnings-call transcripts exist for FY25-FY27 (none held since May 2024); management statements are from the annual report and investor presentations only.",
+  "Customer names and concentration, FASO revenue, garment order book and segment-wise capital employed for garments vs yarn are not disclosed.",
+  "Product-line values for Q2FY26 and Q3FY26 and for years before FY25 were not compiled; quarterly segment EBIT margins are partly unread from the Motilal Oswal chart.",
+  "Ethanol procurement prices and the company's allocation for the 2025-26 supply year were not found in a dated source; none is quoted.",
+  "Cotton and yarn price series to 30-Sep-2026: only the ICICI Direct statement to May-2026 was found.",
+  "Named institutional holders at Jun-2026 not read (category totals only).",
+  "Antique (Dec-2025), Sharekhan (Nov-2025) and Avendus Spark (Jul-2026) notes were not read; Business Standard refused our reader (HTTP 403).",
+  "The exact date the FY26 annual report was sent is not recorded; it carries the notice for the AGM of 29-Jul-2026.",
+  "Promoter share sales are as reported by the press from exchange bulk-deal data; the SAST/insider-trading filings were not read."
+ ],
+ "conflicts": [
+  "EBITDA: the company's figure includes other income (FY26 ₹1,401 cr, 20.7%); Screener, the brokers and this report exclude it (₹1,267 cr, 19.1%).",
+  "Garment sales: ₹3,179 cr in the company's presentation vs ₹2,878 cr in the audited product note; the presentation figure appears to include export incentives (₹210 cr) and related income. Ethanol: ₹478 cr (presentation) vs ₹498 cr (accounts). We use the presentation series because it is the only one published quarterly.",
+  "PL Capital's text gives segment multiples of 27x/10x/20x; its table uses 23x/10x/10x. The table reconciles to its ₹1,259 target.",
+  "Trailing P/E: 41.3x on the last four quarters' EPS of ₹26.69 (to Jun-2026); 43.5x on FY26 EPS of ₹25.35."
+ ],
+ "stockEvents": [
+  {
+   "date": "2025-05-21",
+   "event": "Share fell about 7% as three promoters sold 3.16% for about ₹1,231 cr (PTI).",
+   "src": "https://www.theweek.in/wire-updates/business/2025/05/21/dcm96-biz-kprmill-stake-sale.html"
+  },
+  {
+   "date": "2026-05-27",
+   "event": "ICICI Direct note at ₹937 after FY26 results.",
+   "src": "https://www.icicidirect.com/mailcontent/idirect_kprmills_q4fy26.pdf"
+  },
+  {
+   "date": "2026-08-11",
+   "event": "Share rose over 6% intraday to ₹1,152 after Q1FY27 results and the ₹1,225 cr capex plan (Business Today).",
+   "src": "https://www.businesstoday.in/markets/stocks/story/kpr-mill-shares-jump-over-6-after-q1-results-mofsl-sees-limited-upside-548445-2026-08-11"
+  }
+ ]
+}

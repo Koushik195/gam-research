@@ -1,0 +1,76 @@
+{
+ "symbol": "BLUEDART",
+ "asOf": "2026-09-30",
+ "industry": {
+  "size": "India express logistics ~USD 9 bn in FY2025; India logistics market USD 317-380 bn, logistics costs 9-11% of GDP (AR FY26 MD&A, citing industry estimates). Blue Dart's FY25 revenue (Rs5,720 cr, ~USD 0.67 bn) is ~7% of the express estimate (our arithmetic, mixed definitions).",
+  "structure": "Air express is concentrated: Blue Dart is the only operator of a scheduled domestic express freighter network (AR FY26 BRRS: 6 B757 + 2 B737); rivals buy belly space on passenger flights. Ground/surface express and e-commerce are fragmented and price-competitive: listed players include Delhivery, TCI Express and VRL Logistics, alongside unlisted networks and the captive delivery arms of large e-commerce marketplaces (the CFO describes the e-commerce market as 'captive as well as the 3P players', Q1FY27 call).",
+  "drivers": "Auto spare parts and other B2B surface express growing in the high teens; e-commerce surface the fastest product; documents/BFSI cards flat (Q1FY27 call). GST rationalisation (Sep-2025) and the National Logistics Policy/PM Gati Shakti are cited as tailwinds (Jul-2026 presentation).",
+  "src": "AR FY26 MD&A p.149-155; Q1FY27 and Q4FY26 calls"
+ },
+ "peers": {
+  "set": ["CONCOR", "TCI", "VRLLOG", "TCIEXP", "DELHIVERY", "MAHLOG", "ALLCARGO"],
+  "used": ["CONCOR", "TCI", "VRLLOG"],
+  "excluded": {
+   "TCIEXP": "Screener's P/E and EV/EBITDA series for TCI Express are blank before 26-May-2023 (86 empty weekly points in the five-year window), so there is no five-year median (the NESTLEIND precedent). Closest business to Blue Dart's surface express; shown as a sensitivity row on its window since May-2023.",
+   "DELHIVERY": "Loss-making FY21-24 and listed May-2022: no five-year P/E history; trailing P/E up to 922x inside the window (pharma distortion rule).",
+   "MAHLOG": "Losses in FY24 and FY25; trailing P/E up to 663x inside the window (distorted).",
+   "ALLCARGO": "Distorted: EPS fell from Rs9.4 (FY22) to Rs0.05 (FY26); P/E series meaningless (median 4.3x vs 14x now).",
+   "GATI": "Screener returned no company page for GATI (fetch failed); no data."
+  },
+  "note": "LOGISTICS PEER SET (set by BLUEDART, 15-Dec-2026; written at the top of BLUEDART.ctx.js): CONCOR, TCI, VRLLOG used; TCIEXP, DELHIVERY, MAHLOG, ALLCARGO excluded. Three usable names, so no widening is required under the thin-peer rule; sub-sets (with TCI Express on its short window; without CONCOR) are sensitivity rows. Team B fetched DELHIVERY, TCI, TCIEXP, ALLCARGO, MAHLOG and VRLLOG screener.json (CONCOR existed; CONCOR and DELHIVERY are Team A queue names, fetched only as peers).",
+  "src": "Screener.in P/E and EV/EBITDA series to 30-Sep-2026; NSE closes 30-Sep-2026"
+ },
+ "street": {
+  "methodSummary": "Of the two brokers with post-Q1FY27 notes, Motilal Oswal values Blue Dart on EV/EBITDA (15x FY28E standalone EBITDA) and Emkay on a DCF that it states implies 11x FY28E EV/EBITDA and 31x P/E (consolidated). No broker standing on 30-Sep-2026 uses P/E as its method, so EV/EBITDA is our primary method; P/E and DCF are cross-checks.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-08-05", "rating": "Buy", "tp": 6100, "method": "EV/EBITDA", "multiple": "15x", "on": "FY28E (standalone)", "eps": { "FY27E": 159.8, "FY28E": 190.0 }, "revenue": { "FY27E": 6800, "FY28E": 7480 }, "ebitdaMarginPct": { "FY27E": 10.8, "FY28E": 11.5 }, "basis": "standalone (aviation ACMI charges are an operating cost, so EBITDA margins are ~5 points below consolidated)", "thesis": "Q1 revenue +15% (5% above estimate) on GPI and fuel surcharges with volume +7%; margins to improve gradually; market share maintained by premium services; estimates broadly maintained. TP cut from Rs7,900 (Nov-2025).", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/ea9a8cb4_BDE-20260805-MOFSL-RU-PG010.pdf", "published": "2026-08-05" },
+   { "broker": "Emkay Global", "date": "2026-08-06", "rating": "Add", "tp": 5750, "method": "DCF", "multiple": "implied 11x EV/EBITDA, 31x P/E", "on": "FY28E (consolidated; Jun-27 target)", "eps": { "FY27E": 168.4, "FY28E": 187.8, "FY29E": 209.7 }, "revenue": { "FY27E": 6903.8, "FY28E": 7530.7, "FY29E": 8214.5 }, "ebitdaMarginPct": { "FY27E": 16.3, "FY28E": 16.2, "FY29E": 16.2 }, "basis": "consolidated, adjusted (FY26 adds back the Rs44 cr exceptional before tax)", "thesis": "Strong 1Q (EBITDA +34%, margin 15.8%) on GPI, lane corrections and fuel surcharges; a rising surface share could weigh on margins as the mix moves to dense loads; 10%/12% revenue/EBITDA CAGR FY26-29E; FY28-29E PAT raised 7-8%; TP raised from Rs5,450. Long-term averages: 16x EV/EBITDA, 48x P/E.", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/1a913fd3_BDE%20Q1FY27%20Result%20Update_Others.pdf", "published": "2026-08-06" },
+   { "broker": "ICICI Securities", "date": "2025-08-03", "rating": "Buy", "tp": 7330, "pre": true, "stale": true, "method": "n.d.", "thesis": "'Attractive risk reward; margins may have bottomed out' (Q1FY26). No later note found; more than 12 months old on 30-Sep-2026, so not counted.", "src": "https://trendlyne.com/research-reports/stock/208/blue-dart-express-limited", "published": "2025-08-03" },
+   { "broker": "Motilal Oswal", "date": "2025-11-03", "rating": "Buy", "tp": 7900, "pre": true, "method": "EV/EBITDA", "thesis": "Q2FY26: strong margin expansion on volumes and cost optimisation. Superseded by the Aug-2026 note.", "src": "https://trendlyne.com/research-reports/stock/208/blue-dart-express-limited", "published": "2025-11-03" }
+  ],
+  "src": "Broker PDFs as listed; Trendlyne research-report list (titles, dates, targets)"
+ },
+ "consensus": { "note": "Trendlyne shows a consensus target of Rs5,944 'buy' dated 20-Aug-2026 in a search snippet, and S&P Global (via stockanalysis.com) an average of Rs5,805 from 5 analysts dated 31-Jul-2026 (before the Q1 results). Neither page could be read in full, so neither is used; the street median is the two readable post-Q1 targets.", "medianTp": 5925 },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "categories": { "promoters": 75.0, "fii": 3.35, "dii": 14.47, "public": 7.17 },
+  "promoters": "DHL Express (Singapore) Pte Ltd, a Deutsche Post DHL Group company: 1,77,95,950 shares (75.00%); no pledge",
+  "named": { "HDFC Mutual Fund": 8.48, "ICICI Prudential Life Insurance": 2.2, "Derive Trading and group": 2.1, "Kotak Mutual Fund": 1.86, "Canara Robeco Mutual Fund": 1.02, "Vanguard": 1.0, "iShares": 0.55, "Robeco Capital": 0.5, "Bajaj Life": 0.3 },
+  "trend": "Foreign investors fell from 5.5% (Jun-2025) to 3.35% (Jun-2026) while domestic institutions rose from 13.0% to 14.5%; DHL has held 75% since the Nov-2012 offer for sale.",
+  "src": "Jul-2026 investor presentation slide 24 (shareholding 30-Jun-2026); Screener.in shareholding; AR FY26 note 16"
+ },
+ "stockEvents": [
+  { "date": "2026-08-03", "event": "Stock rose ~11% intraday after the Q1FY27 results (PAT +81%)", "src": "https://www.angelone.in/news/stocks/blue-dart-express-share-price-jumps-over-11-on-august-3-2026-as-q1-fy27-net-profit-jumps-81-yoy", "published": "2026-08-03" },
+  { "date": "2026-09-30", "event": "Close Rs4,629, ~10% below the end-July level (Rs5,160) with no company announcement in September besides the AGM", "src": "NSE bhavcopy; Screener weekly prices" }
+ ],
+ "moat": [
+  { "source": "Own freighter network", "evidence": "Only scheduled domestic express freighter fleet (6 B757 + 2 B737, 500+ t a night, 8 stations); pallet utilisation 85-90%; lets Blue Dart promise overnight metro-to-metro transit that belly-space rivals cannot time-guarantee.", "verdict": "Strong" },
+  { "source": "Brand and B2B relationships", "evidence": "Premium price player (CFO); 70%+ of organised document express; auto, pharma and BFSI customers who pay for time-critical delivery; DHL's international network behind it.", "verdict": "Strong" },
+  { "source": "Pricing power", "evidence": "Annual GPI of ~4-5% realised net and fuel surcharges pass through ATF/diesel; but realisation per kg fell from Rs44.8 (FY23) to Rs42.7 (FY26) as the mix moved to heavier ground loads, and the EBITDA margin fell from 22.7% (FY22) to 15.5% (FY26).", "verdict": "Moderate" },
+  { "source": "Scale in ground/e-commerce", "evidence": "~12-13% of outsourced e-commerce; ground 40% of revenue; rivals (Delhivery, TCI Express, VRL) are large and price hard; Blue Dart chooses not to chase volume.", "verdict": "Weak" },
+  { "source": "Cost position", "evidence": "Aircraft fuel Rs359 cr and commercial airlift Rs271 cr a year; owned/leased hubs; high fixed cost means margins swing with volume (quarterly 13.6-17.4% in FY26).", "verdict": "Moderate" }
+ ],
+ "critiques": [
+  "Growth is mostly price: Q1FY27 shipments +2% and tonnage +7% against revenue +15%; when fuel prices fall, surcharges fall too.",
+  "The mix is moving to ground and e-commerce, where yield per kg is a fraction of air (CFO: middle-mile cost ratio ~1:5) and competition is fiercest; Emkay expects this to weigh on margins.",
+  "Margins have halved from FY22 and only recovered to ~15.5% in FY25-26; Q1FY27's 15.8% has a seasonal and fuel-timing element.",
+  "Leases make EBITDA flattering: ~Rs349 cr a year of lease cash (principal + interest) sits below EBITDA; lease liabilities rose from Rs807 cr to Rs942 cr in FY26.",
+  "DHL controls 75% and many inter-company flows (international servicing, aircraft lease, IT, a Rs200 cr loan); minority holders depend on arm's-length pricing.",
+  "Air express growth (~2.6% volume in Q1FY27) is slow; documents/BFSI no longer grow."
+ ],
+ "governance": { "flag": "AMBER", "why": "Professional, audited (Deloitte), DHL-controlled; AMBER for the size of related-party flows with the parent, a thin independent board after the chairman's resignation (Apr-2026), and limited segment disclosure." },
+ "gaps": [
+  "Revenue, volume and margin by product (air/ground, B2B/B2C) are not disclosed except as rounded mixes on calls.",
+  "Quarterly tonnage for FY25 and Q1-Q2FY26 only rounded (broker notes); Q2FY26 derived.",
+  "FY23-FY24 tonnage from Emkay's exhibit (rounded to '000 t), not from the annual reports.",
+  "Broker notes other than MOSL and Emkay after Q1FY27 could not be found or read; Univest (undated blog) cites ICICI Securities Neutral Rs5,200 and JM Financial Neutral Rs5,500 - not verified, not used.",
+  "Credit ratings: ICRA withdrew in May-2025; the India Ratings update (Mar) could not be read.",
+  "Consolidated exceptional items for FY20-22 (we use the standalone amounts from AR FY25; they do not enter our valuation window).",
+  "No brand-royalty line to DHL is disclosed; we do not assume one."
+ ],
+ "conflicts": [
+  "Q1FY27 consolidated EBITDA margin: Emkay 15.8% (consolidated, incl. aviation) vs MOSL 10.3% (standalone). Both right on their bases; we use consolidated.",
+  "FY26 adjusted EPS: Emkay Rs122.8 (adds back the full Rs44 cr pre-tax exceptional) vs MOSL Rs119.7 (standalone, tax-effected); ours Rs118.2 (consolidated, exceptional after tax at 25.17%).",
+  "Q1FY27 PAT: the company's call says Rs87 cr (standalone Rs86.7 cr); consolidated is Rs88.5 cr."
+ ]
+}

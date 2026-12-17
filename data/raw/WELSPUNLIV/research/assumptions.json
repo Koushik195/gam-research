@@ -1,0 +1,273 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Welspun Living (consolidated, Rs crore). One consolidated segment, built from business lines in `lineBuild` (net sales by business from the company's presentations, plus other operating income); WELSPUNLIV.val.js syncs the build into the segment growth and WELSPUNLIV.ctx.js checks it against the model. EBITDA is operating profit before other income (Screener basis; the company's EBITDA adds other income of Rs70-150 cr). Net profit and EPS are to owners on the post-buyback share count of 94.47 cr (WELSPUNLIV.patch.js); minorities (~Rs8 cr a year) sit in the tax line. Valued on EV/EBITDA on Sep-28E less net debt (incl. leases) at Sep-27E and minorities at book.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "consol",
+   "name": "Home textiles and flooring (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 9399,
+   "growth": [
+    15.2649,
+    10.5917,
+    9.0195
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    11.3,
+    12.5,
+    13
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = the business-line build in lineBuild (filled by WELSPUNLIV.val.js).",
+   "_marginWhy": "Operating margin before other income (Screener): 14.6% (FY22), 9.3% (FY23), 14.1% (FY24), 12.3% (FY25), 8.4% (FY26) and 11.5% in Q1FY27 (6.3% at the trough in Q2FY26). Guidance (13-Aug-2026): 'low teens' for FY27 on the company's basis, which includes ~0.8 points of other income, moving 'towards 15%' over the next year. Against that: gross margin fell 246 bp in Q1 on cotton, fibre and crude; Q2 is hit by the Vapi flood; the US duty is 10% where it was nil before March 2025 and is shared with customers; the RoSCTL rebate is extended only to Dec-2026. FY27E 11.3% (Q1 11.5%, a weaker Q2, ~12% in H2); FY28E 12.5%; FY29E 13.0%, below the 14.1% of FY24, the last year without a tariff. MOFSL has 11.9% / 13.2% for FY27-28E."
+  }
+ ],
+ "lineBuild": {
+  "_why": "Net sales by business excluding other operating income (Q4FY26 presentation p.11 for FY26; Q1FY27 presentation p.9). 'Other' = revenue from operations less the five lines: export incentives, scrap and reconciling items (11.4% of the lines in FY26, 10.2% in Q1FY27).",
+  "otherPct": [
+   10.5,
+   10.5,
+   10.5
+  ],
+  "lines": [
+   {
+    "key": "htB2B",
+    "name": "Home textiles: B2B (private label for retailers)",
+    "fy26": 5880.7,
+    "growth": [
+     19,
+     10,
+     8
+    ],
+    "_why": "FY26 -11% on the 50% US duty; Q1FY27 +31% YoY as volumes came back and the duty fell to 10%. Q2 is hit by the Vapi flood (bed linen); management guides to utilisation near 80% for the year (bath 83%, bed 60% in Q1). FY27E +19% takes the line to Rs7,000 cr, ~6% above FY25's Rs6,600 cr; then +10% and +8% as UK orders build under the FTA and the US pillow plants ramp (US$60 mn target for FY27)."
+   },
+   {
+    "key": "htBranded",
+    "name": "Home textiles: branded (Christy, Spaces, Welspun, licences, e-commerce)",
+    "fy26": 1450,
+    "growth": [
+     15,
+     14,
+     13
+    ],
+    "_why": "Rs1,158 cr branded + Rs292 cr e-commerce in FY26 (-7% together). Q1FY27 branded +26%; domestic consumer business +21%; Christy +16%. Management wants double-digit growth and Rs1,000 cr from the domestic business."
+   },
+   {
+    "key": "adv",
+    "name": "Advanced textiles (spunlace, needle-punch, wet wipes)",
+    "fy26": 421.9,
+    "growth": [
+     3,
+     8,
+     8
+    ],
+    "_why": "FY26 -16%; flat in Q1FY27; spunlace at 48% utilisation, wet wipes at 18%."
+   },
+   {
+    "key": "flooring",
+    "name": "Flooring (B2B and branded)",
+    "fy26": 683.7,
+    "growth": [
+     3,
+     10,
+     10
+    ],
+    "_why": "FY26 -15% (B2B -23% on US tariffs and West Asia logistics; branded +18%). Q1FY27: B2B -8%, branded +14%; plant at 40% utilisation. Management is shifting to soft flooring and to Australia, New Zealand and Canada and speaks of Rs1,000 cr; we assume a slow recovery."
+   }
+  ],
+  "revenue": [
+   10834,
+   11981,
+   13062
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener's basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  450,
+  550,
+  550
+ ],
+ "_capexWhy": "FY26 capex Rs472 cr; FY27 guidance Rs400-500 cr (modernisation, automation, the Rs121 cr Anjar debottlenecking). No FY28 guidance by 30-Sep-2026; the MD said the company 'will not hesitate' to add towel capacity (bath linen is at 83%). We assume Rs550 cr a year in FY28-29E. A large towel expansion would be on top of this.",
+ "depRateOnGrossBlock": 4.7,
+ "_depWhy": "FY26 depreciation Rs394 cr on an average gross block of Rs8,303 cr = 4.75%; Q1FY27 Rs100 cr. 4.7% gives ~Rs418 / 442 / 468 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "A net borrower on Screener's basis (borrowings incl. leases Rs2,315 cr against cash and investments Rs1,039 cr at Mar-26); other income is built directly.",
+ "otherIncome": [
+  90,
+  80,
+  90
+ ],
+ "_otherIncomeWhy": "AR FY26 other income Rs68.8 cr (FY25 Rs152.2 cr, which carried larger treasury and exchange gains); Screener shows Rs49 cr for FY26 because it nets the Rs19 cr Labour Code charge. Q1FY27 Rs34 cr. Cash and investments were Rs1,027 cr at Mar-26 before the Rs252 cr buyback. FY27E Rs90 cr (Q1 plus ~Rs19 cr a quarter); FY28E Rs80 cr; FY29E Rs90 cr as cash builds: ~7% on ~Rs1,000-1,200 cr plus small items.",
+ "interest": [
+  135,
+  120,
+  110
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Rs217 cr (FY25), Rs161 cr (FY26), Rs34 cr in Q1FY27, on Rs1,802 cr of borrowings and Rs512 cr of leases at Mar-26. Net debt falls with free cash flow; the lease interest stays.",
+ "taxRate": [
+  26.3,
+  26,
+  25.9
+ ],
+ "_taxWhy": "Tax plus minorities as % of PBT (the engine has no minority line). Tax was 25.9% of PBT in FY26 and 26.4% in Q1FY27; minorities Rs8.45 cr in FY26 (2.9% of a depressed PBT) and ~Rs2 cr a quarter. ~25.2% tax plus Rs8-9 cr of minorities.",
+ "payout": [
+  45.5,
+  15,
+  15
+ ],
+ "_payoutWhy": "FY27E includes the Rs252 cr tender buyback completed in June 2026 (1.44 cr shares at Rs175): buyback plus ~Rs10 cr of dividend is 45.5% of FY27E profit. This is how the cash leaves the model; the share count is already post-buyback. The dividend itself is small (Rs0.10 a share for FY26, ~5% of profit). FY28-29E 15%: the company returned Rs278 cr in August 2024 and Rs252 cr in June 2026 through buybacks, about one every two years; MOFSL also assumes 15%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 12.5,
+  "fadeCapexPctTo": 4.5,
+  "depPctOfSales": 3.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity ~12.8% (beta ~1.05 for an export cyclical with three customers-worth of concentration); debt is under 10% of capital at the 30-Sep price (net debt Rs1,276 cr incl. leases against a market value of ~Rs21,500 cr) at ~6% after tax, so WACC is ~12.2%; beta 0.95 gives 12.2%.",
+  "_tgWhy": "Bottom of the house 5-6% range: a mature product sold mostly to US retailers.",
+  "_fadeGrowthWhy": "Revenue growth fades from 9% to 7%: revenue grew 5.7% a year over FY20-FY26.",
+  "_fadeMarginWhy": "12.5%: between the FY22-FY26 average on Screener's basis (11.7%) and the 13% we assume for FY29E; the company's own 'normalised' aim is 15%+ including other income.",
+  "_fadeCapexWhy": "Capex ~4.5% of revenue (FY22-FY26 average 4.9%; depreciation ~3.5%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The India-US trade agreement lands at or below the current 10%, the UK and EU agreements bring large new programmes, cotton settles and the RoSCTL rebate is renewed: margins reach the 15% management aims for (14.5% on Screener's basis by FY29E), and the market pays the stock's own forward median with the sector move:",
+   "fadeMarginTo": 14,
+   "segments": {
+    "consol": {
+     "growthDelta": 2,
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The US duty on India goes back up (15-18% was discussed under the trade agreement) or rivals get better terms, retailers push the cost back, cotton stays high and the RoSCTL rebate lapses after December 2026: margins stay near FY25-26 levels (10-11%), and the stock trades at its lower-quartile multiple:",
+   "fadeMarginTo": 10.5,
+   "segments": {
+    "consol": {
+     "growthDelta": -4,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Consolidated EBITDA (home textiles and flooring)",
+    "seg": "consol",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 14.5,
+     "bull": 14.5,
+     "bear": 11
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value on the share count of the day + net debt incl. leases on Screener's basis + minorities at book; forward EBITDA before other income; no year is a trough under the rule: FY23 and FY26 EBITDA were 55% and 58% of the prior three-year peak, just above the 50% line): median 12.36x, × the textile set's move vs five-year medians (KPR Mill +15.6%, Vardhman Textiles +14.4%, Trident −21.4%, Arvind +40.6%, Filatex India +18.8%; median +15.6%; Welspun Living itself, RSWM and Indo Rama excluded) = 14.28x → 14.5x (bull 14.5x; bear 11x = 25th percentile 9.4x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (incl. leases; cash and investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and investments",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities at book (Mar-2026)",
+    "adj": {
+     "base": -61,
+     "bull": -61,
+     "bear": -61
+    },
+    "metricLabel": "Non-controlling interests, AR FY26 balance sheet: Rs60.76 cr",
+    "note": "Welspun Captive Power Generation (~23% outside), Welspun Global Brands (~2%), Christy companies (~2%). At book, as ULTRACEMCO / AMBUJACEM do."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Welspun Living: MOFSL 12x FY28E EV/EBITDA, Jefferies 14x one-year-forward EV/EBITDA (Arihant uses P/E, our cross-check). Sep-28E EBITDA × 14.5x, less net debt incl. leases at Sep-27E and minorities at book. Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value on the share count of the day + net debt incl. leases on Screener's basis + minorities at book; forward EBITDA before other income; no year is a trough under the rule: FY23 and FY26 EBITDA were 55% and 58% of the prior three-year peak, just above the 50% line): median 12.36x, × the textile set's move vs five-year medians (KPR Mill +15.6%, Vardhman Textiles +14.4%, Trident −21.4%, Arvind +40.6%, Filatex India +18.8%; median +15.6%; Welspun Living itself, RSWM and Indo Rama excluded) = 14.28x → 14.5x (bull 14.5x; bear 11x = 25th percentile 9.4x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21.5,
+      "bull": 21.5,
+      "bear": 13
+     },
+     "why": "Cross-check: own one-year-forward P/E since Apr-2021 on EPS to owners (FY23, FY26 left out as trough years): median 18.9x, × the textile set's P/E move vs five-year medians (+14.5%): 21.5x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at 12.2%, terminal growth 5%, margin fading to 12.5%, less net debt."
+    }
+   ]
+  }
+ }
+}

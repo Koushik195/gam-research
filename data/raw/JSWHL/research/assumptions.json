@@ -1,0 +1,237 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research drivers for JSW Holdings, consolidated, Rs crore. Two income blocks: dividends received (almost all JSW Steel) and interest and fees (loans to JSW group companies). The target is a sum of the parts at market and audited book values less one holding-company discount, so these forecasts matter only for the P/B cross-check and the statements.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "div",
+   "name": "Dividends received",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 51.94,
+   "growth": [
+    150.3,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "divRev",
+    "revenue": "divRev",
+    "adjEbitda": "divRev"
+   },
+   "_why": "JSW Steel declared Rs7.10 a share for FY26 (record date 7-Jul-2026): Rs128.8 cr on 18.14 crore shares, plus ~Rs1 cr from Jindal Steel and Jindal Stainless. FY27E Rs130 cr. We hold Rs7.10 flat for FY28-29E: JSW Steel paid Rs7.30, Rs2.80 and Rs7.10 for FY24-FY26 and has no fixed policy.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "No costs are charged to this block."
+  },
+  {
+   "key": "lend",
+   "name": "Interest and fees from group companies",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 127.51,
+   "growth": [
+    7,
+    8,
+    8
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "lendRev",
+    "revenue": "lendRev",
+    "adjEbitda": "lendRev"
+   },
+   "_why": "Interest on Rs1,342 cr of loans to JSW group companies (Mar-26) at ~9.5%, plus pledge and advisory fees. Q1FY27 revenue Rs34.6 cr, +15% on a year ago (Rs32.2 cr of it interest). The company pays no dividend, so each year's profit is lent again: loans grow ~8% a year.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Costs are shown separately below."
+  }
+ ],
+ "unallocated": [
+  18,
+  19,
+  20
+ ],
+ "_unallocLabel": "Staff, CSR and other costs",
+ "_unallocWhy": "FY26 Rs14.0 cr (staff Rs10.4 cr for three employees, CSR Rs1.9 cr). Q1FY27 Rs5.7 cr. Rs18 cr in FY27E, rising Rs1 cr a year.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  0.01,
+  0.01,
+  0.01
+ ],
+ "_capexWhy": "Office equipment only: gross block rose from Rs0.03 cr to Rs0.05 cr in FY26 (Screener); we assume Rs1 lakh a year.",
+ "depRateOnGrossBlock": 16,
+ "_depWhy": "FY26 depreciation Rs0.63 lakh (FY26 annual report, standalone and consolidated P&L) on average gross block of Rs0.04 cr = 16%. Immaterial; kept non-zero so the Excel capex/depreciation ratio does not divide by zero.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury line includes Rs35,849 cr of equity investments, which earn dividends (modelled above), not a cash yield.",
+ "otherTreasury": {
+  "base": -2841,
+  "_why": "Moves the deferred tax on fair-value gains (Rs4,183 cr) and the group loans (Rs1,345 cr) out of working capital, so forecast cash flow is not distorted by them; neither is a working-capital item."
+ },
+ "otherIncome": [
+  16,
+  20,
+  22
+ ],
+ "_otherIncomeWhy": "Share of profit of the two associates (mostly Sun Investments): FY26 Rs25.1 cr, FY25 Rs21.1 cr; Q1FY27 Rs3.1 cr. Shown net of exceptional items as Screener does.",
+ "interest": [
+  0,
+  0,
+  0
+ ],
+ "_interestWhy": "No borrowings.",
+ "taxRate": [
+  23.5,
+  23.5,
+  23.5
+ ],
+ "_taxWhy": "25.17% on operating profit; associates' share is after tax. FY26 effective 22.0%.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend in any year shown (FY15-FY26).",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "JSW Steel reaches our Rs1,320 target and the discount stays at its 30-Sep-2026 level of 68%.",
+   "segments": {
+    "div": {
+     "growthDelta": 5
+    },
+    "lend": {
+     "growthDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "JSW Steel holds its 30-Sep-2026 price and the discount returns to 78%, its median before the late-2024 re-rating (Jun-2021 to Sep-2024).",
+   "segments": {
+    "div": {
+     "growthDelta": -20
+    },
+    "lend": {
+     "growthDelta": -4
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "JSW Steel: 7.42% stake at market",
+    "adj": {
+     "base": 22737,
+     "bull": 23945.1,
+     "bear": 22737
+    },
+    "metricLabel": "18.14 crore shares x Rs1,253.4 (NSE close, 30-Sep-2026); bull at our Rs1,320 JSW Steel target",
+    "note": "FY26 annual report note 8. 50.44 lakh of these shares were pledged for group loans at Mar-2026."
+   },
+   {
+    "name": "Other listed shares at market",
+    "adj": {
+     "base": 533.2,
+     "bull": 533.2,
+     "bear": 533.2
+    },
+    "metricLabel": "Jindal Steel 36.86 lakh, Jindal Stainless 13.59 lakh, Nalwa Sons 25,014 shares at 30-Sep-2026 closes",
+    "note": "FY26 annual report note 8."
+   },
+   {
+    "name": "Unquoted shares, preference shares and associates at Mar-26 book",
+    "adj": {
+     "base": 14968.3,
+     "bull": 14968.3,
+     "bear": 14968.3
+    },
+    "metricLabel": "Fair value of promoter-group private companies Rs10,992 cr + OPJ Trading preference shares Rs2,826 cr + associates Rs1,146 cr + funds Rs5 cr",
+    "note": "Audited 31-Mar-2026 values; no later figure was public."
+   },
+   {
+    "name": "Loans to group companies and other net assets",
+    "adj": {
+     "base": 1344.7,
+     "bull": 1344.7,
+     "bear": 1344.7
+    },
+    "metricLabel": "Loans Rs1,345 cr (with interest due) less small payables, Mar-26",
+    "note": "No borrowings. Deferred tax not deducted."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -28895.7,
+     "bull": -27738.1,
+     "bear": -30874.9
+    },
+    "metricLabel": "Discount x look-through value (base 73%, bull 68%, bear 78%)",
+    "note": "Median of JSW Holdings' own discount at 22 quarter-ends since Jun-2021 (see Valuation)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Almost all the value is shares in other companies. No broker covers the stock; we use the house holding-company method."
+    },
+    {
+     "key": "pb",
+     "name": "P/B on consolidated book",
+     "method": "pb",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.25,
+      "bull": 0.45,
+      "bear": 0.2
+     },
+     "why": "Own median price to next year-end book since Apr-2021, with the 75th and 25th percentiles as bull and bear. Book already counts the holdings at fair value after deferred tax, but stops at Mar-26 prices."
+    }
+   ]
+  }
+ }
+}

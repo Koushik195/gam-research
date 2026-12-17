@@ -1,0 +1,49 @@
+// Cera Sanitaryware report, part 5b: the valuation chapter (tables built in CERA.part5.js).
+const X = require('./CERA.ctx2');
+const P5 = require('./CERA.part5');
+const { F, V, n0, n1, n2, pc, pc1, price, mv, HA, FM, POST12, POST25, sector, sectorEv, dr5, P, PEERS, EXCL, EXTRA, shortName, MULT, ALT, epsSep, tpAt, evMed, evMULT, evNow, ebitdaSep28,
+  rating, ST, medTp, ASOF_TXT, medByFy, own5, tpUnrounded, upUnrounded, house, sepNow, fwdNow } = X;
+const { sens, derivation, sd, ourAt, exHigh } = P5;
+const mb = Object.values(medByFy).map(n1);
+
+const valuation = {
+  id: 'valuation', nav: 'Valuation', kicker: 'Valuation', title: `Valuation: ${MULT.base}x Sep-28E EPS gives {{dcf.tp|inr}}; the market pays ${n1(sepNow)}x`,
+  blocks: [
+    { h: 'How the street values Cera' },
+    { p: 'We use the street\'s method so our target is comparable: P/E on the earnings the market will look at in September 2027 (Sep-28E: half FY28E, half FY29E). The "At our EPS" column applies each broker\'s multiple to our Sep-28E EPS.' },
+    { exhibit: { type: 'table', title: 'How the street values the stock', head: ['Broker', 'Rating', 'Target (₹)', 'Method', 'Multiple', 'On', 'At our EPS (₹)', 'Thesis'], wide: [7], rows: [
+      ...ST.map(s => [`${s.broker} (${sd(s.date)})${s.current ? '' : ' – superseded or stale'}`, s.rating, n0(s.tp), s.method || 'n.d.', s.multiple || '–', s.on || '–', s.multiple ? ourAt(s) : '–', s.thesis]),
+      { hl: true, cells: ['**GAM Research**', `**${rating}**`, '**{{dcf.tp|num}}**', '**P/E**', `**${MULT.base}x**`, '**Sep-28E**', '**{{dcf.tp|num}}**', 'A cash-rich bathware brand at a de-rated price; the call rests on the margin returning to 14-14.5%, which Q1FY27 did not show'] },
+    ], source: 'PL Capital, Motilal Oswal and BOB Capital (reports read); ICICI Securities (Trendlyne listing only); Anand Rathi (Business Standard broker-tips file); n.d. = not disclosed.' } },
+    { h: `Our target multiple: ${MULT.base}x, and why` },
+    { exhibit: { type: 'table', title: 'Deriving the multiple (house rule, PLAYBOOK §4 and §7c)', head: ['Yardstick', 'Evidence', 'What it implies'], wide: [1], rows: derivation, source: `Screener.in weekly prices and EPS to ${ASOF_TXT}; peers' weekly P/E from Screener.in scaled to the 30-Sep close; GAM estimates for FY27-28E EPS` } },
+    { callout: `**Regime-break flag (house rule for re-ratings and de-ratings).** Cera's forward P/E medians by forward year were ${mb[0]}x and ${mb[1]}x for dates in FY22-FY23, ${mb[2]}x and ${mb[3]}x for dates from Apr-2023 to Mar-2025, and ${mb[4]}x and ${mb[5]}x since. The middle two years look high because the earnings the market was paying for did not arrive: FY25 EPS rose 4% and FY26 EPS fell 17%. They lift the since-2021 median to ${n1(FM.median)}x. Unlike Havells or Astral, Cera's own de-rating (${pc1(own5)} against its five-year trailing median) is about the same as its peers' (${pc1(sector)}), so the sector-move rule is not turning a stock-specific fall into upside here. The window does matter, though: on the last 12 months the same method gives ${ALT.post12}x (₹${tpAt(ALT.post12)}), since April 2025 ${ALT.post25}x (₹${tpAt(ALT.post25)}), and without the Apr-2023 to Mar-2025 dates ${exHigh}x (₹${tpAt(exHigh)}): all three are HOLD. We think those lower values are the more believable guide to what the market will pay while the margin is unproven; the base multiple needs the market to pay again for growth it has twice been disappointed on. We publish the rule's answer (${MULT.base}x, still below the street's 30x) and show the others next to it.` },
+    { pair: [
+      { type: 'line', title: `Forward P/E: ${n1(FM.median)}x median since 2021, ${n1(house.at(-1)[1])}x in Sep-2026`, unit: 'Price ÷ next full-year EPS (x)', x: house.map(x => x[0]), series: [{ name: 'Forward P/E', values: house.map(x => x[1]), fmt: 'x', thin: true }], labels: 'last', yearTicks: true, yearStep: 1, lines: [{ v: FM.median, text: `Median: ${n1(FM.median)}x` }, { v: MULT.base, text: `Our multiple: ${MULT.base}x`, color: '#cf8f1f' }], source: 'Screener.in prices and reported EPS; GAM estimates FY27-28E' },
+      { type: 'hbar', title: 'Target and cross-checks vs the share price', unit: '₹ per share (base case)', x: ['P/E (target)', 'EV/EBITDA', 'DCF', 'Street median target', 'Share price'], series: [{ name: 'Value', values: [Math.round(mv('pe').value), Math.round(mv('ev').value), Math.round(mv('dcf').value), Math.round(medTp), Math.round(price)], fmt: 'inr' }], labels: 'all', highlight: 'P/E (target)', source: 'GAM Research' },
+    ] },
+    { exhibit: { type: 'table', title: 'Target price and cross-checks', head: ['Method', 'Role', 'Basis', 'Multiple', 'Value / share (₹)', 'vs target', 'Bull (₹)', 'Bear (₹)'], rows: [
+      ['**P/E**', '**Target**', `Sep-28E EPS ₹${n2(epsSep.base)}`, `${MULT.base}x (bull ${MULT.bull}x, bear ${MULT.bear}x)`, '**{{dcf.blend.methods.0.value|num}}**', '–', '{{scen.bull.blend.methods.0.value|num}}', '{{scen.bear.blend.methods.0.value|num}}'],
+      ['EV/EBITDA', 'Cross-check', `Sep-28E EBITDA ₹${n0(ebitdaSep28)} cr plus net cash`, `${evMULT.base}x (bull ${evMULT.bull}x, bear ${evMULT.bear}x)`, '{{dcf.blend.methods.1.value|num}}', pc(mv('ev').vsTarget), '{{scen.bull.blend.methods.1.value|num}}', '{{scen.bear.blend.methods.1.value|num}}'],
+      ['DCF', 'Cross-check', 'FCFF FY28-42E, Ke {{dcf.ke|n1}}%, g 6%', '–', '{{dcf.blend.methods.2.value|num}}', pc(mv('dcf').vsTarget), '{{scen.bull.blend.methods.2.value|num}}', '{{scen.bear.blend.methods.2.value|num}}'],
+      { hl: true, cells: ['**12-month target (rounded)**', '', '', '', '**{{dcf.tp|inr}}**', '{{dcf.upside|chg}} vs CMP', '{{scen.bull.tp|inr}}', '{{scen.bear.tp|inr}}'] },
+    ], source: `GAM Research. Before rounding to the nearest ₹5 the P/E value is ₹${n1(tpUnrounded)} (${pc1(upUnrounded)}); the rating does not turn on the rounding.` } },
+    { callout: `**What the cross-checks tell us.** EV/EBITDA (${evMULT.base}x Sep-28E EBITDA plus net cash) gives ₹${n0(mv('ev').value)}, ${pc(mv('ev').vsTarget)} vs the target: ${evMULT.base}x is Cera's ${n1(evMed)}x one-year-forward EV/EBITDA median since 2021, moved by the peers' ${pc1(sectorEv)} five-year EV/EBITDA move; the stock is at ${n1(evNow)}x our FY28E EBITDA. It values the cash at face value, so it confirms that the P/E target is not inflated by treasury gains. The DCF gives ₹${n0(mv('dcf').value)} at an ${n1(V.ke)}% cost of equity and 6% terminal growth, ${pc((mv('dcf').value / price - 1) * 100)} vs the share price: with a 14.5% margin and growth fading to 9%, the cash flows support roughly today's price, not the target. So the relative methods say the stock is cheap against its own and its peers' history; the DCF says it is fairly priced on what the business earns. The gap is the price of believing the margin recovery.` },
+    { exhibit: { type: 'table', title: 'Views we did not put in the base (sensitivity rows only)', head: ['View', 'What it changes', 'Value / share (₹) and rating'], wide: [0, 1], rows: sens, source: 'GAM Research. Per PLAYBOOK §7c, own moves, sub-windows, peer sub-sets and street multiples are shown, not blended into the base multiple.' } },
+    { exhibit: { type: 'table', title: 'Scenarios', head: ['Scenario', 'Target', 'vs CMP', 'What has to happen'], wide: [3], rows: [
+      ['**Bull**', '{{scen.bull.tp|inr}}', '{{scen.bull.upside|chg}}', `{{as.scenarios.bull.narrative}} Multiple ${MULT.bull}x (no sector move).`],
+      { hl: true, cells: ['**Base (GAM)**', '{{dcf.tp|inr}}', '{{dcf.upside|chg}}', `Revenue {{F.sales.0|num}} / {{F.sales.1|num}} / {{F.sales.2|num}} cr; EBITDA margin {{F.ebitdaMargin.0|pct}} → {{F.ebitdaMargin.2|pct}}; ${MULT.base}x Sep-28E EPS.`] },
+      ['**Bear**', '{{scen.bear.tp|inr}}', '{{scen.bear.upside|chg}}', `{{as.scenarios.bear.narrative}} Multiple ${MULT.bear}x (25th percentile, with the sector move).`],
+    ], source: 'GAM Research' } },
+    { h: 'The DCF cross-check in detail' },
+    { exhibit: { type: 'table', title: 'DCF summary', head: ['', '₹ crore / ₹ per share'], rows: [
+      ['Present value of FY28-42E free cash flow', '{{dcf.pvExplicit|num}}'], ['Present value of terminal value', '{{dcf.pvTv|num}}'], ['Enterprise value', '{{dcf.ev|num}}'],
+      ['Net cash at Mar-27E', '{{dcf.netCash|num}}'], ['Equity value', '{{dcf.equity|num}}'], ['Value per share (Mar-27)', '{{dcf.perShare|num}}'],
+      { hl: true, cells: ['**12-month DCF value (rolled forward 6 months at Ke)**', '**₹{{dcf.blend.methods.2.value|num}}**'] }, ['Terminal value share of EV', '{{dcf.tvShare|pct}}'],
+    ], source: 'GAM Research. Net cash, so the cost of equity is the discount rate.' } },
+    { exhibit: { type: 'table', title: 'DCF value sensitivity (₹): cost of equity down the side, terminal growth across', grid: 'dcf.sens.grid', rowsRef: 'dcf.sens.waccs', colsRef: 'dcf.sens.gs', corner: 'Ke / g', source: 'GAM Research' } },
+    { exhibit: { type: 'table', title: 'Listed building-materials peers', head: ['Company', 'Market value (₹ cr)', 'FY26 revenue (₹ cr)', 'EBITDA margin', 'P/E (x)', 'vs 5-yr median', 'EV/EBITDA (x)', 'ROE'], rows: PEERS.map(p => [p.symbol === 'CERA' ? '**Cera Sanitaryware**' : shortName(p.symbol) + (EXCL.includes(p.symbol) ? ' (excluded)' : EXTRA.includes(p.symbol) ? ' (not in set)' : ''), n0(p.mcapCr), n0(p.revenue), p.ebitdaMargin != null ? p.ebitdaMargin + '%' : '–', p.pe != null ? n1(p.pe) : '–', dr5[p.symbol] != null ? pc(dr5[p.symbol]) : 'n.a.', p.evEbitda != null ? n1(p.evEbitda) : '–', p.roe != null ? p.roe + '%' : '–']), source: `Screener.in (Cera standalone); trailing multiples scaled to the ${ASOF_TXT} close. Excluded from the sector move: Cera (self), Prince Pipes and Greenlam (trough earnings), Greenpanel (FY26 loss). Hindware Home Innovation, the closest product peer, made losses in FY25-26 and is shown for reference only.` } },
+  ],
+};
+
+module.exports = { street: P5.street, valuation };

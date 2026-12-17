@@ -1,0 +1,332 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Sapphire Foods India (consolidated, Rs crore), standalone: the merger into Devyani International (177 Devyani shares per 100 Sapphire shares, appointed date 1-Apr-2026) was still awaiting CCI and NCLT approval on 30-Sep-2026, so Sapphire is forecast and valued as a going concern on the house rule; the swap value is a cross-check (ACC / Ambuja precedent). FY26 (Mar-2026) is the base year. Two parts: India (the standalone company: KFC and Pizza Hut India) and Sri Lanka and Maldives (consolidated less standalone), each with revenue growth and EBITDA margin after Ind AS 116 (rent excluded), on Screener's basis. India revenue is built from KFC stores x revenue per store plus Pizza Hut (businessLines), checked in SAPPHIRE.ctx.js. Minorities are negligible (25.26% of the Maldives subsidiary, negative book value) and are ignored.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "segments": [
+  {
+   "key": "india",
+   "name": "India (KFC and Pizza Hut)",
+   "driverLabel": "Revenue",
+   "base": 2624.54,
+   "growth": [
+    13.4,
+    11.8,
+    11.4
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    16.2,
+    16.8,
+    17.3
+   ],
+   "marginLabel": "EBITDA (after Ind AS 116; standalone)",
+   "hist": {
+    "driver": "indiaRev",
+    "revenue": "indiaRev",
+    "adjEbitda": "indiaEbitda"
+   },
+   "_why": "India (standalone) revenue +7.1% in FY26 (Rs2,451 cr to Rs2,625 cr: KFC +11.0% on 73 net new stores with SSSG ~+1%, Pizza Hut -7.1% with SSSG ~-9%); Q1FY27 +14.5% (KFC +17.2% with SSSG +5%, Pizza Hut +3.0% with SSSG +1%). Built from KFC stores (60-80 net adds a year guided; we assume 70 / 70 / 75) x revenue per average store (+2.5% / +2% / +2%: SSSG 4-5% less dilution from new stores, which open at 80-85% of the system average) plus Pizza Hut (+2% / +3% / +4%: about seven new stores in calendar 2026, SSSG just positive) and other operating income.",
+   "_marginWhy": "India EBITDA margin (standalone, post-Ind AS) 18.7% in FY24, 17.0% in FY25, 15.2% in FY26 (KFC SSSG negative from FY24 to H1FY26, Pizza Hut restaurant margin from +4.9% to -3.3%); Q1FY27 16.5% vs 14.9% a year earlier (KFC restaurant margin 16.9%, +1.2 points, despite LPG inflation; Pizza Hut -3.6%). We assume 16.2% / 16.8% / 17.3%: KFC restaurant margin moving towards management's 18% on positive SSSG, lower discounts and the ~2% price increase, held back by Pizza Hut losses and gas and wage inflation. No merger synergies (merger not approved by 30-Sep-2026)."
+  },
+  {
+   "key": "intl",
+   "name": "Sri Lanka and Maldives",
+   "driverLabel": "Revenue",
+   "base": 500.78,
+   "growth": [
+    13,
+    11,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    14.5,
+    15,
+    15.3
+   ],
+   "marginLabel": "EBITDA (after Ind AS 116; consolidated less standalone)",
+   "hist": {
+    "driver": "intlRev",
+    "revenue": "intlRev",
+    "adjEbitda": "intlEbitda"
+   },
+   "_why": "Revenue outside India +16.2% in FY26 (Rs431 cr to Rs501 cr; Sri Lanka restaurant sales Rs501 cr, SSSG 11-14% in LKR every quarter); Q1FY27 +15.9% (+14% in LKR, SSSG +9%, one net new store). Management guides high-single-digit store additions. We assume +13% / +11% / +10% in rupees with SSSG slowing from double digits and no further currency gain.",
+   "_marginWhy": "EBITDA margin outside India (post-Ind AS, consolidated less standalone) 12.0% (FY24), 14.1% (FY25), 15.1% (FY26); Q1FY27 11.1% vs 12.4% a year earlier (minimum-wage revision, energy and food inflation; restaurant margin 12.0%, -0.7 point). Management expects a gradual recovery over the next two quarters. We assume 14.5% / 15.0% / 15.3%."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Consolidation difference",
+ "_unallocWhy": "EBITDA outside India is consolidated less standalone, so the two parts add to the company's EBITDA by construction.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based payment (Rs16.0 cr in FY26, AR employee-benefits note) is inside segment EBITDA; the array is kept at zero for the Excel model.",
+ "businessLines": {
+  "_why": "India revenue = KFC (average stores x revenue per average store) + Pizza Hut + other. FY26: KFC restaurant sales Rs2,113.6 cr on 538.5 average stores (502 to 575) = Rs3.925 cr per store; Pizza Hut Rs506.5 cr; other Rs4.4 cr (standalone revenue less the two brands: other operating income).",
+  "kfcStoresMar25": 502,
+  "kfcStoresMar26": 575,
+  "kfcRevFY26": 2113.6,
+  "netAdds": [
+   70,
+   70,
+   75
+  ],
+  "revPerStoreGrowth": [
+   2.5,
+   2,
+   2
+  ],
+  "phRevFY26": 506.5,
+  "phGrowth": [
+   2,
+   3,
+   4
+  ],
+  "otherRevFY26": 4.44,
+  "otherGrowth": [
+   5,
+   5,
+   5
+  ]
+ },
+ "capex": [
+  460,
+  505,
+  550
+ ],
+ "_capexWhy": "Cash capex plus lease principal, because reported EBITDA excludes rent (DEVYANI / JUBLFOOD treatment). Cash capex (PPE and intangibles) Rs264.9 cr (FY25), Rs319.7 cr (FY26, 89 net new stores plus refurbishment, technology and franchise fees); management expects a similar amount in FY27 (Q4FY26 call). A new KFC costs Rs2.1-2.2 cr and a Pizza Hut Rs1.35-1.4 cr before franchise fees. We assume Rs320 / 350 / 380 cr. Lease principal Rs113.6 cr (FY25), Rs127.1 cr (FY26); we assume Rs140 / 155 / 170 cr.",
+ "depRateOnGrossBlock": 10.4,
+ "_depWhy": "FY26 depreciation and amortisation Rs392.1 cr (PPE Rs185.2 cr, intangibles Rs28.6 cr, right-of-use Rs178.4 cr) = 11.2% of average gross block (Screener, incl. right-of-use assets). Q1FY27 depreciation Rs97.4 cr (Q3-Q4FY26 ran at Rs101-102 cr a quarter). 10.4% of the average gross block gives FY27E ~Rs417 cr; the engine never retires assets, so a rate a little below history keeps depreciation near 11.8% of revenue (12.5% in FY26).",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "otherIncome": [
+  24,
+  26,
+  28
+ ],
+ "_treasuryWhy": "The model's net treasury is negative (lease liabilities Rs1,412 cr and borrowings Rs6 cr against Rs171 cr of cash, mutual funds and term deposits at Mar-2026), so no yield is applied; interest on deposits is in the fixed other income.",
+ "_otherIncomeWhy": "Company other income Rs37.2 cr (FY25) and Rs28.0 cr (FY26: interest on deposits Rs9.3 cr, interest unwinding on security deposits Rs6.8 cr, mutual-fund gains Rs4.6 cr, write-backs Rs4.3 cr, gains on lease terminations Rs2.1 cr); Screener's line nets exceptional items against it (FY26 Rs4 cr after Rs24.0 cr of merger and Labour Code charges). Q1FY27 Rs5.7 cr on Screener (Rs4.8 cr in the presentation). We assume Rs24 / 26 / 28 cr and no exceptional items: the Q1 run-rate, a little below FY26 because mutual-fund balances were run down.",
+ "interest": [
+  132,
+  144,
+  157
+ ],
+ "_interestLabel": "Finance cost (mostly lease interest)",
+ "_interestWhy": "FY26 Rs122.8 cr = lease interest Rs120.2 cr + interest on loans and other Rs2.6 cr; Q1FY27 Rs31.9 cr (Rs128 cr annualised). Lease interest grows ~8-9% a year with the store base (Rs130 / 142 / 155 cr); bank debt is almost nil (Rs5.6 cr at Mar-2026), other interest Rs2 cr.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "25.2% (the Indian corporate rate; MOSL uses the same). Q1FY27 tax was 13% of PBT (Rs2.1 cr on Rs16.2 cr) and FY26 a credit; with profits this thin the effective rate swings from quarter to quarter. Minorities (Maldives) are negligible and ignored.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend since listing.",
+ "capexBuild": {
+  "_why": "Engine capex = cash capex + lease principal (checked in SAPPHIRE.ctx.js).",
+  "cash": [
+   320,
+   350,
+   380
+  ],
+  "leasePrincipal": [
+   140,
+   155,
+   170
+  ]
+ },
+ "rentBuild": {
+  "_why": "Rent under Ind AS 116 = lease principal + lease interest (cash), used to translate our post-Ind AS EBITDA (Screener basis) into the pre-Ind AS (after-rent) 'adjusted EBITDA' the street values. FY26: principal Rs127.1 cr + interest Rs120.2 cr = Rs247.3 cr, against Screener EBITDA less adjusted EBITDA of Rs235.4 cr (Rs473.6 cr less Rs238.2 cr): 95.2% of the cash lease payments (the company adds security-deposit interest to EBITDA, and some lease items are accounted differently). FY25: Rs223.3 cr cash vs Rs215.2 cr (96.4%). We deduct 95.2% of forecast lease payments.",
+  "leasePrincipal": [
+   140,
+   155,
+   170
+  ],
+  "leaseInterest": [
+   130,
+   142,
+   155
+  ],
+  "pnlShare": 0.952,
+  "fy26": {
+   "leasePrincipal": 127.1,
+   "leaseInterest": 120.2
+  },
+  "fy25": {
+   "leasePrincipal": 113.6,
+   "leaseInterest": 109.6
+  }
+ },
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 9.5,
+  "depPctOfSales": 9.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Beta 0.85 gives 11.6%, which we use as the discount rate: a WACC of ~11.6% with lease liabilities at ~17% of enterprise value (cost of equity ~12.5%, after-tax cost of leases ~7%). The engine discounts at one rate, so beta is set to land on the WACC (PLAYBOOK §7); the same rate as DEVYANI and JUBLFOOD.",
+  "_tgWhy": "Eating out is under-penetrated in India and KFC is the fastest-growing Yum! brand there. 5.5%, mid-range of the house 5-6% (same as DEVYANI).",
+  "_fadeGrowthWhy": "Revenue growth fades from ~11% in FY29E to 8% by FY42E.",
+  "_fadeMarginWhy": "EBITDA (after Ind AS 116) edges from 17.0% (FY29E) to 18% (FY23-FY24 were 17.8-19.0%): operating leverage at KFC, partly absorbed by Pizza Hut and by wage, rent and aggregator costs.",
+  "_fadeCapexWhy": "Capex incl. lease principal fades from ~12.5% of revenue (FY29E) to 9.5% (cash capex ~6%, lease principal ~3.5%); depreciation incl. right-of-use 9.5% long run (12.5% in FY26)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "KFC SSSG holds at 5-6% and daily sales per store climb back above Rs125k, taking KFC restaurant margin past 18%; Pizza Hut returns to a positive restaurant margin under one franchisee; Sri Lanka keeps double-digit growth.",
+   "segments": {
+    "india": {
+     "growthDelta": 2.5,
+     "marginDelta": 0.9
+    },
+    "intl": {
+     "growthDelta": 3,
+     "marginDelta": 0.5
+    }
+   },
+   "fadeMarginTo": 19.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "KFC SSSG slips back to zero as the value offers lose their pull and aggregators and new chicken chains take share; Pizza Hut keeps losing money; gas, wage and rent inflation hold India margins at FY26 levels; Sri Lanka slows on wage and food costs.",
+   "segments": {
+    "india": {
+     "growthDelta": -3,
+     "marginDelta": -1
+    },
+    "intl": {
+     "growthDelta": -4,
+     "marginDelta": -1.5
+    }
+   },
+   "fadeMarginTo": 16.5
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "India EBITDA at the group EV/EBITDA",
+    "seg": "india",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E India EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 12,
+     "bull": 12.5,
+     "bear": 10
+    },
+    "note": "Post-Ind AS EBITDA (Screener basis); lease liabilities are in the net cash line. Multiple derived in the valuation chapter (one group multiple)."
+   },
+   {
+    "name": "Sri Lanka and Maldives EBITDA at the group EV/EBITDA",
+    "seg": "intl",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA outside India × the same multiple",
+    "multiple": {
+     "base": 12,
+     "bull": 12.5,
+     "bear": 10
+    },
+    "note": "Same multiple as India: the multiple is derived on the consolidated history, which has always included Sri Lanka."
+   },
+   {
+    "name": "Net cash at Sep-28E (model: cash and investments less borrowings incl. leases)",
+    "netCash": true,
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-28E + ½ Mar-29E",
+    "note": "Mar-26: cash, mutual funds and term deposits Rs171 cr − lease liabilities Rs1,412 cr − borrowings Rs6 cr = −Rs1,246 cr."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Primary: the street values Sapphire on EV/EBITDA; India and Sri Lanka at one group multiple derived from the stock's own forward EV/EBITDA since April 2022 and the QSR peers' move over the same window; lease liabilities counted as debt."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 78.5,
+      "bull": 93.5,
+      "bear": 63.5
+     },
+     "why": "Cross-check only: Sapphire's own P/E history is unusable (EPS near zero or negative), so its thin earnings are tested at Jubilant FoodWorks' derived forward P/E."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF (lease principal treated as capex), discount rate 11.6%, terminal growth 5.5%."
+    }
+   ]
+  }
+ },
+ "otherTreasury": {
+  "base": 100.1,
+  "_why": "Term deposits reported inside other financial assets (Rs70.0 cr current + Rs30.05 cr over 12 months; AR FY26 consolidated note 6). Margin money pledged with banks and government bodies (Rs27.7 cr) and security deposits with landlords are left out. With cash Rs68.1 cr and mutual funds Rs3.1 cr, liquid funds were Rs171 cr at Mar-2026."
+ }
+}

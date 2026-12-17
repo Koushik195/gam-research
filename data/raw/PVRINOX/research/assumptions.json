@@ -1,0 +1,311 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for PVR INOX (consolidated, Rs crore; FY26 = base year, continuing operations). One segment (cinema exhibition). The segment's 'EBITDA' is EBITDA BEFORE Ind AS 116 and before other income (rent charged as an expense: the basis the company presents and every broker values); the fixed lease rent that Ind AS 116 moves out of expenses is added back in the 'unallocated' line (a negative cost), so model EBITDA, depreciation, finance cost and profit are on the reported (Screener) basis. Revenue is built from admissions x average ticket price, admissions x food-and-beverage spend per head, advertising, convenience fees and other operating income (businessLines), and costs from a 29%-of-revenue variable cost plus fixed costs (costBuild); both are checked in PVRINOX.ctx.js. Shares are the 9.613 cr left after the buyback settled on 24-Sep-2026 (PVRINOX.patch.js) and the Rs300 cr paid is taken out of treasury (otherTreasury).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "segments": [
+  {
+   "key": "cinema",
+   "name": "Cinema exhibition",
+   "driverLabel": "Revenue",
+   "base": 6646.2,
+   "growth": [
+    8.335,
+    8.182,
+    6.816
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    14.608,
+    15.54,
+    15.757
+   ],
+   "marginLabel": "EBITDA before Ind AS 116 and other income (rent as an expense)",
+   "hist": {
+    "driver": "cinRev",
+    "revenue": "cinRev",
+    "adjEbitda": "preEbitda"
+   },
+   "_why": "FY26 revenue +16.6% (admissions +9.6% to 150.1 mn, ATP +8.1% to Rs280, SPH +9.5% to Rs147) after -6.7% in FY25; Q1FY27 +11.9% (admissions +7.6%, ATP +7.5%, SPH +8.8%, advertising -2.1%, convenience fees +28.7%, other operating income -36.5% on lower film-distribution income). FY27-29E is built from admissions +5% / +4% / +3% (about 80 net new screens a year, +4.5%, most of them FOCO or asset-light and in smaller towns; occupancy held near FY26's 26%), ATP +4% / +4% / +3.5%, SPH +5% / +4.5% / +4%, advertising +4% / +8% / +8%, convenience fees +12% / +8% / +7% and other operating income -10% / +5% / +5%. Standing broker estimates for FY27E revenue: Rs7,139 cr (ICICI Direct), Rs7,151 cr (Motilal Oswal), Rs7,416 cr (PL); FY28E Rs8,010-8,178 cr.",
+   "_marginWhy": "EBITDA before Ind AS 116 and other income: 11.7% (FY24), 6.9% (FY25), 13.1% (FY26: Rs871.6 cr); Q1FY27 12.9% (Rs209.5 cr) vs 7.1% a year earlier. Costs before Ind AS 116 were Rs5,774.6 cr in FY26: variable costs (film hire and food) 29.0% of revenue, fixed costs excluding film distribution Rs3,528.9 cr (+4.8%; rent Rs1,305.5 cr, common-area charges Rs377.3 cr, staff Rs706.3 cr, power Rs380.9 cr, other Rs758.9 cr) and film distribution and print costs Rs316.0 cr. We hold variable costs at 29.0% and grow fixed costs 7% / 6.5% / 6.5% (Q1FY27 +6.9%: wage revisions, rent escalation, new screens) and distribution costs with distribution income: 14.6% / 15.5% / 15.8%. Brokers: Motilal Oswal 12.8% / 15.5% / 15.4%, PL 14.1% / 15.7%, ICICI Direct 14.5% / 15.5%, JM Financial 16.9% / 17.0% / 17.6%.",
+   "_buildWhy": "Growth and margin are the outputs of businessLines and costBuild (admissions x ticket price, admissions x food spend, advertising, fees; variable costs 29% of revenue, fixed costs and distribution costs grown separately), kept to three decimals so the line build and the model agree to the crore."
+  }
+ ],
+ "unallocated": [
+  -1291,
+  -1343,
+  -1396
+ ],
+ "_unallocLabel": "Ind AS 116: lease rent taken out of expenses (negative = adds to EBITDA)",
+ "_unallocWhy": "The Ind AS 116 effect on expenses (fixed lease rent that is capitalised) was Rs1,098.0 cr (FY24), Rs1,164.4 cr (FY25), Rs1,223.8 cr (FY26: +5.1%) and Rs319.0 cr in Q1FY27 (+5.9%). We grow it 5.5% / 4% / 4%: contractual escalations, with most new screens on FOCO or asset-light terms that carry little or no fixed rent. Reported EBITDA = EBITDA before Ind AS 116 + this line.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based payment is inside EBITDA; the array is kept at zero for the Excel model.",
+ "businessLines": {
+  "_why": "FY26 (Q4FY26 presentation): tickets Rs3,530.1 cr, food and beverages Rs2,088.4 cr, advertising Rs463.6 cr, convenience fees Rs241.0 cr, other operating income Rs323.1 cr (of which film distribution Rs222.4 cr) = Rs6,646.2 cr. ATP and SPH are quoted gross of GST: net ticket revenue was 84.0% of admissions x ATP and net F&B revenue 94.6% of admissions x SPH in FY26; both ratios are held.",
+  "fy26": {
+   "tickets": 3530.1,
+   "fnb": 2088.4,
+   "ads": 463.6,
+   "convenience": 241,
+   "otherOperating": 323.1,
+   "admitsMn": 150.1,
+   "atp": 280,
+   "sph": 147
+  },
+  "admitsGrowth": [
+   5,
+   4,
+   3
+  ],
+  "atpGrowth": [
+   4,
+   4,
+   3.5
+  ],
+  "sphGrowth": [
+   5,
+   4.5,
+   4
+  ],
+  "adsGrowth": [
+   4,
+   8,
+   8
+  ],
+  "convenienceGrowth": [
+   12,
+   8,
+   7
+  ],
+  "otherOperatingGrowth": [
+   -10,
+   5,
+   5
+  ]
+ },
+ "costBuild": {
+  "_why": "Costs before Ind AS 116 = 29.0% of revenue (film hire and food; FY26 Rs1,929.7 cr) + fixed costs excluding film distribution (FY26 Rs3,528.9 cr) + film distribution and print costs (FY26 Rs316.0 cr).",
+  "variablePct": 29,
+  "fixedFy26": 3528.9,
+  "fixedGrowth": [
+   7,
+   6.5,
+   6.5
+  ],
+  "distributionFy26": 316,
+  "distributionGrowth": [
+   -10,
+   5,
+   5
+  ]
+ },
+ "capex": [
+  830,
+  980,
+  1080
+ ],
+ "_capexWhy": "Cash capex plus net new lease liabilities, because lease liabilities sit in the model's net debt (MEDPLUS / ABLBL / BLUEDART treatment). Cash capex Rs333.5 cr (FY25), Rs254.2 cr (FY26: 93 screens opened, 55% of them capital-light); management guides about Rs350 cr for FY27 (cut from Rs400 cr) for 90-100 gross screens plus more renovation. We assume Rs350 / 380 / 400 cr. Net new leases (new leases less liabilities reversed on exits) were Rs231.2 cr in FY25 and Rs385.9 cr in FY26, while lease liabilities fell 4-5% a year; we assume Rs480 / 600 / 680 cr, which keeps the fall at about 4% a year as old leases come up for renewal (leaseBuild).",
+ "capexBuild": {
+  "_why": "Engine capex = cash capex + net new lease liabilities (checked in PVRINOX.ctx.js).",
+  "cash": [
+   350,
+   380,
+   400
+  ],
+  "netNewLeases": [
+   480,
+   600,
+   680
+  ]
+ },
+ "leaseBuild": {
+  "_why": "Lease liabilities roll: opening + net new leases + interest - the Ind AS 116 rent taken out of expenses (the cash rent and rebates). FY26: Rs6,283.8 cr + 385.9 + 583.3 - 1,223.8 - 12.0 (Zea Maize) = Rs6,017 cr against a reported Rs6,020.5 cr. Interest at 9.46% of the average liability (FY26: Rs582.1 cr on Rs6,152 cr). The primary valuation adds the Sep-28E liability back to the model's net debt, so it does not depend on this roll; the reported-basis cross-check does.",
+  "mar26": 6020.5,
+  "netNewLeases": [
+   480,
+   600,
+   680
+  ],
+  "interest": [
+   557,
+   538,
+   518
+  ],
+  "ratePct": 9.46
+ },
+ "depRateOnGrossBlock": 6.4,
+ "_depWhy": "FY26 depreciation and amortisation Rs1,270.4 cr (right-of-use assets Rs801.6 cr, other assets Rs468.8 cr) = 6.7% of the average gross block on Screener (which includes right-of-use assets and goodwill); Q1FY27 Rs314.5 cr (Rs1,258 cr annualised). 6.4% gives FY27E about Rs1,258 cr. The engine never retires assets, so depreciation then rises about 5% a year (Rs1,316 cr and Rs1,381 cr), a little faster than the lease book suggests: a conservative bias in EPS, none in the EV/EBITDA target.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "otherIncome": [
+  140,
+  145,
+  155
+ ],
+ "_treasuryWhy": "The model's net treasury is negative (lease liabilities Rs6,020.5 cr and borrowings Rs758.6 cr against Rs596.7 cr of cash and deposits at Mar-2026), so no yield is applied; interest on deposits is in the fixed other income.",
+ "_otherIncomeWhy": "Company other income (continuing operations) was Rs183.5 cr in FY26: Rs96.4 cr before Ind AS 116 (interest on deposits and tax refunds, write-backs, miscellaneous) and Rs87.1 cr of Ind AS 116 items (liabilities written back when leases end, interest unwinding on security deposits), which are lumpy (Rs46 cr in Q4FY26, Rs6.0 cr in Q1FY27). Screener's FY26 line (Rs292 cr) also nets the Rs195.2 cr gain on the sale of Zea Maize (4700BC), the Rs48.3 cr Labour Code charge and the discontinued business. Q1FY27 was Rs26.1 cr (Rs20.1 cr + Rs6.0 cr). We assume Rs100 / 105 / 115 cr before Ind AS 116 plus Rs40 cr a year of Ind AS 116 items, and no exceptional items. That is below the trailing twelve months (about Rs165 cr on the same clean basis) because the lease write-backs of H2FY26 are not assumed to repeat and Rs300 cr of cash left in the buyback.",
+ "interest": [
+  637,
+  588,
+  558
+ ],
+ "_interestLabel": "Finance cost (mostly lease interest)",
+ "_interestWhy": "FY26 Rs732.8 cr = lease interest Rs582.1 cr + interest on borrowings and other Rs150.7 cr; Q1FY27 Rs164.5 cr (Rs141.1 cr + Rs23.4 cr) with gross debt down to Rs550.9 cr at June 2026 from Rs1,490.8 cr at March 2025. Lease interest Rs557 / 538 / 518 cr (9.46% of the average lease liability, leaseBuild); other interest Rs80 / 50 / 40 cr as the remaining term loans are repaid (Motilal Oswal assumes Rs85.5 cr for FY27E).",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "25.2% (the Indian corporate rate; Q1FY27 25.4%; brokers use 25%). FY26's 13% is low because the gain on the sale of Zea Maize was taxed at about 10%. Cash tax will be lower for a while: a deferred tax asset of Rs318.7 cr on carried-forward losses and unabsorbed depreciation stood at Mar-2026 (AR FY26 note 7); the model does not take credit for it.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend since FY20: the standalone retained-earnings deficit was Rs1,424 cr at Mar-2026, and (per Kotak Securities, 8-Sep-2026) no dividend can be paid until accumulated losses are eliminated. Capital is returned through buybacks instead (Rs300 cr in Sep-2026); we assume no further buyback.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 6.5,
+  "fadeMarginTo": 32,
+  "fadeCapexPctTo": 14,
+  "depPctOfSales": 15,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Beta 0.85 gives 11.6%, which we use as the discount rate: a cost of capital of about 11.6% with lease liabilities at roughly a third of enterprise value (cost of equity ~13.4% on a beta of 1.15, after-tax cost of leases ~7%). The engine discounts at one rate, so beta is set to land on that rate (PLAYBOOK section 7); the same rate as our other lease-heavy consumer reports (SAPPHIRE, DEVYANI).",
+  "_tgWhy": "5%, the bottom of the house 5-6% range: India's box office has grown 7-8% a year over a decade (Ormax, in the company's presentation), but shorter streaming windows are a structural risk to admissions.",
+  "_fadeGrowthWhy": "Revenue growth fades from 6.8% in FY29E to 6.5% (ticket and food prices 4%, admissions 2-3%).",
+  "_fadeMarginWhy": "Reported EBITDA margin (after Ind AS 116) fades from 32.5% (FY29E) to 32%: FY24 29.6%, FY26 31.5%; operating leverage is offset by rent escalation.",
+  "_fadeCapexWhy": "Capex incl. net new leases fades from 13% of revenue (FY29E) to 14%: cash capex ~5% and new leases ~9%, the level at which lease liabilities stop shrinking relative to revenue. Depreciation incl. right-of-use 15% of revenue long run (19% in FY26)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The film slate stays strong for three years (occupancy 28-29%), advertising recovers to its pre-merger share of revenue, and smart screens add admissions without fixed rent, so fixed costs are spread over more revenue.",
+   "segments": {
+    "cinema": {
+     "growthDelta": 3,
+     "marginDelta": 2
+    }
+   },
+   "fadeMarginTo": 33.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "A weak slate like FY25 returns for part of the period (occupancy back to 23-24%), streaming windows shorten again and advertising stays flat; fixed costs keep rising 6-7% a year.",
+   "segments": {
+    "cinema": {
+     "growthDelta": -4,
+     "marginDelta": -3.5
+    }
+   },
+   "fadeMarginTo": 29.5
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Cinema EBITDA before Ind AS 116 at the derived EV/EBITDA",
+    "seg": "cinema",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA before Ind AS 116 and other income (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 8,
+     "bull": 12,
+     "bear": 7.5
+    },
+    "note": "The street's basis: rent is an expense, so lease liabilities are not debt. Multiple derived in the valuation chapter and set by PVRINOX.val.js."
+   },
+   {
+    "name": "Net debt incl. lease liabilities at Sep-28E (model)",
+    "netCash": true,
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-28E + ½ Mar-29E",
+    "note": "Model: cash and deposits less borrowings and lease liabilities. Mar-26: Rs596.7 cr - Rs758.6 cr - Rs6,020.5 cr, less Rs300 cr paid in the Sep-2026 buyback."
+   },
+   {
+    "name": "Add back: lease liabilities at Sep-28E (not debt on the street's basis)",
+    "adj": {
+     "base": 5462.5,
+     "bull": 5462.5,
+     "bear": 5462.5
+    },
+    "note": "Lease liabilities forecast at Rs5,561.5 cr (Mar-28E) and Rs5,363.5 cr (Mar-29E) in leaseBuild. Parts 2 and 3 together are cash less borrowings: the net cash before leases."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA before Ind AS 116",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Primary: every broker that discloses a method values PVR INOX on EV/EBITDA before Ind AS 116 (rent as an expense, lease liabilities left out of net debt). The multiple is derived from the stock's own forward EV/EBITDA since April 2024 and the consumer-discretionary peers' move over the same window."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA, reported (leases as debt)",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 5.5,
+      "bull": 7.5,
+      "bear": 5
+     },
+     "why": "Cross-check on the house treatment for lease-heavy businesses: reported EBITDA (after Ind AS 116) with lease liabilities in net debt, at a multiple derived the same way on that basis."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF (net new leases treated as capex, lease liabilities as debt), discount rate 11.6%, terminal growth 5%."
+    }
+   ]
+  }
+ },
+ "otherTreasury": {
+  "base": -297.3,
+  "_why": "Cash, bank balances and deposits were Rs596.7 cr at Mar-2026 on the company's definition (incl. deposits in other financial assets) against Rs594 cr on Screener (cash Rs592 cr + investments Rs2 cr): +Rs2.7 cr. Less the Rs300 cr paid in the buyback settled on 24-Sep-2026 (Rs299.99 cr before costs). Net: -Rs297.3 cr. Engine side-effect: the same line enters the working-capital ratio (2.4% of revenue without the buyback, 6.9% with it); see gaps in deep.json."
+ }
+}

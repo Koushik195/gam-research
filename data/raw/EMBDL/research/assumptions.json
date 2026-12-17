@@ -1,0 +1,263 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research drivers for Embassy Developments, consolidated, Rs crore. Revenue is booked only when a home is handed over, so FY27-FY29E revenue is the handover of projects sold years ago, not the Rs4,631 cr of homes sold in FY26. The target is a net asset value (present value of project cash flows less debt) times the stock's own price-to-NAV multiple; these forecasts feed only the P/B cross-check and the statements.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "prop",
+   "name": "Property sales recognised (handovers)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Gross margin",
+   "base": 1626.12,
+   "growth": [
+    -29,
+    65,
+    42
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    12,
+    28,
+    32
+   ],
+   "hist": {
+    "driver": "propRev",
+    "revenue": "propRev",
+    "adjEbitda": "propGross"
+   },
+   "_why": "FY27E Rs1,150 cr: Q1FY27 revenue was Rs217 cr in total; handovers due in FY27 are One 09 Phase 1 in Gurugram (occupancy certificate received in Q1), Paradiso (sold for about Rs200 cr) and more Golf City towers, plus sales from Rs422 cr of completed stock. FY28E Rs1,900 cr: Embassy Edge and Embassy East Avenue (target completion FY28). FY29E Rs2,700 cr: Embassy Verde (FY29) and the rest of Golf City. The company does not disclose contract value by project; these are our estimates from area and sold receivables. The FY26 launches (Citadel, Greenshore, Eden, Verde 2) complete from FY31.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "FY26 gross margin was about 1% because the old Indiabulls stock was marked up to fair value in the merger accounts, so little profit is left to book on it. Projects from the Embassy side (Edge, East Avenue, Verde at Embassy Springs) sit at historical land cost; we assume 28-32% on them, well below the 53% cash surplus margin management quotes, because interest is added to project cost."
+  },
+  {
+   "key": "other",
+   "name": "Other operating revenue (maintenance, rent, fees)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 105.71,
+   "growth": [
+    14,
+    12,
+    11
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "otherRev",
+    "revenue": "otherRev",
+    "adjEbitda": "otherGross"
+   },
+   "_why": "FY26 Rs106 cr: maintenance of common areas Rs54 cr, consultancy Rs19 cr, facility rent Rs8 cr, brokerage and fees. Grows with completed stock and development-management fees (10% of revenue on the Juhu and Sky Terraces projects).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Costs are in employee and other expenses below."
+  }
+ ],
+ "unallocated": [
+  620,
+  650,
+  680
+ ],
+ "_unallocLabel": "Employee and other expenses",
+ "_unallocWhy": "FY26 Rs598 cr (employees Rs263 cr, other expenses Rs335 cr); Q1FY27 Rs142 cr. Eleven launches are planned in FY27, and selling costs are expensed as incurred while the revenue waits for handover.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  40,
+  40,
+  40
+ ],
+ "_capexWhy": "Offices, sales galleries and equipment. Construction of homes is inventory, not capex.",
+ "depRateOnGrossBlock": 0.85,
+ "_depWhy": "Depreciation was Rs48 cr in FY26 and Rs13 cr in Q1FY27 (Rs52 cr a year) on a fixed-asset block that is mostly goodwill, investment property and land, which are not depreciated.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury line is not meaningful for a developer (see otherTreasury). Interest on cash is in other income.",
+ "otherTreasury": {
+  "base": 7835,
+  "_why": "Engine workaround, not a cash figure. The model scales working capital with revenue, but a developer's inventory (Rs12,433 cr) follows construction, not the revenue booked at handover. Moving inventory and other assets net of liabilities (Rs15,175 cr less cash Rs1,002 cr less other liabilities Rs6,338 cr) out of working capital stops the model inventing cash flows. The engine's net-cash line is therefore not meaningful; the report shows a net-debt table from company figures instead."
+ },
+ "otherIncome": [
+  95,
+  90,
+  90
+ ],
+ "_otherIncomeWhy": "Interest on about Rs1,200 cr of cash and deposits at 6.5% (Rs78 cr) plus small items. FY26 other income was Rs173 cr, of which Rs79 cr was old provisions written back, Rs29 cr interest on an advance to a promoter-group company and Rs8 cr gains on investments: about Rs86 cr before those. Q1FY27 was Rs25 cr.",
+ "interest": [
+  480,
+  440,
+  400
+ ],
+ "_interestWhy": "FY26 Rs549 cr charged to profit; Q1FY27 Rs119 cr. Average cost of debt about 14% (Q1FY27 call); Blackstone's Rs700 cr accrues at 18%. The promoter's Rs363 cr (about 16%) is to be repaid from the warrant money within six months of allotment, and management plans to refinance in March-April 2027. More interest is capitalised as debt moves from completed to under-construction projects.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "No tax is charged in loss years (the engine books no credit on losses).",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend since at least FY16; losses and 14% debt rule one out.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Management's own cost estimate holds (selling and overhead cost 5.3% of sales value, not 8%), the company refinances and the discount rate falls to 12%, and the stock trades at the upper quartile of its price-to-NAV range (1.55x). Handovers come 5% faster with better margins.",
+   "segments": {
+    "prop": {
+     "growthDelta": 5,
+     "marginDelta": 4
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Selling prices come in 10% below management's plan with costs unchanged, and the market stops paying a premium to NAV (1.0x). Handovers slip and margins are lower.",
+   "segments": {
+    "prop": {
+     "growthDelta": -8,
+     "marginDelta": -4
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Completed stock and older ongoing projects",
+    "adj": {
+     "base": 902.5,
+     "bull": 999.1,
+     "bear": 642.1
+    },
+    "metricLabel": "Surplus Rs1,848 cr less selling and overhead cost (8% of sales value) and 25% tax, received over the next 1-4 years, discounted at 13.5%",
+    "note": "Q1FY27 investor update, project surplus table; older projects split from FY26 launches in the Mar-2026 proportions."
+   },
+   {
+    "name": "Projects launched in FY26 (Citadel, Greenshore, Eden, Verde 2, East Business Park Phase 1)",
+    "adj": {
+     "base": 3849.2,
+     "bull": 4255,
+     "bear": 3222.5
+    },
+    "metricLabel": "Surplus Rs10,034 cr, same costs and tax, received over years 1-8 (Citadel completes in FY35)",
+    "note": "Includes Rs3,100 cr of office space on the KIADB land at Kadugodi, where the lease dispute is open."
+   },
+   {
+    "name": "FY27 launch pipeline (nine owned projects, Rs13,300 cr of sales value)",
+    "adj": {
+     "base": 2571.2,
+     "bull": 2885,
+     "bear": 2043.7
+    },
+    "metricLabel": "Surplus Rs7,029 cr, same costs and tax, received over years 2-7",
+    "note": "Not yet launched at 30-Jun-2026; Embassy Origins (Rs4,500 cr) was launched in mid-September 2026."
+   },
+   {
+    "name": "Planned projects (FY28 onwards, Rs23,470 cr of sales value)",
+    "adj": {
+     "base": 2813.9,
+     "bull": 3293.4,
+     "bear": 2130.8
+    },
+    "metricLabel": "Surplus Rs10,772 cr, same costs and tax, received over years 4-10",
+    "note": "No design or approvals yet. Includes Embassy Tech Valley (Rs8,200 cr) and East Business Park Phase 2 (Rs3,600 cr)."
+   },
+   {
+    "name": "Development-management fees",
+    "adj": {
+     "base": 320.3,
+     "bull": 331.8,
+     "bear": 288.2
+    },
+    "metricLabel": "Fees Rs610 cr (10% of Rs6,100 cr of partner projects), after tax, over six years",
+    "note": "Juhu and Sky Terraces projects."
+   },
+   {
+    "name": "Less: net institutional debt",
+    "adj": {
+     "base": -3363,
+     "bull": -3363,
+     "bear": -3363
+    },
+    "metricLabel": "Gross about Rs4,565 cr less cash Rs1,202 cr at 30-Jun-2026",
+    "note": "Average cost about 14%."
+   },
+   {
+    "name": "Less: shareholder debt (Blackstone and promoter)",
+    "adj": {
+     "base": -1063,
+     "bull": -1063,
+     "bear": -1063
+    },
+    "metricLabel": "Blackstone Rs700 cr (18%, accruing) and Embassy group Rs363 cr (about 16%)",
+    "note": "The promoter part is to be repaid from warrants at Rs111.51 that were not yet allotted on 30-Sep-2026."
+   },
+   {
+    "name": "Price-to-NAV multiple: premium",
+    "adj": {
+     "base": 2412.4,
+     "bull": 4036,
+     "bear": 0
+    },
+    "metricLabel": "NAV x (multiple - 1): base 1.40x, bull 1.55x, bear 1.00x",
+    "note": "Own median P/NAV on weekly closes, Oct-2025 to Sep-2026 (1.45x) x realty peers' P/B move over the same window (-3.3%)."
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Net asset value (NAV)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "The street values developers on NAV (Motilal Oswal on Godrej Properties and Prestige, Jul-Aug 2026). No named broker covers Embassy. Reported profit says little because revenue is booked at handover."
+    },
+    {
+     "key": "pb",
+     "name": "P/B on Sep-28E book",
+     "method": "pb",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.95,
+      "bull": 1.25,
+      "bear": 0.85
+     },
+     "why": "Own median price to next year-end book since 1-Apr-2025 (the first year after the merger) x the realty peers' P/B move over the same window. Book includes Rs2,516 cr of goodwill."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Aditya Birla Lifestyle Brands, Rs crore, STANDALONE basis (Screener; the consolidated page has only two annual columns and a basis swap is not carried into the Excel model). The 100% subsidiary ABGL (factory) added Rs40.8 cr of PBT in FY26 but standalone was above consolidated in FY25 and Q1FY27, so standalone is a fair proxy; brokers quote consolidated. FY26 is the last reported year; Q1FY27 (Jun-2026, reported 1-Aug-2026) is the last quarter known on 30-Sep-2026. Leases (Ind AS 116) are counted as debt: Screener's borrowings (Rs2,904 cr at Mar-26) = bank debt Rs719.6 cr + lease liabilities Rs2,184.4 cr; EBITDA is after Ind AS 116 (rent on capitalised leases excluded); new right-of-use assets are in the capex line, so net debt incl. leases moves correctly in the forecast (BLUEDART precedent). 122.05 cr shares (the engine implies 122.7 cr from Screener's rounded EPS; stated in the report). No minorities.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "_note": "Business-line cross-check on the consolidated management segments (Q4PPT slide 13; Q1PPT slide 10). ABLBL.ctx.js checks that the sum, scaled to the standalone base (FY26 standalone Rs8,373 cr vs consolidated Rs8,396 cr), reproduces model revenue within 1%.",
+  "base": {
+   "fy": "FY26",
+   "lifestyle": 7154,
+   "emerging": 1282,
+   "elimination": -40,
+   "standaloneToConsolidated": 0.9973
+  },
+  "lifestyleGrowth": [
+   9,
+   8.5,
+   8
+  ],
+  "_lifestyleWhy": "FY26 +8% (retail LTL 8%); Q1FY27 +10% (retail +9%, LTL 7%, e-commerce +20%, wholesale weak on primary timing). Management: net 150-200 stores in FY27 on a ~3,000-store Lifestyle network (+5-6% area) and 7-8% steady-state LTL. We take 9% for FY27E (some LTL fade in H2 as 3-4% cost inflation and small price increases meet softer wallets) and 8-8.5% after.",
+  "emergingGrowth": [
+   17,
+   16,
+   15
+  ],
+  "_emergingWhy": "Q1FY27 +19% (Reebok and innerwear in high-teens, American Eagle lower); FY26 +2% reported but +8% excluding Forever 21 (closed). Reebok targets 40-50 stores a year; innerwear added ~1,500 counters in FY26.",
+  "elimGrowth": [
+   10,
+   10,
+   10
+  ]
+ },
+ "revenueGrowth": [
+  10,
+  9.5,
+  9.1
+ ],
+ "_revenueWhy": "From the segment build (checked in ABLBL.ctx.js): FY27E +10.0%, FY28E +9.5%, FY29E +9.1%. Q1FY27 +11% (standalone +11.4%); management aims at 'sustained double-digit growth'. Brokers: MOSL +8.3%/+8.2%/+7.5%, HSIE +12.0%/+12.0%/+11.4% (consolidated). FY25-26 grew 7%.",
+ "ebitdaMargin": [
+  15.9,
+  16.2,
+  16.5
+ ],
+ "_marginWhy": "Screener basis (revenue less operating costs; no other income), standalone: FY25 15.6%, FY26 15.7%, Q1FY27 15.0% (Q1FY26 14.1%; Q1 is the seasonally weakest quarter). FY26 carried Rs178.6 cr of legal and professional fees (FY25 Rs97.8 cr: demerger and listing year) and a Rs44.6 cr FX loss. FY27E 15.9%: operating leverage and Emerging Business margins (Q1FY27 4.3% vs 1.9%) offset 3-4% cost inflation in H2 (gross margin -155 bp in Q1); +30 bp a year after as Emerging Business scales. MOSL (consolidated): 16.2/16.5/16.8%.",
+ "capex": [
+  1050,
+  1100,
+  1150
+ ],
+ "_capexWhy": "Cash capex plus new right-of-use (lease) assets, because leases count as debt. Cash capex Rs300/320/340 cr (FY26 Rs285.1 cr, FY25 Rs204.3 cr; 'the momentum on capex will continue', Q4 call); right-of-use additions Rs850/880/910 cr (FY26 Rs886.3 cr, FY25 Rs675.9 cr; ~300 gross openings a year plus renewals), less ~Rs100 cr a year of lease liabilities released on early terminations (FY26 Rs97.5 cr, AR26 note 4b), so the line approximates the net rise in lease debt plus cash capex.",
+ "depRateOnGrossBlock": 12.8,
+ "_depWhy": "Gross block (Rs5,945 cr at Mar-26) includes right-of-use assets, goodwill and brands; FY26 depreciation Rs788 cr = PPE Rs176 cr + right-of-use Rs557 cr + intangibles Rs55 cr (AR26 note 36), 14.1% of average gross block. The engine never retires terminated leases (FY26 terminations Rs452 cr of cost), so gross block and depreciation grow faster than in reality; 12.8% gives FY27E ~Rs830 cr (Q1FY27 Rs202 cr a quarter plus new stores; MOSL FY27E Rs889 cr consolidated) but FY29E ~Rs1,120 cr (10.2% of revenue vs 9.4% in FY26), a conservative tilt to EPS stated in the report. EV/EBITDA (primary) is unaffected.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is cash and investments less all borrowings incl. leases (about -Rs2,760 cr at Mar-26), so no yield applies; interest income is built in otherIncome.",
+ "otherIncome": [
+  80,
+  84,
+  88
+ ],
+ "_otherIncomeWhy": "AR26 note 32 (Rs84.0 cr): notional interest on security deposits at amortised cost Rs41.7 cr (Ind AS 109, recurs with the store network), bank interest Rs16.7 cr, fund gains Rs6.7 cr, right-of-use termination gains Rs5.1 cr, miscellaneous Rs14.0 cr. Screener shows Rs35 cr because it nets the Rs49.0 cr Labour Code charge into other income. Q1FY27 Rs18 cr (TTM Rs88 cr before the exceptional). FY27E Rs80 cr: deposits Rs43 cr + bank/fund income Rs18 cr + other Rs19 cr, then +5% a year.",
+ "interest": [
+  340,
+  345,
+  350
+ ],
+ "_interestLabel": "Finance cost (lease interest, bank debt, notional interest on deposits)",
+ "_interestWhy": "FY26 Rs355.9 cr = lease interest Rs175.7 cr + borrowings Rs86.7 cr + interest on security deposits received Rs38.4 cr + amortised-cost unwinding Rs55.1 cr (AR26 note 35). Q1FY27 Rs81 cr. Bank debt falls (management: debt-free in about three years, not a target) while the lease book grows with ~300 openings a year: Rs340/345/350 cr. MOSL FY27E Rs325 cr (consolidated).",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "New regime 25.17% (AR26 note 38a); FY26 effective 25.0%.",
+ "payout": [
+  25,
+  25,
+  25
+ ],
+ "_payoutWhy": "FY26 Rs0.50 a share (Rs61.0 cr, 45% of standalone PAT); policy 'close to 15% to 25% of net profit' (Q4 call). 25% keeps the dividend at or above Rs0.50.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5.5,
+  "years": 12,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 17.5,
+  "fadeCapexPctTo": 11,
+  "depPctOfSales": 9.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Discretionary apparel with leases counted as debt (net debt incl. leases ~30% of market value): above DMart (0.75) and Vedant (0.9), so beta 1.0 and a 12.5% discount rate (the engine discounts at the cost of equity; leases are already in net debt and lease payments in the cash flows).",
+  "_tgWhy": "Branded western wear expected to grow ~13% a year to FY30 (AR26 p.90), but ABLBL's menswear core grew ~7% in FY25-26 (and ~2.6% a year over FY20-24 on the company's own chart): 5.5% nominal (house range 5-6%).",
+  "_fadeGrowthWhy": "Growth fades from ~9% (FY29E) to 7% by year 12.",
+  "_fadeMarginWhy": "Margin drifts to 17.5% (FY26 15.7%; Lifestyle Brands already ~19.6%) as Emerging Business reaches mid-single-digit-plus margins.",
+  "_fadeCapexWhy": "Capex incl. new leases was 14.0% of revenue in FY26 (Rs285 + 886 cr), swollen by ~300 openings and renewals at higher rents. In a steady state lease additions run near right-of-use depreciation plus growth (FY26 right-of-use depreciation 6.7% of revenue; x ~1.15 for 7% growth = ~7.7%) plus cash capex ~3%: ~11% by year 12, against depreciation incl. right-of-use 9.5% of revenue (FY26 9.4%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "LTL holds at 8%+, store additions run at the top of the 150-200 range, Reebok doubles again and innerwear breaks even: revenue ~12% a year and Emerging Business margins near 8%, lifting group margin toward 17%. The market re-rates toward the since-listing multiple.",
+   "revenueGrowthDelta": 2.5,
+   "marginDelta": 0.8,
+   "fadeMarginTo": 18.5,
+   "volumeGrowthDelta": 0
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Menswear demand stays soft, value fashion and quick commerce take share, cost inflation is not passed on and Emerging Business stalls: revenue ~6% a year and margins back to ~15%.",
+   "revenueGrowthDelta": -3.5,
+   "marginDelta": -1,
+   "fadeMarginTo": 16,
+   "volumeGrowthDelta": 0
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 8.5,
+      "bull": 9.5,
+      "bear": 7.5
+     },
+     "why": "Primary, as the street values ABLBL (MOSL ~15x Sep-28E pre-Ind AS EV/EBITDA, 8x post-Ind AS EBITDA for Lifestyle Brands; HSIE 18x Jun-28E pre-Ind AS for Lifestyle Brands): own one-year-forward EV/EBITDA median since 1-Oct-2025 (listing months skipped; leases in net debt) times the retail peers' EV/EBITDA move over the same window (ABLBL.ctx.js), nearest half-turn. Net debt incl. leases at the target date is deducted."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 37,
+      "bull": 42.5,
+      "bear": 33.5
+     },
+     "why": "Cross-check: own one-year-forward P/E median since 1-Oct-2025 times the peers' P/E move over the same window."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows after leases support the price: FCFF with new right-of-use assets in capex, discounted at 12.5%, terminal growth 5.5%, net debt incl. leases."
+    }
+   ]
+  }
+ }
+}

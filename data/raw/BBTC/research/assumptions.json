@@ -1,0 +1,239 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Bombay Burmah, consolidated, Rs crore; profit after minorities (see tools/authoring/BBTC.patch.js). Two blocks add up to reported revenue and EBITDA: food (Britannia Industries, consolidated in full) and the own businesses with holding costs (the remainder). The target is a sum of the parts at market prices less the stock's own holding-company discount, so the forecasts matter only for the P/E cross-check. The tax line also carries minorities (49.46% of Britannia), because the engine has no minority line.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "food",
+   "name": "Food (Britannia Industries, 100% consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 19152,
+   "growth": [
+    10,
+    10,
+    9.5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    17.6,
+    18.3,
+    18.6
+   ],
+   "hist": {
+    "driver": "foodRev",
+    "revenue": "foodRev",
+    "adjEbitda": "foodEbitda"
+   },
+   "_why": "Follows our published Britannia model: revenue +10%, +10%, +9.5%. Q1FY27 revenue was +8%.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Our Britannia model: 17.6% / 18.3% / 18.6% (FY26 18.3%; Q1FY27 16.8% on higher input costs)."
+  },
+  {
+   "key": "own",
+   "name": "Own businesses and holding costs",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 387,
+   "growth": [
+    2,
+    6,
+    6
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    -21,
+    -21,
+    -21
+   ],
+   "hist": {
+    "driver": "ownRev",
+    "revenue": "ownRev",
+    "adjEbitda": "ownEbitda"
+   },
+   "_why": "Tea, auto electric parts, dental products and horticulture: Rs387 cr in FY26 (+9%), Rs89 cr in Q1FY27 (-1%, after the Dunsandle estate sale). 2% in FY27E, then 6%.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Consolidated EBITDA less Britannia's: -Rs82 cr in FY26 (-21% of revenue), -Rs40 cr in FY25, -Rs24 cr in Q1FY27. It includes about Rs83 cr of costs inside the Investments segment. Held at -21%."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Costs not in either block (inside own businesses)",
+ "_unallocWhy": "The own block is defined as the remainder, so nothing is left over.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  260,
+  285,
+  310
+ ],
+ "_capexWhy": "Our Britannia model (Rs250, 275, 300 cr) plus about Rs10 cr a year for the own businesses (FY26 additions outside food: Rs9 cr).",
+ "depRateOnGrossBlock": 5.4,
+ "_depWhy": "FY26 depreciation Rs352 cr (Britannia Rs337 cr); Q1FY27 Rs83 cr. The rate gives about Rs345-380 cr a year.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Other income is entered separately, in two parts.",
+ "otherIncome": [
+  332,
+  375,
+  430
+ ],
+ "_otherIncomeWhy": "Britannia Rs232, 255, 290 cr (our Britannia model) plus Rs100, 120, 140 cr outside Britannia. Outside Britannia it was Rs91 cr in FY26 (Rs314.82 cr less Britannia's Rs224.03 cr) and Rs42 cr in FY25. Financial assets there rose from Rs1,119 cr to Rs2,032 cr in FY26 and by about Rs980 cr more in August 2026, but gains on mutual funds held through other comprehensive income do not pass through profit. Exceptional gains (Rs94 cr in FY26) and associates are not forecast.",
+ "interest": [
+  110,
+  107,
+  105
+ ],
+ "_interestWhy": "Britannia Rs95 cr a year (our Britannia model) plus Rs15, 12, 10 cr at the parent (FY26: Rs137.69 cr in total, Rs24.61 cr at the parent; Q1FY27 Rs26.80 cr and Rs3.90 cr).",
+ "taxRate": [
+  66,
+  65.3,
+  65.2
+ ],
+ "_taxWhy": "The tax line also carries minorities. Built from parts for FY27E: Britannia tax Rs896 cr, tax on dividends moving up the chain about Rs120 cr (10.9% of Rs1,102 cr, the FY26 rate), minorities Rs1,295 cr (49.46% of Britannia profit of Rs2,618 cr) = 66% of profit before tax. FY26: tax Rs852 cr plus minorities Rs1,257 cr = 62.9%, helped by Rs94 cr of untaxed estate-sale gains; Q1FY27 63.4%.",
+ "payout": [
+  10,
+  10,
+  10
+ ],
+ "_payoutWhy": "Rs17 a share in FY25 and FY26: 10-11% of consolidated EPS.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Britannia holds its 30-Sep-2026 price and the discount narrows to 81%, the lower quartile of the 22 quarter-ends since June 2021 (about the level of June 2025).",
+   "segments": {
+    "food": {
+     "growthDelta": 1.5,
+     "marginDelta": 0.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Britannia falls to our own Rs4,660 target and the discount widens to 86%, the upper quartile of the 22 quarter-ends (the level of 2022, when Go Airlines was draining the group).",
+   "segments": {
+    "food": {
+     "growthDelta": -2,
+     "marginDelta": -1
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Britannia Industries: 50.54% stake at market",
+    "adj": {
+     "base": 58797,
+     "bull": 58797,
+     "bear": 56727
+    },
+    "metricLabel": "12.173 cr shares x Rs4,830 (NSE close, 30-Sep-2026); bear at our own Rs4,660 target",
+    "note": "Held through wholly owned UK and Singapore subsidiaries (Britannia AR FY26)."
+   },
+   {
+    "name": "Bombay Dyeing: 44.60% stake at market",
+    "adj": {
+     "base": 973,
+     "bull": 973,
+     "bear": 973
+    },
+    "metricLabel": "9.211 cr shares x Rs105.62 (NSE close, 30-Sep-2026)",
+    "note": "Equity-accounted associate; carried at Rs1,435 cr in the books."
+   },
+   {
+    "name": "Naperol Investments and National Peroxide: 24.28% each",
+    "adj": {
+     "base": 119,
+     "bull": 119,
+     "bear": 119
+    },
+    "metricLabel": "Fair value at 31-Mar-2026 (Rs69.67 cr + Rs48.96 cr); BSE-listed, no 30-Sep price in our data",
+    "note": "Naperol itself owns 9.44% of Bombay Burmah."
+   },
+   {
+    "name": "Net financial assets outside Britannia",
+    "adj": {
+     "base": 2816,
+     "bull": 2816,
+     "bear": 2816
+    },
+    "metricLabel": "Mar-26: financial assets Rs2,032 cr - borrowings Rs198 cr; + Britannia final dividend of Aug-2026 after 10.9% tax, Rs982 cr",
+    "note": "Mostly bonds, funds and deposits in Leila Lands (Mauritius) and Naira Holdings. Sep-26 is our roll-forward."
+   },
+   {
+    "name": "Own businesses at book capital employed",
+    "adj": {
+     "base": 319,
+     "bull": 319,
+     "bear": 319
+    },
+    "metricLabel": "Tea, auto electric parts, dental, horticulture, other: segment assets - liabilities at 30-Jun-2026",
+    "note": "They earned about Rs5 cr before holding costs in FY26; book value is generous on earnings and low on land."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -52940,
+     "bull": -51049,
+     "bear": -52420
+    },
+    "metricLabel": "Discount × look-through value (base 84%, bull 81%, bear 86%)",
+    "note": "Derived from Bombay Burmah's own discount at 22 quarter-ends since June 2021 (see Valuation)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "93% of gross value is one listed stake. We found no broker coverage; the rating agencies also look through to Britannia."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on consolidated EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7,
+      "bull": 8,
+      "bear": 6
+     },
+     "why": "Median price to next-year EPS since April 2021 (loss year FY23 left out), moved by the FMCG sector's de-rating; 25th and 75th percentiles as bear and bull. Rough: the profit is Britannia's and only a small part reaches Bombay Burmah's holders as cash."
+    }
+   ]
+  }
+ }
+}

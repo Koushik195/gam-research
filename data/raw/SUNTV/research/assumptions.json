@@ -1,0 +1,339 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Sun TV Network (consolidated; Rs crore; FY = April-March). The company reports one segment; we split revenue into three lines from the revenue note (broadcasting = advertising + subscription + content trading; movies; cricket) because they behave and are valued differently. EBITDA is on Screener's basis: before all depreciation and amortisation, including the amortisation of films and programme rights, and after the joint venture's result. Cricket EBITDA = the company's cricket income less 'corresponding costs' (results notes). Valued as the street does, by sum of the parts: broadcasting and movies on EV/EBITDA, the IPL team on recent sale prices of other IPL teams, the UK team at its purchase price, plus net cash.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "tv",
+   "name": "Broadcasting (advertising, subscription, Sun NXT)",
+   "driverLabel": "Broadcasting revenue",
+   "marginLabel": "broadcasting EBITDA",
+   "base": 3277.06,
+   "growth": [
+    0.9322,
+    1.1011,
+    1.1594
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    49,
+    48.5,
+    48
+   ],
+   "hist": {
+    "driver": "tvRev",
+    "revenue": "tvRev",
+    "adjEbitda": "tvEb"
+   },
+   "_why": "Built in businessLines. Advertising Rs1,292 cr in FY26 (-10.6% on the restated FY25; -5% a year since FY23) and -2.6% in Q1FY27 (standalone): we assume -3%, -2%, -2%. Subscription Rs1,980 cr (+8.6% in FY26 after a price increase; Q1FY27 domestic +3.3%): +3.5%, +3%, +3%. India's pay-TV homes fell by 11 million in 2025 (FICCI-EY), so we do not extrapolate FY26's rise.",
+   "_marginWhy": "Derived broadcasting EBITDA margin (Screener EBITDA less cricket profit less 90% of movie income) was 53.2% in FY25 and 48.2% in FY26; ex-cricket margin was 51.5% in Q1FY27 against 49.0% a year earlier. FY26 fell because pay-channel service charges (+Rs79 cr), professional fees and selling costs rose while advertising fell. We assume 49.0% in FY27E (Q1 gain kept, then flat), then half a point lower each year as advertising shrinks on a largely fixed cost base."
+  },
+  {
+   "key": "movies",
+   "name": "Movies (Sun Pictures)",
+   "driverLabel": "Movie distribution and rights income",
+   "marginLabel": "movie EBITDA (before film amortisation)",
+   "base": 405.32,
+   "growth": [
+    11.0234,
+    -37.7778,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    90,
+    90,
+    90
+   ],
+   "hist": {
+    "driver": "movies",
+    "revenue": "movies",
+    "adjEbitda": "movEb"
+   },
+   "_why": "Movie income was Rs174 cr, Rs253 cr, Rs313 cr (Jailer), Rs109 cr and Rs405 cr (Coolie) in FY22-FY26: Rs251 cr a year on average. FY27E Rs450 cr: Jailer 2 is due in cinemas on 15 October 2026 (announced 2-Jul-2026); the first Jailer year earned Rs313 cr and the Coolie year Rs405 cr. FY28E-FY29E Rs280 cr a year: a little above the five-year average, with no named big film.",
+   "_marginWhy": "The film's cost sits in intangible assets and is amortised below EBITDA when the film releases, so movie income is almost all EBITDA on this basis; 10% covers release marketing and distribution costs booked in other expenses (our assumption; not disclosed). The cost shows up in depreciation and in capex."
+  },
+  {
+   "key": "cricket",
+   "name": "Cricket franchises (Hyderabad, Eastern Cape, Leeds)",
+   "driverLabel": "Cricket franchise income",
+   "marginLabel": "cricket income less corresponding costs",
+   "base": 652.44,
+   "growth": [
+    27.2148,
+    4,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    40,
+    40,
+    38
+   ],
+   "hist": {
+    "driver": "cricket",
+    "revenue": "cricket",
+    "adjEbitda": "cricketProfit"
+   },
+   "_why": "FY27E Rs830 cr: Q1FY27 income was Rs629.83 cr (Rs473.03 cr a year earlier; a higher central pool and a better IPL season, per Motilal Oswal); we add about Rs100 cr for Sunrisers Leeds in Q2 (Rs94.52 cr in Q2FY26) and about Rs100 cr for the South African season and other income in H2 (Rs94.57 cr in H2FY26). FY28E +4% (the last season of the 2023-27 media-rights cycle). FY29E flat: the 2028-32 rights are not yet sold and Media Partners Asia expects them to be flat at about USD 5.4 billion.",
+   "_marginWhy": "Income less corresponding costs was 45% of income in FY25, 36% in FY26 and 49% in Q1FY27. FY27E 40%: Q1 profit Rs308.66 cr plus about Rs25 cr from the other three quarters (H2FY26 lost a little; Leeds made Rs22 cr before tax in Q2FY26). 38% in FY29E for higher player costs after the next auction cycle."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "businessLines": {
+  "_why": "FY26 base from the consolidated revenue note (AR FY26 note 22). SUNTV.ctx.js checks that advertising + subscription + content trading equals the broadcasting segment each year.",
+  "base": {
+   "ad": 1292.41,
+   "sub": 1980.48,
+   "content": 4.17
+  },
+  "growth": {
+   "ad": [
+    -3,
+    -2,
+    -2
+   ],
+   "sub": [
+    3.5,
+    3,
+    3
+   ],
+   "content": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "capex": [
+  400,
+  450,
+  450
+ ],
+ "_capexWhy": "Capex here is cash spent on fixed and intangible assets: films under production, programme and film broadcasting rights, and equipment. It was Rs570 cr, Rs511 cr and Rs384 cr in FY23-FY25; FY26's Rs2,214 cr included Rs1,185 cr for Sunrisers Leeds and the cost of Coolie and Jailer 2 (intangibles under development Rs857 cr at Mar-26). Commitments for film and programme rights were Rs279 cr at Mar-26. FY27E Rs400 cr (Jailer 2 is largely paid for), then Rs450 cr a year.",
+ "depRateOnGrossBlock": 7.5,
+ "_depWhy": "Depreciation and amortisation was Rs541 cr in FY25 (9.0% of average gross block) and Rs723 cr in FY26 (10.3%; Coolie's cost was amortised in the Sep-2025 quarter). The gross block now includes the Rs1,248 cr Leeds franchise right, which is not amortised. 7.5% gives about Rs600 cr in FY27E (Q1FY27 was Rs96 cr; Jailer 2 is amortised in Q3) rising to Rs670 cr in FY29E. Motilal Oswal has Rs645 cr / Rs680 cr / Rs715 cr on the standalone accounts. The engine applies one rate and holds work in progress flat, so it cannot show the lumpiness of film years.",
+ "treasuryYield": [
+  6.75,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "Applied to opening net cash and investments (Rs8,005 cr at Mar-26: cash Rs290 cr + investments Rs7,821 cr less lease liabilities Rs106 cr). FY26 treasury income was Rs520 cr (bond interest Rs188 cr, fair-value gains on debt mutual funds Rs307 cr, deposits Rs19 cr, redemption gains Rs7 cr) = 6.2% of the average balance; FY25 was about 7.6%. Q1FY27 other income was Rs179 cr. 6.75% in FY27E reflects that strong first quarter; 6.5% after.",
+ "otherIncome": [
+  30,
+  30,
+  30
+ ],
+ "_otherIncomeWhy": "Recurring items outside treasury: rent Rs3.9 cr, interest on receivables Rs5.0 cr, liabilities written back and miscellaneous (Rs13-17 cr), foreign-exchange gains (Rs14.7 cr in FY26, not assumed in full). Total FY27E other income about Rs570 cr against Rs566 cr in FY26 before exceptional items (Screener shows Rs493 cr after the Rs73 cr of exceptional charges) and Rs558 cr on the same basis for the twelve months to Jun-2026. We forecast no exceptional items and no result from the radio joint venture (-Rs31 cr in FY26, +Rs3 cr in Q1FY27).",
+ "interest": [
+  12,
+  11,
+  10
+ ],
+ "_interestLabel": "Finance cost (interest on lease liabilities; no borrowings)",
+ "_interestWhy": "FY26 Rs13.91 cr, of which Rs12.70 cr on lease liabilities. No bank debt.",
+ "taxRate": [
+  25.3,
+  25.3,
+  25.3
+ ],
+ "_taxWhy": "Statutory 25.17%. FY26 25.7%, FY25 23.2%, Q1FY27 24.3% (lower when mutual-fund gains are unrealised).",
+ "payout": [
+  35,
+  35,
+  35
+ ],
+ "_payoutWhy": "Dividends were 35%, 34% and 35% of profit in FY24-FY26 (Rs16.75, Rs15 and Rs12.50 a share). The first interim dividend for FY27 is Rs5 (same as FY26). The company has no stated payout policy.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 4,
+  "years": 10,
+  "fadeGrowthTo": 3.5,
+  "fadeMarginTo": 46,
+  "fadeCapexPctTo": 10,
+  "depPctOfSales": 13.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt and a large cash balance, but earnings depend on advertising, hit films and one cricket league: 0.9 (cost of equity 11.9%).",
+  "_tgWhy": "4%: below nominal GDP growth. Linear-TV advertising has fallen four years running and pay-TV homes are shrinking; subscription pricing and cricket rights grow.",
+  "_fadeGrowthWhy": "Revenue growth settles at 3.5% a year (FY22-FY26: 4.9% a year, nearly all of it from the 2023 jump in IPL income).",
+  "_fadeMarginWhy": "EBITDA margin drifts from about 49% (FY29E) to 46%: the margin has fallen from 64% (FY22) to 50% (FY26) and content costs keep rising.",
+  "_fadeCapexWhy": "Capex (films, programme rights, equipment) at 10% of revenue, as in FY27E-FY29E; depreciation and amortisation 13.5% of revenue (FY25: 13.5%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Advertising stops falling, subscription keeps growing 5-6%, and the 2028-32 IPL media rights sell for more than the current cycle. Sunrisers Hyderabad is valued at the full Rajasthan Royals sale price, as it would be if the sports business were separated or part-sold.",
+   "fadeMarginTo": 49,
+   "segments": {
+    "tv": {
+     "growthDelta": 2,
+     "marginDelta": 2
+    },
+    "movies": {
+     "growthDelta": 0,
+     "marginDelta": 0
+    },
+    "cricket": {
+     "growthDelta": 3,
+     "marginDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Advertising falls 6-7% a year, pay-TV homes keep shrinking so subscription stalls, and the next IPL rights cycle is smaller. No separation of the sports business: the market goes back to valuing the IPL team on a multiple of its revenue, as Motilal Oswal does (7x), and the UK team at half its cost.",
+   "fadeMarginTo": 42,
+   "segments": {
+    "tv": {
+     "growthDelta": -3,
+     "marginDelta": -3
+    },
+    "movies": {
+     "growthDelta": 0,
+     "marginDelta": 0
+    },
+    "cricket": {
+     "growthDelta": -3,
+     "marginDelta": -4
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Broadcasting",
+    "seg": "tv",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E broadcasting EBITDA (½ FY28E + ½ FY29E)",
+    "multiple": {
+     "base": 4.5,
+     "bull": 6,
+     "bear": 4
+    },
+    "note": "Derived multiple: see SUNTV.ctx.js (written here by SUNTV.val.js)."
+   },
+   {
+    "name": "Movies (Sun Pictures)",
+    "seg": "movies",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E movie EBITDA before film amortisation, at a normal year's income",
+    "multiple": {
+     "base": 4.5,
+     "bull": 6,
+     "bear": 4
+    },
+    "note": "Same multiple as broadcasting: the stock's own EV/EBITDA history includes movie income on this basis."
+   },
+   {
+    "name": "Sunrisers Hyderabad (IPL)",
+    "adj": {
+     "base": 12528,
+     "bull": 15660,
+     "bear": 4830
+    },
+    "metricLabel": "Rajasthan Royals sale value Rs15,660 cr (3-May-2026) less 20%",
+    "note": "Base: the lower of the two 2026 IPL team sales (Rajasthan Royals USD 1.65 billion; Royal Challengers Bengaluru USD 1.78 billion), less the house 20% discount for an asset valued off market prices inside an operating company. Bull: no discount. Bear: Motilal Oswal's 7x Sep-28E IPL revenue of Rs690 cr."
+   },
+   {
+    "name": "Sunrisers Leeds (The Hundred)",
+    "adj": {
+     "base": 1185,
+     "bull": 1185,
+     "bear": 592
+    },
+    "metricLabel": "Purchase price GBP 100.5 million (Rs1,185 cr), 28-Jul-2025",
+    "note": "At cost: the company's own arm's-length purchase from the England and Wales Cricket Board. Bear: half of cost, as Motilal Oswal uses. Sunrisers Eastern Cape (SA20) is not valued separately."
+   },
+   {
+    "name": "Net cash and investments at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: cash and investments less lease liabilities (model)",
+    "note": "Model forecast at the target date; includes the cash the cricket teams earn until then."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the brokers that disclose a method value Sun TV: Motilal Oswal (12-Aug-2026) and Elara (7-Feb-2026) both add the TV business, the IPL team, the UK team and cash."
+    },
+    {
+     "key": "pe",
+     "name": "P/E (whole company)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 11.5,
+      "bull": 13.5,
+      "bear": 10
+     },
+     "why": "What the stock is worth if the market keeps valuing the cricket teams on their earnings, as it did until 2026."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether the cash flows of the whole business support the sum of the parts."
+    }
+   ]
+  }
+ }
+}

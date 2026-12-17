@@ -1,0 +1,166 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Vedant Fashions, Rs crore. Standalone accounts are the whole company (the only subsidiary was amalgamated in Nov-2024). FY26 (Mar-2026) is the last reported year; Q1FY27 (Jun-2026, reported 25-Jul-2026) is the last quarter known on 30-Sep-2026. One reported segment; the engine runs on revenueGrowth and ebitdaMargin, and MANYAVAR.ctx.js checks that the customer-sales build below reproduces model revenue. EBITDA here is Screener's (revenue less operating costs), which excludes all other income; the company's own EBITDA (44.3% in FY26) adds back ~Rs7 cr of non-treasury other income. No exceptional items in history or forecasts. 24.30 cr shares; no minorities.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "_note": "Revenue = customer sales (retail value of what franchisee stores, shop-in-shops, MBOs and marketplaces sell, incl. GST; Rs2,008.1 cr in FY26, Q1FY27 presentation) x the share Vedant books as revenue after GST, the franchisee's commission and returns (71.5% in FY26, 73.2% in FY25, 71.8% in Q1FY27). Customer sales growth = average retail area growth + same-store growth (SSSG) + other channels.",
+  "base": {
+   "fy": "FY26",
+   "customerSales": 2008.1,
+   "conversionPct": 71.5,
+   "areaMnSqft": 1.79
+  },
+  "customerSalesGrowth": [
+   5.5,
+   8.5,
+   7.5
+  ],
+  "_customerSalesWhy": "FY27E +5.5%: Q1 +3.4% (SSSG +3.8%; 24 wedding dates vs 29); management targets a 'very good' SSSG for FY27 (high single digit for the last nine months called 'a fair understanding') with ASP +3-3.5%, but Q2 has a late Navratri and Q3 (the biggest quarter) has 11 wedding dates vs 17, while Q4 has 29 vs 20 (MOSL count); area roughly flat on average (closures front-loaded in Q1, openings in H2, 'net positive' for the year). FY28E +8.5%: wedding dates in Apr-Jun 2027 jump to 44 from 24 (MOSL calendar: 96 dates in CY2027 vs 60 in CY2026) and area grows ~3% as openings resume. FY29E +7.5%: area +4%, SSSG ~3.5%. FY23-26 customer sales grew 2.6% a year (Rs1,861 cr to Rs2,008 cr), so FY28-29E assume a clear recovery.",
+  "conversionPct": [
+   71,
+   71,
+   71
+  ],
+  "_conversionWhy": "GST on ~90% of the range rose from 12% to 18% on 22-Sep-2025 and MRPs were not raised in full, so the revenue share of customer sales fell from 73.2% (FY25) to 71.5% (FY26, half a year of the new rate). Management: the gap is 'here to stay' (Q4FY26 call). FY27E-29E 71.0% (a full year at the new rate; Q1FY27 71.8% is seasonally high as primary sales led secondary)."
+ },
+ "revenueGrowth": [
+  4.78,
+  8.5,
+  7.5
+ ],
+ "_revenueWhy": "From the customer-sales build (checked in MANYAVAR.ctx.js): Rs1,504 / 1,632 / 1,754 cr. MOSL (27-Jul-2026): Rs1,498 / 1,592 / 1,688 cr (+4.3% / +6.3% / +6.1%). FY23-26 revenue grew 2.7% a year.",
+ "ebitdaMargin": [
+  43.5,
+  44.2,
+  44.5
+ ],
+ "_marginWhy": "Screener basis (no other income). FY26 43.8% (FY23 49.6%, FY24 48.1%, FY25 46.4%): gross margin fell from 67.2% to 65.7% after the GST change and advertising rose to 6.1% of revenue (Rs87.7 cr). Q1FY27 43.5% (Q1FY26 43.1%): gross margin 65.7% (-120 bp y/y, +70 bp q/q), employee cost -3%, other costs flat. FY27E 43.5% (a full year of the lower GST-hit gross margin offsets cost control); FY28E 44.2% and FY29E 44.5% from operating leverage on fixed staff, design and advertising costs as growth returns. MOSL 43.5 / 44.0 / 44.5%. We do not assume a return to the 48-50% of FY22-24.",
+ "capex": [
+  20,
+  25,
+  30
+ ],
+ "_capexWhy": "Cash capex only: Rs12.3 cr in FY26, Rs3.1 cr in FY25 (AR FY26 cash flow). Franchisees fund their stores. Store leases are NOT in this line: right-of-use additions were Rs135.9 cr in FY26 (Rs175.1 cr in FY25) against lease principal paid of Rs148.8 cr and lease interest of Rs43.6 cr. The engine depreciates every rupee of capex and never retires expired leases, so putting ~Rs140 cr a year of leases into capex would inflate depreciation; instead depreciation is set to the Q1FY27 run-rate through the rate below, and the DCF fade carries the full lease cost (dcf.fadeCapexPctTo). Cost of this choice (an engine limit stated in the report): forecast net cash (cash and investments less lease liabilities) does not fall by new leases.",
+ "depRateOnGrossBlock": 12.9,
+ "_depWhy": "Calibrated so FY27E depreciation is ~Rs170 cr = the Q1FY27 run-rate (Rs42.2 cr a quarter; FY26 Rs169.6 cr, of which right-of-use assets are most). The gross block includes right-of-use assets; with leases outside the capex line, depreciation grows slowly, in line with a network that is flat to slightly up in area.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is cash and investments less borrowings, which for Vedant are all lease liabilities (Rs457.6 cr at Mar-26), so a yield on it would understate income; treasury income is built explicitly in otherIncome below.",
+ "otherIncome": [
+  100,
+  113,
+  128
+ ],
+ "_otherIncomeWhy": "AR FY26 note 31 (Rs93.5 cr): treasury income Rs80.2 cr (fixed deposits Rs14.7 cr, bonds and debentures Rs18.2 cr, gains on sale of funds Rs17.9 cr, fair-value gains Rs29.4 cr) on average cash and investments of ~Rs1,147 cr (7.0%; Mar-25 Rs1,068 cr, Mar-26 Rs1,225 cr), plus non-treasury items Rs13.3 cr (unwinding of lease deposits Rs6.0 cr, write-backs Rs3.7 cr, lease-termination gains Rs1.9 cr, insurance and other Rs1.7 cr). Forecast: 6.5% on average cash and investments of ~Rs1,320 / 1,535 / 1,775 cr (free cash after leases ~Rs380-460 cr a year less a 50% payout) = Rs86 / 100 / 115 cr, plus ~Rs13-14 cr of non-treasury items. Q1FY27 Rs29.7 cr (TTM Rs101 cr) includes mark-to-market gains.",
+ "interest": [
+  53,
+  54,
+  56
+ ],
+ "_interestLabel": "Finance cost (lease interest and notional interest on franchisee deposits)",
+ "_interestWhy": "FY26 Rs56.3 cr = lease interest Rs43.6 cr + interest on financial liabilities at amortised cost Rs12.8 cr (the unwinding of interest-free franchisee deposits, matched by Rs12.8 cr of deferred income inside revenue, AR FY26 note 30.2) (AR note 36 and cash flow). Q1FY27 Rs13.0 cr. No bank debt.",
+ "taxRate": [
+  24.5,
+  24.5,
+  24.5
+ ],
+ "_taxWhy": "FY26 24.3%, FY25 25.2%, Q1FY27 23.6% (statutory 25.17% less tax-free/indexed treasury income).",
+ "payout": [
+  50,
+  50,
+  50
+ ],
+ "_payoutWhy": "Dividend of Rs7.75 a share for FY26 (49.9% of EPS; record date 21-Sep-2026, paid from 29-Sep-2026 after the 28-Sep AGM); Rs8.00 for FY25 (50%), Rs8.50 for FY24 (50%). ~50% is the stated practice in recent years.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 5.5,
+  "years": 12,
+  "fadeGrowthTo": 6.5,
+  "fadeMarginTo": 44,
+  "fadeCapexPctTo": 10.5,
+  "depPctOfSales": 10,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Discretionary but occasion-led demand (weddings), asset-light, no bank debt: between DMart (0.75) and Trent (0.95). Leases are treated as debt (lease liabilities in net cash) and new leases as capex in the fade, so the cost of equity (11.9%) is the discount rate.",
+  "_tgWhy": "India has 8-10 mn weddings a year (AR FY26, citing The Hindu) and celebration wear is still mostly unorganised; Vedant's revenue grew ~4.6% a year over FY20-26. 5.5% nominal (house range 5-6%).",
+  "_fadeGrowthWhy": "Revenue growth fades from 7.5% (FY29E) to 6.5% by year 12: a market leader in a category still moving to brands, but with growth of only 2.7% a year over FY23-26.",
+  "_fadeMarginWhy": "EBITDA margin held near 44% (FY26 43.8%; FY22-25 46-50%).",
+  "_fadeCapexWhy": "Capex fades from ~1.7% of revenue (cash capex only) to 10.5% by year 12, so the long-run cash flows carry the full cost of company-leased stores: cash capex ~1% + right-of-use additions ~9.5% of revenue (FY26: Rs12.3 + 135.9 cr = 10.3%). Depreciation incl. right-of-use 10% of revenue (FY26 11.8%). The explicit FY28-29E years use the lower capex line (engine limit), which flatters the DCF."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Weddings in CY2027 and the end of weaker competitors' stores restore SSSG to high single digits; area grows 5%+ a year from FY28; Mohey and Twamev outgrow; gross margin recovers part of the GST hit.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1,
+   "fadeMarginTo": 45.5,
+   "volumeGrowthDelta": 0
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Organised and regional rivals keep taking share, the GST increase keeps hurting the ₹2,500+ range, SSSG stays at 0-3% and store closures continue; margins keep sliding towards 40%.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -2,
+   "fadeMarginTo": 41,
+   "volumeGrowthDelta": 0
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 47.5,
+      "bull": 66,
+      "bear": 31.5
+     },
+     "why": "Primary, as the street values Vedant (MOSL 25x Sep-28E; JM Financial 45x Mar-27E at initiation): own one-year-forward P/E median since 1-Jun-2022 (IPO months skipped) times the retail peers' move against their medians over the same window (MANYAVAR.ctx.js), nearest half-turn."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 28.5,
+      "bull": 39.5,
+      "bear": 18.5
+     },
+     "why": "Cross-check: own one-year-forward EV/EBITDA median since 1-Jun-2022 (leases in net debt) times the same peer move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether the cash flows after rent support the price: FCFF at an 11.9% cost of capital, terminal growth 5.5%."
+    }
+   ]
+  }
+ }
+}

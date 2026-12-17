@@ -1,0 +1,74 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "consumerware": "Indian consumerware market USD 3.38 bn in 2025E (USD 1.62 bn in 2015), projected USD 5.62 bn by 2030 (~10.7% CAGR); houseware USD 2.88 bn (to USD 4.68 bn by 2030, ~10.2%), glassware USD 0.50 bn (to USD 0.93 bn, ~16.5%); branded share 43% (2015) -> 54% (2025E) -> 60% (2030)",
+  "writing": "Indian writing-instruments market USD 1.80 bn in 2025, ~4.7% CAGR to 2033 (Research and Markets, quoted in AR FY26 MD&A); non-paper stationery ~8-8.5% CAGR 2023-29",
+  "furniture": "Plastic moulded furniture: crowded and price-led; management does not expect growth (Q1FY27 call)",
+  "imports": "Chinese glassware dumping slows the Falna ramp-up; steel bottles were imported from China until FY26, then bought from Indian OEMs at higher cost, now made in-house (Q4 and Q1 calls)",
+  "channels": "Online (e-commerce and quick commerce) 16.3% of Q1FY27 sales vs 10.4% a year earlier; general trade 71.1%",
+  "src": "AR FY26 MD&A p.44-46 (industry figures quoted from third-party reports); q1call"
+ },
+ "peers": {
+  "_note": "First housewares report: this sets the set (top of CELLO.mult.js). Cello's three businesses: housewares/kitchen (HAWKINCOOK, BOROLTD, LAOPALA; TTKPRESTIG and STOVEKRAFT excluded), writing instruments (DOMS, FLAIR, LINC) and moulded furniture (NILKAMAL). Seven usable names; housewares-only and writing-only sub-sets and the appliances set (HAVELLS.ctx.js) are sensitivity rows.",
+  "set": ["HAWKINCOOK", "BOROLTD", "LAOPALA", "TTKPRESTIG", "STOVEKRAFT", "DOMS", "FLAIR", "LINC", "NILKAMAL"],
+  "used": ["HAWKINCOOK", "BOROLTD", "LAOPALA", "DOMS", "FLAIR", "LINC", "NILKAMAL"],
+  "excluded": {
+   "TTKPRESTIG": "Trough-distorted: FY25 EPS Rs8.21 below half the FY22 peak Rs21.99 (Rs58 cr exceptional charge); the VOLTAS rule in HAVELLS.ctx.js. Sensitivity row.",
+   "STOVEKRAFT": "Screener's annual history lacks FY22-FY25; trailing earnings collapsed in 2026 (trailing P/E ~20x -> 63-66x), P/E move +149% is not a sector signal."
+  },
+  "subsets": { "housewares": ["HAWKINCOOK", "BOROLTD", "LAOPALA"], "writing": ["DOMS", "FLAIR", "LINC"], "appliances": ["HAVELLS", "BLUESTARCO", "WHIRLPOOL", "POLYCAB"] },
+  "table": ["CELLO", "HAWKINCOOK", "BOROLTD", "LAOPALA", "TTKPRESTIG", "STOVEKRAFT", "DOMS", "FLAIR", "LINC", "NILKAMAL"],
+  "factor": { "pe": -18.3, "ev": -24.8, "window": "since 1-Dec-2023 (Cello's own window)" },
+  "src": "Screener.in P/E and EV/EBITDA charts; tools/authoring/asof-peers.js at the 30-Sep-2026 close"
+ },
+ "street": {
+  "_note": "Standing on 30-Sep-2026: the four post-Q1FY27 notes (10-11 Aug 2026). Anand Rathi (Buy Rs460) is dated 7-Nov-2026, after our as-of date, and is left out. ICICI Securities' and Kotak's methods are not public (aggregator rows only).",
+  "brokers": [
+   { "broker": "Motilal Oswal", "rating": "Buy", "tp": 480, "method": "P/E", "multiple": "23x", "on": "FY28E", "eps": 20.5, "_epsBasis": "Rs20.5 on 221 mn shares (pre-scheme count); Rs20.1 on 22.55 cr", "thesis": "Muted quarter; recovery from 2QFY27 as steel and glass plants fill and Cello pens scale; 23x = average of the past four years", "date": "2026-08-10", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/4bc719b1_CELLO-20260810-MOFSL-RU-PG010.pdf" },
+   { "broker": "PL Capital (Prabhudas Lilladher)", "rating": "Accumulate", "tp": 410, "method": "SOTP (P/E)", "multiple": "22x implied", "on": "FY28E", "eps": 18.2, "thesis": "Downgrade from Buy, target cut from Rs503: muted consumerware, slower glass and steel ramp-up; revenue/EBITDA/PAT CAGR 8.1%/11.3%/10.1% FY26-28E", "date": "2026-08-10", "src": "https://plindia.com/ResReport/CELLO-10-8-26-PL.pdf" },
+   { "broker": "ICICI Securities", "rating": "Buy", "tp": 400, "method": null, "multiple": null, "on": null, "thesis": "Target cut from Rs425 (29-May-2026); note not public", "date": "2026-08-10", "src": "https://www.investing.com/equities/cello-world-consensus-estimates" },
+   { "broker": "Kotak Institutional Equities", "rating": "Buy", "tp": 550, "method": null, "multiple": null, "on": null, "thesis": "Maintained; note not public", "date": "2026-08-11", "src": "https://www.investing.com/equities/cello-world-consensus-estimates" }
+  ],
+  "history": "Targets have fallen from Rs1,000-1,090 (2024) to Rs600-621 (Feb-2026) and Rs400-550 (Aug-2026) as the stock fell from ~Rs900 to ~Rs330 (Trendlyne research-report list)",
+  "estimates": { "mosl": { "FY27E": { "sales": 2534, "ebitda": 509, "pat": 354, "eps": 16.0 }, "FY28E": { "sales": 2834, "ebitda": 660, "pat": 453, "eps": 20.5 } }, "pl": { "FY27E": { "sales": 2538, "ebitda": 513, "pat": 364.5, "eps": 16.2 }, "FY28E": { "sales": 2718, "ebitda": 584, "pat": 411, "eps": 18.2 } } }
+ },
+ "ownership": {
+  "date": "2026-06-30",
+  "categories": { "promoter": 75.0, "fii": 3.23, "dii": 15.14, "mutualFunds": 7.09, "insurance": 1.26, "public": 6.61, "shareholders": 122084 },
+  "named": [
+   { "name": "Gaurav Pradeep Rathod", "pct": 21.48, "type": "promoter" }, { "name": "Pankaj Ghisulal Rathod", "pct": 10.75, "type": "promoter" }, { "name": "Pradeep Ghisulal Rathod", "pct": 10.26, "type": "promoter" },
+   { "name": "Babita Rathod Family Trust", "pct": 8.83, "type": "promoter" }, { "name": "Pankaj Rathod Family Trust", "pct": 8.83, "type": "promoter" }, { "name": "Sangeeta Pradeep Rathod", "pct": 5.66, "type": "promoter" },
+   { "name": "Tata Small Cap Fund", "pct": 4.35, "type": "mutual fund" }, { "name": "India Advantage Fund S5 I (ICICI Venture)", "pct": 3.94, "type": "AIF (pre-IPO investor)" }, { "name": "India Advantage Fund S4 I (ICICI Venture)", "pct": 1.53, "type": "AIF (pre-IPO investor)" },
+   { "name": "Kotak Small Cap Fund", "pct": 1.50, "type": "mutual fund" }, { "name": "Tata Capital Growth Fund II", "pct": 1.29, "type": "AIF (pre-IPO investor)" }
+  ],
+  "note": "Promoter holding fell from 78.06% to 75.00% with the Jul-2024 QIP (new shares, not a sale). The Wim Plast scheme shares (46.5 lakh) dilute all holders by ~2% once allotted. Pledges: nil (PL note, Aug-2026).",
+  "src": "https://trendlyne.com/equity/share-holding/1767397/CELLO/30-06-2026/cello-world-ltd (BSE shareholding pattern, Jun-2026); Screener.in"
+ },
+ "moat": {
+  "brand": "Cello is a 60-year-old household name (brand recall); now also back on pens",
+  "distribution": "5,000+ distributors, 20,000+ SKUs, ~2,000 new SKUs in FY26 (Screener company profile / AR)",
+  "manufacturing": "77% of revenue made in-house across 14 plants; the only Indian consumer company making glassware in-house (q1ppt)",
+  "weakness": "No pricing power against Chinese glass and steel imports (no further price hikes possible, Q1 call); furniture is a commodity; the Cello trademark is owned by a promoter firm, not the listed company"
+ },
+ "critiques": [
+  "Growth has stalled: revenue +7% (FY25) and +9% (FY26, helped by the Cello pen buy-back), Q1FY27 flat; EPS fell 9% in FY26 and 2% in Q1FY27.",
+  "Margins fell from 25.5% (FY24) to 20.3% (FY26) and 18.8% (Q1FY27) as the new glass and steel plants run at low utilisation.",
+  "Capital is idle: ~Rs710 cr of net cash (20% of equity) earns ~7%, and ROE fell to ~12-13% (FY26).",
+  "Governance: the brand is owned by the promoters' firm (CPIW) and leased to the company; Rs25.5 cr a year of rent goes to promoter entities; press reported a possible promoter stake sale in Mar-2026 (unconfirmed) and Aug-2026 (the company called that report speculative).",
+  "Valuation history is short and inflated by the post-IPO premium: the own forward P/E median since Dec-2023 (40.7x) is more than twice the 30-Sep level (about 18x FY28E)."
+ ],
+ "gaps": [
+  "Exact allotment date of the 46,53,239 scheme shares: not found; not allotted on 10-Aug-2026 (Q1 call); in issue by 30-Sep-2026 per Screener's Sep-2026 equity capital (Rs113 cr). Valuation uses the 22.55 cr post-scheme count either way.",
+  "ICICI Securities (Buy Rs400) and Kotak (Buy Rs550) methods and estimates: notes not public; ratings and targets from the Investing.com aggregator.",
+  "Segment EBITDA: not disclosed (only segment gross profit).",
+  "Glassware/opalware and steelware revenue: not disclosed separately (management gave growth rates and peak potential only).",
+  "Exact text of the company's Aug-2026 clarification on the Bain Capital report: not retrieved (NSE archive timed out); wording from Sahi news (6-Aug-2026) and the Q1 call.",
+  "Quarterly segment revenue for Q2 and Q3 FY26: only nine-month shares disclosed; we show them combined."
+ ],
+ "conflicts": [
+  "FY25 EPS: Rs16.5 on Screener (pre-scheme share count, restated profit), Rs16.16 restated by the company (22.55 cr shares), ~Rs15.4 as originally reported (after minorities). We use Rs16.16.",
+  "FY26 EPS: Rs15.01 on Screener vs Rs14.70 reported on the post-scheme count. We use Rs14.70.",
+  "Company 'EBITDA' includes other income (FY26 Rs526.4 cr); ours excludes it (Rs471.3 cr), as do the brokers' tables (MOSL Rs471 cr).",
+  "Glass plant peak revenue: Rs250-275 cr (management, Q1 call), INR2.0-2.5 bn (MOSL), INR2.0-2.7 bn (PL)."
+ ]
+}

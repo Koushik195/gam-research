@@ -1,0 +1,246 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Maharashtra Seamless (consolidated, Rs crore; Screener basis: operating EBITDA excludes other income and is after the ~Rs14 cr share of loss of the Jindal Pipes (Singapore) associate). One consolidated operating line (seamless and ERW pipes, renewable power, one jack-up rig); the business-line build below must sum to model revenue (checked in MAHSEAMLES.ctx.js). The treasury (Rs3,848 cr of liquid investments at Jun-2026) is forecast separately through treasuryYield and valued at book in the SOTP.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "revenueBuild": {
+  "_why": "Rs crore. FY26 split from AR FY26 segment note 2.37 (standalone: steel pipes and tubes Rs4,615 cr; power, external Rs25 cr; rig Rs31 cr) plus Rs3 cr of subsidiaries (consolidated revenue Rs4,674 cr). Seamless and ERW revenue are not reported separately; pipes are split by tonnes sold (419 kt seamless, 92 kt ERW) only in the volume table.",
+  "lines": [
+   {
+    "key": "pipes",
+    "name": "Steel pipes and tubes (seamless and ERW; incl. scrap and subsidiaries)",
+    "fy26": 4618,
+    "values": [
+     4740,
+     5120,
+     5490
+    ],
+    "_why": "FY26: 511 kt sold at ~Rs90,300 a tonne. FY27E: 425 kt seamless (management, 8-Aug-2026: 410-430 kt 'reasonably possible'; Q1 96 kt after a gas-supply disruption, Q2 guided at 105-110 kt) + 90 kt ERW at ~Rs92,000 (richer oil and export mix; weaker rupee). FY28E: 450 + 95 kt at ~Rs94,000 as the Telangana finishing line lets idle hot-mill capacity run. FY29E: 475 + 100 kt at ~Rs95,500."
+   },
+   {
+    "key": "power",
+    "name": "Renewable power (external sales)",
+    "fy26": 25,
+    "values": [
+     25,
+     25,
+     25
+    ],
+    "_why": "Rs28 cr (FY25), Rs25 cr (FY26) after inter-segment sales of Rs50-55 cr; most power is used in the plants. Held flat."
+   },
+   {
+    "key": "rig",
+    "name": "Rig (Jindal Explorer charter)",
+    "fy26": 31,
+    "values": [
+     85,
+     90,
+     90
+    ],
+    "_why": "Rs71 cr (FY25), Rs31 cr (FY26: the rig was refurbished and went on a three-year contract from 15-Nov-2025, i.e. 4.5 months). Rs31 cr over 4.5 months is ~Rs82 cr a year; the contract runs to Nov-2028 and we assume it is renewed at a similar rate."
+   }
+  ]
+ },
+ "segments": [
+  {
+   "key": "ops",
+   "name": "Pipes, power and rig (consolidated operations)",
+   "driverLabel": "Revenue",
+   "marginLabel": "operating EBITDA",
+   "base": 4674,
+   "growth": [
+    3.7655,
+    7.9381,
+    7.0678
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    15.9,
+    15.6,
+    15.2
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "From the business-line build: Rs4,850 / 5,235 / 5,605 cr. FY27E +3.8% (volumes flat to slightly up, better mix); FY28-29E +7.9% / +7.1% as the Telangana finishing line (Rs184 cr; orders of Rs107 cr placed) activates ~100,000 tonnes of idle capacity in steps.",
+   "_marginWhy": "Screener operating margin: 14% (FY22), 18% (FY23), 22% (FY24), 17% (FY25), 14.3% (FY26), 16.4% in Q1FY27. Built from segment EBITDA: seamless Rs14,500 a tonne in FY27-29E (Rs25,931 FY24, Rs16,288 FY25, Rs12,591 FY26, Rs15,660 Q1FY27; management on 29-Jan-2026: Rs10,000-15,000 a tonne; on 8-Aug-2026: margins 'maintained, if not improved'); ERW Rs5,000-5,500 a tonne (Rs6,707 FY26; Rs1,080 Q1FY27); renewable energy Rs68-72 cr (Rs70 cr FY26); rig Rs56 cr a year (Rs14 cr a quarter since the new contract), Rs50 cr in FY29E; less ~Rs12-15 cr (associate loss and subsidiaries). EBITDA Rs771 / 817 / 852 cr. The 64% share of oil and export orders in the Jul-2026 order book supports H1FY27; the order book covers only three to four months, so FY28-29E assume a mid-range margin, not the Q1 level."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None (single operating line)",
+ "_unallocWhy": "Single-line model: consolidated operating EBITDA is the segment EBITDA.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  250,
+  300,
+  250
+ ],
+ "_capexWhy": "The Rs852 cr programme (Q1FY27 presentation): Telangana heat-treatment and finishing Rs184 cr (Rs89 cr paid by Aug-2026), captive solar Rs80 cr, cold-drawn line Rs100 cr (completed FY26), OCTG line Rs95 cr, Nagothane hot-mill upgrade Rs350 cr (not started), replacements Rs43 cr. ICRA (18-Aug-2026): to be concluded over the next three years; deployment has been delayed. We phase Rs800 cr over FY27-29E including ~Rs50 cr a year of routine replacement. FY26 additions were ~Rs170 cr incl. the Rs88 cr rig refurbishment.",
+ "depRateOnGrossBlock": 3.2,
+ "_depWhy": "Depreciation Rs110 cr in FY26 and Rs31 cr in Q1FY27 (~Rs124 cr a year: the Rs88 cr rig refurbishment is written off over the three-year contract from 15-Nov-2025). The rate is set so FY27E is ~Rs125 cr.",
+ "treasuryYield": [
+  9.9,
+  7.5,
+  7.5
+ ],
+ "_treasuryWhy": "Applied to opening net treasury (cash + investments - borrowings: Rs3,887 cr at Mar-2026 on Screener; company liquid investments Rs3,860 cr, of which mutual funds Rs3,423 cr, bonds Rs338 cr). 90% of the book is mutual funds (equity large-cap, multi-cap, index and hybrid schemes, bond funds, gold and silver; split not disclosed) marked to market through profit, so the income swings: other income was Rs160 cr, Rs76 cr, Rs200 cr, -Rs51 cr and Rs174 cr in the five quarters to Q1FY27. Company 'return on investments': 5.85% (FY25), 10.30% (FY26). Other income before one-offs and non-treasury items on average investments: ~8.7% (FY24), ~7.9% (FY25), ~8.8% (FY26). We use 7.5% for FY28-29E (below the three-year average because FY24-26 were good years for equities and gold). FY27E = Q1 actual treasury income (~Rs165 cr) + nine months at 7.5% a year on ~Rs3,900 cr (~Rs220 cr) = ~Rs385 cr = 9.9% of the opening Rs3,887 cr. With Rs35 cr of other items FY27E other income is ~Rs420 cr against Rs399 cr for the twelve months to Jun-2026 and Rs383 cr in FY26 (which included a Rs57 cr one-off gain on redemption of preference shares).",
+ "otherIncome": [
+  35,
+  35,
+  35
+ ],
+ "_otherIncomeWhy": "Non-treasury other income: 'non-operating income' Rs37 cr (FY25) and Rs33 cr (FY26) plus deferred income Rs4-5 cr and rent Rs0.6 cr (AR FY26 note 2.29). The Rs57 cr gain on redemption of the Singapore subsidiary's preference shares in FY26 is a one-off and is not repeated.",
+ "interest": [
+  3,
+  3,
+  3
+ ],
+ "_interestWhy": "Rs3 cr a year (FY25, FY26); Rs10 cr capex loan at Jun-2026, otherwise debt-free.",
+ "taxRate": [
+  23,
+  24.5,
+  24.5
+ ],
+ "_taxWhy": "25.4% in FY26 (Rs238 cr on Rs939 cr); 17% in Q1FY27 because unrealised mutual-fund gains carry deferred tax at capital-gains rates. FY27E: Q1 at 17%, the rest at ~25%. FY28-29E 24.5%: statutory 25.2% on operations, a lower rate on fund gains. No minorities.",
+ "payout": [
+  17,
+  18,
+  18
+ ],
+ "_payoutWhy": "Dividend Rs10 a share for FY24, FY25 and FY26 (Rs134 cr; 14%, 17% and 19% of EPS). We assume Rs10-12 a share. Management (29-Jan-2026): no cap on cash held; it is 'conserving cash' for distressed acquisitions.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 16,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 2.4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Beta 1.0: a cyclical oil-capex supplier with no debt and a third of its value in liquid funds; cost of equity 12.5%.",
+  "_tgWhy": "5%: bottom of the house range; seamless demand follows oil and gas capex.",
+  "_fadeGrowthWhy": "Revenue growth fades to 6% by FY37.",
+  "_fadeMarginWhy": "EBITDA margin fades to 16%: between our FY29E 15.2% and the FY20-26 median of Screener margins (18%), which includes the FY23-24 boom.",
+  "_fadeCapexWhy": "Capex fades to 3% of revenue (FY22-26 fixed-asset spending averaged ~2%; the programme lifts it to ~5% in FY27-29E)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "ONGC and Oil India tendering recovers, the anti-dumping duty is renewed with wider coverage, exports to North America stay near 20% of dispatches and the Telangana line fills: seamless EBITDA of ~Rs18,000 a tonne.",
+   "fadeMarginTo": 18,
+   "segments": {
+    "ops": {
+     "growthDelta": 4,
+     "marginDelta": 2.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The anti-dumping duty lapses after 27-Jan-2027 or is renewed with gaps, Chinese imports stay at 20-25% of the market and oil-sector orders dry up again: seamless EBITDA back to ~Rs10,000 a tonne, the bottom of management's range.",
+   "fadeMarginTo": 13,
+   "segments": {
+    "ops": {
+     "growthDelta": -4,
+     "marginDelta": -3.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Operations (pipes, power, rig): consolidated operating EBITDA",
+    "seg": "ops",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E operating EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 6,
+     "bull": 6,
+     "bear": 3.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = price x 13.39 cr shares less Screener cash and investments net of borrowings at the last published year-end; forward Screener operating EBITDA, our FY27-29E for recent dates; no trough year under the rule): median 5.9x, x the steel-pipe peers' EV/EBITDA move vs five-year medians (Welspun Corp +119.4%, Ratnamani Metals +5.5%, APL Apollo Tubes −5.8%, Man Industries +98.4%, Surya Roshni −13.5%, Hi-Tech Pipes −28.0%; median −0.2%; Maharashtra Seamless itself and Jindal Saw, trough-distorted, excluded) = 5.9x -> 6x (bull 6x; bear 3.5x = 25th percentile 3.5x x move)."
+   },
+   {
+    "name": "Plus: net treasury at Sep-27E (cash and investments at book less borrowings)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: cash, mutual funds and bonds at fair value less borrowings",
+    "note": "Model forecast. Mar-2026: Rs3,887 cr on Screener (company liquid investments Rs3,860 cr; Rs3,848 cr at Jun-2026)."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA + treasury (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "No broker note dated up to 30-Sep-2026 discloses a method (coverage has lapsed), so the method is ours: operations on EV/EBITDA plus the treasury at book. Reasons: the last disclosed street method was an SOTP (ICICI Securities, 2016); brokers value the closest covered peer, Jindal Saw, on EV/EBITDA; and net treasury is ~39% of market value with mark-to-market income, which a P/E would capitalise. Own one-year-forward EV/EBITDA since Apr-2021 (EV = price x 13.39 cr shares less Screener cash and investments net of borrowings at the last published year-end; forward Screener operating EBITDA, our FY27-29E for recent dates; no trough year under the rule): median 5.9x, x the steel-pipe peers' EV/EBITDA move vs five-year medians (Welspun Corp +119.4%, Ratnamani Metals +5.5%, APL Apollo Tubes −5.8%, Man Industries +98.4%, Surya Roshni −13.5%, Hi-Tech Pipes −28.0%; median −0.2%; Maharashtra Seamless itself and Jindal Saw, trough-distorted, excluded) = 5.9x -> 6x (bull 6x; bear 3.5x = 25th percentile 3.5x x move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10,
+      "bull": 10,
+      "bear": 5
+     },
+     "why": "Cross-check (the method the pipes peer set's lead report, Welspun Corp, uses): house forwardMedian (one-year-forward P/E since Apr-2021 on reported EPS; no trough year): 9.2x, x the peers' P/E move vs five-year medians (Welspun Corp +77.7%, Ratnamani Metals +23.2%, APL Apollo Tubes −9.7%, Man Industries +109.4%, Surya Roshni −4.3%, Hi-Tech Pipes −23.1%; median +9.4%) = 10.1x -> 10x Sep-28E EPS. Bear = 25th percentile 4.6x x move. A P/E values each rupee of treasury at well under a rupee, so it reads low."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at 12.5% (cost of equity; no debt), terminal growth 5%, EBITDA margin fading to 16%; plus net treasury."
+    }
+   ]
+  }
+ }
+}
