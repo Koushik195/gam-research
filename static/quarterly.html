@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarterly Movement · GAM Research</title>
+<link rel="stylesheet" href="/gam-research/static/style.css">
+<style>
+  .qm { max-width: 1400px; margin: 0 auto; padding: 24px 28px 60px; }
+  h1.t { font: normal 30px Georgia, serif; color: var(--navy); margin: 4px 0 4px; }
+  p.sub { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 12px; }
+  .tabs button { font: 600 13px 'Segoe UI', system-ui, sans-serif; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: var(--navy); cursor: pointer; }
+  .tabs button.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .ctl { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 0 0 12px; font-size: 13px; }
+  .ctl input[type=search], .ctl select { padding: 6px 9px; border: 1px solid var(--line); border-radius: 7px; background: #fff; font-size: 13px; }
+  .ctl input[type=search] { width: 220px; }
+  .ctl label { color: var(--muted); }
+  .ctl .sp { flex: 1; }
+  .ctl a.btn { color: var(--navy); }
+  .wrap { overflow: auto; max-height: calc(100vh - 230px); border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+  table.qt { border-collapse: separate; border-spacing: 0; font-size: 12.5px; width: 100%; }
+  table.qt th { background: var(--navy); color: #fff; font-weight: 600; padding: 6px 8px; white-space: nowrap; position: sticky; z-index: 2; }
+  table.qt thead tr:first-child th { top: 0; }
+  table.qt thead tr:nth-child(2) th { top: 29px; }
+  table.qt th.fy { text-align: center; border-left: 1px solid #ffffff33; }
+  table.qt th.q { text-align: center; min-width: 66px; }
+  table.qt td { padding: 5px 8px; border-top: 1px solid var(--line); white-space: nowrap; }
+  table.qt td.v { text-align: right; font-variant-numeric: tabular-nums; }
+  table.qt td.code { text-align: center; color: #6b7280; font-size: 11.5px; }
+  table.qt .stick { position: sticky; left: 0; background: #fff; z-index: 1; }
+  table.qt th.stick { z-index: 3; background: var(--navy); }
+  table.qt td.n { color: var(--muted); text-align: right; width: 34px; min-width: 34px; box-sizing: border-box; }
+  table.qt .c0, table.qt td.n.stick { left: 0; }
+  table.qt .c1, table.qt td.co.stick { left: 34px; }
+  table.qt tr.secrow td { background: var(--paper); font-weight: 700; color: var(--navy); border-top: 2px solid var(--line); cursor: pointer; }
+  table.qt tr.secrow td.stick { background: var(--paper); }
+  table.qt tr.secrow:hover td.co { text-decoration: underline; }
+  table.qt tr.secrow td.tog { color: var(--navy); font-size: 13px; text-align: center; }
+  table.qt tr.secrow .cnt { color: var(--muted); font-weight: 400; font-size: 11.5px; margin-left: 4px; }
+  table.qt tr.med td { color: var(--muted); font-style: italic; font-size: 12px; }
+  table.qt tr.med td.co { padding-left: 22px; }
+  table.qt tr.co.sub td.co { padding-left: 22px; }
+  button.lnk { background: none; border: 0; padding: 0; color: var(--navy3); font-size: 13px; cursor: pointer; text-decoration: underline; }
+  table.qt td.co a { color: var(--navy3); text-decoration: none; font-weight: 600; }
+  table.qt td.co a:hover { text-decoration: underline; }
+  table.qt td.co .sec { color: var(--muted); font-size: 11px; margin-left: 6px; }
+  table.qt tr.grp td { background: var(--paper); font-weight: 700; color: var(--navy); border-top: 2px solid var(--line); }
+  table.qt tr.grp td.stick { background: var(--paper); }
+  table.qt tr.sum td { background: #eef2f8; font-weight: 700; color: var(--navy); }
+  table.qt tr.sum td.stick { background: #eef2f8; }
+  table.qt tr.sum.last td { border-bottom: 2px solid var(--navy); }
+  table.qt tbody tr.co:hover td { outline: 1px solid #c6a44e55; }
+  .rt { display: inline-block; font-size: 10px; font-weight: 700; padding: 1px 5px; border-radius: 3px; color: #fff; margin-left: 6px; vertical-align: 1px; }
+  .rt.BUY { background: var(--pos); } .rt.HOLD { background: var(--gold); } .rt.SELL { background: var(--neg); }
+  .notes { color: var(--muted); font-size: 12.5px; margin-top: 14px; line-height: 1.6; }
+  .notes b { color: var(--ink); }
+  .legend { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+  .legend i { display: inline-block; width: 70px; height: 10px; border-radius: 3px; background: linear-gradient(90deg, #F8696B, #FFEB84, #63BE7B); }
+</style>
+<style>#refresh{display:none!important}.snapnote{position:fixed;right:10px;bottom:8px;font:11px system-ui,sans-serif;color:#6b7280;background:#fffc;padding:3px 8px;border-radius:6px;z-index:50}@media print{.snapnote{display:none}}</style>
+</head>
+<body>
+<div class="topbar"></div>
+<header class="site">
+  <a class="brand" href="/gam-research/"><img src="/gam-research/assets/guardian-logo.png" alt=""><div><div class="name">GAM <b>Research</b></div><div class="tag">Quarterly Movement</div></div></a>
+  <div><a class="btn" href="/gam-research/">Home</a> <a class="btn" href="/gam-research/library/">Coverage library</a></div>
+</header>
+<main class="qm">
+  <p class="eyebrow">Results tracker</p>
+  <h1 class="t">Quarterly Movement</h1>
+  <p class="sub" id="sub">Loading…</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="ctl">
+    <input type="search" id="q" placeholder="Search company or symbol">
+    <label>Sector <select id="sector"><option value="">All sectors</option></select></label>
+    <label>View <select id="view">
+      <option value="sectors">Sectors first, then companies</option>
+      <option value="grouped">All companies, grouped by sector</option>
+      <option value="flat">All companies, one list</option>
+    </select></label>
+    <label class="only-sec">Sector figure <select id="stat">
+      <option value="agg">Aggregate (sum of companies)</option>
+      <option value="med">Median company</option>
+    </select></label>
+    <label>Sort <select id="sort">
+      <option value="latestDesc" selected>Latest quarter: highest first</option>
+      <option value="latestAsc">Latest quarter: lowest first</option>
+      <option value="name">Name A–Z</option>
+      <option value="mcap">Market cap: largest first</option>
+    </select></label>
+    <span class="only-sec"><button class="lnk" id="openAll" type="button">Expand all</button> · <button class="lnk" id="closeAll" type="button">Collapse all</button></span>
+    <label>Colours <select id="colour">
+      <option value="row">Within each row (as in template)</option>
+      <option value="fixed">Same scale for every company</option>
+    </select></label>
+    <span class="legend"><i></i><span id="legendTxt">low → high</span></span>
+    <span class="sp"></span>
+    <a class="btn" id="xls" href="/gam-research/static/quarterly-movement.xlsx" download>⬇ Download Excel</a>
+  </div>
+  <div class="wrap"><table class="qt" id="tbl"></table></div>
+  <div class="notes" id="notes"></div>
+</main>
+<script src="/gam-research/static/quarterly.js"></script>
+<div class="snapnote">Snapshot exported 17 Dec 2026 · prices as of export</div>
+</body>
+</html>
