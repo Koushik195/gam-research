@@ -1,0 +1,194 @@
+{
+ "asOf": "2026-09-30",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Indian Railway Finance Corporation (no subsidiaries, so Screener's standalone file is the whole company; the screener.json 'basis' field reads standalone) lender model, as of 30-Sep-2026 on a Q1FY27 basis. Sources: Annual Report FY2025-26 (notes 23-27, 33, 39, 45, 46), Q1FY27 results (30-Jul-2026) and call (31-Jul-2026, transcript filed 6-Aug-2026), Q4FY26 call (15-May-2026), investor presentation Mar-2025, Screener.in. AUM = lease receivables (rolling stock and project assets) + advances for railway projects still in their moratorium + loans to companies outside the Ministry of Railways (MoR). Revenue on Screener = lease income + pre-commencement lease interest + interest on loans + other operating income; Interest = finance cost after the interest capitalised on projects in moratorium.",
+ "history": {
+  "_why": "Closing AUM: FY21-FY25 from the Mar-2025 investor presentation (p6 chart; FY25 Rs 4,60,047.84 cr also in the Q4FY25 press release), FY26 Rs 4,84,616.77 cr from the Annual Report FY2025-26 (directors' report). Provisions = impairment on financial instruments (P&L): FY22 Rs 0.46 cr and FY23 -Rs 2.91 cr (AR FY2022-23, Rs mn restated to crore), FY24 -Rs 3.93 cr and FY25 Rs 0.68 cr (AR FY2024-25), FY26 Rs 124.03 cr (AR FY2025-26 note 27: 0.4% standard-asset provision on Rs 37,682 cr of non-MoR exposure). FY21 impairment not on file (AR FY2020-21 not read). Fee income = other operating income (disposal of old locomotives, documentation fees, miscellaneous; no such line in FY22-FY23): FY24 Rs 4.05 cr, FY25 Rs 5.01 cr (restated), FY26 Rs 18.32 cr.",
+  "aum": {
+   "FY21": 368007,
+   "FY22": 429204,
+   "FY23": 466148,
+   "FY24": 464641,
+   "FY25": 460048,
+   "FY26": 484617
+  },
+  "provisions": {
+   "FY22": 0.46,
+   "FY23": -2.91,
+   "FY24": -3.93,
+   "FY25": 0.68,
+   "FY26": 124.03
+  },
+  "feeIncome": {
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 4.05,
+   "FY25": 5.01,
+   "FY26": 18.32
+  },
+  "src": {
+   "all": "Investor presentation Mar-2025 p6; Annual Reports FY2022-23, FY2024-25, FY2025-26 (notes 23, 24.1, 27)"
+  }
+ },
+ "base": {
+  "shares": 1306.85
+ },
+ "_baseWhy": "1,306.85 crore equity shares (13,06,85,06,000) of Rs 10 (Rs 13,068.51 cr of capital) at Mar-2026 and Jun-2026; unchanged since the Jan-2021 IPO. The government's two offers for sale (Feb-2026, 1.71%; Jun-2026, 1.75%) sold existing shares, so the count did not change. Screener's FY26 EPS (Rs 5.36) implies the same count.",
+ "aumGrowth": [
+  3.15,
+  2.66,
+  2.28
+ ],
+ "_aumGrowthWhy": "Built as a bridge (IRFC.ctx.js re-checks it): AUM grows with new loans outside the MoR (FY26 Rs 35,067 cr; management: FY27 to beat FY26; Q1FY27 only ~Rs 2,000 cr) and with interest capitalised on the project advances still in moratorium (FY26 Rs 7,690 cr; ~Rs 4,250 cr in FY27E after Rs 1.65 lakh cr moved to lease on 24-Mar-2026), and shrinks as the MoR repays capital (FY26 Rs 20,589 cr; higher from FY27 as the new leases start paying). FY27E: 4,84,617 + 38,000 + 4,250 - 25,000 - 2,000 = Rs 4,99,867 cr (management: 'around Rs 5 lakh crores... maybe Rs 4.95 lakh crores', Q1FY27 call). FY28E: + 42,000 + 2,300 - 27,000 - 4,000. FY29E: + 46,000 + 700 - 29,000 - 6,000. No new MoR funding assumed: the MoR gave IRFC a NIL target in FY25 and FY26 and its FY27 budget is 95% budgetary support (EBR Rs 12,000 cr, lender not named).",
+ "yieldOnAum": [
+  6.82,
+  7.07,
+  7.42
+ ],
+ "_yieldOnAumWhy": "Revenue (lease income + pre-commencement interest + loan interest + other operating) / average AUM: 5.78% FY26, 6.86% annualised in Q1FY27. The jump is accounting, not pricing: once a project lease starts, the interest IRFC used to capitalise is expensed and the lease rental that recovers it is booked as income, so revenue and finance cost rise together. Set so that NII / average AUM = 1.57% / 1.63% / 1.71% at our cost of funds (bottom-up: legacy MoR book at its fixed 35-40bp spread, new non-MoR book at 100-120bp, equity-funded assets at the cost of funds; see IRFC.ctx.js).",
+ "feeIncomePct": 0.004,
+ "_feeIncomePctWhy": "Other operating income (documentation fees on new loans, sale of old locomotives): Rs 18 cr in FY26 (0.004% of average AUM), Rs 19 cr in Q1FY27 alone. Held at 0.004%.",
+ "costOfFunds": [
+  5.85,
+  6.1,
+  6.45
+ ],
+ "_costOfFundsWhy": "Finance cost (after capitalisation) / average borrowings: 4.71% FY26, 5.88% annualised in Q1FY27. Gross weighted average cost of funds was 6.55% in FY26 (AR FY2025-26). Capitalised interest falls from Rs 7,690 cr (FY26) to ~Rs 4,250 / 2,300 / 700 cr as the EBR-IF 2021-22 and 2022-23 tranches leave moratorium, so the reported ratio converges on the gross cost (~6.5%: domestic bonds harder, ECBs below 6% after hedging, 54EC at 5.25%).",
+ "opexPct": [
+  0.041,
+  0.0415,
+  0.0425
+ ],
+ "_opexPctWhy": "Operating cost incl. depreciation and CSR: Rs 200 cr in FY26 (0.042% of average AUM; employees Rs 21 cr, CSR Rs 142 cr, other Rs 31 cr, depreciation Rs 6 cr). CSR is 2% of the previous three years' average profit: Rs 133 / 140 / 149 cr for FY27-29E; staff and other costs rise with the new lending team.",
+ "creditCost": [
+  0.03,
+  0.035,
+  0.04
+ ],
+ "_creditCostWhy": "Lending to the MoR is sovereign and the RBI exempts it from provisioning; IRFC provides 0.4% on standard non-MoR exposure (AR FY2025-26 note 27). Provisions therefore follow the growth of the non-MoR book: +Rs 36,000 / 38,000 / 40,000 cr x 0.4% = Rs 144 / 152 / 160 cr, plus a cushion for under-construction borrowers (Talcher Fertilizers) = 0.03 / 0.035 / 0.04% of average AUM. Zero Stage 3 so far.",
+ "taxRate": [
+  0,
+  0,
+  0
+ ],
+ "_taxRateWhy": "IRFC opted for section 115BAA from FY2019-20; its taxable income is nil because tax depreciation on the leased rolling stock it owns exceeds profit, and 115BAA takes it out of MAT (Q1FY27 results, note 2). CMD, Q4FY26 call: the accumulated depreciation keeps the company tax-free 'for next 5 to 7 years'. We model nil tax through FY29E and show a 25.17% tax case as a sensitivity.",
+ "payout": [
+  40,
+  40,
+  40
+ ],
+ "_payoutWhy": "FY26 dividends Rs 2.10 a share (two interims of Rs 1.05) = 39% of EPS; FY25 ~32%, FY24 31%. CPSE guideline: at least 30% of profit or 4% of net worth, whichever is higher (4% of FY27E net worth is ~32% of profit). We use 40%.",
+ "otherIncome": [
+  4,
+  4,
+  4
+ ],
+ "_otherIncomeWhy": "Built from parts: interest on the lease security deposit (Rs0.1 cr) and miscellaneous income incl. the small dividend on the IRCON stake (Rs3-6 cr a year: FY24 Rs6.5 cr, FY25 Rs3.6 cr in total) = ~Rs4 cr a year. Not forecast (one-offs): the Rs130 cr FX gain booked in Q1FY27 on yen raised for a metro loan, FY26's ~Rs50 cr of interest on an income-tax refund (other income Rs53 cr), and any future FX gains or losses. Reported FY27 profit will therefore be ~Rs130 cr above our FY27E unless the yen gain reverses.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "No equity needed: CRAR 110.9% at Mar-2026 (Tier 1 110.6%) because MoR exposure carries no risk weight; debt / equity 7.43x at Jun-2026. Government offers for sale do not change the share count.",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1,
+  "erp": 6,
+  "g": 6,
+  "sustainableRoe": 12,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 50,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.0 x 6% = 12.5%. Beta 1.0 splits two facts: the cash flows are close to sovereign (92% of AUM is owed by the Ministry of Railways, zero NPA, cost-plus pricing), but the stock trades like a high-beta retail favourite (Nifty High Beta 50 member; -61% from its 2024 peak). sustainableRoe 12%: ROE was 12.8% in FY26 and is 12-12.7% in our FY27-29E with no tax; the new loans lift ROA, but leverage falls as equity outgrows AUM, and when the tax shield runs out (5-7 years, management) a 25% tax takes ROE toward ~10%. g = 6% long-run book growth. Residual income: ROE fades from FY29E to 12% over 8 years, payout rising to 50%, 5% terminal growth.",
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.75,
+      "bull": 2.65,
+      "bear": 0.65
+     },
+     "why": "Own one-year-forward P/B median since Apr-2021 at the house points, on exact book values: 1.82x (58 points; 25th/75th percentile 0.68x/2.77x) x (1 - 4.46%), the ten-lender five-year P/B move at 30-Sep-2026 = 1.74x, rounded to 1.75x, on Sep-28E book (half FY28E, half FY29E). Bull 2.77 x 0.955 = 2.65x; bear 0.68 x 0.955 = 0.65x. Street method: no broker note on IRFC with a target and method dated up to 30-Sep-2026 was found; P/B is the lender default (PLAYBOOK 7b) and what brokers use for PFC and REC (e.g. ICICI Direct, 10-Aug-2026: PFC at ~1.15x FY28E book). The window is split by the mid-2023 re-rating (0.68x median before Jul-2023, 2.71x after): see IRFC.mult.js and the valuation chapter."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE - g) / (Ke - g) = (12 - 6) / (12.5 - 6) = 0.92x book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 12.5% cost of equity, ROE fading to 12%, payout rising to 50%, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12.5,
+      "bull": 19,
+      "bear": 4
+     },
+     "why": "Own one-year-forward P/E median since Apr-2021 (house points; no trough years; FY26 EPS before the ~Rs50 cr income-tax-refund interest) 15.0x x (1 - 17.37%), the ten-lender P/E move = 12.4x, rounded to 12.5x on Sep-28E EPS. Bull 22.9x and bear 4.9x x 0.826 = 19x and 4x."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.05,
+   "sustainableRoe": 13.5,
+   "narrative": "The Ministry of Railways or its high-speed-rail and freight-corridor projects come back to IRFC for funding and non-MoR loans keep growing (AUM about +5% a year), and the mix lifts NIM 5bp a year faster (towards management's 2% by 2030); long-run ROE 13.5%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -2,
+   "yieldDelta": -0.05,
+   "creditCostDelta": 0.05,
+   "sustainableRoe": 10,
+   "narrative": "Refinancing competition from banks caps new lending (AUM about +1% a year), new-loan spreads fall below 100bp (NIM 5bp lower) and one state generation or fertiliser borrower slips (credit cost +5bp); long-run ROE 10% as the tax shield ends."
+  }
+ }
+}
