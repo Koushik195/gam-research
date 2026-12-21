@@ -1,0 +1,634 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "Nava Ltd, consolidated, ₹ crore. Four segments (engine driver = revenue; EBITDA before other income and before ECL movements): Zambia (100%), India power/services/corporate (residual), ferro alloys, agribusiness/others. Builds in NAVA.build.js; multiples in NAVA.mult.js → NAVA.val.js. Profit is to owners: the tax line carries ZCCM-IH's 35% share of Zambian profit.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "zam",
+   "name": "Zambia: Maamba Phase I and II, solar (100%; 65% owned)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA before other income",
+   "base": 2185.5,
+   "growth": [
+    14.7049,
+    43.9402,
+    28.5708
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    49.48,
+    48.0457,
+    46.4225
+   ],
+   "hist": {
+    "driver": "zamRev",
+    "revenue": "zamRev",
+    "adjEbitda": "zamEb"
+   },
+   "_why": "FY26 base = Zambia revenue from external customers ₹2,185.5 cr (US$247.5 m); EBITDA = MEL EBITDA US$151.4 m less ECL write-back US$15.5 m and its other income ~US$8.5 m = US$127.4 m (₹1,125 cr). Built in US$ × ₹/US$ (zamBuild)."
+  },
+  {
+   "key": "inp",
+   "name": "India power, O&M services and corporate",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA before other income",
+   "base": 909.2,
+   "growth": [
+    9.9868,
+    1,
+    0.9901
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    45,
+    45.5446,
+    46.0784
+   ],
+   "hist": {
+    "driver": "inpRev",
+    "revenue": "inpRev",
+    "adjEbitda": "inpEb"
+   },
+   "_why": "Residual: consolidated revenue and EBITDA (before other income, ex-ECL) less Zambia, ferro alloys and others. FY26 ₹909 cr / ₹410 cr: India power ~₹325 cr (standalone power PBT ₹179.7 cr + NBEIL PBT ₹79.5 cr + depreciation) plus O&M and project services to MEL, less corporate cost."
+  },
+  {
+   "key": "fap",
+   "name": "Ferro alloys",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA before other income",
+   "base": 1200.5,
+   "growth": [
+    4.1233,
+    8,
+    5.1852
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    5.2,
+    5.2,
+    5.3
+   ],
+   "hist": {
+    "driver": "fapRev",
+    "revenue": "fapRev",
+    "adjEbitda": "fapEb"
+   },
+   "_why": "Segment revenue and result + depreciation (AR FY26 note 37): FY26 ₹1,200.5 cr gross, EBITDA ₹40.8 cr (3.4%)."
+  },
+  {
+   "key": "oth",
+   "name": "Agribusiness and others (avocado, sugar, healthcare)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA before other income",
+   "base": 4.1,
+   "growth": [
+    509.7561,
+    88,
+    817.0213
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    10.4408
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEb"
+   },
+   "_why": "Others segment FY26 revenue ₹4.1 cr. Avocado ramps from ~1,200 t (FY27E); Kawambwa sugar commissions in Q4FY28 (US$55-60 m a year at full output). Valued at cost in the SOTP."
+  }
+ ],
+ "zamBuild": {
+  "fx": [
+   95.5,
+   97,
+   98.5
+  ],
+  "p1": {
+   "revUsd": [
+    252,
+    256,
+    260
+   ],
+   "margin": [
+    48,
+    48,
+    48
+   ]
+  },
+  "p2": {
+   "fullRevUsd": 190,
+   "share": [
+    0,
+    0.5,
+    1
+   ],
+   "margin": 40,
+   "cod": [
+    0,
+    0.6,
+    1
+   ]
+  },
+  "solar": {
+   "fullRevUsd": 21,
+   "share": [
+    0.5,
+    1,
+    1
+   ],
+   "margin": 85
+  },
+  "inp": {
+   "rev": [
+    1000,
+    1010,
+    1020
+   ],
+   "eb": [
+    450,
+    460,
+    470
+   ]
+  },
+  "fap": {
+   "rev": [
+    1250,
+    1350,
+    1420
+   ],
+   "margin": [
+    5.2,
+    5.2,
+    5.3
+   ]
+  },
+  "oth": {
+   "rev": [
+    25,
+    47,
+    431
+   ],
+   "eb": [
+    0,
+    0,
+    45
+   ]
+  },
+  "capexUsd": {
+   "phase2": [
+    90,
+    10,
+    0
+   ],
+   "solar": [
+    50,
+    0,
+    0
+   ],
+   "sugar": [
+    80,
+    95,
+    8
+   ],
+   "avocado": [
+    18,
+    7,
+    0
+   ]
+  },
+  "maintenance": [
+   250,
+   275,
+   350
+  ],
+  "debt": {
+   "msel": [
+    55,
+    61,
+    58
+   ],
+   "phase2": [
+    0,
+    290,
+    275
+   ],
+   "sugar": [
+    0,
+    0,
+    90
+   ]
+  },
+  "rate": {
+   "msel": 9.15,
+   "phase2": 9.2,
+   "sugar": 9
+  },
+  "baseFinance": 12,
+  "liquidity": [
+   3200,
+   3000,
+   3200
+  ],
+  "yield": 4,
+  "oiOther": 36,
+  "zam": {
+   "daP1Usd": 32,
+   "daP2Usd": 16,
+   "daSolarUsd": 3.6,
+   "oiUsd": 4,
+   "miningPbtUsd": 16,
+   "taxP1Power": 15,
+   "taxNew": 30
+  },
+  "india": {
+   "tax": 25.17,
+   "upstreamDivUsd": 15
+  },
+  "depRate": 4.7,
+  "gb0": 9078,
+  "nci": 35,
+  "rows": [
+   {
+    "p1R": 2406.6,
+    "p1E": 1155.2,
+    "p2R": 0,
+    "p2E": 0,
+    "sR": 100.3,
+    "sE": 85.2,
+    "rev": 2506.9,
+    "eb": 1240.4
+   },
+   {
+    "p1R": 2483.2,
+    "p1E": 1191.9,
+    "p2R": 921.5,
+    "p2E": 368.6,
+    "sR": 203.7,
+    "sE": 173.1,
+    "rev": 3608.4,
+    "eb": 1733.7
+   },
+   {
+    "p1R": 2561,
+    "p1E": 1229.3,
+    "p2R": 1871.5,
+    "p2E": 748.6,
+    "sR": 206.9,
+    "sE": 175.8,
+    "rev": 4639.4,
+    "eb": 2153.7
+   }
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Corporate cost sits inside the India residual",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  2523,
+  1361,
+  429
+ ],
+ "capexBuild": [
+  {
+   "phase2": 860,
+   "solar": 478,
+   "sugar": 764,
+   "avocado": 172,
+   "maintenance": 250
+  },
+  {
+   "phase2": 97,
+   "solar": 0,
+   "sugar": 921,
+   "avocado": 68,
+   "maintenance": 275
+  },
+  {
+   "phase2": 0,
+   "solar": 0,
+   "sugar": 79,
+   "avocado": 0,
+   "maintenance": 350
+  }
+ ],
+ "_capexWhy": "Remaining spend at Mar-26 by project in US$ m × ₹/US$: Phase II US$100 m (US$400 m less debt drawn US$214.6 m and sponsors' equity US$100 m, plus capitalised interest), solar US$50 m (US$90 m less US$40.4 m funded), sugar US$183 m (US$200 m less ~US$16.5 m invested), avocado US$25 m (US$55 m less ~US$30 m); plus maintenance ₹250-350 cr. FY26 cash capex ₹1,807 cr.",
+ "depRateOnGrossBlock": 4.7,
+ "_depWhy": "FY26 D&A ₹377 cr ex-impairment = 4.3% of average gross block; 4.7% because ₹2,185 cr of capital work in progress (Phase II, solar) is capitalised in FY27-28 without passing through the engine's capex line. Bottom-up D&A ~₹420 / 545 / 685 cr; the engine gives ₹486 / 577 / 619 cr (same Sep-28E average within ~₹20 cr).",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "otherIncome": [
+  164,
+  156,
+  164
+ ],
+ "oiBuild": [
+  {
+   "treasury": 128,
+   "other": 36
+  },
+  {
+   "treasury": 120,
+   "other": 36
+  },
+  {
+   "treasury": 128,
+   "other": 36
+  }
+ ],
+ "_otherIncomeWhy": "Built from FY26's recurring parts (AR FY26 note on other income: interest ₹57.2 cr + mutual-fund gains ₹53.3 cr on average liquidity of ₹2,767 cr = 4.0%; dividends ₹1.0 cr and miscellaneous ₹36.8 cr). Gross liquidity ₹3,446 cr at Mar-26 held ~₹3,000-3,200 cr as project debt funds the build-out. FX gains (₹15.8 cr) and property-sale gains (₹23.7 cr) are not repeated.",
+ "interest": [
+  36,
+  221,
+  393
+ ],
+ "interestBuild": [
+  {
+   "base": 12,
+   "msel": 24,
+   "phase2": 0,
+   "sugar": 0
+  },
+  {
+   "base": 12,
+   "msel": 54,
+   "phase2": 155,
+   "sugar": 0
+  },
+  {
+   "base": 12,
+   "msel": 52,
+   "phase2": 249,
+   "sugar": 80
+  }
+ ],
+ "_interestWhy": "Interest on Phase II is capitalised until each unit commissions (CFO, 14-Aug-2026): expensed from ~Jun-Sep 2027 (60% of FY28E) on US$290 m at ~9.2%; solar US$63 m at 9.15% from Oct-2026; sugar US$90 m at ~9% from Q4FY28; ₹12 cr of bank charges and unwinding (FY26 ₹11.9 cr).",
+ "taxRate": [
+  42.2,
+  43.2,
+  44.4
+ ],
+ "taxBuild": [
+  {
+   "dep": 486,
+   "pbt": 1397.4,
+   "zPbt": 931.8,
+   "zTax": 169.3,
+   "zPat": 762.5,
+   "nci": 266.9,
+   "restPbt": 465.7,
+   "restTax": 153.3,
+   "tax": 322.6,
+   "taxPct": 23.1,
+   "rate": 42.2
+  },
+  {
+   "dep": 577.2,
+   "pbt": 1621.7,
+   "zPbt": 1124.6,
+   "zTax": 222.6,
+   "zPat": 902,
+   "nci": 315.7,
+   "restPbt": 497,
+   "restTax": 161.7,
+   "tax": 384.3,
+   "taxPct": 23.7,
+   "rate": 43.2
+  },
+  {
+   "dep": 619.3,
+   "pbt": 1895.7,
+   "zPbt": 1383.4,
+   "zTax": 295.6,
+   "zPat": 1087.7,
+   "nci": 380.7,
+   "restPbt": 512.3,
+   "restTax": 166.1,
+   "tax": 461.8,
+   "taxPct": 24.4,
+   "rate": 44.4
+  }
+ ],
+ "_taxWhy": "Tax plus ZCCM-IH's 35% of Zambian profit, as % of PBT. Zambia: MEL power at 15% (half the 30% rate from FY26, AR FY26), mining, Phase II (no holiday granted) and solar at 30%; India 25.17% plus Indian tax on Nava Global's US$15 m a year of dividends. No kwacha deferred-tax swings forecast. FY26 tax + minorities were 47.5% of PBT reported, ~35% before the one-offs; Q1FY27 42% (39% before the DTL).",
+ "payout": [
+  30,
+  30,
+  30
+ ],
+ "_payoutWhy": "FY26 DPS ₹8.50 = 31% of EPS; Nava Global pays at least 30% upstream.",
+ "_owcWhy": "Not set, so the engine uses the FY26 balance-sheet ratio, as the Excel model does: (current assets ex-cash − other liabilities) ÷ revenue = −11.4%. It is negative because Screener's other liabilities hold ZCCM-IH's minority interest (₹2,019 cr) and deferred tax; growing with revenue it releases ₹56-170 cr a year, which stands in for the minority's share of profit that stays inside the group (the tax line deducts it as if paid out, ₹267-381 cr a year) net of real working-capital needs (receivables + inventories − payables ₹1,330 cr at Mar-26, ~25-31% of revenue). With 25% of revenue instead, net debt at Sep-27E would be ~₹400 cr higher (−₹14 a share).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.2917,
+  "terminalGrowth": 3,
+  "years": 3,
+  "fadeGrowthTo": 5,
+  "fadeMarginTo": 36,
+  "fadeCapexPctTo": 6,
+  "depPctOfSales": 9,
+  "rollForwardMonths": 6,
+  "_yearsWhy": "Explicit FY28E-FY29E, then one normalised year (FY30E) and the terminal value. FY29E revenue growth (~25%) is a one-time step from Phase II's first full year and the sugar start-up; the engine fades growth from the last explicit year, so a longer fade would carry that step into FY30-FY38. FY30E: +5% (sugar to full output, avocado trees maturing), EBITDA margin 36% (FY29E 36.5%), capex 6% of revenue (maintenance), depreciation 9%.",
+  "_betaWhy": "The engine discounts at rf + beta × ERP; beta set so the rate equals our WACC of 14.25%: cost of equity 15.5% (rf 6.5% + 6% ERP + ~3% for Zambian country risk on ~75% of EBITDA), post-tax debt ~7.5% (9.2% × (1 − ~20%)), debt ~15% of capital. (14.25 − 6.5) ÷ 6 = 1.2917.",
+  "_tgWhy": "3% in rupees: US$-indexed tariffs and rupee depreciation, but finite coal-plant and PPA lives (Phase I PPA to ~2036)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Phase II runs from mid-2027 at Phase I's margins, ZESCO keeps paying on time, Indian merchant prices hold up, ferro-alloy margins recover to FY23 levels, and the market keeps the upper-quartile multiple it has paid since 2024.",
+   "fadeMarginTo": 38,
+   "segments": {
+    "zam": {
+     "growthDelta": 2,
+     "marginDelta": 2
+    },
+    "inp": {
+     "growthDelta": 3,
+     "marginDelta": 2
+    },
+    "fap": {
+     "marginDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Phase II slips another six months, Phase I margins drift to the bottom of the 45-50% range as the kwacha stays strong, merchant prices fall with India's solar glut, and the stock returns to its lower-quartile multiple.",
+   "fadeMarginTo": 33,
+   "segments": {
+    "zam": {
+     "growthDelta": -6,
+     "marginDelta": -3
+    },
+    "inp": {
+     "growthDelta": -3,
+     "marginDelta": -3
+    },
+    "fap": {
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Zambia: Maamba Phase I and II, solar (100%)",
+    "seg": "zam",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA before other income (½ FY28E + ½ FY29E)",
+    "multiple": {
+     "base": 5.5,
+     "bull": 8.5,
+     "bear": 4
+    },
+    "note": "No listed history of its own: Nava's own forward EV/EBITDA × the sector factor (house rule). Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough inside the window; turnaround rule not applicable; EV = market value + borrowings + minorities − cash − investments at the latest published March balance sheet; forward EBITDA before other income and before ECL movements on the ZESCO receivable): median 5.8x on 287 weekly closes (25th 4.0x, 75th 8.8x), × the nine other Power names' five-year EV/EBITDA move (NTPC +7.9%, POWERGRID +16.9%, TATAPOWER −10.5%, JSWENERGY −18.1%, NHPC +2.0%, TORNTPOWER −1.5%, NLCINDIA −2.4%, SJVN −27.3%, CESC +0.0%; median −1.5%) = 5.7x → 5.5x (bull 8.5x, bear 4x)."
+   },
+   {
+    "name": "India power, O&M services and corporate",
+    "seg": "inp",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 8.5,
+     "bear": 4
+    },
+    "note": "Same multiple (house rule: no listed history of its own)."
+   },
+   {
+    "name": "Ferro alloys",
+    "seg": "fap",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 8.5,
+     "bear": 4
+    },
+    "note": "Same multiple (house rule). Listed manganese-alloy makers are not in the house peer set."
+   },
+   {
+    "name": "Avocado and sugar at cost",
+    "adj": {
+     "base": 1840,
+     "bull": 1840,
+     "bear": 920
+    },
+    "metricLabel": "Invested at Mar-26 ₹410 cr + FY27E + ½ FY28E spend (capexBuild); bear at half of cost",
+    "note": "Start-ups: the avocado farm is planting until May-2027 and sugar commissions in Q4FY28, so their EBITDA is not in the parts. Cost = zero net present value; the bear case halves it."
+   },
+   {
+    "name": "Less: net debt at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings less cash and investments (model)",
+    "note": "Model forecast; includes all project debt (Phase II, solar, sugar) and the cash spent on agribusiness."
+   },
+   {
+    "name": "Less: ZCCM-IH's 35% of Zambia",
+    "adj": {
+     "base": -2694,
+     "bull": -4735,
+     "bear": -1674
+    },
+    "metricLabel": "35% × (Zambia Sep-28E EBITDA ₹1,944 cr × the multiple − Zambia net debt ₹2,993 cr at Sep-27E)",
+    "note": "Zambia is valued at 100% above, so the minority is deducted once, at the same multiple. Zambia net debt = Phase II US$290 m + solar US$61 m − cash US$40 m (GAM). Minorities at Mar-26 book (₹2,019 cr) shown as a sensitivity."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (EV/EBITDA)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "No broker with a current note discloses a method, so the method is ours: how the house values private power producers with several businesses (Tata Power, JSW Energy, Torrent Power, Adani Power). Zambia, India power and ferro alloys on Sep-28E EBITDA × 5.5x, avocado and sugar at cost, less net debt at Sep-27E and ZCCM-IH's 35% of Zambia. Own one-year-forward EV/EBITDA since 1-Apr-2021 (no trough inside the window; turnaround rule not applicable; EV = market value + borrowings + minorities − cash − investments at the latest published March balance sheet; forward EBITDA before other income and before ECL movements on the ZESCO receivable): median 5.8x on 287 weekly closes (25th 4.0x, 75th 8.8x), × the nine other Power names' five-year EV/EBITDA move (NTPC +7.9%, POWERGRID +16.9%, TATAPOWER −10.5%, JSWENERGY −18.1%, NHPC +2.0%, TORNTPOWER −1.5%, NLCINDIA −2.4%, SJVN −27.3%, CESC +0.0%; median −1.5%) = 5.7x → 5.5x (bull 8.5x, bear 4x)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 6.5,
+      "bull": 16,
+      "bear": 3.5
+     },
+     "why": "Own one-year-forward P/E since 1-Apr-2021 on EPS to owners before material one-offs (ECL movements, kwacha deferred tax, FX, insurance claim): median 6.9x, × the nine peers' five-year P/E move (−6.4%): 6.5x Sep-28E EPS (bull 16x, bear 3.5x)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows after the Phase II, solar and sugar spend support the primary value; WACC 14.25% for Zambian country risk."
+    }
+   ]
+  }
+ }
+}
