@@ -1,0 +1,78 @@
+{
+ "symbol": "PFC",
+ "asOf": "2026-09-30",
+ "_note": "Standalone loan book, disbursements, stages and funding. Sources: Q1FY27 presentation (7-Aug-2026), Annual Report FY2025-26 (8-Aug-2026), Q4FY26 investor meet (13-May-2026). ₹ crore.",
+ "loanMix": {
+  "head": ["Jun-25", "Jun-26"],
+  "rows": [
+   { "key": "conv", "name": "Conventional generation", "v": [178162, 185529] },
+   { "key": "hydro", "name": "Large hydro", "v": [16418, 19109] },
+   { "key": "re", "name": "Solar, wind & other renewables", "v": [65087, 65479] },
+   { "key": "trans", "name": "Transmission", "v": [38176, 44161] },
+   { "key": "dist", "name": "Distribution", "v": [194092, 190021] },
+   { "key": "infra", "name": "Infrastructure & logistics", "v": [48779, 50742] },
+   { "key": "others", "name": "Others", "v": [9072, 15004] }
+  ],
+  "total": [549786, 570045],
+  "byOwner": { "government": [421751, 436836], "private": [128036, 133209] },
+  "src": "Q1FY27 presentation (loan asset mix); E&M funding reclassified to infrastructure & logistics"
+ },
+ "mixFy26": { "tdPct": 41, "convGenPct": 32, "rePct": 16, "infraPct": 9, "othersPct": 2.5, "reBookCr": 90135, "reBookFy25Cr": 81031, "infraBookCr": 52076, "infraBookFy25Cr": 48448, "src": "AR FY26 MD&A" },
+ "disbursements": {
+  "head": ["Q1FY26", "Q1FY27", "FY26"],
+  "rows": [
+   { "name": "Generation", "v": [11125, 5413, 67958] },
+   { "name": "Transmission", "v": [1364, 2730, 7724] },
+   { "name": "Distribution", "v": [22794, 9837, 77191] },
+   { "name": "Infrastructure & logistics", "v": [348, 1008, 6581] },
+   { "name": "Others", "v": [522, 1189, 5959] }
+  ],
+  "total": [36152, 20176, 165414],
+  "government": [28195, 14170, 125852],
+  "private": [7958, 6006, 39561],
+  "src": "Q1FY27 presentation"
+ },
+ "sanctionsFy26ByOwner": { "state": [144074, 109987], "central": [55218, 1417], "joint": [51476, 14449], "private": [35206, 39561], "_cols": "[sanctions, disbursements]", "src": "AR FY26 directors' report" },
+ "newAreas": {
+  "infraCumulative": { "sanctioned": 144997, "disbursed": 62609, "rows": [["Roads", 64284, 6206], ["Irrigation", 43204, 33934], ["Refinery & petrochemicals", 13531, 11799], ["Ports", 11053, 6440], ["Basic infrastructure", 5000, 0], ["Oil & gas pipelines", 4012, 1038], ["Metro & rail", 2200, 2200], ["Desalination", 1320, 633], ["Ethanol", 318, 283], ["Logistics", 77, 75]] },
+  "reCumulative": { "sanctioned": 155270, "disbursed": 114179, "rows": [["Hybrid", 65576, 37444], ["Solar", 53254, 43457], ["Wind", 30726, 29001], ["Waste to energy", 2400, 1683], ["Small hydro", 2304, 1585]] },
+  "nuclear": "₹25,999.60 cr sanctioned to NPCIL (FY26) for a project costing ₹37,142.28 cr",
+  "storage": "~₹16,000 cr sanctioned for battery and pumped storage (Q4FY26 meet)",
+  "src": "AR FY26 directors' report (cumulative to 31-Mar-2026); Q4FY26 investor meet"
+ },
+ "stages": {
+  "head": ["Mar-25", "Mar-26", "Jun-26"],
+  "stage12": [532603.56, 573792.72, 563730],
+  "stage2": [31107.60, 27458.86, null],
+  "stage3": [10516.85, 6322.58, 6315],
+  "stage3Cover": [80.10, 86.17, 86],
+  "eclTotal": [14366.05, 10398.76, null],
+  "eclPctTotal": [2.65, 1.79, 1.72],
+  "stage12EclPct": [null, null, 0.78],
+  "stage3Detail": "Jun-26: 10 projects under NCLT ₹5,461 cr (91% provided; 6 of ₹2,603 cr in liquidation); 9 outside NCLT ₹854 cr (54% provided), incl. Shiga Energy ₹522 cr awaiting co-lender approval. Net Stage 3 ₹874 cr.",
+  "rbiNpa": "Under RBI's IRACP norms (which also count some Stage 1/2 loans) NPA was ₹10,516.83 cr at Mar-26 (₹13,454.90 cr at Mar-25)",
+  "src": "AR FY26 (ECL note); Q1FY27 presentation; Q4FY26 investor meet"
+ },
+ "resolutions": [
+  { "name": "Sinnar Thermal Power", "route": "NCLT (resolution plan implemented FY26)", "exposure": 3001, "recovery": "~42%", "writeBack": "~₹670 cr", "when": "FY26" },
+  { "name": "TRN Energy", "route": "Restructuring outside NCLT", "exposure": 1139, "recovery": "n.d.", "writeBack": "~₹160 cr", "when": "FY26" },
+  { "name": "Octant Industries", "route": "SARFAESI / DRT", "exposure": null, "recovery": "n.d.", "writeBack": "n.d.", "when": "FY26" },
+  { "name": "Shiga Energy", "route": "Outside NCLT, awaiting co-lender approval", "exposure": 522, "recovery": "pending", "writeBack": "pending", "when": "open at Jun-26" }
+ ],
+ "borrowings": {
+  "head": ["Mar-26", "Jun-26"],
+  "rows": [
+   { "name": "Domestic bonds", "v": [274736, 268515] },
+   { "name": "Foreign-currency borrowings", "v": [97513, 100294] },
+   { "name": "Rupee term loans (banks/FIs)", "v": [94668, 92656] },
+   { "name": "Capital-gains (Sec 54EC) bonds", "v": [10258, 10011] },
+   { "name": "Commercial paper", "v": [6505, null] },
+   { "name": "Subordinated debt (incl. ₹100 cr perpetual)", "v": [3987, 3987] }
+  ],
+  "fx": "USD 10,302 mn of FX liabilities at Mar-26 (USD 6,332 mn; JPY 344,288 mn; EUR 1,421 mn; GBP 135 mn); 97% hedged (USD 10,027 mn); 98% of FX borrowings maturing within five years hedged. RBI swap window: ~USD 650 mn raised to Jul-2026.",
+  "profile": "Mar-26 borrowings ₹4,88,500 cr (principal); 65% fixed-rate; average liability tenor 5-6 years; FY27 approval ₹1,60,000 cr",
+  "src": "AR FY26; Q1FY27 presentation; Q4FY26 investor meet"
+ },
+ "lps": { "legacyDues": 139947, "paidToJun26": 139077, "emis": 47, "states": 13, "billed": 1929855, "settled": 1862999, "_why": "Late Payment Surcharge Rules 2022: legacy DISCOM dues to generators frozen on 3-Jun-2022 and paid in EMIs; current bills settled 97%", "src": "AR FY26 MD&A (to Jun-2026)" },
+ "rdss": { "atcFy21": 22.3, "atcFy25": 15.04, "gapFy21": 0.90, "gapFy25": 0.06, "discomProfitFy25": 2700, "_why": "Revamped Distribution Sector Scheme (PFC and REC are nodal agencies): AT&C losses and the ACS-ARR gap (₹/kWh) fell; DISCOMs posted an aggregate profit for the first time in FY25. The MD&A also quotes a gap of ₹0.69 → ₹0.11 on a different basis.", "src": "AR FY26 MD&A" }
+}

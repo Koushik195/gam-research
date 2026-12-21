@@ -1,0 +1,255 @@
+{
+ "asOf": "2026-09-30",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Power Finance Corporation lender model on the STANDALONE basis (PFC itself; REC, PFC Consulting and PFC Infra Finance IFSC at cost), as of 30-Sep-2026 on a Q1FY27 basis. PFC.patch.js swaps the consolidated Screener file for research/screener-standalone.json on every build; screener.json stays consolidated because other reports use it as a peer. The SOTP (standalone PFC on P/B + REC at the 30-Sep close less 20% + other subsidiaries at book) is computed in PFC.ctx.js and carried into the engine as an implied multiple of standalone Sep-28E book (PFC.sotp.js), as in our Aditya Birla Capital report. The REC merger (appointed date 1-Apr-2027, approvals pending on 30-Sep-2026) is NOT in the base forecasts; it is a sensitivity.",
+ "history": {
+  "_why": "Closing gross loan assets (company, annual reports); impairment on financial instruments (audited standalone P&L; negative = net write-back); fees & other operating income = revenue from operations − interest income (dividends incl. REC's, fees & commission, fair-value gains booked in revenue), which ties to Screener's revenue within ₹1 cr in FY22, FY25 and FY26.",
+  "aum": {
+   "FY22": 373135,
+   "FY23": 422498,
+   "FY24": 481462,
+   "FY25": 543120,
+   "FY26": 580115
+  },
+  "provisions": {
+   "FY22": 2222,
+   "FY23": -296,
+   "FY24": -171,
+   "FY25": 457,
+   "FY26": -1816
+  },
+  "feeIncome": {
+   "FY22": 1844,
+   "FY23": 2130,
+   "FY24": 2719,
+   "FY25": 3224,
+   "FY26": 3431
+  },
+  "src": {
+   "all": "Annual Reports FY2022-23 (p148), FY2024-25 (p132) and FY2025-26 (standalone statement of profit and loss; loan assets)"
+  }
+ },
+ "base": {
+  "shares": 330.01
+ },
+ "_baseWhy": "330,01,01,760 shares (paid-up ₹3,300.10 cr, AR FY26), unchanged since the Sep-2024 1:4 bonus. Screener's EPS history is restated for the bonus (FY26 ₹60.76 = ₹20,051 cr ÷ 330.01 cr) and its price chart is bonus-adjusted, so price, EPS and book are on one basis.",
+ "aumGrowth": [
+  6,
+  8,
+  8
+ ],
+ "_aumGrowthWhy": "Management guided ~10% for FY27 in May, after 6.8% in FY26 (₹1.28 lakh cr of repayments as banks refinanced commissioned projects and DISCOMs repaid short-term loans). Q1FY27 went the wrong way: the book fell 1.7% QoQ to ₹5,70,045 cr (+3.7% YoY) and disbursements halved (₹20,176 cr vs ₹36,152 cr). 6% for FY27E needs +8.2% in the last nine months, i.e. the 2HFY27 pick-up management promised (sanctions pipeline ₹2.5-3 lakh cr undisbursed). 8% in FY28-29E = power-sector capex plus the infra/nuclear/storage push, less continued refinancing. Street: Motilal Oswal ~7% CAGR FY26-28E, Morgan Stanley ~6% FY26-29E, ICICI Direct ~9-10%.",
+ "yieldOnAum": [
+  9.45,
+  9.35,
+  9.35
+ ],
+ "_yieldOnAumWhy": "Interest income ÷ average loan book: 9.74% FY25, 9.81% FY26, 9.55% annualised in Q1FY27 (company yield on earning assets 10.01% Q1FY26 → 9.96% FY26 → 9.56% Q1FY27). The 2025 repo cuts (to 5.25%) are still flowing into PFC's floating-rate and reset loans, and banks are competing for commissioned projects. We take another 10bp off in FY27E (full-year effect) and 10bp in FY28E, then hold.",
+ "feeIncomePct": [
+  0.5356,
+  0.5277,
+  0.5212
+ ],
+ "_feeIncomePctWhy": "Built in rupees (feeBuild): fees & commission ₹400 / 420 / 440 cr (FY22-26: ₹497 / 262 / 105 / 232 / 478 cr); dividend from REC ₹2,600 / 2,750 / 2,950 cr (FY25 ₹2,827 cr, FY26 ₹2,717 cr = ~₹19.6 a share; REC's EPS fell in Q1FY27, so FY27E is lower); PFC Consulting ₹110 / 115 / 120 cr (FY26 ₹146 cr); FVOCI equity stakes ₹90 cr a year (FY26 ₹89 cr). Total ₹3,200 / 3,375 / 3,600 cr ÷ average loan book.",
+ "feeBuild": {
+  "fees": [
+   400,
+   420,
+   440
+  ],
+  "recDividend": [
+   2600,
+   2750,
+   2950
+  ],
+  "pfcclDividend": [
+   110,
+   115,
+   120
+  ],
+  "fvociDividend": [
+   90,
+   90,
+   90
+  ],
+  "_why": "Inputs behind feeIncomePct; not read by the engine. PFC.ctx.js checks the sum against the model."
+ },
+ "costOfFunds": [
+  6.8,
+  6.7,
+  6.7
+ ],
+ "_costOfFundsWhy": "Interest expense ÷ average borrowings (Screener basis, incl. accrued interest): 6.82% FY26 and ~6.9% annualised in Q1FY27. The company's cost of funds (7.50% FY26 → 7.07% Q1FY27) also counts FX translation costs, which on our basis sit in operating costs. 65% of borrowings are fixed-rate with a 5-6 year average tenor, so older bonds reprice down slowly as they mature; bank term loans (19%) have already reset. We take 10bp off in FY27E and FY28E. Spread on our basis: ~2.65% FY27E (company basis guided 2.40-2.50%).",
+ "opexPct": [
+  0.3269,
+  0.3166,
+  0.3017
+ ],
+ "_opexPctWhy": "Built in rupees (opexBuild), because Screener's Expenses for PFC hold more than running costs: employee ₹300 / 320 / 340 cr (FY26 ₹280 cr), CSR (2% of the last three years' average profit) ₹425 / 460 / 480 cr (FY26 ₹311 cr), other expenses incl. fees paid ₹200 / 215 / 230 cr (FY26 ₹179 cr), depreciation ₹28 / 30 / 34 cr, and net FX translation loss ₹1,000 cr a year (FY22-26: ₹906 / 1,975 / −213 / 467 / 1,588 cr, average ₹945 cr; with 97% of FX debt hedged this is mostly the cost of hedging, i.e. a funding cost). Total ₹1,953 / 2,025 / 2,084 cr ÷ average loan book.",
+ "opexBuild": {
+  "employee": [
+   300,
+   320,
+   340
+  ],
+  "csr": [
+   425,
+   460,
+   480
+  ],
+  "other": [
+   200,
+   215,
+   230
+  ],
+  "dep": [
+   28,
+   30,
+   34
+  ],
+  "fx": [
+   1000,
+   1000,
+   1000
+  ],
+  "_why": "Inputs behind opexPct; not read by the engine."
+ },
+ "creditCost": [
+  0.03,
+  0.12,
+  0.15
+ ],
+ "_creditCostWhy": "Impairment ÷ average loan book: 0.62% FY22, then write-backs or near zero (−0.07% FY23, −0.04% FY24, +0.09% FY25, −0.32% FY26 with ~₹1,800 cr released). Stage 3 is down to ₹6,315 cr (1.11%) with 86% cover, so the big write-backs are behind us; Q1FY27 still had ~₹560 cr released on a TNPGCL rating upgrade. FY27E 0.03% (~₹180 cr): Q1's release offsets standard-asset provisions on growth for the rest of the year. FY28-29E 0.12-0.15% = ~0.8% ECL on new loans plus a little slippage. Street: ICICI Direct ₹759 / 1,391 cr (0.13% / 0.21%).",
+ "taxRate": [
+  19.5,
+  19.5,
+  19.5
+ ],
+ "_taxRateWhy": "Effective 18.0% FY25 and 19.1% FY26 (current 15.3% + deferred 3.8%), ~20% in Q1FY27: the statutory 25.17% less the special-reserve deduction under s36(1)(viii) for long-term infrastructure lending and tax-exempt dividends from REC.",
+ "payout": [
+  30,
+  30,
+  30
+ ],
+ "_payoutWhy": "FY26 DPS ₹18.55 = 30.5% of EPS; FY25 ₹15.80 = 30.0%. DIPAM's rule for PSU lenders: at least 30% of PAT or 4% of net worth, whichever is higher (30% binds). Q1FY27 interim ₹3.90.",
+ "otherIncome": [
+  30,
+  30,
+  30
+ ],
+ "_otherIncomeWhy": "Screener's non-operating other income (standalone): ₹43 / 11 / 8 / 24 / 33 cr FY22-26 (AR FY26 other income ₹37.86 cr: interest on staff loans, rent, provisions no longer required). Dividends and fees are operating income in fees above, not here.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "CRAR 23.35% / Tier 1 21.97% (Jun-26) vs 15% / 10% minimums; no equity needed. The merger (not in base) would add REC's capital.",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.2,
+  "erp": 6,
+  "g": 8,
+  "sustainableRoe": 15,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.2 × 6% = 13.7%: implicit sovereign backing keeps funding cheap, but the equity carries state-utility concentration (~77% government borrowers), policy risk (pricing, dividends, the merger and the Government's stake) and a high market beta. sustainableRoe 15%: FY22-26 standalone ROE 17.5-20.7% included write-backs and REC dividends; on our forecasts ROE is ~16-17%, and Morgan Stanley expects mid-teens core ROE. g 8% = long-run loan growth. The engine's justified P/B and residual income value the STANDALONE book, i.e. REC at cost (₹44 a share) not at market (₹100 a share after our 20% discount), so they understate PFC by ~₹56 a share on that count alone; we show both in the report.",
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "SOTP (as implied P/B)",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.8719,
+      "bull": 1.0482,
+      "bear": 0.5687
+     },
+     "why": "The street's method: standalone PFC on price to book plus the REC stake at market less a holding discount. Our SOTP (PFC.ctx.js): core PFC at its own one-year-forward P/B median since Apr-2021 (ex-REC basis) × the ten-lender sector factor, on Sep-28E standalone book less the cost of subsidiaries; plus 138.60 cr REC shares at ₹299 less 20%; plus PFC Consulting and PFC Infra Finance IFSC at book. The total is carried into the engine as an implied multiple of standalone Sep-28E book (PFC.sotp.js writes it here)."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (15 − 8) ÷ (13.7 − 8) = 1.23x standalone book at the 12-month target date (REC at cost inside that book)."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Standalone book plus the present value of profits above a 13.7% cost of equity; ROE fades from FY29E to 15% over 8 years, payout rising to 30%, 6% terminal growth (REC at cost inside book)."
+    }
+   ]
+  }
+ },
+ "sotp": {
+  "core": {
+   "multiple": {
+    "base": 0.7,
+    "bull": 0.9,
+    "bear": 0.35
+   },
+   "_why": "Own one-year-forward P/B on the ex-REC basis (PFC.mult.js), Apr-2021 to 30-Sep-2026: median / 75th / 25th percentile × (1 − 4.5%) ten-lender factor, rounded to 0.05x. PFC.ctx.js recomputes and warns if these differ."
+  },
+  "rec": {
+   "shares": 138.5993662,
+   "price": 299,
+   "discount": 20,
+   "_why": "30-Sep-2026 NSE close (data/market/closes); house rule for listed stakes: market less 20%."
+  },
+  "subs": {
+   "pfccl": 316.49,
+   "pifil": 500,
+   "_why": "At book: PFC Consulting net worth Mar-26 ₹316.49 cr (AR FY26); PIFIL at cost ₹500 cr (net worth not disclosed in the documents read; total assets ₹549.15 cr)."
+  },
+  "investCost": 15000.8,
+  "_investCostWhy": "Cost of subsidiaries inside standalone book: REC ₹14,500.50 cr + PIFIL ₹500 cr + PFC Consulting ₹0.15 cr + UMPP shells ₹0.15 cr (AR FY26). Deducted from Sep-28E book before the core multiple so REC is not counted twice."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.05,
+   "creditCostDelta": -0.05,
+   "sustainableRoe": 17,
+   "narrative": "Disbursements recover as guided (loan growth 8/10/10%), spreads hold near FY26 levels and more legacy Stage 3 is recovered; core multiple back to its 75th percentile (0.90x)."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -3,
+   "yieldDelta": -0.1,
+   "cofDelta": 0.1,
+   "creditCostDelta": 0.3,
+   "sustainableRoe": 13,
+   "narrative": "Refinancing keeps the book flat-ish (3/5/5%), spreads fall another ~20bp and a DISCOM or private-project slip lifts credit cost to ~0.4%; core multiple at its 25th percentile (0.35x), where it traded in 2021-22."
+  }
+ }
+}
