@@ -1,0 +1,199 @@
+{
+ "asOf": "2026-09-30",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Indian Renewable Energy Development Agency (IREDA), consolidated (the only subsidiary, IREDA Global Green Energy Finance IFSC Ltd at GIFT City, had FY26 PAT of Rs0.67 cr; standalone = consolidated for FY22-FY23, which IREDA.patch.js inserts). Lender engine (src/forecast-lender.js). All drivers on average AUM = average loans outstanding (gross, incl. Stage 3).",
+ "history": {
+  "_why": "Closing AUM = loans outstanding; provisions = impairment on financial instruments; both from the five-year financial summary in the Annual Report FY2025-26 (p538), which ties to the audited P&L. Fees & other income = Screener revenue (revenue from operations + other income) - interest income (same summary): fees & commission, fair-value gains on derivatives, other operating income and other income (FY26: 58.68 + 31.21 + 39.91 + 28.48 + IFSC subsidiary ~1.4). FY21 loan book not in any document we hold (gap), so history starts at FY22.",
+  "aum": {
+   "FY22": 33931,
+   "FY23": 47076,
+   "FY24": 59698,
+   "FY25": 76282,
+   "FY26": 93069
+  },
+  "provisions": {
+   "FY22": 179.9,
+   "FY23": 66.58,
+   "FY24": -67.22,
+   "FY25": 237.23,
+   "FY26": 777.08
+  },
+  "feeIncome": {
+   "FY22": 147,
+   "FY23": 109,
+   "FY24": 143,
+   "FY25": 180,
+   "FY26": 160
+  },
+  "src": {
+   "all": "Annual Report FY2025-26, five-year financial summary (p538); Screener.in revenue (consolidated FY24-FY26; standalone FY22-FY23)"
+  }
+ },
+ "base": {
+  "shares": 280.9231268
+ },
+ "_baseWhy": "2,80,92,31,268 shares in issue at 31-Mar-2026 and 30-Sep-2026 (Annual Report FY2025-26: 2,68,77,64,706 after the Nov-2023 IPO + 12,14,66,562 QIP shares allotted Jun-2025 at Rs165.14). No issue between April and September 2026; the Rs2,994 cr QIP approved by shareholders in March 2026 had not been launched.",
+ "aumGrowth": [
+  12,
+  15,
+  16
+ ],
+ "_aumGrowthWhy": "Loans grew 27.8% in FY25 and 22.0% in FY26 but only 2.0% in Q1FY27 (Rs93,069 cr to Rs94,936 cr) as sanctions fell 71% (Rs3,380 cr vs Rs11,740 cr) and state-utility loans ran off (Rs21,182 cr to Rs18,416 cr). Repayments run at ~23% of the opening book (FY25 22.8%, FY26 23.8%), so FY27 growth of 12% needs ~Rs32,000 cr of disbursements (Q1: Rs6,556 cr; FY26: Rs34,946 cr). We assume sanctions recover from H2FY27 (BESS, pumped storage, hybrid and manufacturing pipelines) and growth returns to 15-16%, below the 21-29% of FY22-FY26 because management has chosen to slow lending to over-supplied solar manufacturing and project developers. ICICI Securities models 25% a year, HDFC Securities ~21% (FY25-28E CAGR). No numeric company guidance was found.",
+ "yieldOnAum": [
+  9.35,
+  9.3,
+  9.3
+ ],
+ "_yieldOnAumWhy": "Interest income / average loans: 9.66% FY26 (incl. ~Rs184 cr of interest recovered on NPAs: Rs141 cr in recoveries + Rs43 cr on the AP-group settlement, ~0.2pp), 9.67% FY25, ~9.35% in Q1FY27 annualised (interest income Rs2,198 cr = NII Rs857 cr + interest expense Rs1,341 cr). Company yield on loan assets 9.54% FY26 -> 9.46% Q1FY27. Loans are floating, reset on IREDA's own benchmark, so the 2025 rate cuts have passed through; we hold the Q1 level, -5bp from FY28E as lower-yield storage, hybrid and state loans grow.",
+ "feeIncomePct": [
+  0.18,
+  0.17,
+  0.17
+ ],
+ "_feeIncomePctWhy": "Built in rupees: non-interest income was Rs160 cr in FY26 (fees Rs59 cr, fair-value gains on derivatives Rs31 cr, other operating income Rs40 cr, interest on an income-tax refund Rs28 cr), quarterly Rs43-52 cr (Q4FY26 Rs42.6 cr, Q1FY27 Rs51.7 cr). FY27E Rs~178 cr = Q1 Rs52 cr + 3 x Rs42 cr (Q4FY26 level; no tax refund or derivative gains assumed) = 0.18% of average AUM; fees follow sanctions, so 0.17% after.",
+ "costOfFunds": [
+  6.85,
+  6.9,
+  6.9
+ ],
+ "_costOfFundsWhy": "Interest expense / average borrowings (Screener borrowing): 6.16% FY23, 7.04% FY24, 7.24% FY25, 6.88% FY26 (2025 rate cuts), 6.84% in Q1FY27 annualised (Rs1,341 cr on Rs78,424 cr). Company cost of borrowings rose to 7.12% in Q1FY27 from 7.05% (FY26). Bank term loans (51% of liabilities) reprice with MCLR; 83% of the Rs11,329 cr foreign borrowing is hedged (hedge cost in finance cost). We hold 6.85% and add 5bp from FY28E: by late September 2026 the market expected the next RBI move to be a hike.",
+ "opexPct": [
+  0.37,
+  0.355,
+  0.345
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation, CSR and foreign-exchange translation loss, excluding impairment: Rs319 cr in FY26 (employees Rs105 cr, other Rs93 cr, CSR Rs33.5 cr, FX loss Rs43 cr, depreciation Rs44 cr) = 0.38% of average AUM; Q1FY27 run-rate ~Rs352 cr a year (staff Rs32.6 cr, other opex Rs44.7 cr, depreciation ~Rs11 cr). FY27E ~Rs365 cr (staff +20% for new divisions and hiring, CSR 2% of the three-year average PBT ~Rs41 cr, FX loss ~Rs30 cr); operating leverage of ~1.5bp a year after.",
+ "creditCost": [
+  0.9,
+  0.7,
+  0.65
+ ],
+ "_creditCostWhy": "Impairment / average AUM: 0.55% FY22, 0.16% FY23, -0.11% FY24 (write-backs), 0.35% FY25, 0.92% FY26 (Gensol Rs506 cr), 1.78% in Q1FY27 annualised (Rs418.5 cr as provision cover on Stage 3 was raised to 68.2% from 63.9% and Rs330 cr slipped). FY27E 0.90% = Q1's Rs418 cr + ~Rs150 cr a quarter (Q3FY26 Rs129 cr, Q4FY26 Rs215 cr). FY28-29E 0.65-0.70%: a project-finance lender with a top-20 concentration of 43% will keep having lumpy defaults (Stage 3 was 10% in FY20); this is above the FY22-FY25 average (0.24%) and close to ICICI Securities' ~0.8%.",
+ "taxRate": [
+  20,
+  20,
+  20
+ ],
+ "_taxRateWhy": "Effective 25.7% FY24, 19.3% FY25, 19.8% FY26 (current Rs565 cr, deferred credit Rs102 cr), 18.2% Q1FY27. IREDA claims the special-reserve deduction (Sec 36(1)(viii), up to 20% of eligible profit; Rs466 cr transferred in FY26) at the 25.17% rate, giving ~20%.",
+ "payout": [
+  20,
+  20,
+  20
+ ],
+ "_payoutWhy": "FY26: Rs1.35 a share (interim Rs0.60 + final Rs0.75) = Rs379 cr = 20.2% of profit, the first dividend since listing; DIPAM declined a full exemption and set 20% for FY26 (the CPSE norm for NBFCs is 30% of profit). We keep 20%; 30% is a sensitivity (~Rs0.75 a share less book by FY29E).",
+ "otherIncome": [
+  0,
+  0,
+  0
+ ],
+ "_otherIncomeWhy": "Screener's 'Other Income' row for IREDA holds only exceptional items (-Rs1.08 cr FY26, -Rs0.54 cr FY25); the company's other income (interest on tax refunds, Rs28.5 cr FY26) is inside Screener revenue and so inside feeIncomePct. Nothing is plugged.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "Base case: no equity raise. CRAR was 20.30% in Jun-2026 (Tier 1 ~18.2%) vs the 15% minimum and stays above 18% through FY29E at our growth. The QIP of up to Rs2,994 cr (board 6-Feb-2026, shareholders Mar-2026) had not been launched by 30-Sep-2026, and the government's cap on its own dilution (3.76pp, to 68%) allows at most ~15.5 cr new shares, ~Rs1,700 cr at Rs110-112. A Rs1,700 cr raise at Rs110 in FY28E is a sensitivity (adds ~Rs2.3, 3.6%, to Sep-28E book per share; IREDA.part4.js computes it).",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.2,
+  "erp": 6,
+  "g": 10,
+  "sustainableRoe": 14,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.2 x 6% = 13.7% (house rf and ERP). Beta 1.2, above HDBFS/BAJFINANCE (1.1) and CHOLAFIN/SHRIRAMFIN (1.15): AAA ratings and 72% government ownership are offset by a single-sector, project-finance book with 43% in the top 20 borrowers, Stage 3 of 10% as recently as FY20 and two frauds (Gensol, Hetero) in FY26. sustainableRoe 14% = ROA ~2.0% x ~7x assets/equity (6.8x at Mar-26); ROE was 15.3-18.0% in FY22-FY26 on our computation (company RoNW 17.4% FY25, 15.1% FY26) and our FY27-29E is ~14%. g = 10% long-run book growth. Residual income: ROE fades from FY29E to 14% over 8 years, payout to 30%, 6% terminal growth.",
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.85,
+      "bull": 2.4,
+      "bear": 1.45
+     },
+     "why": "The street's method: both brokers that disclose one value IREDA on P/B of FY28E book (ICICI Securities ~2.3x, 4-Aug-2026; HDFC Securities 2.2x adjusted book, 12-Feb-2026). Multiple: IREDA's own one-year-forward P/B since 1-Mar-2024 (listed 29-Nov-2023; the three post-listing months skipped; every weekly close + the 30-Sep close, next full year's book): median 2.94x (136 points; 25th-75th percentile 2.33-3.84x) × the government financiers' (PFC, REC, IRFC, HUDCO) P/B move against their own medians over the same window (−37.26%) = 1.84x → 1.85x Sep-28E book (bull 2.4x, bear 1.45x = percentiles × the same move). Factor set: the government financiers rather than the house ten-lender set, because IREDA's own window sits almost entirely inside the 2024 re-rating of government-owned stocks, which the ten private lenders did not share. Sensitivity rows: ten lenders' same-window move (−5.69%) ≈ 2.77x; post-break window (from 2-Jul-2025) 2.31x × −30.17% ≈ 1.61x."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (14 − 10) ÷ (13.7 − 10) = 1.08x book at the 12-month target date (Sep-27E). Long-run ROE 14% = ROA ~2.0% × ~7x assets/equity."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 13.7% cost of equity, ROE fading from our FY29E to 14% over 8 years, payout rising to 30%, 6% terminal growth."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 14,
+      "bull": 18,
+      "bear": 11.5
+     },
+     "why": "Cross-check only, derived the same way: own one-year-forward P/E since 1-Mar-2024, median 22.0x (25th-75th 17.9-27.8x) × the government financiers' same-window P/E move (−36.15%) = 14.0x → 14x Sep-28E EPS (bull 18x, bear 11.5x)."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 5,
+   "yieldDelta": 0.05,
+   "creditCostDelta": -0.25,
+   "sustainableRoe": 16,
+   "narrative": "Sanctions recover quickly (storage, pumped hydro, green hydrogen, transmission) and loans grow 17/20/21%, close to the street; Gensol and the AP-group accounts are resolved with write-backs, holding credit cost to ~0.45%; long-run ROE 16%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -4,
+   "yieldDelta": -0.1,
+   "cofDelta": 0.15,
+   "creditCostDelta": 0.6,
+   "sustainableRoe": 12,
+   "narrative": "Over-capacity in solar module manufacturing and stalled projects produce another round of large defaults (Stage 3 back above 5%): credit cost ~1.3-1.5%, loans +8/11/12%, funding 15bp dearer and yields 10bp lower; long-run ROE 12%, below the cost of equity."
+  }
+ }
+}
