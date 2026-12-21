@@ -1,0 +1,249 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research drivers for Godrej Properties, consolidated, Rs crore. Revenue is booked when homes are handed over, so it lags bookings by three to four years. Line 1 margin is revenue less cost of sales (cost of sales includes interest charged to projects); selling, employee and other overheads are the separate cost line. The target is price-to-book on Sep-28E book (the closest rule-based form of the street's NAV method); NAV at 1.0x is the cross-check. Values marked as derived are written by node tools/authoring/GODREJPROP.ctx.js --sync.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "dev",
+   "name": "Homes and plots handed over (sale of real estate)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Gross profit after project interest (GAM estimate)",
+   "base": 4748.98,
+   "growth": [
+    89.51,
+    111.11,
+    15.79
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    33,
+    30,
+    29
+   ],
+   "hist": {
+    "driver": "devRev",
+    "revenue": "devRev"
+   },
+   "_why": "FY27E Rs9,000 cr, FY28E Rs19,000 cr, FY29E Rs22,000 cr. The FY26 accounts say Rs35,000-40,000 cr of the Rs79,853 cr of sales not yet booked will be recognised within one to two years (FY25 accounts: Rs10,954 cr), and management says about Rs40,000 cr of booking value will reach the P&L in FY27-FY28 with the 'major bump' in FY28. We take Rs28,000 cr over the two years, 25% below the midpoint, because handovers depend on occupancy certificates and Q1FY27 revenue was only Rs506 cr with 0.9 msf delivered of the 13.5 msf guided for the year. BOB Capital forecasts far less (Rs6,082 cr and Rs9,542 cr).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "FY26: property revenue Rs4,749 cr less cost of sales Rs2,949 cr = 37.9% (FY25 36.4%). Newer projects carry more land cost and more capitalised interest (Rs2,887 cr of interest went into inventory in FY26), and projects bought out from partners sit in inventory at fair value. Management's imputed PBT margin on FY24-FY26 bookings is about 20% after overheads of roughly 8% of booking value, which points to 28-29% on this definition. We use 33%, 30% and 29%."
+  },
+  {
+   "key": "svc",
+   "name": "Development-management fees and hotel",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution before overheads",
+   "base": 382.45,
+   "growth": [
+    12,
+    12,
+    12
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "svcRev",
+    "revenue": "svcRev"
+   },
+   "_why": "FY26 Rs382 cr: development and project-management fees Rs263 cr (+23%), hotel Rs120 cr (+12%). Fees follow bookings in projects the company manages for landowners, including the Godrej & Boyce land at Vikhroli. We assume 12% a year.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Shown at 100% because all employee and other costs, including the hotel's, are in the overhead line below. This keeps the sum equal to reported operating profit."
+  }
+ ],
+ "unallocated": [
+  2990,
+  3350,
+  3685
+ ],
+ "_unallocLabel": "Employee, selling and other overheads",
+ "_unallocWhy": "FY26 Rs2,599 cr: employee costs Rs596 cr and other expenses Rs2,003 cr, of which advertising, brokerage and marketing Rs1,064 cr. FY25 Rs1,954 cr (+33% in FY26). These are charged when incurred, years before the revenue they earn. Q1FY27 Rs591 cr (+18%). We assume +15%, +12% and +10% as launches grow more slowly (FY27 launch plan Rs48,000 cr, +14%).",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  300,
+  300,
+  300
+ ],
+ "_capexWhy": "Offices, the hotel and equipment. Fixed assets rose from Rs1,271 cr to Rs1,708 cr in FY26 (Screener). Land and approvals for projects are not capex: they go through inventory.",
+ "depRateOnGrossBlock": 5.5,
+ "_depWhy": "Depreciation charged to profit was Rs116 cr in FY26 (a further Rs94 cr went to project cost) and Rs30 cr in Q1FY27.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury line is not meaningful for a developer (see otherTreasury). Interest income is in other income.",
+ "otherTreasury": {
+  "base": 21941,
+  "_why": "Engine workaround, not a cash figure (derived). The model scales working capital with revenue, but a developer's inventory (Rs57,807 cr) and customer advances (Rs36,443 cr) follow construction and collections, not booked revenue. Moving other assets net of cash and other liabilities out of working capital stops the model inventing cash flows. The engine's net-cash, cash-flow and DCF lines are therefore not meaningful and are not shown; the report uses the company's own cash-flow and net-debt figures."
+ },
+ "oiBuild": {
+  "_why": "Other income built from its parts (annual report FY26 note 31). FY26 Rs3,279 cr = interest income Rs870 cr + gains on taking control of joint ventures Rs2,093 cr + investment income and gains Rs280 cr + other Rs36 cr. FY27E = Q1FY27 actual Rs839 cr + three quarters at Rs300 cr (the FY26 run-rate without buy-out gains was Rs297 cr a quarter). FY28E and FY29E carry no buy-out gains: they cannot be forecast and the pool of projects still shared with partners is shrinking (economic interest already 88-93%). JV share is our estimate as 50%-owned projects such as Godrej MSR City are handed over.",
+  "interestIncome": [
+   870,
+   870,
+   870
+  ],
+  "investmentIncome": [
+   280,
+   280,
+   280
+  ],
+  "misc": [
+   50,
+   50,
+   50
+  ],
+  "buyoutGainsAndQ1Excess": [
+   540,
+   0,
+   0
+  ],
+  "jvShare": [
+   0,
+   100,
+   150
+  ]
+ },
+ "otherIncome": [
+  1740,
+  1300,
+  1350
+ ],
+ "_otherIncomeWhy": "See oiBuild. FY26 Rs3,279 cr less share of JV loss Rs37 cr; Q1FY27 Rs839 cr. FY27E Rs1,740 cr; FY28E Rs1,300 cr; FY29E Rs1,350 cr. BOB Capital has Rs1,738 cr, Rs2,011 cr and Rs2,270 cr.",
+ "interest": [
+  150,
+  170,
+  190
+ ],
+ "_interestWhy": "FY26 Rs137 cr charged to profit out of Rs3,024 cr gross (Rs2,887 cr went to project cost, which includes notional interest on customer advances); Q1FY27 Rs36 cr. Net debt Rs7,637 cr at June 2026 at 7.15%.",
+ "taxRate": [
+  26.5,
+  26,
+  26
+ ],
+ "_taxWhy": "FY26 27.8% (Rs710 cr on Rs2,551 cr, more than half of it deferred tax on buy-out gains); FY25 19.4%; Q1FY27 27.2%. Statutory rate 25.2%.",
+ "payout": [
+  22,
+  13,
+  13
+ ],
+ "_payoutWhy": "First dividend since 2015: Rs10 a share for FY26 (16% of EPS). Management wants dividends 'consistent and consistently growing'. Our payout gives about Rs10, Rs12 and Rs13.5 a share.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Handovers arrive on management's schedule (about Rs35,000 cr of revenue over FY27-FY28), margins hold near today's level, and the stock trades at the upper quartile of its own price-to-book range.",
+   "segments": {
+    "dev": {
+     "growthDelta": 12,
+     "marginDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Occupancy certificates slip, costs rise, buy-out gains stop, and the stock trades at the lower quartile of its own price-to-book range.",
+   "segments": {
+    "dev": {
+     "growthDelta": -15,
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Book equity (owners), 30-Jun-2026",
+    "adj": {
+     "base": 19505,
+     "bull": 19505,
+     "bear": 19505
+    },
+    "metricLabel": "Net worth of Rs19,505 cr in the June 2026 balance sheet",
+    "note": "Inventory is at cost (bought-out projects at fair value); net debt of Rs7,637 cr and the stakes in leased offices and the hotel are inside this figure."
+   },
+   {
+    "name": "Profit not yet booked on homes already sold",
+    "adj": {
+     "base": 9561.4,
+     "bull": 10051.3,
+     "bear": 7826.2
+    },
+    "metricLabel": "Rs79,853 cr of sales not yet booked (31-Mar-2026) x 14.9% profit after tax, over four years at 12%",
+    "note": "Annual report FY26 note 46; margin is management's imputed PAT margin on FY26 bookings."
+   },
+   {
+    "name": "Launched, unsold stock",
+    "adj": {
+     "base": 3696.1,
+     "bull": 3885.4,
+     "bear": 3025.3
+    },
+    "metricLabel": "24.4 msf at Rs12,656 a sq ft x 14.9%, over four years",
+    "note": "Q1FY27 presentation: 161.3 msf launched, 136.9 msf sold."
+   },
+   {
+    "name": "Projects not yet launched",
+    "adj": {
+     "base": 9589.6,
+     "bull": 10413.3,
+     "bear": 7589.6
+    },
+    "metricLabel": "86.7 msf at Rs12,656 a sq ft x 14.9%, over years 1-9",
+    "note": "Q1FY27 presentation: 248.0 msf of residential saleable area in the portfolio, 161.3 msf launched."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 3,
+      "bull": 3.55,
+      "bear": 2.65
+     },
+     "why": "The street values Godrej Properties on NAV, usually with a premium (Motilal Oswal, Choice, BOB Capital, Aug-2026). A like-for-like history of our NAV cannot be rebuilt (the project list, ownership shares and price per sq ft all changed every year), so we use the closest rule-based form: the stock's own median one-year-forward P/B since 1-Apr-2021 on exact book x the realty peers' five-year P/B move (Godrej Properties excluded), to 0.05x, on Sep-28E book (half FY28E + half FY29E). The own series is put on today's capital base: for points before the Dec-2024 share issue the Rs6,000 cr raised is added to market value and, where the forward book is still pre-issue, to book (median 3.04x; the series with no adjustment gives 3.52x and is shown as a flagged row). Bull / bear: 75th / 25th percentile x the same factor."
+    },
+    {
+     "key": "sotp",
+     "name": "Net asset value (NAV)",
+     "method": "sotp",
+     "role": "cross-check",
+     "why": "Cross-check, at 1.0x: book equity plus the present value of profit not yet booked on sold homes, launched stock and projects not yet launched, at management's imputed margin and a 12% discount rate. No premium for projects not yet signed."
+    }
+   ]
+  }
+ }
+}

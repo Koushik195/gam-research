@@ -1,0 +1,288 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research drivers for Anant Raj, consolidated, Rs crore. Two lines: real estate (homes, plots, floors and rent; revenue is booked over time as construction proceeds) and data centres and cloud (the presentation line 'Data Center, Infrastructure and Allied services'). The company reports one segment; the split of operating profit is our allocation (segments.json). The demerger of data centres approved by the board on 21-Jul-2026 is not effective and is not in these numbers.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "re",
+   "name": "Real estate: homes, plots, floors and rent",
+   "driverLabel": "Revenue",
+   "marginLabel": "Operating profit",
+   "base": 2335.11,
+   "growth": [
+    1,
+    9,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    22.5,
+    23,
+    23.5
+   ],
+   "hist": {
+    "driver": "reRev",
+    "revenue": "reRev",
+    "adjEbitda": "reEbitda"
+   },
+   "_why": "FY27E Rs2,358 cr. Q1FY27 real-estate revenue was Rs541 cr, 5% BELOW Q1FY26 (Rs569 cr): the projects that drove FY24-FY26 (Ashok Estate plots, the floors, The Estate Residences) are sold and nearing completion, and no new project was launched between Q1FY26 and August 2026. The Estate One (Rs2,180 cr of sales value) was cleared for launch in August 2026 and will add revenue only as it is sold and built. Motilal Oswal's FY27E total (Rs2,987 cr) implies real-estate revenue of about Rs2,450-2,500 cr; we are about 5% lower. FY28E +9% and FY29E +10%: The Estate One, Estate Apartments 2 and Group Housing 3 (Rs2,886 cr) under construction; The Estate Residences is due for completion in June 2027.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Our allocation: FY26 22.6% (total operating profit Rs656 cr less data centres at 73% of Rs176 cr), Q1FY27 22.0%. A point of improvement by FY29E as luxury apartments at Rs22,000-24,000 per sq ft (management's target for The Estate One) replace plots and floors. The margin is low for a developer building on land bought decades ago because much of the land reaches the group company that builds at a stepped-up price (inventory includes Rs532 cr of development rights bought from subsidiaries)."
+  },
+  {
+   "key": "dc",
+   "name": "Data centres and cloud",
+   "driverLabel": "Revenue",
+   "marginLabel": "Operating profit",
+   "base": 176.49,
+   "growth": [
+    149.3,
+    81.8,
+    50
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    70,
+    70,
+    70
+   ],
+   "hist": {
+    "driver": "dcRev",
+    "revenue": "dcRev",
+    "adjEbitda": "dcEbitda"
+   },
+   "_why": "FY27E Rs440 cr: Q1FY27 Rs90 cr, then Rs100 cr, Rs115 cr and Rs135 cr as the 28 MW already built is handed over and the first new capacity starts (revenue rose Rs13-31 cr a quarter through FY26). FY28E Rs800 cr: management says 63 MW (due by the end of FY27) earns Rs1,200 cr a year when full and that this comes 'completely in 2027-28'; but handover has lagged build (28 MW was declared operational in August 2025 and Q1FY27 revenue, ten months later, annualises to Rs360 cr), so we take two-thirds of the run-rate. Motilal Oswal has Rs960 cr. FY29E Rs1,200 cr: the 63 MW full; nothing yet from capacity beyond it.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Management: EBITDA margin 75% in H1FY26 and about 71% in Q1FY27. Cloud is a rising share and there the company pays for electricity itself (in colocation the customer does), so we hold 70%. Emkay assumes 80%."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated costs",
+ "_unallocWhy": "None: employee and administrative costs are inside the real-estate margin, which is total operating profit less our data-centre allocation.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1000,
+  1500,
+  1200
+ ],
+ "_capexWhy": "Management (Q1FY27 call, per Motilal Oswal 11-Aug-2026): data-centre capex of Rs3,000 cr over FY27-FY28, of which Rs1,000 cr is in hand (the unspent QIP money) and Rs2,000 cr is to come from internal cash. We assume Rs2,200 cr of that is spent in the two years (the company has built more slowly than it has guided: gross block rose by about Rs420 cr in FY26) plus about Rs150 cr a year on the Anant Raj Center 1 extension and Ashok Tower. Motilal Oswal's gross block rises by Rs590 cr and Rs1,130 cr.",
+ "depRateOnGrossBlock": 3.5,
+ "_depWhy": "Depreciation was Rs49 cr in FY26 and Rs16 cr in Q1FY27 (Rs65 cr annualised). Data-centre and cloud equipment wears out much faster than buildings, so the charge rises with capex: about Rs85 cr, Rs135 cr and Rs180 cr. Motilal Oswal has Rs75 cr and Rs142 cr for FY27E and FY28E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine treasury line is not meaningful for a developer (see otherTreasury). Interest income is built into otherIncome below.",
+ "otherTreasury": {
+  "base": 3543,
+  "_why": "Engine workaround, not a cash figure. The model scales working capital with revenue, but a developer's inventory (Rs1,058 cr), unbilled revenue (Rs1,836 cr) and customer advances follow construction and collections, not revenue. Moving other assets net of other liabilities out of working capital stops the model inventing cash flows. The engine net-cash and cash-flow lines are therefore not meaningful and are not shown; the report uses the company's own balance-sheet figures."
+ },
+ "otherIncome": [
+  68,
+  50,
+  45
+ ],
+ "_otherIncomeWhy": "FY26 Rs67.5 cr: interest on deposits Rs26.1 cr, interest from related parties Rs36.7 cr (limited-liability partnerships Rs23.5 cr, an associate Rs13.3 cr on a loan repaid during the year), other Rs4.6 cr. Q1FY27 Rs19.4 cr. FY27E Rs68 cr: deposits Rs40 cr (cash of Rs911 cr at March 2026, of which Rs750 cr is unspent QIP money that goes into data centres during the year), partnerships Rs24 cr, other Rs4 cr; no interest from the associate. FY28E-FY29E: deposits fall to about Rs22 cr and Rs17 cr as the cash is spent.",
+ "oiBuild": {
+  "deposits": [
+   40,
+   22,
+   17
+  ],
+  "relatedParties": [
+   24,
+   24,
+   24
+  ],
+  "other": [
+   4,
+   4,
+   4
+  ]
+ },
+ "interest": [
+  8,
+  10,
+  12
+ ],
+ "_interestWhy": "FY26 Rs12.3 cr; Q1FY27 Rs1.2 cr. The charge is small against borrowings of Rs606 cr at March 2026 because Rs239 cr of that is loans from related parties and because interest on money spent on projects and buildings under construction is added to their cost rather than charged to profit.",
+ "taxRate": [
+  21,
+  22,
+  23
+ ],
+ "_taxWhy": "Q1FY27 21.2%; FY26 16.4% and FY25 14.1% (the annual reports read do not explain why the rate was so far below the 25.17% statutory rate). We move towards the statutory rate. Motilal Oswal uses 20%. The rate is applied to profit before tax; the small share of minority holders (Rs2 cr) and of associates' profit (Rs6 cr) roughly cancel and are ignored.",
+ "payout": [
+  6,
+  5.5,
+  5
+ ],
+ "_payoutWhy": "Dividend Re1 a share for FY26 (6.5% of earnings) and Re0.73 for FY25. We assume Rs1.1, Rs1.25 and Rs1.5.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The market pays the upper quartile of the stock's own forward P/B range since April 2023, adjusted for peers. The Estate One and Group Housing 3 sell quickly (five points more real-estate growth a year, two points more margin) and data-centre capacity is handed over as fast as it is built (15 points more growth a year, three points more margin, close to Motilal Oswal's numbers).",
+   "segments": {
+    "re": {
+     "growthDelta": 5,
+     "marginDelta": 2
+    },
+    "dc": {
+     "growthDelta": 15,
+     "marginDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The market pays the lower quartile of the range. Gurugram's luxury market slows and launches slip (six points less growth a year, three points less margin); data-centre handover keeps lagging and cloud prices fall as supply arrives (20 points less growth a year, eight points less margin).",
+   "segments": {
+    "re": {
+     "growthDelta": -6,
+     "marginDelta": -3
+    },
+    "dc": {
+     "growthDelta": -20,
+     "marginDelta": -8
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Money owed by home buyers for work already booked",
+    "adj": {
+     "base": 1865.8,
+     "bull": 1873.7,
+     "bear": 1858.1
+    },
+    "metricLabel": "Unbilled revenue plus trade receivables less customer advances at 31-Mar-2026, collected over two years",
+    "note": "FY26 annual report, notes 5, 7 and 18."
+   },
+   {
+    "name": "The Estate Residences: the part not yet built",
+    "adj": {
+     "base": 447.9,
+     "bull": 449.8,
+     "bear": 446
+    },
+    "metricLabel": "Sales value not yet booked less cost to finish, overheads and tax",
+    "note": "Sold out; Rs1,850 cr; completion due June 2027."
+   },
+   {
+    "name": "Projects launched or ready to launch",
+    "adj": {
+     "base": 2473.3,
+     "bull": 2521.8,
+     "bear": 2089.7
+    },
+    "metricLabel": "Estate Apartments 1 and 2, The Estate One, Group Housing 3, Aashray 2: sales value less construction, overheads and tax, over six years",
+    "note": "Company sales-value estimates; construction cost ratio of The Estate Residences."
+   },
+   {
+    "name": "Rest of Anant Raj Estate (about 7.5 msf planned)",
+    "adj": {
+     "base": 2844.2,
+     "bull": 3327.4,
+     "bear": 2300.6
+    },
+    "metricLabel": "Developed at 1 msf a year after the named projects, at the price of The Estate Residences",
+    "note": "The biggest judgement; Delhi land (83 acres) is at nil."
+   },
+   {
+    "name": "Buildings earning rent",
+    "adj": {
+     "base": 1068.8,
+     "bull": 1140,
+     "bear": 1005.9
+    },
+    "metricLabel": "Rent of about Rs95 cr a year x 90%, capitalised",
+    "note": "Cap rate 8% (Motilal Oswal)."
+   },
+   {
+    "name": "Rented buildings under construction",
+    "adj": {
+     "base": 275,
+     "bull": 320.1,
+     "bear": 235.5
+    },
+    "metricLabel": "Anant Raj Center 1 extension and Ashok Tower: added rent capitalised and discounted, less cost to build",
+    "note": "Center 2 (approval pending) not counted."
+   },
+   {
+    "name": "Data centres and cloud",
+    "adj": {
+     "base": 5656.2,
+     "bull": 8856.7,
+     "bear": 2397.4
+    },
+    "metricLabel": "Discounted cash flow of the funded plan (117 MW), ten years and a terminal value",
+    "note": "No value for the unfunded 240 MW."
+   },
+   {
+    "name": "Net cash at 31-Mar-2026",
+    "adj": {
+     "base": 322.4,
+     "bull": 322.4,
+     "bear": 322.4
+    },
+    "metricLabel": "Cash and deposits Rs929 cr less borrowings Rs606 cr",
+    "note": "FY26 annual report. No later balance sheet was published by the as-of date."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 2.45,
+      "bull": 2.7,
+      "bear": 1.95
+     },
+     "why": "Rule-based form of the street's asset-value method (large-developer method, DLF.ctx.js). Brokers value Anant Raj on a sum of the parts in which nearly half is a long-dated DCF of the data-centre business; neither that nor a like-for-like NAV can be rebuilt for past dates. The house multiple is the stock's own median one-year-forward P/B, share-issue-neutral, since 1-Apr-2023 (turnaround rule: EPS was Rs0.36 in FY21) x the realty peers' P/B move over the same window (exact book, all eight names), to 0.05x, on Sep-28E book."
+    },
+    {
+     "key": "sotp",
+     "name": "NAV (sum of the parts) at 1.0x",
+     "method": "sotp",
+     "role": "cross-check",
+     "why": "The street's method on our inputs, with no premium: money owed by buyers, projects sold and planned, the rest of the township at the present value of developing it, rented buildings at a cap rate, data centres on a DCF of the funded plan, plus net cash."
+    }
+   ]
+  }
+ }
+}

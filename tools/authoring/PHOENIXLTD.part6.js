@@ -1,0 +1,48 @@
+// Phoenix Mills report, part 6: glossary and statement notes.
+const glossary = {
+  id: 'glossary', nav: 'Glossary', kicker: 'Appendix', title: 'Glossary',
+  blocks: [{ exhibit: { type: 'table', title: 'Terms used in this report', head: ['Term', 'What it means'], wide: [1], rows: [
+    ['Consumption', 'The company\'s word for what retailers sell in its malls. Phoenix does not earn this; it earns rent on it.'],
+    ['Retail rental income', 'Rent from shops: a fixed minimum or a share of the shop\'s sales, whichever is higher.'],
+    ['Rent-to-sales (rent-to-consumption)', 'Rental income ÷ retailer sales. About 13% in FY26.'],
+    ['Trading density', 'Retailer sales per square foot of trading area per month.'],
+    ['Leased / trading occupancy', 'Share of mall area under signed leases; share where shops are open and selling. The gap is shops being fitted out.'],
+    ['GLA; msf', 'Gross leasable area; million square feet.'],
+    ['Annuity businesses', 'The company\'s term for malls, offices, hotels and its asset-management fees: income that recurs. "Malls and other annuity" in our tables is that total less offices and hotels, after all corporate costs.'],
+    ['Partners / minorities (non-controlling interests)', 'Outside owners of part of a subsidiary: here CPP Investments, GIC and others. Their share of profit and of net assets does not belong to Phoenix\'s shareholders.'],
+    ['CPP; GIC', 'Canada Pension Plan Investment Board; Singapore\'s sovereign wealth fund.'],
+    ['ISMDPL / Island Star', 'Island Star Mall Developers, the company that owns four malls and their offices in Bengaluru, Indore and Pune. Phoenix is buying CPP\'s 49% in four tranches.'],
+    ['Tranche', 'One of the four yearly payments to CPP.'],
+    ['EBITDA', 'Operating profit before depreciation, interest and tax; here always before other income.'],
+    ['Enterprise value (EV)', 'What all providers of money are owed at market prices: market value of the shares plus net debt. In this report we also add partners\' equity at book and the unpaid CPP price.'],
+    ['EV/EBITDA', 'Enterprise value ÷ EBITDA. "Forward" means the next full year\'s EBITDA.'],
+    ['Cap rate', 'Capitalisation rate: a property\'s yearly income ÷ its value. A 7% cap rate is the same as paying 14.3 times income.'],
+    ['NAV', 'Net asset value: the estimated market value of the properties less debt.'],
+    ['NAV premium', 'How far a target or price sits above NAV, to pay for projects not yet in it.'],
+    ['Sep-28E', 'Half of FY28E plus half of FY29E: the year the market will look at in September 2027.'],
+    ['Sector move', 'How far comparable stocks\' multiples on 30-Sep-2026 sit from their own five-year medians (median of the usable names).'],
+    ['Trough rule', 'We leave out of the history any forward year whose EBITDA is below half the best of the previous three years.'],
+    ['P/B', 'Share price ÷ book value per share. Phoenix carries its malls at cost, so its book value is low.'],
+    ['Investment property', 'Accounting term for property held to earn rent; carried at cost less depreciation under Indian rules, with fair value only in a note.'],
+    ['REIT', 'Real estate investment trust: a listed vehicle that owns rent-earning property and pays out most of its cash.'],
+    ['DCF / WACC', 'Discounted cash flow valuation; WACC is the blended required return on debt and equity (11.3% here).'],
+  ], source: 'GAM Research; company definitions' } }],
+};
+const old = 'Before the period we researched; cause not checked.';
+const statementNotes = {
+  'pat@FY16': 'From a low base: FY15 carried ₹85 cr of exceptional losses (Screener). ' + old, 'pat@FY17': old, 'pat@FY18': old,
+  'sales@FY19': 'Revenue +22%; ' + old.toLowerCase(), 'pat@FY19': 'EBITDA above ₹1,000 cr for the first time; other income ₹125 cr including ₹62 cr of exceptional gains; tax 19%.',
+  'sales@FY21': 'Covid: malls shut for months; rent ₹563 cr against ₹1,020 cr.', 'pat@FY21': 'Covid; EBITDA halved while interest and depreciation did not fall.',
+  'sales@FY22': 'Partial recovery; rent ₹797 cr.', 'pat@FY22': 'Recovery from the Covid low; still below FY20.',
+  'sales@FY23': 'First full year after Covid: consumption ₹9,248 cr, rent ₹1,311 cr; Indore and Ahmedabad opened.', 'ebitdaMargin@FY23': 'Rent recovered on largely fixed costs; fewer low-margin flats in the mix.', 'pat@FY23': 'Includes a ₹640 cr one-time gain shown inside other income (Screener).', 'otherIncome@FY23': 'Includes a ₹640 cr exceptional gain; nature not re-checked for this report.',
+  'sales@FY24': 'Pune (Millennium) and Bengaluru (Mall of Asia) opened; a full year of Indore and Ahmedabad.', 'pat@FY24': 'No repeat of the FY23 one-time gain; partners took ₹234 cr.',
+  'sales@FY25': 'Annuity revenue grew; flat revenue fell to ₹306 cr.', 'pat@FY25': 'Higher depreciation on new malls and offices; partners took ₹323 cr.',
+  'sales@FY26': 'Rent +10%; flats and others ₹623 cr against ₹306 cr.', 'pat@FY26': 'EBITDA +22%; partners took ₹333 cr; ₹29 cr goodwill impairment.',
+  'sales@Q2FY24': 'New malls against a year earlier.', 'sales@Q3FY24': 'New malls against a year earlier.', 'sales@Q4FY24': 'New malls, and a 48% margin points to a large handover of flats (not re-checked).',
+  'sales@Q4FY25': 'Down on a quarter that had large flat handovers.', 'sales@Q2FY26': 'Flats and others ₹202 cr against ₹76 cr.', 'sales@Q4FY26': 'Flats and others ₹250 cr against ₹122 cr.',
+  'sales@Q1FY27': 'Annuity revenue +17%; flats and others only ₹42 cr.', 'pat@Q1FY27': 'Annuity EBITDA +19%; tax 20%.', 'pat@Q4FY26': 'Flats and others earned ₹154 cr of EBITDA.',
+  'sales@FY27E': 'Rent +14%, offices start paying; flat revenue falls.', 'pat@FY27E': 'Interest rises with the second CPP tranche; partners take ₹344 cr.',
+  'sales@FY28E': 'Kolkata, Surat and the Palladium expansion open in the second half.', 'pat@FY28E': 'CPP\'s share of profit falls as tranche 3 is paid.',
+  'sales@FY29E': 'First full year of the new malls.', 'pat@FY29E': 'Partners\' share falls to ₹295 cr; interest ₹650 cr.',
+};
+module.exports = { glossary, statementNotes };

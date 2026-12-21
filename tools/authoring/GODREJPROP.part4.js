@@ -1,0 +1,56 @@
+// Godrej Properties report, part B-4: competitive position (moat scorecard) and earnings quality.
+const X = require('./GODREJPROP.ctx');
+const { C, D, A, F, Q, AS, n0, n1, n2, b, sh } = X;
+const f26 = C.fy26, q1 = C.q1fy27, H = C.history6y, S = C.snapshot, G = C.guidance, OI = f26.otherIncomeSplit, gain = OI.fairValueGainOnAcquiringControl, BO = f26.buyouts, CL = C.claims[0];
+const gain2 = gain[0] + gain[1], capPct = f26.financeCostToInventory / f26.financeCostGross * 100, r1 = v => Math.round(v * 10) / 10;
+const cfo7 = A.cfo.slice(-7).reduce((a, c) => a + c, 0), pat7 = A.pat.slice(-7).reduce((a, c) => a + c, 0);
+
+const moat = {
+  id: 'moat', nav: 'Competitive position', kicker: 'Moat', title: 'Competitive position: a name buyers and landowners trust in every big city, and returns that do not yet show it',
+  blocks: [
+    { p: 'Building homes has no natural barriers: anyone with land and a loan can try. What separates builders in India is whether buyers trust them to finish, whether lenders give them cheap money, and whether landowners bring them projects. Godrej Properties has all three, in more cities than any rival. What it has not shown is that these advantages produce a high return on the money invested.' },
+    { exhibit: { type: 'table', title: 'Moat scorecard', head: ['Source of advantage', 'Evidence', 'Score'], wide: [1], rows: [
+      ['Brand and buyer trust', `Booking value up from ₹${n0(H.bookingValue[0])} cr to ₹${n0(H.bookingValue[5])} cr in five years; the largest seller in India by value, area and collections in FY25 and FY26 (company claim). We have no independent measure of the price premium a Godrej home gets`, 'GREEN'],
+      ['Access to land and projects', `${f26.businessDev.projects} projects with ₹${n0(f26.businessDev.expectedBookingValue)} cr of expected booking value added in FY26; ${S.projects} projects in all. Landowners also pay the company fees to develop their land (₹${n0(f26.revSplit.dmFees[0])} cr in FY26)`, 'GREEN'],
+      ['Geographic spread', 'Four regions above ₹3,500 cr of sales each in FY26; the largest, the Mumbai region, was 30%', 'GREEN'],
+      ['Cost of money', `Rated ${S.rating.split(' on ')[0]}; average borrowing cost ${q1.avgBorrowingCostPct}%; net debt ${n2(q1.netDebtToEquity)} times equity`, 'GREEN'],
+      ['Delivery', `${f26.deliveriesMsf} million sq ft delivered in FY26 against ${H.volumeMsf[5]} million sold; ${S.deliveredSinceFy18Msf} million delivered since FY18. BOB Capital (5-Aug-2026) pointed to delayed execution in Q1FY27. Delivery has to double to match what has been sold`, 'AMBER'],
+      ['Pricing power', 'Average price per square foot doubled in five years, partly from a costlier mix. Management now sees low single-digit rises', 'AMBER'],
+      ['Returns on equity', `${n1(A.roe[b])}% in FY26 and ${n1(A.roe[b - 1])}% in FY25, both lifted by buy-out gains; below 8% in every year from FY20 to FY24. Management's "imputed" return is ${C.imputed.imputedRoePct.FY26}% and its target is 20% from FY28. A moat should show up in reported returns, and so far it has not`, 'RED'],
+    ], source: 'Q4FY26 and Q1FY27 presentations; annual report FY26; Screener.in; GAM Research' } },
+    { pair: [
+      { type: 'column', title: 'Cash collected from customers', unit: '₹ crore', x: ['FY23', 'FY25', 'FY26', 'FY27 guidance'], series: [{ name: 'Collections', values: [H.collections.FY23, H.collections.FY25, H.collections.FY26, G.fy27.collections], fmt: 'num' }], labels: 'all', source: 'Q4FY26 presentation (pp.11-12, 19). FY25 is derived from the 17% growth reported for FY26. FY24 not shown in the pages we read' },
+      { type: 'column', title: 'Reported return on equity', unit: '%', x: A.labels.slice(-8), series: [{ name: 'Return on equity', values: A.roe.slice(-8).map(r1), fmt: 'pct' }], labels: 'all', source: 'Screener.in (consolidated). Net profit ÷ average net worth. FY25 and FY26 include gains on taking control of joint ventures' },
+    ] },
+    { p: '**What could erode it.** The brand is only as good as the last handover, and the company has to hand over far more each year than it ever has. Land is now bought in competition with every other large listed builder, which pushes up its price. And a name shared with a wider group can be hurt by events the company does not control.' },
+    { callout: '**Verdict: AMBER.** The franchise is strong: we score four of seven items green. But a competitive advantage is only worth paying for when it earns a return, and on reported numbers this one has earned more than 11% on equity in only one of the last ten years (FY19). FY28 is the first year in which it could.' },
+  ],
+};
+
+const quality = {
+  id: 'quality', nav: 'Earnings quality', kicker: 'Accounting', title: 'Earnings quality: the accounts are audited and the notes are clear, but most of the profit is not cash and will not repeat',
+  blocks: [
+    { exhibit: { type: 'table', title: 'Accounting checks', head: ['Check', 'What we found', 'Score'], wide: [1], rows: [
+      ['Audit opinion', `${S.auditor.split(' (')[0]}; the FY26 opinion is not qualified. The auditor added an emphasis-of-matter paragraph on the executive chairperson's pay (see Management and governance)`, 'AMBER'],
+      ['Gains on taking control of joint ventures', `₹${n0(gain[0])} cr in FY26 and ₹${n0(gain[1])} cr in FY25, shown in other income. In FY26 that is ${n0(gain[0] / f26.pbtBeforeExceptional * 100)}% of profit before tax. No cash is received; the project is re-measured at fair value and the uplift goes into inventory`, 'RED'],
+      ['Profit against cash flow', `Net profit ₹${n0(f26.patOwners)} cr; audited cash flow from operations −₹${n0(-f26.cfo)} cr (FY25: ₹${n0(f26.patOwnersFy25)} cr and −₹${n0(-f26.cfoFy25)} cr). Over seven years: profit ₹${n0(pat7)} cr, operating cash flow −₹${n0(-cfo7)} cr`, 'RED'],
+      ['Interest added to project cost', `₹${n0(f26.financeCostToInventory)} cr of ₹${n0(f26.financeCostGross)} cr gross finance cost in FY26 (${n0(capPct)}%); only ₹${n0(f26.financeCost)} cr was charged to profit. The gross figure includes notional interest on customers' advances. This is allowed, and the interest is charged later through cost of sales, but it means today's profit carries almost none of today's interest`, 'AMBER'],
+      ['Company-defined measures', `Management's "EBITDA" of ₹${n0(f26.mgmt.ebitda)} cr includes all other income and the joint-venture share; before other income the business made an operating loss of ₹${n0(-A.ebitda[b])} cr. "Operating cash flow" of ₹${n0(f26.mgmtCashFlow.operatingCashFlow)} cr excludes land. "Imputed" profit is an estimate`, 'AMBER'],
+      ['Selling costs', `Advertising, brokerage and marketing of ₹${n0(f26.marketing)} cr are charged when spent, years before the revenue. This is the conservative treatment and it depresses current profit`, 'GREEN'],
+      ['Tax', `${n1(f26.tax / f26.pbt * 100)}% of profit before tax in FY26; ₹${n0(f26.deferredTax)} cr of the ₹${n0(f26.tax)} cr is deferred, which fits gains that have not been received in cash`, 'GREEN'],
+      ['What is inside book value', `₹${n0(f26.inventoryAcquiredInBuyouts)} cr of inventory came in through buy-outs in FY26 at fair value. Gains of ₹${n0(gain2)} cr before tax over two years are ${n0(gain2 / f26.equityOwners * 100)}% of March 2026 equity`, 'AMBER'],
+      ['Debt outside the balance sheet', 'Net debt of joint-venture project companies is not in consolidated net debt. We could not quantify it', 'AMBER'],
+      ['Contingent liabilities', `Claims not acknowledged as debts of ₹${n0(f26.contingentClaims)} cr (₹${n0(f26.contingentClaimsFy25)} cr a year earlier), mainly consumer cases, plus tax appeals of about ₹188 cr: under 5% of equity`, 'GREEN'],
+    ], source: 'Annual report FY26 (auditor\'s report; notes 31, 35, 45, 46, 50 and 61); Q4FY26 presentation (pp.38-39); Screener.in' } },
+    { h: 'How a buy-out creates profit' },
+    { p: `When the company holds part of a project through a joint venture, its share sits in the balance sheet at cost. When it buys the partner out and takes control, accounting rules require the whole project to be valued afresh at fair value. The difference between that value and the old carrying amount of its existing stake is booked as a gain. Two examples from note 45: the company paid ₹${n1(BO[0].cashPaid)} cr to take ${BO[0].entity} from ${BO[0].stake} and booked a gain of ₹${n1(BO[0].gainInOtherIncome)} cr; it paid ₹${n1(BO[1].cashPaid)} cr for an ${BO[1].stake} of ${BO[1].entity} and booked ₹${n0(BO[1].gainInOtherIncome)} cr. We did not transcribe every deal in the note.` },
+    { p: `**Why it matters.** The gain is real in the sense that the project is worth more than it cost. But it is profit taken early: the same project's inventory is now carried at the higher value, so less profit is left to book when the homes are handed over. It brings no cash. And it cannot go on: the company already has an 88-93% share of what it sells. We count ₹${n0(AS.oiBuild.buyoutGainsAndQ1Excess[0])} cr of such income in FY27E (all of it in the first quarter, on our inference) and none after.` },
+    { pair: [
+      { type: 'column', title: 'Profit before tax with and without the buy-out gains', unit: '₹ crore', x: ['FY25', 'FY26'], series: [{ name: 'As reported, before exceptional item', values: [Math.round(f26.pbtFy25), Math.round(f26.pbtBeforeExceptional)], fmt: 'num' }, { name: 'Without gains on taking control', values: [Math.round(f26.pbtFy25 - gain[1]), Math.round(f26.pbtBeforeExceptional - gain[0])], fmt: 'num' }], labels: 'all', source: 'Annual report FY26, note 31 (other income); GAM arithmetic' },
+      { type: 'column', title: 'Finance cost: almost all of it goes to inventory', unit: '₹ crore', x: ['FY25', 'FY26'], series: [{ name: 'Added to project cost', values: [Math.round(f26.financeCostFy25[1]), Math.round(f26.financeCostToInventory)], fmt: 'num' }, { name: 'Charged to profit', values: [Math.round(f26.financeCostFy25[2]), Math.round(f26.financeCost)], fmt: 'num' }], labels: 'all', source: 'Annual report FY26, finance-cost note. Gross cost includes notional interest on customers\' advances' },
+    ] },
+    { p: `**A point for the reader of book value.** Our target is a multiple of book value, so what is in book matters. Equity of ₹${n0(f26.equityOwners)} cr at March 2026 includes ₹6,000 cr of cash raised in December 2024 and about ₹${n0(gain2)} cr of pre-tax re-measurement gains from two years. Neither was earned by handing over homes. That may be one reason the multiple the market pays on book has fallen since 2024. We deal with the share issue directly in Valuation; the re-measurement gains we flag here and leave in book as reported.` },
+    { callout: '**Verdict: RED on the quality of reported profit, not on honesty.** Nothing we read suggests the accounts are wrong: the audit opinion is clean and every item above is disclosed. But in FY26 four-fifths of profit before tax was a non-cash gain that will not recur, almost all interest went to inventory, and operations have used cash for seven years. Reported profit is not yet a measure of what this business earns. Read booking value, collections and audited cash flow together until it is.' },
+  ],
+};
+module.exports = { moat, quality };

@@ -1,0 +1,263 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Vardhman Textiles (consolidated, Rs crore). One consolidated segment, built from three business lines in `lineBuild` (yarn and fabric from the company's revenue split of standalone revenue, which equals the textiles segment; external acrylic-fibre sales from the segment note); VTL.val.js syncs the build into the segment growth and VTL.ctx.js checks it against the model. EBITDA is operating profit before other income (Screener basis; the company's standalone EBITDA adds other income). Net profit and EPS are to owners on 28.48 cr shares outside the group (VTL.patch.js); minorities sit in the tax line. Valued on EV/EBITDA on Sep-28E less net debt at Sep-27E (cash, funds and associates at book inside) and minorities at book.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "consol",
+   "name": "Yarn, fabric and acrylic fibre (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 9869,
+   "growth": [
+    11.761,
+    3.9101,
+    5.3274
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    16,
+    15,
+    15
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = the business-line build in lineBuild (filled by VTL.val.js).",
+   "_marginWhy": "Operating margin before other income (Screener): 23.6% (FY22, the cotton boom), 13.1% (FY23), 10.2% (FY24), 12.9% (FY25), 12.6% (FY26) and 17.5% in Q1FY27. The MD said on 31-Jul-2026 that the Q1 margin carries 'trading margins' on cotton bought cheaper, that the April-May price rises show fully in Q2, and that margins 'surely' moderate after that, to spinning margins of '13%, 14%' against 9-10% at the bottom. MOFSL (30-Sep-2026) expects spreads to peak in Q2FY27 and ease 5-10% with the new cotton crop. FY27E 16.0%: Q1 17.5%, a similar Q2, about 14.5% in H2. FY28E-FY29E 15.0%: the FY23-FY26 average of 12.2% plus about two points for spinning at 13-14% (two-thirds of revenue) and about one point from the Rs3,660 cr of modernisation and green-power capex and fuller fabric lines. MOFSL has 15.2% / 16.0% for FY27-28E (June 2026)."
+  }
+ ],
+ "lineBuild": {
+  "_why": "FY26 base: yarn 65% and fabric (with garments) 35% of standalone revenue of Rs9,652.33 cr (Q1FY27 presentation p.15), which is the consolidated textiles segment; acrylic fibre = external sales of Rs216.72 cr (AR FY26 note 40). The three lines sum to consolidated revenue of Rs9,869.05 cr.",
+  "otherPct": [
+   0,
+   0,
+   0
+  ],
+  "lines": [
+   {
+    "key": "yarn",
+    "name": "Yarn (cotton, blended, specialty)",
+    "fy26": 6274.01,
+    "growth": [
+     16,
+     1,
+     4
+    ],
+    "_why": "Q1FY27 yarn revenue was 69% of Rs2,648 cr = Rs1,827 cr, +25% YoY on MOFSL's count, almost all price (sales volume +7%, production +2%; spindles are full). Q1 annualised is Rs7,308 cr, +16.5% on FY26. FY27E +16%: a slightly higher Q2 (April-May price rises fully in), then prices easing a few per cent with the new cotton crop. FY28E +1%: a full year at the lower H2FY27 prices (about -4%) offset by volume (+4-5%: the 35,000 spindles added in FY26 for a full year and the 55-60 tonnes a day open-end plant from about mid-2027, which is +7% on tonnage but coarse, lower-priced yarn). FY29E +4%: open-end for a full year, flat prices. The Dhar greenfield site is not approved and not included."
+   },
+   {
+    "key": "fabric",
+    "name": "Fabric and garments (grey, processed, synthetic, shirts)",
+    "fy26": 3378.32,
+    "growth": [
+     4,
+     10,
+     8
+    ],
+    "_why": "Q1FY27 fabric revenue 31% of Rs2,648 cr = Rs821 cr, -4% YoY (MOFSL): a US sampling season was missed and grey volumes fell 7%. Management sees US orders returning from August. New capacity: a fourth processing line (31 mn metres, +15%) and synthetic fabric (18 mn metres, 15-20% used in July, target 70-80% in six months) from March 2026; shirts doubling to 4.5 mn a year by about June 2027 (peak revenue about Rs300 cr against about Rs138 cr now on MOFSL's 1.4% of revenue). FY27E +4% (H1 weak, H2 up), FY28E +10%, FY29E +8%."
+   },
+   {
+    "key": "acrylic",
+    "name": "Acrylic fibre (external sales of Vardhman Acrylics)",
+    "fy26": 216.72,
+    "growth": [
+     10,
+     3,
+     3
+    ],
+    "_why": "Segment revenue Rs78.25 cr in Q1FY27 against Rs69.38 cr (+13%); acrylic prices rose with crude oil. FY27E +10%, then +3% a year: a single plant at Bharuch with no announced expansion."
+   }
+  ],
+  "revenue": [
+   11030,
+   11461,
+   12072
+  ]
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener's basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  800,
+  850,
+  600
+ ],
+ "_capexWhy": "Cash capex was Rs1,033 cr in FY25 and Rs1,738 cr in FY26 out of a Rs3,660 cr programme. The MD (31-Jul-2026): 'only about Rs800 crores, Rs900 crores will go to the next year', the rest done or finishing in FY27 (green power, boilers, the Rs125 cr garment expansion, the open-end plant). We take Rs800 cr in FY27E (the balance of the programme plus routine spending of about Rs300 cr), Rs850 cr in FY28E (the carry-over the MD describes) and Rs600 cr in FY29E (routine capex was about Rs420 cr a year in FY21-FY24, plus a start at Dhar). A full Dhar project would be on top; it is not approved.",
+ "depRateOnGrossBlock": 5.5,
+ "_depWhy": "FY26 depreciation Rs464.5 cr on an average gross block of Rs8,146 cr = 5.7%; Q1FY27 Rs126.3 cr (Rs505 cr annualised) on a block of about Rs8,826 cr plus additions. The engine depreciates capex at once and holds work in progress flat, so we use 5.5% to land on about Rs507 / 553 / 593 cr (MOFSL: Rs504 / 539 cr).",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Borrowings (Rs1,855 cr) and cash plus investments (Rs1,911 cr) roughly cancel at Mar-2026, so the engine's net-cash line starts near zero; interest is carried on gross borrowings and the income on the investment book is built directly in other income.",
+ "otherIncome": [
+  295,
+  280,
+  290
+ ],
+ "_otherIncomeWhy": "Screener's other income (Rs274 cr in FY26; Rs285 cr in the 12 months to Jun-2026) = the company's other income (Rs223.5 cr) + the share of associates (Rs50.1 cr). FY26 parts (AR note 29): investment gains Rs93 cr on about Rs1,590 cr of funds and bonds, subsidy Rs45 cr, gain on sale of plant Rs37 cr, interest Rs14 cr, other Rs34 cr. Q1FY27: Rs78.1 cr + Rs15.8 cr of associates = Rs94 cr. FY27E Rs295 cr = Q1's Rs94 cr + about Rs67 cr a quarter: funds at about 7% (Rs110 cr a year), subsidy Rs45 cr, associates Rs58 cr, plant gains and other Rs55 cr. FY28E Rs280 cr with smaller plant-sale gains once modernisation ends; FY29E Rs290 cr as cash builds. MOFSL's June model has Rs335 / 375 cr before associates, which we cannot reconcile to the note.",
+ "interest": [
+  95,
+  90,
+  85
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Rs77 cr (FY25), Rs92.5 cr (FY26), Rs23.1 cr in Q1FY27 on Rs1,855 cr of borrowings (long-term Rs1,231 cr, much of it subsidised term loans). We assume slow repayment from free cash flow.",
+ "taxRate": [
+  25.8,
+  25.6,
+  25.6
+ ],
+ "_taxWhy": "Tax plus minorities as % of PBT (the engine has no minority line; PBT includes the post-tax share of associates). Q1FY27: tax Rs103.5 cr + minorities Rs4.7 cr = 25.9% of PBT of Rs418 cr. FY26 was 22.0% with a Rs17 cr reversal of old tax provisions. About 25.2% tax on profit excluding associates, plus Rs16-18 cr of minorities (29.26% of Vardhman Acrylics).",
+ "payout": [
+  15,
+  15,
+  15
+ ],
+ "_payoutWhy": "Rs5 a share for FY25 and FY26 (19% of FY26 profit; Rs4 for FY24). On higher FY27E profit an unchanged Rs5 would be 13%; we assume Rs5.5-6, about 15% (MOFSL 14.8%). No buyback has been announced.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 14.5,
+  "fadeCapexPctTo": 5.5,
+  "depPctOfSales": 4.7,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Net debt is close to nil (borrowings Rs1,855 cr against cash and investments of Rs1,911 cr), so the cost of equity is the discount rate: beta 1.0 gives 12.5%, for a commodity processor whose profit halved twice in four years but which carries no financial risk.",
+  "_tgWhy": "Bottom of the house 5-6% range: yarn revenue is capped by spindles and grew 6% a year over FY19-FY26, mostly price.",
+  "_fadeGrowthWhy": "Revenue growth fades to 6%: the FY19-FY26 rate was 5.3% a year; Dhar would add volume if built.",
+  "_fadeMarginWhy": "14.5%: between the ten-year average on Screener's basis (about 15% over FY17-FY26, 14% without FY22) and the 15% we assume for FY28-29E.",
+  "_fadeCapexWhy": "Capex about 5.5% of revenue (FY19-FY26 average 7.4% including the current programme; depreciation 4.7%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Cotton stays tight and aligned with world prices, China keeps buying Indian yarn and the spread holds at US$0.90-1.00 a kg; fabric lines fill on UK and EU orders: the margin holds at 17% and revenue grows two points faster, and the market pays the stock's own forward median with the sector move:",
+   "fadeMarginTo": 16,
+   "segments": {
+    "consol": {
+     "growthDelta": 2,
+     "marginDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "A good cotton crop or a return of the import duty pulls the spread back to US$0.65-0.75 a kg, China steps back and the US or European order book weakens: the margin returns to the FY25-26 level of 12-13%, and the stock trades at its lower-quartile multiple:",
+   "fadeMarginTo": 12.5,
+   "segments": {
+    "consol": {
+     "growthDelta": -3,
+     "marginDelta": -2.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Consolidated EBITDA (yarn, fabric, acrylic fibre)",
+    "seg": "consol",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 10,
+     "bull": 10,
+     "bear": 8.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value on shares outside the group + borrowings − cash − investments at book on Screener's basis + minorities at book; forward EBITDA before other income; FY24 left out as a trough: its EBITDA was below half of the best of the prior three years): median 8.52x, × the textile set's move vs five-year medians (KPR Mill +15.6%, Trident −21.4%, Arvind +40.6%, Filatex India +18.8%; median +17.2%; Vardhman itself excluded, Welspun Living left out as trough-distorted, RSWM and Indo Rama outside the set) = 9.98x → 10x (bull 10x; bear 8.5x = 25th percentile 7.3x × move)."
+   },
+   {
+    "name": "Net cash at Sep-27E (cash and investments at book less borrowings)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings less cash and investments",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: minorities at book (Mar-2026)",
+    "adj": {
+     "base": -74,
+     "bull": -74,
+     "bear": -74
+    },
+    "metricLabel": "Non-controlling interests, AR FY26 balance sheet: Rs74.05 cr",
+    "note": "29.26% of Vardhman Acrylics held by outside shareholders. At book, as ULTRACEMCO / AMBUJACEM / WELSPUNLIV do."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Vardhman: MOFSL 11x FY28E EV/EBITDA in June and August 2026 and about 10x on 30-Sep-2026; Elara 7.5x FY27E EV/EBITDA (May 2025). Sep-28E EBITDA × 10x, plus net cash at Sep-27E, less minorities at book. Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value on shares outside the group + borrowings − cash − investments at book on Screener's basis + minorities at book; forward EBITDA before other income; FY24 left out as a trough: its EBITDA was below half of the best of the prior three years): median 8.52x, × the textile set's move vs five-year medians (KPR Mill +15.6%, Trident −21.4%, Arvind +40.6%, Filatex India +18.8%; median +17.2%; Vardhman itself excluded, Welspun Living left out as trough-distorted, RSWM and Indo Rama outside the set) = 9.98x → 10x (bull 10x; bear 8.5x = 25th percentile 7.3x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 15,
+      "bull": 15,
+      "bear": 13
+     },
+     "why": "Cross-check: own one-year-forward P/E since Apr-2021 on EPS to owners per outside share (FY24 left out as a trough year): median 13.8x, × the textile set's P/E move vs five-year medians (+10.3%): 15x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at 12.5%, terminal growth 5%, margin fading to 14.5%, less net debt."
+    }
+   ]
+  },
+  "_roundWhy": "Rounded to Rs10 (the engine default). The unrounded base value is Rs627.50, exactly on the edge of a Rs5 step: the model gives Rs627.498 and the workbook Rs627.503 (their cash paths differ by Rs0.1 cr), so a Rs5 step would show Rs625 in the report and Rs630 in the workbook."
+ }
+}
