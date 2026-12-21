@@ -1,0 +1,205 @@
+{
+ "asOf": "2026-09-30",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "HUDCO (consolidated ≈ standalone) lender model as of 30-Sep-2026 on a Q1FY27 basis. Sources: Q1FY27 presentation (27-Jul-2026) and call (28-Jul-2026); Q4FY26 presentation (15-May-2026); Annual Report FY2025-26 (filed 30-Jul-2026); Q4FY21, Q4FY23, Q4FY24 presentations for history; Screener.in for the statements (patched: HUDCO.patch.js). Book value is common equity: the ₹1,442 cr perpetual bonds are treated as borrowings.",
+ "history": {
+  "_why": "aum = gross loan book incl. the ₹20,000 cr GoI-serviced (EBR) loan to BMTPC, from the presentations. provisions = impairment on financial instruments from the company P&L (write-backs negative). feeIncome = Screener revenue − interest income (AR note 26 / presentations), so interest income + fees ties to Screener revenue. Screener moves ~₹3 cr a year between finance cost and other expenses; profit is unchanged.",
+  "aum": {
+   "FY19": 73325,
+   "FY20": 76565,
+   "FY21": 75787,
+   "FY22": 78513,
+   "FY23": 80743,
+   "FY24": 92654,
+   "FY25": 124828,
+   "FY26": 160724
+  },
+  "provisions": {
+   "FY20": 156,
+   "FY21": -74,
+   "FY22": -246,
+   "FY23": -74,
+   "FY24": -208,
+   "FY25": -411,
+   "FY26": -192
+  },
+  "feeIncome": {
+   "FY21": 94,
+   "FY22": 98,
+   "FY23": 99,
+   "FY24": 178,
+   "FY25": 145,
+   "FY26": 54
+  },
+  "src": {
+   "FY26": "Q1FY27 presentation (loan book, restated FY26 P&L); AR FY26 notes 26, 30",
+   "FY25": "Q1FY27 presentation; AR FY26 notes 26, 30",
+   "FY24": "Q4FY24 presentation p15-18, p29-30",
+   "FY21-FY23": "Q4FY23 presentation p7, p11; Q4FY24 presentation p16 (interest income)",
+   "FY19-FY20": "Q4FY21 presentation p7, p11"
+  }
+ },
+ "aumGrowth": [
+  26,
+  18,
+  7
+ ],
+ "_aumGrowthWhy": "FY27E: management plans ~₹65,000 cr of disbursements and expects ~₹20,000 cr of repayments (Q1 call, 28-Jul-2026); we take 95% of the disbursement plan (₹62,000 cr), so the book grows ₹42,000 cr (+26%). Q1 alone added ₹12,399 cr (+7.7%) on ₹16,377 cr of disbursements, and ~₹2.5 lakh cr of sanctions are waiting to be drawn. FY28E +18%: the ₹3 lakh cr FY30 target implies ~18% a year on the book excluding the EBR loan. FY29E +7%: 17% underlying growth less the ₹20,000 cr EBR loan repaid by the government between Nov-2028 and Mar-2029.",
+ "yieldOnAum": [
+  8.85,
+  8.75,
+  8.7
+ ],
+ "_yieldOnAumWhy": "Interest income ÷ average loan book: 8.83% FY24, 9.38% FY25, 9.17% FY26 (incl. interest on NPA settlements), 8.89% annualised in Q1FY27 (company basis 8.78%). Loans to states are floating and reprice with HUDCO's benchmark; competition from banks, NABARD and NaBFID is on price (CMD, Q1 call). We hold 8.85% for FY27 and trim 10bp and 5bp after that. The EBR loan yields about the book average, so its repayment does not move the yield.",
+ "feeIncomePct": 0.03,
+ "_feeIncomePctWhy": "Fees, dividends and rentals ÷ average loans: 0.04% FY26 (₹54 cr), ~0.02% annualised in Q1FY27. Negligible.",
+ "costOfFunds": [
+  6.9,
+  6.85,
+  6.7
+ ],
+ "_costOfFundsWhy": "Interest ÷ average Screener borrowings (incl. the perpetual bonds from Mar-26): 7.44% FY25, 7.13% FY26, ~6.9% annualised in Q1FY27 (company 6.95%). New money in Q1 cost 6.85% (₹18,990 cr; FX 5.82%); the RBI swap window lets ECB rise from ~10% to ~20% of borrowings at 5.5-6.5% all-in. The ₹1,442 cr perpetual at 7.87% sits in this line. FY29E falls 15bp as the ₹20,000 cr GoI-serviced bonds (8.37-8.60%) redeem from Nov-2028 (company cost of funds excluding them was 6.71% in Q1).",
+ "opexPct": [
+  0.26,
+  0.25,
+  0.25
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average loans, excluding the FY26 FX loss: 0.35% FY25, 0.30% FY26, 0.26% annualised in Q1FY27 (₹110 cr). 622 employees for a ₹1.7 lakh cr book; costs grow ~10-15% a year (pay, CSR at 2% of profit), slower than the book.",
+ "creditCost": [
+  0,
+  0.03,
+  0.05
+ ],
+ "_creditCostWhy": "Impairment ÷ average loans: write-backs every year since FY21 (−0.31% FY25, −0.13% FY26) as old private NPAs were recovered; nil in Q1FY27 (₹0.06 cr; no new NPA). The impaired pool is down to ₹1,669 cr (100% provided), so write-backs shrink; standard-asset ECL on government loans is ~0.06% and rises with the book. We assume no recovery in FY27E (management hopes ~₹1,100 cr of NCLT cases resolve; that is in the bull case) and 3-5bp after that for state-agency Stage 2 (₹13,924 cr, 8.7% of loans at Mar-26).",
+ "taxRate": [
+  20.6,
+  20.6,
+  20.6
+ ],
+ "_taxRateWhy": "Management guides ~20.6% from FY27 (no deferred tax on the special reserve since FY26; Q1FY27 20.2%). FY26 reported −25% after the ₹1,533 cr DTL write-back.",
+ "payout": [
+  30,
+  30,
+  30
+ ],
+ "_payoutWhy": "DIPAM rule for CPSE NBFCs: at least 30% of PAT or 4% of net worth, whichever is higher; 30% of PAT is the binding leg (FY26 30.0%, FY25 30.7%). Q1FY27 interim ₹1.25.",
+ "minorityPct": [
+  0,
+  0,
+  0
+ ],
+ "_minorityPctWhy": "No subsidiaries with outside shareholders; one small associate.",
+ "otherIncome": [
+  50,
+  40,
+  40
+ ],
+ "_otherIncomeWhy": "Built from AR FY26 note 28: interest on construction projects ₹26.6 cr, staff advances ₹1.7 cr, miscellaneous ₹7.1 cr and other small items ₹2.2 cr = ~₹38 cr recurring; FY26's ₹113.7 cr interest on a tax refund and ₹25.4 cr profit on sale of property are one-offs. FY27E = Q1 actual ₹20 cr + ~₹10 cr a quarter = ₹50 cr; ₹40 cr a year after.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.1,
+  "erp": 6,
+  "g": 8,
+  "sustainableRoe": 15,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 45,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.1 × 6% = 13.1% (house rf and ERP; beta 1.1: a government-owned lender whose borrowers are state agencies, but whose stock has swung from 0.5x to 3x book in five years). sustainableRoe 15% = through-cycle ROE on common equity (11-17% in FY23-FY27E). g = 8% long-run book growth; payoutTo 45% so steady-state book growth = 15% × 55% ≈ 8%. Residual income fades ROE to 15% over 8 years; 6% terminal growth.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.35,
+      "bull": 1.9,
+      "bear": 0.55
+     },
+     "why": "The street method (Sharekhan frames HUDCO on forward book; P/B is the convention for government lenders). 1.35x = own one-year-forward P/B median since Apr-2021 (1.4x, 57 house points) × (1 − 4.5%), the median move of ten listed lenders' P/B vs their own medians since Sep-2021 on 30-Sep-2026. Bull 1.9x / bear 0.55x = 75th / 25th percentile of the same series (2.0x / 0.6x) × the same factor."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (15 − 8) ÷ (13.1 − 8) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 13.1% cost of equity, ROE fading to 15% over 8 years with payout rising to 45%, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7.5,
+      "bull": 10.5,
+      "bear": 4
+     },
+     "why": "Cross-check only. 7.5x = median one-year-forward P/E since Apr-2021 (9.0x, on EPS before the FY26 DTL write-back and FX loss) × (1 − 17.4%), the ten lenders' P/E move. Bull/bear = 75th/25th percentile × the same factor."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 4,
+   "yieldDelta": 0.1,
+   "creditCostDelta": -0.1,
+   "sustainableRoe": 17,
+   "narrative": "States draw the ₹2.5 lakh cr pipeline faster (book +30/22/11%); spread recovers to management's ~2% (+10bp yield vs base); ~₹1,100 cr of NCLT cases resolve and write back provisions (credit cost 10bp lower); long-run ROE 17%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -10,
+   "yieldDelta": -0.25,
+   "creditCostDelta": 0.3,
+   "sustainableRoe": 12,
+   "narrative": "Banks, NABARD and NaBFID undercut on price and states slow capital spending (book +16/8/−3%); yield 25bp lower; a state housing agency in Stage 2 slips and HUDCO provides 30bp a year; long-run ROE 12% (FY23 level 11%)."
+  }
+ }
+}

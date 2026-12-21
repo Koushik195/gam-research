@@ -1,0 +1,651 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "CESC, consolidated, ₹ crore. Four clusters built from the company's subsidiary table (segments.json); cluster EBITDA includes other income and regulatory income (company basis), and the unallocated line brings the sum to Screener's operating profit (before other income and regulatory income; interest on consumer deposits sits in interest, as in Screener's annual table). Growth, margins, capex, depreciation, interest and other income are derived in CESC.build.js from the cluster and renewables builds (reBuild, capexBuild); run it before the model.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "kol",
+   "name": "Kolkata licence (CESC standalone)",
+   "driverLabel": "Gross revenue (incl. other income)",
+   "marginLabel": "EBITDA incl. regulatory income",
+   "base": 9939,
+   "growth": [
+    2.5,
+    3,
+    3
+   ],
+   "revPct": [
+    97.9,
+    97.9,
+    97.9
+   ],
+   "marginPct": [
+    24.4418,
+    24.6352,
+    24.843
+   ],
+   "hist": {
+    "driver": "kolRev",
+    "adjEbitda": "kolEb"
+   }
+  },
+  {
+   "key": "gen",
+   "name": "Thermal subsidiaries (Haldia, Dhariwal, Crescent)",
+   "driverLabel": "Gross revenue",
+   "marginLabel": "EBITDA",
+   "base": 4658,
+   "growth": [
+    1.9751,
+    1.0526,
+    -2.0833
+   ],
+   "revPct": [
+    43.5,
+    43.5,
+    43.5
+   ],
+   "marginPct": [
+    36.7368,
+    36.7708,
+    37.1277
+   ],
+   "hist": {
+    "driver": "genRev",
+    "adjEbitda": "genEb"
+   }
+  },
+  {
+   "key": "dist",
+   "name": "Other distribution (Noida, Chandigarh, franchises)",
+   "driverLabel": "Gross revenue",
+   "marginLabel": "EBITDA",
+   "base": 6859,
+   "growth": [
+    8,
+    7,
+    7
+   ],
+   "revPct": [
+    99.3,
+    99.3,
+    99.3
+   ],
+   "marginPct": [
+    8.0322,
+    8.516,
+    8.9021
+   ],
+   "hist": {
+    "driver": "distRev",
+    "adjEbitda": "distEb"
+   }
+  },
+  {
+   "key": "re",
+   "name": "Renewables (Purvah Green; ReNew SPVs from Nov-26)",
+   "driverLabel": "Gross revenue",
+   "marginLabel": "EBITDA",
+   "base": 130,
+   "growth": [
+    268.1727,
+    192.2337,
+    43.2402
+   ],
+   "revPct": [
+    52.2372,
+    42.8969,
+    50.297
+   ],
+   "marginPct": [
+    87.3035,
+    87.428,
+    87.6007
+   ],
+   "hist": {
+    "driver": "reRev",
+    "adjEbitda": "reEb"
+   }
+  }
+ ],
+ "reBuild": {
+  "_why": "Contracted projects, tariffs, contracted MW, installed MWp and COD year from the investor presentations of 13-Aug-2026 (Q1FY27) and Sep-2026 (published 18-Sep-2026; the Sep deck moved the SECI 300 MW solar+storage from FY2029 to FY2030 and added a 70 MW round-the-clock LoA). CUF, cost by project, the month of COD inside the guided year and the spend profile are GAM estimates: costs scaled so the seven Aug-deck projects add to the guided ~Rs18,300 cr organic capex (Q1FY27 deck); the 70 MW RTC LoA at ~Rs2,000 cr (the Sep deck's Rs26,000+ cr commitment less ReNew's Rs4,859 cr and the Rs18,300 cr). share = fraction of the year in operation; spend = share of cost spent [by Mar-26, FY27, FY28, FY29] (the rest in FY30). ReNew: 1,411 MWp, EV Rs4,859 cr, revenue ~Rs600 cr (company), EBITDA ~Rs520 cr (PL, 14-Aug-2026); SPA Aug-2026, completion guided before 31-Oct-2026: we assume Nov-2026.",
+  "margin": 88,
+  "depPct": 4,
+  "projects": [
+   {
+    "name": "CESC Kolkata 300 MW solar (Bhadla)",
+    "mwp": 435,
+    "mw": 300,
+    "tariff": 2.69,
+    "cuf": 28,
+    "intra": true,
+    "cost": 1835,
+    "share": [
+     0.9,
+     1,
+     1
+    ],
+    "spend": [
+     0.95,
+     0.05,
+     0,
+     0
+    ],
+    "cod": "Operating (commissioned in Q1FY27)"
+   },
+   {
+    "name": "CESC Kolkata 300 MW hybrid",
+    "mwp": 518,
+    "mw": 300,
+    "tariff": 3.84,
+    "cuf": 40,
+    "intra": true,
+    "cost": 3131,
+    "share": [
+     0.125,
+     1,
+     1
+    ],
+    "spend": [
+     0.4,
+     0.6,
+     0,
+     0
+    ],
+    "cod": "FY27 (deck); we assume Feb-2027"
+   },
+   {
+    "name": "Noida Power 300 MW hybrid",
+    "mwp": 518,
+    "mw": 300,
+    "tariff": 3.75,
+    "cuf": 40,
+    "intra": true,
+    "cost": 3131,
+    "share": [
+     0,
+     0.5,
+     1
+    ],
+    "spend": [
+     0.2,
+     0.5,
+     0.3,
+     0
+    ],
+    "cod": "FY28 (deck); we assume Oct-2027"
+   },
+   {
+    "name": "REMCL 180 MW round-the-clock",
+    "mwp": 685,
+    "mw": 180,
+    "tariff": 4.35,
+    "cuf": 80,
+    "intra": false,
+    "cost": 4103,
+    "share": [
+     0,
+     0,
+     0.5
+    ],
+    "spend": [
+     0.05,
+     0.2,
+     0.5,
+     0.25
+    ],
+    "cod": "FY29 (deck); we assume Oct-2028"
+   },
+   {
+    "name": "SECI 250 MW wind",
+    "mwp": 250,
+    "mw": 250,
+    "tariff": 3.69,
+    "cuf": 33,
+    "intra": false,
+    "cost": 1943,
+    "share": [
+     0,
+     0,
+     0.5
+    ],
+    "spend": [
+     0.05,
+     0.15,
+     0.55,
+     0.25
+    ],
+    "cod": "FY29 (deck); we assume Oct-2028"
+   },
+   {
+    "name": "SECI 300 MW solar + 150 MW/600 MWh storage",
+    "mwp": 580,
+    "mw": 300,
+    "tariff": 2.86,
+    "cuf": 30,
+    "intra": false,
+    "cost": 2807,
+    "share": [
+     0,
+     0,
+     0
+    ],
+    "spend": [
+     0.05,
+     0.1,
+     0.3,
+     0.45
+    ],
+    "cod": "FY30 (Sep-2026 deck; FY29 in the Aug deck)"
+   },
+   {
+    "name": "SECI 175 MW wind (LoA)",
+    "mwp": 175,
+    "mw": 175,
+    "tariff": 3.85,
+    "cuf": 33,
+    "intra": false,
+    "cost": 1350,
+    "share": [
+     0,
+     0,
+     0
+    ],
+    "spend": [
+     0,
+     0,
+     0.3,
+     0.5
+    ],
+    "cod": "FY30 (24 months after the PPA)"
+   },
+   {
+    "name": "SECI 70 MW round-the-clock (LoA)",
+    "mwp": 278,
+    "mw": 70,
+    "tariff": 5.25,
+    "cuf": 80,
+    "intra": false,
+    "cost": 2000,
+    "share": [
+     0,
+     0,
+     0
+    ],
+    "spend": [
+     0,
+     0,
+     0.15,
+     0.45
+    ],
+    "cod": "FY30 (Sep-2026 deck)"
+   }
+  ],
+  "renew": {
+   "name": "ReNew SPVs (Pokhran 810 + 506 MWp at ₹2.18; Karnataka 4 × 24.6 MWp at ₹4.76-4.86)",
+   "mwp": 1411,
+   "rev": 600,
+   "eb": 520,
+   "ev": 4859,
+   "equity": 1600,
+   "debt": 3259,
+   "share": [
+    0.4167,
+    1,
+    1
+   ]
+  },
+  "mar26": {
+   "extNetDebt": 2100,
+   "groupMoney": 2200,
+   "nci": 35.51,
+   "_why": "Purvah at 31-Mar-2026 (AR FY26 note 41): non-current assets Rs4,018 cr (mostly work in progress and advances; 296 MW of Bhadla was commissioned after the year-end), total assets Rs4,671 cr, liabilities Rs3,751 cr incl. group loans, net assets Rs920 cr, NCI 3.86% (Rs35.51 cr). CARE (12-Aug-2026): Rs2,200 cr of group equity infused by FY26-end, 80:20 debt:equity for the build. External debt is our estimate: assets less group money, minorities and ~Rs370 cr of other liabilities (gross of Purvah's own cash, which is not disclosed)."
+  },
+  "debtPct": 80,
+  "debtRate": 8.5,
+  "taxPct": 25
+ },
+ "capexBuild": {
+  "_why": "Consolidated capex FY26 Rs3,916 cr (AR cash flow; Purvah invested Rs2,774 cr). Renewables organic = the sum of the project spend profiles in reBuild (derived by CESC.build.js); ReNew EV Rs4,859 cr in FY27E (equity ~Rs1,600 cr per CARE + project debt taken over); 3 GW cell plant at Greater Noida ~Rs3,000 cr (CARE; cell lines scheduled for 2027); distribution and thermal Rs1,300-1,500 cr a year (Vision 2030: ~Rs6,000 cr of distribution capex over five years).",
+  "reOrganic": [
+   4929,
+   5607,
+   4350
+  ],
+  "renew": [
+   4859,
+   0,
+   0
+  ],
+  "cellPlant": [
+   1200,
+   1500,
+   300
+  ],
+  "other": [
+   1300,
+   1400,
+   1500
+  ]
+ },
+ "unallocated": [
+  1035,
+  922,
+  839
+ ],
+ "_unallocLabel": "Eliminations, other income and regulatory income inside cluster EBITDA, less interest on consumer deposits",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "No material share-based pay.",
+ "capex": [
+  12288,
+  8507,
+  6150
+ ],
+ "depRateOnGrossBlock": 3.3237,
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "CESC is a net borrower (net debt ₹15,945 cr at Mar-26 on Screener's basis); interest income on its ₹4,000-5,500 cr of cash is built into other income.",
+ "otherIncome": [
+  900,
+  780,
+  690
+ ],
+ "interest": [
+  1680,
+  2079,
+  2369
+ ],
+ "_interestLabel": "Finance cost incl. interest on consumer security deposits (Screener basis)",
+ "taxRate": [
+  27,
+  27,
+  27
+ ],
+ "_taxWhy": "The tax line includes minorities (the engine has no minority line). FY26: (PBT ₹2,119 cr − owners' profit ₹1,542 cr) ÷ PBT = 27.2% (tax 23.6% + minorities 3.6%: Noida 27.27%, Crescent 32.17%, Purvah 3.86%); Q1FY27 26.4% (tax 23%). We use 27%.",
+ "payout": [
+  53.09,
+  47.36,
+  44.43
+ ],
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.42,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 30,
+  "fadeCapexPctTo": 12,
+  "depPctOfSales": 8,
+  "rollForwardMonths": 6,
+  "_why": "WACC 9.0%: cost of equity ~11.9% (rf 6.5% + beta ~0.9 × 6%), debt 7.2% pre-tax (FY26 finance cost on average borrowings) = 5.4% after tax, 47% debt at market value (Mar-26 net debt ₹15,945 cr vs ₹17,743 cr market value at 30-Sep-2026): 0.53 × 11.9 + 0.47 × 5.4 ≈ 9.0%. The engine discounts at rf + beta × ERP, so beta is set to 0.42 to give 9.0%. Margin fades to 30% (FY30 contracted renewables add ~₹950 cr of EBITDA), capex to 12% of sales, growth to 6%, terminal growth 5%; 12 explicit years."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Kolkata earns above its norms for longer (loss below 6%, FPPAS kept, regulatory assets recovered in cash), Dhariwal's ₹5.46 tariff rolls into new PPAs, distribution grows 2 points faster and the renewables are commissioned ~8 points faster than our base (more of the 4.8 GWp earning by FY29E); P/B 1.45x (75th percentile × the peers' move) and EV/EBITDA",
+   "segments": {
+    "kol": {
+     "growthDelta": 1,
+     "marginDelta": 1
+    },
+    "gen": {
+     "growthDelta": 1,
+     "marginDelta": 2
+    },
+    "dist": {
+     "growthDelta": 2,
+     "marginDelta": 0.5
+    },
+    "re": {
+     "growthDelta": 8,
+     "marginDelta": 0
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "WBERC disallows or delays (a cut in the Kolkata margin of 1.5 points, slower true-ups), Dhariwal rolls back to ~₹4/unit, Malegaon keeps losing money and renewables slip ~8 points a year with lower margins; P/B 0.85x (the pre-2024 level: 25th percentile × the peers' move) and EV/EBITDA",
+   "segments": {
+    "kol": {
+     "growthDelta": -1,
+     "marginDelta": -1.5
+    },
+    "gen": {
+     "growthDelta": -2,
+     "marginDelta": -3
+    },
+    "dist": {
+     "growthDelta": -2,
+     "marginDelta": -0.5
+    },
+    "re": {
+     "growthDelta": -8,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Kolkata, thermal and distribution businesses (P/B on Sep-28E owners' book excluding renewables)",
+    "adj": {
+     "base": 11524,
+     "bull": 13930,
+     "bear": 7400
+    },
+    "metricLabel": "Sep-28E owners' book ₹14,614 cr (½ FY28E + ½ FY29E) less the renewables' share of it at Sep-27E ₹5,395 cr = ₹9,219 cr × 1.25x (bull 1.45x on ₹9,607 cr, bear 0.85x on ₹8,706 cr)",
+    "note": "Own one-year-forward P/B since 1-Apr-2021 (58 house points; no trough test for book; regime break flagged): median 1.32x × the nine other Power names' five-year P/B move on exact book (NTPC −7.04%, Power Grid −4.37%, Tata Power −12.86%, JSW Energy −11.56%, NHPC −3.97%, Torrent Power −6.53%, NLC India −1.02%, SJVN −18.30%, Nava +60.30%; median −6.53%) = 1.24x → 1.25x (bull 1.45x = 75th percentile 1.58x × move; bear 0.85x = 25th 0.91x × move)."
+   },
+   {
+    "name": "Renewables: Purvah incl. the ReNew SPVs (100%)",
+    "seg": "re",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E)",
+    "multiple": {
+     "base": 9,
+     "bull": 10,
+     "bear": 8.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (287 weekly closes; EV incl. borrowings and minorities, less cash and investments, at the latest published March balance sheet; forward Screener operating EBITDA, ReNew excluded until it sits in a balance sheet; no trough): median 9.3x × the nine other Power names' five-year EV/EBITDA move (NTPC +7.87%, Power Grid +16.85%, Tata Power −10.53%, JSW Energy −18.08%, NHPC +2.01%, Torrent Power −1.54%, NLC India −2.38%, SJVN −27.27%, Nava +91.11%; median −1.50%) = 9.2x → 9x (bull 10x, bear 8.5x)."
+   },
+   {
+    "name": "Less: renewables project net debt (Sep-27E)",
+    "adj": {
+     "base": -11089,
+     "bull": -11089,
+     "bear": -11089
+    },
+    "metricLabel": "½ Mar-27E + ½ Mar-28E project debt in Purvah and the ReNew SPVs (reBuild: ~₹2,100 cr at Mar-26 + ReNew's ₹3,259 cr + 80% of organic spend − cash the projects earn after interest)",
+    "note": ""
+   },
+   {
+    "name": "Plus: renewables that earn nothing in Sep-28E, at cost (Sep-27E)",
+    "adj": {
+     "base": 1195,
+     "bull": 1195,
+     "bear": 1195
+    },
+    "metricLabel": "Spend to Sep-27E on SECI 300 MW solar + 150 MW/600 MWh storage, SECI 175 MW wind (LoA), SECI 70 MW round-the-clock (LoA) (COD FY30 in the Sep-2026 deck)",
+    "note": "Funded inside the project debt and the RE book but earn nothing in Sep-28E EBITDA: added at cost (zero net present value), as TORNTPOWER adds Raigad and Anuppur."
+   },
+   {
+    "name": "Less: Purvah minorities (Mar-26 book)",
+    "adj": {
+     "base": -36,
+     "bull": -36,
+     "bear": -36
+    },
+    "metricLabel": "Non-controlling interest in Purvah Green, 3.86%, ₹35.51 cr at 31-Mar-2026 (AR FY26 note 41)",
+    "note": ""
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (P/B + EV/EBITDA)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values CESC (Prabhudas Lilladher, ICICI Securities and HDFC Securities: sum of the parts; the licensed and thermal businesses on book or regulated equity (PL 1.5-2.0x, HDFC 1.5-2.5x; I-Sec's DCF = 2.7x regulated equity), renewables on EV/EBITDA (8.5x, 10x, 13x)). Kolkata, thermal and distribution: 1.25x Sep-28E owners' book excluding the renewables' share. Renewables (100%): Sep-28E EBITDA × 9x, less project net debt at Sep-27E, plus projects that earn nothing in Sep-28E at cost, less Purvah minorities. Own one-year-forward P/B since 1-Apr-2021 (58 house points; no trough test for book; regime break flagged): median 1.32x × the nine other Power names' five-year P/B move on exact book (NTPC −7.04%, Power Grid −4.37%, Tata Power −12.86%, JSW Energy −11.56%, NHPC −3.97%, Torrent Power −6.53%, NLC India −1.02%, SJVN −18.30%, Nava +60.30%; median −6.53%) = 1.24x → 1.25x (bull 1.45x = 75th percentile 1.58x × move; bear 0.85x = 25th 0.91x × move). Own one-year-forward EV/EBITDA since 1-Apr-2021 (287 weekly closes; EV incl. borrowings and minorities, less cash and investments, at the latest published March balance sheet; forward Screener operating EBITDA, ReNew excluded until it sits in a balance sheet; no trough): median 9.3x × the nine other Power names' five-year EV/EBITDA move (NTPC +7.87%, Power Grid +16.85%, Tata Power −10.53%, JSW Energy −18.08%, NHPC +2.01%, Torrent Power −1.54%, NLC India −2.38%, SJVN −27.27%, Nava +91.11%; median −1.50%) = 9.2x → 9x (bull 10x, bear 8.5x)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 11,
+      "bull": 13,
+      "bear": 7
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on reported EPS (no material one-off can be cleanly separated; no trough year): median 11.6x × the nine other Power names' five-year P/E move (−5.40%) = 11x Sep-28E EPS (bull 13x / bear 7x = 75th/25th percentile × move)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows, after the renewables and cell-plant build, support the primary value."
+    }
+   ]
+  }
+ },
+ "clusterBuild": {
+  "_why": "Cluster EBITDA (company basis, ₹ cr). Kolkata = EBITDA before regulatory income (FY26 ₹2,138 cr; CARE ₹2,150 cr) + standalone regulatory income (FY26 ₹535 cr; Q1FY27 ₹22 cr vs ₹93 cr). Thermal = Haldia (regulated PPA with CESC) + Dhariwal (225 MW medium-term PPAs at above ₹5/kWh per CARE, signed in Q1FY27 per CARE / in FY26 per the AR / effective Apr-2025 for two years per I-Sec: held through FY28E, modest re-pricing in FY29E) + Crescent. Other distribution = Noida + Chandigarh + Rajasthan franchises + Malegaon.",
+  "kolExReg": [
+   2290,
+   2405,
+   2525
+  ],
+  "kolReg": [
+   200,
+   180,
+   160
+  ],
+  "kolRevGrowth": [
+   2.5,
+   3,
+   3
+  ],
+  "kolRevPct": 97.9,
+  "haldia": [
+   810,
+   820,
+   830
+  ],
+  "dhariwal": [
+   820,
+   830,
+   800
+  ],
+  "crescent": [
+   115,
+   115,
+   115
+  ],
+  "genRev": [
+   4750,
+   4800,
+   4700
+  ],
+  "genRevPct": 43.5,
+  "noida": [
+   490,
+   540,
+   590
+  ],
+  "cpdl": [
+   75,
+   85,
+   95
+  ],
+  "raj": [
+   130,
+   140,
+   150
+  ],
+  "malegaon": [
+   -100,
+   -90,
+   -80
+  ],
+  "distRevGrowth": [
+   8,
+   7,
+   7
+  ],
+  "distRevPct": 99.3,
+  "elim": [
+   320,
+   340,
+   360
+  ],
+  "depInt": [
+   185,
+   198,
+   211
+  ]
+ },
+ "oiBuild": {
+  "_why": "FY26 other income ₹357 cr (interest ₹154 cr, mutual-fund gains ₹94 cr, liabilities written back ₹2 cr, other non-operating ₹107 cr; AR FY26) plus net regulatory income ₹903 cr (Screener puts both in other income). The clusters are on the company's EBITDA basis (FY26 ₹4,707 cr = Screener operating profit ₹3,624 cr + other and regulatory income ₹1,255 cr − deposit interest ₹172 cr), so this build only splits that EBITDA into operating, other and regulatory income; it does not move profit. Treasury income (interest + fund gains) ₹220 / 205 / 200 cr: ~4.5-5% of ₹4,000-4,750 cr of average cash (FY26: ₹248 cr on ~₹5,500 cr). Q1FY27: ₹74 cr + ₹180 cr (₹233 cr in Q1FY26). Regulatory income falls as the fuel and power-purchase surcharge (₹0.62/unit since Nov-2024) recovers costs in the tariff: standalone ₹1,496 / 1,135 / 535 cr in FY24-FY26 (CARE) and ₹22 cr in Q1FY27 (₹93 cr): we take ₹200 / 180 / 160 cr; subsidiaries ₹368 cr in FY26 → ₹400 / 320 / 260 cr (Q1FY27 ₹158 cr).",
+  "cashInterest": [
+   180,
+   175,
+   170
+  ],
+  "fundGains": [
+   40,
+   30,
+   30
+  ],
+  "otherNonOp": [
+   80,
+   75,
+   70
+  ],
+  "regulatory": [
+   600,
+   500,
+   420
+  ]
+ },
+ "finBuild": {
+  "_why": "Finance cost = rate × (average net debt from the model + ~₹4,000 cr of cash kept on hand) − interest capitalised on renewables work in progress − funding cost of the cell plant (left out with its EBITDA and depreciation: we assume the plant earns its own interest and depreciation through FY29E). FY26: ₹1,360 cr net of ₹68.5 cr capitalised on average borrowings of ₹19,825 cr (7.2% gross). Plus interest on consumer deposits (Screener basis).",
+  "rate": [
+   7,
+   7.2,
+   7.3
+  ],
+  "cashKept": 4000,
+  "nd26": 15945
+ }
+}
