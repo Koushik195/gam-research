@@ -1,0 +1,83 @@
+{
+ "symbol": "RECLTD",
+ "asOf": "2026-09-30",
+ "_note": "Loan book, disbursements, funding and staging by segment. ₹ crore. Sources: Q4FY26 presentation (28-Apr-2026), Q1FY27 presentation (Jul-2026), Emkay Q1FY27 note (quarterly segment table, company data), AR FY26.",
+ "loanBook": {
+  "periods": ["Mar-25", "Mar-26", "Jun-26"],
+  "rows": [
+   { "name": "Distribution (excl. RBPF)", "values": [177525, 222353, 222895] },
+   { "name": "Conventional generation", "values": [155071, 146100, 149686] },
+   { "name": "Renewable energy", "values": [57994, 75347, 78596] },
+   { "name": "Infrastructure & logistics", "values": [69401, 57852, 59289] },
+   { "name": "Transmission", "values": [46743, 44790, 45345] },
+   { "name": "Others / short-term", "values": [17048, 18201, 17169] },
+   { "name": "Revolving bill-payment facility (RBPF)", "values": [43101, 19016, 17020] }
+  ],
+  "total": [566883, 583659, 590000], "state": [494578, 494596, 496946], "private": [72305, 89063, 93054],
+  "src": "q4ppt; q1ppt"
+ },
+ "disbursements": {
+  "periods": ["FY25", "FY26", "Q1FY27"],
+  "rows": [
+   { "name": "Distribution (excl. RBPF)", "values": [24489, 67258, 6092] },
+   { "name": "Renewable energy", "values": [26186, 28896, 5963] },
+   { "name": "Conventional generation", "values": [27478, 25653, 6977] },
+   { "name": "Transmission", "values": [6064, 9076, 1755] },
+   { "name": "Infrastructure & logistics", "values": [18621, 7785, 1950] },
+   { "name": "Others", "values": [11059, 7559, 800] },
+   { "name": "RBPF", "values": [77288, 64962, 10204] }
+  ],
+  "total": [191185, 211189, 33741],
+  "src": "q4ppt; q1ppt"
+ },
+ "quarterlyBook": {
+  "periods": ["Q1FY25", "Q2FY25", "Q3FY25", "Q4FY25", "Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"],
+  "rows": [
+   { "name": "Generation", "values": [147900, 150900, 153800, 155100, 150800, 154900, 151100, 146100, 149700] },
+   { "name": "Renewable energy", "values": [42900, 47800, 52400, 58000, 63900, 68000, 70400, 75300, 78600] },
+   { "name": "Transmission", "values": [47600, 48600, 47500, 46700, 45200, 44100, 46000, 44800, 45300] },
+   { "name": "Distribution (incl. RBPF)", "values": [218300, 220000, 228200, 220600, 236400, 236800, 217000, 222400, 222900] },
+   { "name": "Infra & logistics", "values": [13400, 16500, 18300, 18400, 18800, 60400, 56500, 57900, 59300] },
+   { "name": "Short-term loans", "values": [12000, 13000, 15000, 17000, 18200, 18000, 40700, 37200, 34200] }
+  ],
+  "total": [529700, 546100, 565600, 566900, 584600, 582200, 581800, 583700, 590000],
+  "note": "Emkay's quarterly table (₹ bn in the source, shown here in ₹ crore, rounded). From Q2FY26 Emkay moves energy-and-mining loans (₹47,500-51,300 cr) out of generation/distribution into infra & logistics, so segment series break at Q2FY26; totals are consistent.",
+  "src": "emkay (Exhibit 5)"
+ },
+ "quarterlyDisb": {
+  "periods": ["Q1FY25", "Q2FY25", "Q3FY25", "Q4FY25", "Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"],
+  "total": [43652, 47303, 54692, 45538, 59508, 55962, 49988, 45731, 33741],
+  "distribution": [20714, 25303, 32662, 23099, 43987, 35788, 28629, 23664, 16296],
+  "src": "emkay (Exhibit 6)"
+ },
+ "quarterlyRatios": {
+  "periods": ["Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"],
+  "yield": [9.99, 9.95, 9.91, 9.59, 9.54], "cof": [7.17, 7.19, 7.35, 7.11, 6.91], "spread": [2.82, 2.80, 2.60, 2.50, 2.63],
+  "creditCostQtr": [-0.11, 0.02, 0.02, 0.10, -0.16], "provisions": [-617, 135, 111, 572, -962], "patSa": [4451, 4426, 4043, 3362, 4150],
+  "note": "Motilal Oswal's calculated ratios (quarterly, not annualised for credit cost); provisions and standalone PAT in ₹ crore.",
+  "src": "mosl"
+ },
+ "renewableMix": { "asOf": "Jun-26", "book": 78596, "solar": 39, "pumpedStorage": 15, "hydro": 14, "wind": 14, "hybrid": 13, "eMobility": 2, "others": 3, "src": "q1ppt" },
+ "staging": {
+  "periods": ["Mar-26", "Jun-26"],
+  "stage1": [570963, 576265], "stage2": [11311, 12352], "stage3": [1385, 1383],
+  "ecl1": [6007, 4851], "ecl2": [178, 205], "ecl3": [708, 708],
+  "gnpaHistory": { "Mar-19": [7.24, 3.79], "Mar-20": [6.59, 3.32], "Mar-21": [4.84, 1.71], "Mar-22": [4.45, 1.45], "Mar-23": [3.42, 1.01], "Mar-24": [2.71, 0.86], "Mar-25": [1.35, 0.38], "Mar-26": [0.24, 0.12], "Jun-26": [0.23, 0.11] },
+  "src": "q4ppt; q1ppt (GNPA/NNPA %)"
+ },
+ "borrowings": {
+  "periods": ["Mar-20", "Mar-22", "Mar-24", "Mar-26"],
+  "rows": [
+   { "name": "Domestic bonds (incl. 54EC and tax-free)", "values": [188538, 183292, 225589, 267378] },
+   { "name": "Foreign-currency borrowings", "values": [44378, 65957, 100169, 138248] },
+   { "name": "Bank term loans", "values": [18900, 42878, 50612, 64407] },
+   { "name": "Government of India / NSSF", "values": [10000, 10000, 10000, 10000] },
+   { "name": "FIs, short-term, CP and others", "values": [18299, 24717, 51573, 25745] }
+  ],
+  "total": [280116, 326844, 437944, 505777],
+  "src": "ar24 p32 (Mar-20 to Mar-24); ar26 glance (Mar-26)"
+ },
+ "kpiBlocks": [
+  { "title": "Asset quality (%)", "unit": "%", "rows": [ { "name": "Gross Stage 3", "values": { "FY21": 4.84, "FY22": 4.45, "FY23": 3.42, "FY24": 2.71, "FY25": 1.35, "FY26": 0.24 } }, { "name": "Net Stage 3", "values": { "FY21": 1.71, "FY22": 1.45, "FY23": 1.01, "FY24": 0.86, "FY25": 0.38, "FY26": 0.12 } } ], "source": "Company presentations" }
+ ]
+}
