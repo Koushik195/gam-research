@@ -33,6 +33,7 @@ function rewrite(src, name) {
   const NC = ", { cache: 'no-cache' }";
   rep("fetch('/api/universe')", `fetch('${B}api/universe.json'${NC})`);
   rep("fetch('/api/coverage' + (refresh ? '?refresh=1' : ''))", `fetch('${B}api/coverage.json'${NC})`);
+  rep("fetch('/api/coverage')", `fetch('${B}api/coverage.json'${NC})`);
   rep("fetch(`/api/model/${encodeURIComponent(SYMBOL)}${refresh ? '?refresh=1' : ''}`)", `fetch(\`${B}api/model/\${encodeURIComponent(SYMBOL)}.json\`${NC})`);
   rep('fetch(`/api/model/${encodeURIComponent(SYMBOL)}`)', `fetch(\`${B}api/model/\${encodeURIComponent(SYMBOL)}.json\`${NC})`);
   for (const [kind, ext] of [['excel', 'xlsx'], ['pdf', 'pdf']]) {
@@ -85,7 +86,7 @@ function rewrite(src, name) {
   } catch (e) { console.warn(`git status failed (${e.message}); exporting page files as they are`); }
   if (NEWPUB.length) console.log(`Uncommitted page files, left off the website: ${NEWPUB.join(', ')}`);
   if (EDITED.length) console.log(`Pages with uncommitted edits, exported as last committed: ${EDITED.join(', ')}`);
-  const GENERATED = /^quarterly-movement\./;           // local build of the Quarterly Movement data; rebuilt below
+  const GENERATED = /^(quarterly-movement|universe-tags)\./;           // local build of the Quarterly Movement data; rebuilt below
   for (const f of fs.readdirSync(PUB)) {
     if (NEWPUB.includes(f) || GENERATED.test(f)) continue;
     const txt = EDITED.includes(f) ? cp.execSync(`git show HEAD:public/${f}`, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }) : fs.readFileSync(path.join(PUB, f), 'utf8');
@@ -105,6 +106,8 @@ function rewrite(src, name) {
     await QM.writeXlsx(D, path.join(OUT, 'static', 'quarterly-movement.xlsx'));
     console.log(`Quarterly Movement: ${D.companies.length} companies`);
   }
+  // Home-page filter tags (sector, size) for the exported companies; sizes stay ranked on the full BSE-500 list.
+  write('static/universe-tags.json', JSON.stringify(require('./quarterly-movement.js').universeTags({ include: syms })));
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   for (const f of fs.readdirSync(path.join(ROOT, 'assets'))) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(OUT, 'assets', f));
   write('.nojekyll', '');

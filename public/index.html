@@ -5,6 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GAM Research</title>
 <link rel="stylesheet" href="/static/style.css">
+<style>
+.fbar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin:14px 0 0;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.fbar .grp{display:flex;flex-direction:column;gap:5px}
+.fbar .lab{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.fbar select,.fbar input[type=number]{padding:6px 8px;border:1px solid var(--line);border-radius:7px;font-size:13px;background:#fff;color:var(--ink)}
+.fbar select{max-width:290px}
+.fbar input[type=number]{width:70px}
+.fbar .tg{display:flex;gap:4px;flex-wrap:wrap}
+.fbar .tg button{border:1px solid var(--line);background:#fff;border-radius:16px;padding:4px 11px;font-size:12px;font-weight:600;color:var(--navy3);cursor:pointer}
+.fbar .tg button .n{font-weight:400;color:var(--muted);margin-left:4px}
+.fbar .tg button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.fbar .tg button.on .n{color:#cfd6e4}
+.fbar .tg button.on.BUY{background:#1a7f4b;border-color:#1a7f4b}.fbar .tg button.on.HOLD{background:#b7791f;border-color:#b7791f}.fbar .tg button.on.SELL{background:#b4232a;border-color:#b4232a}
+.fbar .rng{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)}
+.fbar .reset{margin-left:auto;align-self:center;border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 12px;font-size:12px;color:var(--navy3);cursor:pointer}
+.fbar .reset:disabled{opacity:.45;cursor:default}
+.fnote{font-size:11px;color:var(--muted);margin:6px 2px 0}
+.mix b{font-weight:700}.mix .BUY{color:#1a7f4b}.mix .HOLD{color:#b7791f}.mix .SELL{color:#b4232a}
+td .sec{font-size:11px;margin-top:2px}
+table.universe th,table.universe td{padding-left:8px;padding-right:8px}
+td.empty{text-align:center;padding:28px;color:var(--muted);cursor:default}
+</style>
 </head>
 <body>
 <div class="topbar"></div>
@@ -20,37 +42,139 @@
   <div class="searchbox">
     <input id="q" type="search" placeholder="Search by company name or symbol — e.g. Maruti, TCS, HDFCBANK" autocomplete="off" autofocus>
   </div>
+  <div class="fbar" id="fbar">
+    <div class="grp"><span class="lab">Sector</span><select id="fSector"><option value="">All sectors</option></select></div>
+    <div class="grp"><span class="lab">Rating</span><div class="tg" id="fRating"></div></div>
+    <div class="grp"><span class="lab">Size</span><div class="tg" id="fSize"></div></div>
+    <div class="grp"><span class="lab">Upside to target (%)</span><div class="rng"><input type="number" id="fUpMin" placeholder="min" step="5"> to <input type="number" id="fUpMax" placeholder="max" step="5"></div></div>
+    <div class="grp"><span class="lab">P/E up to</span><div class="rng"><input type="number" id="fPeMax" placeholder="any" step="5" min="0"></div></div>
+    <div class="grp"><span class="lab">ROCE at least (%)</span><div class="rng"><input type="number" id="fRoceMin" placeholder="any" step="5"></div></div>
+    <button class="reset" id="reset" type="button">Clear filters</button>
+  </div>
+  <p class="fnote" id="fnote"></p>
   <div class="filters">
     <label><input type="checkbox" id="onlyResearched" checked> Show only stocks with a report</label>
-    <span id="count" class="muted"></span>
+    <span><span id="mix" class="mix"></span> <span id="count" class="muted"></span></span>
   </div>
   <table class="universe">
-    <thead><tr><th class="r" style="width:56px;cursor:default">S.No</th><th data-k="name">Company</th><th data-k="symbol">Symbol</th><th data-k="Mar Cap Rs.Cr." class="r">Mkt cap (₹ cr)</th><th data-k="CMP Rs." class="r">Price</th><th data-k="P/E" class="r">P/E</th><th data-k="ROCE %" class="r">ROCE %</th><th data-k="Qtr Sales Var %" class="r">Qtr sales YoY</th><th data-k="Qtr Profit Var %" class="r">Qtr profit YoY</th><th>Status</th><th data-k="rating">Rating</th></tr></thead>
+    <thead><tr><th class="r" style="width:56px;cursor:default">S.No</th><th data-k="name">Company</th><th data-k="symbol">Symbol</th><th data-k="Mar Cap Rs.Cr." class="r">Mkt cap (₹ cr)</th><th data-k="CMP Rs." class="r">Price</th><th data-k="P/E" class="r">P/E</th><th data-k="ROCE %" class="r">ROCE %</th><th data-k="Qtr Sales Var %" class="r">Qtr sales YoY</th><th data-k="Qtr Profit Var %" class="r">Qtr profit YoY</th><th data-k="rating">Rating</th><th data-k="tp" class="r">Target (₹)</th><th data-k="upside" class="r" id="upHead">Upside</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 </main>
 <script>
 const fmt = (v, d = 0) => v == null ? '–' : Number(v).toLocaleString('en-IN', { maximumFractionDigits: d, minimumFractionDigits: d });
 const sign = v => v == null ? '' : v > 0 ? 'pos' : v < 0 ? 'neg' : '';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+const $ = id => document.getElementById(id);
+const num = v => (v === '' || v == null || isNaN(+v) ? null : +v);
+const dt = d => d ? new Date(d + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+const RATINGS = ['BUY', 'HOLD', 'SELL'], SIZES = ['Large', 'Mid', 'Small'];
+const NUMS = { upMin: 'fUpMin', upMax: 'fUpMax', peMax: 'fPeMax', roceMin: 'fRoceMin' };
 let all = [], sortKey = 'Mar Cap Rs.Cr.', sortDir = -1;
+const F = { sector: '', rating: new Set(), size: new Set(), upMin: null, upMax: null, peMax: null, roceMin: null };
+
+// skip: leave one filter out, so each control can show how many companies its choices would give.
+function pass(c, skip) {
+  const q = $('q').value.trim().toLowerCase();
+  if (q && !c.name.toLowerCase().includes(q) && !c.symbol.toLowerCase().includes(q)) return false;
+  if ($('onlyResearched').checked && !c.researched) return false;
+  if (skip !== 'sector' && F.sector && c.sector !== F.sector) return false;
+  if (skip !== 'rating' && F.rating.size && !F.rating.has(c.rating)) return false;
+  if (skip !== 'size' && F.size.size && !F.size.has(c.size)) return false;
+  if (F.upMin != null && !(c.upside != null && c.upside >= F.upMin)) return false;
+  if (F.upMax != null && !(c.upside != null && c.upside <= F.upMax)) return false;
+  if (F.peMax != null && !(c['P/E'] != null && c['P/E'] > 0 && c['P/E'] <= F.peMax)) return false;
+  if (F.roceMin != null && !(c['ROCE %'] != null && c['ROCE %'] >= F.roceMin)) return false;
+  return true;
+}
+function active() { return !!(F.sector || F.rating.size || F.size.size || Object.keys(NUMS).some(k => F[k] != null)); }
+function saveHash() {
+  const p = new URLSearchParams();
+  if (F.sector) p.set('sector', F.sector);
+  if (F.rating.size) p.set('rating', [...F.rating].join(','));
+  if (F.size.size) p.set('size', [...F.size].join(','));
+  for (const k of Object.keys(NUMS)) if (F[k] != null) p.set(k, F[k]);
+  if ($('q').value.trim()) p.set('q', $('q').value.trim());
+  if (!$('onlyResearched').checked) p.set('all', '1');
+  const h = p.toString();
+  history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
+}
+function loadHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  F.sector = p.get('sector') || '';
+  F.rating = new Set((p.get('rating') || '').split(',').filter(r => RATINGS.includes(r)));
+  F.size = new Set((p.get('size') || '').split(',').filter(s => SIZES.includes(s)));
+  for (const [k, id] of Object.entries(NUMS)) { F[k] = num(p.get(k)); $(id).value = F[k] ?? ''; }
+  $('q').value = p.get('q') || '';
+  $('onlyResearched').checked = p.get('all') !== '1';
+}
+function controls() {
+  const sectors = [...new Set(all.map(c => c.sector).filter(Boolean))].sort();
+  $('fSector').innerHTML = '<option value="">All sectors</option>' + sectors.map(s =>
+    `<option value="${esc(s)}"${s === F.sector ? ' selected' : ''}>${esc(s)} (${all.filter(c => c.sector === s && pass(c, 'sector')).length})</option>`).join('');
+  const toggles = (id, key, vals, label) => { $(id).innerHTML = vals.map(v =>
+    `<button type="button" data-v="${v}" class="${v}${F[key].has(v) ? ' on' : ''}">${label(v)}<span class="n">${all.filter(c => c[key] === v && pass(c, key)).length}</span></button>`).join(''); };
+  toggles('fRating', 'rating', RATINGS, v => v);
+  toggles('fSize', 'size', SIZES, v => `${v} cap`);
+  $('reset').disabled = !active();
+}
 function render() {
-  const q = document.getElementById('q').value.trim().toLowerCase();
-  const only = document.getElementById('onlyResearched').checked;
-  const rows = all.filter(c => (!q || c.name.toLowerCase().includes(q) || c.symbol.toLowerCase().includes(q)) && (!only || c.researched))
-    .sort((a, b) => { const x = a[sortKey], y = b[sortKey]; return (typeof x === 'string' ? x.localeCompare(y) : (x ?? -1e15) - (y ?? -1e15)) * sortDir; });
-  document.getElementById('count').textContent = `${rows.length} of ${all.length} companies`;
-  document.getElementById('rows').innerHTML = rows.map((c, i) => `<tr onclick="location.href='/company/${encodeURIComponent(c.symbol)}/initiation'">
-    <td class="r muted">${i + 1}</td><td><b>${c.name}</b></td><td class="muted">${c.symbol}</td><td class="r">${fmt(c['Mar Cap Rs.Cr.'])}</td><td class="r">${fmt(c['CMP Rs.'], 2)}</td>
+  const rows = all.filter(c => pass(c)).sort((a, b) => {
+    const x = a[sortKey], y = b[sortKey];
+    if (x == null || y == null) return (x == null) - (y == null);          // blanks last either way
+    return (typeof x === 'string' ? x.localeCompare(y) : x - y) * sortDir;
+  });
+  const base = $('onlyResearched').checked ? all.filter(c => c.researched).length : all.length;
+  $('count').textContent = `${rows.length} of ${base} companies`;
+  const mix = RATINGS.map(r => [r, rows.filter(c => c.rating === r).length]).filter(([, n]) => n);
+  $('mix').innerHTML = mix.length ? mix.map(([r, n]) => `<b class="${r}">${n} ${r}</b>`).join(' · ') + ' ·' : '';
+  controls();
+  $('rows').innerHTML = rows.length ? rows.map((c, i) => `<tr onclick="location.href='/company/${encodeURIComponent(c.symbol)}/initiation'">
+    <td class="r muted">${i + 1}</td><td><b>${esc(c.name)}</b>${c.sector ? `<div class="muted sec">${esc(c.sector)} · ${c.size} cap</div>` : ''}</td><td class="muted">${esc(c.symbol)}</td><td class="r">${fmt(c['Mar Cap Rs.Cr.'])}</td><td class="r">${fmt(c['CMP Rs.'], 2)}</td>
     <td class="r">${fmt(c['P/E'], 1)}</td><td class="r">${fmt(c['ROCE %'], 1)}</td>
     <td class="r ${sign(c['Qtr Sales Var %'])}">${fmt(c['Qtr Sales Var %'], 1)}</td><td class="r ${sign(c['Qtr Profit Var %'])}">${fmt(c['Qtr Profit Var %'], 1)}</td>
-    <td>${c.researched ? '<span class="chip gold">Report ready</span>' : '<span class="chip ghost">Not yet covered</span>'}</td>
-    <td>${c.rating ? `<span class="rate ${c.rating}">${c.rating}</span>` : '<span class="muted">–</span>'}</td></tr>`).join('');
+    <td>${c.rating ? `<span class="rate ${c.rating}">${c.rating}</span>` : c.researched ? '<span class="chip gold">Report ready</span>' : '<span class="chip ghost">Not yet covered</span>'}</td>
+    <td class="r">${fmt(c.tp)}</td>
+    <td class="r ${sign(c.upside)}"${c.upPrice ? ` title="To the ₹${fmt(c.tp)} target from the ₹${fmt(c.upPrice, 2)} close of ${dt(c.upDate)}"` : ''}>${c.upside == null ? '–' : (c.upside > 0 ? '+' : '') + fmt(c.upside, 1) + '%'}</td></tr>`).join('')
+    : `<tr><td colspan="12" class="empty">No companies match these filters. <a href="#" onclick="clearAll();return false">Clear filters</a></td></tr>`;
+  saveHash();
 }
-document.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : (k === 'name' || k === 'symbol' ? 1 : -1); sortKey = k; render(); });
-document.getElementById('q').oninput = render;
-document.getElementById('onlyResearched').onchange = render;
-document.getElementById('q').onkeydown = e => { if (e.key === 'Enter') { const r = document.querySelector('#rows tr'); if (r) r.click(); } };
-fetch('/api/universe').then(r => r.json()).then(u => { all = u.companies; render(); });
+function clearAll() {
+  F.sector = ''; F.rating.clear(); F.size.clear();
+  for (const [k, id] of Object.entries(NUMS)) { F[k] = null; $(id).value = ''; }
+  render();
+}
+document.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : (k === 'name' || k === 'symbol' || k === 'rating' ? 1 : -1); sortKey = k; render(); });
+$('q').oninput = render;
+$('onlyResearched').onchange = render;
+$('q').onkeydown = e => { if (e.key === 'Enter') { const r = document.querySelector('#rows tr[onclick]'); if (r) r.click(); } };
+$('fSector').onchange = e => { F.sector = e.target.value; render(); };
+for (const [id, key] of [['fRating', 'rating'], ['fSize', 'size']]) $(id).onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  F[key].has(b.dataset.v) ? F[key].delete(b.dataset.v) : F[key].add(b.dataset.v); render();
+};
+for (const [k, id] of Object.entries(NUMS)) $(id).oninput = e => { F[k] = num(e.target.value); render(); };
+$('reset').onclick = clearAll;
+window.onhashchange = () => { loadHash(); render(); };   // an address typed or pasted with filters in it
+Promise.all([
+  fetch('/api/universe').then(r => r.json()),
+  fetch('/api/coverage').then(r => r.json()).catch(() => null),
+  fetch('/static/universe-tags.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null),
+]).then(([u, cov, tags]) => {
+  const st = Object.fromEntries((cov?.companies || []).filter(c => c.status).map(c => [c.symbol, c.status]));
+  all = u.companies.map(c => {
+    const t = tags?.tags?.[c.symbol], s = st[c.symbol];
+    return { ...c, sector: t?.sector || null, size: t?.size || null, tp: s?.tp ?? null, upside: s?.upside ?? null, upPrice: s?.price ?? null, upDate: s?.priceDate ?? null };
+  });
+  const pd = Object.values(st).map(s => s.priceDate).filter(Boolean).sort().at(-1);
+  if (pd) $('upHead').title = `Upside from the close of ${dt(pd)} to our 12-month target`;
+  $('fnote').textContent = [pd && `Upside is to our 12-month target from the close of ${dt(pd)}.`,
+    tags && 'Size is the market-cap rank in the BSE-500 list: 1–100 large, 101–250 mid, 251 on small.',
+    'Filters are kept in the page address, so a filtered view can be bookmarked or shared.'].filter(Boolean).join(' ');
+  if (!tags) { $('fSector').closest('.grp').style.display = 'none'; $('fSize').closest('.grp').style.display = 'none'; }
+  loadHash();
+  render();
+});
 </script>
 </body>
 </html>

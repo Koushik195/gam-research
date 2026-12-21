@@ -7,6 +7,7 @@
 // the house as-of date, so the latest quarter is Q1FY27) and writes:
 //   public/quarterly-movement.json   data for the page at /static/quarterly.html
 //   public/quarterly-movement.xlsx   the same tables as an Excel workbook in the template layout
+//   public/universe-tags.json        sector and size of every BSE-500 company, for the home page's filters
 // Re-run it after publishing new reports.
 const fs = require('fs');
 const path = require('path');
@@ -107,6 +108,28 @@ function aggregate(list, quarters) {
   return { n: list.length, cnt, mcap: list.reduce((a, r) => a + (r.mcap || 0), 0), rev: g('sales'), ebitda: g('ebitda'), pat: g('pat'), opm };
 }
 
+// Sector of any company: the published model's sector path first, then the work-split headings, then Screener's.
+function sectorOf(sym, WS = workSplitSectors(), M = readJson(path.join(DATA, 'models', `${sym}.json`))) {
+  const sp = (M?.meta?.sectorPath || []).map(x => x?.name || x);
+  return sp.find(x => NSE.includes(x)) || WS[sym] || industrySector(sym) || 'Other';
+}
+
+// Home-page filter tags: NSE sector and size for every company in the BSE-500 list. Size is the rank by market
+// cap in the whole list (SEBI's split by rank: 1-100 large, 101-250 mid, 251 on small), ranked before any include
+// filter so the website's subset keeps the full-list ranks.
+function universeTags(opts = {}) {
+  const U = readJson(path.join(DATA, 'universe.json'));
+  const WS = workSplitSectors();
+  const inc = opts.include ? new Set(opts.include) : null;
+  const mc = c => c['Mar Cap Rs.Cr.'] ?? -1;
+  const tags = {};
+  [...U.companies].sort((a, b) => mc(b) - mc(a)).forEach((c, i) => {
+    if (inc && !inc.has(c.symbol)) return;
+    tags[c.symbol] = { sector: sectorOf(c.symbol, WS), size: i < 100 ? 'Large' : i < 250 ? 'Mid' : 'Small', rank: i + 1 };
+  });
+  return { built: new Date().toISOString(), mcapAsOf: U.fetchedAt, sizeRule: 'Market-cap rank in the BSE-500 list: 1-100 large, 101-250 mid, 251 on small', tags };
+}
+
 // opts.include: only these symbols (the website export passes the companies it publishes).
 function build(opts = {}) {
   const WS = workSplitSectors();
@@ -125,9 +148,8 @@ function build(opts = {}) {
     });
     const last = Object.keys(at).sort().at(-1);
     latestCounts[last] = (latestCounts[last] || 0) + 1;
-    const sp = (M.meta?.sectorPath || []).map(x => x?.name || x);
     rows.push({ sym, name: M.meta?.name || sym, at,
-      sector: sp.find(x => NSE.includes(x)) || WS[sym] || industrySector(sym) || 'Other',
+      sector: sectorOf(sym, WS, M),
       rating: M.coverage?.rating || null, mcap: M.meta?.marketCap ?? null });
   }
   // The latest quarter most companies have (the reports' basis quarter).
@@ -156,7 +178,7 @@ function build(opts = {}) {
   };
 }
 
-module.exports = { build, growth, quarterInfo, writeXlsx };
+module.exports = { build, growth, quarterInfo, writeXlsx, universeTags };
 
 // Excel in the template layout: row 1 the FY over its quarters (merged), row 2 S.No | Companies | Sector |
 // quarters (latest first); one row per company; % format; red-yellow-green colour scale on each row.
@@ -250,6 +272,9 @@ if (require.main === module) {
     const D = build();
     fs.writeFileSync(path.join(PUB, 'quarterly-movement.json'), JSON.stringify(D));
     await writeXlsx(D, path.join(PUB, 'quarterly-movement.xlsx'));
+    const T = universeTags();
+    fs.writeFileSync(path.join(PUB, 'universe-tags.json'), JSON.stringify(T));
+    console.log(`Home-page filter tags: ${Object.keys(T.tags).length} companies`);
     console.log(`Quarterly Movement: ${D.companies.length} companies, ${D.quarters[D.quarters.length - 1].label} to ${D.latest}` +
       (D.behind.length ? `; latest quarter missing for ${D.behind.join(', ')}` : ''));
   })().catch(e => { console.error(e); process.exit(1); });
