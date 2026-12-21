@@ -1,0 +1,21 @@
+{
+ "_note": "SJVN revenue and EBITDA by business (Rs crore). SJVN reports one segment (electricity generation); the split below is built from standalone and subsidiary accounts (AR FY26, FY26 presentation) and our estimates for FY27E-29E (assumptions.json segBuild). Q1FY27 split is ours: consolidated less standalone.",
+ "segmentNames": { "hydro": "Legacy hydro and wind", "solarSjvn": "SJVN's own GUVNL solar", "dhaulasidh": "Dhaulasidh hydro", "buxar": "Buxar thermal (STPL)", "sgel": "SJVN Green Energy (SGEL)", "other": "Other / eliminations" },
+ "fy26": { "standalone": 3544.52, "standaloneCore": 2873.54, "trueUps": 670.98, "buxar": 520.78, "sgel": 469.58, "otherElim": -6.59, "total": 4528.29 },
+ "fy25": { "standalone": 2897.25, "sgel": 180.72, "otherElim": -5.96, "total": 3072.01 },
+ "build": [
+  { "seg": "hydro", "what": "NJHPS 1,500 MW, Rampur 412 MW, Naitwar Mori 60 MW, wind 97.6 MW, 6.9 MW solar", "fy26core": 2874, "rev": [2650, 2950, 3000], "ebitda": [1870, 2140, 2160], "why": "FY27E a weak-water year (Q1FY27 hydro output -41%, standalone revenue -8%); capacity charges are earned on availability, so revenue falls far less than output. Normal water from FY28E; costs ~Rs780-840 cr a year." },
+  { "seg": "solarSjvn", "what": "GUVNL XXI 500 MW (Rs2.54), XXIII 200 MW (Rs2.66) from Dec-2026, XXII 150 MW (Rs2.63) from Apr-2027", "rev": [120, 480, 490], "ebitda": [105, 420, 430], "why": "~25% CUF, ~1,860 MU a year at ~Rs2.58; four months in FY27E." },
+  { "seg": "dhaulasidh", "what": "69.5 MW hydro, HP; 321 MU design energy", "rev": [0, 125, 180], "ebitda": [0, 95, 135], "why": "Guided Mar-2027; we assume Jul-2027. Tariff ~Rs5.6/unit if CERC allows most of the Rs1,763 cr anticipated cost (2.6x the approved Rs688 cr)." },
+  { "seg": "buxar", "what": "2x660 MW coal, Bihar; 85% sold to Bihar discoms; CCL linkage", "rev": [2900, 4700, 5100], "ebitda": [1300, 2055, 2227], "why": "Unit-1 at ~65% availability rising, Unit-2 from 12-Sep-2026; 72% and 78% availability in FY28E-29E against an 85% norm (coal moved partly by road while the rail siding is in court). Fuel ~45-50% of revenue, O&M Rs300-400 cr. Regulated equity ~Rs4,000 cr at 15.5% when at the norm." },
+  { "seg": "sgel", "what": "1,460 MW operating (Bikaner 1,000 MW at Rs2.57), ~855 MW under construction, ~1.7 GW of awards", "rev": [950, 1400, 1850], "ebitda": [790, 1160, 1570], "why": "Bikaner full year less ~120 MW curtailment until a reactor arrives (Oct-2026); new plants a quarter or two late. SGEL lost Rs258 cr in FY26 (impairments Rs62 cr, delay damages Rs81 cr) and stays near breakeven in FY27E after interest and depreciation." },
+  { "seg": "other", "what": "Trading, consultancy, REIA fees", "rev": [40, 40, 40], "ebitda": [0, 0, 0], "why": "REIA revenue ~Rs42 cr in FY26." }
+ ],
+ "quarters": [
+  { "q": "Q1FY26", "rev": 917, "ebitda": 707, "pat": 228, "saRev": 822.44, "saPat": 258.51 },
+  { "q": "Q2FY26", "rev": 1032, "ebitda": 860, "pat": 308 },
+  { "q": "Q3FY26", "rev": 1082, "ebitda": 773, "pat": 224 },
+  { "q": "Q4FY26", "rev": 1496, "ebitda": 910, "pat": -118, "note": "Rs671 cr of true-ups booked; Rs236 cr impairments; FX loss" },
+  { "q": "Q1FY27", "rev": 1394, "ebitda": 850, "pat": 225, "saRev": 758.83, "saPat": 246.88, "subsRev": 636, "note": "Hydro output -41%; Buxar Unit-1 full quarter; fuel Rs243 cr" }
+ ]
+}
