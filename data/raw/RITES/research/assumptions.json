@@ -1,0 +1,230 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for RITES (consolidated, Rs crore). Single-segment model: revenue growth and one company-level EBITDA margin (Screener basis after RITES.patch.js: before other income and before the share of joint ventures' profit). The revenue build by reported segment is in businessLines and the margin build by segment is in segmentBuild; RITES.ctx.js checks both against the model. Rs2,049 cr of the Rs2,946 cr of cash on Screener's balance sheet is clients' money; otherTreasury removes it so the model counts only the owned fund. Net profit is after minorities (RITES.patch.js); the engine has no minority line, so the tax rate carries REMC's outside shareholders.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Revenue by reported segment (Rs crore, consolidated; FY25 and FY26 from the decade table in AR FY26, p.13, power rounded to tie to Screener revenue). Consultancy: +6.5% / +7% / +7%. FY26 was +7%; Q1FY27 standalone +4%; management expects quality-assurance revenue to grow in double digits, but the consultancy order book fell from Rs2,754 cr (Mar-26) to Rs2,597 cr (Jun-26) and about 70% of new orders are won in competition. Leasing: +13% / +10% / +8% (fleet additions; Q1FY27 +14%). Exports: Rs330 cr in FY27E (management: at least Rs300 cr; one rake of 20 Bangladesh coaches is about Rs90 cr and three to four rakes are expected in the year), Rs650 cr in FY28E (the remaining six to seven rakes plus Mozambique and other locomotives; the export book is Rs1,775 cr plus a Rs290 cr South Africa order not yet booked, and management expects most of it to be executed by FY28; we allow for slippage, since the first rake took until August 2026), Rs550 cr in FY29E (needs new orders at about one a quarter). Turnkey: Rs730 cr / Rs840 cr / Rs930 cr (Q1FY27 +19%; book of Rs4,718 cr, two-thirds of it one to two years old; management aims to regain FY25's Rs797 cr in FY27, we take less).",
+  "_lines": [
+   "consultancy",
+   "leasing",
+   "exports",
+   "turnkey",
+   "power"
+  ],
+  "_labels": {
+   "consultancy": "Consultancy (incl. quality assurance and REMC)",
+   "leasing": "Leasing of locomotives",
+   "exports": "Export of rolling stock",
+   "turnkey": "Turnkey construction",
+   "power": "Power generation"
+  },
+  "FY25": {
+   "consultancy": 1224,
+   "leasing": 150,
+   "exports": 11,
+   "turnkey": 797,
+   "power": 14
+  },
+  "FY26": {
+   "consultancy": 1310,
+   "leasing": 172,
+   "exports": 316,
+   "turnkey": 602,
+   "power": 15
+  },
+  "FY27E": {
+   "consultancy": 1395,
+   "leasing": 195,
+   "exports": 330,
+   "turnkey": 730,
+   "power": 15
+  },
+  "FY28E": {
+   "consultancy": 1493,
+   "leasing": 215,
+   "exports": 650,
+   "turnkey": 840,
+   "power": 15
+  },
+  "FY29E": {
+   "consultancy": 1597,
+   "leasing": 232,
+   "exports": 550,
+   "turnkey": 930,
+   "power": 15
+  }
+ },
+ "segmentBuild": {
+  "_why": "Segment profit margins (segment profit / segment revenue, after allocated depreciation) and un-allocable expenses, Rs crore. FY26 actual: consultancy 39.5% (49.5% in FY23, 47.1% in FY24, 41.9% in FY25), leasing 34.9%, exports 15.9%, turnkey 1.6%, power a Rs1.6 cr loss, un-allocable Rs147.6 cr. Consultancy: 38.5% in FY27E (Q1FY27 standalone 31.4% against 32.2% a year earlier; competitive orders now flow into revenue; headcount up about 450), 37.5% from FY28E (pay revision due from January 2027; management guides employee cost up 8-10% in FY28). Leasing 35%. Exports 13%: below FY26's 15.9% because orders are now won in global tenders ('tough margins', Q1FY27 call); PL Capital assumes 14%. Turnkey 1.6%, inside management's 1.5-2%. Un-allocable expenses Rs156 cr / Rs168 cr / Rs180 cr (+6% / +8% / +7%).",
+  "margins": {
+   "FY27E": {
+    "consultancy": 38.5,
+    "leasing": 35,
+    "exports": 13,
+    "turnkey": 1.6,
+    "power": -6.7
+   },
+   "FY28E": {
+    "consultancy": 37.5,
+    "leasing": 35,
+    "exports": 13,
+    "turnkey": 1.6,
+    "power": -6.7
+   },
+   "FY29E": {
+    "consultancy": 37.5,
+    "leasing": 35,
+    "exports": 13,
+    "turnkey": 1.6,
+    "power": -6.7
+   }
+  },
+  "unallocable": {
+   "FY27E": 156,
+   "FY28E": 168,
+   "FY29E": 180
+  }
+ },
+ "revenueGrowth": [
+  10.35,
+  20.57,
+  3.45
+ ],
+ "_revenueWhy": "Sum of the segment build: Rs2,665 cr, Rs3,213 cr and Rs3,324 cr. FY26 was +10.0% (Rs2,415 cr) after -10.5% in FY25 and -6.7% in FY24; Q1FY27 +8.6%. Management guides double-digit growth for FY27. FY28E jumps because the Bangladesh coach order and the locomotive orders are delivered in that year; FY29E is nearly flat because exports fall back. PL Capital has Rs2,767 cr and Rs3,231 cr for FY27-28E, Axis Securities Rs2,724 cr and Rs3,284 cr.",
+ "ebitdaMargin": [
+  21.5,
+  19.8,
+  19.9
+ ],
+ "_marginWhy": "From the segment build (segment profit less un-allocable expenses, plus depreciation). Screener basis after our patch: 28.4% FY23, 26.3% FY24, 23.5% FY25, 22.9% FY26; 21.6% in Q1FY27 (23.3% a year earlier). The fall in FY28E is mix: exports and turnkey rise from 38% to 46% of revenue and earn 13% and 1.6% against 37.5% in consultancy. Management's 'red line' is 20% on its own definition, which adds the share of joint ventures' profit (about 0.5 points): on that definition our FY28-29E margins are 20.3-20.4%, on the line. PL Capital has 22.0% and 21.7% for FY27-28E.",
+ "capex": [
+  90,
+  90,
+  90
+ ],
+ "_capexWhy": "Cash capex was Rs62 cr in FY26, Rs133 cr in FY25 and about Rs137 cr a year in FY22-24 (Screener cash flow): locomotives for leasing, offices and investment property. Capital work in progress was Rs88 cr at Mar-26. The company gives no capex guidance; Rs90 cr a year is our assumption, enough for the leasing fleet to grow 8-13% a year.",
+ "depRateOnGrossBlock": 4.7,
+ "_depWhy": "FY26 depreciation Rs66 cr on a gross block of Rs1,398 cr (4.7%); Q1FY27 Rs17 cr.",
+ "otherTreasury": {
+  "base": -2049,
+  "_why": "Removes clients' money from the model's treasury. Screener's cash and bank balances at Mar-26 are Rs2,946 cr; of this Rs2,049 cr is the clients' fund (current part: Rs460.98 cr + Rs1,588.21 cr, AR FY26 consolidated note 16, which states that 'equivalent amount appears in client liabilities'). The owned fund is Rs897 cr (note 15). Model treasury at Mar-26 = 2,946 - 2,049 + investments Rs104 cr (joint ventures at equity value) - lease liabilities Rs7 cr = Rs994 cr. Engine effect: the engine holds other net operating assets (receivables Rs931 cr, unbilled revenue, advances, less payables and customer advances) at FY26's share of revenue, about 30%, and grows them with revenue; that matches FY26, when revenue rose Rs219 cr and trade receivables Rs198 cr, but it may be harsh for consultancy growth and it lowers forecast cash and the DCF."
+ },
+ "treasuryYield": [
+  9,
+  9,
+  9
+ ],
+ "_treasuryWhy": "The engine applies this to opening treasury (Rs994 cr at Mar-26: owned cash plus joint ventures at equity value). It stands for interest income (Rs73.9 cr in FY26, of which bank deposits Rs70.6 cr: more than the owned fund alone would earn at 7%, so part of it comes from client balances where RITES keeps the interest) plus the share of joint ventures' profit (Rs14.0 cr in FY26, about Rs4.8 cr in Q1FY27): Rs88 cr in FY26 = 8.8% of Rs994 cr. We use 9%.",
+ "otherIncome": [
+  28,
+  28,
+  28
+ ],
+ "_otherIncomeWhy": "Non-treasury other income: rent from investment property Rs11.7 cr and miscellaneous income Rs9.3 cr in FY26 (AR FY26 note 31), plus about Rs7 cr a year for exchange gains (Rs14.5 cr in FY26, Rs10.2 cr in FY25; not forecastable, we take half). Total other income is then about Rs117 cr in FY27E against Rs123 cr in FY26 on Screener's basis (which includes the joint ventures' share) and Rs133 cr over the four quarters to June 2026; the gap is exchange gains and a strong Q1FY27 (Rs33 cr). PL Capital has Rs120 cr.",
+ "interest": [
+  4,
+  4,
+  4
+ ],
+ "_interestLabel": "Finance costs",
+ "_interestWhy": "No borrowings. Finance costs were Rs3.8 cr in FY26 (bank-guarantee charges and unwinding of leases and warranties); about Rs1 cr a quarter.",
+ "taxRate": [
+  32.7,
+  32.4,
+  32.4
+ ],
+ "_taxWhy": "Tax line includes minorities (engine workaround: no minority line; profit is attributable to owners). FY26: tax Rs153.3 cr (25.2% of PBT) plus REMC's outside shareholders Rs44.2 cr (7.3%) = 32.5% of PBT. REMC's profit was flat in Q1FY27 (Rs21.6 cr); we assume its outside shareholders take Rs46 cr / Rs48 cr / Rs50 cr.",
+ "payout": [
+  93,
+  93,
+  93
+ ],
+ "_payoutWhy": "FY26 dividend Rs7.95 a share = 93% of consolidated EPS (95.4% of standalone profit); the first interim for FY27 was Rs1.40 (93.7% of Q1 standalone profit). Management says the payout stays above 90%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 20,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 2.3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt, government clients and a fee business, but lumpy exports and a margin under pressure: 0.9 (Ke 11.9%).",
+  "_tgWhy": "Transport-infrastructure spending grows a little slower than nominal GDP in the long run: 5%.",
+  "_fadeGrowthWhy": "Revenue growth settles at 7% over 15 years (consultancy grew 5.2% a year over FY17-26).",
+  "_fadeMarginWhy": "EBITDA margin held at 20%, management's floor.",
+  "_fadeCapexWhy": "Capex about 3% of revenue (leasing fleet and offices); depreciation 2.3%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Exports are delivered on time and new export orders keep coming, quality-assurance work keeps growing and consultancy margins hold near 39%: revenue grows 13% in FY27E and 24% in FY28E, and the EBITDA margin stays at 21-23%.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1.5,
+   "fadeMarginTo": 21.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Bangladesh deliveries slip again, competitive pricing and the pay revision take consultancy margins towards 35%, and turnkey fills the gap: revenue grows 6% in FY27E and 17% in FY28E, and the EBITDA margin falls to about 18%, below management's 20% floor.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -2,
+   "fadeMarginTo": 18
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 22,
+      "bull": 24,
+      "bear": 21
+     },
+     "why": "How all three brokers with a disclosed method value RITES: P/E on FY28E earnings (PL Capital 25x, Elara 25x, Axis Securities 21x). Multiple = own one-year-forward P/E median since Apr-2021 x the railway-PSU sector move (Container Corp, Ircon, RVNL, RailTel); derived in RITES.ctx.js and written by RITES.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 13,
+      "bull": 15.5,
+      "bear": 9.5
+     },
+     "why": "Values the operating business before other income and adds owned cash and the joint ventures at book (own forward EV/EBITDA history computed in RITES.ctx.js on owned cash only). It does not deduct REMC's outside shareholders, so it reads a little high."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, Ke 11.9%, terminal growth 5%, plus net treasury (owned cash and joint ventures at book)."
+    }
+   ]
+  }
+ }
+}

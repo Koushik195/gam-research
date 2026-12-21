@@ -1,0 +1,307 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "themes": [
+   [
+    "India transmission capex",
+    "Up, multi-year",
+    "Company presentation (Aug-2026): about Rs4.9 trillion of investment in lines and substations over FY27-32; management puts the addressable market at Rs1-1.25 lakh crore a year for five years, with one or two HVDC schemes a year. KPIL T&D order book Rs29,609 cr at Jun-2026."
+   ],
+   [
+    "Overseas grids",
+    "Up; execution disrupted",
+    "Global T&D investment US$631 bn in 2024 rising to US$1.1 trillion by 2050 (industry report cited in the presentation). About 65% of KPIL's FY26 T&D order intake came from the Nordics, South America, Africa and the Middle East. The 2026 West Asia conflict disrupted shipments in March-April 2026."
+   ],
+   [
+    "Buildings and factories",
+    "Up, tied to the property and capex cycle",
+    "B&F order intake Rs11,460 cr in FY26 (+40%); book Rs19,602 cr; residential towers for large developers, data centres, airports, PSU industrial plants."
+   ],
+   [
+    "Middle East oil and gas",
+    "Large tenders, delayed",
+    "Qualified with Saudi Aramco, ADNOC, Kuwait and Qatar; bids of US$100-500 million each; awards expected late Q2 or Q3 of FY27 (11-Aug-2026 call). Oil & gas order book down to Rs3,985 cr."
+   ],
+   [
+    "Water (Jal Jeevan Mission)",
+    "Stalled",
+    "Slow state payments: about Rs1,500 cr billed and unbilled outstanding; KPIL not bidding in India for 6-9 months; Rs4,000 cr of Jal Jeevan work left in the book."
+   ],
+   [
+    "Railways and urban transport",
+    "Railways down, metro up",
+    "Railways order book Rs2,363 cr, selective bidding; urban infrastructure Rs3,839 cr with six tunnel-boring machines in use. Government capex outlay Rs12.2 trillion for FY27 (presentation)."
+   ]
+  ],
+  "src": "KPIL investor presentation Q1FY27 (11-Aug-2026), Q1FY27 and Q4FY26 call transcripts"
+ },
+ "peers": {
+  "set": [
+   "CGPOWER",
+   "THERMAX",
+   "LT",
+   "CUMMINSIND",
+   "TRITURBINE"
+  ],
+  "constructionSet": [
+   "LT",
+   "HGINFRA",
+   "AHLUCONT",
+   "NCC"
+  ],
+  "excluded": {
+   "KPIL": "the company itself",
+   "KEC": "trough-distorted (FY23 EPS Rs6.85 against Rs21.5-22.0), as BHEL.ctx.js and NCC.ctx.js decided"
+  },
+  "src": "Capital-goods set at the top of tools/authoring/BHEL.ctx.js (04-Dec-2026), which KEC also used; construction set at the top of tools/authoring/NCC.ctx.js (18-Dec-2026). KPIL is in both sets and is left out of each here."
+ },
+ "street": {
+  "summary": "Six brokers had a standing target on 30-Sep-2026: five published after the Q1FY27 results (11/12-Aug-2026) and one (Axis Direct) from May that we could not find updated. Five rate the stock Buy and one Accumulate (PL, downgraded on price). Targets run from Rs1,470 to Rs1,725; the median is Rs1,599 (Rs1,600 for the five post-Q1 notes). Every broker uses P/E on FY28E or mid-2028 earnings, at 16-20x (median 18x). Four of the five that disclose a method put the multiple on STANDALONE earnings and add the subsidiaries at book or invested value (about 5% of the total in PL's table); ICICI Direct applies 20x to consolidated EPS. Published FY28E EPS: PL Rs87.7 and Emkay Rs82.9 (standalone), ICICI Direct Rs86.1 (consolidated). We found no published consensus dated by 30-Sep-2026.",
+  "src": "Broker PDFs (PL 12-Aug-2026 and 16-May-2026, Emkay 12-Aug-2026, ICICI Direct 12-Aug-2026); DSIJ report summaries (Motilal Oswal 11-Aug-2026, Anand Rathi 12-Aug-2026); Trendlyne research-report list (Axis Direct 18-May-2026)",
+  "brokers": [
+   {
+    "broker": "ICICI Direct",
+    "date": "2026-08-12",
+    "rating": "Buy",
+    "tp": 1725,
+    "latest": true,
+    "method": "P/E",
+    "multiple": "20x",
+    "on": "FY28E EPS (consolidated)",
+    "eps": {
+     "FY27E": 70,
+     "FY28E": 86.1
+    },
+    "basis": "consolidated",
+    "thesis": "Core growth resilient; revenue and PAT CAGR of 14.8% and 18.9% over FY26-28E; EBITDA margin 8.5% / 8.9%; tax 30%.",
+    "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_kpil_q1fy27.pdf"
+   },
+   {
+    "broker": "Emkay Global",
+    "date": "2026-08-12",
+    "rating": "Buy",
+    "tp": 1650,
+    "latest": true,
+    "method": "P/E",
+    "multiple": "19x",
+    "on": "Jun-28E EPS (standalone)",
+    "eps": {
+     "FY27E": 69.9,
+     "FY28E": 82.9,
+     "FY29E": 96.1
+    },
+    "basis": "standalone",
+    "thesis": "Assumed coverage: Q1 beat; EBITDA margin 9.0% / 9.1% / 9.3%; order-inflow guidance may be raised after Q2.",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/acfa522c_KPIL%20Q1FY27%20Result%20Update_Others.pdf"
+   },
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-08-11",
+    "rating": "Buy",
+    "tp": 1600,
+    "prior": 1600,
+    "latest": true,
+    "method": "SOTP: P/E on core + subsidiaries",
+    "multiple": "18x",
+    "on": "Sep-28E EPS (core business)",
+    "basis": "standalone",
+    "thesis": "Q1 ahead on margins and other income; FY27/28 estimates raised 6% / 2%; revenue / EBITDA / PAT CAGR of 14% / 14% / 18% over FY26-29E; names higher promoter pledges as a risk.",
+    "src": "https://insights.dsij.in/markets/reports/report-details/kalpataru-projects-international-ltd/45137"
+   },
+   {
+    "broker": "Anand Rathi",
+    "date": "2026-08-12",
+    "rating": "Buy",
+    "tp": 1598,
+    "prior": 1516,
+    "latest": true,
+    "method": "SOTP: P/E on standalone + investments",
+    "multiple": "18x",
+    "on": "FY28E EPS (standalone)",
+    "basis": "standalone",
+    "thesis": "FY27E / FY28E EPS raised 4.6% / 5.7%; investments in subsidiaries and SPVs at liquidation or invested value.",
+    "src": "https://insights.dsij.in/markets/reports/report-details/kalpataru-projects-international-ltd/45138"
+   },
+   {
+    "broker": "Prabhudas Lilladher",
+    "date": "2026-08-12",
+    "rating": "Accumulate",
+    "tp": 1472,
+    "prior": 1466,
+    "latest": true,
+    "method": "SOTP: P/E on standalone + subsidiaries at book",
+    "multiple": "16x",
+    "on": "Mar-28E EPS (standalone)",
+    "eps": {
+     "FY27E": 68.8,
+     "FY28E": 87.7
+    },
+    "basis": "standalone",
+    "thesis": "Downgraded from Buy after the rally; standalone is Rs1,403 of the Rs1,472 (Linjemontage 1.5x book Rs29, Fasttel Rs11, Shubham Logistics Rs15, road assets Rs13); EBITDA margin 8.9% / 9.4%.",
+    "src": "https://plindia.com/ResReport/KPIL-12-8-26-PL.pdf"
+   },
+   {
+    "broker": "Axis Direct",
+    "date": "2026-05-18",
+    "rating": "Buy",
+    "tp": 1470,
+    "latest": true,
+    "method": "n.d.",
+    "multiple": null,
+    "on": "FY28E (rolled forward)",
+    "thesis": "Before Q1FY27 (no update found by 30-Sep): rolled estimates to FY28 and kept Buy; method not disclosed in the summary we could read.",
+    "src": "https://trendlyne.com/research-reports/stock/712/KPIL/kalpataru-projects-international-ltd/"
+   }
+  ]
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": {
+   "promoter": 33.58,
+   "fii": 10.77,
+   "dii": 44.84,
+   "public": 10.81
+  },
+  "mutualFunds": 40.17,
+  "shareholders": 119404,
+  "mar26": {
+   "promoter": 9.94,
+   "promoterGroup": 23.64,
+   "mutualFunds": 40.41,
+   "aif": 1.82,
+   "fpi": 10.92,
+   "insurance": 2.88,
+   "individuals": 8.17
+  },
+  "trend": "Promoters 56.49% (Mar-2021), 47.23% (Mar-2023, after the JMC merger), 40.59% (Mar-2024), 35.24% (Jun-2024), 33.58% (Jun-2026). DIIs 27.25% to 44.84% over the same five years; FIIs 6.33% to 10.77% (12.68% in Dec-2024).",
+  "src": "BSE shareholding pattern via Screener.in (Jun-2026); AR FY26 corporate governance report (category table at 31-Mar-2026); PL (12-Aug-2026) for mutual funds 40.17%"
+ },
+ "moat": [
+  [
+   "Scale and record in T&D EPC",
+   "Moderate",
+   "45 years, 38,000+ km of lines, 2.8 mn tonnes of towers, own plants of 2.4 lakh tonnes and a tower-testing station; qualified for 765 kV, HVDC and GIS substations. Management: \"limited players\" can deliver such projects.",
+   "A licence to bid on the largest jobs, with fewer rivals than in civil work"
+  ],
+  [
+   "Pricing power",
+   "None",
+   "Work is won in tenders; half the order book is fixed-price. EBITDA margin has been 7.9-8.3% for five years.",
+   "Margin is set by bidding discipline and cost control"
+  ],
+  [
+   "Diversification",
+   "Moderate",
+   "Six businesses, 30+ countries with live projects; in FY26 water fell 8% and the group still grew 22%.",
+   "Smooths the cycle; does not raise returns"
+  ],
+  [
+   "Local delivery overseas",
+   "Mixed",
+   "Linjemontage (Sweden) earns PBT of about Rs170 cr; Fasttel (Brazil) cost a Rs515 cr write-off.",
+   "Works where KPIL bought a going local business; failed in Brazil"
+  ],
+  [
+   "Balance sheet",
+   "Strong for a contractor",
+   "Net debt Rs917 cr, 0.1x equity; working capital 80 days; AA+ from India Ratings. KEC: net debt about Rs6,570 cr, 134 days.",
+   "A real edge in winning bank guarantees and large jobs"
+  ],
+  [
+   "Owned equipment",
+   "Moderate",
+   "Close to Rs3,000 cr of capex over FY22-26: fleet, six tunnel-boring machines, pipeline equipment.",
+   "Raises qualification and control; also raises capital employed"
+  ]
+ ],
+ "critiques": [
+  [
+   "Reported revenue growth of 4% in Q1FY27 against guidance of \"at least 15%\"; the guidance now reads \"on an annualised basis\" and needs +18% in the remaining nine months",
+   "Q1FY27 presentation and call (11-Aug-2026)"
+  ],
+  [
+   "Order intake fell: Rs26,400 cr in FY26 against Rs30,022 cr in FY24, and Q1FY27 intake was down 22.5% YoY; the order book grew 1.5% in FY26",
+   "PL (12-Aug-2026); company presentations"
+  ],
+  [
+   "Brazil cost Rs515 cr and the road assets needed loan impairments of Rs417 cr: diversification outside the core has destroyed capital",
+   "AR FY26 (standalone notes 40, 56)"
+  ],
+  [
+   "About Rs1,500 cr of Jal Jeevan Mission dues (billed and unbilled) are unpaid; water revenue is shrinking",
+   "Q1FY27 call"
+  ],
+  [
+   "Promoters have pledged 24.55% of their shares; Motilal Oswal lists higher pledges as a key risk",
+   "AR FY26; DSIJ summary of Motilal Oswal (11-Aug-2026)"
+  ],
+  [
+   "Q1FY27 profit was helped by other income of Rs77 cr (Rs16 cr a year earlier), which the company did not explain",
+   "Q1FY27 presentation; PL (12-Aug-2026)"
+  ],
+  [
+   "PL downgraded to Accumulate on valuation after the rally",
+   "PL (12-Aug-2026)"
+  ]
+ ],
+ "stockEvents": [
+  [
+   "1-Apr-2021",
+   "Rs382 at the start of the window"
+  ],
+  [
+   "4-Jan-2023",
+   "JMC Projects merged; stock about Rs532"
+  ],
+  [
+   "22-Mar-2024",
+   "Rs1,065 after doubling in a year"
+  ],
+  [
+   "Dec-2024",
+   "QIP of Rs1,000 cr at Rs1,201"
+  ],
+  [
+   "11-Apr-2025",
+   "Rs896, the low of the 2025 sell-off"
+  ],
+  [
+   "27-Mar-2026",
+   "Rs1,074 after the West Asia conflict began"
+  ],
+  [
+   "19-Jun-2026",
+   "Rs1,399 after the FY26 results (mid-May)"
+  ],
+  [
+   "18-Sep-2026",
+   "Rs1,446, the highest weekly close on record"
+  ],
+  [
+   "30-Sep-2026",
+   "Rs1,380.60, the as-of close"
+  ]
+ ],
+ "gaps": [
+  "Named public shareholders at 30-Jun-2026 are not available from Screener or the annual report extract; only category totals are shown.",
+  "No published consensus EPS dated by 30-Sep-2026 was found; the street view uses individual broker notes.",
+  "Motilal Oswal and Anand Rathi notes were read through DSIJ summaries, not the PDFs (no absolute EPS); Axis Direct (18-May-2026) through Trendlyne, with no method disclosed and no Q1FY27 update found.",
+  "Business-level margins are not disclosed (the statutory EPC segment is 98% of revenue); forecasts use one company-level EBITDA margin.",
+  "The company did not explain Q1FY27 other income of Rs77 cr; we treat the excess over the FY26 quarterly average as non-recurring.",
+  "Consolidated net debt on the company's definition is available from FY22 only; the FY21 point in the EV/EBITDA history uses Screener borrowings less cash.",
+  "FY25 order intake and consolidated working-capital days before FY25 were not read from a primary document and are left out.",
+  "The purpose and terms of the Rs210 cr security deposit with Kalpataru Limited, and the lenders and terms of the promoter pledge, were not read.",
+  "The promoters' disclosures for the fall in their holding between Mar-2023 and Jun-2024 were not read.",
+  "Standalone forecasts are not modelled separately; the standalone sum-of-the-parts cross-check takes consolidated profit less our estimate of Linjemontage's profit."
+ ],
+ "conflicts": [
+  "EBITDA and interest: Screener's annual table adds bank commission and charges (Rs192 cr in FY26) to interest and so shows FY26 EBITDA Rs2,432 cr / interest Rs693 cr; the company and brokers show Rs2,240 cr / Rs501 cr. We use the company lines (KPIL.patch.js); Screener's quarterly table already does.",
+  "Basis: PL, Emkay, Motilal Oswal and Anand Rathi forecast and value standalone earnings (FY26 adjusted EPS Rs58.6 at PL, Rs65.7 at Emkay); ICICI Direct and Screener use consolidated (Rs60.90). Our model is consolidated.",
+  "FY22 EBITDA: the Q1FY27 presentation shows Rs1,264 cr for FY22; Screener less bank charges gives Rs1,169 cr (the presentation appears to use a different classification for that year). We use the Screener-based series.",
+  "FY23 EPS: Rs27.13 on Screener, Rs29.1 in the company's five-year table (restated for the JMC merger share count). We use Screener's series for the multiple history.",
+  "Order book: Rs66,607 cr consolidated at Jun-2026 (presentation); PL's table shows Rs62,340 cr standalone.",
+  "Promoter pledge: 24.55% of the promoter holding at 31-Mar-2026 (AR FY26); 24.73% in PL's 12-Aug-2026 note.",
+  "FY26 exceptional items: +Rs36.58 cr before tax in the accounts; Screener's schedule shows Rs47 cr before tax and Rs61 cr after tax."
+ ]
+}

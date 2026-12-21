@@ -1,0 +1,336 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "src": "Union Budget 2026-27 documents (PRS Legislative Research, Demand for Grants analysis, Feb-2026); RVNL AR FY26; Q4FY26 and Q1FY27 calls; GAM Research",
+  "themes": [
+   [
+    "Railway capital spending",
+    "High but no longer growing fast",
+    "Budget 2026-27 gives Indian Railways capital expenditure of Rs2,93,030 cr (10.5% above the revised estimate for 2025-26), of which Rs2,78,030 cr is budget support; new lines get Rs36,722 cr. Spending is large, but RVNL's share of it now depends on winning tenders"
+   ],
+   [
+    "Award method",
+    "Against RVNL",
+    "The Ministry of Railways now tenders more work openly instead of assigning it; RVNL's book at March 2026 was about Rs43,000 cr of nomination work and Rs46,000 cr of bid work (AR FY26), and nomination work is not being refilled at the old pace"
+   ],
+   [
+    "Competition in bids",
+    "Against RVNL",
+    "In open tenders RVNL meets L&T, Kalpataru, KEC, Afcons, NCC and Ircon; the lowest bidder wins. The annual report puts EBITDA margins on the competitive portfolio at 4-5%"
+   ],
+   [
+    "New programmes",
+    "For RVNL",
+    "BharatNet (Rs13,236 cr), Vande Bharat sleeper trains (RVNL share Rs8,640 cr), metros, Kavach signalling and project-management work for other PSUs (NMDC about Rs6,500 cr) widen the market"
+   ],
+   [
+    "Client payments",
+    "Against RVNL",
+    "Rs3,400 cr due from the Ministry of Railways slipped past March 2026 and was received in April; BSNL payments on BharatNet were still being discussed in August 2026"
+   ],
+   [
+    "Input costs and labour",
+    "Neutral to negative",
+    "Most contracts carry price-variation clauses; management named labour shortage and the geopolitical situation as execution risks in August 2026"
+   ]
+  ],
+  "railCapex": {
+   "FY27BE": 293030,
+   "budgetSupportFY27": 278030,
+   "newLinesFY27": 36722,
+   "src": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-railways",
+   "published": "2026-02-28",
+   "note": "PRS Demand for Grants analysis, February 2026 (exact day not recorded)"
+  }
+ },
+ "peers": {
+  "set": [
+   "RITES",
+   "CONCOR",
+   "IRCON",
+   "RAILTEL"
+  ],
+  "setNote": "Railway PSUs: the base set at the top of TITAGARH.ctx.js (RITES, CONCOR, IRCON, RVNL, RAILTEL) less RVNL itself; the same four names RAILTEL.ctx.js used. RVNL is a constituent of the Nifty India Railways PSU index and PL Capital, the one broker with a current note, compares it with railway PSUs. IRCTC is left out as in RAILTEL.ctx.js (Screener's P/E series is negative before May-2024, so no five-year median).",
+  "construction": [
+   "LT",
+   "KPIL",
+   "HGINFRA",
+   "AHLUCONT"
+  ],
+  "constructionNote": "The construction set fixed at the top of NCC.ctx.js (LT, KPIL, HGINFRA, AHLUCONT). NCC.ctx.js left RVNL and IRCON out of that set as railway PSUs whose P/E reached 87x in the 2023-24 re-rating. Shown as a sensitivity row. NCC itself is not added because its screener.json is standalone.",
+  "excluded": {
+   "IRCTC": "Left out of the railway set as in RAILTEL.ctx.js (Screener's P/E series is not usable before May-2024); shown as a sensitivity row using the positive values only",
+   "TITAGARH": "turnaround in FY23 and Firema one-offs (TITAGARH.ctx.js); not a base peer",
+   "JWL / TEXRAIL / BEML": "rolling-stock makers, trough- or near-zero-EPS-distorted (TITAGARH.ctx.js)"
+  }
+ },
+ "street": {
+  "summary": "Coverage is thin for a company of this size. We found one broker with a dated note after the Q1FY27 results: PL Capital (Sell, Rs165, 13-Aug-2026), which values the contracting business at 35x FY28E core EPS (EPS before other income) and adds the railway joint ventures at book and cash. Antique Stock Broking's Sell with a Rs204 target (set on 13-Aug-2025) was reported as standing on 29-May-2026; its method is not in the public reports. IDBI Capital's last note is Hold, Rs334 (13-Nov-2025), with no multiple disclosed. Those three targets average Rs234.33, the figure an S&P Global poll of three analysts showed in June 2026. An Anand Rathi target of Rs390 (22-Dec-2025) was a technical call and is not counted. Every target has been cut for two years: Antique from Rs283 (Aug-2024) to Rs204, IDBI from Rs463 (Nov-2024) to Rs334, PL from Rs183 to Rs165 (May-2026).",
+  "src": "PL Capital notes (13-Aug-2026, 27-May-2026); Business Today (29-May-2026 and 13-Aug-2025) for Antique; Trendlyne research-report list for IDBI Capital (13-Nov-2025); IDBI Capital note of 13-Aug-2025; StockAnalysis / S&P Global poll (22-Jun-2026)",
+  "brokers": [
+   {
+    "broker": "PL Capital",
+    "date": "2026-08-13",
+    "rating": "Sell",
+    "tp": 165,
+    "prior": 165,
+    "latest": true,
+    "method": "SOTP (P/E)",
+    "multiple": "35x",
+    "on": "FY28E core EPS + JVs + cash",
+    "eps": {
+     "FY27E": 4.8,
+     "FY28E": 5.5
+    },
+    "thesis": "Recovery under way but valuation is full: 41x FY28E EPS for 15% revenue growth and a 4.2% margin; a 50:50 nomination-bid mix caps margins. Contracting Rs148 a share (35x core EPS of Rs4.2), JVs Rs12.6, cash Rs4.6.",
+    "src": "https://plindia.com/ResReport/RVNL-13-8-26-PL.pdf"
+   },
+   {
+    "broker": "Antique",
+    "date": "2025-08-13",
+    "confirmed": "2026-05-29",
+    "rating": "Sell",
+    "tp": 204,
+    "prior": 216,
+    "latest": true,
+    "method": "n.d.",
+    "multiple": "",
+    "on": "",
+    "thesis": "Valuation: the stock was at about 49x 1HFY28E EPS when the target was set; execution hurdles; FY26-27E EPS cut 8%. Reported as the standing target on 29-May-2026.",
+    "src": "https://www.businesstoday.in/markets/stocks/story/rail-vikas-nigam-sell-rvnl-shares-37-potential-downside-ahead-says-antique-489166-2025-08-13"
+   },
+   {
+    "broker": "IDBI Capital",
+    "date": "2025-11-13",
+    "rating": "Hold",
+    "tp": 334,
+    "prior": 340,
+    "latest": true,
+    "stale": true,
+    "method": "n.d.",
+    "multiple": "",
+    "on": "",
+    "thesis": "Q2FY26 weak: flat revenue, margin down about 120 bps as lower-margin EPC work took a bigger share. More than ten months old; the stock has fallen 36% since.",
+    "src": "https://trendlyne.com/research-reports/stock/139596/RVNL/rail-vikas-nigam-ltd/"
+   }
+  ],
+  "history": [
+   [
+    "PL Capital",
+    "8-Feb-2026",
+    "Sell",
+    "183"
+   ],
+   [
+    "PL Capital",
+    "27-May-2026",
+    "Sell",
+    "165 (FY27E / FY28E EPS cut 15% / 5%)"
+   ],
+   [
+    "PL Capital",
+    "13-Aug-2026",
+    "Sell",
+    "165"
+   ],
+   [
+    "Antique",
+    "13-Aug-2024",
+    "Sell",
+    "283"
+   ],
+   [
+    "Antique",
+    "20-Feb-2025",
+    "Sell",
+    "215"
+   ],
+   [
+    "Antique",
+    "13-Aug-2025",
+    "Sell",
+    "204 (from 216)"
+   ],
+   [
+    "IDBI Capital",
+    "11-Nov-2024",
+    "Hold",
+    "463"
+   ],
+   [
+    "IDBI Capital",
+    "13-Aug-2025",
+    "Hold (from Sell)",
+    "340"
+   ],
+   [
+    "IDBI Capital",
+    "13-Nov-2025",
+    "Hold",
+    "334"
+   ]
+  ],
+  "aggregates": [
+   {
+    "source": "S&P Global poll via StockAnalysis",
+    "date": "2026-06-22",
+    "text": "Three analysts; consensus 'Sell'; average target Rs234.33, range Rs165-334 (the three targets in our table)"
+   },
+   {
+    "source": "Trendlyne",
+    "date": "2026-01-03",
+    "text": "Consensus of two analysts: Sell, average target Rs269 (as quoted by Goodreturns on 22-Dec-2025 and shown on Trendlyne)"
+   }
+  ]
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": {
+   "promoter": 72.84,
+   "fii": 2.41,
+   "dii": 6.6,
+   "government": 0.01,
+   "public": 18.15
+  },
+  "shareholders": 2210914,
+  "mutualFundsJun26": 0.36,
+  "namedMar26": [
+   [
+    "President of India, through the Ministry of Railways (promoter)",
+    72.84
+   ],
+   [
+    "Life Insurance Corporation of India",
+    6.12
+   ]
+  ],
+  "trend": "The government's holding fell from 100% before the April 2019 IPO to 87.84% (Mar-2020), 78.21% (Mar-2021) and 72.84% after the July 2023 offer for sale, and has not changed since. Foreign investors held 5.07% in March 2025 and 4.86% in March 2026, then 2.41% in June 2026. LIC is the only named holder above 1% outside the government (5.84% to 6.12% in FY26); mutual funds hold 0.36%. The public holds 18.15% through 22.1 lakh shareholders (24 lakh at the March 2025 peak).",
+  "src": "BSE shareholding pattern via Screener.in (Jun-2026 categories); AR FY26 note 15 (holders above 5% at 31-Mar-2026); PL Capital (13-Aug-2026) for the mutual-fund share"
+ },
+ "moat": [
+  [
+   "Nomination by the owner",
+   "Strong, and shrinking",
+   "About Rs43,000 cr of railway work assigned on a management fee (8-10% on management's description); 82.6% of FY26 revenue from one customer, 93.6% a year earlier",
+   "The source of RVNL's past returns. The Ministry now tenders more work openly, so this part is being run down, not refilled"
+  ],
+  [
+   "Asset-light model",
+   "Real",
+   "Fewer than 1,000 employees for Rs20,412 cr of revenue; fixed assets of Rs1,025 cr, mostly its own office",
+   "Low fixed cost; but the profit left after sub-contractors is small (EBITDA 3.8% of revenue in FY26)"
+  ],
+  [
+   "Qualifications and balance sheet",
+   "Moderate",
+   "17,171 km of rail projects completed; a sovereign owner; no borrowing of its own",
+   "Lets RVNL qualify for metros, tunnels and overseas work; L&T, Afcons, KEC and Ircon qualify too"
+  ],
+  [
+   "Cost position in open bids",
+   "None shown",
+   "Bid revenue Rs2,737 cr to Rs6,283 cr in FY26 while EBITDA margin fell from 5.7% to 3.8%; Rs63 cr added to onerous-contract provisions",
+   "RVNL sub-contracts the work, so in a bid it keeps only what the sub-contractor's price leaves"
+  ],
+  [
+   "Stakes in port-railway companies",
+   "Small but steady",
+   "Rs2,618 cr invested; Rs94 cr share of profit in FY26; dividends Rs48 cr",
+   "A 3.6% return on book; Krishnapatnam still owes Rs1,116 cr"
+  ]
+ ],
+ "critiques": [
+  [
+   "A contractor with a 4% margin and a 9% return on equity trades at 41x FY28E earnings",
+   "PL Capital (13-Aug-2026)"
+  ],
+  [
+   "A 50:50 nomination-bid mix 'structurally caps margins' unless overseas work at 15-20% margins arrives",
+   "PL Capital (13-Aug-2026)"
+  ],
+  [
+   "Only about Rs40,000 cr of the Rs93,492 cr order book is under active execution; the rest awaits approvals, land or financial closure",
+   "PL Capital (13-Aug-2026), from the Q1FY27 call"
+  ],
+  [
+   "The FY27 order target (Rs20,000-25,000 cr) needs a steep second-half ramp: Rs5,417 cr came in Q1",
+   "PL Capital (13-Aug-2026)"
+  ],
+  [
+   "Lower cash after the rise in receivables has cut other income, which was more than half of profit before tax in FY24-25",
+   "PL Capital (27-May-2026)"
+  ],
+  [
+   "Execution hurdles and expensive valuation; Vande Bharat scope changes",
+   "Antique (Aug-2024 to Aug-2025, as reported by Business Today)"
+  ],
+  [
+   "Internal control over 'monitoring of the estimated cost of completion of project' needs strengthening",
+   "Statutory auditor, AR FY26"
+  ]
+ ],
+ "stockEvents": [
+  [
+   "1-Apr-2021",
+   "Start of our valuation window; weekly close about Rs29 (IPO price Rs19 in April 2019)"
+  ],
+  [
+   "31-Mar-2023",
+   "Rs69: two years in a Rs27-70 range at 4-11 times next-year earnings"
+  ],
+  [
+   "28-Apr-2023",
+   "Rs108: Navratna status (26-Apr-2023); railway PSU stocks begin to re-rate"
+  ],
+  [
+   "28-Jul-2023",
+   "Rs121: government offer for sale of 5.36% at a floor of Rs119"
+  ],
+  [
+   "28-Mar-2024",
+   "Rs253: FY24 EPS Rs7.44, the peak"
+  ],
+  [
+   "12-Jul-2024",
+   "Rs627: the highest weekly close, after the election and before the Budget; 87x trailing earnings in August 2024"
+  ],
+  [
+   "28-Mar-2025",
+   "Rs352: FY25 revenue -9%, EPS Rs6.13"
+  ],
+  [
+   "14-Aug-2025",
+   "Rs324: Q1FY26 profit -40%; EBITDA margin 1.4%"
+  ],
+  [
+   "29-May-2026",
+   "Rs245: FY26 EPS Rs4.20 (-32%); PL cuts its target to Rs165"
+  ],
+  [
+   "14-Aug-2026",
+   "Rs227: Q1FY27 profit +19% on a weak base; guidance of 15% growth kept"
+  ],
+  [
+   "30-Sep-2026",
+   "Rs201.76 (NSE close): 68% below the July 2024 peak, 40% lower over twelve months, below every weekly close of the past year"
+  ]
+ ],
+ "gaps": [
+  "Broker coverage is thin: one dated note after the Q1FY27 results (PL Capital). Antique's current note and method were not available in public sources; its Rs204 target is as reported by the press on 29-May-2026. IDBI Capital's 13-Nov-2025 note discloses no multiple and is over ten months old. No consensus EPS beyond PL's is available.",
+  "RVNL does not publish revenue or margin for nomination and bid work separately. The split in assumptions.json uses management's statements (bid revenue Rs2,737 cr in FY25 and Rs6,283 cr in FY26; 31.5% of Q1FY27 standalone revenue).",
+  "No investor presentation for Q1FY27 was found on the exchange list; the quarter's figures come from the call transcript, PL Capital's note and Screener.",
+  "The Q1FY27 results filing itself was not read (press report, call transcript and broker note used); the September 2026 half-year balance sheet is after the as-of date and is not used.",
+  "The mechanics of the March 2021 fall in the government's holding (87.84% to 78.21%) were not read from a filing; we describe it from the shareholding pattern.",
+  "Order inflow by quarter before FY26 and the order book by quarter are taken from PL Capital's charts, not from company filings.",
+  "The GAM Research primer for RVNL (refreshed 4-Jul-2026) was used for orientation only; no figure is taken from it."
+ ],
+ "conflicts": [
+  "FY27 revenue guidance: the annual report (25-Jul-2026) speaks of '10% sustainable growth in both revenue and profitability'; the May call said 15-20%; the August call said about 15% for revenue and 15-20% for profit. We forecast 10.5%.",
+  "BharatNet length: 8,206 km of optical fibre in the annual report and the May call; 82,000 km on the August call. Vande Bharat prototype: 'June/December 2026' in the annual report, December 2026 on both calls. Rishikesh-Karnaprayag completion: December 2028 in the annual report, December 2029 on both calls.",
+  "Order inflow FY26: Rs5,875 cr standalone plus Rs1,201 cr through joint ventures on the company's count; PL Capital shows Rs22,597 cr including scope revisions on existing projects (order book Rs97,077 cr to Rs99,262 cr after Rs20,412 cr of revenue).",
+  "Q1 EBITDA: the company reports Rs190 cr (4.41%) and Rs64.91 cr (1.66%) a year earlier; Screener's operating profit is Rs185 cr and Rs53 cr (PL: Rs184.6 cr and Rs52.9 cr). We use Screener's series for history and quote the company's figures where we cite management.",
+  "NMDC project-management mandate: about Rs6,500 cr on the Q1FY27 call; PL Capital's note writes INR 105 bn.",
+  "Order book by sector at June 2026 as read out on the call (railways Rs58,000 cr, signalling Rs12,000 cr, metros Rs5,700 cr, power Rs4,000 cr, roads and ports Rs3,651 cr, hydro Rs1,626 cr) sums to about Rs85,000 cr, not Rs93,492 cr; PL's percentage split differs (metro 10%, roads 10%)."
+ ]
+}

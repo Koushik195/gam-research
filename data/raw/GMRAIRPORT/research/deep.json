@@ -1,0 +1,248 @@
+{
+ "symbol": "GMRAIRPORT",
+ "asOf": "2026-09-30",
+ "industry": {
+  "structure": "India's airports are owned by the Airports Authority of India (AAI) or run by private operators on long concessions (Delhi and Mumbai since 2006, Hyderabad and Bengaluru since 2008, six AAI airports leased to Adani in 2020-21, and newer greenfield airports such as Mopa, Navi Mumbai, Noida and Bhogapuram). Major airports' aeronautical charges are set by AERA for five-year control periods; non-aeronautical income (duty free, retail, F&B, car parks, advertising, cargo) and real estate are commercial.",
+  "traffic": "Passenger traffic at GMR's airports was flat in FY26 (121.6 mn, +1%: Delhi runway works and airspace closures in Apr-Sep 2025, IndiGo cancellations in Dec-2025, West Asia from Mar-2026) and +1% in Q1FY27; Delhi grew 6.9% in Q1FY27 and 2.7% in August 2026 while Hyderabad fell 12.1%, 9.6% (July) and 11.5% (August).",
+  "competition": "Noida International Airport (Jewar, Zurich Airport) will compete with Delhi, mainly for cargo near the industrial belt (JM Financial 28-May-2026: management expects no major passenger impact). Navi Mumbai (Adani) changes the west-coast picture; Hyderabad has no nearby rival.",
+  "src": "Company presentations; monthly traffic filings; JM Financial (28-May-2026); ICICI Securities (27-Aug-2026)"
+ },
+ "peers": {
+  "rule": "GMR Airports is outside the infrastructure-asset set written at the top of tools/authoring/ADANIPORTS.ctx.js (distorted: losses FY21-FY25, demerger Feb-2022, 2024 merger). Per that note, a name outside the set uses all 13 names (ADANIPORTS, GPPL, CONCOR + the ten settled power names). Our own window starts 11-Feb-2022 (after the demerger; Screener's EV/EBITDA series starts then), so per PLAYBOOK 7c the peers' move is measured over the same window (sector-factor.js --from 2022-02-11 --metric ev). There is no other listed Indian airport operator.",
+  "set": [
+   "ADANIPORTS",
+   "GPPL",
+   "CONCOR",
+   "NTPC",
+   "POWERGRID",
+   "TATAPOWER",
+   "JSWENERGY",
+   "NHPC",
+   "TORNTPOWER",
+   "NLCINDIA",
+   "SJVN",
+   "CESC",
+   "NAVA"
+  ],
+  "natural": [
+   "ADANIPORTS",
+   "GPPL",
+   "CONCOR"
+  ],
+  "power": [
+   "NTPC",
+   "POWERGRID",
+   "TATAPOWER",
+   "JSWENERGY",
+   "NHPC",
+   "TORNTPOWER",
+   "NLCINDIA",
+   "SJVN",
+   "CESC",
+   "NAVA"
+  ],
+  "excluded": {
+   "JSWINFRA": "Listed 3-Oct-2023: no history over our window (sensitivity only, as in the ADANIPORTS note).",
+   "AEGISLOG": "Windfall-distorted (ADANIPORTS note).",
+   "AEGISVOPAK": "Listed Jun-2025.",
+   "IRB": "EBITDA includes unrealised InvIT fair-value gains (ADANIPORTS note)."
+  }
+ },
+ "street": {
+  "method": "The street values GMR Airports as a sum of the parts by airport. JM Financial: operational Indian airports at 21.2x EV/EBITDA (GMR's long-term average 12-month-forward multiple), Bhogapuram at 2.5x invested capital, Medan at 9.4x, plus land per acre at each airport. ICICI Securities: DCF for Delhi, Hyderabad and Goa (10.5% cost of equity), land at recent transaction values, duty free and other non-aero businesses at 25-60x FY28E earnings, at GAL's stake. Jefferies and Religare did not disclose a method in the press coverage we could read. Nobody uses P/E (the company has only just turned profitable).",
+  "brokers": [
+   {
+    "broker": "ICICI Securities",
+    "short": "ISEC",
+    "rating": "Hold",
+    "tp": 99,
+    "prevTp": 99,
+    "date": "2026-08-27",
+    "method": "SOTP (DCF by airport, land, non-aero on P/E)",
+    "multiple": "DCF at 10.5% CoE; non-aero 25-60x FY28E",
+    "on": "FY28E",
+    "thesis": "Hyderabad CP4 tariff flat (yield Rs426 vs Rs445): disappointing; FCF negative in FY27-28E; counts OCRPS conversion to 13.2 bn shares",
+    "standing": "Current",
+    "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/GMR%20Airports_ICICI_20260827.pdf",
+    "est": {
+     "ebitda": [
+      6587,
+      7574
+     ],
+     "pat": [
+      771,
+      2110
+     ],
+     "rev": [
+      15985,
+      17505
+     ]
+    }
+   },
+   {
+    "broker": "Jefferies",
+    "short": "JEF",
+    "rating": "Buy",
+    "tp": 135,
+    "prevTp": null,
+    "date": "2026-08-27",
+    "method": "n.d. (press)",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "AERA's framework \"defers tariff recovery on large capex until commissioning\"; the mechanism is intact, only timing changes",
+    "standing": "Current",
+    "src": "https://www.businesstoday.in/markets/stocks/story/stock-to-buy-under-rs-100-multibagger-gets-up-to-37-upside-targets-551784-2026-08-27"
+   },
+   {
+    "broker": "Religare Broking",
+    "short": "REL",
+    "rating": "Buy",
+    "tp": 135,
+    "prevTp": null,
+    "date": "2026-08-27",
+    "method": "n.d. (press)",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "\"Improving operations, new capacity and deleveraging potential support sustained earnings growth\"; risks: geopolitics, soft traffic, high leverage",
+    "standing": "Current",
+    "src": "https://www.businesstoday.in/markets/stocks/story/stock-to-buy-under-rs-100-multibagger-gets-up-to-37-upside-targets-551784-2026-08-27"
+   },
+   {
+    "broker": "JM Financial",
+    "short": "JM",
+    "rating": "Buy",
+    "tp": 115,
+    "prevTp": 115,
+    "date": "2026-05-28",
+    "method": "SOTP on EV/EBITDA",
+    "multiple": "Operational airports 21.2x; Bhogapuram 2.5x EV/investment; land per acre",
+    "on": "FY28E",
+    "thesis": "5-7% underlying traffic growth plus Bhogapuram and Nagpur; net debt/EBITDA from 5.9x to below 4x in 18-24 months; West Asia weighs on H1FY27",
+    "standing": "Latest note we could read (before Q1FY27)",
+    "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-05/17800301420.67266100.pdf",
+    "est": {
+     "ebitda": [
+      6496,
+      7845
+     ],
+     "pat": [
+      384,
+      927
+     ],
+     "rev": [
+      12243,
+      14105
+     ]
+    }
+   }
+  ],
+  "notCounted": [
+   "Macquarie (Buy, ₹125, Jul-2026) and an ICICI Securities ₹93 target appear in investing.com's consensus table, which we could not open as a dated source; Geojit BNP Paribas (Buy, ₹119, 8-Apr-2026) predates the FY26 results. Emkay (Buy, ₹120) and Elara (Buy, ₹132) published after 30-Sep-2026 and are not used."
+  ],
+  "src": "ICICI Securities company update (27-Aug-2026, via DSIJ); Business Today (27-Aug-2026) for Jefferies and Religare; JM Financial result update (28-May-2026, via Business Standard); Trendlyne research-report list",
+  "summary": "Four dated views standing on 30-Sep-2026: three Buys (₹115-135) and one Hold (₹99).",
+  "multiplesText": "JM Financial: 21.2x EV/EBITDA for operational airports (its long-term average); ICICI Securities: DCF; the stock traded at ~17x JM's FY28E EBITDA in May-2026",
+  "streetLike": 21,
+  "estHead": [
+   "",
+   "FY27E EBITDA (₹ cr)",
+   "FY28E EBITDA (₹ cr)",
+   "FY27E profit to owners (₹ cr)",
+   "FY28E profit to owners (₹ cr)"
+  ],
+  "estRows": [
+   [
+    "ICICI Securities (27-Aug-2026)",
+    "6,587",
+    "7,574",
+    "771",
+    "2,110"
+   ],
+   [
+    "JM Financial (28-May-2026)",
+    "6,496",
+    "7,845",
+    "384",
+    "927"
+   ],
+   {
+    "hl": true,
+    "cells": [
+     "**GAM Research**",
+     "**@GAM_EB27**",
+     "**@GAM_EB28**",
+     "**@GAM_PAT27**",
+     "**@GAM_PAT28**"
+    ]
+   }
+  ],
+  "estCallout": "**Where we differ:** our FY27E EBITDA is a little below both brokers because we take Hyderabad's fall in traffic (-10 to -12% in Q1 and July-August) and flat CP4 tariff at face value; FY28E is close to ICICI Securities. Profit to owners is far more uncertain than EBITDA: interest (~₹3,900 cr) takes most of the EBIT, and minorities take 26% of Delhi and Hyderabad. Our target rests on Sep-28E EBITDA of ₹@EBSEP cr at @MULTx."
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "categories": {
+   "promoters": 67.16,
+   "fii": 21.74,
+   "dii": 5.14,
+   "public": 5.95,
+   "shareholders": 676526
+  },
+  "named": [
+   [
+    "GMR group (GMR Enterprises and group entities), Mar-26",
+    34.03
+   ],
+   [
+    "Groupe ADP (Aeroports de Paris), Mar-26",
+    32.3
+   ]
+  ],
+  "namedNote": "Promoter group 66.33% at Mar-2026 (AR FY26: 700.34 cr shares), of which ADP received 341.06 cr shares in the 2024 merger (32.3%); the rest (34.0%) is the GMR group, our split. Promoter holding rose to 67.16% in Jun-2026; we found no disclosure of how (ADP's FCCBs moved to GVL Investments, a promoter entity, do not change the share count until converted).",
+  "src": "BSE shareholding pattern via Screener.in (Jun-2026); AR FY26 (27-Aug-2026)"
+ },
+ "governance": {
+  "board": "Chairman G. M. Rao (founder); Managing Director & CEO Srinivas Bommidala; CFO Saurabh Chawla; directors include Philippe Pascal and G.B.S. Raju (Vice-Chairman). A shareholders' agreement of 19-Mar-2023 among GMR Enterprises, Aeroports de Paris, GMR Infra Services and the company gives the board committees specific rights over business plans (AR FY26). Auditor Walker Chandiok & Co LLP (unqualified FY26 opinion).",
+  "relatedParty": "Key managerial personnel have given personal guarantees for group borrowings, and GEPL and fellow subsidiaries have pledged shares of the company for group borrowings (AR FY26). GAL's own platform businesses (duty free, cargo) pay revenue share and rent to DIAL and GHIAL, in which AAI and the Telangana government are minority holders."
+ },
+ "critiques": [
+  [
+   "Hyderabad's CP4 order keeps aero yield flat (Rs426 vs Rs445) and pays for new capex only when assets are commissioned",
+   "ICICI Securities (27-Aug-2026)"
+  ],
+  [
+   "Free cash flow stays negative in FY27-28E on capex and interest",
+   "ICICI Securities (27-Aug-2026)"
+  ],
+  [
+   "Traffic is soft: West Asia, airfares, airline capacity cuts; Hyderabad down ~10-12%",
+   "Company traffic data (Jul-Aug 2026); JM Financial (28-May-2026)"
+  ],
+  [
+   "Leverage: net debt ~5.5-5.9x EBITDA; equity value is a thin slice of EV",
+   "JM Financial (28-May-2026); GAM"
+  ],
+  [
+   "Dilution: 250 cr shares from OCRPS and ~67-81 cr from ADP FCCBs on top of 1,066 cr",
+   "AR FY26; ICICI Securities (27-Aug-2026)"
+  ],
+  [
+   "Noida airport competes with Delhi for cargo",
+   "JM Financial (28-May-2026); ICICI Securities (27-Aug-2026)"
+  ]
+ ],
+ "moat": "Airport concessions are local monopolies with decades of remaining life (company presentation, slide 6), but aero returns are capped by AERA on a regulatory asset base; the upside sits in non-aero spend per passenger and land.",
+ "gaps": [
+  "Q1FY27 earnings-call transcript not available from the company site (404); call points taken from secondary summaries (Sovrenn, 24-Aug-2026) and flagged.",
+  "CRISIL rating rationale of 1-Sep-2026 blocked our request (406); not used.",
+  "Jefferies and Religare targets from press coverage only (Business Today, 27-Aug-2026); methods not disclosed. Macquarie's Jul-2026 target seen only in an undated consensus table.",
+  "Monthly traffic for July-August 2026 from secondary reports of the company filing; the NSE PDFs did not load.",
+  "Promoter pledge percentage at Jun-2026 not retrieved.",
+  "Conditions attached to the OCRPS conversion (\"Investor Agreement\") are not published in the AR; the 29-Sep-2026 conversion shows they can be converted at the holder's notice.",
+  "Segment history only FY25-FY26 and six quarters (the company changed its reporting with the 2024 merger)."
+ ],
+ "conflicts": [
+  "Q1FY27 profit: company PAT ₹148 cr (incl. minorities) vs ₹91 cr to owners (Screener \"Profit for EPS\"); some press reported ₹91-98 cr as \"net profit\".",
+  "Net debt: company ₹34,000 cr excludes the ADP FCCB (₹2,879 cr) and nets deposits; our Screener-basis net debt is ₹36,600 cr at Mar-26 incl. FCCB and leases and nets JV investments at book.",
+  "FCCB conversion shares: ~67.06 cr on principal (AR Board's report) vs ~80.76 cr incl. accrued interest (AR shareholder information)."
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Larsen & Toubro, CONSOLIDATED (Rs crore, Screener consolidated basis). Eight segments as reported from Q4FY26, net of inter-segment sales, so they add to revenue from operations. Screener's operating profit excludes other income and counts Financial Services' interest as finance cost (not as an operating cost), so it differs from the company's EBITDA: the 'unallocated' line bridges segment EBITDA to Screener's operating profit (see _unallocatedWhy). The engine has no minority-interest line: LT.patch.js makes net profit the profit attributable to owners, and the 'tax' line carries tax plus minorities at a combined rate that LT.mult.js solves each year so that engine PAT equals the bottom-up build in coreBuild (core business + L&T's share of the three listed subsidiaries' profit as forecast in our own LTM, LTTS and LTF models). The street values L&T as a sum of the parts (core E&C on P/E + listed subsidiaries at market less a holding discount); LT.mult.js carries that into the engine as an implied multiple of consolidated Sep-28E EPS (KIRLOSENG / FINCABLES precedent).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "iu",
+   "name": "Infrastructure & Urban",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 99404,
+   "growth": [
+    5,
+    13,
+    12
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    6.5,
+    6.8,
+    6.9
+   ],
+   "hist": {
+    "driver": "iuRev",
+    "revenue": "iuRev",
+    "adjEbitda": "iuEbitda"
+   },
+   "_why": "Revenue flat in FY26 (Rs99,404 cr) and -2.5% in Q1FY27 as water projects waited for Jal Jeevan Mission funds and legacy jobs closed; the order book is Rs3.51 lakh cr (3.5x FY26 revenue) and Q1 order inflow in the segment was strong in buildings, metros and power transmission. Management kept group revenue guidance of +10-12% for FY27 with a soft first half (28-Jul-2026 call). We assume +5% in FY27E, then +13% and +12% as the larger order book is executed.",
+   "_marginWhy": "8.2% (FY22), 7.3%, 6.6%, 6.5%, 6.9% (FY26); Q1FY27 5.1% (5.5%) after ~Rs250 cr of extra credit-loss provisions on water and legacy India projects, which management does not expect to recur in the next three quarters. 6.5% in FY27E, 6.8-6.9% after."
+  },
+  {
+   "key": "econv",
+   "name": "Energy - Conventional",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 54351,
+   "growth": [
+    15,
+    14,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    7.2,
+    7.4,
+    7.4
+   ],
+   "hist": {
+    "driver": "econvRev",
+    "revenue": "econvRev",
+    "adjEbitda": "econvEbitda"
+   },
+   "_why": "Hydrocarbon (order book Rs1.59 lakh cr) and CarbonLite thermal-power EPC (Rs0.62 lakh cr): order book Rs2.22 lakh cr, 4.1x FY26 revenue. Revenue +34% in FY26 and +14% in Q1FY27; management saw little effect on hydrocarbon execution from the West Asia conflict in Q1 (fabrication for the Qatar jobs is in Oman) but warned of cost and time effects if it persists. +15%, +14%, +10%.",
+   "_marginWhy": "7.8% (FY22), 9.3%, 10.1%, 8.6%, 6.7% (FY26: cost overruns on legacy hydrocarbon jobs that management says are now handed over); Q1FY27 7.6% (7.5%). We assume 7.2% in FY27E and 7.4% after as the newer jobs replace them, with no return to the 9-10% of FY23-24."
+  },
+  {
+   "key": "egreen",
+   "name": "Energy - Green",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 35020,
+   "growth": [
+    8,
+    26,
+    20
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    6.5,
+    7,
+    7.2
+   ],
+   "hist": {
+    "driver": "egreenRev",
+    "revenue": "egreenRev",
+    "adjEbitda": "egreenEbitda"
+   },
+   "_why": "Solar EPC (order book Rs74,000 cr, mostly Middle East), offshore wind for a European grid operator (Rs56,800 cr, executed over four to five years) and onshore grids (Rs15,800 cr): order book Rs1.47 lakh cr, 4.2x FY26 revenue. Q1FY27 revenue -11%: supply-chain disruption through the Strait of Hormuz delayed material for the Gulf solar jobs. +8% in FY27E (recovery in the second half), +26% and +20% as offshore wind fabrication starts to bill.",
+   "_marginWhy": "-11.7% (FY23), 4.1%, 6.1%, 6.9% (FY26); Q1FY27 6.0% (6.1%). Management says offshore wind margins should be better than Middle East EPC. 6.5%, 7.0%, 7.2%."
+  },
+  {
+   "key": "mp",
+   "name": "Manufacturing & Precision",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 18313,
+   "growth": [
+    14,
+    15,
+    14
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    16.5,
+    16.8,
+    16.8
+   ],
+   "hist": {
+    "driver": "mpRev",
+    "revenue": "mpRev",
+    "adjEbitda": "mpEbitda"
+   },
+   "_why": "Heavy engineering, defence and precision engineering (PES order book Rs20,700 cr of the segment's Rs42,400 cr), plus the new electronics businesses. Revenue +33% in FY26, +9% in Q1FY27. +14-15% a year on the order book (2.3x revenue); large defence programmes (AMCA, remotely piloted aircraft) are still in bidding and not assumed.",
+   "_marginWhy": "18.1% (FY22), 16.4%, 15.9%, 17.8%, 17.8% (FY26); Q1FY27 15.2% (17.4%) on job mix. 16.5% in FY27E, 16.8% after."
+  },
+  {
+   "key": "tps",
+   "name": "Technology Products & Services",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 53671,
+   "growth": [
+    13,
+    8.9,
+    9
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    19.4,
+    19.4,
+    19.5
+   ],
+   "hist": {
+    "driver": "tpsRev",
+    "revenue": "tpsRev",
+    "adjEbitda": "tpsEbitda"
+   },
+   "_why": "LTIMindtree and L&T Technology Services (together Rs53,304 cr of the segment's Rs53,671 cr in FY26) plus the group's own digital platforms, data centres and semiconductor design. We take revenue from our own LTM and LTTS models (Rs60,153 cr, Rs65,322 cr, Rs71,094 cr) and add Rs500-900 cr for the other units: +13.0%, +8.9%, +9.0%. Q1FY27 +15% (weaker rupee).",
+   "_marginWhy": "22.6% (FY22), 20.2%, 20.1%, 19.4%, 19.4% (FY26); Q1FY27 19.2% (19.5%). Held at 19.4-19.5%: our LTM and LTTS models have flat to slightly higher margins, offset by start-up losses in data centres and semiconductors."
+  },
+  {
+   "key": "fs",
+   "name": "Financial Services",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (after finance cost)",
+   "base": 17283,
+   "growth": [
+    24.8,
+    20.5,
+    20.6
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    25.5,
+    24.6,
+    25.5
+   ],
+   "hist": {
+    "driver": "fsRev",
+    "revenue": "fsRev",
+    "adjEbitda": "fsEbitda"
+   },
+   "_why": "L&T Finance (66%). Revenue grows with our LTF model's income (+24.8%, +20.5%, +20.6%); Q1FY27 +27%. Management targets loan growth above 20% a year to FY31.",
+   "_marginWhy": "Segment EBITDA is after the lender's interest cost: 13.1% (FY22), 18.9%, 24.0%, 23.9%, 24.5% (FY26); Q1FY27 25.8%. We use our LTF model's pre-tax profit plus depreciation as a share of income (24.5%, 23.6%, 24.5%) plus the one point by which the segment margin exceeded that measure in FY26."
+  },
+  {
+   "key": "realty",
+   "name": "Realty",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2716,
+   "growth": [
+    40,
+    25,
+    25
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    40,
+    40,
+    40
+   ],
+   "hist": {
+    "driver": "realtyRev",
+    "revenue": "realtyRev",
+    "adjEbitda": "realtyEbitda"
+   },
+   "_why": "Pre-sales were Rs9,400 cr in FY26 against revenue of Rs2,716 cr, and the order book (sold, not yet recognised) is Rs17,300 cr; Q1FY27 revenue Rs1,009 cr (Rs457 cr). Revenue is recognised on completion, so it is lumpy: +40%, +25%, +25%.",
+   "_marginWhy": "34.6-48.9% in FY22-26 (helped by commercial property sales); Q1FY27 36.9%. 40%."
+  },
+  {
+   "key": "dev",
+   "name": "Development Projects",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 5117,
+   "growth": [
+    -78.5,
+    -95.5,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    11.5,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "devRev",
+    "revenue": "devRev",
+    "adjEbitda": "devEbitda"
+   },
+   "_why": "The segment is being wound down: Nabha Power was sold to Torrent Power on 25-Jun-2026 and Hyderabad Metro was consolidated only to 30-Apr-2026 (share purchase agreement with the Telangana government's company, 29-Apr-2026). FY27E is the Q1FY27 revenue of Rs1,074 cr plus a small residual; about Rs50 cr a year after.",
+   "_marginWhy": "Q1FY27 EBITDA Rs127 cr; nothing material after."
+  }
+ ],
+ "unallocated": [
+  -3185,
+  -5869,
+  -8032
+ ],
+ "_unallocatedWhy": "Bridge from segment EBITDA to Screener's operating profit, which (a) excludes other income, (b) adds back Financial Services' interest cost (Screener shows it in 'Interest') and (c) includes ~Rs200 cr of other differences. Unallocated = total other income - corporate EBITDA (other income booked at the corporate level, net of corporate costs) - Financial Services finance cost - 200. FY26 check: 5,761 - 1,920 - 6,995 - 199 = -3,353 = segment EBITDA 32,992 - Screener operating profit 36,345. FY27-29E: other income 8,400 / 7,800 / 8,000; corporate EBITDA at 31% of other income (33% in FY26, 29% in Q1FY27); Financial Services finance cost 8,781 / 11,051 / 13,352 (FY26 Rs6,995 cr grown with the interest expense in our LTF model). A negative number adds to EBITDA.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  7000,
+  9500,
+  11000
+ ],
+ "_capexWhy": "Lakshya 31 (5-May-2026) sets out about Rs42,400 cr of new investment over FY27-31: green hydrogen Rs15,000 cr, data centres Rs10,000 cr, industrial electronics Rs5,000 cr, hydrocarbon yard and shipbuilding Rs5,000 cr, realty Rs4,400 cr, semiconductors Rs3,000 cr, on top of ~Rs4,500 cr a year of routine capex across the group. We phase it Rs7,000 / 9,500 / 11,000 cr.",
+ "depRateOnGrossBlock": 7.2,
+ "_depWhy": "FY26 depreciation Rs4,365 cr (8.4% of average gross block) included ~Rs300 cr on the Hyderabad Metro and Nabha's plant; Q1FY27 Rs1,032 cr with one month of the metro. 7.2% gives ~Rs4,100 cr in FY27E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is cash + investments - all borrowings, which is negative because L&T Finance's borrowings (Rs1.15 lakh cr) are consolidated; so other income is entered directly below.",
+ "otherIncome": [
+  8400,
+  7800,
+  8000
+ ],
+ "_otherIncomeWhy": "Company-basis other income was Rs5,761 cr in FY26 on group cash and current investments of Rs80,400 cr at Mar-2026 (Rs85,100 cr at Jun-2026): about 70% is treasury income at the parent, 20% from the listed subsidiaries and the rest sits in project EBITDA (28-Jul-2026 call). Q1FY27 was Rs2,377 cr (+75%) on larger group surpluses and yields that management puts 1.5-2.5 points above the market; it said the level is a reasonable assumption for the next one or two quarters but that it 'would be unfair to say this is the new norm' because the cash will be drawn down for the Lakshya 31 investments. Build for FY27E: Q1 Rs2,377 cr + Rs2,200 cr + Rs2,000 cr + Rs1,800 cr = ~Rs8,400 cr (about 9% on average liquid funds of ~Rs88,000 cr plus ~Rs500 cr of other items); Rs7,800 cr and Rs8,000 cr after (about 8% on liquid funds that grow slowly as capex and dividends absorb cash flow).",
+ "interest": [
+  10961,
+  13101,
+  15402
+ ],
+ "_interestWhy": "Screener's interest = Financial Services finance cost (8,781 / 11,051 / 13,352) + the rest of the group's finance cost + ~200 of other items. The rest of the group paid Rs2,862 cr in FY26 including Hyderabad Metro (borrowings of Rs16,622 cr, deconsolidated from 1-May-2026) and Nabha; Q1FY27 was Rs540 cr. We assume Rs1,980 cr in FY27E and Rs1,850 cr a year after.",
+ "taxRate": [
+  39.8922,
+  37.4035,
+  36.2325
+ ],
+ "_taxWhy": "Combined rate for tax AND minority interests (the engine has no minority line): solved by LT.mult.js so that engine PAT equals the bottom-up build in coreBuild. FY26: tax 26% of PBT, and minorities took a further 16% of profit after tax (LTIMindtree 31.5%, LTTS 26.5%, L&T Finance 34% held by others).",
+ "payout": [
+  32,
+  32,
+  32
+ ],
+ "_payoutWhy": "FY26 dividend Rs38 a share = 32% of reported EPS (30% of EPS before exceptional items); Rs34 in FY25 (31%).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.833,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 12.5,
+  "fadeCapexPctTo": 2.5,
+  "depPctOfSales": 1.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at one rate; beta 0.833 gives 11.5%, our WACC for a group that consolidates a lender (cost of equity ~12.5%).",
+  "_tgWhy": "Nominal India and Gulf capital spending: 5.5%.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~13% to 8% over 15 years (Lakshya 31 targets 12-15% a year to FY31).",
+  "_fadeMarginWhy": "Screener-basis operating margin (12.7% FY26) held near 12.5%.",
+  "_fadeCapexWhy": "Capex ~2.5% of revenue in the long run (1.7% in FY26, rising with the Lakshya 31 investments)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The West Asia conflict eases by early 2027, Gulf hydrocarbon and solar jobs catch up, domestic ordering stays strong and project margins move above 8%: project revenue grows about three points a year faster and segment margins are 0.5 points higher. The core multiple is the upper quartile of its own history.",
+   "fadeMarginTo": 13.5,
+   "segments": {
+    "iu": {
+     "growthDelta": 3,
+     "marginDelta": 0.5
+    },
+    "econv": {
+     "growthDelta": 3,
+     "marginDelta": 0.5
+    },
+    "egreen": {
+     "growthDelta": 3,
+     "marginDelta": 0.5
+    },
+    "mp": {
+     "growthDelta": 3,
+     "marginDelta": 0.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The conflict drags into FY28: Gulf execution slips, extension costs are not fully recovered on fixed-price jobs, and domestic public ordering slows. Project revenue grows about four points a year slower and segment margins are 0.7 points lower. The core multiple is the lower quartile of its own history.",
+   "fadeMarginTo": 11.5,
+   "segments": {
+    "iu": {
+     "growthDelta": -4,
+     "marginDelta": -0.7
+    },
+    "econv": {
+     "growthDelta": -4,
+     "marginDelta": -0.7
+    },
+    "egreen": {
+     "growthDelta": -4,
+     "marginDelta": -0.7
+    },
+    "mp": {
+     "growthDelta": -4,
+     "marginDelta": -0.7
+    }
+   }
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "SOTP (core P/E + listed subsidiaries)",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 23.23,
+      "bull": 26.28,
+      "bear": 18.47
+     },
+     "why": "How the street values L&T: the core engineering and construction business on P/E plus the stakes in LTIMindtree, L&T Technology Services and L&T Finance at market value less a holding discount (Motilal Oswal, JM Financial, ICICI Direct, Prabhudas Lilladher, LKP, July 2026). Our core multiple is the stock's own one-year-forward core P/E median since Apr-2021 x the capital-goods peers' five-year move; the stakes are at the 30-Sep-2026 close less 20%. The engine cannot add a listed stake to a P/E, so the sum is carried as an implied multiple of consolidated Sep-28E EPS (written by LT.mult.js)."
+    },
+    {
+     "key": "pecons",
+     "name": "Consolidated P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 25.5,
+      "bull": 30,
+      "bear": 22.5
+     },
+     "why": "The plain consolidated one-year-forward P/E: own median since Apr-2021 x the same peer move. It values the subsidiaries' earnings at L&T's multiple instead of at their own market prices."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests cash-flow support: 15-year FCFF of the consolidated group at 11.5%, terminal growth 5.5%, less net debt including L&T Finance's borrowings. Weak for a group that consolidates a lender: the engine treats the growth of the loan book as working capital."
+    }
+   ]
+  }
+ },
+ "coreBuild": {
+  "_why": "Bottom-up profit attributable to L&T's shareholders (Rs crore), used by LT.mult.js to set the combined tax-and-minority rate. Core = Projects & Manufacturing + Realty + Development Projects + corporate, i.e. everything except L&T's share of the three listed subsidiaries. Core profit = [core segment EBITDA + corporate EBITDA - core depreciation - core finance cost] x (1 - tax) - minorities in core + share of joint ventures - the gap between the Technology segment's profit and L&T's share of LTIMindtree and LTTS (start-up losses in data centres, semiconductors and digital platforms, and consolidation entries) - one-offs. Calibration on FY26: (16,141 + 1,328 + 861 + 1,920 - 2,444 - 2,862) x (1 - 23.5%) - 54 - 162 - 768 = Rs10,448 cr = recurring profit Rs17,238 cr less L&T's share of the three subsidiaries' profit before their labour-code charges (Rs6,790 cr).",
+  "corpShareOfOtherIncome": 31,
+  "coreDep": [
+   2300,
+   2600,
+   2950
+  ],
+  "_coreDepWhy": "FY26: group depreciation Rs4,365 cr less LTIMindtree, LTTS and L&T Finance = ~Rs2,444 cr, including ~Rs300 cr on the Hyderabad Metro (gone from May-2026). Rises with the Lakshya 31 capex.",
+  "coreFinance": [
+   1980,
+   1850,
+   1850
+  ],
+  "taxRate": [
+   24,
+   24,
+   24
+  ],
+  "_taxWhy": "FY26 calibration gives 23.5% (dividends from subsidiaries are passed on to L&T's own shareholders and so are deductible; treasury gains taxed below the headline rate). We use 24%.",
+  "minorities": [
+   60,
+   60,
+   60
+  ],
+  "jv": [
+   -100,
+   -50,
+   0
+  ],
+  "_jvWhy": "Share of joint ventures was a loss of Rs206 cr in FY26 (CarbonLite's boiler and turbine JVs Rs129 cr); we assume it narrows as the thermal order book is executed.",
+  "tpsOther": [
+   -650,
+   -700,
+   -700
+  ],
+  "_tpsOtherWhy": "FY26: Technology segment recurring profit Rs4,034 cr vs L&T's share of LTIMindtree and LTTS before labour-code charges Rs4,802 cr = -Rs768 cr; Q1FY27 about -Rs125 cr. Data-centre and semiconductor losses continue while they scale up.",
+  "oneOff": [
+   -110,
+   0,
+   0
+  ],
+  "_oneOffWhy": "Capital-gains tax of ~Rs110 cr on the Nabha Power sale, booked in Q1FY27 (28-Jul-2026 call)."
+ },
+ "sotpParts": {
+  "_why": "Listed subsidiaries: shares held by L&T at 31-Mar-2026 (FY26 annual report, investments note) and NSE closes on 30-Sep-2026 (data/market/closes). Valued at market less 20% (PLAYBOOK 7c: listed stakes inside an operating company's SOTP). Our own targets (published by Team A) are used only for a sensitivity row.",
+  "discount": 20,
+  "stakes": {
+   "LTM": {
+    "name": "LTIMindtree",
+    "sharesHeldCr": 20.3169279,
+    "close30Sep": 4045,
+    "ourTarget": 5100,
+    "ourRating": "BUY",
+    "pctHeld": 68.49,
+    "fy26ExcShare": 0
+   },
+   "LTTS": {
+    "name": "L&T Technology Services",
+    "sharesHeldCr": 7.7986899,
+    "close30Sep": 3228.6,
+    "ourTarget": 3720,
+    "ourRating": "BUY",
+    "pctHeld": 73.52,
+    "fy26ExcShare": 0
+   },
+   "LTF": {
+    "name": "L&T Finance",
+    "sharesHeldCr": 165.2530125,
+    "close30Sep": 265,
+    "ourTarget": 235,
+    "ourRating": "SELL",
+    "pctHeld": 65.96,
+    "fy26ExcShare": 0
+   }
+  },
+  "fy26SubsExceptionalShare": 443,
+  "_excWhy": "L&T's share of the labour-code charges booked by the subsidiaries in FY26 (Technology Rs422 cr, Financial Services Rs21 cr; Q4FY26 presentation, PAT bridge). Added back so that FY26 core EPS is before exceptional items on both sides."
+ }
+}

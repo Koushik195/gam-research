@@ -1,0 +1,240 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for InterGlobe Aviation (IndiGo), consolidated, Rs crore; FY26 = base year. One segment (airline). The segment's 'EBITDA' is EBITDA BEFORE FOREIGN EXCHANGE: Screener's operating profit (after aircraft and engine rentals, before other income) with the foreign-exchange loss in expenses added back. The assumed forex loss is charged in the 'unallocated' line, so model EBITDA, profit and EPS are on the reported (Screener) basis. Revenue = capacity (ASK) x revenue per ASK; EBITDA before forex = revenue less fuel and non-fuel costs per ASK (businessLines and costBuild, checked in INDIGO.ctx.js). Lease liabilities are in Screener borrowings, so the model's net treasury is net of them.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "segments": [
+  {
+   "key": "airline",
+   "name": "Airline (air transportation)",
+   "driverLabel": "Revenue",
+   "base": 84962,
+   "growth": [
+    18.65,
+    10.88,
+    14
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    18.545,
+    23.589,
+    24.129
+   ],
+   "marginLabel": "EBITDA before foreign exchange (after aircraft rentals, before other income)",
+   "hist": {
+    "driver": "revenue",
+    "revenue": "revenue",
+    "adjEbitda": "exFxEbitda"
+   },
+   "_why": "Revenue = ASK x revenue per ASK. FY26 ASK 172.4 bn (+9.5%), revenue per ASK Rs4.93 (-4.0%). FY27E: ASK +5% (Q1 +2.9%, Q2 guided flattish, single-digit guidance for the year, so about +8-9% in H2 as international capacity returns); revenue per ASK +13% (Q1 +16.6% with yields +21.3%; Q2 PRASK guided above +25%; H2 fares ease as fuel normalises). FY28E: ASK +12% (guidance: early double-digit to mid-teens growth FY28-30; c.300 bn ASK by FY30 needs 15% a year from our FY27E), revenue per ASK -1% as the fuel surcharge unwinds. FY29E: ASK +14%, revenue per ASK flat. Growth 18.65% / 10.88% / 14.0% (FY27E revenue Rs100,807 cr: Motilal Oswal Rs102,250 cr; SBICAP consensus Rs99,161 cr).",
+   "_marginWhy": "EBITDA before forex was 24.8% (FY24), 24.4% (FY25) and 24.7% (FY26) of revenue: stable once the forex line is taken out. Q1FY27 fell to 13.6% (Rs3,350 cr) because fuel per ASK went from Rs1.38 to Rs2.49 (West Asia conflict; Brent +50%, Singapore jet fuel +120%). FY27E 18.5%: fuel per ASK Rs2.12 for the year (+44%; Q1 Rs2.49, easing after the peace deal reported in June) and non-fuel cost per ASK +8% (CASK ex fuel ex forex guided up 'on the higher side of the single digit'; rupee ~11% weaker). FY28E 23.6% and FY29E 24.1%: fuel per ASK Rs1.70 and Rs1.62 (still 10-15% above FY26: crack spreads stay higher than before the conflict), non-fuel cost per ASK +4% and +2% (fewer damp leases and groundings, more owned aircraft, scale). Margins are the output of costBuild to three decimals."
+  }
+ ],
+ "unallocated": [
+  1600,
+  1600,
+  1600
+ ],
+ "_unallocLabel": "Foreign-exchange loss on dollar liabilities (assumed)",
+ "_unallocWhy": "The 'Foreign exchange (gain)/loss' line in expenses was Rs941 cr (FY22), Rs2,960 cr (FY23), Rs717 cr (FY24), Rs1,618 cr (FY25), Rs8,976 cr (FY26: rupee from 85.50 to 94.56) and Rs83 cr in Q1FY27. It is mostly the revaluation of dollar lease liabilities. We charge the FY22-26 median, Rs1,600 cr (rounded) a year: about Rs2 of rupee depreciation a year at management's sensitivity of Rs800-900 cr per rupee (Motilal Oswal, 28-Aug-2026). It is cost in the model's EBITDA, EPS and DCF, but not in the primary valuation, because the same depreciation raises the lease liabilities already counted in enterprise value.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based pay is inside EBITDA; the array is kept at zero for the Excel model.",
+ "businessLines": {
+  "_why": "FY26 (AR FY26 p.43, Q4FY26 presentation): ASK 172,443 mn, revenue from operations Rs84,962 cr, so revenue per ASK Rs4.927.",
+  "fy26": {
+   "askBn": 172.443,
+   "revenue": 84962
+  },
+  "askGrowth": [
+   5,
+   12,
+   14
+  ],
+  "revPerAskGrowth": [
+   13,
+   -1,
+   0
+  ]
+ },
+ "costBuild": {
+  "_why": "Costs before forex, depreciation and interest per ASK: FY26 Rs3.708 = fuel Rs1.472 (Rs25,389 cr) + non-fuel Rs2.236 (rentals, maintenance, staff, airport, distribution and other, net of finance income not included). Fuel per ASK is an input; non-fuel cost per ASK grows by the rates given.",
+  "fuelPerAskFy26": 1.4723,
+  "nonFuelPerAskFy26": 2.2361,
+  "fuelPerAsk": [
+   2.12,
+   1.7,
+   1.62
+  ],
+  "nonFuelGrowth": [
+   8,
+   4,
+   2
+  ]
+ },
+ "capex": [
+  17000,
+  24000,
+  28000
+ ],
+ "_capexWhy": "Engine capex = net additions to the gross block including right-of-use assets (new leases less leases ended), because lease liabilities sit in the model's net debt (PVR INOX / MEDPLUS treatment). The gross block rose Rs22,264 cr in FY25 and Rs15,360 cr in FY26 (fleet +7 aircraft; owned aircraft from 8 to 36 via the GIFT City entity). FY27E Rs17,000 cr (fleet broadly flat to Mar-27: 432 in June, damp leases being returned; 13 deliveries and 4 engines bought in Q1; land for the campus); FY28E Rs24,000 cr and FY29E Rs28,000 cr for 12-14% capacity growth with more ownership (USD 450 mn finance-lease prepayment approved May-2026).",
+ "depRateOnGrossBlock": 11.3,
+ "_depWhy": "FY26 depreciation Rs10,808 cr = 12.3% of the average gross block (incl. right-of-use assets); Q1FY27 Rs2,970 cr (Rs11,880 cr annualised). 11.3% gives FY27E Rs11,733 cr. The engine never retires assets, so depreciation then rises ~20% a year (Rs14,049 cr, Rs16,987 cr), above the 12-14% fleet growth: a conservative bias in EPS, none in the EV/EBITDA target.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "otherIncome": [
+  4150,
+  4400,
+  4800
+ ],
+ "_treasuryWhy": "The model's net treasury is negative (borrowings incl. lease liabilities Rs77,749 cr against cash and investments of Rs51,674 cr at Mar-2026), so no yield is applied; interest on the gross cash is in the fixed other income.",
+ "_otherIncomeWhy": "Company other income was Rs4,551.5 cr in FY26: finance income on cash Rs3,530 cr, forex hedging gain Rs876 cr and other Rs145 cr; Screener's Rs2,755 cr nets the exceptional items (Rs1,796 cr). Q1FY27 Rs1,030 cr (finance income Rs1,004 cr; hedging loss about Rs150 cr). FY27E Rs4,150 cr (Q1 run-rate of finance income, Rs4,017 cr, plus other), FY28E Rs4,400 cr and FY29E Rs4,800 cr as gross cash grows with the business. No hedging gains or exceptional items are forecast.",
+ "interest": [
+  6500,
+  7100,
+  7900
+ ],
+ "_interestLabel": "Finance cost (mostly interest on lease liabilities)",
+ "_interestWhy": "Finance cost Rs5,891 cr in FY26 (Screener Rs5,944 cr), Rs1,565 cr in Q1FY27 (Rs6,261 cr annualised) on total debt of Rs81,531 cr, of which lease liabilities Rs53,756 cr. Rs6,500 / 7,100 / 7,900 cr: the lease book grows with the fleet (12-14% from FY28E), partly offset by owned aircraft (Motilal Oswal assumes Rs6,620 cr for FY27E).",
+ "taxRate": [
+  5,
+  15,
+  25.2
+ ],
+ "_taxWhy": "No current tax was charged in FY26 (loss); the Rs433 cr consolidated tax charge was mostly the write-off of a Rs419 cr deferred tax asset. Deferred tax was not recognised on Rs13,024 cr of carried-forward losses and unabsorbed depreciation at Mar-2026 (AR FY26 note 22), so FY27-28 profits are largely sheltered: 5% and 15%, rising to the 25.2% corporate rate in FY29E. Brokers use 12% / 20% (Motilal Oswal) and 15% / 25.2% (Emkay) for FY27E / FY28E.",
+ "payout": [
+  0,
+  5,
+  5
+ ],
+ "_payoutWhy": "Rs10 a share for FY25 (5.3% payout); nothing for FY26 (loss). We assume none for FY27E and a 5% payout from FY28E.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.95,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 21,
+  "fadeCapexPctTo": 15,
+  "depPctOfSales": 12,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Beta 0.95 gives 12.2%, which we use as the discount rate: cost of equity about 13.1% (beta 1.1) with net debt incl. leases at about 12% of enterprise value at an after-tax cost of about 6.5%. The engine discounts at one rate, so beta is set to land on that rate (PLAYBOOK section 7).",
+  "_tgWhy": "5.5%: Indian air travel is under-penetrated and the company guides to double by FY30, but airline returns are capped by competition, fuel and the rupee.",
+  "_fadeWhy": "Revenue growth fades from 14% (FY29E) to 6%; reported EBITDA margin (after the assumed forex loss) from 22.9% to 21% (FY24 23.7%, FY25 22.4%, FY26 14.2%); capex incl. new leases from 22% to 15% of revenue with depreciation at 12% (FY26 12.7%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Fuel returns to pre-conflict levels within a year while fares hold, P&W groundings fall below 30, international and widebody routes fill quickly, and the rupee is stable (forex losses small).",
+   "segments": {
+    "airline": {
+     "growthDelta": 2,
+     "marginDelta": 1.5
+    }
+   },
+   "fadeMarginTo": 22.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Fuel stays high and fares cannot cover it, Air India and Akasa add capacity faster than demand, groundings persist and the rupee keeps falling; the margin before forex stays about 3 points below its FY24-26 level.",
+   "segments": {
+    "airline": {
+     "growthDelta": -3,
+     "marginDelta": -3
+    }
+   },
+   "fadeMarginTo": 18
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Airline EBITDA before forex at the derived EV/EBITDA",
+    "seg": "airline",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA before foreign exchange (1/2 FY28E + 1/2 FY29E) x EV/EBITDA",
+    "multiple": {
+     "base": 8,
+     "bull": 10,
+     "bear": 6.5
+    },
+    "note": "Leases are debt (in net debt below); EBITDA is after aircraft rentals and before the forex revaluation of dollar liabilities. Multiple derived in the valuation chapter and set by INDIGO.val.js."
+   },
+   {
+    "name": "Net debt incl. lease liabilities at Sep-28E (model)",
+    "netCash": true,
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "1/2 Mar-28E + 1/2 Mar-29E",
+    "note": "Model: cash, deposits and investments (incl. restricted cash) less borrowings and lease liabilities. Mar-26: Rs51,674 cr - Rs77,749 cr."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA before forex",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Primary: the brokers that disclose an EV method value IndiGo on EV/EBITDA or EV/EBITDAR on FY28E with lease liabilities in net debt (Anand Rathi 9.5x EBITDA, Motilal Oswal 10x EBITDAR, PL Capital 9x EBITDAR). EBITDA is taken before the forex revaluation (the brokers forecast none). Multiple derived from the stock's own forward EV/EBITDA since April 2023 and the infrastructure-asset set's move over the same window."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA, reported (forex in EBITDA)",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 11.5,
+      "bull": 13.5,
+      "bear": 7
+     },
+     "why": "Cross-check: reported EBITDA (after the forex line, as Screener shows it) with the same net debt, at a multiple derived the same way on that basis."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF (new leases treated as capex, lease liabilities as debt), discount rate 12.2%, terminal growth 5.5%."
+    }
+   ]
+  }
+ }
+}

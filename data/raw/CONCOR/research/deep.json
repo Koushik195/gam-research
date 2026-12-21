@@ -1,0 +1,68 @@
+{
+ "symbol": "CONCOR",
+ "asOf": "2026-09-30",
+ "industry": {
+  "summary": "Rail container logistics: CONCOR moves EXIM boxes between gateway ports (JNPT, Mundra, Pipavav, Chennai, Visakhapatnam, Kolkata) and inland container depots (ICDs), and domestic boxes between industrial clusters, renting haulage from Indian Railways and earning on the rail leg plus terminal handling, storage, first/last-mile trucking and warehousing. Private container train operators compete for the same rail paths and the same customers; road trucks compete on every lane shorter than ~700-800 km.",
+  "railShare": "Rail carries a minority of port containers: the JNPT rail coefficient was 15.1% in FY26 (Mundra 24.6%, Pipavav 57.5%); management wants ~30% at JNPT within three years now that the Western Dedicated Freight Corridor reaches JNPT (from 20-Jun-2026), JM Financial thinks 22-24% is realistic.",
+  "dfc": "The Western DFC (Dadri-JNPT) allows double-stack container trains on the whole route from June 2026; Railways charge 50% haulage for the upper-deck box, so double-stacking lowers cost per TEU. Inland points off the DFC (Nagpur, Hyderabad, Bengaluru) cannot run double-stack to JNPT.",
+  "src": "q4call (26-May-2026, published 3-Jun-2026); MOSL 27-Jul-2026; JM Financial 12-Nov-2025",
+  "published": "2026-07-27"
+ },
+ "peers": {
+  "set": ["BLUEDART", "TCI", "VRLLOG", "TCIEXP", "DELHIVERY", "MAHLOG", "ALLCARGO"],
+  "used": ["BLUEDART", "TCI", "VRLLOG"],
+  "excluded": {
+   "CONCOR": "The company itself (a company cannot be its own sector).",
+   "TCIEXP": "Screener's P/E and EV/EBITDA series blank before 26-May-2023: no five-year median (BLUEDART.ctx.js; NESTLEIND precedent). Sensitivity row.",
+   "DELHIVERY": "Loss-making FY21-24, listed May-2022, trailing P/E up to 922x inside the window (BLUEDART.ctx.js).",
+   "MAHLOG": "Losses in FY24-25; trailing P/E up to 663x (BLUEDART.ctx.js).",
+   "ALLCARGO": "Distorted: EPS Rs9.4 (FY22) to Rs0.05 (FY26) (BLUEDART.ctx.js).",
+   "GATI": "No Screener page (BLUEDART.ctx.js)."
+  },
+  "note": "Base set = the settled LOGISTICS set at the top of BLUEDART.ctx.js (BLUEDART, TCI, VRLLOG with CONCOR; CONCOR leaves itself out and Blue Dart, now published, comes in). Brokers place CONCOR in logistics: Motilal Oswal files it under 'Sector: Logistics', JM Financial and Elara under 'Ports and Logistics', and GAM's own primer under 'Logistics Solution Providers'. Three usable names, so no widening. Sensitivity sets: the railway PSUs of TITAGARH.ctx.js / RVNL.ctx.js / RITES.ctx.js (RITES, IRCON, RVNL, RAILTEL; CONCOR is in that index), the infrastructure-asset set at the top of ADANIPORTS.ctx.js (ADANIPORTS, GPPL + ten power names, without CONCOR), the natural ports sub-set (ADANIPORTS, GPPL), and logistics plus ports (the brokers' 'ports and logistics' grouping).",
+  "sensitivitySets": { "rail": ["RITES", "IRCON", "RVNL", "RAILTEL"], "infra": ["ADANIPORTS", "GPPL", "NTPC", "POWERGRID", "TATAPOWER", "JSWENERGY", "NHPC", "TORNTPOWER", "NLCINDIA", "SJVN", "CESC", "NAVA"], "ports": ["ADANIPORTS", "GPPL"], "portsLogistics": ["BLUEDART", "TCI", "VRLLOG", "ADANIPORTS", "GPPL"] }
+ },
+ "street": {
+  "methodSummary": "Of the four targets standing on 30-Sep-2026, Motilal Oswal values CONCOR on EV/EBITDA (16x FY28E), Elara on P/E (30x FY28E), JM Financial on a DCF, and Jefferies' method was not reported. Motilal Oswal is the only note published after the Q1FY27 results that we could read. With no majority, we use EV/EBITDA, the method of the latest note and of the settled logistics set (BLUEDART), and because CONCOR's lease liabilities and large cash make enterprise value the cleaner yardstick; P/E (Elara) and DCF (JM) are cross-checks.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-07-27", "rating": "Buy", "tp": 590, "method": "EV/EBITDA", "multiple": "16x", "on": "FY28E (standalone)", "eps": { "FY27E": 17.0, "FY28E": 21.3 }, "revenue": { "FY27E": 9511.7, "FY28E": 11287.1 }, "ebitda": { "FY27E": 2038.8, "FY28E": 2515.9 }, "ebitdaMarginPct": { "FY27E": 21.4, "FY28E": 22.3 }, "thesis": "Muted Q1 (revenue flat, EBITDA 10% below estimate, realisations at a 15-year low); DFC commissioning to drive volumes; estimates largely kept; revenue/EBITDA CAGR 8%/9% FY26-28. TP cut from Rs600 (6-May-2026).", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/96461d6b_CCRI-20260727-MOFSL-RU-PG010.pdf", "published": "2026-07-27" },
+   { "broker": "Jefferies", "date": "2026-06-22", "rating": "Buy", "tp": 600, "method": "n.d.", "thesis": "Negatives priced in; stock about one standard deviation below its historical valuation; WDFC-JNPT link to lift volumes (10% CAGR FY26-30) and EBITDA (16% CAGR); a weak June quarter expected. Read only through a press report.", "src": "https://www.businesstoday.in/markets/stocks/story/concor-shares-set-for-upside-despite-weak-q1-expectations-says-jefferies-538493-2026-06-22", "published": "2026-06-22", "pressOnly": true },
+   { "broker": "Elara Securities", "date": "2026-05-26", "rating": "Accumulate", "tp": 520, "method": "P/E", "multiple": "30x", "on": "FY28E", "eps": { "FY27E": 15.7, "FY28E": 17.4, "FY29E": 20.3 }, "revenue": { "FY27E": 9801.2, "FY28E": 10902.0, "FY29E": 12128.5 }, "ebitdaMarginPct": { "FY27E": 21.2, "FY28E": 21.7, "FY29E": 22.5 }, "thesis": "Transition phase: weak Q4 on geopolitics, weak domestic cargo and shorter leads; WDFC-JNPT from June to drive a road-to-rail shift; conservative on volumes (EXIM 8%, domestic 11% in FY29E); FY27-28E earnings cut 12.5-13%; TP cut from Rs599.", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/7deb1a24_CONCOR - Elara Securities - 26 May 2026.pdf", "published": "2026-05-26" },
+   { "broker": "JM Financial", "date": "2026-05-25", "rating": "Add", "tp": 495, "method": "DCF", "multiple": "DCF (10-year G-sec 7%)", "on": "core business", "thesis": "Q4 miss on domestic margin (0.2% EBIT); volume uptick expected from 2QFY27 with WDFC; truck rates up ~6% may help rail. Earlier (Nov-2025, Reduce Rs520): well-funded private operators' pricing to weigh on CONCOR's pricing, EXIM margin and share; rail share at JNPT capped at 22-24%.", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-05/17797783670.65801100.pdf", "published": "2026-05-25" },
+   { "broker": "ICICI Securities", "date": "2025-11-13", "rating": "Buy", "tp": 682, "pre": true, "stale": true, "method": "n.d.", "thesis": "Q2FY26 EBITDA ahead of consensus; 13% FY26 volume guidance kept. No later note found; it predates the Q3, Q4 and Q1 results that led every other broker to cut, so it is not counted (Trendlyne listing only).", "src": "https://trendlyne.com/posts/5420164/ebitda-ahead-of-consensus-co-maintains-volume-growth-guidance-of-13-for-fy26", "published": "2025-11-13" },
+   { "broker": "Motilal Oswal", "date": "2026-05-26", "rating": "Buy", "tp": 560, "pre": true, "method": "EV/EBITDA", "thesis": "Weak 4Q; realisations and margins under pressure (superseded by 27-Jul-2026).", "src": "https://trendlyne.com/posts/5667753/weak-4q-realizations-and-margins-remain-under-pressure", "published": "2026-05-26" }
+  ]
+ },
+ "consensus": { "note": "Trendlyne and S&P Global (stockanalysis.com) consensus pages could only be read in their post-as-of state (Nov/Dec-2026), so they are not used. The street median is the four standing targets (Motilal Oswal, Jefferies, Elara, JM Financial).", "medianTp": 555 },
+ "ownership": { "asOf": "Jun-2026", "categories": { "promoters": 54.8, "fii": 7.85, "dii": 29.85, "public": 7.49 }, "promoters": "President of India through the Ministry of Railways: 54.80%; no pledge", "trend": "Foreign investors fell from 19.6% (Dec-2023) to 7.85% (Jun-2026) while domestic institutions rose from 22.8% to 29.9% and retail holders from ~1.2 lakh to ~3.6 lakh.", "named": null, "src": "Screener.in shareholding (BSE pattern, Jun-2026); MOSL 27-Jul-2026 shareholding table" },
+ "stockEvents": [
+  { "date": "2024-06", "what": "Since June 2024 the stock has underperformed the Nifty by ~50% since June 2024 (Jefferies via Business Today, 22-Jun-2026)" },
+  { "date": "2024-07-25", "what": "Strategic sale reported shelved (Informist)" },
+  { "date": "2025-07-07", "what": "1:4 bonus allotted" },
+  { "date": "2026-03-27", "what": "Deepest weekly close below the all-time high (about −52%; Screener weekly series)" },
+  { "date": "2026-06-20", "what": "WDFC connectivity to JNPT commissioned" },
+  { "date": "2026-07-24", "what": "Q1FY27 results: revenue flat, EBITDA +2-3%; shares rose ~6% on volume growth (Bajaj Broking report)" }
+ ],
+ "moat": { "verdict": "Narrow and narrowing: CONCOR still owns the densest inland terminal network, a 54-55% share of rail containers and a cash-rich balance sheet, but private operators have cut its share at Mundra (35.4% in FY26) and its realisations have fallen for three years. It is a scale advantage, not a monopoly." },
+ "critiques": [
+  "Volume growth has not reached revenue: handling grew ~9.6% in FY26 but revenue only 2.2%, as double-stacking, shorter leads and first/last-mile mix lowered revenue per TEU (management, 26-May-2026).",
+  "Guidance credibility: FY26 total volume guidance was 13% (Nov-2025) and delivery 9.6%; FY27 guidance went from 9.5% (26-May) to 18% (27-Jul) after a +8.9% first quarter.",
+  "The land licence fee is booked on the company's own assessment and is 'not final'; Railways' divisions have raised higher demands, and contingent liabilities including LLF demands rose to Rs2,345 cr (Mar-26) from Rs1,348 cr (Mar-24).",
+  "Domestic EBIT margin was 0.2% in Q4FY26 and 5.0% for FY26; growth from bulk cement in tank containers is lower-yield traffic (JM Financial).",
+  "JNPT capacity: JM Financial notes JNPT handled ~4 mn TEU in H1FY26 against ~10 mn TEU annual capacity, limiting volume growth unless rail share rises."
+ ],
+ "governance": { "summary": "A Navratna CPSE run by the Ministry of Railways, which is also its supplier of haulage and its landlord. Directors, including independent directors, are appointed by the ministry; three independent directors left between Jan and Apr-2026 and one joined in Aug-2026. Statutory auditors are appointed by the CAG. No pledge, no promoter selling. Dividends follow DIPAM's CPSE guidelines (53.6% payout in FY26).", "src": "ar26", "published": "2026-09-03" },
+ "gaps": [
+  "The Q1FY27 call transcript (filed 3-Aug-2026 per Kalkine) and the Q1FY27 results filing were not located on BSE; Q1 facts come from Screener (consolidated), MOSL's 27-Jul-2026 note (standalone tables and call highlights) and Kalkine's summary of the transcript.",
+  "Quarterly segment data before Q1FY26 and FY21 volumes by segment were not collected; FY22 volumes are read from a rounded chart.",
+  "Named institutional holders at Jun-2026 were not read (no presentation slide); only category totals are used.",
+  "No broker note after Q1FY27 other than MOSL could be found; Jefferies (Jun-2026) is known only from a press report, ICICI Securities (Nov-2025) only from a Trendlyne listing.",
+  "FY29 consolidated revenue aspiration (Rs15,000 cr) is reported by MOSL from the call; the exact wording was not read.",
+  "Board composition compliance (independent-director count) after the 2026 departures was not checked against the corporate-governance report."
+ ],
+ "conflicts": [
+  "Q1FY27 EBITDA margin: Kalkine's summary of the call says 23.6% (company basis, which includes other income), MOSL 20.2% (standalone, before other income), Screener 20.6% (consolidated). We use Screener's basis.",
+  "Q1FY27 profit: Screener Rs269 cr consolidated; MOSL Rs277.7 cr standalone (+7.7%); a news page reports Rs272.5 cr. Different bases.",
+  "FY26 EPS: Screener Rs16.30, company Rs16.36 (consolidated, owners) and Rs16.04 (standalone)."
+ ]
+}

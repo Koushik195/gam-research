@@ -1,0 +1,86 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "themes": [
+   ["Gulf energy capital spending", "Supportive, with conflict risk", "The Middle East is 71% of the international order book (52% of the total). National oil companies and utilities are expanding gas, offshore and solar capacity; management expects more large awards in FY27. The West Asia conflict and the disruption of the Strait of Hormuz slowed material movement for solar jobs in Q1FY27"],
+   ["Domestic public capital spending", "Mixed", "Order prospects of ₹7.45 lakh cr in India for the rest of FY27; water projects were held back by Jal Jeevan Mission funding in FY26 and are restarting. Private orders (real estate, industry, power) are now close to 45% of domestic inflow"],
+   ["Thermal power and transmission revival", "Supportive", "CarbonLite (thermal EPC) holds an order book of ₹62,000 cr after years of no ordering; transmission orders are strong at home and in the Gulf"],
+   ["Offshore wind in Europe", "New", "₹56,800 cr of grid-connection platforms for a European operator, executed over four to five years: a new market with margins management expects to be above Gulf EPC"],
+   ["Fixed-price contracts and input costs", "Negative", "About half the order book is fixed-price; time extensions from the conflict carry costs that management expects, but cannot promise, to recover from clients"],
+   ["IT services demand", "Mixed", "LTIMindtree and LTTS supply about a quarter of recurring profit; both face slow discretionary spending and AI-led pricing pressure"]
+  ],
+  "src": "L&T AR FY26 (MD&A); Q4FY26 and Q1FY27 presentations and calls"
+ },
+ "peers": {
+  "used": ["CGPOWER", "THERMAX", "CUMMINSIND", "KPIL", "TRITURBINE"],
+  "construction": ["KPIL", "HGINFRA", "AHLUCONT", "NCC"],
+  "why": "Capital-goods set from the top of BHEL.ctx.js, less L&T itself. Chosen as the base before running the numbers because the brokers that cover L&T classify it as capital goods / industrials (Motilal Oswal, JM Financial, Prabhudas Lilladher, ICICI Direct) and compare it with engineering companies, and because the core business is as much energy EPC and manufacturing as civil construction. The construction set of NCC.ctx.js (less L&T, plus NCC) is the first sensitivity row.",
+  "excluded": {
+   "LT": "self",
+   "ABB": "Screener P/E series broken before Dec-2025 (BHEL.ctx.js)",
+   "SIEMENS": "energy demerger, 18-month period and a large one-off distort the EPS series (BHEL.ctx.js)",
+   "BHEL": "loss in FY21 and a trough in FY24 (BHEL.ctx.js)",
+   "KEC": "trough: FY23 EPS ₹6.85 against ₹21.5-22.0 (BHEL.ctx.js)",
+   "PNCINFRA": "FY26 profit carries a large one-off gain (NCC.ctx.js)",
+   "KNRCON": "trough: FY26 EPS less than half of FY25 (NCC.ctx.js)",
+   "AFCONS": "listed Nov-2024: no five-year history"
+  },
+  "src": "Screener.in data on file for each peer; exclusions as decided in BHEL.ctx.js and NCC.ctx.js"
+ },
+ "street": {
+  "summary": "Eight brokers had a target dated after the Q1FY27 results (28-Jul-2026) that we could verify: all rate the stock Buy or Outperform, targets ₹4,370-5,000, median ₹4,605. Every note whose method we saw is a sum of the parts: core E&C on 22.5-26x forward earnings plus the listed subsidiaries at market or target value less a 15-25% holding discount. Four older targets from May-2026 (Hold or Neutral, ₹3,800-4,450) were not seen updated and are left out of the median.",
+  "src": "Broker PDFs (ICICI Direct 29-Jul-2026; JM Financial 27-Jul-2026 via Business Standard), Motilal Oswal note via Investment Guru India (29-Jul-2026), DSIJ report summaries (PL 29-Jul, LKP 30-Jul), Patrika (29-Jul-2026) for Jefferies, CLSA and Goldman Sachs, Business Today (6-May-2026) for the May targets",
+  "brokers": [
+   {"broker": "Motilal Oswal", "date": "2026-07-28", "rating": "Buy", "tp": 4550, "current": true, "method": "SOTP", "multiple": "core 25x Sep-28E EPS; subsidiaries at a 25% holding discount", "thesis": "Order inflow and execution ahead in a hard quarter; core E&C trades at 28x FY28E earnings", "src": "https://investmentguruindia.com/newsdetail/buy-larsen-toubro-ltd-for-the-target-rs-4-550-by-motilal-oswal-financial-services-ltd491569"},
+   {"broker": "JM Financial", "date": "2026-07-27", "rating": "Buy", "tp": 4640, "current": true, "method": "SOTP", "multiple": "segments on EV/EBITDA (~22x FY28E), implying core P/E of 26x; stakes at a 25% discount", "eps": {"FY27E": 159.2, "FY28E": 195.8}, "thesis": "Record order book gives three years of visibility; consensus profit ₹20,000 cr (FY27E) and ₹24,600 cr (FY28E)", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-07/17853040570.66495700.pdf"},
+   {"broker": "ICICI Direct", "date": "2026-07-29", "rating": "Buy", "tp": 5000, "current": true, "method": "SOTP", "multiple": "base business ₹4,027 a share, L&T Finance ₹284, IT subsidiaries ₹662", "thesis": "Strong inflows and a ₹15 lakh cr prospect list; margin guidance kept", "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_lt_q1fy27.pdf"},
+   {"broker": "Prabhudas Lilladher", "date": "2026-07-29", "rating": "Buy", "tp": 4425, "current": true, "method": "SOTP", "multiple": "core 22.5x Mar-28E EPS; subsidiaries at a 15% discount", "pat": {"FY27E": 18214, "FY28E": 23888}, "thesis": "Execution to pick up in the second half; provisions in water a one-quarter effect", "src": "https://insights.dsij.in/markets/reports/report-details/larsen-toubro-ltd/44764"},
+   {"broker": "LKP Securities", "date": "2026-07-30", "rating": "Buy", "tp": 4570, "current": true, "method": "SOTP", "multiple": "core 23x FY28E EPS", "thesis": "Order book at 2.7x revenue; international share at a record", "src": "https://insights.dsij.in/markets/reports/report-details/larsen-toubro-ltd/44810"},
+   {"broker": "Jefferies", "date": "2026-07-29", "rating": "Buy", "tp": 5000, "current": true, "method": "not seen", "multiple": "–", "thesis": "Target as reported by the press after the results; the note itself was not available to us", "src": "https://www.patrika.com/business-news/larsen-and-toubro-share-surges-jefferies-stock-target-price-5000-know-reason-20787204"},
+   {"broker": "CLSA", "date": "2026-07-29", "rating": "Outperform", "tp": 4842, "current": true, "method": "not seen", "multiple": "–", "thesis": "As reported by the press", "src": "https://www.patrika.com/business-news/larsen-and-toubro-share-surges-jefferies-stock-target-price-5000-know-reason-20787204"},
+   {"broker": "Goldman Sachs", "date": "2026-07-29", "rating": "Buy", "tp": 4370, "current": true, "method": "not seen", "multiple": "–", "thesis": "As reported by the press", "src": "https://www.patrika.com/business-news/larsen-and-toubro-share-surges-jefferies-stock-target-price-5000-know-reason-20787204"},
+   {"broker": "Nuvama", "date": "2026-05-06", "rating": "Hold", "tp": 4050, "current": false, "method": "SOTP", "multiple": "core 25x FY28E EPS", "thesis": "After FY26 results: revenue missed guidance; valuation full", "src": "https://businesstoday.in/markets/stocks/story/lt-share-price-targets-q4-miss-lakshya-31-announced-buy-sell-or-hold-529970-2026-05-06"},
+   {"broker": "Emkay", "date": "2026-05-06", "rating": "Add", "tp": 4450, "current": false, "method": "not seen", "multiple": "–", "thesis": "After FY26 results", "src": "https://businesstoday.in/markets/stocks/story/lt-share-price-targets-q4-miss-lakshya-31-announced-buy-sell-or-hold-529970-2026-05-06"},
+   {"broker": "Nomura", "date": "2026-05-06", "rating": "Neutral", "tp": 3940, "current": false, "method": "not seen", "multiple": "–", "thesis": "After FY26 results", "src": "https://businesstoday.in/markets/stocks/story/lt-share-price-targets-q4-miss-lakshya-31-announced-buy-sell-or-hold-529970-2026-05-06"},
+   {"broker": "HSBC", "date": "2026-05-06", "rating": "Hold", "tp": 3800, "current": false, "method": "not seen", "multiple": "–", "thesis": "After FY26 results", "src": "https://businesstoday.in/markets/stocks/story/lt-share-price-targets-q4-miss-lakshya-31-announced-buy-sell-or-hold-529970-2026-05-06"}
+  ],
+  "aggregates": [{"source": "Press count of analyst ratings", "date": "2026-07-29", "text": "27 Buy, 5 Hold, 1 Sell", "src": "https://www.patrika.com/business-news/larsen-and-toubro-share-surges-jefferies-stock-target-price-5000-know-reason-20787204"}]
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": {"promoter": 0, "fii": 19.13, "dii": 43.01, "public": 37.86},
+  "mutualFundsPct": 20.1, "insurersPct": 18.6, "shareholdersLakh": 17.95,
+  "named": [["L&T Employees Trust", 14.44], ["Life Insurance Corporation of India", 12.3], ["SBI Mutual Fund", 4.64], ["ICICI Prudential Mutual Fund", 3.55], ["A pension fund (one holder)", 3.45], ["HDFC Mutual Fund", 2.12], ["Nippon India Mutual Fund", 1.67], ["UTI Mutual Fund", 1.56], ["Government of Singapore", 1.56], ["ICICI Prudential Life", 1.45], ["SBI Life", 1.1], ["General Insurance Corporation of India", 1.01]],
+  "trend": "No promoter. The employees' trust and LIC together hold about 27%; domestic institutions hold 43% and foreign investors 19%.",
+  "src": "Shareholding pattern as on 30-Jun-2026 (company filing); Screener.in for category totals. Named holders' percentages are shares held divided by 137.57 crore shares"
+ },
+ "moat": [
+  ["Scale and qualification", "Strong", "The only Indian contractor pre-qualified for ultra-large hydrocarbon, power, metro, nuclear and defence jobs at once; order book ₹7.79 lakh cr, 2.7x FY26 revenue"],
+  ["Balance sheet", "Strong", "AAA domestic rating, ₹85,100 cr of group liquid funds, net working capital 4.9% of revenue: it can carry bank guarantees and advances that smaller contractors cannot"],
+  ["Gulf client relationships", "Moderate to strong", "Repeat ultra-mega awards from the national oil companies and utilities; concentration is the other side of this"],
+  ["Engineering depth", "Moderate", "In-house design, heavy fabrication yards (Hazira, Kattupalli, Oman) and a 59,000-strong parent workforce"],
+  ["Listed subsidiaries", "Moderate", "Majority stakes worth ₹1.51 lakh cr at market on 30-Sep-2026: a source of dividends and value, not of competitive advantage for the core"]
+ ],
+ "critiques": [
+  ["FY26 revenue grew 12% against 15% guided and Q1FY27 7%: the order book is converting more slowly than it is growing", "Nuvama and others after the FY26 results (Business Today, 6-May-2026)"],
+  ["Project margins have stayed at 7.7-7.8% for three years despite record orders; the Energy-Conventional margin has fallen each year since FY24", "Question on the Q4FY26 call (5-May-2026)"],
+  ["Half the order book is fixed-price and more than a third is in the Gulf during a conflict", "Questions on the Q4FY26 and Q1FY27 calls"],
+  ["Other income rose 75% in Q1FY27; management itself says this is not the new norm", "Q1FY27 call (28-Jul-2026)"],
+  ["Lakshya 31 puts ₹42,400 cr into green hydrogen, data centres, electronics and semiconductors: businesses with unproven returns, after the Hyderabad Metro write-off", "Q4FY26 call (5-May-2026)"]
+ ],
+ "gaps": [
+  "Whether the sale of L&T Metro Rail (Hyderabad) completed by 30-Sep-2026: no completion announcement found; we model the metro as deconsolidated from 1-May-2026, as the Q1FY27 results do",
+  "Jefferies, CLSA and Goldman Sachs targets are from a press report (29-Jul-2026); their notes and methods were not available. Goodreturns' broker list is blocked to automated access and was not used",
+  "Group order book and order inflow before FY25 are not in the documents we read (segments.json leaves them blank)",
+  "Restated segment EBITDA for FY22-FY25 is revenue x a margin published to one decimal (rounding up to ~₹50 cr a segment)",
+  "Core forward P/E history uses L&T's shareholdings in the three subsidiaries at 31-Mar-2026 for every date (the stakes moved by a few points over five years), and before the LTI-Mindtree merger (Nov-2022) values the Mindtree stake at the merger swap ratio using LTI's price, because Mindtree's price history is not in our data",
+  "Tax, depreciation and finance cost are not disclosed for the core business alone; the core build calibrates one tax rate on FY26",
+  "Shares held in the subsidiaries at 30-Sep-2026 are assumed unchanged from 31-Mar-2026 (the Jun-2026 patterns of the subsidiaries show the same percentages)"
+ ],
+ "conflicts": [
+  "Screener's operating profit (₹36,345 cr FY26) is not the company's EBITDA (₹29,151 cr): Screener adds back L&T Finance's interest cost and excludes other income. The report uses Screener's basis in the financial tables and the company's basis for segment margins",
+  "Screener shows FY26 EPS of ₹116.92 (after exceptional items); before exceptional items it is ₹125.3. Forward P/E history uses EPS before exceptional items",
+  "Order book: the Q4FY26 presentation rounds to ₹7,403 bn, the annual report gives ₹7,40,327 cr"
+ ]
+}

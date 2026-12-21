@@ -1,0 +1,185 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for Rail Vikas Nigam (consolidated, Rs crore). Single-segment model: revenue growth and one company-level EBITDA margin (Screener basis: before other income). The revenue build by type of work (nomination, bid, subsidiaries) is in businessLines and is checked against model revenue by RVNL.ctx.js. The IRFC loan (Rs4,777 cr with accrued interest) is serviced by the Ministry of Railways and is offset through otherTreasury; its interest appears in both finance costs and other income. Valued on P/E, the convention of the brokers that disclose a method; the multiple is derived in tools/authoring/RVNL.ctx.js and written here by RVNL.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Revenue by how the work is won (Rs crore). Management: revenue from competitively bid work was Rs2,737 cr in FY25 and Rs6,283 cr in FY26 (31.4% of standalone revenue; Q4FY26 call) and 31.5% of Q1FY27 standalone revenue (+16.6%); subsidiaries added Rs400 cr in FY26 and Rs126 cr in Q1FY27. Nomination = standalone revenue less bid revenue (it includes the small project-management work for other PSUs). Forecast: about Rs40,000 cr of railway management work is to be executed over three years (Q1FY27 call), so nomination revenue is roughly flat at Rs13,600-14,300 cr; bid revenue grows 22-29% a year as BharatNet (Rs13,236 cr), metros and roads are executed; by FY29E the split is close to the 50:50 management expects. Sum = model revenue (checked by the authoring script).",
+  "_lines": [
+   "nomination",
+   "bid",
+   "subs"
+  ],
+  "_labels": {
+   "nomination": "Railway work on a management fee (nomination) and PMC",
+   "bid": "Competitively bid work",
+   "subs": "Subsidiaries"
+  },
+  "FY25": {
+   "nomination": 17132,
+   "bid": 2737,
+   "subs": 54
+  },
+  "FY26": {
+   "nomination": 13729,
+   "bid": 6283,
+   "subs": 400
+  },
+  "FY27E": {
+   "nomination": 14300,
+   "bid": 7700,
+   "subs": 550
+  },
+  "FY28E": {
+   "nomination": 14000,
+   "bid": 9900,
+   "subs": 700
+  },
+  "FY29E": {
+   "nomination": 13600,
+   "bid": 12300,
+   "subs": 850
+  }
+ },
+ "revenueGrowth": [
+  10.474,
+  9.091,
+  8.74
+ ],
+ "_revenueWhy": "FY26 +2.5% (Rs20,412 cr) after -9% in FY25; Q1FY27 +10.6%. Management guides about 15% for FY27 (the annual report says 10% 'sustainable'); only about Rs40,000 cr of the Rs93,492 cr book is under active execution and inflows were Rs5,875 cr standalone in FY26. We take +10.5% (Rs22,550 cr), below guidance and PL Capital's +15%, then +9.1% and +8.7% from the business-line build.",
+ "ebitdaMargin": [
+  4.5,
+  4.7,
+  4.8
+ ],
+ "_marginWhy": "Screener basis (before other income): 6.2% FY24, 5.7% FY25, 3.8% FY26, 4.3% in Q1FY27 (1.4% a year earlier). FY26 carried about Rs100 cr of items management calls one-off (onerous-contract provisions, an SPV reconciliation, municipal taxes): about 4.2% without them. Bid work earns 4-5% on the annual report's own description and is the growing half; management's aim is 5-7% in three years. We take 4.5% / 4.7% / 4.8% (PL Capital: 4.2% in both FY27E and FY28E).",
+ "capex": [
+  70,
+  70,
+  70
+ ],
+ "_capexWhy": "Cash capex Rs61 cr in FY26 (Rs432 cr in FY25, when the Nauroji Nagar office was bought). An asset-light contractor; Rs70 cr a year. Equity put into joint ventures and SPVs (Rs131 cr in FY26, Rs73 cr in FY25) is outside the model.",
+ "depRateOnGrossBlock": 2.85,
+ "_depWhy": "FY26 depreciation Rs36 cr = 2.85% of average gross block (Rs1,261-1,291 cr, mostly the office building and land); Q1FY27 Rs10 cr.",
+ "otherTreasury": {
+  "base": 4902,
+  "_why": "Rs4,777 cr receivable from the Ministry of Railways that services the IRFC loan (lease receivables Rs3,992.85 cr = IRFC principal; Rs784.35 cr of interest accrued, also inside borrowings) plus Rs124.91 cr of term deposits under lien shown in other non-current financial assets (AR FY26 notes 7.2, 7.4, 11.2, 17.1). With this, the model's net treasury at Mar-26 = cash and bank balances Rs968 cr + lien deposits Rs125 cr + investments Rs2,645 cr (joint ventures and associates Rs2,618 cr) less a Rs35 cr bank loan and Rs5 cr of leases = about Rs3,697 cr."
+ },
+ "treasuryYield": [
+  4.5,
+  4.5,
+  4.5
+ ],
+ "_treasuryWhy": "Blended return on the model's net treasury (cash and deposits about Rs1,093 cr; joint-venture investments Rs2,645 cr): deposits at about 6.5% (FY26 bank interest Rs162 cr on average cash of about Rs2,500 cr) = Rs71 cr, plus the share of profit of joint ventures of about Rs95 cr (Rs94 cr in FY26, Rs91 cr in FY25; 3.6% of book) = Rs166 cr = 4.5% of Rs3,697 cr.",
+ "otherIncome": [
+  495,
+  450,
+  405
+ ],
+ "_otherIncomeWhy": "Non-treasury other income: (1) interest recovered from the Ministry of Railways on the IRFC loan, equal to the IRFC interest in finance costs: Rs406 cr in FY26 on Rs4,492 cr of opening principal (9.0%); Rs365 / 320 / 275 cr as principal falls by about Rs491 cr a year; (2) interest from SPVs and on mobilisation advances Rs70 cr (Rs83 cr in FY26, Rs179 cr in FY25); (3) hiring charges and miscellaneous income Rs60 cr (Rs121 cr in FY26, Rs45 cr in FY25). FY27E total other income about Rs661 cr against Rs869 cr in FY26 and Rs778 cr in the twelve months to Jun-26 (Screener basis, including the joint-venture share): bank interest is lower because cash fell from Rs3,886 cr to Rs968 cr, and the IRFC pass-through shrinks. Q1FY27: Rs147 cr.",
+ "interest": [
+  380,
+  335,
+  290
+ ],
+ "_interestLabel": "Finance costs (IRFC interest recovered from the Ministry of Railways, plus about Rs15 cr of other)",
+ "_interestWhy": "FY26 Rs419 cr, of which Rs406 cr was IRFC interest recovered in full from the Ministry of Railways (shown in other income). IRFC interest Rs365 / 320 / 275 cr on falling principal, plus about Rs15 cr of other finance costs (unwinding, a Rs35 cr bank loan, leases). Q1FY27: Rs98 cr. No new borrowing assumed; management plans none for two to three quarters.",
+ "taxRate": [
+  26.5,
+  26.5,
+  26.5
+ ],
+ "_taxWhy": "FY26 26.3% and FY25 22.4% of profit before tax (which includes the after-tax share of joint ventures); Q1FY27 28.6%. 25.17% on the company's own profit plus disallowances.",
+ "payout": [
+  40,
+  37,
+  35
+ ],
+ "_payoutWhy": "FY26 Rs1.71 a share (Rs356 cr, 41% of EPS); FY25 Rs1.72 (28%). DIPAM rule: the higher of 30% of profit or 4% of net worth; 4% of net worth (about Rs9,800 cr) is roughly Rs1.9 a share, so the net-worth leg binds while profit is low.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 5,
+  "fadeCapexPctTo": 0.3,
+  "depPctOfSales": 0.2,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt of its own and a sovereign customer, but a thin-margin contractor and a volatile stock (one-year beta of 1.49 quoted by Business Today on 11-Aug-2026): 1.0 (Ke 12.5%).",
+  "_tgWhy": "Public infrastructure spending grows with nominal GDP: 5.5%.",
+  "_fadeGrowthWhy": "Revenue growth fades from about 9% to 7% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin drifts from 4.8% to 5%, the bottom of management's 5-7% aim and the top of the 4-5% the annual report gives for bid work.",
+  "_fadeCapexWhy": "Capex about 0.3% of revenue; depreciation 0.2%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Management's plan works: revenue grows about 14.5% in FY27E and 13% a year after as BharatNet, metros and overseas orders are executed; EBITDA margin reaches 5.3-5.6%, inside the 5-7% aim; the Ministry of Railways pays on time.",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 0.8,
+   "fadeMarginTo": 5.8
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Nomination work runs off faster than bid work replaces it and bids are won at thin prices: revenue grows 6.5% in FY27E and about 5% after, EBITDA margin stays at 3.8-4.1% (FY26's level), and more contracts turn onerous.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -0.7,
+   "fadeMarginTo": 4
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 24.5,
+      "bull": 29,
+      "bear": 21
+     },
+     "why": "How brokers value RVNL: P/E on forward earnings (PL Capital: 35x FY28E core EPS plus joint ventures and cash). Multiple = own one-year-forward P/E median since Apr-2021 x the railway-PSU sector move (RITES, Container Corp, Ircon, RailTel); derived in RVNL.ctx.js and written by RVNL.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 24.5,
+      "bull": 29.5,
+      "bear": 10.5
+     },
+     "why": "Values the contracting business on operating profit and adds cash and the joint-venture stakes at book (own forward EV/EBITDA history computed in RVNL.ctx.js)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, Ke 12.5%, terminal growth 5.5%, plus net treasury (cash and joint-venture stakes at book)."
+    }
+   ]
+  }
+ }
+}

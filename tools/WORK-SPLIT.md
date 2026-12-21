@@ -211,19 +211,19 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - A02 · queued · AXISBANK, BAJAJFINSV, SBILIFE, PNB, UNIONBANK
 - A03 · queued · JIOFIN, ICICIAMC, TATACAP, BAJAJHLDNG, BANKBARODA
 - A04 · queued · GROWW, INDIANB, HDFCLIFE, CANBK, PFC
-- A05 · queued · PAYTM, IRFC, HDFCAMC, FEDERALBNK, IDBI
-- A06 · queued · ICICIGI, RECLTD, MCX, AUBANK, INDUSINDBK
+- A05 · HDFCAMC moved to B and claimed (B, 21-Dec-2026, GAM Research's 21-Dec-2026 "now build for next 10 companies"; replaces CRISIL, December year-end; no banks, lenders or insurers; capital-market set in 544467.ctx.js); the rest still Team A, queued · PAYTM, IRFC, HDFCAMC, FEDERALBNK, IDBI
+- A06 · MCX moved to B and claimed (B, 21-Dec-2026, GAM Research's 21-Dec-2026 "now build for next 10 companies" to Team B; the 17-Dec "take from Team A" instruction stands; no banks, lenders or insurers; capital-market set in 544467.ctx.js); the rest still Team A, queued · ICICIGI, RECLTD, MCX, AUBANK, INDUSINDBK
 - A07 · queued · IDFCFIRSTB, ICICILIFE, BANKINDIA, MAHABANK, NAM-INDIA
 - A08 · queued · MOTILALOFS, IOB, GICRE, RBLBANK, YESBANK
 - A09 · queued · POLICYBZR, PIRAMALFIN, AIIL, MFSL, 360ONE
-- A10 · queued · ANANDRATHI, CRISIL, STARHEALTH, NUVAMA, HUDCO
+- A10 · queued (CRISIL checked by Team B on 21-Dec-2026 and left with Team A: December year-end, Dec-2014 to Dec-2025 on Screener, blocked until December-year support; Team B fetched its screener.json) · ANANDRATHI, CRISIL, STARHEALTH, NUVAMA, HUDCO
 - A11 · queued · PNBHOUSING, IREDA, TATAINVEST, MANAPPURAM, UCOBANK
 - A12 · queued · LICHSGFIN, NIACL, CENTRALBK, ANGELONE, ABSLAMC
 - A13 · queued · BANDHANBNK, CHOLAHLDNG, IIFL, CGCL, CUB
-- A14 · queued · AADHARHFC, PINELABS, CREDITACC, CAMS, IFCI
-- A15 · queued · CHOICEIN, KFINTECH, FIVESTAR, SAMMAANCAP, J&KBANK
+- A14 · CAMS moved to B and claimed (B, 21-Dec-2026, GAM Research's 21-Dec-2026 "now build for next 10 companies" to Team B; the 17-Dec "take from Team A" instruction stands; no banks, lenders or insurers); the rest still Team A, queued · AADHARHFC, PINELABS, CREDITACC, CAMS, IFCI
+- A15 · KFINTECH moved to B and claimed (B, 21-Dec-2026, GAM Research's 21-Dec-2026 "now build for next 10 companies" to Team B; the 17-Dec "take from Team A" instruction stands; no banks, lenders or insurers); the rest still Team A, queued · CHOICEIN, KFINTECH, FIVESTAR, SAMMAANCAP, J&KBANK
 - A16 · queued · UTIAMC, HOMEFIRST, JMFINANCIL, APTUS, CANFINHOME
-- A17 · queued · IEX, AAVAS
+- A17 · IEX moved to B and claimed (B, 21-Dec-2026, GAM Research's 21-Dec-2026 "now build for next 10 companies" to Team B; the 17-Dec "take from Team A" instruction stands; no banks, lenders or insurers); AAVAS still Team A, queued · IEX, AAVAS
 
 ### Healthcare (34)
 
@@ -267,8 +267,8 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 ### Services (11)
 
 - A42 · moved to B (GAM Research's 18-Dec-2026 "build for next 10 companies"; Team A is on power, A37); claimed (B, 18-Dec-2026) · ADANIPORTS published (HOLD, 1,770), INDIGO published (HOLD, 5,335), GMRAIRPORT published (BUY, 113), JSWINFRA published (HOLD, 375), CONCOR published (HOLD, 485)
-- A43 · REDINGTON moved to B and claimed (B, 18-Dec-2026; the tenth of GAM Research's "next 10"); the rest still Team A, queued · REDINGTON published (SELL, 215; Team A please hold off GitHub/website until GAM Research confirms the target), DELHIVERY, GESHIP, FSL, ECLERX
-- A44 · queued · IGIL
+- A43 · REDINGTON moved to B and claimed (B, 18-Dec-2026; the tenth of GAM Research's "next 10"); DELHIVERY, GESHIP, FSL, ECLERX moved to B and claimed (B, 21-Dec-2026, GAM Research's 21-Dec-2026 "now build for next 10 companies" to Team B; the 17-Dec "take from Team A" instruction stands; no banks, lenders or insurers) · REDINGTON published (SELL, 215; Team A please hold off GitHub/website until GAM Research confirms the target), DELHIVERY, GESHIP, FSL, ECLERX
+- A44 · moved to B and claimed (B, 21-Dec-2026, GAM Research's 21-Dec-2026 "now build for next 10 companies" to Team B; the 17-Dec "take from Team A" instruction stands; no banks, lenders or insurers) · IGIL
 
 ### Realty (11)
 

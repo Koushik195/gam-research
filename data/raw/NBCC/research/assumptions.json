@@ -1,0 +1,192 @@
+{
+ "asOf": "2026-09-30",
+ "_note": "GAM Research forecast drivers for NBCC (India) (consolidated, Rs crore). Single-segment model: revenue growth and one company-level EBITDA margin (Screener basis: before other income). The revenue build by segment is in businessLines and is checked against model revenue by NBCC.ctx.js. Most of the Rs6,516 cr of cash on the balance sheet is client money; otherTreasury removes it so that the model counts only the cash management calls its own plus the seed money lent to the Amrapali projects. Net profit is after minorities (NBCC.patch.js); the engine has no minority line, so the tax rate carries them.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Revenue by reported segment (Rs crore): FY25 and FY26 from the AR FY26 management discussion (PMC Rs12,375 cr, real estate Rs100 cr, EPC Rs382 cr, unallocated Rs31 cr in FY26; the unallocated line is rounded up by Rs1 cr to match Screener revenue of Rs12,889 cr). PMC: +8% in FY27E (standalone revenue +10% in Q1FY27, but HSCC and HSCL revenue fell and HSCC gave up a Rs300 cr contract), then +14% and +12.3% as the redevelopment colonies awarded in FY25-26 move from tender to site (order book Rs1,26,964 cr, of which only Rs33,241 cr is running). Real estate: Rs250 cr in FY27E against management's \"about Rs500 cr\" (FY26 Rs100 cr, FY25 Rs259 cr), rising to Rs800 cr in FY29E when the Gurugram Sector 37D project starts to be recognised. EPC: flat to slightly up; management is not chasing it.",
+  "_lines": [
+   "pmc",
+   "realEstate",
+   "epc",
+   "other"
+  ],
+  "_labels": {
+   "pmc": "Project management consultancy (PMC)",
+   "realEstate": "Real estate",
+   "epc": "EPC contracts",
+   "other": "Unallocated"
+  },
+  "FY25": {
+   "pmc": 11003,
+   "realEstate": 259,
+   "epc": 736,
+   "other": 46
+  },
+  "FY26": {
+   "pmc": 12375,
+   "realEstate": 100,
+   "epc": 382,
+   "other": 32
+  },
+  "FY27E": {
+   "pmc": 13380,
+   "realEstate": 250,
+   "epc": 385,
+   "other": 34
+  },
+  "FY28E": {
+   "pmc": 15250,
+   "realEstate": 450,
+   "epc": 410,
+   "other": 46
+  },
+  "FY29E": {
+   "pmc": 17130,
+   "realEstate": 800,
+   "epc": 440,
+   "other": 48
+  }
+ },
+ "revenueGrowth": [
+  9,
+  15,
+  14
+ ],
+ "_revenueWhy": "FY26 +7.0% (Rs12,889 cr) after +15.7% in FY25 and +17.3% in FY24; Q1FY27 -5.6% consolidated (standalone +10%). Management guides Rs16,000-17,000 cr for FY27 (+24% to +32%), about Rs21,000 cr for FY28 and Rs24,000-25,000 cr for FY29. It said in February 2026 that FY26 would be \"around Rs14,000 cr\" and delivered Rs12,889 cr. Only 26% of the order book is running. We take +9% (Rs14,049 cr), then +15% and +14% (Rs18,418 cr in FY29E, about a quarter below guidance).",
+ "ebitdaMargin": [
+  5.8,
+  6,
+  6.3
+ ],
+ "_marginWhy": "Screener basis (before other income): 5.0% FY24, 5.3% FY25, 4.8% FY26; 6.9% in Q1FY27 (4.6% a year earlier) because marketing fees on the Bharat Business Park sale came with little cost; 5.2% over the four quarters to June 2026. Management guides 6.5-7% \"minimum\". More of the work now is redevelopment, which pays a marketing fee on what is sold as well as the PMC fee, and real estate earns more than PMC. We take 5.8%, 6.0% and 6.3%, below guidance. FY26 revenue also included Rs217 cr of old credit balances written back against Rs174 cr of write-offs; we assume these roughly cancel, as they did.",
+ "capex": [
+  450,
+  650,
+  360
+ ],
+ "_capexWhy": "Cash capex Rs37 cr in FY26 (Rs320 cr in FY25). NBCC bought one tower at Bharat Business Park for about Rs1,374 cr in April 2026: 10% paid, the rest on a construction-linked plan over two years. We spread it Rs410 cr / Rs610 cr / Rs320 cr (our phasing; the company has not given one) and add Rs40 cr a year of ordinary capex. Whether the tower will sit in fixed assets, investment property or inventory is not stated; we treat it as capex.",
+ "depRateOnGrossBlock": 1.5,
+ "_depWhy": "FY26 depreciation Rs13 cr on a gross block that is mostly land and office buildings; Q1FY27 Rs4 cr. The tower is under construction for most of the forecast and will carry little depreciation: 1.5% of gross block gives Rs13-25 cr a year.",
+ "otherTreasury": {
+  "base": -5120,
+  "_why": "Removes client money from the model's treasury and adds the Amrapali seed loan. Balance-sheet cash and bank balances were Rs6,516 cr at Mar-26 (Screener; Rs6,628 cr with non-current deposits, AR FY26), of which Rs3,839 cr is held in separate accounts for clients and most of the rest is matched by client advances (Rs3,861 cr) and contractor deposits (Rs1,485 cr). Management put its own cash at Rs939 cr consolidated at Dec-25 (Q3FY26 call) and at Rs666 cr at Jun-26 without saying whether that was consolidated (Q1FY27 call); we use Rs939 cr, the last figure with a stated basis. Seed money lent to the court-run Amrapali projects and two others is Rs476 cr (Rs450 cr due 31-Mar-2027, already extended once), earning interest. Model treasury = 6,516 + 19 - 5,120 = Rs1,415 cr. Engine effect: the client cash left out of treasury stays in working capital, so the engine holds working capital at +7.4% of revenue and grows it with revenue; this is harsher than the past in years when client advances grow, and close to FY22-26, when cash from operations was 37% of profit."
+ },
+ "treasuryYield": [
+  7.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "FY27E: own cash of Rs939 cr at about 6.5% (Rs61 cr) plus interest on seed money (Rs45.5 cr in FY26, AR note 34) = about Rs106 cr = 7.5% of Rs1,415 cr. From FY28E the seed money is assumed repaid and earns the deposit rate, 6.5%.",
+ "otherIncome": [
+  150,
+  160,
+  170
+ ],
+ "_otherIncomeWhy": "Non-treasury other income. FY26 other income was Rs307 cr (AR note 34): interest on bank deposits kept by NBCC Rs138 cr (Rs284 cr earned, Rs146 cr passed to clients), interest on advances to contractors Rs35 cr, interest from clients and on seed money Rs64 cr, rent Rs13 cr, mutual funds Rs9 cr, gain on asset sales Rs42 cr, exchange gain Rs6 cr. Taking out what the treasury line covers (about Rs61 cr on own cash, Rs45.5 cr on seed money, Rs9 cr mutual funds) and the asset-sale and exchange gains leaves about Rs144 cr: interest kept on client floats (about Rs77 cr), contractor-advance interest, other client interest and rent. Rs150 / 160 / 170 cr as floats grow slowly. Total other income then is about Rs256 cr in FY27E (Q1FY27: Rs61 cr). No exceptional items are forecast.",
+ "interest": [
+  2,
+  2,
+  2
+ ],
+ "_interestLabel": "Finance costs",
+ "_interestWhy": "No borrowings. Finance costs were Rs3 cr in FY26 and nil (rounded) in Q1FY27: Rs2 cr a year for leases and bank charges.",
+ "taxRate": [
+  27.4,
+  27.4,
+  27.4
+ ],
+ "_taxWhy": "Tax line includes minorities (engine workaround: no minority line; profit is attributable to owners). FY26: tax Rs249 cr (25.1% of PBT) plus minorities Rs22 cr = 27.3% of PBT; Q1FY27 27.2%. 25.17% rate plus HSCL's 49% outside holders (about Rs22-28 cr a year, 3% of profit after tax): 27.4%.",
+ "payout": [
+  38,
+  38,
+  38
+ ],
+ "_payoutWhy": "FY26 Rs1.00 a share (Rs270 cr, 37.5% of EPS); FY25 33%. DIPAM rule: the higher of 30% of profit or 4% of net worth. 38%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 6.5,
+  "fadeCapexPctTo": 0.5,
+  "depPctOfSales": 0.2,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt and a mostly government client base, but thin margins, lumpy awards and a volatile stock: 1.1 (Ke 13.1%).",
+  "_tgWhy": "Public building and redevelopment spending grows with nominal GDP: 5.5%.",
+  "_fadeGrowthWhy": "Revenue growth fades from 14% to 7% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin drifts from 6.3% to 6.5%, the bottom of management's 6.5-7% range.",
+  "_fadeCapexWhy": "Capex about 0.5% of revenue once the tower is paid for; depreciation 0.2%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The redevelopment colonies and the five new GPRA colonies start on time and property sales stay strong: revenue grows 14% in FY27E and 19-20% a year after, close to guidance; EBITDA margin reaches 6.6-7.1%, management's range, on marketing fees and real estate.",
+   "revenueGrowthDelta": 5,
+   "marginDelta": 0.8,
+   "fadeMarginTo": 7
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Approvals and seed money keep the yet-to-start book idle and property auctions slow: revenue grows 4% in FY27E and 9-10% after; EBITDA margin falls back to 5.0-5.5%, the FY24-26 level, once the Bharat Business Park marketing fees are booked.",
+   "revenueGrowthDelta": -5,
+   "marginDelta": -0.8,
+   "fadeMarginTo": 5.2
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21.5,
+      "bull": 25,
+      "bear": 16.5
+     },
+     "why": "How the one broker that discloses a method values NBCC: P/E on forward earnings (Nuvama: 45x Q3FY28E EPS). Multiple = own one-year-forward P/E median since Apr-2021, on EPS before exceptional items, x the construction sector move (L&T, Kalpataru Projects, HG Infra, Ahluwalia Contracts, NCC); derived in NBCC.ctx.js and written by NBCC.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21.5,
+      "bull": 25.5,
+      "bear": 7
+     },
+     "why": "Values the business on operating profit before other income and adds only own cash and seed money (own forward EV/EBITDA history computed in NBCC.ctx.js). It leaves out the interest NBCC keeps on client money, so it reads low."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, Ke 13.1%, terminal growth 5.5%, plus net treasury (own cash and seed money)."
+    }
+   ]
+  }
+ }
+}
