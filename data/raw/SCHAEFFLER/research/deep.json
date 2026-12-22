@@ -1,0 +1,83 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "market": "Schaeffler India sells into two markets. Automotive (about 45% of revenue: AT 33% and VLS 12% in CY25, plus the automotive bearings inside BIS) follows vehicle production: H1 2026 production grew 22% for two- and three-wheelers, 14% for cars, 15% for trucks and 25% for tractors (SIAM, TMA, via the Q2CY26 presentation). Industrial (most of BIS's 39%) follows steel, cement, mining, power transmission, wind and railways. Intercompany exports (15%) follow the Schaeffler group's sourcing decisions.",
+  "drivers": "Localisation by OEMs and by the Schaeffler group (capacity built in India for India is offered to group plants worldwide); more content per vehicle (dual-mass flywheels, double clutches for tractors, e-axles); a large ageing vehicle parc for the aftermarket; government capex for industrial bearings.",
+  "ev": "Electric vehicles remove the clutch, flywheel and much of the engine valve-train that AT sells today, but add e-axles, rotor-position sensors and more bearings per drive. In Q2CY26 AT grew 33%: about 20 points from conventional ICE parts and the rest from e-mobility (Q2CY26 call). Electric two-wheelers were ~58% of India's EV market in 2025 (AR 2025); Schaeffler sells needle roller bearings to 2W makers.",
+  "competition": "Bearings: SKF India (automotive, after its 2025 split; the industrial arm listed separately as SKF India Industrial), Timken India (tapered bearings, rail), NRB Bearings, NBC (CK Birla), imports. Clutches and transmission parts: Valeo, ZF, Exedy, Setco. Aftermarket: Bosch, Valeo, Uno Minda and many local brands. Automotive bearings are commoditised; management is choosing where to compete (Q2CY26 call).",
+  "risks": "Auto production cycle; cost inflation not covered by OEM indexation (LPG, propane, freight, wages); group transfer pricing on 14% of revenue sold to and 28% bought from the group; a weaker rupee (imports) partly hedged by exports; EV transition for ICE parts."
+ },
+ "peers": {
+  "base": ["TIMKEN", "CGPOWER", "THERMAX", "LT", "CUMMINSIND", "KPIL", "TRITURBINE"],
+  "why": "Mirror of the published Timken India report (10-Dec-2026), which used 'Schaeffler + the BHEL capital-goods six'. For Schaeffler the set is Timken (the only usable listed bearing peer) + the six capital-goods names from BHEL.ctx.js (CGPOWER, THERMAX, LT, CUMMINSIND, KPIL, TRITURBINE). Thin-peer rule: one usable bearing name is fewer than three.",
+  "timkenFix": "Screener's consolidated P/E series for Timken India is negative before Feb-2026 (standalone 'Mar 2024 (S)' columns; same break as Schaeffler's own), so sector-factor.js sees only 34 weekly points and a -2.6% move. We use Screener's standalone Timken series (the whole company before FY25; saved as data/raw/SCHAEFFLER/research/peer-TIMKEN-standalone.json, fetched 22-Dec-2026, data to the as-of date only): five-year median 60.2x vs 55.4x at the 30-Sep close = -7.97%.",
+  "excluded": {
+   "SCHAEFFLER": "the company itself",
+   "SKFINDIA": "Jul-2025 demerger of the industrial business (SKF India Industrial listed 2025) halves FY26 EPS; trailing P/E 32.2x vs five-year median 20.9x (+54%) compares a smaller company with the old one (TIMKEN.ctx.js and AIAENG precedent). Shown as a sensitivity row.",
+   "NRBBEARING": "FY24 exceptional gain Rs144 cr and FY25 exceptional charge Rs35 cr distort its P/E series (TIMKEN.ctx.js)",
+   "BHARATFORG, GABRIEL": "excluded from the auto-component set in the published UNOMINDA, SONACOMS and RKFORGE reports (exceptional charges, distorted P/E)"
+  },
+  "autoSet": ["MOTHERSON", "BOSCHLTD", "UNOMINDA", "SONACOMS", "ENDURANCE", "MSUMI", "TIINDIA", "ZFCVINDIA"],
+  "autoSetNote": "The auto-component set of the published UNOMINDA, SONACOMS and RKFORGE reports less Schaeffler itself and the names they exclude (BHARATFORG, GABRIEL). Sensitivity only: no house rule moves Schaeffler's base to it."
+ },
+ "street": {
+  "brokers": [
+   { "broker": "Mirae Asset Sharekhan", "date": "2026-07-23", "rating": "Buy", "tp": 5032, "prior": 5032, "method": "Not stated (implied 48x CY27E / 44x CY28E EPS)", "multiple": null, "on": "CY27E-CY28E", "eps": { "CY26E": 94.5, "CY27E": 104.6, "CY28E": 114.2 }, "thesis": "Localisation, group exports, e-mobility content and aftermarket growth; EBITDA margin ~19% shows pricing power; AT growth is market-share led.", "src": "skJul26" },
+   { "broker": "Kotak Institutional Equities", "date": "2026-04-22", "rating": "Reduce", "tp": 3700, "prior": null, "method": "Not seen (note not public)", "multiple": null, "on": null, "eps": null, "thesis": "Valuation; reported in Business Today, 22-Apr-2026 (date of the note itself not given). Kotak raised CY26-27E EPS 3-5% in Feb-2026 (Reuters, 26-Feb-2026).", "src": "https://www.businesstoday.in/markets/stocks/story/1750-dividend-this-multibagger-mnc-stock-announced-highest-amountshare-in-5-years-526806-2026-04-22" },
+   { "broker": "Nuvama Institutional Equities", "date": "2025-11-03", "rating": "Buy", "tp": 4700, "prior": 4700, "method": "P/E", "multiple": 50, "on": "Sep-27E", "eps": { "CY25E": 72.7, "CY26E": 85.1, "CY27E": 96.5 }, "thesis": "12% revenue CAGR CY24-27E on order wins, aftermarket penetration and exports; EBITDA CAGR 16% on localisation and scale. Buy kept after Q4CY25 with CY26-27E EPS +4% (Reuters, 26-Feb-2026); later targets not found.", "src": "nuvamaNov25", "stale": true }
+  ],
+  "older": "Mirae Asset Sharekhan Buy Rs5,032 on 30-Apr-2026 (unchanged on 23-Jul-2026). B&K Securities 'Buy' (Business Today, 22-Apr-2026; no target given). LSEG consensus median target Rs4,594 (Reuters, 25-Feb-2026; Rs3,923 on 28-Jul-2025).",
+  "methodNote": "Only Nuvama discloses a method among the notes we could read: P/E on one-year-forward EPS rolled to the target date (50x Sep-27E). Sharekhan's valuation table is P/E-led (and quotes P/B). So the street values Schaeffler on P/E; we use P/E on Sep-28E (0.25 x CY27E + 0.75 x CY28E).",
+  "consensusSrc": "Sharekhan PDFs (public); Nuvama PDF hosted by Business Standard; Business Today and Reuters summaries; to 30-Sep-2026"
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": { "promoter": 74.13, "fii": 4.36, "dii": 16.21, "government": 0.02, "public": 5.29 },
+  "shareholders": 68487,
+  "pledge": "nil",
+  "promoterEntity": "Four Schaeffler AG holding companies (27.28% + 20.56% + 15.01% + 11.27%)",
+  "topDomestic": "Kotak Mahindra AMC 3.76%, SBI Funds 2.21%, Axis AMC 1.46%, DSP 1.36%, Nippon Life 1.02% (Bloomberg via Sharekhan, 23-Jul-2026)",
+  "change": "Promoter 74.13% unchanged for years (just under the 75% public-float cap); free float only ~26%, of which domestic institutions hold ~16%",
+  "src": "Screener.in (BSE shareholding pattern, Jun-2026); AR 2025 note 16"
+ },
+ "moat": [
+  ["Brand and technology", "Strong", "INA, FAG and LuK brands; access to Schaeffler AG's product and process technology for a 2% royalty (Rs189 cr in CY25)"],
+  ["Customer relationships", "Strong", "Supplier to almost every Indian OEM (cars, tractors, trucks, 2W) and to industrial OEMs; awards such as Toyota Kirloskar's zero-PPM award (Q2CY26)"],
+  ["Cost position", "Moderate", "~80% localised, bearings ~60%; EBITDA margin ~18% (Screener basis) is high for Indian auto components but steady, not rising"],
+  ["Group export channel", "Moderate", "Intercompany exports 15% of revenue (+33% in CY25) on group sourcing decisions: valuable while it lasts, but priced by the parent"],
+  ["Aftermarket reach", "Moderate", "VLS grew 12% in CY25 and 10% in Q2CY26; Koovers adds digital reach but loses money (breakeven 2029)"],
+  ["Switching costs", "Moderate", "Bearings and clutches are validated per platform; automotive bearings themselves are commoditised (management, Q2CY26 call)"]
+ ],
+ "critiques": [
+  ["The premium multiple assumes a decade of mid-teens growth", "At 49x trailing EPS (Rs80.2 for the four quarters to Jun-2026) and about 40x CY27E, the stock already pays for 15% EPS growth; CY22-25 EPS grew 9% a year."],
+  ["Earnings depend on the parent's pricing", "28% of revenue is bought from and 14% sold to group companies at transfer prices trued up in December; plus 2% royalty and Rs190 cr of IT and support fees."],
+  ["Industrial bearings are stuck", "BIS grew 6.5% in CY25 and 4.6% in H1CY26; wind and railways are soft; the automotive bearing business is 'under pressure'."],
+  ["Free cash flow fell in H1CY26", "Standalone FCF Rs234 cr vs Rs524 cr in H1CY25 as inventories were built; working capital 19% of sales vs 17.9% at Dec-2025."],
+  ["Vitesco India sits outside the listed company", "The group's Indian powertrain-electronics business is a separate fellow subsidiary; e-mobility work could flow either way."],
+  ["Koovers is a small drag", "Rs79 cr a quarter of revenue at -17% EBITDA margin; breakeven not before 2029."]
+ ],
+ "stockEvents": [
+  ["Apr-2021 to Jan-2023", "Re-rating from ~27x to ~47x forward EPS as CY21-22 EPS rose 116%; stock Rs1,098 to Rs2,688"],
+  ["Jul-2024", "Peak around Rs4,600 (about 76x forward EPS)"],
+  ["Jan-2025", "Rs3,465 after the CY24 export slowdown and margin dip"],
+  ["Jun-2025", "Rs4,269 after strong Q1-Q2CY25 growth"],
+  ["Apr-2026", "Dividend Rs35 (record date 23-Apr-2026)"],
+  ["30-Sep-2026", "Rs3,897.1; 52-week range Rs3,600-4,357 (weekly closes)"]
+ ],
+ "gaps": [
+  "Broker notes after Q2CY26 are mostly not public: only Mirae Asset Sharekhan's 23-Jul-2026 note was readable; Nuvama's latest readable note is 03-Nov-2025; Kotak's Reduce Rs3,700 is known only from a press summary (note date not given). Trendlyne's research list for Schaeffler stops in Oct-2024; Business Standard's broker-tips list has only the Nov-2025 Nuvama note.",
+  "Division margins are not disclosed; only the two Ind AS 108 segment results (mobility vs others).",
+  "Division history is not like-for-like before CY24 (re-cut in CY24 and CY25).",
+  "Capacity by plant and utilisation are not disclosed; Shoolagiri's investment and revenue capacity not given.",
+  "E-mobility revenue (e-axles) is not disclosed separately; AT growth split only qualitatively (conventional ~20%).",
+  "Koovers' annual revenue and loss for CY25 were not extracted; we use consolidated less standalone (Rs291 cr revenue, ~Rs46 cr profit gap).",
+  "The Q3CY26 group-meeting transcript (meeting held 28-Sep-2026) was filed in October 2026, after the as-of date, and is not used.",
+  "Exports by destination are not disclosed (only Europe billed in rupees; Americas, APAC and China in dollars)."
+ ],
+ "conflicts": [
+  "Company EBITDA (19.1% in Q2CY26, standalone) includes net interest income; Screener's (and ours) excludes all other income: 18.1% consolidated.",
+  "Sharekhan's EPS (CY25 Rs76.5) is standalone; Screener's consolidated CY25 EPS is Rs73.6 (Koovers' loss).",
+  "Divisional CY24 differs between AR 2024 and AR 2025 (restated): e.g. VLS Rs702 cr vs Rs1,016 cr."
+ ]
+}

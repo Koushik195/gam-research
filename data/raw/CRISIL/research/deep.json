@@ -1,0 +1,240 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "base": [
+   "ICRA",
+   "CARERATING",
+   "CDSL",
+   "CAMS",
+   "NAM-INDIA",
+   "UTIAMC",
+   "ABSLAMC"
+  ],
+  "ratingAgencies": [
+   "ICRA",
+   "CARERATING"
+  ],
+  "capMkt": [
+   "CDSL",
+   "CAMS",
+   "NAM-INDIA",
+   "UTIAMC",
+   "ABSLAMC"
+  ],
+  "it": [
+   "TCS",
+   "INFY",
+   "HCLTECH",
+   "WIPRO",
+   "LTM",
+   "PERSISTENT",
+   "COFORGE",
+   "MPHASIS",
+   "LTTS"
+  ],
+  "note": "The closest listed peers are the two other listed rating agencies, ICRA and CARE. Both pass the usability rules (five years of P/E history, no loss points, no P/E above 100x since 30-Sep-2021), but two names is fewer than three, so the thin-peer rule applies: widen to the next group the market uses. The house set for capital-market businesses is the one CAMS and KFINTECH used (CDSL, CAMS, NAM-INDIA, UTIAMC, ABSLAMC; BSE and MCX fail the 100x test, KFINTECH and HDFCAMC lack a five-year series). As in ADANIPORTS, ATGL and COALINDIA, the natural names stay in the widened set. Base = all seven. India Ratings (Fitch) is unlisted.",
+  "factors": {
+   "base7": 0.4,
+   "ratingAgencies": -23.2,
+   "capMkt5": 6,
+   "it9": -31.3,
+   "base7PlusHdfcamcKfin": -5.5,
+   "base7Ev": -3.8,
+   "ownMove": -23.5,
+   "base7Since2025Oct": -9,
+   "ratingSince2025Oct": -17,
+   "base7Since2025Jan": -8,
+   "ratingSince2025Jan": -22.65
+  },
+  "perPeer": [
+   [
+    "ICRA",
+    20.8,
+    35.2,
+    -40.9
+   ],
+   [
+    "CARERATING",
+    27.4,
+    29,
+    -5.5
+   ],
+   [
+    "CDSL",
+    56.1,
+    55.9,
+    0.4
+   ],
+   [
+    "CAMS",
+    33.7,
+    41.7,
+    -19.2
+   ],
+   [
+    "NAM-INDIA",
+    41.8,
+    32.2,
+    29.8
+   ],
+   [
+    "UTIAMC",
+    21.2,
+    20,
+    6
+   ],
+   [
+    "ABSLAMC",
+    28.5,
+    21.8,
+    30.7
+   ],
+   [
+    "CRISIL (self, not in set)",
+    36.8,
+    48.1,
+    -23.5
+   ]
+  ],
+  "perPeerNote": "Trailing P/E at the 30-Sep-2026 close vs median of Screener weekly P/E from 30-Sep-2021 (sector-factor.js). ICRA de-rated through 2026 (35x to 21x) as its Moody's captive work shrank (Kotak 5-Jan-2026); its earnings are not distorted (FY26 EPS Rs188, TTM Rs207), so it stays in."
+ },
+ "street": {
+  "title": "Street view: one active broker (Kotak), ADD with a fair value of Rs5,000, about 30x forward earnings",
+  "text": "Crisil is thinly covered. The only dated targets standing at 30-Sep-2026 are Kotak's: it upgraded the stock from REDUCE to ADD on 22-Jul-2026 after Q2CY26 (fair value Rs4,800 from Rs4,700, ~30x June-2028E EPS), then raised the fair value to Rs5,000 on 27-Aug-2026 after meeting the CEO and CFO (stock Rs4,519 then). In Jan-2026 Kotak had moved from SELL to REDUCE (SoTP fair value Rs4,600, ~30x Mar-2028E earnings). Data services show a second, unnamed analyst (S&P Global consensus of two; average target about Rs4,908-4,958); we cannot date or source it, so it is not in our table. The last other broker notes we found are 2022-23 (Monarch, Yes Securities).",
+  "methodText": "Kotak, the one broker whose method we can read, values Crisil on P/E (SoTP, ratings and non-ratings, landing at ~30x one-year-forward EPS: June-2028E in Jul-2026, March-2028E in Jan-2026). It values ICRA the same way (30x Mar-2028E). So the method is P/E on twelve-month-forward earnings. For a December company the house Sep-28E basis is 0.25 x CY27E + 0.75 x CY28E.",
+  "streetMultTxt": "~30x one-year-forward EPS (Kotak; June-2028E)",
+  "brokers": [
+   {
+    "broker": "Kotak (KIE via Kotak Neo)",
+    "rating": "ADD",
+    "tp": 5000,
+    "date": "2026-08-27",
+    "method": "P/E",
+    "multiple": "~30x",
+    "on": "Jun-28",
+    "thesis": "Raised after CEO/CFO meeting: domestic ratings ~18% revenue CAGR on bank-loan pricing; non-ratings 9-10% CAGR called conservative; risks AI/GCC, weak bonds",
+    "src": "https://insights.dsij.in/markets/reports/report-details/crisil-ltd/45384",
+    "published": "2026-08-27",
+    "low": true
+   },
+   {
+    "broker": "Kotak (22-Jul, superseded)",
+    "rating": "ADD (from REDUCE)",
+    "tp": 4800,
+    "date": "2026-07-22",
+    "method": "P/E",
+    "multiple": "30x",
+    "on": "Jun-28",
+    "thesis": "Upgrade on ~25% EPS growth in Q2CY26 (~28% revenue); comfort on implied value of non-ratings",
+    "src": "https://www.kotakneo.com/uploads/Rating_Monitor_Crisil_22_July_2026_bd75c81529.pdf",
+    "published": "2026-07-22",
+    "low": true,
+    "superseded": true
+   },
+   {
+    "broker": "Kotak (5-Jan, superseded)",
+    "rating": "REDUCE (from SELL)",
+    "tp": 4600,
+    "date": "2026-01-05",
+    "method": "P/E (SoTP)",
+    "multiple": "~30x",
+    "on": "Mar-28",
+    "thesis": "EPS CAGR ~16% FY25-27E; ratings revenue 18% CAGR; S&P captive ~13%; non-ratings 11% incl. M&A",
+    "src": "https://investmentguruindia.com/newsdetail/capital-markets-round-up-on-rating-agencies-by-kotak-institutional-equities948165",
+    "published": "2026-01-06",
+    "superseded": true
+   }
+  ],
+  "estimates": [],
+  "estimatesNote": "Kotak's EPS estimates are not in the summaries we could read (both Kotak Neo PDFs return 403 to our research-tool identity). Implied: Rs4,800 / 30x = ~Rs160 June-2028E EPS (Jul-2026 note)."
+ },
+ "consensus": {
+  "avgTarget": "4,908-4,958 (two analysts, S&P Global/Investing.com; undated snapshots)",
+  "used": false
+ },
+ "ownership": {
+  "promoter": 66.64,
+  "fii": 6.38,
+  "dii": 12.95,
+  "public": 14.02,
+  "src": "Screener.in, Jun-2026"
+ },
+ "stock": {
+  "close30Sep": 4450.8,
+  "high52w": [
+   "2025-10-24",
+   4967.55
+  ],
+  "low52w": [
+   "2026-04-02",
+   3707.75
+  ],
+  "ath": [
+   "2025-01-03",
+   6099.4
+  ],
+  "yearAgo": [
+   "2025-10-03",
+   4612.3
+  ],
+  "fiveYearsAgo": [
+   "2021-09-24",
+   2864.6
+  ],
+  "trailingPe": 36.8,
+  "mcapCr": 32548,
+  "src": "Screener.in weekly prices; NSE close file"
+ },
+ "moat": [
+  [
+   "Domestic ratings",
+   "Strong",
+   "Regulated oligopoly; issuers need ratings, investors prefer the top name; Crisil gave 339 of 725 fresh ratings in FY26 (SEBI annual report); 7,200+ ratings outstanding feed surveillance fees"
+  ],
+  [
+   "GAC (S&P work)",
+   "Captive",
+   "Cost-plus work for its parent: steady, but the margin and scope are S&P's choice"
+  ],
+  [
+   "Coalition Greenwich",
+   "Moderate-strong",
+   "Benchmark data that banks contribute and buy back (all top-20 investment banks); hard to copy, but clients are a few large banks"
+  ],
+  [
+   "Integral IQ",
+   "Weak-moderate",
+   "Outsourced research, risk and lending work for global banks; competes with KPOs and banks' own captive centres (GCCs); exposed to GenAI automation"
+  ],
+  [
+   "Crisil Intelligence",
+   "Moderate",
+   "Sticky franchises (MF valuations, fixed-income indices, bank risk platforms) beside commoditised research and consulting"
+  ]
+ ],
+ "critiques": [
+  "Ratings revenue grew 21% in H1 CY26 while bond issuance fell 18% (26% in Q2): growth came from surveillance fees on the 2024-25 wins and bank-loan ratings. Surveillance follows new ratings with a lag, so weak 2026 issuance shows up in 2027.",
+  "About 70% of revenue is research and analytics sold mostly to large global banks: discretionary spend, exposed to GenAI automation and to banks moving work into their own India centres. The IT services set the market prices for the same fears is 31% below its five-year P/E.",
+  "H1 CY26 growth of 29% is flattered: PriceMetrix (acquired Nov-2025, revenue not disclosed), ~US$4.5 mn of renewals pulled into Q1, and a weaker rupee. Organic constant-currency growth is not disclosed.",
+  "GAC (S&P work, Rs382 cr in CY25) earns a fixed transfer-pricing margin on cost: it grows only as fast as S&P delegates. ICRA's equivalent work for Moody's is shrinking with automation.",
+  "Disclosure is thin: two segments, no sub-business revenue, no guidance, one analyst call a year.",
+  "S&P owns 66.64%: minorities cannot influence strategy, and S&P decides which acquisitions sit in Crisil. In its favour: no royalty to S&P and a ~58% payout."
+ ],
+ "gaps": [
+  "Kotak notes (22-Jul and 27-Aug-2026) return HTTP 403 to our research-tool identity; we rely on Investing.com, DSIJ and search summaries (marked low confidence). No broker EPS estimates.",
+  "The second analyst in the S&P/Investing.com consensus is unnamed and undated; not used.",
+  "Named shareholders at Jun-2026: not fetched; Dec-2025 named holders (AR 2025) and Jun-2026 categories (Screener) used.",
+  "PriceMetrix revenue and profit, sub-business revenue (Coalition Greenwich, Integral IQ, Intelligence, GAC vs domestic ratings) and constant-currency growth are not disclosed.",
+  "Crisil Ratings Ltd standalone financials not found; domestic ratings growth taken from the Directors' Report (15.7% in CY25) and the call (18.9% in Q1CY26).",
+  "Market share of rating agencies by revenue: no source; SEBI's fresh-ratings count (339 of 725) is the only share metric.",
+  "Average rupee rates by quarter are not in our sources; FX effects are described from company statements only.",
+  "SEBI orders or penalties against Crisil Ratings were not reviewed for this report; the governance score does not cover them.",
+  "Disputed tax demands (Rs780 cr): no breakdown by year or issue beyond AR note 38."
+ ],
+ "conflicts": [
+  "CY24 segments were restated: May-2025 deck Ratings 909.2 / RAS 2,350.6 (profit 398.0 / 505.2) vs AR 2025 911.3 / 2,350.6 (400.1 / 503.1). We use the AR.",
+  "Ratings revenue CY25: Rs1,076.6 cr in note 39 vs Rs1,078.7 cr in the MD&A; the difference is Rs2.1 cr of inter-segment revenue. We use 1,078.7 for segment growth and Screener's Rs3,649 cr for the total.",
+  "Screener labels mutual-fund gains as exceptional items (Rs63 cr CY25); Crisil reports none. We use reported EPS.",
+  "Q2CY26 revenue: Rs1,075.4 cr income from operations (deck) vs Rs1,096.5 cr total income in some press reports (includes other income). We use 1,075."
+ ]
+}
