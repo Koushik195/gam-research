@@ -376,8 +376,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 
 ### Capital Goods (63)
 
-- B01 · claimed (B, 04-Dec-2026) · HAL published (HOLD, 4,490), BEL published (SELL, 310), TMCV published (HOLD, 455), BHEL published (HOLD, 420), ABB moved to A and claimed (A, 22-Dec-2026, GAM Research's 22-Dec-2026 "make reports for these 5 stocks" to Team A; December year-end, engine support being added by Team A)
-- B02 · claimed (B, 04-Dec-2026) · CGPOWER published (HOLD, 820), CUMMINSIND published (SELL, 3,010), POWERINDIA published (SELL, 28,255), SIEMENS published (HOLD, 4,135), POLYCAB published (SELL, 7,225)
+- B01 · claimed (B, 04-Dec-2026) · HAL published (HOLD, 4,490), BEL published (SELL, 310), TMCV published (HOLD, 455), BHEL published (HOLD, 420), ABB published (SELL, 5,995; moved to A on GAM Research's 22-Dec-2026 request, December year-end; regime break flagged, post-2024 window BUY 7,870) · CGPOWER published (HOLD, 820), CUMMINSIND published (SELL, 3,010), POWERINDIA published (SELL, 28,255), SIEMENS published (HOLD, 4,135), POLYCAB published (SELL, 7,225)
 - B03 · claimed (B, 07-Dec-2026) · ENRIN (in progress (B, 22-Dec-2026, GAM Research: "ENRIN complete this after HEGAM"; September year-end on the year-end-month engine support of PLAYBOOK §7d)), GVT&D published (SELL, 3,265), ASHOKLEY published (HOLD, 155), MAZDOCK published (SELL, 890), WAAREEENER published (BUY, 3,350)
 - B04 · claimed (B, 07-Dec-2026) · WELCORP published (SELL, 1,285), APARINDS published (SELL, 7,910), APLAPOLLO published (BUY, 3,060), SUZLON published (BUY, 69), CPPLUS published (SELL, 2,470)
 - B05 · published (B, 09-Dec-2026) · SUPREMEIND published (SELL, 3,035), PREMIERENE published (BUY, 1,050), PTCIL published (HOLD, 24,140), BDL published (BUY, 1,550), ASTRAL published (BUY, 2,365)
