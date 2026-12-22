@@ -424,7 +424,7 @@ GAM Research asked for a "Financials" tab: a quarterly results tracker in their 
 - B34 · claimed (B, 25-Nov-2026) · RELIANCE published (HOLD, 1,200), ONGC published (SELL, 205), COALINDIA published (HOLD, 430), IOC published (SELL, 110), BPCL published (HOLD, 295)
 - B35 · claimed (B, 26-Nov-2026) · OIL published (HOLD, 470), HINDPETRO published (SELL, 305), ATGL published (BUY, 1,040), AEGISLOG published (SELL, 600), GAIL published (SELL, 135)
 - B36 · published (B, 26-Nov-2026) · PETRONET published (SELL, 250), MRPL published (SELL, 85), AEGISVOPAK published (HOLD, 285), CHENNPETRO published (SELL, 760), IGL published (BUY, 230)
-- B37 · published except CASTROLIND (B, 01-Dec-2026) · CASTROLIND moved to A and claimed (A, 22-Dec-2026, GAM Research's 22-Dec-2026 "make reports for these 5 stocks" to Team A; December year-end, engine support being added by Team A), MGL published (HOLD, 1,110)
+- B37 · published (B, 01-Dec-2026; CASTROLIND by A, 22-Dec-2026) · CASTROLIND published (SELL, 185; moved to A on GAM Research's 22-Dec-2026 request, December year-end)
 
 ### Metals & Mining (17)
 
