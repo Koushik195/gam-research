@@ -9,6 +9,7 @@
 const { writeRows, header, title, band, colL, FMT } = require('./excel-model');
 const { lenderHistory, baseOf } = require('./forecast-lender');
 const S2 = require('./excel-lender-sheets');
+const { yearEndOf, defaultRollMonths } = require('./periods');
 
 const NAVY = 'FF0D1F44', BLUE = 'FF0000FF', GREEN = 'FF007A33', INPUT = 'FFFFF2CC', MUTED = 'FF6B7280';
 const isNum = v => typeof v === 'number' && Number.isFinite(v);
@@ -112,7 +113,7 @@ function buildAssumptions(wb, M, ctx) {
   scal('Residual income: years over which ROE fades to the sustainable level', v.fadeYears || 8, 'num', 'Linear fade after the last forecast year.', 'FadeYears');
   scal('Residual income: long-run payout, %', v.payoutTo || 30, 'd2', 'Payout rises linearly to this level over the fade period.', 'PayoutTo');
   scal('Residual income: book-value uplift per share, ₹', v.bookUpliftPerShare || 0, 'd2', 'Adjustment to the opening book (normally 0).', 'BookUplift');
-  scal('Months to roll the value forward to the 12-month target', v.rollForwardMonths ?? 6, 'num', `Residual income is valued at end-${years[0]}; target date is 12 months after the as-of date.`, 'RollMonths');
+  scal('Months to roll the value forward to the 12-month target', v.rollForwardMonths ?? defaultRollMonths(yearEndOf(M.annual.periods), years[0], M.meta.asOf), 'num', `Residual income is valued at end-${years[0]}; target date is 12 months after the as-of date.`, 'RollMonths');
   wa.getCell(`A${r}`).value = `Residual-income horizon: ${v.years || 15} years (structure of the Valuation sheet; change it in assumptions.json).`; wa.getCell(`A${r}`).font = { italic: true, size: 9, color: { argb: MUTED } };
   ctx.sustRow = sr;
   return { wa, AR, input };

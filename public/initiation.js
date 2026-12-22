@@ -263,7 +263,7 @@ function annotated(spec) {
   const rows = spec.rows;
   const nActual = spec.quarterly ? labels.length : CTX.fin.nActual;
   let k = 0; const list = [];
-  const head = `<tr><th>${spec.quarterly ? '₹ crore' : '₹ crore, FY'}</th>${labels.map(l => `<th class="${isEst(l) ? 'e' : ''}">${l}</th>`).join('')}</tr>`;
+  const head = `<tr><th>${spec.quarterly ? '₹ crore' : /^CY/.test(CTX.A.labels.at(-1) || '') ? '₹ crore, CY' : '₹ crore, FY'}</th>${labels.map(l => `<th class="${isEst(l) ? 'e' : ''}">${l}</th>`).join('')}</tr>`;
   const body = rows.map(r => {
     if (r.section) return `<tr class="sec"><td colspan="${labels.length + 1}">${esc(r.section)}</td></tr>`;
     const vals = r.fn ? labels.map((_, i) => { try { return new Function('i', 'g', `return (${r.fn});`)(i, get); } catch { return null; } }) : (r.src ? get(r.src) : T[r.key]) || [];
@@ -383,7 +383,7 @@ function render(M) {
   const ak = M.research.company?.annualKpis || [];
   if (!M.kfin) for (const f of new Set(ak.flatMap(r => Object.keys(r)))) {
     if (f === 'fy' || f === 'src') continue;
-    CTX.kpi[f] = M.fin.labels.map(l => ak.find(r => r.fy === l)?.[f] ?? null);
+    CTX.kpi[f] = M.fin.labels.map(l => (ak.find(r => r.fy === l) ?? (/^CY/.test(l) ? ak.find(r => r.fy === `Dec${l.slice(2)}`) : undefined))?.[f] ?? null); // calendar years: a 'Dec25' row matches CY25
   }
   if (!M.kfin && CTX.kpi.units) CTX.kpi.units = CTX.kpi.units.map((v, i) => v ?? M.forecast.F.volume[i - M.fin.nActual] ?? null);
   document.title = `${M.meta.name} · Initiating Coverage · GAM Research`;

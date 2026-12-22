@@ -34,20 +34,10 @@ function stats(values) {
 }
 const percentileOf = (values, x) => { const v = values.filter(isNum); return v.length && isNum(x) ? (v.filter(y => y <= x).length / v.length) * 100 : null; };
 
-// ---------- period labels (Indian fiscal year, Apr–Mar) ----------
-const MON = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
-function fyLabel(p) {
-  const [m, y] = p.split(' ');
-  if (!y) return p; // "TTM"
-  return m === 'Mar' ? `FY${y.slice(2)}` : `${m}${y.slice(2)}`;
-}
-function qLabel(p) {
-  const [m, y] = p.split(' ');
-  const mm = MON[m];
-  const fy = mm <= 3 ? +y : +y + 1;
-  const q = mm <= 3 ? 4 : mm <= 6 ? 1 : mm <= 9 ? 2 : 3;
-  return `Q${q}FY${String(fy).slice(2)}`;
-}
+// ---------- period labels ----------
+// Indian fiscal year (Apr–Mar: FY26, Q1FY27) for March year-ends; calendar labels (CY25, Q2CY26) for
+// December year-ends. `st` = { ye, legacy } from src/periods.js labelStyle(); omitted = March.
+const { fyLabel, qLabel, labelStyle, resultLag, MNAME } = require('./periods');
 const quarterKey = d => { const [y, m] = d.split('-').map(Number); return `${['Mar', 'Jun', 'Sep', 'Dec'][Math.floor((m - 1) / 3)]} ${y}`; };
 
 // Screener labels differ for banks / NBFCs; first alias found wins.
@@ -75,9 +65,10 @@ function sched(raw, section, parent, item, periods) {
   return s ? periods.map(p => (isNum(s[p]) ? s[p] : null)) : periods.map(() => null);
 }
 
-function buildAnnual(raw) {
+function buildAnnual(raw, st) {
   const pl = raw.tables['profit-loss'], bs = raw.tables['balance-sheet'], cf = raw.tables['cash-flow'], rt = raw.tables.ratios;
-  // P&L carries a TTM column; balance sheet / cash flow don't. Align everything on the FY columns.
+  // P&L carries a TTM column; balance sheet / cash flow don't. Align everything on the FY columns
+  // (so a December company's half-year "Jun 2026" balance-sheet column is left out).
   const periods = pl.periods.filter(p => p !== 'TTM');
   const n = periods.length;
   const fromTable = (t, key) => {
@@ -85,7 +76,7 @@ function buildAnnual(raw) {
     if (!row) return Array(n).fill(null);
     return periods.map(p => { const i = t.periods.indexOf(p); return i >= 0 ? row[i] ?? null : null; });
   };
-  const A = { periods, labels: periods.map(fyLabel) };
+  const A = { periods, labels: periods.map(p => fyLabel(p, st)) };
   for (const k of ['sales', 'expenses', 'ebitda', 'opm', 'otherIncome', 'interest', 'dep', 'pbt', 'taxPct', 'pat', 'eps', 'payout']) A[k] = fromTable(pl, k);
   for (const k of ['equity', 'reserves', 'borrowings', 'deposits', 'otherLiab', 'totalLiab', 'fixedAssets', 'cwip', 'investments', 'otherAssets', 'totalAssets']) A[k] = fromTable(bs, k);
   for (const k of ['cfo', 'cfi', 'cff', 'netCash', 'fcf']) A[k] = fromTable(cf, k);
@@ -165,11 +156,11 @@ function buildAnnual(raw) {
   return A;
 }
 
-function buildQuarterly(raw) {
+function buildQuarterly(raw, st) {
   const q = raw.tables.quarters;
   if (!q) return null;
   const periods = q.periods;
-  const Q = { periods, labels: periods.map(qLabel) };
+  const Q = { periods, labels: periods.map(p => qLabel(p, st)) };
   for (const k of ['sales', 'expenses', 'ebitda', 'opm', 'otherIncome', 'interest', 'dep', 'pbt', 'taxPct', 'pat', 'eps']) Q[k] = pick(q, k) || periods.map(() => null);
   const S = (par, item) => sched(raw, 'quarters', par, item, periods);
   Q.salesYoY = S('Sales', 'YOY Sales Growth %');
@@ -184,7 +175,7 @@ function buildQuarterly(raw) {
 }
 
 // 20 years of quarterly sales and margins from the chart series.
-function buildLongQuarterly(raw) {
+function buildLongQuarterly(raw, st) {
   const m = raw.charts?.margins;
   if (!m?.OPM) return null;
   const byQ = {};
@@ -193,7 +184,7 @@ function buildLongQuarterly(raw) {
   }
   const rows = Object.values(byQ).sort((a, b) => a.date.localeCompare(b.date));
   rows.forEach((r, i) => {
-    r.label = qLabel(quarterKey(r.date));
+    r.label = qLabel(quarterKey(r.date), st);
     r.salesYoY = i >= 4 ? r1(growth(r.sales, rows[i - 4].sales)) : null;
   });
   return rows;
@@ -279,25 +270,27 @@ function readJson(file) { try { return JSON.parse(fs.readFileSync(file, 'utf8'))
 // ---------- as-of freeze ----------
 // A published report is fixed at its as-of date: results, balance sheets and shareholding that
 // were not public by then are dropped, and prices/multiples stop at that date. Results count as
-// public ~45 days after quarter-end (60 for the March quarter / annual), shareholding ~21 days.
+// public ~45 days after quarter-end (60 for the year-end quarter / annual: March for March companies,
+// December for December companies), shareholding ~21 days.
 const MON_END = { Mar: 2, Jun: 5, Sep: 8, Dec: 11 };
-function releasedBy(period, asOf, lag) {
+function releasedBy(period, asOf, lag, ye = 3) {
   const [m, y] = String(period).split(' ');
   if (!(m in MON_END) || !y) return true; // 'TTM' etc.
   const end = new Date(Date.UTC(+y, MON_END[m] + 1, 0));
-  end.setUTCDate(end.getUTCDate() + (lag ?? (m === 'Mar' ? 60 : 45)));
+  end.setUTCDate(end.getUTCDate() + (lag ?? resultLag(m, ye)));
   return end.toISOString().slice(0, 10) <= asOf;
 }
-function freezeAsOf(raw, asOf) {
+function freezeAsOf(raw, asOf, st = { ye: 3 }) {
   const R = JSON.parse(JSON.stringify(raw));
-  const live = { quarter: raw.tables?.quarters ? qLabel(raw.tables.quarters.periods.at(-1)) : null, price: raw.charts?.price?.Price?.at(-1) };
+  const ye = st.ye;
+  const live = { quarter: raw.tables?.quarters ? qLabel(raw.tables.quarters.periods.at(-1), st) : null, price: raw.charts?.price?.Price?.at(-1) };
   for (const t of Object.values(R.tables || {})) {
-    const keep = t.periods.map(p => releasedBy(p, asOf));
+    const keep = t.periods.map(p => releasedBy(p, asOf, undefined, ye));
     t.periods = t.periods.filter((_, i) => keep[i]);
     for (const k of Object.keys(t.rows)) t.rows[k] = t.rows[k].filter((_, i) => keep[i]);
   }
   for (const sec of Object.values(R.schedules || {})) for (const par of Object.values(sec || {})) for (const item of Object.values(par || {}))
-    if (item && typeof item === 'object') for (const p of Object.keys(item)) if (/^[A-Z][a-z]{2} \d{4}$/.test(p) && !releasedBy(p, asOf)) delete item[p];
+    if (item && typeof item === 'object') for (const p of Object.keys(item)) if (/^[A-Z][a-z]{2} \d{4}$/.test(p) && !releasedBy(p, asOf, undefined, ye)) delete item[p];
   // TTM = last four released quarters
   const q = R.tables?.quarters, pl = R.tables?.['profit-loss'], t = pl?.periods.indexOf('TTM');
   if (q && pl && t >= 0) for (const k of Object.keys(pl.rows)) {
@@ -310,7 +303,7 @@ function freezeAsOf(raw, asOf) {
     for (const k of Object.keys(S.rows)) S.rows[k] = S.rows[k].filter((_, i) => keep[i]);
   }
   for (const [name, ch] of Object.entries(R.charts || {})) for (const k of Object.keys(ch || {}))
-    if (Array.isArray(ch[k])) ch[k] = ch[k].filter(([d]) => (name === 'margins' ? releasedBy(quarterKey(d), asOf) : d <= asOf));
+    if (Array.isArray(ch[k])) ch[k] = ch[k].filter(([d]) => (name === 'margins' ? releasedBy(quarterKey(d), asOf, undefined, ye) : d <= asOf));
   // Exact closing price on the as-of date, when the exchange close is on file (Screener's series is weekly).
   const closes = readJson(path.join(ROOT, 'data', 'market', 'closes', `${asOf}.json`));
   const close = closes?.closes?.[R.symbol];
@@ -343,12 +336,14 @@ function buildModel(symbol) {
   for (const k of ['street', 'company', 'industry', 'story', 'assumptions', 'initiation', 'deepdive', 'governance', 'products', 'statements', 'segments', 'history']) research[k] = readJson(path.join(rawDir(symbol), 'research', `${k}.json`));
   // The report is frozen at its as-of date (assumptions.asOf); live values are kept for the library.
   const asOf = research.assumptions?.asOf || null;
-  const liveQuarter = raw.tables?.quarters ? qLabel(raw.tables.quarters.periods.at(-1)) : null, livePx = raw.charts?.price?.Price?.at(-1);
-  if (asOf) raw = freezeAsOf(raw, asOf).raw;
+  // Year-end month from the last annual column before the freeze (March unless Screener shows otherwise).
+  const st = labelStyle(symbol, raw.tables?.['profit-loss']?.periods?.filter(p => p !== 'TTM'), research.assumptions);
+  const liveQuarter = raw.tables?.quarters ? qLabel(raw.tables.quarters.periods.at(-1), st) : null, livePx = raw.charts?.price?.Price?.at(-1);
+  if (asOf) raw = freezeAsOf(raw, asOf, st).raw;
 
-  const annual = buildAnnual(raw);
-  const quarterly = buildQuarterly(raw);
-  const longQuarterly = buildLongQuarterly(raw);
+  const annual = buildAnnual(raw, st);
+  const quarterly = buildQuarterly(raw, st);
+  const longQuarterly = buildLongQuarterly(raw, st);
   const price = priceBlock(raw, loadBenchmark());
   const valuation = {
     pe: valuationBlock(raw.charts?.pe?.['Price to Earning'], price?.last),
@@ -400,11 +395,14 @@ function buildModel(symbol) {
     const nA = model.fin?.nActual ?? annual.labels.length;
     const alias = { units: 'volume' };
     const keys = new Set([...ak.flatMap(r => Object.keys(r)), ...Object.keys(F)].filter(k => k !== 'fy' && k !== 'src' && k !== 'years'));
+    // Non-March year-ends: a KPI row keyed "Dec25" also matches the label "CY25" (and the reverse).
+    const yk = l => (st.ye === 3 ? l : String(l).replace(new RegExp(`^(?:${MNAME[st.ye]}|CY|FY)(\\d\\d)$`), 'YE$1'));
+    const akRow = l => ak.find(r => r.fy === l) ?? (st.ye === 3 ? undefined : ak.find(r => yk(r.fy) === yk(l)));
     model.kfin = { labels };
     for (const k of keys) {
       const fk = F[k] ? k : F[alias[k]] ? alias[k] : null;
       if (!ak.some(r => isNum(r[k])) && !fk) continue;
-      model.kfin[k] = labels.map((l, i) => (i < nA ? ak.find(r => r.fy === l)?.[k] ?? null : fk && Array.isArray(F[fk]) ? F[fk][i - nA] ?? null : null));
+      model.kfin[k] = labels.map((l, i) => (i < nA ? akRow(l)?.[k] ?? null : fk && Array.isArray(F[fk]) ? F[fk][i - nA] ?? null : null));
     }
     // Growth series (e.g. gwpGrowth) for actual years, derived from the level series.
     for (const k of Object.keys(model.kfin)) {

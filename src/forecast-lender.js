@@ -207,7 +207,7 @@ function lenderValue(F, as, price, deps, kase = 'base') {
   const pickOf = m => a => (m.roll ? a[yi(m.roll[0])] * (1 - m.roll[2]) + a[yi(m.roll[1])] * m.roll[2] : a[Math.max(0, yi(m.year))]);
   const jpb = (S - g) / (ke - g);
   const ri = deps.residualIncome(F, as, price, { sustainableRoe: S });
-  const riValue = ri.perShare * Math.pow(1 + ri.ke / 100, (v.rollForwardMonths ?? 6) / 12);
+  const riValue = ri.perShare * Math.pow(1 + ri.ke / 100, (v.rollForwardMonths ?? deps.rollMonths ?? 6) / 12); // 6 for March year-ends (src/periods.js)
   const list = v.blend?.methods || [
     { key: 'jpb', method: 'jpb', name: 'Justified P/B', role: 'primary' },
     { key: 'ri', method: 'ri', name: 'Residual income', role: 'cross-check' },

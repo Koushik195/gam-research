@@ -17,14 +17,19 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '
 const linkify = u => (u ? String(u).split(/\s*;\s*/).filter(Boolean).map((h, i) => `<a href="${esc(h)}" target="_blank" rel="noopener">[${i + 1}]</a>`).join(' ') : '');
 const last = a => a[a.length - 1];
 
-// ---------- period helpers (Indian FY) ----------
-function qOf(dateStr) { // 'YYYY-MM' or 'YYYY-MM-DD' → 'Q2FY27'
+// ---------- period helpers (Indian FY; calendar years for December year-ends) ----------
+// CAL = true when the model's labels are calendar (CY25, Q2CY26: src/periods.js); set in markers().
+let CAL = false;
+function qOf(dateStr) { // 'YYYY-MM' or 'YYYY-MM-DD' → 'Q2FY27' (calendar: 'Q3CY26')
   const [y, m] = dateStr.split('-').map(Number);
+  if (CAL) return `Q${Math.ceil(m / 3)}CY${String(y).slice(2)}`;
   const fy = m <= 3 ? y : y + 1;
   const q = m <= 3 ? 4 : m <= 6 ? 1 : m <= 9 ? 2 : 3;
   return `Q${q}FY${String(fy).slice(2)}`;
 }
-const fyOf = dateStr => { const [y, m] = dateStr.split('-').map(Number); return `FY${String(m <= 3 ? y : y + 1).slice(2)}`; };
+// Broker-model years: the first two forecast years for calendar-year companies, else FY27E / FY28E.
+const BMY = M => (/^CY/.test(M.annual?.labels?.at(-1) || '') && M.forecast?.F?.years ? M.forecast.F.years.slice(0, 2) : ['FY27E', 'FY28E']);
+const fyOf = dateStr => { const [y, m] = dateStr.split('-').map(Number); return CAL ? `CY${String(y).slice(2)}` : `FY${String(m <= 3 ? y : y + 1).slice(2)}`; };
 
 // ---------- charts ----------
 Chart.defaults.font.family = "'Segoe UI', system-ui, Arial, sans-serif";
@@ -107,6 +112,7 @@ function chapter(id, title, sub, body) {
 
 // Timeline events → chart markers on annual (FY) or quarterly (Qn FYyy) axes.
 function markers(M, axis) {
+  CAL = /^CY/.test(M.annual?.labels?.at(-1) || '');
   const tl = M.research.company?.timeline || [];
   const keep = tl.filter(e => e.chart || e.major);
   const src = keep.length ? keep : tl.filter(e => ['corporate', 'capacity', 'regulation', 'macro'].includes(e.category));
@@ -390,7 +396,7 @@ function street(M) {
   const s = M.research.street;
   if (!s) return chapter('street', 'The street view', '', `<div class="notice">Consensus estimates not yet loaded for this company.</div>`);
   const A = M.annual, i = A.labels.length - 1, P = M.price;
-  const cons = (s.consensus || []).filter(c => /^FY\d\dE$/.test(c.fy) && (isNum(c.eps) || isNum(c.revenue)));
+  const cons = (s.consensus || []).filter(c => /^(FY|CY)\d\dE$/.test(c.fy) && (isNum(c.eps) || isNum(c.revenue)));
   const fwd = cons.map(c => ({ ...c, pe: isNum(c.eps) ? P.last / c.eps : null, epsG: null }));
   fwd.forEach((c, k) => { const prev = k ? fwd[k - 1].eps : A.eps[i]; c.epsG = isNum(c.eps) && isNum(prev) ? (c.eps / prev - 1) * 100 : null; c.revG = isNum(c.revenue) ? ((c.revenue / (k ? fwd[k - 1].revenue : A.sales[i])) - 1) * 100 : null; });
   const r = s.ratings || {};
@@ -405,7 +411,7 @@ function street(M) {
       <tr class="b"><td>P/E at ${rs(P.last)}</td><td>${x(P.last / A.eps[i - 1])}</td><td>${x(P.last / A.eps[i])}</td>${fwd.map(c => `<td class="est">${x(c.pe)}</td>`).join('')}</tr></tbody></table>
       <div class="src">${esc(cons[0]?.source || '')} ${linkify(cons[0]?.url)}</div></div>
       ${box('c-rev-eps', 'Estimate revisions', 'Consensus EPS for the current year over time (₹)')}</div>
-    ${be.length ? `<div class="card" style="margin-top:14px"><h3>Broker models</h3><div class="tablewrap"><table class="fin"><thead><tr><th>Broker</th><th>Date</th>${['FY27E', 'FY28E'].map(y => `<th>${y} Rev</th><th>${y} EBITDA %</th><th>${y} EPS</th>`).join('')}<th>Basis</th></tr></thead><tbody>${be.map(b => `<tr><td>${esc(b.broker)}</td><td>${esc(b.date)}</td>${['FY27E', 'FY28E'].map(y => `<td>${fmt(b[y]?.revenue)}</td><td>${fmt(b[y]?.ebitdaMargin, 1)}</td><td>${fmt(b[y]?.eps, 1)}</td>`).join('')}<td style="text-align:left">${esc(b.basis || '')} ${linkify(b.url)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
+    ${be.length ? `<div class="card" style="margin-top:14px"><h3>Broker models</h3><div class="tablewrap"><table class="fin"><thead><tr><th>Broker</th><th>Date</th>${BMY(M).map(y => `<th>${y} Rev</th><th>${y} EBITDA %</th><th>${y} EPS</th>`).join('')}<th>Basis</th></tr></thead><tbody>${be.map(b => `<tr><td>${esc(b.broker)}</td><td>${esc(b.date)}</td>${BMY(M).map(y => `<td>${fmt(b[y]?.revenue)}</td><td>${fmt(b[y]?.ebitdaMargin, 1)}</td><td>${fmt(b[y]?.eps, 1)}</td>`).join('')}<td style="text-align:left">${esc(b.basis || '')} ${linkify(b.url)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
     <div class="grid g2" style="margin-top:14px">${box('c-tp', 'Broker targets vs price', `₹; line = current price ${rs(P.last)}`)}
       <div class="card"><h3>Latest broker calls</h3><div class="tablewrap" style="max-height:300px"><table class="fin"><thead><tr><th>Broker</th><th>Rating</th><th>Target</th><th>Date</th></tr></thead><tbody>${(s.brokers || []).map(b => `<tr title="${esc(b.thesis)}"><td>${esc(b.broker)} ${linkify(b.url)}</td><td>${esc(b.rating)}</td><td>${fmt(b.tp)}</td><td>${esc(b.date)}</td></tr><tr><td colspan="4" style="white-space:normal;text-align:left;font-size:11.5px;color:#6b7280">${esc(b.thesis)}</td></tr>`).join('')}</tbody></table></div></div></div>
     <div class="bb" style="margin-top:14px"><div class="card bull"><h3>Bull case</h3><ul>${(s.bull || []).map(b => `<li>${esc(b)}</li>`).join('')}</ul></div><div class="card bear"><h3>Bear case</h3><ul>${(s.bear || []).map(b => `<li>${esc(b)}</li>`).join('')}</ul></div></div>

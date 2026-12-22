@@ -17,8 +17,14 @@ function readHistory(sym) {
   try { return JSON.parse(fs.readFileSync(historyFile(sym), 'utf8')); } catch { return { symbol: sym, events: [] }; }
 }
 
-// 'Q2FY27' → sortable number
-const qNum = q => { const m = /^Q([1-4])FY(\d{2})$/.exec(q || ''); return m ? +m[2] * 4 + +m[1] : null; };
+// 'Q2FY27' → sortable number. Calendar labels (December year-ends) sit on the same scale, ordered by
+// the quarter's end date: Q2CY26 (Jun-2026) = Q1FY27, Q3CY26 (Sep-2026) = Q2FY27, Q1CY27 (Mar-2027) = Q4FY27.
+const qNum = q => {
+  const m = /^Q([1-4])(FY|CY)(\d{2})$/.exec(q || '');
+  if (!m) return null;
+  const n = +m[1], y = +m[3];
+  return m[2] === 'FY' ? y * 4 + n : n === 1 ? y * 4 + 4 : (y + 1) * 4 + n - 1;
+};
 
 // Price on (or the last close before) a date, from the model's price series.
 function priceOn(M, date) {

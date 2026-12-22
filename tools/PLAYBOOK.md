@@ -239,6 +239,58 @@ close: for short histories compute the series on all weekly closes in your ctx (
   Start the own window at the break (LTF precedent) and pair it with the peers' move over the same
   window (HYUNDAI/BAJAJHFL); show the since-2021 median as a sensitivity row.
 
+## 7d. December year-end companies (CRISIL, ABB, SCHAEFFLER, CIEINDIA, CASTROLIND)
+
+The engine (src/periods.js) reads the year-end month from the last non-TTM column of Screener's
+annual P&L. "Dec 2025" means a calendar-year company; any suffix ("(S)", "9m", "15m") is ignored
+when the month is read. March companies are unchanged. VBL and HEXT were published before this
+change and keep their old labels (Dec25, Q1FY27). `assumptions.periodLabels: 'legacy'` forces the old
+labels and `'yearEnd'` forces the new ones; new December reports set neither.
+
+- **Labels.** Actual years are CY14…CY25. Quarters are calendar: Jan-Mar = Q1, so Jun 2026 = Q2CY26.
+  Use these in exhibit `from`/`to`, `{{…}}` tokens, `statementNotes` keys ("sales@CY25", "sales@Q2CY26")
+  and `company.json` `annualKpis` `fy` (write "CY25"; "Dec25" also matches).
+- **As-of freeze.** The December annual results and the Dec quarter are released 60 days after
+  period end; other quarters, 45 days. At 30-Sep-2026 the last actual year is CY25 and the last
+  quarter is Q2CY26 (Jun 2026). Q2CY26 is the report basis: the library flags "update due" once
+  Q3CY26 (Sep 2026) is out. Calendar and fiscal quarters sort on one scale (Q2CY26 = Q1FY27).
+- **What the author sets in `assumptions.json`:**
+  - `years: ["CY26E","CY27E","CY28E"]`; every per-year array follows that order.
+  - A 12-month target from 30-Sep-2026 sits on Sep-27 to Sep-28 earnings. In the
+    street convention that is "Sep-28E", which equals 0.25 × CY27E + 0.75 × CY28E. So the P/E
+    (or EV/EBITDA) method takes `year: "Sep-28E", roll: ["CY27E","CY28E",0.75]`. If the street
+    quotes CY27E, use `year: "CY27E"` with no roll.
+  - DCF: valued at end-CY26E and rolled to the target date. The default `dcf.rollForwardMonths`
+    is 9 (Dec-26 to Sep-27), so leave it unset. Excel shows the same 9.
+  - P/B-ROE (insurers): the default book discount is the number of months from the book year's
+    end back to the target date. That is 3 for a CY27E book, against 6 for March companies.
+  - Lenders: the residual-income roll also defaults to 9.
+  - Lenders: `discountMonths` on a justified-P/B method is still yours to set (3 for a CY27E
+    book). The lender Excel notes still say "FY26 actual"; that is wording only.
+- **Valuation history.** `forwardMedian` and `forwardMedianPb` (valuation-blend.js) work for
+  December companies:
+  - the multiple at date d uses the next full calendar year's EPS (BVPS);
+  - trough years print as "CY20";
+  - "(S)" columns are read, "9m" and "15m" columns are skipped.
+  - `asof-peers` returns CY revenue, margin and ROE for December peers.
+  - `streetBlocks` handles "Sep-28E", "CY27E" and "Dec-27".
+- **Traps.**
+  - Screener's balance sheet has a half-year "Jun 2026" column. The model ignores it (annual
+    columns only), so use it in the text as a check on your CY26E closing cash and debt.
+  - Screener's TTM = the last four quarters to Sep-2026. That is after the as-of date: use the
+    model's frozen TTM, not Screener's figure.
+  - The quarterly sheet and text say "Q1 = Jan–Mar". Don't write "Q1CY26" for April-June.
+- **Changed year-end (CIEINDIA):** the columns run "Mar 2015", "Dec 2015 9m", then "Dec 2016"
+  onward.
+  - The engine labels the odd columns "Mar15" (a non-year-end month keeps its month) and "CY15"
+    (the 9-month period). Growth rates across them are meaningless.
+  - Add `tools/authoring/CIEINDIA.patch.js`, copying MRF.patch.js, to drop "Mar 2015" and
+    "Dec 2015" from profit-loss, balance-sheet, cash-flow and ratios. The history then starts at
+    CY16.
+  - Write `DROP` as `/^(Mar 2015|Dec 2015)/`, matching the start of the label so that the P&L's
+    "Dec 2015 9m" is caught too.
+  - The forward P/E history needs no patch: it skips the 9-month column.
+
 ## 8. Do not
 
 Bypass a site that blocks automated access (no forged referer/origin headers, no scraping around a

@@ -6,6 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const BASIS = { dcf: 'DCF (cash flows)', sotp: 'Sum of the parts', ri: 'Residual income on book', pe: 'EPS', pb: 'Book value / share', jpb: 'Book value / share (justified P/B)', evEbitda: 'EBITDA', evSales: 'Revenue', evGov: 'Order value (GOV)' };
+const { MON, parsePeriod, yearEndOf, prefixOf } = require('../../src/periods');
 const loadModel = sym => JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', `${sym}.json`), 'utf8'));
 const n0 = v => Math.round(v).toLocaleString('en-IN');
 
@@ -25,18 +26,41 @@ function blendBlocks(sym, { intro, source = 'GAM Research' } = {}) {
   ];
 }
 
+// Raw Screener file; the company's year-end month (3 = March, 12 = December) is read from its annual columns.
+const screener = sym => JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', sym, 'screener.json'), 'utf8'));
+// Next full fiscal year at date d: the current year ends at the first year-end on or after d; use the
+// one after it (March: Apr-2026 to Mar-2027 -> FY28; December: any 2026 date -> CY27).
+const fwdYear = (d, ye) => { const y = +d.slice(0, 4), m = +d.slice(5, 7); return (m <= ye ? y : y + 1) + 1; };
+// Full years by end year. EPS: twelve-month columns in the year-end month, plain or standalone "(S)"
+// (short/long transition periods such as "Mar 2023 15m" are left out). Book value: every year-end column.
+function annualBy(S, M, field, ye) {
+  const by = {};
+  if (field === 'eps') { const pl = S.tables['profit-loss']; pl.periods.forEach((p, i) => { const q = parsePeriod(p); if (q && q.m === ye && (!q.suffix || q.suffix === '(S)')) by[q.y] = pl.rows['EPS in Rs'][i]; }); }
+  else M.annual.periods.forEach((p, i) => { const q = parsePeriod(p); if (q && q.m === ye) by[2000 + q.y % 100] = M.annual.bvps[i]; });
+  M.forecast.F.years.forEach((y, i) => (by[2000 + +y.slice(2, 4)] = M.forecast.F[field][i]));
+  return by;
+}
+
 // One-year-forward multiple history: price ÷ next full fiscal year's EPS (or BVPS), actuals then
 // our estimates for the latest dates.
 function forwardSeries(sym, M, field = 'eps') {
-  const S = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', sym, 'screener.json'), 'utf8'));
-  const by = {};
-  if (field === 'eps') { const pl = S.tables['profit-loss']; pl.periods.forEach((p, i) => { if (/Mar/.test(p)) by[+p.slice(-4)] = pl.rows['EPS in Rs'][i]; }); }
-  else M.annual.labels.forEach((l, i) => (by[2000 + +l.slice(2, 4)] = M.annual.bvps[i]));
-  M.forecast.F.years.forEach((y, i) => (by[2000 + +y.slice(2, 4)] = M.forecast.F[field][i]));
+  const S = screener(sym), ye = yearEndOf(S.tables['profit-loss'].periods), by = annualBy(S, M, field, ye);
   return S.charts.price.Price.filter(([d]) => !M.meta.asOf || d <= M.meta.asOf).filter((_, i) => i % 5 === 0).map(([d, px]) => {
-    const dt = new Date(d), fy = dt.getMonth() >= 3 ? dt.getFullYear() + 2 : dt.getFullYear() + 1;
+    const fy = fwdYear(d, ye);
     return [d, by[fy] > 0 ? Math.round(px / by[fy] * 10) / 10 : null];
   }).filter(x => x[1] != null);
+}
+
+// Our EPS for the twelve months ending at the street's "on" date, for any year-end month: "Sep-28" is
+// 0.25 × CY27E + 0.75 × CY28E for a December company (0.5 × FY28E + 0.5 × FY29E for March);
+// "CY28" / "Dec-28" (or "FY29" / "Mar-29") is that full year. null if a needed year is not forecast.
+function epsOver(F, on, ye) {
+  let y, m, x = /(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-(\d\d)/.exec(on);
+  if (x) { y = 2000 + +x[2]; m = MON[x[1]]; } else if ((x = /(FY|CY)(\d\d)/.exec(on))) { y = 2000 + +x[2]; m = x[1] === 'CY' ? 12 : 3; } else return null;
+  const yb = m <= ye ? y : y + 1, w = 1 - ((yb * 12 + ye) - (y * 12 + m)) / 12; // weight on the year ending at or after the date
+  const val = yy => { const i = F.years.indexOf(`${prefixOf(ye)}${String(yy).slice(2)}E`); return i >= 0 ? F.eps[i] : null; };
+  const b = val(yb), a = w < 1 ? val(yb - 1) : 0;
+  return b == null || a == null ? null : w === 1 ? b : a * (1 - w) + b * w;
 }
 
 // o: { rating, street: [[broker, rating, tp, method, multiple, on, thesis]], streetIntro, ourThesis, noOurEps,
@@ -47,7 +71,8 @@ function streetBlocks(sym, o) {
   const P = B.methods.find(m => m.role === 'primary'), others = B.methods.filter(m => m.role !== 'primary'), idx = m => B.methods.indexOf(m);
   const basisOf = m => (m.metric != null ? `${BASIS[m.method]} ${m.year} ${m.method.startsWith('ev') ? `₹${n0(m.metric)} cr` : `₹${(Math.round(m.metric * 10) / 10).toLocaleString('en-IN')}`}` : BASIS[m.method]);
   const multTxt = m => (m.multiple ? `${m.multiple.base}x (bull ${m.multiple.bull}x, bear ${m.multiple.bear}x)` : m.method === 'jpb' && m.mult != null ? `${Math.round(m.mult * 100) / 100}x (justified)` : '–');
-  const ourAt = (x, on) => { const k = parseFloat(x); if (!k || !on) return '–'; const e = /Sep-28/.test(on) ? (F.eps[1] + F.eps[2]) / 2 : /Jun-28/.test(on) ? F.eps[1] * 0.75 + F.eps[2] * 0.25 : /FY29|Mar-29/.test(on) ? F.eps[2] : /FY28|Mar-28/.test(on) ? F.eps[1] : null; return e ? n0(k * e) : '–'; };
+  const ye = yearEndOf(M.annual.periods);
+  const ourAt = (x, on) => { const k = parseFloat(x); if (!k || !on) return '–'; const e = ye === 3 ? (/Sep-28/.test(on) ? (F.eps[1] + F.eps[2]) / 2 : /Jun-28/.test(on) ? F.eps[1] * 0.75 + F.eps[2] * 0.25 : /FY29|Mar-29/.test(on) ? F.eps[2] : /FY28|Mar-28/.test(on) ? F.eps[1] : null) : epsOver(F, on, ye); return e ? n0(k * e) : '–'; };
   const blocks = [
     { h: `How the street values ${M.meta.name.replace(/ (India )?Ltd$/, '')}` },
     ...(o.streetIntro ? [{ p: o.streetIntro }] : []),
@@ -82,16 +107,13 @@ function streetBlocks(sym, o) {
 // balloons because earnings collapsed, not because the market paid more for normal earnings.
 // Returns { median, medianAll, troughYears, series } (series = [date, pe] points kept).
 function forwardMedian(sym, M, { from = '2021-04-01' } = {}) {
-  const S = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', sym, 'screener.json'), 'utf8'));
-  const by = {}; const pl = S.tables['profit-loss'];
-  pl.periods.forEach((p, i) => { if (/Mar/.test(p)) by[+p.slice(-4)] = pl.rows['EPS in Rs'][i]; });
-  M.forecast.F.years.forEach((y, i) => (by[2000 + +y.slice(2, 4)] = M.forecast.F.eps[i]));
-  const fyOf = d => { const dt = new Date(d); return dt.getMonth() >= 3 ? dt.getFullYear() + 2 : dt.getFullYear() + 1; };
+  const S = screener(sym), ye = yearEndOf(S.tables['profit-loss'].periods), by = annualBy(S, M, 'eps', ye);
+  const fyOf = d => fwdYear(d, ye);
   const trough = fy => { const prev = [by[fy - 1], by[fy - 2], by[fy - 3]].filter(v => v != null); const pk = prev.length ? Math.max(...prev) : null; return !(by[fy] > 0) || (pk > 0 && by[fy] < 0.5 * pk); };
   const all = forwardSeries(sym, M, 'eps').filter(([d]) => d >= from);
   const kept = all.filter(([d]) => !trough(fyOf(d)));
   const med = a => { const s = a.map(x => x[1]).sort((x, y) => x - y); return s.length ? s[Math.floor(s.length / 2)] : null; };
-  return { median: med(kept), medianAll: med(all), troughYears: [...new Set(all.filter(([d]) => trough(fyOf(d))).map(([d]) => `FY${String(fyOf(d)).slice(2)}`))], series: kept };
+  return { median: med(kept), medianAll: med(all), troughYears: [...new Set(all.filter(([d]) => trough(fyOf(d))).map(([d]) => `${prefixOf(ye)}${String(fyOf(d)).slice(2)}`))], series: kept };
 }
 
 // Lenders: median one-year-forward P/B (price ÷ next full fiscal year's book) from Apr-2021 (or `from`) to the as-of date.

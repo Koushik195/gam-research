@@ -8,6 +8,7 @@
 // Mirrors src/forecast.js exactly, so the workbook reproduces the report's target price.
 const NAVY = 'FF0D1F44', BLUE = 'FF0000FF', GREEN = 'FF007A33', BLACK = 'FF000000', INPUT = 'FFFFF2CC', EST = 'FFFDF3DC', SEC = 'FF0D1F44', SUBSEC = 'FFEFE8D6', GRIDC = 'FFE7E2D3', MUTED = 'FF6B7280';
 const isNum = v => typeof v === 'number' && Number.isFinite(v);
+const { yearEndOf, yearPlus, defaultRollMonths, MNAME } = require('./periods');
 const colL = n => { let s = ''; n++; while (n) { const m = (n - 1) % 26; s = String.fromCharCode(65 + m) + s; n = Math.floor((n - 1) / 26); } return s; }; // 0 → A
 const FMT = { num: '#,##0;[Red](#,##0);–', d1: '#,##0.0;[Red](#,##0.0);–', d2: '#,##0.00;[Red](#,##0.00);–', pct: '0.0%;[Red]-0.0%;–', x: '0.0"x";[Red]-0.0"x";–', d3: '0.000', days: '0" d";[Red]-0" d";–' };
 
@@ -79,6 +80,8 @@ function buildOperatingModel(wb, M) {
   const C0 = 2; // first period column = C
   const col = i => colL(C0 + i);
   const b = nH - 1; // base year (FY26)
+  // Year-end month (src/periods.js): March keeps its original texts; other year-ends name their own years.
+  const YE = yearEndOf(A.periods), BASE = YE === 3 ? 'FY26' : hist[b];
   const S_ = (sec, par, item) => { const s = raw?.schedules?.[sec]?.[par]?.[item]; return A.periods.map(p => (s && isNum(s[p]) ? s[p] : null)); };
   const add = (...arrs) => arrs[0].map((_, i) => (arrs.some(a => isNum(a[i])) ? arrs.reduce((t, a) => t + (isNum(a[i]) ? a[i] : 0), 0) : null));
 
@@ -131,7 +134,7 @@ function buildOperatingModel(wb, M) {
 
   // =============================== ASSUMPTIONS ===============================
   const wa = wb.addWorksheet('Assumptions', { views: [{ showGridLines: false, state: 'frozen', xSplit: 1, ySplit: 9 }], properties: { tabColor: { argb: 'FFC6A44E' } } });
-  title(wa, `${M.meta.name}: Model assumptions`, 'Change the blue cells on yellow: the Model, DCF and cover recalculate. Green = default taken from FY26 actuals (overwrite to change). Black = formula.');
+  title(wa, `${M.meta.name}: Model assumptions`, `Change the blue cells on yellow: the Model, DCF and cover recalculate. Green = default taken from ${BASE} actuals (overwrite to change). Black = formula.`);
   wa.getColumn(1).width = 52; wa.getColumn(2).width = 11;
   [3, 4, 5].forEach(c => (wa.getColumn(c).width = 12)); wa.getColumn(6).width = 3; wa.getColumn(7).width = 10; wa.getColumn(8).width = 10; wa.getColumn(9).width = 95;
   const input = (cell, v, fmt) => { const c = wa.getCell(cell); c.value = v; c.font = { color: { argb: BLUE }, bold: true }; c.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: INPUT } }; if (fmt) c.numFmt = FMT[fmt]; return c; };
@@ -167,11 +170,11 @@ function buildOperatingModel(wb, M) {
     ] : [
       ['revGrowth', 'Revenue growth', '%', as.revenueGrowth, sc.bull?.revenueGrowthDelta ?? 0, sc.bear?.revenueGrowthDelta ?? 0, as._revenueWhy || ''],
     ]),
-    ['rmPct', 'Raw material cost, % of revenue', '%', rmBase, -(sc.bull?.marginDelta ?? 0), -(sc.bear?.marginDelta ?? 0), `The main cost and the swing factor for margins (FY26 ${H.rmPct[b]}%). Set so that EBITDA margin is ${as.ebitdaMargin.map(x => x + '%').join(' / ')}: ${as._marginWhy}`],
+    ['rmPct', 'Raw material cost, % of revenue', '%', rmBase, -(sc.bull?.marginDelta ?? 0), -(sc.bear?.marginDelta ?? 0), `The main cost and the swing factor for margins (${BASE} ${H.rmPct[b]}%). Set so that EBITDA margin is ${as.ebitdaMargin.map(x => x + '%').join(' / ')}: ${as._marginWhy}`],
     ['capex', 'Capex', '₹ cr', as.capex, 0, 0, as._capexWhy],
     ['yield', 'Yield on cash & investments', '%', as.treasuryYield, 0, 0, as._treasuryWhy],
     ...(as.otherIncome ? [['othInc', 'Other income (non-treasury: one-offs, misc.)', '₹ cr', as.otherIncome, 0, 0, as._otherIncomeWhy || '']] : []),
-    ['interest', 'Interest cost', '₹ cr', as.interest, 0, 0, as._interestWhy || 'Negligible borrowings; held at FY26 level.'],
+    ['interest', 'Interest cost', '₹ cr', as.interest, 0, 0, as._interestWhy || `Negligible borrowings; held at ${BASE} level.`],
     ['taxRate', 'Tax rate', '%', as.taxRate, 0, 0, as._taxWhy || 'Normalised corporate tax rate.'],
     ['payout', 'Dividend payout', '%', as.payout, 0, 0, as._payoutWhy || 'In line with the company\'s payout history.'],
   ];
@@ -189,25 +192,25 @@ function buildOperatingModel(wb, M) {
   const CL = { rm: 'Raw material cost', emp: 'Employee cost', mfg: 'Manufacturing cost', oth: 'Other expenses (royalty, freight, advertising, power, etc.)', ...(as.costLabels || {}) };
   const derived = [
     ...(SEG ? [
-      ['rmShare', `${CL.rm}, % of total costs`, '%', 'FY26 cost mix (forecast costs = revenue − EBITDA, split in FY26 proportions).'],
-      ['empShare', `${CL.emp}, % of total costs`, '%', 'FY26 cost mix.'],
-      ['mfgShare', `${CL.mfg}, % of total costs`, '%', 'FY26 cost mix.'],
+      ['rmShare', `${CL.rm}, % of total costs`, '%', `${BASE} cost mix (forecast costs = revenue − EBITDA, split in ${BASE} proportions).`],
+      ['empShare', `${CL.emp}, % of total costs`, '%', `${BASE} cost mix.`],
+      ['mfgShare', `${CL.mfg}, % of total costs`, '%', `${BASE} cost mix.`],
     ] : [
-      ['empPct', 'Employee cost, % of revenue', '%', 'FY26 level.'],
-      ['mfgPct', 'Manufacturing cost, % of revenue', '%', 'FY26 level.'],
-      ['othPct', 'Other expenses (royalty, freight, advertising, etc.), % of revenue', '%', 'FY26 level.'],
+      ['empPct', 'Employee cost, % of revenue', '%', `${BASE} level.`],
+      ['mfgPct', 'Manufacturing cost, % of revenue', '%', `${BASE} level.`],
+      ['othPct', 'Other expenses (royalty, freight, advertising, etc.), % of revenue', '%', `${BASE} level.`],
     ]),
-    ['depRate', 'Depreciation rate on average gross block', '%', 'FY26 actual.'],
-    ['invDays', 'Inventory days (of revenue)', 'days', 'FY26 actual.'],
-    ['recDays', 'Receivable days', 'days', 'FY26 actual.'],
-    ['ocaPct', 'Other current assets (loans, advances, other), % of revenue', '%', 'FY26 actual.'],
-    ['payDays', 'Payable days (of revenue)', 'days', 'FY26 actual: suppliers fund the business.'],
-    ['advPct', 'Advances from customers, % of revenue', '%', 'FY26 actual.'],
-    ['olPct', 'Other liabilities & provisions, % of revenue', '%', 'FY26 actual.'],
-    ...(OD ? [['gmlPct', `${OD.label}, % of revenue`, '%', OD._why || 'FY26 actual.']] : []),
+    ['depRate', 'Depreciation rate on average gross block', '%', `${BASE} actual.`],
+    ['invDays', 'Inventory days (of revenue)', 'days', `${BASE} actual.`],
+    ['recDays', 'Receivable days', 'days', `${BASE} actual.`],
+    ['ocaPct', 'Other current assets (loans, advances, other), % of revenue', '%', `${BASE} actual.`],
+    ['payDays', 'Payable days (of revenue)', 'days', `${BASE} actual: suppliers fund the business.`],
+    ['advPct', 'Advances from customers, % of revenue', '%', `${BASE} actual.`],
+    ['olPct', 'Other liabilities & provisions, % of revenue', '%', `${BASE} actual.`],
+    ...(OD ? [['gmlPct', `${OD.label}, % of revenue`, '%', OD._why || `${BASE} actual.`]] : []),
   ];
   r++;
-  band(wa, r++, 'Cost ratios and working capital (default = FY26 actual; overwrite to change)', 9, 1);
+  band(wa, r++, `Cost ratios and working capital (default = ${BASE} actual; overwrite to change)`, 9, 1);
   for (const [key, label, unit, why] of derived) {
     wa.getCell(`A${r}`).value = label; wa.getCell(`B${r}`).value = unit; wa.getCell(`I${r}`).value = why; wa.getCell(`I${r}`).font = { size: 9 };
     AR[key] = { base: r }; r++;
@@ -239,7 +242,7 @@ function buildOperatingModel(wb, M) {
   wa.getCell(`I${r}`).value = 'Base / Bull / Bear in B / G / H; C picks the live one.'; wa.getCell(`I${r}`).font = { size: 9 }; r++;
   scal(`Capex % of revenue faded to by year ${d.years || 15}, %`, d.fadeCapexPctTo, 'd1', d._fadeCapexWhy || 'Maintenance-level capex once the 4mn-unit build-out is complete.', 'FadeCapex');
   scal('Depreciation % of revenue (DCF years), %', d.depPctOfSales, 'd1', 'Long-run depreciation intensity.', 'DepPctSales');
-  scal('Months to roll the value forward to the 12-month target', d.rollForwardMonths ?? 6, 'num', 'Valuation date end-FY27 (Mar-27); target date ~Oct-27.', 'RollMonths');
+  scal('Months to roll the value forward to the 12-month target', d.rollForwardMonths ?? defaultRollMonths(YE, years[0], M.meta.asOf), 'num', YE === 3 ? 'Valuation date end-FY27 (Mar-27); target date ~Oct-27.' : `Valuation date end-${years[0]} (${MNAME[YE]}-${years[0].slice(2, 4)}); target date 12 months after the as-of date${M.meta.asOf ? ` (${M.meta.asOf})` : ''}.`, 'RollMonths');
   }
 
   // =============================== MODEL ===============================
@@ -480,7 +483,7 @@ function buildOperatingModel(wb, M) {
   const g0 = DV[`Base-year (${years[nE - 1]}) revenue growth, %`], m0 = DV['Base-year EBITDA margin, %'], c0 = DV['Base-year capex % of revenue'], tR = DV[`Tax rate (${years[nE - 1]}), %`], wcp = DV['Operating working capital % of revenue'], nc = DV[`Net cash at valuation date (end-${years[0]})`];
   dr++;
   const yr = dr;
-  header(wd, yr, ['FCFF build', `${years[0]} base`, ...Array.from({ length: N }, (_, k) => `FY${+years[0].slice(2, 4) + k + 1}E`)], null);
+  header(wd, yr, ['FCFF build', `${years[0]} base`, ...Array.from({ length: N }, (_, k) => yearPlus(years[0], k + 1))], null);
   const rows = ['Years from valuation date', 'Revenue growth, %', 'Revenue', 'EBITDA margin, %', 'EBITDA', 'Depreciation', 'EBIT', 'Tax on EBIT', 'NOPAT (EBIT after tax)', 'Capex % of revenue', 'Capex', 'Increase in working capital', 'FCFF = NOPAT + depreciation − capex − ΔWC', 'Discount factor (mid-year)', 'Present value of FCFF'];
   const RR = {}; rows.forEach((t, i) => { RR[t] = yr + 1 + i; wd.getCell(`A${yr + 1 + i}`).value = t; });
   const FC = 'FCFF = NOPAT + depreciation − capex − ΔWC';
@@ -616,7 +619,7 @@ function buildQuarterlySheet(wb, M) {
   const qk = (M.research?.company?.quarterlyKpis || []);
   const ql = Q.labels, n = ql.length;
   const ws = wb.addWorksheet('Quarterly', { views: [{ showGridLines: false, state: 'frozen', xSplit: 2, ySplit: 4 }], properties: { tabColor: { argb: 'FFCF8F1F' } } });
-  title(ws, `${M.meta.name}: Quarterly results and KPIs`, 'Reported in blue; derived lines are formulas. Q1 = Apr–Jun. YoY = vs the same quarter a year earlier.');
+  title(ws, `${M.meta.name}: Quarterly results and KPIs`, `Reported in blue; derived lines are formulas. ${/CY/.test(ql[n - 1] || '') ? 'Calendar quarters: Q1 = Jan–Mar' : 'Q1 = Apr–Jun'}. YoY = vs the same quarter a year earlier.`);
   ws.getColumn(1).width = 50; ws.getColumn(2).width = 8; ql.forEach((_, i) => (ws.getColumn(3 + i).width = 11));
   header(ws, 4, ['₹ crore', 'Unit', ...ql], null);
   const byQ = f => ql.map(l => { const o = qk.find(x => x.q === l); return o && isNum(o[f]) ? o[f] : null; });

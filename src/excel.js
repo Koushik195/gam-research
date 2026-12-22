@@ -120,7 +120,7 @@ function sectorStatements(wb, M, ST, notes, contents) {
   for (const [key, [name, heading, sub]] of Object.entries(sheets)) {
     if (ST.quarterly?.[key]?.length) {
       const qname = `${name} (Q)`.slice(0, 31);
-      statementSheet(wb, qname, `${M.meta.name}: ${heading}, quarterly`, `${sub} ${basis} Quarter = three months (Q1 = Apr–Jun).`, ST.quarterly.periods, rowsOf(ST.quarterly[key]), notes);
+      statementSheet(wb, qname, `${M.meta.name}: ${heading}, quarterly`, `${sub} ${basis} Quarter = three months (${/CY/.test(M.quarterly?.labels?.at(-1) || '') ? 'calendar quarters: Q1 = Jan–Mar' : 'Q1 = Apr–Jun'}).`, ST.quarterly.periods, rowsOf(ST.quarterly[key]), notes);
       contents.push([qname, `${heading}, ${ST.quarterly.periods[0]}–${ST.quarterly.periods[ST.quarterly.periods.length - 1]}`]);
     }
   }
@@ -135,7 +135,11 @@ function sectorStatements(wb, M, ST, notes, contents) {
 }
 
 async function buildWorkbook(symbol) {
-  const raw = readJson(path.join(ROOT, 'data', 'raw', symbol, 'screener.json'));
+  let raw = readJson(path.join(ROOT, 'data', 'raw', symbol, 'screener.json'));
+  // Apply the same per-company data correction src/model.js applies (tools/authoring/<SYM>.patch.js), so the
+  // workbook is built on the same accounts as the report (GAIL standalone, VAML consolidated). Added by Team B, 22-Dec-2026.
+  const patchFile = path.join(ROOT, 'tools', 'authoring', `${symbol}.patch.js`);
+  if (raw && fs.existsSync(patchFile)) { const p = require(patchFile); if (typeof p.patchRaw === 'function') raw = p.patchRaw(raw); }
   const M = readJson(path.join(ROOT, 'data', 'models', `${symbol}.json`));
   if (!raw || !M) throw new Error(`No data for ${symbol}`);
   const notes = M.research?.initiation?.statementNotes || {};
@@ -323,7 +327,7 @@ async function buildWorkbook(symbol) {
       { label: 'Net margin (%)', values: Q.npm, fmt: 'pct', indent: 1 },
       { label: 'EPS (₹)', values: Q.eps, fmt: 'd2' },
     ];
-    statementSheet(wb, 'Quarterly', `${M.meta.name}: Quarterly P&L`, 'Consolidated, ₹ crore. Q1 = Apr–Jun. Quarterly balance sheet and cash flow are not published by Indian companies (half-yearly only).', Q.labels, qRows, notes);
+    statementSheet(wb, 'Quarterly', `${M.meta.name}: Quarterly P&L`, `Consolidated, ₹ crore. ${/CY/.test(Q.labels.at(-1) || '') ? 'Calendar quarters: Q1 = Jan–Mar' : 'Q1 = Apr–Jun'}. Quarterly balance sheet and cash flow are not published by Indian companies (half-yearly only).`, Q.labels, qRows, notes);
     contents.push(['Quarterly', `Quarterly P&L, ${Q.labels[0]}–${Q.labels[Q.labels.length - 1]}, with highlighted moves`]);
   }
   if (M.longQuarterly?.length) {
@@ -379,7 +383,7 @@ async function buildWorkbook(symbol) {
     const ws = wb.addWorksheet('Forecast & DCF', { views: [{ state: 'frozen', ySplit: 4, xSplit: 1 }] });
     title(ws, `${M.meta.name}: GAM Research forecasts and DCF valuation`, 'Estimates are GAM Research\'s; see the initiating-coverage report for rationale.');
     ws.getColumn(1).width = 40;
-    const yc = ['FY26A', ...F.years];
+    const yc = [DEC ? `${A.labels.at(-1)}A` : 'FY26A', ...F.years];
     const put = (row, label, vals, fmt = 'num', bold) => { const x = ws.getRow(row); x.getCell(1).value = label; x.getCell(1).font = { bold }; vals.forEach((v, j) => { const c = x.getCell(j + 2); c.value = isNum(v) ? v : null; c.numFmt = FMT[fmt]; c.font = { bold }; if (j) c.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: EST } }; }); };
     const h = ws.getRow(4); h.values = ['₹ crore unless stated', ...yc]; styleHeader(h);
     const b = A.labels.length - 1;
@@ -430,7 +434,7 @@ async function buildWorkbook(symbol) {
     dcf.sens.waccs.forEach((w, i) => { const x = ws.getRow(row++); x.values = [`${w.toFixed(1)}%`, ...dcf.sens.grid[i]]; for (let c = 2; c <= 6; c++) x.getCell(c).numFmt = FMT.num; });
     row++;
     ws.getCell(`A${row}`).value = 'Scenarios'; ws.getCell(`A${row}`).font = { bold: true, color: { argb: NAVY } }; row++;
-    const sch = ws.getRow(row++); sch.values = ['Scenario', 'FY27E EPS', 'FY28E EPS', 'FY29E EPS', 'Value (₹)', 'vs CMP (%)', 'What has to happen']; styleHeader(sch);
+    const sch = ws.getRow(row++); sch.values = ['Scenario', ...(DEC ? F.years.slice(0, 3).map(y => `${y} EPS`) : ['FY27E EPS', 'FY28E EPS', 'FY29E EPS']), 'Value (₹)', 'vs CMP (%)', 'What has to happen']; styleHeader(sch);
     const sc = M.forecast.scenarios;
     const scRows = [['Bull', ...sc.bull.eps, sc.bull.tp, sc.bull.upside, sc.bull.narrative], ['Base (GAM)', ...F.eps, dcf.tp, dcf.upside, 'GAM Research base case'], ['Bear', ...sc.bear.eps, sc.bear.tp, sc.bear.upside, sc.bear.narrative]].map(r => [r[0], ...r.slice(1, 1 + F.years.length), ...r.slice(-3)]);
     for (const s of scRows) { const x = ws.getRow(row++); x.values = s; [2, 3, 4].forEach(c => (x.getCell(c).numFmt = FMT.d1)); x.getCell(5).numFmt = FMT.num; x.getCell(6).numFmt = FMT.pct; x.getCell(7).alignment = { wrapText: true }; x.height = 30; }

@@ -12,6 +12,11 @@ const at = (arr, i) => (Array.isArray(arr) ? arr[Math.min(i, arr.length - 1)] : 
 const r0 = v => (isNum(v) ? Math.round(v) : null);
 const r1 = v => (isNum(v) ? Math.round(v * 10) / 10 : null);
 const r2 = v => (isNum(v) ? Math.round(v * 100) / 100 : null);
+const { yearEndOf, yearPlus, defaultRollMonths, bookDiscountMonths } = require('./periods');
+// Year-end context of the build in progress (set by buildForecast): March = 3, December = 12. Default
+// months to roll a value at the end of the first forecast year to the 12-month target date (as-of +
+// 12 months): 6 for March year-ends, 9 for December year-ends as of 30-Sep-2026 (src/periods.js).
+const CAL = { ye: 3, asOf: null, roll: 6 };
 
 function project(A, as) {
   const b = A.labels.length - 1; // base year index
@@ -125,7 +130,7 @@ function dcf(A, F, as, price) {
     const dWc = F.owcPct / 100 * sales * (g / (100 + g)); // change in (negative) working capital
     const fcff = nopat + dep - capex - dWc;
     const disc = 1 / Math.pow(1 + wacc / 100, k - 0.5); // mid-year
-    rows.push({ year: `FY${26 + 1 + k}E`, sales, growth: g, margin: m, ebitda, capex, fcff, disc, pv: fcff * disc });
+    rows.push({ year: yearPlus(F.years[0], k), sales, growth: g, margin: m, ebitda, capex, fcff, disc, pv: fcff * disc });
   }
   const last = rows[rows.length - 1];
   const tv = last.fcff * (1 + d.terminalGrowth / 100) / ((wacc - d.terminalGrowth) / 100);
@@ -135,7 +140,7 @@ function dcf(A, F, as, price) {
   const netCash = F.treasury[0]; // at end of first forecast year (valuation date)
   const equity = ev + netCash;
   const perShare = equity / F.shares;
-  const months = d.rollForwardMonths ?? 6; // valuation date (end-FY27) → 12m target date
+  const months = d.rollForwardMonths ?? CAL.roll; // valuation date (end of the first forecast year) → 12m target date
   const tp = Math.round(perShare * Math.pow(1 + ke / 100, months / 12) / 10) * 10;
   // Sensitivity of TP to WACC and terminal growth
   const sens = { waccs: [-1, -0.5, 0, 0.5, 1].map(x => wacc + x), gs: [-1, -0.5, 0, 0.5, 1].map(x => d.terminalGrowth + x), grid: [] };
@@ -223,9 +228,10 @@ function pbRoe(F, as, price) {
   const book = F.bvps[k >= 0 ? k : 1];
   const pb = fair(roe, ke, v.g);
   // Value on the forward book, discounted back from the book date to the 12-month target date.
-  const tp = Math.round(pb * book / Math.pow(1 + ke / 100, (v.discountMonths ?? 6) / 12) / 5) * 5;
+  const disc = v.discountMonths ?? bookDiscountMonths(CAL.ye, F.years[k >= 0 ? k : 1], CAL.asOf);
+  const tp = Math.round(pb * book / Math.pow(1 + ke / 100, disc / 12) / 5) * 5;
   const sens = { waccs: [-1, -0.5, 0, 0.5, 1].map(x => ke + x), gs: [-3, -1.5, 0, 1.5, 3].map(x => roe + x), grid: [] };
-  for (const kk of sens.waccs) sens.grid.push(sens.gs.map(r => Math.round(fair(r, kk, v.g) * book / Math.pow(1 + kk / 100, (v.discountMonths ?? 6) / 12) / 5) * 5));
+  for (const kk of sens.waccs) sens.grid.push(sens.gs.map(r => Math.round(fair(r, kk, v.g) * book / Math.pow(1 + kk / 100, disc / 12) / 5) * 5));
   const ix = F.years.indexOf(v.peYear || F.years[1]);
   return { method: 'P/B–ROE', ke, wacc: ke, terminalGrowth: v.g, sustainableRoe: roe, justifiedPb: pb, bookYear: F.years[k >= 0 ? k : 1], book, tp, upside: (tp / price - 1) * 100, sens,
     sensRowLabel: 'Cost of equity', sensColLabel: 'Sustainable ROE', impliedPe: tp / F.eps[ix >= 0 ? ix : 1], impliedPeLabel: F.years[ix >= 0 ? ix : 1], impliedPb: tp / F.bvps[ix >= 0 ? ix : 1], currentPb: price / F.bvps[0] };
@@ -252,7 +258,7 @@ function residualIncome(F, as, price, override = {}) {
     const ri = (roe - ke) / 100 * book;
     const disc = 1 / Math.pow(1 + ke / 100, k);
     pv += ri * disc;
-    rows.push({ year: `FY${String(+F.years[0].slice(2, 4) + k)}E`, roe, bookOpen: book, ri, disc, pv: ri * disc });
+    rows.push({ year: yearPlus(F.years[0], k), roe, bookOpen: book, ri, disc, pv: ri * disc });
     book *= 1 + roe / 100 * (1 - payout / 100);
   }
   const last = rows[rows.length - 1];
@@ -260,7 +266,7 @@ function residualIncome(F, as, price, override = {}) {
   const tv = tvRi * (1 + v.terminalGrowth / 100) / ((ke - v.terminalGrowth) / 100);
   const pvTv = tv / Math.pow(1 + ke / 100, years);
   const perShare = B0 + pv + pvTv;
-  const tp = Math.round(perShare * Math.pow(1 + ke / 100, (v.rollForwardMonths ?? 6) / 12) / 5) * 5;
+  const tp = Math.round(perShare * Math.pow(1 + ke / 100, (v.rollForwardMonths ?? CAL.roll) / 12) / 5) * 5;
   return { ke, B0, pvRi: pv, pvTv, perShare, tp, rows, last };
 }
 
@@ -342,9 +348,9 @@ function blend(F, V, as, kase = 'base') {
   const methods = b.methods.map(m => {
     const mult = m.multiple ? (m.multiple[kase] ?? m.multiple.base) : null;
     let metric = null, value;
-    if (m.method === 'dcf') value = V.perShare * Math.pow(1 + V.ke / 100, (as.dcf?.rollForwardMonths ?? 6) / 12);
+    if (m.method === 'dcf') value = V.perShare * Math.pow(1 + V.ke / 100, (as.dcf?.rollForwardMonths ?? CAL.roll) / 12);
     else if (m.method === 'sotp') value = (V.sotp || V).equity / F.shares;
-    else if (m.method === 'ri') value = V.perShare * Math.pow(1 + V.ke / 100, (as.valuation?.rollForwardMonths ?? 6) / 12);
+    else if (m.method === 'ri') value = V.perShare * Math.pow(1 + V.ke / 100, (as.valuation?.rollForwardMonths ?? CAL.roll) / 12);
     else {
       const arr = { pe: F.eps, pb: F.bvps, evEbitda: F.ebitda, evSales: F.sales, evGov: F.gov }[m.method];
       // m.roll = [fromYear, toYear, weightOnTo] blends two forecast years (12-month-forward basis)
@@ -370,7 +376,9 @@ const applyBlend = (F, V, as, price) => {
 };
 
 function buildForecast(model, as) {
-  if (as.type === 'lender') return require('./forecast-lender').buildLenderForecast(model, as, { residualIncome }); // NBFCs/banks: src/forecast-lender.js
+  CAL.ye = yearEndOf(model.annual?.periods); CAL.asOf = model.meta?.asOf || null;
+  CAL.roll = defaultRollMonths(CAL.ye, (as.years || as.F?.years)?.[0], CAL.asOf);
+  if (as.type === 'lender') return require('./forecast-lender').buildLenderForecast(model, as, { residualIncome, rollMonths: CAL.roll }); // NBFCs/banks: src/forecast-lender.js
   if (as.type === 'manual') return buildManualForecast(model, as);
   if (as.valuation?.method === 'sotp') {
     const A = model.annual, price = model.price?.last;

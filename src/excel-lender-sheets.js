@@ -3,6 +3,7 @@
 //   KPIs, Quarterly (lender format + asset quality), Quarterly history, Cash Flow (reported).
 // The Valuation sheet mirrors lenderValue() in src/forecast-lender.js and residualIncome() in src/forecast.js.
 const { writeRows, header, title, band, colL, FMT } = require('./excel-model');
+const { yearPlus } = require('./periods');
 
 const NAVY = 'FF0D1F44', BLUE = 'FF0000FF', GREEN = 'FF007A33', INPUT = 'FFFFF2CC', MUTED = 'FF6B7280';
 const isNum = v => typeof v === 'number' && Number.isFinite(v);
@@ -92,8 +93,7 @@ function buildRi(ws, wb, { r, R, nH, years, col, mcell, fml, v, n }) {
   const N = v.years || 15, path = v.roePath || null;
   band(ws, r++, `Residual income: book value + present value of returns above the cost of equity (${N} years, then terminal value)`, Math.min(11, 2 + N), 1);
   const hr = r++;
-  const yy0 = +years[0].slice(2, 4);
-  header(ws, hr, ['Residual income (₹ per share)', `End-${years[0]}`, ...Array.from({ length: N }, (_, k) => `FY${yy0 + k + 1}E`)], null);
+  header(ws, hr, ['Residual income (₹ per share)', `End-${years[0]}`, ...Array.from({ length: N }, (_, k) => yearPlus(years[0], k + 1))], null);
   const rows = ['Years from valuation date', 'ROE, %', 'Payout, %', 'Opening book value per share', 'Residual income = (ROE − Ke) × opening book', 'Discount factor at Ke', 'Present value'];
   const RR = {}; rows.forEach((t, i) => { RR[t] = r + i; ws.getCell(`A${r + i}`).value = t; });
   const kR = RR['Years from valuation date'], roeR = RR['ROE, %'], payR = RR['Payout, %'], bkR = RR['Opening book value per share'], riR = RR['Residual income = (ROE − Ke) × opening book'], dR = RR['Discount factor at Ke'], pvR = RR['Present value'];
