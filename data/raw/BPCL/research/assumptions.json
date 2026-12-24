@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-26",
  "_note": "GAM Research forecast drivers for Bharat Petroleum (consolidated, Rs crore). Two segments, as reported: downstream petroleum (refining, marketing, gas, petchem, lubes; Mumbai, Kochi and Bina refineries) and E&P (BPRL). Downstream revenue = domestic market sales volume x realisation and EBITDA = volume x EBITDA per tonne (the build in `dsBuild`, checked against the model in BPCL.ctx.js). E&P carries BPRL's pre-production costs (no Mozambique or Brazil output before FY29/FY31). EPS is on 427.26 cr shares outside the BPCL Trust for Investment in Shares (BPCL.patch.js). Investments (Rs30,136 cr at Mar-26 book: Petronet and IGL at equity value, Oil India at fair value, BPRL's Russian and other upstream JVs and the CGD JVs at equity value) stay inside treasury (net debt); the SOTP marks the listed stakes to the 30-Sep-2026 close less 20% and adds BPRL's non-investment E&P assets at invested value in separate lines. Valued on a sum of the parts: EV/EBITDA on Sep-28E downstream EBITDA.",
  "years": [
   "FY27E",
@@ -14,7 +14,7 @@
    "marginLabel": "EBITDA",
    "base": 455075.84,
    "growth": [
-    23.83,
+    30.81,
     -6.27,
     4.03
    ],
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    3.51316,
-    5.79092,
-    5.83983
+    3.65608,
+    5.56293,
+    5.60985
    ],
    "hist": {
     "driver": "dsRev",
@@ -34,7 +34,8 @@
     "adjEbitda": "dsEbitda"
    },
    "_why": "Revenue net of excise = domestic market sales x realisation (see dsBuild). Volume +1.5% in FY27E (Q1 domestic sales 13.62 MMT, +0.3% YoY: petrol +8%, diesel +8%, LPG −21% on supply curbs), +3% in FY28E and FY29E (FY26 +3.5%; BPCL buys ~20% of what it sells, so sales can grow ahead of its 35.3 MMTPA of refining, which only rises when Bina reaches 11 MMTPA around 2028). Realisation +22% in FY27E: Q1 revenue per tonne ~₹1.11 lakh vs ₹84,000 in FY26 (crude basket ~US$100/bbl vs ~US$70); we assume prices ease through the year; −9% in FY28E as crude normalises, +1% FY29E.",
-   "_marginWhy": "EBITDA per tonne of domestic sales (consolidated downstream EBITDA / domestic market sales): ₹4,500 (FY22), 2,261 (FY23), 8,638 (FY24), 4,862 (FY25), 7,689 (FY26); average FY22-26 ₹5,590. FY27E ₹3,600: Q1FY27 downstream EBITDA was about −₹3,900 cr (segment loss ₹5,920 cr after ~₹2,060 cr of D&A), about −₹2,800/t, even after a ₹3,134 cr marketing inventory gain, because retail prices lagged crude (implied marketing margin −₹5.4/litre) while refining earned US$17/bbl net of the export duty. Q2-Q4 need ~₹5,700/t as LPG under-recovery falls (₹510/cylinder in Q1, ₹490 July, ~₹210 expected for August) and the ₹7,594 cr compensation accrues at ₹633 cr a month to Oct-2026. FY28E ₹5,400 and FY29E ₹5,500: a little below the FY22-26 average because marketing margins stay political; the refining edge (GRM premium to Singapore) stays."
+   "_marginWhy": "EBITDA per tonne of domestic sales (consolidated downstream EBITDA / domestic market sales): ₹4,500 (FY22), 2,261 (FY23), 8,638 (FY24), 4,862 (FY25), 7,689 (FY26); average FY22-26 ₹5,590. FY27E ₹3,600: Q1FY27 downstream EBITDA was about −₹3,900 cr (segment loss ₹5,920 cr after ~₹2,060 cr of D&A), about −₹2,800/t, even after a ₹3,134 cr marketing inventory gain, because retail prices lagged crude (implied marketing margin −₹5.4/litre) while refining earned US$17/bbl net of the export duty. Q2-Q4 need ~₹5,700/t as LPG under-recovery falls (₹510/cylinder in Q1, ₹490 July, ~₹210 expected for August) and the ₹7,594 cr compensation accrues at ₹633 cr a month to Oct-2026. FY28E ₹5,400 and FY29E ₹5,500: a little below the FY22-26 average because marketing margins stay political; the refining edge (GRM premium to Singapore) stays.",
+   "_q2Why": "Growth and margin recomputed from dsBuild after the Q2FY27 revisions (see dsBuild._q2Why)."
   },
   {
    "key": "ep",
@@ -75,26 +76,28 @@
    "ebitda": 41657.53
   },
   "volGrowth": [
-   1.5,
+   3,
    3,
    3
   ],
   "realGrowth": [
-   22,
+   27,
    -9,
    1
   ],
   "ebitdaPerTonne": [
-   3600,
+   3900,
    5400,
    5500
   ],
   "throughput": [
-   41.5,
+   42,
    42,
    42.5
   ],
-  "_throughputWhy": "No guidance given. 41.15 MMT in FY26 (116% utilisation); Q1FY27 10.15 MMT. We assume ~41.5 / 42 / 42.5 MMT: Mumbai and Kochi already run above nameplate; Bina's 7.8 → 11 MMTPA expansion comes with the petchem complex around 2028."
+  "_throughputWhy": "No guidance given. 41.15 MMT in FY26 (116% utilisation); Q1FY27 10.15 MMT. We assume ~41.5 / 42 / 42.5 MMT: Mumbai and Kochi already run above nameplate; Bina's 7.8 → 11 MMTPA expansion comes with the petchem complex around 2028.",
+  "_q2Why": "Q2FY27 (26-Oct-2026): domestic sales 13.47 MMT (+6.3% YoY), H1 27.09 MMT (+3.2%): FY27E volume growth raised from 1.5% to 3%. H1 consolidated revenue ₹3.00 lakh cr (net of excise) is ~₹1.11 lakh per tonne, +32% on FY26: realisation growth raised from 22% to 27% (H2 assumed ~₹1.03 lakh/t as crude eases). EBITDA/t FY27E raised from ₹3,600 to ₹3,900: Q2 downstream EBITDA ~₹9,150 cr (segment result ₹7,067 cr + ~₹2,080 cr D&A) = ~₹6,800/t, of which ~₹1,400/t was LPG compensation (three ₹633 cr instalments); underlying ~₹5,400/t, on a gross GRM of US$32.5/bbl (~US$14 after SAED). H2: ~₹5,500/t plus the last (October) compensation instalment; LPG under-recovery ₹245-328/cylinder (Oct-Nov) vs ₹290 in Q2. FY28-29E ₹5,400/5,500 unchanged: Q2's underlying run-rate is the evidence for them.",
+  "_q2ThroughputWhy": "H1 throughput 20.56 MMT (Q2 10.41 MMT, 118% utilisation): FY27E 42 MMT (was 41.5)."
  },
  "unallocated": [
   0,
@@ -110,8 +113,8 @@
  ],
  "capex": [
   26000,
-  30000,
-  30000
+  35000,
+  35000
  ],
  "_capexWhy": "FY27 guidance ₹25,000 cr kept after Q1 (Q1 ₹4,430 cr), possibly ₹26,000-27,000 cr: refinery and petchem ~₹11,000 cr, marketing ~₹10,000 cr, BPRL equity ~₹2,250 cr, CGD ~₹1,700 cr. FY26 ₹20,400 cr (segment capex ₹20,053 cr). The ₹1.7 lakh cr FY24-FY29 plan peaks in FY28-FY29 (Bina ₹49,800 cr, ₹5,900 cr spent by Jun-26; Mumbai PRFCC ~₹14,000 cr to Sep-2029; Brazil ~US$1.2bn over 3-4 years). We model ₹26,000 / 30,000 / 30,000 cr. The Andhra refinery (~₹95,000 cr) is not sanctioned and not included.",
  "depRateOnGrossBlock": 5.4,
@@ -123,15 +126,15 @@
  ],
  "_treasuryWhy": "BPCL is a net borrower at group level (borrowings incl. leases ₹54,424 cr at Mar-26 vs cash ₹17,761 cr), so interest income is in the other-income line below.",
  "otherIncome": [
-  4800,
+  4500,
   5000,
   5200
  ],
  "_otherIncomeWhy": "FY26 other income before exceptional items ₹4,810 cr (AR note 59): interest income ₹1,862 cr, other income ₹1,427 cr (dividends incl. Oil India, other), share of JV and associate profit ₹1,511 cr (Petronet, IGL, CGD JVs, upstream JVs), fair-value gain ₹10 cr. TTM to Jun-26 ₹4,904 cr before exceptional items (Q1FY27 ₹1,650 cr: other ₹1,249 cr + JV share ₹401 cr; the ₹1,885 cr FCTR gain left out). FY27E ₹4,800 cr (interest ~₹1,700 cr as cash is used, other ~₹1,500 cr, JV share ~₹1,600 cr), then +~4% a year.",
  "interest": [
-  3000,
-  3400,
-  3800
+  3500,
+  3700,
+  4200
  ],
  "_interestLabel": "Finance cost",
  "_interestWhy": "Finance cost ₹2,953 cr FY26 (₹3,591 cr FY25), incl. ~₹800 cr on leases; Q1FY27 ₹627 cr. Standalone debt rose from ₹10,480 cr to ₹17,396 cr in Q1 on losses and working capital; FY28-29E rise as capex is debt-funded (group debt/equity guided to peak below 1x) and interest on Bina stops being capitalised.",
@@ -290,5 +293,8 @@
     }
    ]
   }
- }
+ },
+ "_q2OtherIncomeWhy": "Q2 other income only ₹675 cr (H1 ₹2,325 cr before Q1's ₹1,885 cr FCTR gain); FY27E cut from ₹4,800 to ₹4,500 cr. FY28-29E unchanged.",
+ "_q2InterestWhy": "Q2 finance cost ₹991 cr (Q1 ₹627 cr); FY27E raised from ₹3,000 to ₹3,500 cr. FY28-29E raised by ₹300/400 cr (to ₹3,700/4,200 cr) for the extra ₹5,000 cr a year of debt-funded capex at ~7.3%, and less Bina interest capitalised; standalone gross debt fell to ₹15,246 cr in Q2 (Q1 ₹17,396 cr).",
+ "_q2CapexWhy": "FY27 guidance ₹25,000 cr \"may increase by 5-10%\" (H1 ₹13,749 cr): ₹26,000 cr kept. Management now guides ₹40,000-45,000 cr a year for FY28-FY29 including the Andhra Pradesh refinery (FID taken; subsidiary with up to ₹4,900 cr initial capital); summaries differ on whether the AP refinery is inside the figure, so we raise FY28-29E from ₹30,000 to ₹35,000 cr, not to the full guidance."
 }

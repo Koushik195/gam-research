@@ -5,6 +5,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'FORTIS', 'research');
+// As-of guard (added with the Q2FY27 update, 6-Nov-2026): after the initiation date the 30-Sep text stays frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('FORTIS: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));
 const SRC = { co: 'Company filings, Screener.in (consolidated, post-Ind AS 116; profit attributable to owners), GAM Research' };

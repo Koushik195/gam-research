@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-04",
  "_note": "GAM Research forecast drivers for Aegis Logistics (consolidated, Rs crore). Two segments as reported: Liquid terminals (revenue x EBITDA margin) and Gas/LPG (revenue x margin, where gas EBITDA is built from volumes: LPG terminal throughput x ~Rs1,000/t + distribution volume x distribution margin per tonne (management's method, incl. the small sourcing contribution) + ammonia). Segment EBITDA is the company's normalised basis; group EBITDA (Screener basis) = segments less an unallocated line (forex/hedging items and corporate costs). Net Profit and EPS are attributable to Aegis shareholders: the engine has no minority line, so the tax line carries tax PLUS minority interests (AVTL 55.29%, HALPG 66.47%, ATPL 61.55%, AGI 40%) - see AEGISLOG.patch.js and _taxWhy. Valued on P/E (Sep-28E), as the street does (MOSL 35x Dec-27E).",
  "years": [
   "FY27E",
@@ -8,9 +8,9 @@
  ],
  "gasBuild": {
   "logistics": [
-   5000,
-   6000,
-   6900
+   5250,
+   6200,
+   7100
   ],
   "logisticsMargin": [
    1000,
@@ -18,14 +18,14 @@
    1000
   ],
   "distribution": [
-   1000,
+   1020,
    1250,
    1500
   ],
   "distMargin": [
-   8900,
-   5000,
-   5000
+   9550,
+   6000,
+   6000
   ],
   "ammonia": [
    15,
@@ -33,16 +33,17 @@
    75
   ],
   "revenue": [
-   8600,
-   9400,
-   10600
+   8300,
+   9100,
+   10300
   ],
   "ebitda": [
-   1405,
-   1275,
-   1515
+   1514,
+   1420,
+   1685
   ],
-  "_why": "Logistics throughput (000 t): FY26 5,152; Q1FY27 1,124 (-3% y/y) with Hormuz disruption; JM Financial expects disruption through H1FY27. FY27E 5,000 (flat-to-down), FY28E +20% (Kandla-Gorakhpur pipeline, Pipavav VLGC jetty, normal flows; management says ~25% a year is the worst case once things normalise, we haircut it), FY29E +15%. ~Rs1,000/t EBITDA (management). Distribution (000 t): FY26 754, Q1FY27 277; management aims to cross 1 mn t in FY27 and ~1.5 mn t in FY28; we take 1,000 / 1,250 / 1,500. Distribution margin (management method): FY24 ~Rs3,600/t, FY25 ~Rs4,300, 9MFY26 ~Rs3,650, Q4FY26 ~Rs18,200, Q1FY27 ~Rs17,300 (Middle East war). FY27E Rs8,900 = Q1 at ~Rs17,300 on 277 kt + Q2 ~Rs8,000 on ~240 kt (war still on at 30-Sep) + H2 ~Rs4,500 on ~480 kt. FY28-29E Rs5,000: between the pre-war Rs3,600-4,300 and management's Rs7,000+ (VLGC freight savings of ~Rs3,000/t are an aim, not yet shown); MOSL uses Rs5,000 for FY28E. Ammonia: management guided ~25% utilisation in year one at Rs2,500-3,000/t and ~200 kt distribution at up to Rs5,000/t; we take Rs15/50/75 cr EBITDA (no results yet)."
+  "_why": "Logistics throughput (000 t): FY26 5,152; Q1FY27 1,124 (-3% y/y) with Hormuz disruption; JM Financial expects disruption through H1FY27. FY27E 5,000 (flat-to-down), FY28E +20% (Kandla-Gorakhpur pipeline, Pipavav VLGC jetty, normal flows; management says ~25% a year is the worst case once things normalise, we haircut it), FY29E +15%. ~Rs1,000/t EBITDA (management). Distribution (000 t): FY26 754, Q1FY27 277; management aims to cross 1 mn t in FY27 and ~1.5 mn t in FY28; we take 1,000 / 1,250 / 1,500. Distribution margin (management method): FY24 ~Rs3,600/t, FY25 ~Rs4,300, 9MFY26 ~Rs3,650, Q4FY26 ~Rs18,200, Q1FY27 ~Rs17,300 (Middle East war). FY27E Rs8,900 = Q1 at ~Rs17,300 on 277 kt + Q2 ~Rs8,000 on ~240 kt (war still on at 30-Sep) + H2 ~Rs4,500 on ~480 kt. FY28-29E Rs5,000: between the pre-war Rs3,600-4,300 and management's Rs7,000+ (VLGC freight savings of ~Rs3,000/t are an aim, not yet shown); MOSL uses Rs5,000 for FY28E. Ammonia: management guided ~25% utilisation in year one at Rs2,500-3,000/t and ~200 kt distribution at up to Rs5,000/t; we take Rs15/50/75 cr EBITDA (no results yet).",
+  "_q2Why": "Q2FY27 (3-Nov-2026): gas EBITDA Rs309 cr (H1 Rs900 cr); throughput 1.34 mn t (+19% QoQ, -5% YoY), H1 2.46 mn t; distribution 241 kt (+25% YoY), H1 518 kt, at \"a shade above Rs7,000/t\" in what the CFO calls a normal quarter (Q1 ~Rs17,300 war premium). Changes: throughput FY27E 5,250 kt (was 5,000; H2 seasonally better, management expects to beat FY26 5.15 mn t), FY28-29E 6,200 / 7,100 (+18% / +15%); distribution FY27E 1,020 kt (was 1,000); distribution margin FY27E ~Rs9,550/t = Q1 Rs479 cr + Q2 ~Rs169 cr + H2 ~502 kt at ~Rs6,500 (was Rs4,500 for H2), FY28-29E Rs6,000 (was Rs5,000): Q2 showed ~Rs7,000 without the war premium, helped by VLGC freight savings; we haircut it for one quarter of evidence, LPG price swings and new import capacity (Petronet, OMCs). Gas revenue cut by Rs300 cr a year (sourcing volumes lower as contracts expired: 90 kt in Q2). Ammonia unchanged (take-or-pay with Hindustan Zinc starts later in FY27)."
  },
  "segments": [
   {
@@ -52,9 +53,9 @@
    "marginLabel": "EBITDA",
    "base": 643.91,
    "growth": [
-    18.0289,
-    18.4211,
-    15.5556
+    21.1349,
+    20,
+    16.0256
    ],
    "revPct": [
     100,
@@ -62,9 +63,9 @@
     100
    ],
    "marginPct": [
-    74,
-    74,
-    74
+    77,
+    76.5,
+    76
    ],
    "hist": {
     "driver": "liqRev",
@@ -73,7 +74,8 @@
    },
    "_why": "FY26 Rs644 cr (flat: FY25 had take-or-pay income); Q1FY27 Rs178 cr (+24%) on new Mangalore capacity, five quarters of EBITDA growth. Capacity ~2.0 mn KL grows with Mumbai 64,000 KL (H1FY27), JNPA phase 1 ~100,000 KL (Q3FY27), Kandla CRL-4 94,148 KL and Kochi 49,577 KL (FY28), rest of JNPA later: Rs760 / 900 / 1,040 cr (+18% / +18% / +16%).",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "EBITDA margin 72.1% FY24, 76.6% FY25 (take-or-pay), 73.3% FY26, 76.4% Q1FY27; new tanks start below full utilisation: 74%."
+   "_marginWhy": "EBITDA margin 72.1% FY24, 76.6% FY25 (take-or-pay), 73.3% FY26, 76.4% Q1FY27; new tanks start below full utilisation: 74%.",
+   "_q2Why": "Q2FY27 liquids revenue Rs187 cr (+21% YoY), EBITDA Rs147 cr (78.6%); H1 Rs366 cr / Rs284 cr (77.6%), driven by the new Mumbai and JNPA tanks (high-realisation locations); CFO: \"we may realize INR3,000 per CBM as EBITDA\" this year (~Rs600 cr on 2.0 mn KL). Revenue Rs780 / 936 / 1,086 cr (was 760 / 900 / 1,040): JNPA phase 1 (~100,000 KL) in Q3FY27 and Mumbai 64,000 KL during FY27; margin 77% / 76.5% / 76% (was 74%), easing as new tanks fill."
   },
   {
    "key": "gas",
@@ -82,9 +84,9 @@
    "marginLabel": "EBITDA",
    "base": 7689.29,
    "growth": [
-    11.8439,
-    9.3023,
-    12.766
+    7.9423,
+    9.6386,
+    13.1868
    ],
    "revPct": [
     100,
@@ -92,9 +94,9 @@
     100
    ],
    "marginPct": [
-    16.3372,
-    13.5638,
-    14.2925
+    18.241,
+    15.6044,
+    16.3592
    ],
    "hist": {
     "driver": "gasRev",
@@ -103,7 +105,8 @@
    },
    "_why": "Revenue is mostly LPG sold (distribution and sourcing) and moves with LPG prices: FY26 Rs7,689 cr; Q1FY27 Rs2,179 cr. FY27E Rs8,600 cr (distribution +33%, sourcing flat, prices easing in H2), FY28E Rs9,400 cr, FY29E Rs10,600 cr with distribution volumes.",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "Margin is an output of the gasBuild (EBITDA ÷ revenue): EBITDA Rs1405 / 1275 / 1515 cr vs Rs1,131 cr FY26 and Rs591 cr in Q1FY27 alone."
+   "_marginWhy": "Margin is an output of the gasBuild (EBITDA ÷ revenue): EBITDA Rs1405 / 1275 / 1515 cr vs Rs1,131 cr FY26 and Rs591 cr in Q1FY27 alone.",
+   "_q2Why": "Revenue Rs8,300 / 9,100 / 10,300 cr (was 8,600 / 9,400 / 10,600): H1 Rs4,204 cr, sourcing volumes down on expired contracts. Margin is the gasBuild output: EBITDA Rs1514 / 1420 / 1685 cr (was 1,405 / 1,275 / 1,515)."
   }
  ],
  "unallocated": [
@@ -139,16 +142,16 @@
  ],
  "_otherIncomeWhy": "Built: interest on ~Rs5,940 cr of cash, deposits and liquid investments (Mar-26) at ~6.5% (FY26 interest income Rs252 cr on a lower average balance of ~Rs4,600 cr) = ~Rs340 cr in FY27E, falling as AVTL spends its IPO cash on capex (Rs300 / 270 cr); plus ~Rs50 cr of other non-operating income (FY26 Rs74 cr). FY26 Rs326 cr; Q1FY27 Rs106 cr; TTM to Jun-26 Rs370 cr.",
  "interest": [
-  200,
   215,
-  235
+  230,
+  250
  ],
  "_interestLabel": "Interest (incl. lease interest)",
  "_interestWhy": "FY26 Rs146 cr; Q1FY27 Rs48 cr; borrowings Rs2,417 cr plus Rs1,734 cr of port leases at Mar-26, rising with capex (gearing cap ~0.6).",
  "taxRate": [
-  36.33,
-  40.15,
-  40.92
+  35.99,
+  39.11,
+  39.7
  ],
  "_taxWhy": "This line is tax PLUS minority interests, as % of profit before tax (engine workaround, as UPL/TIINDIA): tax at 23.5% (FY26 22.8%, Q1FY27 24.2%) plus minorities of Rs240 / 290 / 345 cr (see minorities). FY26 check: tax Rs327 cr + minorities Rs208 cr = 37.3% of PBT (Rs1,434 cr).",
  "payout": [
@@ -159,12 +162,13 @@
  "_payoutWhy": "Rs8.70 per share for FY26 (34% of EPS); 40-44% in FY23-25.",
  "minorities": {
   "amount": [
-   240,
-   290,
-   345
+   250,
+   300,
+   355
   ],
   "taxOnPbt": 23.5,
-  "_why": "Minority interests (Rs cr): FY25 Rs124, FY26 Rs208 (AVTL group Rs125, HALPG Rs70, AGI Rs13), Q1FY27 Rs60. AVTL earned Rs342 cr in FY26 and Rs69 cr in Q1FY27 (LPG throughput hit by the war); 55.29% belongs to others. HALPG (66.47% others) and the Pipavav ammonia company (61.55% others, now under AVTL) add more as terminals and ammonia ramp up, while the 100%-owned distribution windfall fades: Rs240 / 290 / 345 cr (FY27E ~17% of profit after tax, rising to ~22%)."
+  "_why": "Minority interests (Rs cr): FY25 Rs124, FY26 Rs208 (AVTL group Rs125, HALPG Rs70, AGI Rs13), Q1FY27 Rs60. AVTL earned Rs342 cr in FY26 and Rs69 cr in Q1FY27 (LPG throughput hit by the war); 55.29% belongs to others. HALPG (66.47% others) and the Pipavav ammonia company (61.55% others, now under AVTL) add more as terminals and ammonia ramp up, while the 100%-owned distribution windfall fades: Rs240 / 290 / 345 cr (FY27E ~17% of profit after tax, rising to ~22%).",
+  "_q2Why": "H1FY27 minorities ~Rs120 cr (Q2 ~Rs60 cr: reported PAT Rs321 cr less owners Rs260 cr at EPS Rs7.42); AVTL Q2 PAT Rs96 cr (55.29% minorities). Raised to Rs250 / 300 / 355 cr with the stronger liquids margin."
  },
  "dcf": {
   "rf": 6.5,
@@ -184,7 +188,7 @@
  "scenarios": {
   "bull": {
    "label": "Bull",
-   "narrative": "Management is right: distribution margins settle at ~Rs7,000/t as VLGC freight savings replace the war premium, distribution reaches ~1.7 mn t by FY29 and throughput grows 25% a year.",
+   "narrative": "Management is right: distribution margins hold at ~Rs7,000/t or more as VLGC freight savings and new terminals (Mangaluru, Pipavav) stay ahead of competition, distribution reaches ~1.7 mn t by FY29 and throughput grows 25% a year.",
    "segments": {
     "gas": {
      "marginDelta": 2.5
@@ -253,5 +257,8 @@
     }
    ]
   }
- }
+ },
+ "_q2InterestWhy": "H1FY27 finance cost Rs105 cr (Q2 Rs57 cr, AVTL debt for capex): Rs215 / 230 / 250 cr (was 200 / 215 / 235).",
+ "_q2Note": "Q2FY27 results update (4-Nov-2026): drivers revised on the 3-Nov-2026 results and call; valuation method and multiple (19x Sep-28E P/E) unchanged. The Tristar acquisition (89.8% for US$809 mn, signed 13-Oct-2026, closing expected Q4FY27 subject to approvals) is not in the model until it closes; initiation file kept in scratch.",
+ "_q2TaxWhy": "Recomputed for the new profit before tax: tax at 23.5% (Q2FY27 24%) plus minorities Rs250 / 300 / 355 cr, as % of PBT."
 }

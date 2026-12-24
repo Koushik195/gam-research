@@ -473,6 +473,8 @@ async function buildWorkbook(symbol) {
     contents.push(['Shareholding', 'Quarterly shareholding pattern and named holders above 1%']);
   }
 
+  // Latest quarterly results update, if the company has one (src/excel-update.js; no-op otherwise). Team B, 22-Dec-2026.
+  if (M.research?.updates?.length) require('./excel-update').addUpdateSheet(wb, M, contents);
   // contents list on cover
   for (const [sheet, desc] of contents) {
     const c = cv.getCell(`B${r}`);

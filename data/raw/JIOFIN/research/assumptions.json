@@ -1,0 +1,275 @@
+{
+ "asOf": "2026-10-16",
+ "_note": "GAM Research drivers for Jio Financial Services, consolidated, Rs crore. We do not build a lender model (house rule for holdcos with a lending arm): revenue is four income blocks at 100% contribution, operating costs and credit costs sit below as one line, and finance cost is an absolute input. The target is a sum of the parts (RIL stake at market + the rest of the book) with one holding-company premium/discount from the stock's own history; these forecasts feed only the P/B cross-check and the statements. Not modelled: Bank of America's investment in Jio Credit (signed 12-Aug-2026, subject to approvals at 30-Sep-2026) and the 25 crore warrants still to convert.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "int",
+   "name": "Interest income (Jio Credit loans, treasury)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 1901.87,
+   "growth": [
+    178.7,
+    39.6,
+    32.4
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "interest",
+    "revenue": "interest",
+    "adjEbitda": "interest"
+   },
+   "_why": "Rs4,400 / 6,600 / 8,900 cr. Q1FY27 Rs962 cr (Rs3,850 cr a year), Jio Credit AUM Rs30,667 cr (+19% QoQ, 2.6x YoY) at about 9.5% yield. We assume AUM of about Rs47,000 cr (Mar-27), Rs70,000 cr (Mar-28) and Rs95,000 cr (Mar-29), slower than Motilal Oswal's 85% FY26-28E CAGR, plus Rs1,000-1,300 cr a year of treasury interest.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Costs are shown separately below.",
+   "_q2Why": "Q2FY27: Rs5,300 / 7,400 / 9,800 cr (was 4,400 / 6,600 / 8,900). Q2 interest income Rs1,258 cr (+31% QoQ); Jio Credit AUM Rs37,320 cr (+22% QoQ), already 80% of the way to our old Mar-27 figure. We now assume AUM of ~Rs52,000 cr (Mar-27), ~78,000 cr (Mar-28) and ~1,05,000 cr (Mar-29) at ~9.5% yield plus Rs1,000 cr a year of treasury interest."
+  },
+  {
+   "key": "div",
+   "name": "Dividend income (mainly RIL)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 268.97,
+   "growth": [
+    93.3,
+    9.6,
+    9.6
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "dividend",
+    "revenue": "dividend",
+    "adjEbitda": "dividend"
+   },
+   "_why": "Rs520 / 570 / 625 cr. From FY27 RSHL is consolidated, so the RIL dividend on all 82.56 crore shares is dividend income (Rs509 cr in Q1FY27); until FY26 RSHL's part sat in the share of associates. +10% a year after FY27.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Costs are shown separately below."
+  },
+  {
+   "key": "fee",
+   "name": "Fees and commission (payments, broking, insurance distribution)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 597.01,
+   "growth": [
+    109.4,
+    32,
+    27.3
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "fees",
+    "revenue": "fees",
+    "adjEbitda": "fees"
+   },
+   "_why": "Rs1,450 / 1,900 / 2,400 cr. Q1FY27 Rs325 cr (+506% YoY; payment solutions gross fees Rs176 cr, insurance broking Rs61 cr). Payment-aggregator fees are gross: processing costs sit in operating costs.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Costs are shown separately below.",
+   "_q2Why": "Q2FY27: Rs1,250 / 1,650 / 2,100 cr (was 1,450 / 1,900 / 2,400). Q2 fees Rs277 cr fell 15% QoQ: JPSL chose to drop low-margin TPV (Rs14,682 cr, -24% QoQ; gross fees Rs130 cr vs 176 cr) and broking premium is lumpy. H1 Rs602 cr."
+  },
+  {
+   "key": "fv",
+   "name": "Net gain on fair value changes (treasury)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 745.41,
+   "growth": [
+    -3.4,
+    -2.8,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "fvGain",
+    "revenue": "fvGain",
+    "adjEbitda": "fvGain"
+   },
+   "_why": "Rs850 / 800 / 800 cr. Q1FY27 Rs210 cr on a treasury enlarged by the Rs5,934 cr warrant tranche; it shrinks as capital moves into Jio Credit.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Costs are shown separately below.",
+   "_q2Why": "Q2FY27: Rs720 / 700 / 700 cr (was 850 / 800 / 800). Q2 Rs165 cr (Q1 Rs210 cr) as treasury moves into Jio Credit."
+  }
+ ],
+ "unallocated": [
+  2500,
+  3300,
+  4000
+ ],
+ "_unallocLabel": "Staff, other operating costs and credit costs",
+ "_unallocWhy": "FY26 Rs1,208 cr (staff Rs387 cr, other Rs755 cr, impairment Rs66 cr). Q1FY27 Rs598 cr (staff Rs152 cr, other Rs421 cr, provisions Rs25 cr), about Rs2,400 cr a year, still rising with the NBFC branches (25 offices in 18 cities), payment processing and the app. Credit cost about 0.4% of average AUM by FY29E.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  200,
+  200,
+  200
+ ],
+ "_capexWhy": "Technology and offices: fixed assets plus CWIP rose from Rs194 cr (Mar-25) to Rs431 cr (Mar-26).",
+ "depRateOnGrossBlock": 10,
+ "_depWhy": "FY26 depreciation Rs29 cr; Q1FY27 Rs9 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury line holds the RIL stake and the equity-accounted JVs; treasury interest and gains are already inside revenue.",
+ "otherIncome": [
+  -130,
+  -100,
+  -50
+ ],
+ "_otherIncomeWhy": "Share of JVs (BlackRock AMC, wealth and broking; Allianz reinsurance and general insurance), now in loss as they incubate: Q1FY27 -Rs19 cr after RSHL left this line. FY26 Rs323 cr was mostly RSHL's RIL dividend, now in dividend income.",
+ "interest": [
+  2500,
+  4000,
+  5400
+ ],
+ "_interestWhy": "Finance cost of Jio Credit's borrowings (Rs28,120 cr at Jun-26, cost of funds 7.07%): Q1FY27 Rs418 cr. Borrowings of about Rs38,000 / 57,000 / 76,000 cr (Mar-27/28/29) at ~7.1%, after equity from JFS.",
+ "taxRate": [
+  21,
+  20,
+  20
+ ],
+ "_taxWhy": "FY26 18.3% (Rs351 cr on Rs1,912 cr), FY25 17.2%, Q1FY27 14.3%.",
+ "payout": [
+  25,
+  25,
+  25
+ ],
+ "_payoutWhy": "FY26 Rs0.60 a share (25% of pro-forma EPS); FY25 Rs0.50.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "RIL holds its 30-Sep-2026 price and the stock trades at a 60% premium to look-through value, its median over the four quarter-ends of 2024 before the premium collapsed.",
+   "segments": {
+    "int": {
+     "growthDelta": 10
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "RIL holds its 30-Sep-2026 price and the premium stays at its 30-Sep-2026 level of 13%.",
+   "segments": {
+    "int": {
+     "growthDelta": -10
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Reliance Industries: 82.56 crore shares (6.10%) at market",
+    "adj": {
+     "base": 100002.7,
+     "bull": 100002.7,
+     "bear": 100002.7
+    },
+    "metricLabel": "48,18,84,012 shares (RIIHL) + 34,37,65,640 shares (RSHL) x Rs1,211.2 (NSE close, 16-Oct-2026)",
+    "note": "RIL shareholding pattern, 30-Sep-2026; marked to the update-date close (was Rs1,187 on 30-Sep-2026)."
+   },
+   {
+    "name": "Rest of the book (Jio Credit, payments, JVs, treasury) at book",
+    "adj": {
+     "base": 29602.3,
+     "bull": 29602.3,
+     "bear": 29602.3
+    },
+    "metricLabel": "Initiation figure Rs29,262 cr (Mar-26 book ex-RIL rolled to 30-Sep-2026) + Q2FY27 profit Rs340 cr",
+    "note": "Consolidated book ex-RIL, rolled forward to 30-Sep-2026 with the reported Q2FY27 profit."
+   },
+   {
+    "name": "Plus: holding-company premium",
+    "adj": {
+     "base": 51842,
+     "bull": 77763,
+     "bear": 16848.7
+    },
+    "metricLabel": "Premium x look-through value (base 40%, bull 60%, bear 13%)",
+    "note": "Median of JFS's own premium to look-through value at 11 points, Mar-2024 to Sep-2026 (see Valuation). Q2FY27: premium percentages unchanged, applied to the 16-Oct-2026 look-through value of Rs1,29,605 cr."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Motilal Oswal values JFS on a sum of the parts with the RIL stake at market less a holding discount; our holdco rule does the same with one premium/discount from the stock's own history. The RIL stake is 77% of look-through value."
+    },
+    {
+     "key": "pb",
+     "name": "P/B on consolidated book",
+     "method": "pb",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.45,
+      "bull": 1.6,
+      "bear": 1.2
+     },
+     "why": "Geojit values JFS at 1.3x FY28E book. Own median price to next-year book on every weekly close since the 21-Feb-2024 window start (137 points, 1.47x), rounded to 0.05x; 75th / 25th percentiles (1.61x / 1.18x) as bull / bear."
+    }
+   ]
+  }
+ },
+ "_q2UnallocWhy": "Q2FY27: FY27E Rs2,500 cr (was 2,600). H1 Rs1,187 cr (Q2 staff Rs147 cr, other Rs401 cr, provisions Rs41 cr); FY28-29E unchanged as credit cost rises with the larger book.",
+ "_q2InterestWhy": "Q2FY27: Rs2,500 / 4,000 / 5,400 cr (was 2,050 / 3,300 / 4,600). Jio Credit borrowings Rs42,007 cr at Sep-26 (Rs28,120 cr at Jun-26), cost 7.08%: the book is growing faster and is funded with more debt (equity Rs7,379 cr). Bank of America's ~Rs18,000 cr is still not modelled.",
+ "_q2OtherIncomeWhy": "Q2FY27: share of JVs -Rs44 cr (Q1 -19 cr), H1 -Rs63 cr, as AMC, broking and reinsurance incubate. FY27E -130 (was -80), FY28E -100 (was -60), FY29E -50 (was -20).",
+ "_q2TaxWhy": "Q2FY27: tax rate 30.5% (Rs149 cr on Rs489 cr) against 14.3% in Q1; H1 19.7%. With the RIL dividend in Q1, more of the profit now comes from fully taxed subsidiaries: 21% FY27E, 20% FY28-29E (was 19%).",
+ "_q2Note": "Q2FY27 results update (16-Oct-2026): method, 40% premium and P/B multiples unchanged; RIL marked to 16-Oct close; rest of the book rolled forward by Q2 profit."
+}

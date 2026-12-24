@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-28",
  "_note": "GAM Research forecast drivers for Bajaj Auto (consolidated, Rs crore; profit attributable to owners via tools/authoring/BAJAJ-AUTO.patch.js). Three business lines that sum to reported consolidated revenue and EBITDA: STANDALONE (Bajaj Auto Ltd: motorcycles, Chetak electric scooters, three-wheelers, exports, spares, export incentives and PLI), BACL (Bajaj Auto Credit, the captive lender; EBITDA struck after its finance cost, which the patch moves out of 'Interest' in history too) and KTM, OTHER SUBSIDIARIES & CONSOLIDATION (Bajaj Mobility AG / KTM, consolidated from 18-Nov-2025 with a one-quarter lag, plus Brazil, BAIH BV and eliminations). The standalone revenue path comes from a volume x realisation build in `businessLines`, checked against model revenue in BAJAJ-AUTO.ctx.js. BACL's borrowings are operating debt (its funding), so net cash and treasury income exclude them. Valued like the street: P/E on Sep-28E STANDALONE EPS (post-buyback share count) plus BACL at P/B and the 74.94% BMAG stake at market less a holding discount, all computed in BAJAJ-AUTO.ctx.js and carried into the engine as an implied multiple of consolidated Sep-28E EPS by BAJAJ-AUTO.sotp.js.",
  "_shareNote": "The engine uses the FY26 share count (27.95 cr = profit for owners Rs10,744 cr / EPS Rs384.41). The July-2026 tender buyback (up to 46.94 lakh shares at Rs12,000, Rs5,632.80 cr) cut the count to ~27.48 cr (274.8 mn; MOSL, Anand Rathi and ICICI Direct use 274.8 mn). Engine EPS is therefore ~1.7% below EPS on the post-buyback count; BAJAJ-AUTO.ctx.js shows both, and the SOTP is per post-buyback share.",
  "years": [
@@ -15,9 +15,9 @@
    "marginLabel": "EBITDA",
    "base": 58732,
    "growth": [
-    23.92,
-    11.45,
-    9.55
+    28.29,
+    11.55,
+    9.38
    ],
    "revPct": [
     100,
@@ -25,7 +25,7 @@
     100
    ],
    "marginPct": [
-    20.6,
+    20.7,
     20.7,
     20.7
    ],
@@ -36,7 +36,8 @@
    },
    "_why": "From the volume x realisation build in businessLines: FY27E volumes 6.07 mn (+18.5%): Apr-Aug 2026 actual 24.49 lakh (+29%: domestic 2W +12%, export 2W +50%, domestic 3W +15%, export 3W +50%) plus Sep-Mar at domestic 2W +4% (a GST-boosted base from Oct-2025), export 2W +22% (management targets 250k a month; Aug-26 242k), domestic 3W +8%, export 3W +22%. Domestic realisation +5% (price rises in Apr and Jun 2026 recovering ~half of 4.5% commodity inflation, EVs and premium bikes in the mix; Q1FY27 domestic realisation ~+8% YoY), export dollar realisation +1% and the rupee at Rs97.2 per export dollar (FY26 Rs90.6 on AR figures; realised USD/INR 94.4 in Q1FY27 vs 85.6 a year earlier). FY28E: volumes +8.5% (domestic 2W +7% on the Pulsar and new-brand launch cycle, exports +10%); FY29E +7%.",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "Standalone EBITDA margin 20.2% (FY25), 20.5% (FY26), 20.9% in Q1FY27 despite commodity inflation of ~4.5% of revenue, offset by price, the weak rupee, mix and cost cuts. Management warned that Q2 carries the full inflation (electronics, labour, logistics too). We model 20.6% / 20.7% / 20.7%: EVs at double-digit margins and premium bikes help, but the rupee tailwind cannot keep growing and PLI income (Rs1,040 cr in FY26, ~9% of EBITDA) is time-bound. Brokers model 20.7-21.0% for FY27E."
+   "_marginWhy": "Standalone EBITDA margin 20.2% (FY25), 20.5% (FY26), 20.9% in Q1FY27 despite commodity inflation of ~4.5% of revenue, offset by price, the weak rupee, mix and cost cuts. Management warned that Q2 carries the full inflation (electronics, labour, logistics too). We model 20.6% / 20.7% / 20.7%: EVs at double-digit margins and premium bikes help, but the rupee tailwind cannot keep growing and PLI income (Rs1,040 cr in FY26, ~9% of EBITDA) is time-bound. Brokers model 20.7-21.0% for FY27E.",
+   "_q2Why": "Q2FY27 (27-Oct-2026): standalone revenue Rs20,003 cr (+34% YoY), EBITDA margin 20.9%; H1 revenue Rs37,247 cr (+35%). FY27E revenue goes to Rs75,350 cr (+28.3%; was Rs72,781 cr, +23.9%), from the volume x realisation build in businessLines: H1 actual implies domestic revenue per unit ~12% above FY26 (EVs ~34% of domestic revenue, price rises, premium mix), so H2 needs only ~+16% revenue growth on H2FY26 (exports at the ~7.5 lakh-a-quarter run-rate management expects to sustain, domestic volumes ~+5% after +4% in Q2 as Bajaj priced 100cc ahead of rivals, a weaker export rupee). FY28-29E growth 11.55% / 9.38% (were 11.45% / 9.55%) from the same build. Margin FY27E 20.7% (was 20.6%): H1 20.8% despite ~8% of revenue in cumulative input inflation; H2 ~20.6% as October pricing recovers only about a third of the inflation and the rupee is less helpful (October realisation below Q2), while the 18% EV PLI rate supports. FY28-29E unchanged at 20.7%."
   },
   {
    "key": "bacl",
@@ -45,7 +46,7 @@
    "marginLabel": "EBITDA after finance cost",
    "base": 3246,
    "growth": [
-    55,
+    50,
     30,
     24
    ],
@@ -66,7 +67,8 @@
    },
    "_why": "Total income Rs1,041 cr (FY25), Rs3,246 cr (FY26), Rs1,109 cr in Q1FY27 (+84%). AUM ~Rs18,835 cr at Mar-26 (doubled) and ~Rs20,000 cr at Jun-26 (+70%). We assume AUM grows ~38% in FY27, ~27% in FY28 and ~21% in FY29 as penetration of Bajaj's retail (45% in Q3FY26) matures and the e-3W and e-rickshaw book grows; income +55% / +30% / +24% (FY27 also carries the full-year effect of FY26's loan growth).",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "PBT before depreciation as % of income (after finance cost and credit cost): 8.0% (FY25, start-up), 28.0% (FY26), 27.6% (Q1FY27). Credit cost was high (impairment Rs543 cr in FY26, ~3.9% of average loans) and funding costs rise as the book grows faster than equity: 26% / 25.5% / 25%. Implies PAT of ~Rs970 / 1,240 / 1,500 cr and ROE ~25% falling to ~24%."
+   "_marginWhy": "PBT before depreciation as % of income (after finance cost and credit cost): 8.0% (FY25, start-up), 28.0% (FY26), 27.6% (Q1FY27). Credit cost was high (impairment Rs543 cr in FY26, ~3.9% of average loans) and funding costs rise as the book grows faster than equity: 26% / 25.5% / 25%. Implies PAT of ~Rs970 / 1,240 / 1,500 cr and ROE ~25% falling to ~24%.",
+   "_q2Why": "Q2FY27: BACL total income ~Rs1,200 cr (Q1 Rs1,109 cr), PAT Rs243 cr (+85%), AUM ~Rs21,000 cr (Jun-26 ~Rs20,000 cr: +5% QoQ), CRAR ~19.5%, ROE 26%. Loan growth has slowed from the +70% YoY pace, so FY27E income +50% (was +55%); margins unchanged (Q2 PBT ~27% of income)."
   },
   {
    "key": "ktm",
@@ -85,9 +87,9 @@
     100
    ],
    "marginPct": [
+    7,
     9,
-    10,
-    11
+    10.5
    ],
    "hist": {
     "driver": "subRev",
@@ -96,7 +98,8 @@
    },
    "_why": "Consolidated less standalone less BACL. FY26 (Rs927 cr) holds only six weeks of KTM (18-Nov to 31-Dec-2025: Rs1,296 cr of revenue, AR note 46) less eliminations. Q1FY27 (KTM's Jan-Mar 2026) was Rs3,336 cr. FY27E Rs14,000 cr = calendar-2026 KTM: Bajaj Mobility's revenue was EUR331 m in Q1 and EUR370 m in Q2 2026 (+65% in H1); we assume ~EUR1.35-1.40 bn for the year at ~Rs105-108 per euro, less eliminations of Bajaj's sales of India-made KTMs to KTM AG, plus Brazil (+1,410% only because of the six-week base). FY28E +14% and FY29E +12% as KTM rebuilds dealer stock-normalised volumes (2023 revenue was EUR2.66 bn).",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "This line's EBITDA was -Rs744 cr in FY26 (KTM's first six weeks: inventory at fair value, restructuring costs) and +Rs322 cr (9.7%) in Q1FY27. Bajaj Mobility's own IFRS EBITDA margin was 1.7% in Q1 2026 and 8.7% in Q2 2026; KTM earned 12-16% in 2021-2023. 9% / 10% / 11%: the turnaround continues but we do not assume a return to pre-crisis margins within the forecast."
+   "_marginWhy": "This line's EBITDA was -Rs744 cr in FY26 (KTM's first six weeks: inventory at fair value, restructuring costs) and +Rs322 cr (9.7%) in Q1FY27. Bajaj Mobility's own IFRS EBITDA margin was 1.7% in Q1 2026 and 8.7% in Q2 2026; KTM earned 12-16% in 2021-2023. 9% / 10% / 11%: the turnaround continues but we do not assume a return to pre-crisis margins within the forecast.",
+   "_q2Why": "Q2FY27 consolidated (KTM's Apr-Jun 2026 quarter, one-quarter lag): consolidated profit for owners Rs3,436 cr vs standalone Rs3,354 cr, so with BACL at Rs243 cr KTM, other subsidiaries and eliminations lost ~Rs160 cr (Q1: +Rs16 cr). Bajaj Mobility H1 2026 revenue EUR701 m (+65%) and EBITDA EUR38 m (5.4%). Revenue path kept (calendar-2026 ~EUR1.35-1.40 bn); EBITDA margin cut to 7% / 9% / 10.5% (was 9% / 10% / 11%): the turnaround is real but slower than we modelled."
   }
  ],
  "unallocated": [
@@ -115,24 +118,24 @@
   "_why": "Standalone revenue build. Domestic = units x domestic revenue per unit (sale of products less exports, so it includes domestic spares): FY26 Rs35,698 cr on 28.67 lakh units = Rs124,491. Exports = units x USD per unit x rupees per export dollar: FY26 $2,253 m (AR Table 4) on 22.50 lakh units = $1,001, and Rs20,416 cr / $2,253 m = Rs90.6. Other operating revenue (export incentives Rs572 cr, PLI/PSI incentives Rs1,040 cr, royalty Rs496 cr, misc.): Rs2,619 cr in FY26 (AR note 23). FY27E volumes = Apr-Aug 2026 actual + Sep-Mar at the growth shown on the Sep-Mar FY26 base. Checked against model revenue in BAJAJ-AUTO.ctx.js.",
   "units": {
    "dom2w": [
-    2510352,
-    2686077,
-    2847242
-   ],
-   "exp2w": [
-    2605840,
-    2866424,
-    3095738
+    2475000,
+    2648250,
+    2807146
    ],
    "dom3w": [
-    574279,
-    614479,
-    651348
+    568000,
+    607760,
+    644226
+   ],
+   "exp2w": [
+    2612550,
+    2873805,
+    3103709
    ],
    "exp3w": [
-    375803,
-    413383,
-    446454
+    398151,
+    437966,
+    473003
    ]
   },
   "fy26": {
@@ -177,25 +180,26 @@
    "exp3w": 8
   },
   "domRealGrowthPct": [
-   5,
+   12.4,
    3.5,
    3
   ],
   "expUsdRealGrowthPct": [
-   1,
+   2.2,
    1.5,
    1.5
   ],
   "rsPerExportUsd": [
-   97.2,
-   98.2,
-   99.2
+   95,
+   96.5,
+   98
   ],
   "otherOpRevCr": [
-   3150,
-   3400,
+   3500,
+   3700,
    3500
-  ]
+  ],
+  "_q2Why": "Q2FY27: realised USD/INR 95.5 (Q1 94.4) and October lower, so FY27E Rs95.0 per export dollar (was 97.2), FY28-29E 96.5 / 98.0 (were 98.2 / 99.2). Units: H1 actual (domestic 2W ~13.1 lakh, domestic 3W ~2.8 lakh, export 2W 13.13 lakh, export 3W 1.98 lakh) plus H2 exports at ~7.5 lakh a quarter and domestic +5% on H2FY26; FY28-29E keep the initiation growth rates. Export dollar realisation +2.2% (was +1%; Q2 ~US m on 7.8 lakh units); domestic realisation +12.4% (was +5%: H1 FY27 domestic revenue per unit ~Rs1.42 lakh vs Rs1.24 lakh in FY26, EV and premium mix plus price rises); other operating revenue Rs3,500 / 3,700 cr in FY27-28E (was 3,150 / 3,400): the EV PLI rate rose to 18% from 15% during H1 and is expected to stay there in H2; the scheme ends 31-Mar-2028."
  },
  "standalone": {
   "_why": "Below-EBITDA lines used to turn the standalone segment into standalone EPS for the P/E part of the SOTP (BAJAJ-AUTO.ctx.js). Depreciation Rs400 cr (FY25), Rs448 cr (FY26), Rs118 cr in Q1FY27; capacity to rise from 7 mn to 9 mn units (EVs, premium bikes, 3W). Interest Rs36 cr (FY26), Rs4 cr in Q1FY27. Other income = the model's treasury-income line (surplus funds at the yield below; FY26 standalone other income Rs1,532 cr, Q1FY27 Rs512 cr; brokers model Rs1,610-1,820 cr for FY27E after ~Rs9,825 cr paid out in July 2026). Tax 25.2% (Q1FY27 25.1%, FY26 24.8%).",
@@ -356,11 +360,11 @@
       0.5
      ],
      "multiple": {
-      "base": 17.722,
-      "bull": 20.2352,
-      "bear": 15.6476
+      "base": 17.8828,
+      "bull": 19.9681,
+      "bear": 15.7777
      },
-     "why": "P/E-led sum of the parts carried as a multiple of consolidated Sep-28E EPS (set by BAJAJ-AUTO.sotp.js): standalone Sep-28E EPS x 18x (bull 21x, bear 15x) + BACL at P/B on Sep-27E book + 74.94% of Bajaj Mobility at market less a holding discount, per post-buyback share. See the valuation chapter."
+     "why": "P/E-led sum of the parts carried as a multiple of consolidated Sep-28E EPS (set by BAJAJ-AUTO.sotp.js): standalone Sep-28E EPS x 18x (bull 20.5x, bear 15x) + BACL at P/B on Sep-27E book + 74.94% of Bajaj Mobility at market less a holding discount, per post-buyback share. See the valuation chapter."
     },
     {
      "key": "ev",
@@ -374,11 +378,11 @@
       0.5
      ],
      "multiple": {
-      "base": 13,
-      "bull": 15,
-      "bear": 10.5
+      "base": 12.5,
+      "bull": 14.5,
+      "bear": 10
      },
-     "why": "Own trailing EV/EBITDA median since Apr-2021 x the auto-sector de-rating, restated from trailing to Sep-28E EBITDA (base 13x, bull 15x, bear 10.5x); applied to consolidated EBITDA plus net cash excluding BACL's operating borrowings."
+     "why": "Own trailing EV/EBITDA median since Apr-2021 x the auto-sector de-rating, restated from trailing to Sep-28E EBITDA (base 12.5x, bull 14.5x, bear 10x); applied to consolidated EBITDA plus net cash excluding BACL's operating borrowings."
     },
     {
      "key": "dcf",

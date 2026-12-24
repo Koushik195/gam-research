@@ -20,7 +20,18 @@ const fs = require('fs');
 const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'JYOTHYLAB', 'screener.json');
 
+// Exact close for the Q2FY27 results-update date (Screener's stored series is weekly). Source: Screener daily chart API
+// (api/company/1667/chart/?q=Price-Volume&days=180), fetched 22-Dec-2026. src/model.js drops points after the as-of date,
+// so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-11-05', 199.22]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const pl = S.tables['profit-loss'], j = pl.periods.indexOf('Mar 2026');
   if (S.basis !== 'standalone' || j < 0) throw new Error('JYOTHYLAB patch: screener.json must be the standalone fetch with a Mar 2026 column (run: node src/fetch-screener.js JYOTHYLAB --standalone)');

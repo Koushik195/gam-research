@@ -16,7 +16,18 @@ const fs = require('fs');
 const path = require('path');
 const SHARES_DILUTED = 160.56; // crore: 153.06 cr outstanding (AR FY26) + 7.50 cr promoter warrants (allotted 25-May-2026)
 
+// 3) Q2FY27 results update (21-Oct-2026): Rs264.78 is the 21-Oct-2026 close from Screener's daily series
+//    (api/company/1319/chart, days=365, fetched 22-Dec-2026); the stored series is weekly. 20-Oct-2026 was a market
+//    holiday (Dussehra). src/model.js drops points after the as-of date, so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-10-21', 264.78]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit = Screener "Profit for EPS" (after minorities); FY26 EPS pro forma on 160.56 cr fully diluted shares. Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

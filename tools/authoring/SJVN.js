@@ -7,6 +7,9 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const RD = path.join(ROOT, 'data', 'raw', 'SJVN', 'research');
+// As-of guard (TCS.js pattern): the initiation text is frozen at 30-Sep-2026. Once a results update moves assumptions.asOf,
+// this script neither re-derives the multiples (SJVN.val.js) nor rewrites initiation.json; the update script writes the update.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SJVN: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'models', 'SJVN.json'), 'utf8'));
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const A = M.annual, ix = l => A.labels.indexOf(l);

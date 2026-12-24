@@ -6,7 +6,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'TIINDIA', 'research');
-const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TIINDIA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const SG =JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
 const CO = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const SA = SG.annual.filter(a => a.saRev && a.fy >= 'FY23'), FYS = SA.map(a => a.fy);
 const FY5 = CO.standaloneFiveYear, n0 = v => Math.round(v).toLocaleString('en-IN');

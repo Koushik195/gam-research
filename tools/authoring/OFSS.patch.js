@@ -16,7 +16,18 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'OFSS', 'screener.json');
 const SHARES_ASOF = 8.7072; // crore
 
+// 3. Exact close for the Q2FY27 results-update date (Screener's stored series is weekly here). Source: Screener daily
+//    chart API (api/company/2344/chart/?q=Price&days=365), fetched 22-Dec-2026. src/model.js drops points after the
+//    as-of date, so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-10-26', 9913]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'OFSS.patch.js: Market Cap set to 8.7072 cr shares (87,072,139 = Mar-26 87,035,133 + 37,006 Q1FY27 ESOP) x Current Price; off-cycle shareholding columns dropped. Originals below.', fetchedAt: S.fetchedAt };
   for (const tb of ['quarterly', 'yearly']) {

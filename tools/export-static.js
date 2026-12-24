@@ -36,10 +36,15 @@ function rewrite(src, name) {
   rep("fetch('/api/coverage')", `fetch('${B}api/coverage.json'${NC})`);
   rep("fetch(`/api/model/${encodeURIComponent(SYMBOL)}${refresh ? '?refresh=1' : ''}`)", `fetch(\`${B}api/model/\${encodeURIComponent(SYMBOL)}.json\`${NC})`);
   rep('fetch(`/api/model/${encodeURIComponent(SYMBOL)}`)', `fetch(\`${B}api/model/\${encodeURIComponent(SYMBOL)}.json\`${NC})`);
+  // Results-update page (public/update.js) names its symbol SYM.
+  rep('fetch(`/api/model/${encodeURIComponent(SYM)}`)', `fetch(\`${B}api/model/\${encodeURIComponent(SYM)}.json\`${NC})`);
   for (const [kind, ext] of [['excel', 'xlsx'], ['pdf', 'pdf']]) {
     rep(`\`/api/${kind}/\${encodeURIComponent(SYMBOL)}\``, `\`${B}api/${kind}/\${encodeURIComponent(SYMBOL)}.${ext}\``);
     rep(`"/api/${kind}/\${c.symbol}"`, `"${B}api/${kind}/\${c.symbol}.${ext}"`);
+    rep(`\`/api/${kind}/\${SYM}\``, `\`${B}api/${kind}/\${SYM}.${ext}\``);
   }
+  // The Financials tracker needs the app server (live /api/financials), so the website leaves it out: drop its buttons.
+  s = s.replace(/<a [^>]*href="\/financials"[^>]*>[^<]*<\/a>\s*/g, '');
   s = s.replace(/(["'`])\/company\/(\$\{[^}]+\})(\/initiation)?/g, (_, q, sym) => `${q}${B}company/${sym}/initiation/`);
   rep("location.pathname.split('/')[2]", `location.pathname.slice(${B.length - 1}).split('/')[2]`);
   // Nothing may still point at the live server.
@@ -87,8 +92,10 @@ function rewrite(src, name) {
   if (NEWPUB.length) console.log(`Uncommitted page files, left off the website: ${NEWPUB.join(', ')}`);
   if (EDITED.length) console.log(`Pages with uncommitted edits, exported as last committed: ${EDITED.join(', ')}`);
   const GENERATED = /^(quarterly-movement|universe-tags)\./;           // local build of the Quarterly Movement data; rebuilt below
+  const SERVER_ONLY = /^financials\./;                                 // the Financials tracker reads the live /api/financials
   for (const f of fs.readdirSync(PUB)) {
-    if (NEWPUB.includes(f) || GENERATED.test(f)) continue;
+    if (fs.statSync(path.join(PUB, f)).isDirectory()) continue;        // public/frozen is exported per company below
+    if (NEWPUB.includes(f) || GENERATED.test(f) || SERVER_ONLY.test(f)) continue;
     const txt = EDITED.includes(f) ? cp.execSync(`git show HEAD:public/${f}`, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }) : fs.readFileSync(path.join(PUB, f), 'utf8');
     const out = /\.(js|html)$/.test(f) ? rewrite(txt, f) : txt;
     if (f === 'index.html') write('index.html', out);
@@ -111,6 +118,18 @@ function rewrite(src, name) {
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   for (const f of fs.readdirSync(path.join(ROOT, 'assets'))) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(OUT, 'assets', f));
   write('.nojekyll', '');
+
+  // Results updates: the initiation page shows the report as first published, from the model frozen at its as-of date
+  // (public/frozen/<SYM>.json, read by initiation.js); the update page reads the live model. Committed copies only.
+  let frozen = 0;
+  for (const s of syms) {
+    const rel = `frozen/${s}.json`;
+    if (!fs.existsSync(path.join(PUB, rel)) || NEWPUB.includes(rel)) continue;
+    fs.mkdirSync(path.join(OUT, 'static', 'frozen'), { recursive: true });
+    fs.copyFileSync(path.join(PUB, rel), path.join(OUT, 'static', rel));
+    frozen++;
+  }
+  console.log(`Frozen initiation copies: ${frozen}`);
 
   let n = 0;
   for (const s of syms) {

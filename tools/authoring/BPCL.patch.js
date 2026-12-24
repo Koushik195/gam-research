@@ -10,7 +10,18 @@
 const SH_ISSUED = 433.8505488, SH_TRUST = 6.5920614, SH_NET = SH_ISSUED - SH_TRUST; // crore shares (AR FY26 note 23)
 const K = SH_ISSUED / SH_NET;
 
+// Exact close for the Q2FY27 results-update date (Screener's stored series is weekly). Source: Screener daily chart API
+// (api/company/462/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops points after the as-of date, so the
+// 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-10-26', 290.4]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'EPS restated to 427.26 cr shares (net of the BPCL Trust for Investment in Shares). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

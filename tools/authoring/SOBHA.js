@@ -1,6 +1,9 @@
 // Authoring source for the SOBHA initiating-coverage report (as of 30-Sep-2026, Q1FY27 basis). Basis: consolidated.
 // Method note: top of SOBHA.ctx.js (and DLF.ctx.js). Part A (this file): reported financials. Part B: SOBHA.research.js (part2-6).
 // Usage: node tools/authoring/SOBHA.js
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/SOBHA.update-Q2FY27.js instead, and initiation.json is left as published.
+if (require.main === module && JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'SOBHA', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SOBHA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./SOBHA.ctx');
 const { fs, path, RD, C, SG, A, Q, n0, n1, n2, SH, mcap } = X;
 const f26 = C.fy26, f25 = C.fy25, q1 = C.q1fy27, O = C.fy26ops, PJ = C.projects, G = C.guidance, RI = C.rights, SA = SG.annual, SQ = SG.quarterly;

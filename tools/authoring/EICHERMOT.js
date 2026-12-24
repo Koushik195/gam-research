@@ -108,6 +108,9 @@ const statementNotes = {};
 module.exports = { financials, capital, balance, ownershipBase, statements, statementNotes, RD };
 
 if (require.main === module) {
+  // As-of guard (added 16-Nov-2026 with the Q2FY27 update, as in TCS.js): once the model is past the initiation date,
+  // leave the 30-Sep-2026 text and the SOTP multiples alone (EICHERMOT.sotp.js would re-derive them on later prices).
+  if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('EICHERMOT: model is past the initiation as-of; initiation.json and SOTP multiples left unchanged (frozen).'); process.exit(0); }
   require('./EICHERMOT.sotp').syncSotp();
   const B = fs.existsSync(path.join(__dirname, 'EICHERMOT.research.js')) ? require('./EICHERMOT.research') : null;
   const report = {

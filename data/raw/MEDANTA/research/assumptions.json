@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-04",
  "_note": "GAM Research forecast drivers for Global Health (Medanta), consolidated, ₹ crore. One reportable segment, so the engine runs on a single revenue-growth path and an EBITDA margin on Screener's basis (after ESOP cost, before other income, post-Ind AS 116: lease rent is not in EBITDA; lease interest is in interest and right-of-use depreciation in depreciation; lease liabilities sit in borrowings, so the model's net cash is after leases). The bed build (Cluster 1, Cluster 2, other revenue) sits in `businessLines`; MEDANTA.ctx.js checks that it sums to model revenue. Profit is attributable to owners (MEDANTA.patch.js). Valued on EV/EBITDA, as the street does.",
  "years": [
   "FY27E",
@@ -7,23 +7,23 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  24.881,
-  16.353,
-  9.424
+  32.253,
+  14.966,
+  8.989
  ],
- "_revenueWhy": "From the bed build below (census beds × 365 × occupancy × ARPOB per cluster, plus pharmacy, labs and other operating revenue). FY27 +25%: Q1FY27 revenue +26.5% (IP volumes +28%, ARPOB +5.5%); Noida ramps from ₹91 cr of income in FY26 to ~₹420 cr; 418 brownfield beds (Indore cancer unit Q2/Q3FY27, Lucknow +172 in H2FY27, Patna +49 in Q4FY27, Noida to 550). FY28 +16%: brownfield beds fill, ARPOB +6%, Noida matures. FY29 +9%: an air pocket, because none of the five greenfields (2,950 beds) opens before FY30 on management's own timeline ('May of 2029... more FY30 numbers', 15-May-2026); growth comes only from occupancy and price. Street FY28E revenue ₹5,800-6,310 cr.",
+ "_revenueWhy": "Q2FY27 revision: FY27E +32%: H1 ₹2,773 cr (+32% YoY) plus H2 ~₹3,060 cr (Q3 seasonally softer: festival season; Indore 80-bed cancer unit in Q3, Lucknow and Noida beds, 15 new OTs at Gurugram, Patna and Lucknow over the next couple of quarters). FY28E +15%: Noida toward 550 beds, Lucknow/Patna occupancy and price (tariff increases of 5% or less, management). FY29E +9%: the air pocket before the greenfields (South Delhi, Pitampura, Mumbai, Guwahati, Varanasi, now Ghaziabad) open from FY30. Initiation text: From the bed build below (census beds × 365 × occupancy × ARPOB per cluster, plus pharmacy, labs and other operating revenue). FY27 +25%: Q1FY27 revenue +26.5% (IP volumes +28%, ARPOB +5.5%); Noida ramps from ₹91 cr of income in FY26 to ~₹420 cr; 418 brownfield beds (Indore cancer unit Q2/Q3FY27, Lucknow +172 in H2FY27, Patna +49 in Q4FY27, Noida to 550). FY28 +16%: brownfield beds fill, ARPOB +6%, Noida matures. FY29 +9%: an air pocket, because none of the five greenfields (2,950 beds) opens before FY30 on management's own timeline ('May of 2029... more FY30 numbers', 15-May-2026); growth comes only from occupancy and price. Street FY28E revenue ₹5,800-6,310 cr.",
  "businessLines": {
   "_why": "Hospital revenue = census beds × 365 × occupancy × ARPOB (company definition: ARPOB excludes OPD pharmacy and other income; FY26 614,973 bed-days × ₹66,550 = ₹4,093 cr = AR in-patient ₹3,387 cr + out-patient ₹706 cr). Census beds per cluster are derived from disclosed bed-days and occupancy (Q1FY27: Cluster 1 93,663 ÷ (91 × 63%) ≈ 1,634; Cluster 2 79,401 ÷ (91 × 62%) ≈ 1,407; sum ≈ network 3,037). Cluster 1 (Gurugram, Indore, Ranchi): beds 1,650 / 1,700 / 1,710 as the Indore cancer unit and Ranchi Unit 2 fill (Gurugram adds operating theatres and cath labs, not beds); occupancy 63% / 64% / 64.5% (FY25 64%, FY26 61% after Ranchi Unit 2, Q1FY27 63%); ARPOB ₹79,000 / 83,500 / 88,000 (+6.0%, +5.7%, +5.4%; FY26 ₹74,493, Q1FY27 ₹78,172; full-year ARPOB ran ~1.7% above Q1 in FY26). Cluster 2 (Lucknow, Patna, Noida): beds 1,520 / 1,720 / 1,760 (Noida 323 census beds at Jun-26 toward ~450; Lucknow +172 and Patna +49 installed beds); occupancy 62% / 64% / 66% (Lucknow + Patna 68%, Noida 30-40%); ARPOB ₹62,500 / 66,500 / 70,500 (Q1FY27 ₹61,742, +8.9%; Noida's NCR mix and possible tariff increases in Patna and Lucknow, where none has been taken). Other revenue (OPD pharmacy ₹183 cr, labs ₹44 cr, EPCG grants ₹56 cr, training, research and other ₹36 cr in FY26 = ₹318 cr): ₹360 / 420 / 480 cr with pharmacy +30% and labs +25% a year (Q1FY27 OPD pharmacy +51%) and grants falling to ₹30 / 25 / 22 cr. Greenfields (South Delhi, Pitampura, Mumbai, Guwahati, Varanasi) contribute nothing before FY30.",
   "cluster1": {
    "censusBeds": [
-    1650,
-    1700,
-    1710
+    1660,
+    1710,
+    1720
    ],
    "occupancyPct": [
-    63,
-    64,
-    64.5
+    66,
+    66.5,
+    67
    ],
    "arpob": [
     79000,
@@ -33,14 +33,14 @@
   },
   "cluster2": {
    "censusBeds": [
-    1520,
-    1720,
-    1760
+    1560,
+    1760,
+    1800
    ],
    "occupancyPct": [
-    62,
-    64,
-    66
+    65,
+    66,
+    67.5
    ],
    "arpob": [
     62500,
@@ -75,28 +75,30 @@
   },
   "noida": {
    "income": [
-    420,
-    600,
-    720
+    440,
+    640,
+    760
    ],
    "ebitda": [
-    5,
-    60,
-    100
+    20,
+    80,
+    120
    ],
-   "_why": "GAM estimate inside Cluster 2: Q1FY27 income ₹85.5 cr, loss ₹4.9 cr; breakeven guided for H2FY27; PL expects ₹87 cr / ₹140 cr EBITDA in FY28-29E."
-  }
+   "_why": "GAM estimate inside Cluster 2: Q1FY27 income ₹85.5 cr, loss ₹4.9 cr; breakeven guided for H2FY27; PL expects ₹87 cr / ₹140 cr EBITDA in FY28-29E.",
+   "_q2Why": "Q2FY27: revenue from operations ₹105.9 cr, operating EBITDA ₹8.6 cr (breakeven a quarter ahead of the H2FY27 guide); 482 of 550 beds operational."
+  },
+  "_q2Why": "Q2FY27: census beds 3,115 (Cluster 1 ~1,630, Cluster 2 ~1,485 from occupied bed days 99,413 / 91,187 at 66% / 67%); occupancy raised to 66% / 65% in FY27E (Q3 seasonally soft) from 63% / 62%, Cluster 2 beds 1,560 / 1,760 / 1,800 (Noida 482 operational of 550). ARPOB paths unchanged (Cluster 1 ARPP +2%, Cluster 2 +8% YoY, mostly mix). Sum: ₹5,832 / 6,705 / 7,308 cr."
  },
  "ebitdaMargin": [
-  22.4,
-  23.2,
-  23.3
+  24.1,
+  24.6,
+  24.4
  ],
- "_marginWhy": "Screener basis (after ESOP, before other income): 24.7% FY24, 24.0% FY25, 21.1% FY26 (Noida loss ₹78 cr; ₹56 cr of EPCG grants helped), 22.0% Q1FY27. Without Noida the margin rose from ~22.4% in Q1FY26 to 23.9% in Q1FY27. FY27E 22.4%: ex-Noida ~24.2% on ~₹5,090 cr plus Noida ~₹5 cr, less lower grant income. FY28E 23.2%: Noida ~₹60 cr EBITDA (~10% margin), Lucknow/Patna operating leverage, offset by doctors hired ahead of the new hospitals. FY29E 23.3%: growth slows to 9% and pre-opening costs for South Delhi and Guwahati rise. Company EBITDA (before ESOP, incl. other income) is ~2.5pp higher. Street FY28E (after ESOP, before other income): 24.2-25.9%. Each 1pp of margin is ~₹64 cr of FY28E EBITDA (~6% of EPS).",
+ "_marginWhy": "Q2FY27 revision: H1FY27 23.7% (Q1 22.0%, Q2 25.2%; Cluster 1 22.0%, Cluster 2 31.7%, Noida breakeven). FY27E 24.1% assumes ~24.5% in H2: Q3 is seasonally softer and management will \"not mind adding cost of hiring more doctors\". FY28E 24.6%: Noida ~12% margin, Lucknow/Patna operating leverage; FY29E 24.4%: pre-opening costs for South Delhi, Guwahati and Mumbai. Still below the street (24.2-25.9% FY28E before the quarter). Initiation text: Screener basis (after ESOP, before other income): 24.7% FY24, 24.0% FY25, 21.1% FY26 (Noida loss ₹78 cr; ₹56 cr of EPCG grants helped), 22.0% Q1FY27. Without Noida the margin rose from ~22.4% in Q1FY26 to 23.9% in Q1FY27. FY27E 22.4%: ex-Noida ~24.2% on ~₹5,090 cr plus Noida ~₹5 cr, less lower grant income. FY28E 23.2%: Noida ~₹60 cr EBITDA (~10% margin), Lucknow/Patna operating leverage, offset by doctors hired ahead of the new hospitals. FY29E 23.3%: growth slows to 9% and pre-opening costs for South Delhi and Guwahati rise. Company EBITDA (before ESOP, incl. other income) is ~2.5pp higher. Street FY28E (after ESOP, before other income): 24.2-25.9%. Each 1pp of margin is ~₹64 cr of FY28E EBITDA (~6% of EPS).",
  "capex": [
   950,
-  1300,
-  1400
+  1150,
+  1150
  ],
  "_capexWhy": "Remaining project capex ₹4,858 cr over five years plus maintenance ₹600 cr over three years (Q1FY27 deck). Phasing (GAM): FY27E brownfield and Indore ~₹290 cr, maintenance ₹200 cr, South Delhi ~₹150 cr, Guwahati ~₹200 cr, Mumbai/Pitampura/other ~₹110 cr (Q1FY27 actual ₹161 cr; Mumbai and Pitampura still await approvals); FY28-29E ₹1,300-1,400 cr as Guwahati, South Delhi, Mumbai and Pitampura build out; includes ~₹30-50 cr a year of new leases (right-of-use additions were ₹216 cr in FY26). FY26 capex was ₹940 cr (₹416 cr Noida). The Varanasi built-to-suit lease will add a lease liability only on commencement (after FY29).",
  "depRateOnGrossBlock": 5,
@@ -218,5 +220,7 @@
     }
    ]
   }
- }
+ },
+ "_q2Why": "Q2FY27 update (4-Nov-2026): revenue ₹1,469 cr (+34% YoY) and Screener-basis EBITDA ₹370 cr (25.2%) beat our implied path (₹1,351 cr / 22.5%) by 8% and 270 bp. H1 revenue ₹2,773 cr is already 50% of our old FY27E; Noida broke even a quarter early (₹106 cr revenue, ₹8.6 cr EBITDA); occupancy 67% on 3,115 census beds (we had 63%/62% by cluster). Revenue +32% / +15% / +9% (was +25% / +16% / +9%) from the revised bed build; EBITDA margin 24.1% / 24.6% / 24.4% (was 22.4% / 23.2% / 23.3%); capex FY28-29E cut to the company plan. Valuation method and 22.5x multiple unchanged.",
+ "_capexQ2Why": "Q2FY27 deck: H1FY27 capex ₹339 cr, H2FY27E ₹600 cr (FY27E ~₹940 cr, unchanged at ₹950 cr), FY28-29E ₹2,200 cr in total (was our ₹2,700 cr), FY30E ₹2,500 cr; the plan now includes the 500-bed Ghaziabad hospital (₹1,000 cr incl. ₹166 cr land)."
 }

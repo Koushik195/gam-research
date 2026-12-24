@@ -14,7 +14,18 @@ const F = path.join(__dirname, '..', '..', 'data', 'raw', 'BAJAJHFL', 'screener.
 const P = 'Mar 2020';
 const CO = { Revenue: 2646, Interest: 1616, 'Profit before tax': 567, 'Net Profit': 421 }; // company, FY20
 
+// Daily closes on GAM report dates that Screener's weekly price series skips (Screener daily chart API, fetched
+// 22-Dec-2026). 19-Oct-2026 = the Q2FY27 results update date (results 16-Oct after market; 20-Oct was a holiday).
+const EXTRA_CLOSES = [['2026-10-19', 82.71]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price;
+  if (!Array.isArray(P)) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(([x]) => x === d)) P.push([d, v]);
+  P.sort((a, b) => a[0].localeCompare(b[0]));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'FY20 column restored: P&L from company 9-year snapshot (Q1FY27 presentation p10), balance sheet and cash flow = Screener x10. Originals below.', fetchedAt: S.fetchedAt, original: {} };
   const pl = S.tables['profit-loss'], i = pl.periods.indexOf(P);

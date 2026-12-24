@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ZENTEC', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'ZENTEC.json');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ZENTEC.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ZENTEC: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./ZENTEC.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js ZENTEC, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RI = SCR.periods.map((p, i) => [p, i]).filter(([p]) => +p.slice(-4) >= 2019);

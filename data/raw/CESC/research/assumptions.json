@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "CESC, consolidated, ₹ crore. Four clusters built from the company's subsidiary table (segments.json); cluster EBITDA includes other income and regulatory income (company basis), and the unallocated line brings the sum to Screener's operating profit (before other income and regulatory income; interest on consumer deposits sits in interest, as in Screener's annual table). Growth, margins, capex, depreciation, interest and other income are derived in CESC.build.js from the cluster and renewables builds (reBuild, capexBuild); run it before the model.",
  "years": [
   "FY27E",
@@ -14,7 +14,7 @@
    "marginLabel": "EBITDA incl. regulatory income",
    "base": 9939,
    "growth": [
-    2.5,
+    4.5,
     3,
     3
    ],
@@ -24,9 +24,9 @@
     97.9
    ],
    "marginPct": [
-    24.4418,
-    24.6352,
-    24.843
+    23.3963,
+    23.5562,
+    23.7322
    ],
    "hist": {
     "driver": "kolRev",
@@ -40,9 +40,9 @@
    "marginLabel": "EBITDA",
    "base": 4658,
    "growth": [
-    1.9751,
-    1.0526,
-    -2.0833
+    -0.1717,
+    1.0753,
+    -2.1277
    ],
    "revPct": [
     43.5,
@@ -50,9 +50,9 @@
     43.5
    ],
    "marginPct": [
-    36.7368,
-    36.7708,
-    37.1277
+    38.6022,
+    38.4043,
+    38.587
    ],
    "hist": {
     "driver": "genRev",
@@ -66,7 +66,7 @@
    "marginLabel": "EBITDA",
    "base": 6859,
    "growth": [
-    8,
+    9,
     7,
     7
    ],
@@ -76,9 +76,9 @@
     99.3
    ],
    "marginPct": [
-    8.0322,
-    8.516,
-    8.9021
+    7.2228,
+    7.7503,
+    8.1195
    ],
    "hist": {
     "driver": "distRev",
@@ -92,17 +92,17 @@
    "marginLabel": "EBITDA",
    "base": 130,
    "growth": [
-    268.1727,
-    192.2337,
+    211.551,
+    245.3446,
     43.2402
    ],
    "revPct": [
-    52.2372,
+    53.3312,
     42.8969,
     50.297
    ],
    "marginPct": [
-    87.3035,
+    87.2889,
     87.428,
     87.6007
    ],
@@ -126,7 +126,7 @@
     "intra": true,
     "cost": 1835,
     "share": [
-     0.9,
+     0.7,
      1,
      1
     ],
@@ -295,7 +295,7 @@
    "equity": 1600,
    "debt": 3259,
    "share": [
-    0.4167,
+    0.36,
     1,
     1
    ]
@@ -308,7 +308,8 @@
   },
   "debtPct": 80,
   "debtRate": 8.5,
-  "taxPct": 25
+  "taxPct": 25,
+  "_q2Why": "Q2FY27: Purvah Green (first time in the subsidiary table) revenue Rs36 cr, EBITDA Rs24 cr, loss Rs28 cr (Rs3 cr a year ago): the 300 MW Bhadla plant is curtailed on temporary connectivity until its permanent transmission line in Q4FY27 (Prabhudas Lilladher, 6-Nov-2026). Bhadla FY27E share 0.9 -> 0.7 (0.9 of the year x ~22/28 CUF; its depreciation is kept at 0.9 in the depreciation override). ReNew SPVs: completion guided \"before 21st Nov 26\" in the 5-Nov deck (Aug deck: before 31-Oct): FY27E share 0.4167 -> 0.36 (from ~21-Nov). Hybrid CODs shown as FY27/FY28 in the Nov deck: our Feb-2027 (Kolkata) and Oct-2027 (Noida) kept. Costs and spend profiles unchanged (H1 group capex Rs2,010 cr: spend is running behind our FY27E; see flags)."
  },
  "capexBuild": {
   "_why": "Consolidated capex FY26 Rs3,916 cr (AR cash flow; Purvah invested Rs2,774 cr). Renewables organic = the sum of the project spend profiles in reBuild (derived by CESC.build.js); ReNew EV Rs4,859 cr in FY27E (equity ~Rs1,600 cr per CARE + project debt taken over); 3 GW cell plant at Greater Noida ~Rs3,000 cr (CARE; cell lines scheduled for 2027); distribution and thermal Rs1,300-1,500 cr a year (Vision 2030: ~Rs6,000 cr of distribution capex over five years).",
@@ -334,7 +335,7 @@
   ]
  },
  "unallocated": [
-  1035,
+  1105,
   922,
   839
  ],
@@ -350,7 +351,7 @@
   8507,
   6150
  ],
- "depRateOnGrossBlock": 3.3237,
+ "depRateOnGrossBlock": 3.0847,
  "treasuryYield": [
   0,
   0,
@@ -358,14 +359,14 @@
  ],
  "_treasuryWhy": "CESC is a net borrower (net debt ₹15,945 cr at Mar-26 on Screener's basis); interest income on its ₹4,000-5,500 cr of cash is built into other income.",
  "otherIncome": [
-  900,
+  970,
   780,
   690
  ],
  "interest": [
-  1680,
-  2079,
-  2369
+  1641,
+  2038,
+  2326
  ],
  "_interestLabel": "Finance cost incl. interest on consumer security deposits (Screener basis)",
  "taxRate": [
@@ -375,9 +376,9 @@
  ],
  "_taxWhy": "The tax line includes minorities (the engine has no minority line). FY26: (PBT ₹2,119 cr − owners' profit ₹1,542 cr) ÷ PBT = 27.2% (tax 23.6% + minorities 3.6%: Noida 27.27%, Crescent 32.17%, Purvah 3.86%); Q1FY27 26.4% (tax 23%). We use 27%.",
  "payout": [
-  53.09,
-  47.36,
-  44.43
+  52.86,
+  45.67,
+  42.94
  ],
  "dcf": {
   "rf": 6.5,
@@ -445,11 +446,11 @@
    {
     "name": "Kolkata, thermal and distribution businesses (P/B on Sep-28E owners' book excluding renewables)",
     "adj": {
-     "base": 11524,
-     "bull": 13930,
-     "bear": 7400
+     "base": 11688,
+     "bull": 14129,
+     "bear": 7503
     },
-    "metricLabel": "Sep-28E owners' book ₹14,614 cr (½ FY28E + ½ FY29E) less the renewables' share of it at Sep-27E ₹5,395 cr = ₹9,219 cr × 1.25x (bull 1.45x on ₹9,607 cr, bear 0.85x on ₹8,706 cr)",
+    "metricLabel": "Sep-28E owners' book ₹14,714 cr (½ FY28E + ½ FY29E) less the renewables' share of it at Sep-27E ₹5,364 cr = ₹9,350 cr × 1.25x (bull 1.45x on ₹9,744 cr, bear 0.85x on ₹8,827 cr)",
     "note": "Own one-year-forward P/B since 1-Apr-2021 (58 house points; no trough test for book; regime break flagged): median 1.32x × the nine other Power names' five-year P/B move on exact book (NTPC −7.04%, Power Grid −4.37%, Tata Power −12.86%, JSW Energy −11.56%, NHPC −3.97%, Torrent Power −6.53%, NLC India −1.02%, SJVN −18.30%, Nava +60.30%; median −6.53%) = 1.24x → 1.25x (bull 1.45x = 75th percentile 1.58x × move; bear 0.85x = 25th 0.91x × move)."
    },
    {
@@ -473,9 +474,9 @@
    {
     "name": "Less: renewables project net debt (Sep-27E)",
     "adj": {
-     "base": -11089,
-     "bull": -11089,
-     "bear": -11089
+     "base": -11156,
+     "bull": -11156,
+     "bear": -11156
     },
     "metricLabel": "½ Mar-27E + ½ Mar-28E project debt in Purvah and the ReNew SPVs (reBuild: ~₹2,100 cr at Mar-26 + ReNew's ₹3,259 cr + 80% of organic spend − cash the projects earn after interest)",
     "note": ""
@@ -537,14 +538,15 @@
      "why": "Tests whether cash flows, after the renewables and cell-plant build, support the primary value."
     }
    ]
-  }
+  },
+  "_q2Why": "Q2FY27 update: method and multiples unchanged (core 1.25x / 1.45x / 0.85x Sep-28E owners' book ex renewables; renewables 9x / 10x / 8.5x Sep-28E EBITDA; P/E cross-check 11x). The parts were recomputed with CESC.val.js's mechanics on the revised model; CESC.mult.js was not re-run (multiples are the initiation's). Core book ₹9,350 cr (was ₹9,219 cr); renewables project net debt ₹11,156 cr (was ₹11,089 cr); idle projects ₹1,195 cr (₹1,195 cr)."
  },
  "clusterBuild": {
   "_why": "Cluster EBITDA (company basis, ₹ cr). Kolkata = EBITDA before regulatory income (FY26 ₹2,138 cr; CARE ₹2,150 cr) + standalone regulatory income (FY26 ₹535 cr; Q1FY27 ₹22 cr vs ₹93 cr). Thermal = Haldia (regulated PPA with CESC) + Dhariwal (225 MW medium-term PPAs at above ₹5/kWh per CARE, signed in Q1FY27 per CARE / in FY26 per the AR / effective Apr-2025 for two years per I-Sec: held through FY28E, modest re-pricing in FY29E) + Crescent. Other distribution = Noida + Chandigarh + Rajasthan franchises + Malegaon.",
   "kolExReg": [
-   2290,
-   2405,
-   2525
+   2230,
+   2340,
+   2455
   ],
   "kolReg": [
    200,
@@ -552,20 +554,20 @@
    160
   ],
   "kolRevGrowth": [
-   2.5,
+   4.5,
    3,
    3
   ],
   "kolRevPct": 97.9,
   "haldia": [
-   810,
+   800,
    820,
    830
   ],
   "dhariwal": [
-   820,
-   830,
-   800
+   880,
+   870,
+   830
   ],
   "crescent": [
    115,
@@ -573,20 +575,20 @@
    115
   ],
   "genRev": [
-   4750,
-   4800,
-   4700
+   4650,
+   4700,
+   4600
   ],
   "genRevPct": 43.5,
   "noida": [
-   490,
-   540,
-   590
+   465,
+   510,
+   555
   ],
   "cpdl": [
-   75,
-   85,
-   95
+   60,
+   70,
+   80
   ],
   "raj": [
    130,
@@ -594,12 +596,12 @@
    150
   ],
   "malegaon": [
+   -115,
    -100,
-   -90,
-   -80
+   -90
   ],
   "distRevGrowth": [
-   8,
+   9,
    7,
    7
   ],
@@ -613,7 +615,8 @@
    185,
    198,
    211
-  ]
+  ],
+  "_q2Why": "Q2FY27 (5-Nov-2026 investor update, subsidiary table): H1FY27 Kolkata EBITDA Rs1,319 cr (-4% YoY) incl. regulatory income Rs51 cr (Rs147 cr): before it Rs1,268 cr (+3.6%), so kolExReg 2,290/2,405/2,525 -> 2,230/2,340/2,455 (H2 +5% YoY, then +5% a year); kolReg 200/180/160 kept (H2 carries the true-ups: H2FY26 Rs388 cr). Kolkata gross revenue H1 +5.4%: growth 2.5 -> 4.5% in FY27E. Haldia H1 Rs400 cr (-8%): 810 -> 800 in FY27E. Dhariwal H1 Rs473 cr (+15%; Q2 Rs250 cr vs Rs195 cr) on the 225 MW medium-term PPAs: 820/830/800 -> 880/870/830. Thermal revenue H1 -1%: genRev 4,750/4,800/4,700 -> 4,650/4,700/4,600. Noida H1 Rs223 cr (+3%; volumes +11%, loss 6.98%): 490/540/590 -> 465/510/555. Chandigarh H1 Rs30 cr (Rs32 cr): 75/85/95 -> 60/70/80. Malegaon H1 -Rs78 cr (-Rs73 cr), loss 35.7%: -100/-90/-80 -> -115/-100/-90. Distribution revenue H1 +9.6%: growth 8 -> 9% in FY27E. Crescent, Rajasthan franchises, eliminations and deposit interest unchanged."
  },
  "oiBuild": {
   "_why": "FY26 other income ₹357 cr (interest ₹154 cr, mutual-fund gains ₹94 cr, liabilities written back ₹2 cr, other non-operating ₹107 cr; AR FY26) plus net regulatory income ₹903 cr (Screener puts both in other income). The clusters are on the company's EBITDA basis (FY26 ₹4,707 cr = Screener operating profit ₹3,624 cr + other and regulatory income ₹1,255 cr − deposit interest ₹172 cr), so this build only splits that EBITDA into operating, other and regulatory income; it does not move profit. Treasury income (interest + fund gains) ₹220 / 205 / 200 cr: ~4.5-5% of ₹4,000-4,750 cr of average cash (FY26: ₹248 cr on ~₹5,500 cr). Q1FY27: ₹74 cr + ₹180 cr (₹233 cr in Q1FY26). Regulatory income falls as the fuel and power-purchase surcharge (₹0.62/unit since Nov-2024) recovers costs in the tariff: standalone ₹1,496 / 1,135 / 535 cr in FY24-FY26 (CARE) and ₹22 cr in Q1FY27 (₹93 cr): we take ₹200 / 180 / 160 cr; subsidiaries ₹368 cr in FY26 → ₹400 / 320 / 260 cr (Q1FY27 ₹158 cr).",
@@ -633,19 +636,23 @@
    70
   ],
   "regulatory": [
-   600,
+   670,
    500,
    420
-  ]
+  ],
+  "_q2Why": "Was 600 / 500 / 420. H1FY27 net regulatory income Rs279 cr (Q1 Rs180 cr, Q2 Rs99 cr; H1FY26 Rs305 cr): standalone Rs51 cr, subsidiaries Rs228 cr. FY27E Rs670 cr (standalone 200, subsidiaries 470). This only moves income between Screener operating EBITDA and other income; profit comes from the cluster EBITDA. Treasury and other income (H1 Rs153 cr vs Rs300 cr FY27E) unchanged."
  },
  "finBuild": {
   "_why": "Finance cost = rate × (average net debt from the model + ~₹4,000 cr of cash kept on hand) − interest capitalised on renewables work in progress − funding cost of the cell plant (left out with its EBITDA and depreciation: we assume the plant earns its own interest and depreciation through FY29E). FY26: ₹1,360 cr net of ₹68.5 cr capitalised on average borrowings of ₹19,825 cr (7.2% gross). Plus interest on consumer deposits (Screener basis).",
   "rate": [
+   6.8,
    7,
-   7.2,
-   7.3
+   7.1
   ],
   "cashKept": 4000,
-  "nd26": 15945
- }
+  "nd26": 15945,
+  "_q2Why": "Was 7.0 / 7.2 / 7.3%. H1FY27 finance cost Rs647 cr (-8% YoY: Q1 Rs312 cr, Q2 Rs335 cr) although borrowings rose to Rs22,017 cr (Mar-26 Rs21,319 cr): ~6.0% annualised on average borrowings (some interest capitalised). We trim the rate 20 bp in each year; ReNew debt (Rs3,259 cr) still arrives in H2."
+ },
+ "_q2Note": "Q2FY27 results update (6-Nov-2026; results 5-Nov-2026): drivers revised on the 5-Nov investor update and results filing; each change carries a _q2Why note (old values there). Valuation method and multiples unchanged (core 1.25x P/B, renewables 9x EV/EBITDA, P/E cross-check 11x).",
+ "_q2DepWhy": "Was 3.3237% (CESC.build: existing assets Rs1,193 cr + Rs40 cr a year). H1FY27 D&A Rs587 cr (-5% YoY; standalone Rs284 cr vs Rs338 cr) incl. ~Rs30 cr for Bhadla: existing assets now ~Rs1,115 cr a year (+Rs40 cr a year), renewables at 4% of cost in service. Build 1,267 / 1,611 / 1,834 cr; one rate on average gross block = 3.0847% (set after CESC.build.js, which would otherwise restore the old base)."
 }

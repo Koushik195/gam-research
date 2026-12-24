@@ -10,6 +10,9 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const RD = path.join(ROOT, 'data', 'raw', 'PGHH', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/PGHH.update-Q2FY27.js instead, and initiation.json is left as published.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('PGHH: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
 
 if (require.main === module) {
   if (require('./PGHH.mult').syncMult().changed) require('child_process').execSync('node src/model.js PGHH', { cwd: ROOT, stdio: 'inherit' });

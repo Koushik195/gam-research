@@ -1,0 +1,189 @@
+{
+ "asOf": "2026-10-26",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Kotak Mahindra Bank, CONSOLIDATED (bank + Kotak Prime, Kotak Securities, Kotak Mahindra Capital, Kotak Life, Kotak AMC, alternates, international and other subsidiaries; 30% of Zurich Kotak General as associate) on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis. Mapping as in the FEDERALBNK note: 'AUM' = consolidated advances; Screener 'Revenue' = interest earned; funding = deposits + borrowings (balancing item); Screener 'Other Income' (bank fees and treasury, plus the subsidiaries' brokerage, fund-management fees and life-insurance premium and investment income) is forecast in otherIncome; Screener 'Expenses' include the life insurer's benefits and reserve changes, so opex here is far above the bank's own cost base. The target is a sum of the parts computed in tools/authoring/KOTAKBANK.ctx.js and carried by the primary method as an equivalent multiple of Sep-28E consolidated book (the lender engine has no SOTP method). Sources: AR FY26 (10-Jul-2026), Q4FY26 (2-May-2026) and Q1FY27 (18-Jul-2026) decks and calls, broker notes of 19/20-Jul-2026.",
+ "history": {
+  "_why": "aum = consolidated advances at March (AR FY26 p.48 consolidated financial highlights). provisions = consolidated provisions and contingencies excluding tax (AR FY26 consolidated note 7.A: ₹10,712.49 cr less tax ₹6,812.10 cr in FY26; ₹10,902.53 cr less ₹7,043.29 cr in FY25). Each year ties to Screener PBT (Revenue − Interest − Expenses + Other Income − Depreciation).",
+  "aum": {
+   "FY22": 304474,
+   "FY23": 359107,
+   "FY24": 430352,
+   "FY25": 486166,
+   "FY26": 565768
+  },
+  "provisions": {
+   "FY25": 3859,
+   "FY26": 3900
+  },
+  "src": {
+   "FY22-FY26": "Annual report FY26 p.48 (consolidated advances) and consolidated note 7.A (provisions)"
+  },
+  "feeIncome": {
+   "FY16": 0,
+   "FY17": 0,
+   "FY18": 0,
+   "FY19": 0,
+   "FY20": 0,
+   "FY21": 0,
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 0,
+   "FY25": 0,
+   "FY26": 0
+  },
+  "_feeIncomeWhy": "Zero by design: fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned."
+ },
+ "aumGrowth": [
+  21,
+  16,
+  15
+ ],
+ "_aumGrowthWhy": "Standalone net advances +15% YoY at Jun-2026 (+3% QoQ); Kotak Prime customer assets +11%. Management: above-system growth over time, organic and inorganic (Q1FY27 call); Motilal Oswal cites loan growth of 1.5-2.0x nominal GDP; PL models 15.5% loan CAGR FY26-28E. The Deutsche Bank India book (~₹29,000 cr, closing expected by Sep-2027) is NOT included.",
+ "yieldOnAum": [
+  12.85,
+  12.6,
+  12.55
+ ],
+ "_yieldOnAumWhy": "Consolidated interest earned ÷ average consolidated advances: 13.27% in FY26 (₹69,781 cr). It includes interest on the investment book and the subsidiaries' loans. Q1FY27 interest earned ₹18,355 cr annualises to ~12.8% on average advances; the 2025 repo cuts keep repricing the floating (EBLR) book down. PL notes a rising-rate cycle would help Kotak (higher EBLR share); we do not assume it.",
+ "costOfFunds": [
+  4.65,
+  4.55,
+  4.55
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 4.72% FY26. Bank cost of funds fell from 5.01% (Q1FY26) to 4.46% (Q1FY27); cost of SA 2.86%. Q1FY27 consolidated interest expended ₹7,703 cr annualises to ~4.6% of funding.",
+ "opexPct": [
+  8.85,
+  8.65,
+  8.55
+ ],
+ "_opexPctWhy": "Consolidated operating expenses incl. depreciation (incl. the life insurer's benefits and reserve changes) ÷ average advances: 9.21% FY26 (₹48,435 cr). It moves with insurance premium (other income). The bank's own cost-to-assets fell from 2.83% to 2.66% YoY in Q1FY27 (automation; tech ~13% of opex). We keep a small yearly decline.",
+ "creditCost": [
+  0.55,
+  0.68,
+  0.7
+ ],
+ "_creditCostWhy": "Consolidated provisions ÷ average advances: 0.79% FY25, 0.74% FY26. Bank credit cost 0.46% in Q1FY27 (0.93% a year earlier) as unsecured stress eased; CV and tractor slippages seasonal. ECL: one-time impact under 2% of net worth (not in our P&L, a book adjustment) and +12-15bp on ongoing credit cost once implemented (Q1FY27 call); we phase it into FY28-29E.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxRateWhy": "Statutory 25.17%; consolidated effective 25.8% in FY26 (Screener) and ~27% in Q1FY27; associates' share of profit is small.",
+ "payout": [
+  3.5,
+  3.5,
+  3.5
+ ],
+ "_payoutWhy": "FY26 dividend ₹0.65 per ₹1 share, 4.62% of standalone profit (Q4FY26 call) ≈ 3.4% of consolidated; Kotak has always paid a token dividend.",
+ "otherIncome": [
+  43600,
+  49600,
+  56600
+ ],
+ "_otherIncomeWhy": "Screener 'Other Income' ₹38,166 cr FY26: the bank's ₹11,623 cr (fees ₹9,981 cr, trading ₹117 cr, others ₹1,525 cr) plus ~₹26,500 cr from the subsidiaries (brokerage, fund-management fees, life premium and investment income) net of inter-company items. Built as bank +10% / +11% / +12% (fees +11% YoY in Q1FY27; PL fees +7.6%/+15.0%) and subsidiaries +16% / +15% / +15% (Q1FY27 consolidated other income ₹11,714 cr vs ₹9,456 cr, +24%; Kotak Life GWP +28%; AMC AAUM +16%; Securities income +20%).",
+ "valuation": {
+  "rf": 6.5,
+  "beta": 0.9,
+  "erp": 6,
+  "g": 9,
+  "sustainableRoe": 13.5,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 0.9 × 6% = 11.9% (house rf and ERP; beta 0.9 for one of India's most heavily capitalised banks, CET1 22.6% consolidated). sustainableRoe 13.5% = the consolidated ROE Kotak earned in FY22-FY25 (13.1-15.1% excl. one-offs), above FY26's 11.3% (excess capital weighs on it). g = 9% long-run book growth. Residual income fades ROE to 13.5% over 8 years, payout rising to 30%, 6% terminal growth.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 2.02,
+      "bull": 2.51,
+      "bear": 1.71
+     },
+     "why": "The street's method (every broker that discloses one: standalone bank on P/ABV + subsidiaries). Bank: 1.9x Sep-28E core book (standalone book less the ₹3,387 cr cost of subsidiaries) = own core forward P/B median since Apr-2021 (2.25x; subsidiaries taken out of the price at 3.16x their book) × the large-four set move (−16.0%: HDFC Bank, ICICI Bank, Axis Bank, SBI vs own medians). Subsidiaries ₹150 a share = median of the four broker values that disclose one (ICICI Direct 127, Emkay 149, PL 151 after its holding discount, Motilal Oswal 155). Carried here as the equivalent multiple of Sep-28E consolidated book (lender engine has no SOTP method; KOTAKBANK.ctx.js computes it). Bull: 2.55x core (own upper quartile × move) + ₹155; bear: 1.6x (lower quartile × move) + ₹127. Q2FY27 update: recomputed on the revised Sep-28E consolidated book (₹242.2): 1.9 × core + ₹150 = 2.02x (bull 2.51x, bear 1.71x)."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (13.5 − 9) ÷ (11.9 − 9) on consolidated book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Consolidated book plus the present value of profit above the 11.9% cost of equity, ROE fading to 13.5%, rolled forward 6 months."
+    },
+    {
+     "key": "pbc",
+     "name": "P/B, consolidated",
+     "method": "pb",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.85,
+      "bull": 2.35,
+      "bear": 1.7
+     },
+     "why": "Cross-check without the SOTP: own consolidated forward P/B median since Apr-2021 (2.22x) × the same large-four move (−16.0%) = 1.85x Sep-28E consolidated book; bull/bear = upper/lower quartile × move."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.1,
+   "opexDelta": -0.1,
+   "creditCostDelta": -0.1,
+   "sustainableRoe": 15,
+   "narrative": "A smooth CEO handover, unsecured retail and the 811 franchise grow again (+17% advances), NIM recovers 10bp, credit cost stays near Q1's 46bp; long-run ROE 15%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -4,
+   "yieldDelta": -0.2,
+   "cofDelta": 0.1,
+   "creditCostDelta": 0.3,
+   "sustainableRoe": 12,
+   "narrative": "A rocky leadership transition, CASA keeps slipping (40% → 37%), deposit competition costs 10bp, yields fall 20bp, vehicle and SME stress lifts credit cost by 30bp; growth slows to 11%; long-run ROE 12%."
+  }
+ },
+ "_q2Note": "Q2FY27 results update (26-Oct-2026, results 24-Oct-2026). Changed: aumGrowth, yieldOnAum, costOfFunds, opexPct, creditCost; SOTP-equivalent multiple recomputed on the new Sep-28E book (same 1.9x core / ₹150 subsidiaries, bull 2.55x + ₹155, bear 1.6x + ₹127). Initiation values in the _q2Why notes.",
+ "_aumGrowthQ2Why": "Was 15/15/15. Q2FY27: standalone net advances +25% YoY, +13% QoQ (₹5,77,295 cr) after lending ₹16,100 cr of the US$5.78 bn FCNR(B) raise through international branches and buying the ₹8,900 cr KMIL (AMIL) loan book; core growth ex both +19% YoY, +8% QoQ; consolidated advances +21.9% YoY. Management: the rest of the FCNR liquidity is deployed over the next few quarters; target 1.5-2x nominal GDP. FY27E 21% (H1 already ~+16% standalone vs Mar-26), FY28E 16% (PL Capital also raised FY28 to 16%), FY29E 15%.",
+ "_yieldOnAumQ2Why": "Was 12.7/12.6/12.6. Recalibrated to the H1 run-rate: consolidated interest earned ₹38,211 cr in H1 (Q2 ₹19,856 cr, +8.2% QoQ); the engine applies the yield to the average of March balances, so the faster intra-year growth raises the effective yield on that base in FY27E. FY28-29E 12.6/12.55: the FCNR-funded international loans and the KMIL book yield less than the domestic mix.",
+ "_costOfFundsQ2Why": "Was 4.55/4.5/4.55. Bank cost of funds rose to 4.52% (Q1 4.46%) on the ₹55,344 cr FCNR(B) mobilisation; consolidated interest expended ₹8,681 cr in Q2 (+12.7% QoQ). FY27E 4.65%, FY28-29E 4.55% as repo transmission and FCNR deployment play out.",
+ "_opexPctQ2Why": "Was 9.0/8.9/8.8. Higher advances growth does not bring proportional cost (FCNR loans and the bought book are low-cost; bank opex +11% YoY ex one-offs, cost-to-income 45.2%, cost-to-assets 2.4% vs 2.67%): 8.85/8.65/8.55 keeps consolidated opex close to the initiation in rupees.",
+ "_creditCostQ2Why": "Was 0.62/0.68/0.70. Bank credit cost 0.35% in Q2 (0.46% Q1, 0.79% Q2FY26), slippage ratio 0.85% (1.03%), GNPA 1.04%. FY27E cut to 0.55% consolidated; FY28-29E unchanged (ECL +12-15 bp from 1-Apr-2027, clarity expected in Q3)."
+}

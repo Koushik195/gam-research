@@ -1,0 +1,208 @@
+{
+ "asOf": "2026-10-19",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Federal Bank (consolidated: the bank + Fedbank Financial Services 60.8% + FedServ; Ageas Federal Life 30% as associate) on the lender engine, as of 19-Oct-2026 on a Q2FY27 basis (Q2FY27 results update; initiation 30-Sep-2026 on Q1FY27). There is no bank layout in the engine: 'AUM' = consolidated net advances; Screener 'Revenue' = interest earned (loans + investments + inter-bank), so 'yield on AUM' = interest earned ÷ average advances; funding = deposits + borrowings (balancing item); Screener 'Other Income' (fees, treasury, recoveries) is forecast in otherIncome, not feeIncome. Mapping note at the top of tools/authoring/FEDERALBNK.ctx.js. Sources: annual reports FY22, FY24, FY26 (consolidated statements and directors' report), Q4FY26 (Apr-2026) and Q1FY27 (17-Jul-2026) investor presentations, broker notes (Jul-Aug 2026).",
+ "history": {
+  "_why": "aum = consolidated net advances at March (consolidated balance sheets: AR FY22 p.~190 for FY21-FY22, AR FY24 for FY23-FY24, AR FY26 p.220 for FY25-FY26). provisions = consolidated provisions and contingencies excluding tax (AR FY24 and AR FY26 directors' reports, 'Financial highlights 2.1 Consolidated'); FY22 = consolidated provisions and contingencies incl. tax (₹1,985.5 cr, AR FY22) less tax implied by Screener PBT and profit (₹681 cr), our derivation. Each year ties to Screener PBT (Revenue − Interest − Expenses + Other Income − Depreciation).",
+  "aum": {
+   "FY21": 135514,
+   "FY22": 149951,
+   "FY23": 181957,
+   "FY24": 218110,
+   "FY25": 244995,
+   "FY26": 277381
+  },
+  "provisions": {
+   "FY22": 1305,
+   "FY23": 799,
+   "FY24": 260,
+   "FY25": 919,
+   "FY26": 1971
+  },
+  "src": {
+   "FY25-FY26": "Annual report FY26, consolidated balance sheet and P&L (p.220) and directors' report",
+   "FY23-FY24": "Annual report FY24, consolidated balance sheet and directors' report",
+   "FY21-FY22": "Annual report FY22, consolidated balance sheet and P&L"
+  },
+  "feeIncome": {
+   "FY16": 0,
+   "FY17": 0,
+   "FY18": 0,
+   "FY19": 0,
+   "FY20": 0,
+   "FY21": 0,
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 0,
+   "FY25": 0,
+   "FY26": 0
+  },
+  "_feeIncomeWhy": "Zero by design: a bank's fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned. Entered as zeros so the engine treats all Revenue as interest income."
+ },
+ "aumGrowth": [
+  19,
+  16,
+  15
+ ],
+ "_aumGrowthWhy": "Management guides 'mid-teens-plus' loan growth with a positive bias (Q1FY27 call, 17-Jul-2026, per ICICI Direct 19-Jul-2026). Q1FY27 net advances +15% YoY and +5% QoQ (gross +13.4% YoY); FY26 consolidated advances grew 13.2%. Fedfina (≈5% of the consolidated book) grows faster. We take 16% for FY27-28E and 15% in FY29E; HSIE models a more cautious 14% CAGR.",
+ "yieldOnAum": [
+  11.1,
+  11.05,
+  11
+ ],
+ "_yieldOnAumWhy": "Interest earned (incl. investments) ÷ average consolidated advances: 11.36% FY26 (11.19% without the ₹456 cr interest on an income-tax refund in Q4FY26), ~11.1% annualised in Q1FY27. Repo cuts of 2025 keep repricing the floating book down; the mix shift to commercial banking, gold, cards and CV/CE (higher yield) partly offsets. Yield on net advances was 8.73% in Q1FY27 (company).",
+ "costOfFunds": [
+  5.1,
+  5.12,
+  5.15
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 5.36% FY26, ~5.2% annualised in Q1FY27 (cost of deposits 5.21% and cost of funds 5.25% in Q1FY27 vs 5.78% and 5.85% in Q1FY26, company). ICICI Direct notes the deposit-repricing tailwind fades after Q2FY27; we hold ~5.1-5.15%.",
+ "opexPct": [
+  3.28,
+  3.2,
+  3.12
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average advances: 3.32% FY26 (₹8,667 cr consolidated). Q1FY27 cost-to-income 52.5% (54.9% a year earlier) despite the wage revision; ~100 branches planned in FY27 (ICICI Direct, 30-Apr-2026). Opex grows ~12-13% vs advances 15-16%.",
+ "creditCost": [
+  0.45,
+  0.55,
+  0.6
+ ],
+ "_creditCostWhy": "Provisions ÷ average advances: 0.35% FY25, 0.75% FY26 (incl. a ₹456 cr floating provision; 0.58% without). Management guides credit cost at the lower end of 50-60bp (standalone); Q1FY27 41bp (company). HSIE expects 65bp FY26-28E on MSME stress; we take the guided range.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxRateWhy": "Statutory 25.17%; FY26 consolidated effective 23.5% incl. a ₹115 cr tax reversal.",
+ "payout": [
+  7,
+  7,
+  7
+ ],
+ "_payoutWhy": "Dividend payout 7-8% of consolidated profit in FY24-FY26 (Screener); bank conserves capital for growth.",
+ "otherIncome": [
+  5400,
+  6050,
+  6900
+ ],
+ "_otherIncomeWhy": "Screener 'Other Income' = fees, commissions, forex, treasury gains and recoveries: ₹3,924 cr FY25, ₹4,598 cr FY26; Q1FY27 consolidated ₹1,082 cr (standalone fee income ₹957 cr, +22% YoY; non-fee other income ₹91 cr vs ₹326 cr a year earlier as treasury gains fell). We build fees +17%/+16%/+15% on the standalone fee base (₹3,559 cr FY26), plus ~₹700-850 cr of treasury, recoveries and Fedfina other income.",
+ "capitalRaise": [
+  0,
+  4647,
+  0
+ ],
+ "_capitalRaiseWhy": "Blackstone (Asia II Topco XIII) warrants: 27.30 cr warrants at ₹227 allotted in FY26 (approved by shareholders 19-Nov-2025); 25% (₹1,549 cr) received and already in net worth; the balance 75% (₹4,647 cr) is due on exercise within 18 months of allotment (AR FY26), so in FY28E (HSIE expects it by Mar-28).",
+ "newShares": [
+  0,
+  27.3,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1,
+  "erp": 6,
+  "g": 9,
+  "sustainableRoe": 14,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.0 × 6% = 12.5% (house rf and ERP; beta 1.0 for a mid-size, well-capitalised private bank). sustainableRoe 14% = the ROE Federal earned in its best recent years (FY23-FY24 14.6-15%, standalone), above FY26's 11.5%; management's ROA ambition of ~1.4%+ at ~10x leverage. g = 9% long-run book growth. Residual income fades ROE to 14% over 8 years, payout rising to 30%, 6% terminal growth.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.4,
+      "bull": 1.55,
+      "bear": 1.05
+     },
+     "why": "The street's method (P/ABV on FY28E / Sep-28E book: Motilal Oswal and Anand Rathi 2.0x, PL 1.8x, ICICI Direct 1.75x, HSIE 1.5x). 1.4x = own forward P/B median since Apr-2021 (1.06x, share-issue-neutral for the Blackstone warrants; 1.06x as written) × the bank set's P/B move vs own medians (+31.7%: AU Small Finance, City Union, Karur Vysya; Federal excluded; IDFC First, RBL, Bandhan, IndusInd, Yes excluded as distorted). Bull 1.55x = own upper quartile (1.19x) × the same move; bear 1.05x = own median, no re-rating."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (14 − 9) ÷ (12.5 − 9) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 12.5% cost of equity, ROE fading to 14%, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10,
+      "bull": 12.5,
+      "bear": 9
+     },
+     "why": "Cross-check only. 10x = own forward P/E median since Apr-2021 (8.8x, no trough years) × the same set's P/E move vs own medians (+16.0%). Bull = upper quartile (10.7x) × move; bear = median."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.1,
+   "opexDelta": -0.05,
+   "creditCostDelta": -0.1,
+   "sustainableRoe": 15.5,
+   "narrative": "Mix shift to commercial banking, gold, cards (incl. the Standard Chartered card book) lifts yields 10bp, growth +18/18/17%, credit cost stays near Q1's 41bp, operating leverage; long-run ROE 15.5%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -4,
+   "yieldDelta": -0.2,
+   "cofDelta": 0.15,
+   "creditCostDelta": 0.35,
+   "sustainableRoe": 12,
+   "narrative": "MSME and MFI stress (HSIE's case) lifts credit cost to ~0.9-0.95%, growth slows to 12/12/11%, deposit competition costs 15bp and yields fall 20bp; long-run ROE 12%."
+  }
+ },
+ "_q2Why": {
+  "aumGrowth": "19/16/15 (was 16/16/15). Q2FY27 gross advances +7.3% QoQ and +21.7% YoY (₹3,01,688 cr); H1 +~12.6%. Management keeps 'mid-teens' guidance (call, 16-Oct-2026), so we assume ~3% a quarter in H2: FY27E 19%. FY28-29E unchanged.",
+  "yieldOnAum": "11.10/11.05/11.00 (was 11.05/10.95/10.95). H1 interest earned ÷ average advances ~11.1% (our consolidated basis). Lending yields bottomed in Q1 (CEO); RBI raised repo 25bp to 5.5% on 7-Oct-2026 and 45% of the book is floating (EBLR), so the floating book reprices up from Q3; FCNR-funded lending dilutes. +5-10bp.",
+  "costOfFunds": "5.10/5.12/5.15 (was 5.15/5.10/5.15). Cost of deposits 5.18% in Q2 (−3bp QoQ, −39bp YoY): the easing has passed through, cheaper FCNR(B) raised under the special window; deposits reprice up with a lag after the October hike and competition is expected to intensify (CFO).",
+  "opexPct": "3.28/3.20/3.12 (was 3.22/3.14/3.07). Q2 cost-to-income 52.1% incl. ₹32.7 cr ESOP fair-value charge (now recurring accounting); management will 'operate around' 52% and keeps investing in branches, sales channel and technology. Faster loan growth does not bring operating leverage yet.",
+  "creditCost": "0.45/0.55/0.60 (was 0.55/0.60/0.60). Company credit cost 0.41% Q1, 0.31% Q2; slippage ratio 0.59% (0.94% a year ago); GNPA 1.32% / NNPA 0.17% (decade lows); PCR 86.8%. MOSL expects ~45-50bp over FY27-28. FY28-29E held near guidance for the ECL transition (impact <2% of net worth).",
+  "otherIncome": "5,400/6,050/6,900 (was 4,850/5,550/6,350). Q2 consolidated other income ₹1,521 cr (standalone fees ₹1,168 cr, +32% YoY, fee/avg assets 1.11%, all-time high). Part is trading gains management says 'may not repeat'; we take ~₹1,400 cr a quarter in H2 and +12-14% thereafter."
+ }
+}

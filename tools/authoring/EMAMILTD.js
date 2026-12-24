@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'EMAMILTD', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/EMAMILTD.update-Q2FY27.js instead, and initiation.json is left as published.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('EMAMILTD: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Emami annual reports; Screener.in (consolidated); GAM Research', est: 'Company, GAM Research estimates' };
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));

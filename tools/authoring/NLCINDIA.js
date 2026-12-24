@@ -7,6 +7,8 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const RD = path.join(ROOT, 'data', 'raw', 'NLCINDIA', 'research');
+// As-of guard (added with the Q2FY27 results update, as in TCS.js): once assumptions move past 30-Sep-2026 the initiation text is frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('NLCINDIA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'models', 'NLCINDIA.json'), 'utf8'));
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const A = M.annual, ix = l => A.labels.indexOf(l);

@@ -6,6 +6,8 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'HONAUT', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'HONAUT.json');
+// As-of guard (TCS.js precedent): after a results update the model is past 30-Sep-2026; the initiation text and its multiples stay frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('HONAUT: model is past the initiation as-of; initiation.json and the multiples left unchanged (frozen).'); process.exit(0); }
 if (require.main === module && require('./HONAUT.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js HONAUT, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

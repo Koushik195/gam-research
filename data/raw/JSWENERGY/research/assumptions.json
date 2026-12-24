@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-29",
  "_note": "GAM Research forecast drivers for JSW Energy (consolidated, ₹ crore). Three segments on the company's own split: thermal (5,658 MW: Ratnagiri, Barmer, Vijayanagar, Utkal, Mahanadi, Nandyal), renewables incl. hydro (8,877 MW at 8-Jul-2026: hydro 1,781 MW; wind, solar and hybrid 7,096 MW) and storage/others (BESS, battery packs, green hydrogen). Revenue and EBITDA come from the build in `powerBuild` (MU × ₹/kWh), checked against the model in JSWENERGY.ctx.js. EBITDA is Screener's operating profit (before other income). Forecasts carry no exceptional items, no deferred-tax credits on past losses and no write-backs. Net Profit and EPS are attributable to owners (JSWENERGY.patch.js); the tax line also carries minorities (engine workaround). Valued on EV/EBITDA (the street's method) on Sep-28E EBITDA.",
  "years": [
   "FY27E",
@@ -14,8 +14,8 @@
    "marginLabel": "EBITDA",
    "base": 13213,
    "growth": [
-    2.0775,
-    10.0426,
+    7.2807,
+    4.7055,
     4.9724
    ],
    "revPct": [
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    39.5181,
-    39.5122,
-    39.5122
+    40.4762,
+    40,
+    40
    ],
    "hist": {
     "driver": "thermalRev",
@@ -34,7 +34,8 @@
     "adjEbitda": "thermalEbitda"
    },
    "_why": "Net generation × realisation (powerBuild.thermal). FY27E 32,500 MU from the existing 5,658 MW (FY26 33,060 MU at 73% PLF; Q1FY27 −6% on a 17-day Mahanadi evacuation outage and Utkal's move from merchant to a long-term PPA) at ₹4.15/kWh (FY26 ₹4.00; Q1FY27 ₹4.30 as imported coal rose from $90 to $113/t, passed through). FY28E adds Mahanadi unit 4 (600 MW, COD guided FY28; half a year, 1,800 MU) and the 300 MW Maruti Clean Coal plant (agreement 13-Jun-2026, EV ₹1,410 cr; 1,900 MU a year). FY29E: unit 4 for a full year (3,600 MU). Salboni (1,600 MW) is due FY30-32: outside our window.",
-   "_marginWhy": "EBITDA ₹1.64/kWh in FY27E and ₹1.62 in FY28-29E (FY26 ₹1.69 with strong Utkal merchant sales; FY25 ₹1.12 before Mahanadi; Q1FY27 ₹1.73 in the strongest quarter). The new units earn less per kWh until their PPAs mature. Margin ~39.5% of revenue (FY26 42.2%)."
+   "_marginWhy": "EBITDA ₹1.64/kWh in FY27E and ₹1.62 in FY28-29E (FY26 ₹1.69 with strong Utkal merchant sales; FY25 ₹1.12 before Mahanadi; Q1FY27 ₹1.73 in the strongest quarter). The new units earn less per kWh until their PPAs mature. Margin ~39.5% of revenue (FY26 42.2%).",
+   "_q2Why": "Q2FY27 (29-Oct-2026): thermal generation 8.9 BU (+13% YoY) incl. 321 MU from the 300 MW Maruti plant acquired on 6-Aug-2026 (EV Rs1,410 cr; Rs45 cr EBITDA in 55 days); Utkal EBITDA Rs368 cr (more than 3x YoY) on long-term PPAs with Karnataka/Assam at 82% PLF; merchant 1.1 BU at ~Rs6.9/kWh, Q3 \"fully booked\" at the same or better. We add Maruti from FY27E (1,250 MU; was from FY28E), lift FY27E EBITDA/kWh to Rs1.70 (was 1.64) and FY28-29E to Rs1.64 (was 1.62), and revenue/kWh FY27E to Rs4.20 (imported coal ~US$115/t)."
   },
   {
    "key": "re",
@@ -43,8 +44,8 @@
    "marginLabel": "EBITDA",
    "base": 5626,
    "growth": [
-    27.3765,
-    31.2634,
+    28.1052,
+    30.5167,
     24.8113
    ],
    "revPct": [
@@ -53,7 +54,7 @@
     100
    ],
    "marginPct": [
-    80.7025,
+    80.7207,
     80.5753,
     80.563
    ],
@@ -63,7 +64,8 @@
     "adjEbitda": "reEbitda"
    },
    "_why": "Hydro plus wind/solar/hybrid (powerBuild.hydro and .windSolar). Hydro 1,781 MW (Karcham Wangtoo 1,091, Baspa 300, Kutehr 240, Tidong 150 from Jun-2026): 6,300 MU in FY27E (FY26 6,344; Q1FY27 −26% on weak snowfall, management expects design energy for the year) and 6,750 MU in FY28-29E, at ₹2.05/kWh (FY26 ₹1.88; Kutehr and Tidong earn more). Wind/solar/hybrid: 6,165 MW at Mar-26, + 2,850 / 3,000 / 3,500 MW (FY27 guidance 3 GW incl. Tidong; ~1.1 GW done by 8-Jul-2026; FY26 organic additions only ~1.25 GW), average capacity = opening + half the year's additions, × 2.15 / 2.18 / 2.20 MU per MW (FY26 2.10; hybrids run at higher CUF) at ₹3.60 / 3.50 / 3.42 per kWh (FY26 ₹3.74; Mytrah's legacy wind earns ₹4.8, O2 ₹3.37, new SECI/FDRE capacity ~₹3-3.5).",
-   "_marginWhy": "EBITDA ₹1.72/kWh hydro (FY26 ~₹1.70) and ₹2.88 / 2.80 / 2.74 wind/solar/hybrid (FY26 ~₹2.94): ~80.6% of segment revenue (FY26 79.8%; Q1FY27 85.3%, a seasonal high)."
+   "_marginWhy": "EBITDA ₹1.72/kWh hydro (FY26 ~₹1.70) and ₹2.88 / 2.80 / 2.74 wind/solar/hybrid (FY26 ~₹2.94): ~80.6% of segment revenue (FY26 79.8%; Q1FY27 85.3%, a seasonal high).",
+   "_q2Why": "Q2FY27: hydro 3,421 MU (+13% YoY) as Kutehr (408 MU, 78% PLF) and Tidong (199 MU) offset a monsoon ~13% below normal; FY27E hydro raised to 6,500 MU (was 6,300; H1 still behind after Q1 −26%). Wind/solar/hybrid unchanged: 1.4 GW commissioned in H1, the 1.6 GW balance has land, connectivity and PPAs (3 GW FY27 target reiterated); curtailment 4.8% of H1 generation, ~60% of the affected capacity moves to permanent GNA by Q3."
   },
   {
    "key": "oth",
@@ -109,34 +111,34 @@
     3600
    ],
    "marutiMu": [
-    0,
+    1250,
     1900,
     1900
    ],
    "revPerKwh": [
-    4.15,
+    4.2,
     4.1,
     4.1
    ],
    "ebitdaPerKwh": [
+    1.7,
     1.64,
-    1.62,
-    1.62
+    1.64
    ],
    "mu": [
-    32500,
+    33750,
     36200,
     38000
    ],
    "revenue": [
-    13487.5,
+    14175,
     14842,
     15580
    ],
    "ebitda": [
-    5330,
-    5864.4,
-    6156
+    5737.5,
+    5936.8,
+    6232
    ]
   },
   "hydro": {
@@ -146,7 +148,7 @@
     1781
    ],
    "mu": [
-    6300,
+    6500,
     6750,
     6750
    ],
@@ -161,12 +163,12 @@
     1.72
    ],
    "revenue": [
-    1291.5,
+    1332.5,
     1383.7,
     1383.7
    ],
    "ebitda": [
-    1083.6,
+    1118,
     1161,
     1161
    ]
@@ -258,26 +260,26 @@
   },
   "re": {
    "revenue": [
-    7166.2,
+    7207.2,
     9406.6,
     11740.5
    ],
    "ebitda": [
-    5783.3,
+    5817.7,
     7579.4,
     9458.5
    ]
   },
   "total": {
    "revenue": [
-    21103.7,
+    21832.2,
     25148.6,
     28620.5
    ],
    "ebitda": [
-    11163.3,
-    13743.8,
-    16114.5
+    11605.2,
+    13816.2,
+    16190.5
    ]
   }
  },
@@ -316,13 +318,13 @@
  "_otherIncomeWhy": "Built from AR FY26 note 23 (consolidated other income ₹977 cr): (1) treasury income (interest on deposits ₹174 cr + mutual-fund gains ₹130 cr + fair-value gains ₹37 cr = ₹341 cr on average liquid funds of ~₹9,000 cr) at ~5% on ~₹11,000 cr in FY27E (cash ₹12,881 cr at Jun-26 after the QIP and the JSW Steel share sale) and ~₹9,000 cr in FY28-29E: ₹550 / 450 / 450 cr; (2) interest on loans and other financial assets (late-payment surcharge, deposits) ₹188 cr: ₹190 cr; (3) dividend on the 4.5 cr JSW Steel shares still held at ~₹3 a share: ₹14 cr (₹20 cr on 7 cr shares in FY26); (4) lease income ₹40 cr and scrap/misc ₹90 cr. Not forecast: write-backs (₹264 cr in FY26, incl. ₹143 cr generation-based incentive), FX gains (₹30 cr). Total ₹884 / 784 / 784 cr vs ₹859 cr (Screener, before exceptional items) in FY26 and ₹232 cr in Q1FY27.",
  "interest": [
   6550,
-  7250,
-  8350
+  7400,
+  8550
  ],
  "_interestLabel": "Finance cost",
  "_interestWhy": "FY26 finance cost ₹5,816 cr (₹2,269 cr in FY25: Mahanadi and O2 debt for a full year); Q1FY27 ₹1,519 cr, ~8.0% annualised on ~₹75,500 cr of average gross borrowings (company cost of debt 8.36%, after interest capitalised on projects under construction). We charge ~8.0% on average gross borrowings of ~₹82,000 cr in FY27E and ~7.6% / 7.5% on ~₹95,000 / 1,11,500 cr in FY28-29E (more interest capitalised on Salboni and pumped storage); gross borrowings = our model net debt plus ~₹10,000 cr of cash and the ₹4,000 cr QIP. No FX items.",
  "taxRate": [
-  42.5,
+  32.7,
   37.2,
   36
  ],
@@ -512,5 +514,8 @@
     }
    ]
   }
- }
+ },
+ "_q2InterestWhy": "Q2FY27 finance cost Rs1,615 cr (H1 Rs3,134 cr; FY27E Rs6,550 cr kept). Cost of debt fell to 8.28% (Q1 8.36%), but after the RBI's recent tightening the CFO sees up to ~8.50% (MCLR lag, 25% fixed): we add ~2-2.5% to FY28-29E finance cost (Rs7,400 / 8,550 cr, was 7,250 / 8,350).",
+ "_q2Note": "Revised for the Q2FY27 results update dated 29-Oct-2026 (results 28-Oct-2026). Initiation assumptions (30-Sep-2026) are in history.json and versions/2026-09-30-initiation.json. Valuation method and multiples unchanged.",
+ "_q2TaxWhy": "Q2FY27: H1FY27 tax plus minorities ran at ~25% of PBT (Q2 effective tax 15%), against our 42.5% FY27E line; H2 is seasonally thin (H2FY26 PBT ~Rs15 cr), so the full-year rate falls with H1 weight. FY27E cut to 32.7% (was 42.5%); FY28-29E unchanged at 37.2% / 36%."
 }

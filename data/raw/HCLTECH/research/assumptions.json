@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-13",
  "_note": "GAM Research forecast drivers for HCL Technologies (consolidated, Rs crore). Revenue is built in US dollars by reported segment (IT & Business Services, Engineering & R&D Services, HCLSoftware, less inter-segment sales), from constant-currency growth plus cross-currency moves and acquisitions, converted at a stated INR/USD path (usdBuild); the segment INR growth rates below are computed from that build. Segment margins are segment EBIT as HCLTech reports it (after allocated depreciation and amortisation; the sum of segment results equals Screener EBITDA less D&A in FY21-26). Because the engine builds EBITDA from segments, the unallocated line adds D&A back (negative cost) and the engine then deducts D&A computed on gross block: group EBIT = sum of segment EBIT, checked in HCLTECH.ctx.js. Profit is attributable to owners (Screener Net Profit replaced by Profit for EPS, tools/authoring/HCLTECH.patch.js); the tax line also carries the tiny minority share. Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -10,7 +10,7 @@
   "_note": "US$ m. Base = FY26 segment revenue (AR FY26 note 3.30) / the FY26 implied rate of 88.75 (Rs130,144 cr / US$14,664 m reported); the bases sum to US$14,664 m. usdGrowth = ccGrowth + crossCurrency + acquisitions; inrGrowth = (1 + usdGrowth) x rate(t) / rate(t-1) - 1. HCLTech discloses revenue by segment only in rupees and as a % of US$ revenue; the US$ split is derived.",
   "rateFY26": 88.75,
   "rate": [
-   95.53,
+   95.5,
    95.81,
    95.81
   ],
@@ -19,7 +19,7 @@
    "itbs": {
     "baseUsd": 10828,
     "ccGrowth": [
-     3.5,
+     3.7,
      4.5,
      4
     ],
@@ -34,16 +34,17 @@
      0
     ],
     "usdGrowth": [
-     3.6,
+     3.8,
      4.5,
      4
     ],
     "inrGrowth": [
-     11.51,
-     4.81,
+     11.69,
+     4.84,
      4
     ],
-    "_why": "FY27 CC +3.5%: Q1FY27 +4.2% YoY CC (flat QoQ); management kept company guidance at 1-4% CC and Services at 1.5-4.5% (Jul-2026) because two large US telecom clients cut discretionary spend for CY2026 and two other clients (manufacturing, retail) scale down (~0.5 pt headwind); the US$1.14 bn mega deal signed in early July (Europe-based Fortune Global 50 client, digital workplace and networks) reaches steady state only in Apr-2027, with negligible FY27 revenue. FY28 +4.5%: mega-deal ramp (~1 pt) and AI-native work (Advanced AI US$171 m in Q1, +62% YoY) offset 2-3% AI deflation on traditional work (management, Apr-2026). FY29 +4.0%. Cross-currency +0.1% in FY27 (GBP/EUR flat vs FY26 averages; Q1 +0.4 pt)."
+    "_why": "FY27 CC +3.5%: Q1FY27 +4.2% YoY CC (flat QoQ); management kept company guidance at 1-4% CC and Services at 1.5-4.5% (Jul-2026) because two large US telecom clients cut discretionary spend for CY2026 and two other clients (manufacturing, retail) scale down (~0.5 pt headwind); the US$1.14 bn mega deal signed in early July (Europe-based Fortune Global 50 client, digital workplace and networks) reaches steady state only in Apr-2027, with negligible FY27 revenue. FY28 +4.5%: mega-deal ramp (~1 pt) and AI-native work (Advanced AI US$171 m in Q1, +62% YoY) offset 2-3% AI deflation on traditional work (management, Apr-2026). FY29 +4.0%. Cross-currency +0.1% in FY27 (GBP/EUR flat vs FY26 averages; Q1 +0.4 pt).",
+    "_q2Why": "FY27 CC 3.5% -> 3.7%: ITBS grew 2.7% QoQ / 4.4% YoY CC in Q2; Services guidance raised to 3-4% (incl. 62 bp inorganic, mostly HPE Telco in ERS) and management expects Services \"better than the midpoint\" (call, 12-Oct-2026). The mega deal still adds nothing until Q1FY28. FY28-29 unchanged."
    },
    "ers": {
     "baseUsd": 2486,
@@ -58,27 +59,28 @@
      0
     ],
     "acquisitions": [
-     0,
-     0,
+     3.3,
+     1.6,
      0
     ],
     "usdGrowth": [
-     1.1,
-     3.5,
+     4.4,
+     5.1,
      4
     ],
     "inrGrowth": [
-     8.82,
-     3.8,
+     12.34,
+     5.44,
      4
     ],
-    "_why": "FY27 CC +1.0%: Q1FY27 +0.3% YoY and -3.7% QoQ CC on cuts in Technology and Telecom clients from a high base (FY26 +9.8%). FY28 +3.5% and FY29 +4.0%: semiconductor, physical AI and AI-engineering demand (management) on an easier base. The HPE Telco Solutions business (acquired for ~Rs1,400 cr, closed Aug-2026) is NOT included: its revenue was not disclosed in the sources we saw; it is upside to these numbers."
+    "_why": "FY27 CC +1.0%: Q1FY27 +0.3% YoY and -3.7% QoQ CC on cuts in Technology and Telecom clients from a high base (FY26 +9.8%). FY28 +3.5% and FY29 +4.0%: semiconductor, physical AI and AI-engineering demand (management) on an easier base. The HPE Telco Solutions business (acquired for ~Rs1,400 cr, closed Aug-2026) is NOT included: its revenue was not disclosed in the sources we saw; it is upside to these numbers.",
+    "_q2Why": "HPE Telco Solutions now included: ~US$21 m in two months of Q2 (call, 12-Oct-2026), ~US$31 m a quarter, so ~US$83 m in FY27 (+3.3%) and ~US$41 m more in FY28 (+1.6%). Organic CC unchanged at 1.0% (Q2 ERS +4.1% QoQ reported, ~+0.8% excluding HPE Telco)."
    },
    "sw": {
     "baseUsd": 1397,
     "ccGrowth": [
-     -2,
-     -1,
+     -6,
+     0,
      1
     ],
     "crossCurrency": [
@@ -92,22 +94,23 @@
      0
     ],
     "usdGrowth": [
-     0.7,
-     -0.1,
+     -3.3,
+     0.9,
      1
     ],
     "inrGrowth": [
-     8.39,
-     0.19,
+     4.05,
+     1.23,
      1
     ],
-    "_why": "Organic CC -2% / -1% / +1%: FY26 -4.1% CC (perpetual licences US$127 m, -29%; subscription & support US$1,190 m, +1%); Q1FY27 -5.3% YoY; management expects \"low single digit, flattish or marginally declining\" (Apr-2026); ARR US$1,063 m (+2.0% YoY CC, Jun-2026). Acquisitions: Jaspersoft (US$240 m, closed first week of Jul-2026) adds US$10-15 m a quarter (CFO, Jul-2026): ~US$37 m in FY27 (+2.6%) and ~US$13 m more in FY28 (+0.9%)."
+    "_why": "Organic CC -2% / -1% / +1%: FY26 -4.1% CC (perpetual licences US$127 m, -29%; subscription & support US$1,190 m, +1%); Q1FY27 -5.3% YoY; management expects \"low single digit, flattish or marginally declining\" (Apr-2026); ARR US$1,063 m (+2.0% YoY CC, Jun-2026). Acquisitions: Jaspersoft (US$240 m, closed first week of Jul-2026) adds US$10-15 m a quarter (CFO, Jul-2026): ~US$37 m in FY27 (+2.6%) and ~US$13 m more in FY28 (+0.9%).",
+    "_q2Why": "Organic CC -2% -> -6% in FY27: Q2 HCLSoftware revenue US$294 m, -5.8% QoQ and -11.2% YoY even with ~US$15 m of Jaspersoft, as fewer multi-year licences came up for renewal (multi-year subscription revenue US$39 m vs US$81 m a year earlier); management expects a seasonal Q3 step-up. FY28 -1% -> 0%: ARR US$1,134 m (+7.8% YoY, +2.6% excluding Jaspersoft) and an easier base."
    },
    "elim": {
     "baseUsd": -46,
     "ccGrowth": [
-     -2,
-     -1,
+     -6,
+     0,
      1
     ],
     "crossCurrency": [
@@ -121,18 +124,20 @@
      0
     ],
     "usdGrowth": [
-     0.7,
-     -0.1,
+     -3.3,
+     0.9,
      1
     ],
     "inrGrowth": [
-     8.39,
-     0.19,
+     4.05,
+     1.23,
      1
     ],
-    "_why": "Moves with HCLSoftware."
+    "_why": "Moves with HCLSoftware.",
+    "_q2Why": "Moves with HCLSoftware."
    }
-  }
+  },
+  "_q2Why": "Q2FY27 (13-Oct-2026): Q2 implied rate 95.65 (Rs35,620 cr / US$3,724 m). FY27E 95.50 = Q1 94.73, Q2 95.65 and 95.81 (30-Sep spot, unchanged) for H2; FY28-29E unchanged."
  },
  "segments": [
   {
@@ -142,8 +147,8 @@
    "marginLabel": "Segment EBIT",
    "base": 96095,
    "growth": [
-    11.51,
-    4.81,
+    11.69,
+    4.84,
     4
    ],
    "revPct": [
@@ -152,9 +157,9 @@
     100
    ],
    "marginPct": [
-    17.1,
     17.4,
-    17.4
+    17.7,
+    17.7
    ],
    "hist": {
     "driver": "itbsRev",
@@ -163,7 +168,8 @@
    },
    "_why": "INR growth from the USD build: US$ +3.6% / +4.5% / +4.0% at 95.53 / 95.81 / 95.81 per US$ (FY26 88.75). FY26 INR +11.2% (US$ +6.0%) and Q1FY27 +13.9% were mostly the rupee.",
    "_revWhy": "Driver is revenue itself (INR growth from the USD build).",
-   "_marginWhy": "Segment EBIT margin: 17.0% (FY24), 17.1% (FY25), 16.0% (FY26, incl. ~65 bp group restructuring), 17.0% in Q1FY27 (+184 bp YoY). FY27 group guidance 17.5-18.5% includes 40-50 bp of restructuring and excludes acquisitions. 17.1% in FY27 (restructuring and the Q1 productivity give-back offset by rupee gains, forex added 60 bp in Q1), 17.4% in FY28-29 (no restructuring; AI-led productivity largely passed to clients; continued AI and sales investment). We do not return to FY22-23 levels."
+   "_marginWhy": "Segment EBIT margin: 17.0% (FY24), 17.1% (FY25), 16.0% (FY26, incl. ~65 bp group restructuring), 17.0% in Q1FY27 (+184 bp YoY). FY27 group guidance 17.5-18.5% includes 40-50 bp of restructuring and excludes acquisitions. 17.1% in FY27 (restructuring and the Q1 productivity give-back offset by rupee gains, forex added 60 bp in Q1), 17.4% in FY28-29 (no restructuring; AI-led productivity largely passed to clients; continued AI and sales investment). We do not return to FY22-23 levels.",
+   "_q2Why": "Segment EBIT margin 17.1% -> 17.4% (FY27E) and 17.4% -> 17.7% (FY28-29E): company EBIT margin rose 131 bp QoQ to 18.2% (19.0% before 84 bp of restructuring), helped by Project Ascend/AI efficiencies (+73 bp), higher-margin Advanced AI services (+32 bp, 7-10 pp above traditional services) and SG&A leverage (+50 bp). Guidance stays 17.5-18.5% and management prefers to reinvest gains, so we do not move to the 18-19% \"desired band\". Restructuring should not recur in FY28."
   },
   {
    "key": "ers",
@@ -172,8 +178,8 @@
    "marginLabel": "Segment EBIT",
    "base": 22063,
    "growth": [
-    8.82,
-    3.8,
+    12.34,
+    5.44,
     4
    ],
    "revPct": [
@@ -182,7 +188,7 @@
     100
    ],
    "marginPct": [
-    16,
+    15.8,
     16.5,
     16.5
    ],
@@ -193,7 +199,8 @@
    },
    "_why": "INR growth from the USD build: US$ +1.1% / +3.5% / +4.0%.",
    "_revWhy": "Driver is revenue itself (INR growth from the USD build).",
-   "_marginWhy": "Segment EBIT margin: 19.2% (FY22), 20.2% (FY23), 19.4% (FY24), 18.0% (FY25), 16.8% (FY26), 15.6% in Q1FY27 (revenue decline). 16.0% in FY27 (weak revenue, telecom cuts), 16.5% in FY28-29 as utilisation recovers; below history because pricing in engineering is now also exposed to AI tools."
+   "_marginWhy": "Segment EBIT margin: 19.2% (FY22), 20.2% (FY23), 19.4% (FY24), 18.0% (FY25), 16.8% (FY26), 15.6% in Q1FY27 (revenue decline). 16.0% in FY27 (weak revenue, telecom cuts), 16.5% in FY28-29 as utilisation recovers; below history because pricing in engineering is now also exposed to AI tools.",
+   "_q2Why": "FY27E 16.0% -> 15.8%: HPE Telco cost ~25 bp of company margin in Q2 (call); FY28-29E unchanged as it integrates."
   },
   {
    "key": "sw",
@@ -202,8 +209,8 @@
    "marginLabel": "Segment EBIT",
    "base": 12397,
    "growth": [
-    8.39,
-    0.19,
+    4.05,
+    1.23,
     1
    ],
    "revPct": [
@@ -212,7 +219,7 @@
     100
    ],
    "marginPct": [
-    24.5,
+    24,
     25,
     25
    ],
@@ -223,7 +230,8 @@
    },
    "_why": "INR growth from the USD build: US$ +0.7% / -0.1% / +1.0% (organic decline offset by Jaspersoft).",
    "_revWhy": "Driver is revenue itself (INR growth from the USD build).",
-   "_marginWhy": "Segment EBIT margin (on segment revenue): 23.7% (FY22), 25.1% (FY23), 24.6% (FY24), 26.6% (FY25), 26.7% (FY26); quarterly it swings with licence timing (Q3FY26 35.0%, Q1FY27 17.6%). 24.5% in FY27 (Jaspersoft amortisation and integration, weak perpetual licences), 25.0% after. Segment D&A (mainly amortisation of the IBM and other acquired IP) was Rs1,759 cr in FY23 (16% of segment revenue): run-off of that amortisation supports EBIT even as revenue stalls."
+   "_marginWhy": "Segment EBIT margin (on segment revenue): 23.7% (FY22), 25.1% (FY23), 24.6% (FY24), 26.6% (FY25), 26.7% (FY26); quarterly it swings with licence timing (Q3FY26 35.0%, Q1FY27 17.6%). 24.5% in FY27 (Jaspersoft amortisation and integration, weak perpetual licences), 25.0% after. Segment D&A (mainly amortisation of the IBM and other acquired IP) was Rs1,759 cr in FY23 (16% of segment revenue): run-off of that amortisation supports EBIT even as revenue stalls.",
+   "_q2Why": "FY27E 24.5% -> 24.0% on lower licence revenue, partly offset by cost rationalisation and lower amortisation (CFO, 12-Oct-2026); FY28-29E unchanged."
   },
   {
    "key": "elim",
@@ -232,8 +240,8 @@
    "marginLabel": "Segment EBIT",
    "base": -411,
    "growth": [
-    8.39,
-    0.19,
+    4.05,
+    1.23,
     1
    ],
    "revPct": [
@@ -300,7 +308,7 @@
  "_interestLabel": "Finance cost (lease interest, interest on taxes, other interest and bank charges)",
  "_interestWhy": "FY26 Rs869 cr (lease interest Rs255 cr, interest on direct taxes Rs130 cr, other interest and bank charges Rs484 cr, AR note 3.23); twelve months to Jun-26 Rs744 cr; Q1FY27 only Rs84 cr. Rs720 / 750 / 780 cr as leases grow with the data-centre build.",
  "taxRate": [
-  24.8,
+  24,
   24.8,
   24.8
  ],
@@ -423,5 +431,6 @@
     }
    ]
   }
- }
+ },
+ "_q2TaxWhy": "FY27E 24.8% -> 24.0%: Q2 tax rate 21% (Screener), H1 ~22.6%; FY28-29E unchanged."
 }

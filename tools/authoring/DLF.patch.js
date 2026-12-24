@@ -36,6 +36,10 @@ function patchRaw(S) {
   const pl = S.tables['profit-loss'], po = pl.rows['Dividend Payout %'];
   keep.original.payout = po.slice();
   pl.rows['Dividend Payout %'] = po.map((v, i) => (i < po.length - 1 ? po[i + 1] : null));
+  // 3. Exact close for the Q2FY27 results-update date (Screener's stored series is weekly; Monday 19-Oct-2026 close
+  //    Rs672.85 from Screener's daily price series, fetched 22-Dec-2026). Only used when no exchange close file exists.
+  const px = S.charts?.price?.Price;
+  if (Array.isArray(px) && !px.some(([d]) => d === '2026-10-19')) { px.push(['2026-10-19', 672.85]); px.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)); }
   S._gamPatch = keep;
   return S;
 }

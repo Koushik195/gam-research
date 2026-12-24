@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-13",
  "_note": "GAM Research forecast drivers for Alkem Laboratories (consolidated, ₹ crore). Net profit history is attributable to owners (tools/authoring/ALKEM.patch.js); forecast profit includes minorities (the engine has no minority line), and ALKEM.ctx.js deducts them to get EPS to shareholders, the basis of the target. Alkem reports one segment (pharmaceuticals) and sales by business (India, US, other international, other operating income), so the engine runs on one revenue-growth path and one EBITDA-margin path; the business-line build sits in `businessLines` and the authoring script checks that it sums to model revenue. Other income = treasury yield × opening net cash + recurring non-treasury items (built in ALKEM.ctx.js). Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  12.768,
-  11.551,
-  9.913
+  12.702,
+  10.699,
+  9.979
  ],
  "_revenueWhy": "Built by business (see businessLines; ALKEM.ctx.js checks the sum). FY27E +12.8%: India +11% (Q1 +10.3% with trade generics flat and branded generics +12%; the MD expects ~12% for the year, 'could end up close to 12%', 14-Aug-2026 call; we stay 1pp below because trade generics have grown ~4% a year since the carve-out); US +6% in rupees (Q1 +6.5%; guidance 'high single digit to mid', helped by the weaker rupee; Q2 laps a +33% quarter from the sacubitril-valsartan launch; tolvaptan launch in Q2); other international +18% organic (Q1 +34.5%; guidance 'higher teens'); Occlutech ₹400 cr for ~8.5 months (management target, consolidated from mid-Jul-2026); other operating income ₹90 cr (Q1 ₹20 cr vs ₹52 cr a year earlier as Sikkim GST incentives fade). FY28E +11.6%: India +11%, US +5%, international +15%, a full year of Occlutech (₹650 cr). FY29E +9.9%: India +10.5%, US +4% (price erosion on tolvaptan and FY27 launches; the Daman OAI slows new approvals), international +14%, Occlutech ₹750 cr.",
  "businessLines": {
@@ -21,23 +21,23 @@
   },
   "growth": {
    "india": [
-    11,
-    11,
+    10,
+    10.5,
     10.5
    ],
    "us": [
-    6,
-    5,
+    4,
+    3,
     4
    ],
    "row": [
-    18,
+    25,
     15,
     14
    ]
   },
   "occlutech": [
-   400,
+   430,
    650,
    750
   ],
@@ -45,10 +45,11 @@
    90,
    95,
    100
-  ]
+  ],
+  "_q2Why": "Q2FY27 (12-Nov-2026): India +9.5% YoY (H1 +9.9%; trade generics only mid single digit under a tighter credit policy) against the MD's ~11% for FY27, so India 11% -> 10% in FY27E and 10.5% in FY28E. US +2.4% in rupees (-3% in constant currency: ~16% price erosion on one product, no launches while Daman is OAI; about 8 Daman-filed products due in 6-12 months are delayed): US 6% -> 4% (FY27E) and 5% -> 3% (FY28E). Other international ex-Occlutech +28.6% (H1 ~+31%, LATAM double digit): 18% -> 25% in FY27E. Occlutech contributed ~Rs126 cr in 2.5 months (non-US Rs671 cr less 1.286 x Rs424 cr): FY27E Rs400 -> 430 cr."
  },
  "ebitdaMargin": [
-  20,
+  20.3,
   20.8,
   21.3
  ],
@@ -59,7 +60,7 @@
   650
  ],
  "_capexWhy": "Capex (fixed assets bought) ₹676 cr in FY25 and ₹617 cr in FY26, lifted by Enzene's $50mn New Jersey plant (₹233-339 cr a year in FY22-24; Screener cash flow); further US CDMO capacity 'will not be this year' (MD, Q1 call). We take ₹550 cr of capex in FY27E plus ₹1,100 cr for 55% of Occlutech (Board approval of up to ₹1,100 cr for 51-55%, 13-Feb-2026; closed mid-Jul-2026), then ₹600 / 650 cr. The engine depreciates the acquisition like other capex (~₹70 cr a year), a stand-in for Occlutech's own D&A and the purchase-price amortisation (Occlutech's CY25 EBITDA ~€2mn against a ~€6.8mn net loss, MOSL company update 18-Feb-2026).",
- "depRateOnGrossBlock": 6.5,
+ "depRateOnGrossBlock": 7.5,
  "_depWhy": "FY26 D&A ₹382 cr = 7.1% of average gross block (₹4,720 → ₹6,070 cr; the US plant was capitalised during the year); Q1FY27 ₹100 cr (₹400 cr annualised). The engine depreciates capex at once while CWIP is held flat, so 6.5%: FY27E ~₹450 cr incl. Occlutech.",
  "otherTreasury": {
   "base": 4770.7,
@@ -178,5 +179,8 @@
     }
    ]
   }
- }
+ },
+ "_q2MarginWhy": "H1FY27 EBITDA margin 21.6% (Q2 22.5% with ~80bp Occlutech dilution; core pharma ~26%), but management held FY27 guidance at 20-21% (Q2 call, 12-Nov-2026): Q4 carries the peak R&D (FY27 guide 4-4.5% of sales), and biosimilars and MedTech weigh in H2. FY27E 20.0% -> 20.3% (H2 ~18.8%, vs 18.3% in H2FY26). FY28-29E unchanged at 20.8% / 21.3%: the MD expects ~50bp a year of improvement from FY28 as Enzene and Occlutech approach breakeven (~18 months).",
+ "_q2DepWhy": "Q2FY27 D&A Rs137 cr (Q1 Rs100 cr) includes Rs28 cr of Occlutech purchase-price amortisation for 2.5 months (identified intangibles ~Rs1,100 cr over 10 years, Rs110 cr a year; Deputy CFO, Q2 call). 6.5% -> 7.5% of average gross block: FY27E D&A ~Rs515 cr (was Rs448 cr).",
+ "_q2RevenueWhy": "Rebuilt from the revised business lines (businessLines._q2Why): FY27E +12.7% (was +12.8%), FY28E +10.7% (was +11.6%), FY29E +10.0% (was +9.9%). Faster other-international growth and Occlutech offset slower India and US in FY27E; from FY28E the slower US (Daman) and India bases cost ~0.5pt a year."
 }

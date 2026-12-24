@@ -5,6 +5,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'LAURUSLABS', 'research');
+// As-of guard (TCS.js precedent): after a results update moves assumptions.asOf, the initiation text stays frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('LAURUSLABS: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SJ = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')), SCR = SJ.tables.ratios, PLT = SJ.tables['profit-loss'];
 const EY = ['FY19', 'FY20', 'FY21', 'FY22', 'FY23', 'FY24', 'FY25', 'FY26'], epsRep = EY.map(y => PLT.rows['EPS in Rs'][PLT.periods.indexOf('Mar 20' + y.slice(2))]);
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

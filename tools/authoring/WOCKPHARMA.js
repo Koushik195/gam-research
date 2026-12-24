@@ -116,6 +116,9 @@ const statements = {
 module.exports = { financials, margins, capital, balance, ownershipBase, statements, RD };
 
 if (require.main === module) {
+  // As-of guard (TCS.js precedent): after a results update moves assumptions.asOf past the initiation, the 30-Sep-2026
+  // initiation text stays frozen; tools/publish.js runs this file, so it must exit without rewriting initiation.json.
+  if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('WOCKPHARMA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
   require('./WOCKPHARMA.mult').syncMult();
   const B = fs.existsSync(path.join(__dirname, 'WOCKPHARMA.research.js')) ? require('./WOCKPHARMA.research') : null;
   const report = {

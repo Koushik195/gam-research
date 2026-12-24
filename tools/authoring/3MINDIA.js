@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', '3MINDIA', 'research');
+// The initiation text and multiples are frozen at 30-Sep-2026 (TCS.js precedent). Once the model rolls to a results-update date,
+// the update is written by tools/authoring/3MINDIA.update-<Q>.js, and neither initiation.json nor the multiples are re-derived.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('3MINDIA: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
 if (require.main === module && require('./3MINDIA.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js 3MINDIA, then this script again.'); process.exit(0); }
 const X = require('./3MINDIA.ctx');
 const { C, A, F26, ONE, AS, M, n0, n1, b, ix, cleanPat, cleanEps } = X;

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-04",
  "_note": "GAM Research forecast drivers for Anthem Biosciences (consolidated, Rs crore; FY19 standalone column dropped by tools/authoring/ANTHEM.patch.js). Anthem reports two segments (CRDMO, specialty ingredients) and describes CRDMO revenue as commercial molecules, clinical development batches and R&D services; the engine runs one revenue-growth path and the four-line build sits in businessLines, checked against model revenue in tools/authoring/ANTHEM.ctx.js. EBITDA is on Screener's basis (before all other income; the company's own EBITDA includes other income). Anthem is net cash: treasury income is built in ANTHEM.ctx.js as a yield on average net cash plus recurring items and entered in otherIncome (treasuryYield 0). Valued on P/E, the method most brokers that disclose one use.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  13.762,
-  18.57,
-  18.748
+  9.817,
+  19.771,
+  18.937
  ],
  "_revenueWhy": "Sum of the four-line build below. FY27 +13.8%: Q1FY27 revenue Rs418 cr (-22.6%) on deliveries deferred to Q2-Q4; ~60% of the year's revenue in the order book after Q1 (CFO, 22-Jul-2026); management says growth will be 'in line with our historical growth' (~20%) but gives no number, and FY26 delivered 15% against 20% first guided. Our FY27 needs Q2-Q4 revenue of ~Rs1,998 cr, +19% on Rs1,684 cr a year earlier. FY28-29 +18.6% / +18.7%: the four FY26 commercialisations (8-9% of FY26 revenue) ramp over 2-3 years, 10 Phase III molecules start converting in 18-24 months, a new big pharma from Q3/Q4FY27, Unit II (~50-65% used) and Unit III (30-35%) have room until Unit IV (ready end-FY28). Street FY27E Rs2,546-2,566 cr (BOBCAPS, PL, 22-Jul-2026), FY28E Rs3,096-3,115 cr; Jefferies FY29E Rs3,486 cr.",
  "businessLines": {
@@ -23,22 +23,22 @@
   },
   "growth": {
    "commercial": [
-    17,
-    22,
+    16.5,
+    23,
     22
    ],
    "development": [
-    10,
-    12,
+    -10,
+    15,
     12
    ],
    "rd": [
-    8,
+    5,
     10,
     10
    ],
    "si": [
-    8,
+    5,
     15,
     15
    ]
@@ -46,9 +46,9 @@
   "_why": "Commercial (14 molecules) +17% in FY27: the base molecules come off FY26 destocking ('restocking now', CEO, 20-May-2026) and the four FY26 launches grow from launch stocking ('growth vis-a-vis what we have delivered in March-26', CFO, 22-Jul-2026) but Q1 deliveries slipped; +22% a year in FY28-29 as Phase III molecules convert (two ADCs among the late-stage ten) and big-pharma relationships deepen. JM's FY25-28E molecule table implies ~15% a year from the six large molecules plus ~9 points from launches. Development batches +10% / +12% / +12%: 10 Phase III programmes (lumpy; one late-stage client acquired by big pharma in Jul-2026). R&D services +8% / +10% / +10%: biotech funding +~50% YoY in Jan-Apr 2026 but smaller projects (CFO). Specialty ingredients +8% in FY27 (Q1 -11.5% on West Asia supply disruption; semaglutide API awaits CDSCO approval), +15% a year in FY28-29 (semaglutide API, enzymes/probiotics; dedicated Unit IV food & nutra plant only from FY29)."
  },
  "ebitdaMargin": [
-  40,
-  40.5,
-  40
+  41.5,
+  41.5,
+  41
  ],
  "_marginWhy": "Screener basis (before other income): 40.8% (FY23), 35.7% (FY24), 36.4% (FY25), 39.3% (FY26), 36.1% in Q1FY27 on a 23% lower revenue. Gross margin stepped up from ~57-59% (Q1-Q2FY26) to 64.7-66.3% from Q3FY26 after backward integration of the key intermediate that had been bought from China ('that integration is complete', CFO, 20-May-2026); Q1FY27 65.0% (CRDMO 68%, SI 51%, BOBCAPS). Management guides employee cost ~13% and other expenses 9-10% of FY27 sales and calls 38-40% EBITDA margins deliverable. FY27 40.0%: gross margin ~64% (mix: SI and development batches carry less), employee cost ~13.5% (Unit IV hiring), other ~10%. FY28 40.5%: operating leverage. FY29 40.0%: Unit IV's people and overheads arrive before its volumes. Street FY27E: BOBCAPS 38.1%, PL 39.6%; Jefferies ~39% rising to ~42% by FY29.",
  "capex": [
@@ -66,7 +66,7 @@
  ],
  "_treasuryWhy": "Treasury income is built in tools/authoring/ANTHEM.ctx.js on AVERAGE net cash (the engine would apply a yield to the opening balance only) and entered in otherIncome.",
  "otherIncome": [
-  88.4,
+  132,
   85.8,
   95.7
  ],
@@ -176,5 +176,8 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 (3-Nov-2026): revenue Rs594 cr (+7.9% YoY, +42% QoQ) was 9% below our implied Rs653 cr; H1 Rs1,012 cr (-7.2%). Our old FY27E Rs2,416 cr needed H2 +35% YoY; management now speaks of \"double-digit growth\" and catch-up in Q3 and Q4 (CFO, 4-Nov-2026 call) and gives no number. FY27E cut to +9.8% (H2 Rs1,321 cr, +28% on a weak Q3FY26 base): commercial +16.5% (65.3% of H1 revenue; a fifth launch-stage molecule approved in Q2), development batches -10% (only ~10% of H1 revenue, one Phase III programme moved to commercial), R&D +5%, specialty ingredients +5% (H1 -5.6%; management wants SI back to ~20% of sales by year-end). FY28E +19.8% (deferred deliveries and the fifth launch; development +15% from a low base) and FY29E +18.9% unchanged in shape.",
+ "_q2Why_margin": "Q2FY27 Screener-basis EBITDA margin 45.7% (company 50.6% incl. other income) and H1 41.7%, against our 40.8% implied for Q2-Q4: gross margin 68.9% in Q2 (H1 67.3%) on in-house intermediates and mix, with costs flat QoQ (CFO: operating leverage). Management says FY26-level margins (43.4% incl. other income) are sustainable but not 50%. FY27E 41.5% (was 40.0%), FY28E 41.5% (was 40.5%), FY29E 41.0% (was 40.0%; Unit IV costs from end-FY28). Lower revenue x higher margin leaves FY27-28E EBITDA almost unchanged.",
+ "_q2Why_otherIncome": "FY27E raised to Rs132 cr (was Rs88.4 cr): H1 other income was Rs83.8 cr (Q2 Rs58.9 cr: financial/non-operating income Rs53.1 cr incl. treasury fund gains, forex Rs5.8 cr) and H2 is built at the old run-rate (6.0% on ~Rs1,500 cr of net cash plus RoDTEP, ~Rs24 cr a quarter). Q2 treasury income annualises to ~14% of net cash, so we treat it as non-recurring; FY28-29E unchanged."
 }

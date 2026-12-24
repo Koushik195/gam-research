@@ -5,6 +5,9 @@
 // Usage: node tools/authoring/ABDL.js
 const fs = require('fs');
 const path = require('path');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ABDL.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', 'ABDL', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ABDL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./ABDL.ctx');
 const { C, F, A, AS0, n0, n1, pc, SQ, ix, FY26, FY25, Q1, RD, LINES, b, marginCo } = X;
 const SRC = { co: 'Allied Blenders annual reports and earnings presentations; Screener.in (consolidated); GAM Research', est: 'Company, GAM Research estimates' };

@@ -105,6 +105,8 @@ const statements = {
 module.exports = { financials, capital, balance, ownershipBase, statements, RD };
 
 if (require.main === module) {
+  // As-of guard: after the initiation, publish.js must not re-derive the multiples or rewrite the 30-Sep-2026 text.
+  if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('WELCORP: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
   require('./WELCORP.val').syncMultiples();
   const B = fs.existsSync(path.join(__dirname, 'WELCORP.research.js')) ? require('./WELCORP.research') : null;
   const report = {

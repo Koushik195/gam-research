@@ -3,6 +3,12 @@
 // 30-Jan-2019, RiteBite from 2-Dec-2024, Comfort Click from 29-Aug-2025; all per-share figures on 31.816 cr post-split
 // shares). Part B (ZYDUSWELL.research.js + part2-6, shared ZYDUSWELL.ctx/ctx2/ctx3.js) adds the research chapters, cover,
 // rating and statement notes. Usage: node tools/authoring/ZYDUSWELL.js (after node src/model.js ZYDUSWELL).
+const fs = require('fs');
+const path = require('path');
+const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ZYDUSWELL', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ZYDUSWELL.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ZYDUSWELL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./ZYDUSWELL.ctx3');
 const { C, SG, F, n0, n1, FY26, FY25, Q1, SA, SQ, BL, epsBase, epsAdj, AMORT, SHARES } = X;
 const SRC = { co: 'Zydus Wellness annual report FY26 and results presentations; Screener.in (consolidated); GAM Research', est: 'Company, GAM Research estimates' };

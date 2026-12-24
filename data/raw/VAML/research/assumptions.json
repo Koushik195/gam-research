@@ -1,0 +1,336 @@
+{
+ "asOf": "2026-10-29",
+ "_note": "GAM Research forecast drivers for Vedanta Aluminium Metal (consolidated incl. BALCO at 51%, Rs crore; Screener basis via VAML.patch.js). Revenue = metal tonnes x revenue per tonne (US$) x INR/USD; EBITDA by entity = tonnes x company EBITDA per tonne (US$) x INR/USD (alBuild), less the gap between company and Screener EBITDA (unallocated). Net Profit is attributable to owners (after BALCO's 49% Government of India minority): the tax line carries tax plus minorities. Valued on a proportionate EV/EBITDA sum of the parts on Sep-28E (Vedanta Aluminium at 100%, BALCO at 51%), less net debt at Sep-27E, with P/E and DCF cross-checks.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "va",
+   "name": "Vedanta Aluminium (Jharsuguda, Lanjigarh, mines); carries all consolidated revenue",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA (Vedanta Aluminium only)",
+   "base": 66891,
+   "growth": [
+    36.8181,
+    -2.205,
+    1.3937
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    31.9618,
+    30.3617,
+    30.7754
+   ],
+   "_why": "Driver = consolidated revenue (all metal tonnes x revenue per tonne x INR/USD; alBuild). EBITDA = Vedanta Aluminium's own EBITDA (Jharsuguda tonnes x US$/t x INR/USD): its 'margin' is therefore a share of group revenue, not its own margin. Revenue is not disclosed by entity.",
+   "hist": {
+    "driver": "consRev",
+    "revenue": "consRev",
+    "adjEbitda": "vaEbitda"
+   }
+  },
+  {
+   "key": "balco",
+   "name": "BALCO (51%; EBITDA only, revenue inside the consolidated line)",
+   "driverLabel": "EBITDA",
+   "marginLabel": "EBITDA",
+   "base": 7121,
+   "growth": [
+    87.0401,
+    14.6562,
+    3.255
+   ],
+   "revPct": [
+    0,
+    0,
+    0
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "_why": "BALCO tonnes x US$ EBITDA/t x INR/USD (alBuild). FY26 EBITDA Rs7,121 cr (US$1,345/t on 599 kt); Q1FY27 Rs2,893 cr (US$1,821/t on 168 kt).",
+   "hist": {
+    "driver": "balcoEbitda",
+    "revenue": "zero",
+    "adjEbitda": "balcoEbitda"
+   }
+  }
+ ],
+ "alBuild": {
+  "base": {
+   "fy": "FY26",
+   "jsgKt": 1857,
+   "balcoKt": 599,
+   "revUsdT": 3082,
+   "vaUsdT": 1120,
+   "balcoUsdT": 1345,
+   "fx": 88.37
+  },
+  "jsgKt": [
+   1875,
+   1860,
+   1880
+  ],
+  "balcoKt": [
+   800,
+   1010,
+   1030
+  ],
+  "revUsdT": [
+   3590,
+   3300,
+   3300
+  ],
+  "vaUsdT": [
+   1637,
+   1546,
+   1572
+  ],
+  "balcoUsdT": [
+   1747,
+   1600,
+   1620
+  ],
+  "fx": [
+   95.3,
+   94.5,
+   94.5
+  ],
+  "lme": [
+   3235,
+   3000,
+   3000
+  ],
+  "_why": "Volumes: FY27 guidance 2.6-2.7 Mt (Q1 632 kt: Jharsuguda 464, BALCO 168); the new 435 kt BALCO potline gives ~260-270 kt in FY27 and the remaining ~190 kt in FY28 (call, 30-Jul-2026); old BALCO ~590 kt a year (Q1 144 kt). Revenue per tonne (Screener basis) US$3,082 FY26 (LME 2,775) and US$3,579 Q1FY27 (LME 3,571, after a US$352/t hedging loss): FY27E US$3,480 = Q1 actual + Q2 at LME ~3,250 with 270 kt hedged at US$2,830 + H2 at LME ~3,160 (30-Sep 3M) with ~28% of the remaining year hedged near US$3,060-3,270 and premiums easing; FY28E-29E LME US$3,000 (house view, as HINDALCO) plus ~US$250 premium and product mix. EBITDA per tonne (company): FY26 US$1,175 blended (Vedanta Aluminium 1,120 on Jharsuguda tonnes, BALCO 1,345), Q1FY27 US$1,756 (1,740 / 1,821). FY27E blended US$1,636: Q1 1,756, Q2 ~1,580 (hedge loss, planned power-plant shutdowns), H2 ~1,600 (lower premium, costs starting to fall). FY28E US$1,525 at LME 3,000: hot-metal cost ~US$1,600 (management targets a US$175-200/t cut from ~1,700 within 3-4 quarters via Lanjigarh at 5 Mtpa, Sijimali bauxite and Kuraloi/Ghogharpalli coal; we bank about half). FY29E US$1,549 on fuller captive coal. INR/USD 94.5 (Q1FY27 implied 94.58; as HINDALCO).",
+  "_q2Why": "Q2FY27 (results 28-Oct-2026): 649 kt (Jharsuguda 470, BALCO 178); Screener revenue per tonne US$3,600 at LME US$3,226 after a US$168/t hedging loss (company premium and VAP US$452/t, VAP 67% of sales); company EBITDA US$1,646/t (Vedanta Aluminium ~1,610, BALCO ~1,746) at INR/USD 95.56 (presentation: CoP Rs164,560/t = US$1,722/t). Volumes: Jharsuguda ~470 kt a quarter in H2 (FY27E 1,875 kt, was 1,850); BALCO potline 3 has 50% of pots in production, the third and final zones come in Q3-Q4 and the 435 ktpa run rate by March exit (call), so H2 BALCO ~455 kt and FY27E 800 kt (was 840); total 2,675 kt, inside the 2.6-2.7 Mt guidance. H2 revenue per tonne ~US$3,590: LME ~US$3,075 (cash US$3,078, 3M US$3,063 on 27-Oct, AlCircle), a small hedge gain (22% of H2 hedged at US$3,274, call) and premium/other ~US$480 (Q2 ~US$540 on the Screener basis; CFO: premium ~US$50 lower in H2); FY27E LME US$3,235 (Q1 3,571, Q2 3,226, H2 ~3,075). H2 EBITDA per tonne ~US$1,640 blended (Vedanta Aluminium 1,600, BALCO 1,720): vs Q2, LME -US$150, hedge loss gone and a small gain +US$210, premium -US$50, Q3 cost +4% on power-plant shutdowns and carbon (CFO) partly reversed in Q4 as ~US$100 of savings arrive by the March exit. FY28E-29E: house LME US$3,000 unchanged; premium and VAP mix ~US$300 (was ~US$250: Q2 showed US$452 with VAP at 67% heading to 90%; we do not extrapolate the war-lifted premium), so EBITDA per tonne +US$40 (Vedanta Aluminium 1,546 / 1,572, BALCO 1,600 / 1,620); management's US$1,550/t hot-metal target (US$150-175 below H1) is still banked at about half. INR/USD 95.3 FY27E (H1 ~95.1); FY28E-29E 94.5 house view."
+ },
+ "unallocated": [
+  600,
+  500,
+  500
+ ],
+ "_unallocLabel": "Company EBITDA less Screener operating profit (classification of other operating income and investment income)",
+ "_unallocWhy": "FY26: company EBITDA Rs25,502 cr (Vedanta Aluminium 18,381 + BALCO 7,121) vs Screener Rs25,163 cr = Rs339 cr; Q1FY27: 10,527 (7,634 + 2,893) vs 10,299 = Rs228 cr. We hold Rs700 cr in FY27E and Rs500 cr after.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based pay is inside employee costs; not separated.",
+ "capex": [
+  7000,
+  6000,
+  5000
+ ],
+ "_capexWhy": "FY27: ~Rs5,000 cr growth (Rs2,000-2,500 cr at BALCO) + ~Rs2,000 cr maintenance (call, 30-Jul-2026); FY28: growth Rs3,500-4,000 cr (mines) + maintenance; CRISIL (16-Jul-2026) Rs7,000-10,000 cr a year in FY27-28. FY29E Rs5,000 cr: maintenance plus early spend on the 3 Mtpa smelter, which is still on the drawing board (management: ~US$2,500/t to build, cash flows mainly from year three) and is NOT in our numbers.",
+ "depRateOnGrossBlock": 5.3,
+ "_depWhy": "Screener has no gross-block split for VAML, so the engine's 'gross block' is Mar-26 net fixed assets (Rs56,222 cr incl. Rs2,064 cr intangibles) and the rate is on that net base: FY26 depreciation Rs2,890 cr; Q1FY27 Rs775 cr (+3% q/q on capitalisation) -> ~Rs3,200 cr FY27E = 5.3% of average block.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is net debt in forecasts (negative), so no yield; investment income is in otherIncome.",
+ "otherIncome": [
+  800,
+  900,
+  900
+ ],
+ "_otherIncomeWhy": "FY26 other income Rs987 cr before Rs294 cr of exceptional items (Rs349 cr CWIP write-off, labour codes); Q1FY27 Rs309 cr (investment income Rs158 cr on ~Rs6,000 cr of cash, plus scrap and other). FY27E Rs1,000 cr; Rs900 cr after as cash is used to repay debt.",
+ "interest": [
+  3650,
+  2900,
+  2300
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 Rs3,905 cr (allocated on the 30-Apr-2026 debt split); Q1FY27 Rs1,001 cr incl. one-offs. Gross debt Rs35.6K cr at Jun-26 at a sub-9% cost; scheduled term-debt repayments ~Rs6,700 cr in FY27 and ~Rs4,000 cr in FY28 (CRISIL).",
+ "taxRate": [
+  37.5,
+  38.5,
+  38.5
+ ],
+ "_taxWhy": "This line is tax PLUS BALCO's minority (49% Government of India), as % of profit before tax (the engine has no minority line; our Net Profit is attributable to VAML shareholders). FY26: tax Rs4,809 cr + minorities Rs2,334 cr = 38.0% of PBT (re-presented accounts); Q1FY27 36.3% (tax 25.3%, minorities Rs968 cr). Forecast: tax ~25% plus minorities at 49% of BALCO's profit, ~16-18% of group profit after tax as the new BALCO potline lifts BALCO's share.",
+ "payout": [
+  35,
+  40,
+  40
+ ],
+ "_payoutWhy": "First interim dividend Rs8 a share (Rs3,128 cr) in Q1FY27. Management: model a 3-5% yield on each company's market value, with about half of all group dividends from VAML (call, 30-Jul-2026); Nuvama assumes Rs15 a share in each of FY27-28. 35-40% of attributable profit is ~Rs20-23 a share (~5% yield).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 5,
+  "fadeMarginTo": 32,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity ~13.7% (beta 1.2: a single-commodity company in a leveraged promoter group); post-tax cost of debt ~6.6%; net debt ~16% of capital at the 30-Sep-2026 market value -> WACC ~12.5%; beta 1.0 gives 12.5%.",
+  "_tgWhy": "5% in rupees: aluminium demand grows ~3-4% a year globally and faster in India; prices follow cost inflation over the cycle.",
+  "_fadeGrowthWhy": "Revenue growth fades to 5% (volume ~2% plus price).",
+  "_fadeMarginWhy": "Screener-basis EBITDA margin fades to 32%, between FY25 (~29%) and FY26 (37.6%): FY27E-29E (~45%) sit on war-lifted LME and premiums; FY24 was ~20%.",
+  "_fadeCapexWhy": "Capex fades to 5% of revenue (maintenance ~Rs2,000 cr plus mines and debottlenecking); the 3 Mtpa smelter is excluded.",
+  "_depWhy": "Depreciation ~4% of revenue (FY26 4.3%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "LME holds ~US$3,300 into FY28-29 as Gulf smelters restart slowly and China's 45 Mt cap binds; the full US$175-200/t cost cut arrives on time (Lanjigarh 5 Mtpa, Sijimali, Kuraloi), lifting EBITDA/t to ~US$1,800.",
+   "fadeMarginTo": 35,
+   "segments": {
+    "va": {
+     "growthDelta": 2,
+     "marginDelta": 4
+    },
+    "balco": {
+     "growthDelta": 6
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "LME falls to ~US$2,700 as EGA and Alba return and Indonesian capacity arrives; mine approvals slip again (as they have for years) and imported coal and caustic stay dear, so EBITDA/t drops back toward the FY26 level (~US$1,200).",
+   "fadeMarginTo": 28,
+   "segments": {
+    "va": {
+     "growthDelta": -3,
+     "marginDelta": -5
+    },
+    "balco": {
+     "growthDelta": -8
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Vedanta Aluminium (100%)",
+    "seg": "va",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6,
+     "bear": 5.5
+    },
+    "note": "Own one-year-forward EV/EBITDA (owners' basis: price × 391.04 cr shares + net debt less 49% of BALCO's, over FY28E EBITDA less 49% of BALCO's) on 76 daily closes since listing (2026-06-15; no trough year): median 6.12x, × the non-ferrous peers' EV/EBITDA move against their own medians over the same window (Hindalco −8.2%, Hindustan Zinc −6.3%, NALCO −11.3%, Hindustan Copper −18.0%; median −9.8%) = 5.53x → 5.5x (bull 6x = no move; bear 5.5x = 25th percentile 5.99x × move)."
+   },
+   {
+    "name": "BALCO (VAML's 51%)",
+    "seg": "balco",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x 51% x EV/EBITDA",
+    "multiple": {
+     "base": 2.805,
+     "bull": 3.06,
+     "bear": 2.805
+    },
+    "note": "Same 5.5x (bull 6x, bear 5.5x) on BALCO's Sep-28E EBITDA × VAML's 51% (the Government of India owns 49%), so the multiple field is 5.5 × 0.51."
+   },
+   {
+    "name": "Unallocated (company vs Screener EBITDA)",
+    "unalloc": true,
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E x EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6,
+     "bear": 5.5
+    },
+    "note": "Company EBITDA less Screener operating profit (a negative line) at the same 5.5x."
+   },
+   {
+    "name": "BALCO minorities' share of BALCO net debt (Mar-26)",
+    "adj": {
+     "base": 440,
+     "bull": 440,
+     "bear": 440
+    },
+    "metricLabel": "49% x Rs897 cr",
+    "note": "Our net debt is consolidated; the minorities own 49% of BALCO's Mar-26 net debt of ₹897 cr (BALCO turned net cash of ₹1,167 cr by Jun-26), so 49% × ₹897 cr = ₹440 cr is added back. Minorities' share of later profits is already out of our net profit (tax line), so the forecast net debt is close to the owners' share."
+   },
+   {
+    "name": "Net debt at Sep-27E",
+    "netCash": true,
+    "year": "Sep-27E",
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "Consolidated net debt (model), half Mar-27E + half Mar-28E"
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values VAML: EV/EBITDA on FY28E (Kotak 7x Mar-28E, CLSA 6x, Emkay 6x, Nuvama 6.5x, Investec 7x; MOFSL 7.5x and ICICI Direct 7x on a sum of the parts with BALCO at 51%). Ours is proportionate: Sep-28E EBITDA of Vedanta Aluminium at 100% and of BALCO at 51%, × 5.5x; less consolidated net debt at Sep-27E; plus the minorities' share of BALCO's net debt. Own one-year-forward EV/EBITDA (owners' basis: price × 391.04 cr shares + net debt less 49% of BALCO's, over FY28E EBITDA less 49% of BALCO's) on 76 daily closes since listing (2026-06-15; no trough year): median 6.12x, × the non-ferrous peers' EV/EBITDA move against their own medians over the same window (Hindalco −8.2%, Hindustan Zinc −6.3%, NALCO −11.3%, Hindustan Copper −18.0%; median −9.8%) = 5.53x → 5.5x (bull 6x = no move; bear 5.5x = 25th percentile 5.99x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7,
+      "bull": 8,
+      "bear": 7
+     },
+     "why": "Own one-year-forward P/E (FY28E EPS) on 76 daily closes since listing: median 8.00x × the peers' same-window P/E move (Hindalco −11.4%, Hindustan Zinc −6.0%, NALCO −11.4%, Hindustan Copper −20.1%; median −11.4%) = 7.08x → 7x (bull 8x, bear 7x)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "10-year FCFF at 12.5%, terminal growth 5%, less net debt."
+    }
+   ]
+  }
+ },
+ "_q2Why": "Revised at the Q2FY27 results update (29-Oct-2026): see alBuild._q2Why, _unallocQ2Why, _otherIncomeQ2Why, _interestQ2Why (segment growth and margins re-synced from alBuild by VAML.val.js). Valuation method and multiples unchanged.",
+ "_unallocQ2Why": "H1FY27 entity EBITDA (Vedanta Aluminium + BALCO) less Screener operating profit = Rs314 cr (Q1 10,527 - 10,299 = 228; Q2 10,199 - 10,113 = 86): FY27E Rs600 cr (was 700); FY28E-29E unchanged.",
+ "_otherIncomeQ2Why": "H1 Screener other income Rs293 cr (Q1 309, Q2 -16) is after the Q2 exceptional charge of Rs363 cr, which Screener nets into other income; before it H1 was Rs656 cr. H2 ~Rs250 cr a quarter (Q2 investment income Rs246 cr on Rs6,318 cr of cash): FY27E Rs800 cr (was 1,000) including the charge.",
+ "_interestQ2Why": "H1 finance cost Rs1,912 cr; Q2 Rs911 cr (-9% QoQ) on lower average borrowings, average cost ~8.5% after more than Rs7,000 cr refinanced (call): H2 ~Rs870 cr a quarter, FY27E Rs3,650 cr (was 3,700)."
+}

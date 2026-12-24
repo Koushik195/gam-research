@@ -94,6 +94,9 @@ const statements = {
 module.exports = { financials, capital, balance, ownershipBase, statements, RD };
 
 if (require.main === module) {
+  // The initiation text is frozen at 30-Sep-2026 (as tools/authoring/TCS.js). Once the model rolls to a results-update date,
+  // the update is written by RELIANCE.update-<Q>.js and initiation.json (and the SOTP sync) are left as published.
+  if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('RELIANCE: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
   require('./RELIANCE.sync').syncAll();
   const B = fs.existsSync(path.join(__dirname, 'RELIANCE.research.js')) ? require('./RELIANCE.research') : null;
   const report = {

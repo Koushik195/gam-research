@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'JWL', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'JWL.json');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/JWL.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('JWL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./JWL.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js JWL, then this script again.'); process.exit(0); }
 const RAT = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const ki = RAT.periods.map((p, i) => i).filter(i => !/\(S\)/.test(RAT.periods[i]));

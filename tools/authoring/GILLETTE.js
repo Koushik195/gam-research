@@ -11,6 +11,10 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const RD = path.join(ROOT, 'data', 'raw', 'GILLETTE', 'research');
 
+// The initiation text and multiples are frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update is
+// written by tools/authoring/GILLETTE.update-<Q>.js and initiation.json / the multiples are left as published.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('GILLETTE: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
+
 if (require.main === module) {
   if (require('./GILLETTE.mult').syncMult().changed) require('child_process').execSync('node src/model.js GILLETTE', { cwd: ROOT, stdio: 'inherit' });
   for (const k of Object.keys(require.cache)) if (/GILLETTE\.(ctx|part|research)/.test(k)) delete require.cache[k];

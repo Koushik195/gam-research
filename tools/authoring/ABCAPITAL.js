@@ -8,6 +8,7 @@ const fs = require('fs');
 const path = require('path');
 const { syncSotp } = require('./ABCAPITAL.sotp');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ABCAPITAL', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ABCAPITAL: model is past the initiation as-of; initiation.json and the SOTP multiples left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'ABCL presentations (Q4FY23-Q1FY27), annual reports FY25-FY26, Screener.in (standalone), GAM Research', est: 'Company, Screener.in (standalone); GAM Research estimates (FY27-29E)' };
 // Standalone figures before FY24 (index 9 on fin.labels) are the old holding company: hidden in the statement.
 const hide10 = key => `i < 10 ? null : g('fin.${key}')[i]`; // ratios on averages need FY24 as the opening year

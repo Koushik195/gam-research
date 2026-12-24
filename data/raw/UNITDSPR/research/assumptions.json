@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-29",
  "_note": "GAM Research forecast drivers for United Spirits (consolidated, CONTINUING operations: Royal Challengers Sports Pvt Ltd (RCB) is a discontinued operation since the 24-Mar-2026 sale agreement and is not in the forecast; FY = April-March; Rs crore). Revenue = volume (cases; 1 case = 9 litres) x net revenue per case, built in businessLines from Prestige & Above (P&A), Popular and Other (no volume) and checked against the engine in UNITDSPR.ctx.js. Volumes are standalone (the subsidiaries sell no alcohol volume of note); revenue is consolidated net of excise (FY26 Rs12,467 cr = P&A Rs11,152 cr + Popular Rs1,118 cr + other Rs197 cr, AR FY26 note 21). Forecast EPS is core: no exceptional items, no RCB profit, no interest on the RCB sale proceeds. RCB is valued separately at the tax-adjusted deal value (rcb block) and added to the P/E and EV/EBITDA values through a composite multiple (UNITDSPR.val.js). History adjustments: UNITDSPR.patch.js.",
  "years": [
   "FY27E",
@@ -10,16 +10,16 @@
   "base": 64901000,
   "label": "Sales volume (cases, standalone)",
   "growth": [
-   0.8645,
-   3.8274,
-   4.3153
+   -2.0317,
+   3.9269,
+   4.374
   ],
   "_why": "Sum of P&A and Popular volumes in businessLines (set by UNITDSPR.val.js). FY26 64.9 mn cases (+1.5%): P&A 54.2 mn (+2.6%), Popular 10.7 mn (-3.5%). Q1FY27 14.5 mn (-3.4%): P&A -1.3% (+6.4% excluding Maharashtra), Popular -14.1%."
  },
  "revPerUnitGrowth": [
-  7.2276,
-  5.3375,
-  5.1769
+  8.0179,
+  5.3001,
+  5.1541
  ],
  "_revPerUnitWhy": "Net revenue per case from businessLines (set by UNITDSPR.val.js): P&A realisation (price/mix) plus the mix shift away from Popular (Rs1,049 a case in FY26 vs Rs2,056 for P&A) plus Other revenue that carries no volume.",
  "businessLines": {
@@ -28,31 +28,33 @@
    "baseVolumeMn": 54.24,
    "baseRevenue": 11152,
    "volumeGrowth": [
-    3,
+    1.5,
     5,
     5
    ],
    "realisationGrowth": [
-    7.5,
+    7.4,
     5,
     5
    ],
-   "_why": "FY27E: volume +3% = Q1 -1.3%, Q2 ~0% (Maharashtra's July-2025 excise change still in the base), Q3-Q4 +6-7% as Maharashtra laps and Karnataka's May-2026 price cuts of 10-15% lift volumes in a state that is 6-7% of P&A value; management: H2 volumes 'definitely' above H1. Realisation +7.5%: Q1 price/mix +11.4% reported (+8.4% ex-Maharashtra); the Maharashtra mix effect fades from Q3; Karnataka cuts and the 7-9% consumer price cut on imported Scotch after the 15-Jul-2026 UK FTA (passed to consumers from ~October) offset part of premiumisation. P&A NSV +10.7% (management: double-digit P&A growth in FY27). FY28-29E: volume +5% and price/mix +5% (guidance 5-6% and 6-7%; we sit below it on price: the CFO said the three-year pricing peak has passed)."
+   "_why": "FY27E: volume +3% = Q1 -1.3%, Q2 ~0% (Maharashtra's July-2025 excise change still in the base), Q3-Q4 +6-7% as Maharashtra laps and Karnataka's May-2026 price cuts of 10-15% lift volumes in a state that is 6-7% of P&A value; management: H2 volumes 'definitely' above H1. Realisation +7.5%: Q1 price/mix +11.4% reported (+8.4% ex-Maharashtra); the Maharashtra mix effect fades from Q3; Karnataka cuts and the 7-9% consumer price cut on imported Scotch after the 15-Jul-2026 UK FTA (passed to consumers from ~October) offset part of premiumisation. P&A NSV +10.7% (management: double-digit P&A growth in FY27). FY28-29E: volume +5% and price/mix +5% (guidance 5-6% and 6-7%; we sit below it on price: the CFO said the three-year pricing peak has passed).",
+   "_q2Why": "Q2FY27 (28-Oct-2026): P&A NSV +6.3% (H1 +7.8%) on price/mix +7.4%, so volume ~-1% (Q1 -1.3%). We cut FY27E P&A volume to +1.5% (was +3%) and realisation to +7.4% (was +7.5%): FY27E P&A NSV +9.0% (was +10.7%). That needs H2 P&A growth of ~10%; management says double-digit for the year needs ~12% in H2 (Maharashtra lapping 2-3 pts, McDowell's relaunch, Karnataka price-cut flow-through) but would not commit to it. FY28-29E unchanged."
   },
   "pop": {
    "baseVolumeMn": 10.661,
    "baseRevenue": 1118,
    "volumeGrowth": [
-    -10,
+    -20,
     -3,
     0
    ],
    "realisationGrowth": [
-    -3,
+    -2,
     2,
     3
    ],
-   "_why": "FY27E: Q1 volume -14.1%, realisation -4.0% (Maharashtra Made Liquor takes the low end in Maharashtra; Karnataka's new slabs raised popular prices). We assume -10% volume and -3% realisation for the year as Maharashtra laps in H2. FY28E -3% / +2%, FY29E flat / +3%: popular is <10% of revenue and management manages it for cash, not share."
+   "_why": "FY27E: Q1 volume -14.1%, realisation -4.0% (Maharashtra Made Liquor takes the low end in Maharashtra; Karnataka's new slabs raised popular prices). We assume -10% volume and -3% realisation for the year as Maharashtra laps in H2. FY28E -3% / +2%, FY29E flat / +3%: popular is <10% of revenue and management manages it for cash, not share.",
+   "_q2Why": "Q2FY27: Popular NSV -22.7% (H1 -20.6%), volume about -30%, sharper than we or the street expected (Maharashtra Made Liquor, Karnataka slabs); CFO: McDowell's rum 'may continue to dwindle further'. FY27E volume -20% (was -10%), realisation -2% (was -3%): NSV -21.6% (was -12.7%). FY28-29E unchanged on the lower base."
   },
   "other": {
    "baseRevenue": 197,
@@ -65,9 +67,9 @@
   }
  },
  "ebitdaMargin": [
-  18.5,
-  19.1,
-  19.5
+  17.6,
+  18.6,
+  19.1
  ],
  "_marginWhy": "Consolidated EBITDA margin 18.3% in FY26 reported (Rs2,286 cr company; Rs2,279 cr on Screener after the Rs7 cr JV loss), 18.8% underlying (excluding a Rs40 cr indirect-tax item and Rs17 cr of RCB-sale fees). Q1FY27 16.0% standalone (-30bp): gross margin +212bp to 46.1% (mix, productivity) but A&P 11.5% of sales (9.3%) and ~Rs30 cr of West Asia-led glass, energy, packaging and freight inflation. FY27E 18.5%: A&P guided at 10.5-11% (10.4% in FY26), West Asia costs persist in Q2 ('more or less in the same range'), ENA stable to deflationary, UK FTA duty savings on imported Scotch and malt from ~October, Popular shrinking (mix). FY28E 19.1% and FY29E 19.5%: a full year of FTA savings and premiumisation; management aims to grow profit 'a little ahead of revenue'. Each 1pp of FY28E margin is ~Rs147 cr of EBITDA, ~Rs1.5 of EPS.",
  "capex": [
@@ -174,11 +176,11 @@
       0.5
      ],
      "multiple": {
-      "base": 41.418,
-      "bull": 47.254,
-      "bear": 39.509
+      "base": 41.751,
+      "bull": 47.546,
+      "bear": 39.914
      },
-     "why": "How the street values United Spirits: P/E on core (standalone, alcobev) EPS plus RCB at its tax-adjusted sale value (Nirmal Bang 48x Jun-28E + Rs196, JM Financial 45x Jun-28E + Rs180, Motilal Oswal 45x + Rs250 for RCB and other non-core, Kotak 44x Jun-28E for alcobev). Core multiple 34.5x = United Spirits' own 48.3x median one-year-forward P/E since Apr-2021 (every 5th weekly close, 58 points; EPS before exceptional items; RCB valued at the group multiple before the 24-Mar-2026 sale agreement and as cash after it; no trough years) x (1 - 28.3%), the FMCG set's median move against its five-year medians at 30-Sep-2026 (the alcobev set excluding United Spirits is only UBL and RADICO, below three, so the FMCG factor for names outside the set applies), nearest half-turn. Bull 41x / bear 31.5x = 75th / 25th percentile (57.2x / 43.8x) x the same factor. Plus RCB: Rs14,339 cr net of capital-gains tax = Rs197 a share. ENGINE WORKAROUND: the multiple shown is a composite = core multiple + Rs197.1 / Sep-28E EPS of each scenario (UNITDSPR.val.js), so EPS x composite = core value + RCB.",
+     "why": "How the street values United Spirits: P/E on core (standalone, alcobev) EPS plus RCB at its tax-adjusted sale value (Nirmal Bang 48x Jun-28E + Rs196, JM Financial 45x Jun-28E + Rs180, Motilal Oswal 45x + Rs250 for RCB and other non-core, Kotak 44x Jun-28E for alcobev). Core multiple 34.5x = United Spirits' own 48.6x median one-year-forward P/E since Apr-2021 (every 5th weekly close, 58 points; EPS before exceptional items; RCB valued at the group multiple before the 24-Mar-2026 sale agreement and as cash after it; no trough years) x (1 - 28.3%), the FMCG set's median move against its five-year medians at 30-Sep-2026 (the alcobev set excluding United Spirits is only UBL and RADICO, below three, so the FMCG factor for names outside the set applies), nearest half-turn. Bull 41x / bear 31.5x = 75th / 25th percentile (58x / 44.3x) x the same factor. Plus RCB: Rs14,339 cr net of capital-gains tax = Rs197 a share. ENGINE WORKAROUND: the multiple shown is a composite = core multiple + Rs197.1 / Sep-28E EPS of each scenario (UNITDSPR.val.js), so EPS x composite = core value + RCB.",
      "core": {
       "base": 34.5,
       "bull": 41,
@@ -197,11 +199,11 @@
       0.5
      ],
      "multiple": {
-      "base": 29.802,
-      "bull": 33.363,
-      "bear": 27.017
+      "base": 30.021,
+      "bull": 33.555,
+      "bear": 27.279
      },
-     "why": "Cross-check. Core 25x = own 35.0x median one-year-forward EV/EBITDA since Apr-2021 (same RCB treatment) x (1 - 27.9%), nearest half-turn (bull/bear: 75th/25th percentile x factor), on Sep-28E EBITDA plus net cash, plus RCB net proceeds. Composite multiple = core + Rs14,339 cr / Sep-28E EBITDA (UNITDSPR.val.js).",
+     "why": "Cross-check. Core 25x = own 35.7x median one-year-forward EV/EBITDA since Apr-2021 (same RCB treatment) x (1 - 27.9%), nearest half-turn (bull/bear: 75th/25th percentile x factor), on Sep-28E EBITDA plus net cash, plus RCB net proceeds. Composite multiple = core + Rs14,339 cr / Sep-28E EBITDA (UNITDSPR.val.js).",
      "core": {
       "base": 25,
       "bull": 29,
@@ -217,5 +219,6 @@
     }
    ]
   }
- }
+ },
+ "_q2MarginWhy": "Q2FY27: EBITDA margin 19.7% (-146bp YoY) despite gross margin +88bp to 48.0%: A&P 11.6% of sales (8.4%) and ~Rs50 cr of West Asia costs. H1 consolidated 17.9%. Management called ~11% core A&P the 'new normal' for FY27 with the RTD (Smirnoff Ice) and J&B relaunch spend on top; we assumed 10.5-11%. Gross margin should hold in Q3 (FTA duty savings from 15-Jul consignments; management would not guide beyond Q3). FY27E 17.6% (was 18.5%), FY28E 18.6% (19.1%), FY29E 19.1% (19.5%): A&P stays ~0.5pp higher than we had, gross margin partly offsets."
 }

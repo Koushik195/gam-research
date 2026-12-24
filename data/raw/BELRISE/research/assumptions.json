@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-16",
  "_note": "GAM Research forecast drivers for Belrise Industries (consolidated; Rs crore). Revenue has two lines with very different margins: manufacturing (sheet-metal, chassis, exhaust, polymer, suspension and other parts; 81% of FY26 revenue, 13.7% EBITDA margin) and trading of goods (steel and other goods sold mainly outside India; 19%, ~5% margin). The engine takes one growth rate and one margin, so the two-line build is kept in lineBuild and checked against model revenue and EBITDA in BELRISE.ctx.js. Share count and Mar-26 balance sheet are pro forma for the Jul-2026 QIP (BELRISE.patch.js). The pending merger of the two promoter companies (BAPL, EITSPL) is NOT in the base: it still needed NCLT approval on 30-Sep-2026 (shown as a sensitivity). Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  14.08,
-  14.25,
-  13.54
+  14.47,
+  14.18,
+  13.48
  ],
  "_revenueWhy": "Sum of the two lines in lineBuild. Manufacturing +18% / +16% / +15%: Q1FY27 +20% (Q4FY26 +21%); orders won in FY26-27 start in Q2-Q4FY27 (exhaust and fuel tank for a fast-growing 2W/3W OEM ~Rs90 cr a year, chassis Rs65 cr and Rs50 cr, solar-tracker assemblies up to Rs150 cr at peak, a 4W EV localisation programme, brakes and suspensions); the Hyva tipper business (bought for Rs54 cr, closing Q3FY27) adds from H2; 4W/CV doubling target. Trading -3% / +5% / +5%: Q1FY27 -19% (Middle East disruption), management expects recovery but slower than manufacturing. Management guidance: mid-teens revenue growth (May and Aug-2026 calls).",
  "lineBuild": {
@@ -21,30 +21,31 @@
    "tradingEbitda": 96.07
   },
   "mfgGrowth": [
-   18,
+   21,
    16,
    15
   ],
   "tradingGrowth": [
-   -3,
-   5,
-   5
+   -14,
+   3,
+   3
   ],
   "mfgMargin": [
-   13.2,
+   13.3,
    13.5,
    13.6
   ],
   "tradingMargin": [
-   4.5,
-   4.5,
+   3.8,
+   4.2,
    4.5
-  ]
+  ],
+  "_q2Why": "Q2FY27 (13-Nov-2026): manufacturing Rs2,344 cr (+26% YoY) at 13.5% EBITDA margin (Q1 12.7%); trading Rs402 cr (-18%) at 3.4%. H1 manufacturing +23%, trading -19%. Manufacturing FY27E growth 18% -> 21% (H2 +20%: Bangalore-2 exhaust/fuel tank and the 6th suspension OEM from Q3, the Hyva tipper business from Q3, more suspension orders from Q4); FY28-29E 16% / 15% kept on the higher base (Dharwad CV chassis Rs150-200 cr and Sambhajinagar 3W body Rs100-120 cr at peak, both SOP Q1FY28). Trading -3% -> -14% (H2 -10%; management calls the shrinking share intentional), +3% a year after. Manufacturing margin 13.2% -> 13.3% (H1 13.1%, H2 ~13.5%); trading margin 4.5% -> 3.8% / 4.2% / 4.5% (still under pressure, normalising over a few quarters per management)."
  },
  "ebitdaMargin": [
-  11.82,
-  12.19,
-  12.37
+  11.97,
+  12.32,
+  12.56
  ],
  "_marginWhy": "Blended from lineBuild. Manufacturing 13.2% in FY27 (Q1 12.7%: steel and polymer cost lag, the April wage increments and minimum-wage hike, staff hired ahead of four new plants; management says the cost pain is behind it and margins rise in the coming quarters), 13.5% / 13.6% in FY28-29 as new plants fill and SDM (France) turns EBITDA positive, still below FY25's 13.9%. Trading 4.5% (FY25 6.1%, FY26 5.4%, Q1FY27 4.0%). Group margin 11.8% in FY27 vs 12.1% in FY26: in line with JM Financial (11.8%) and with management's 'broadly stable' guidance only if trading stays small.",
  "capex": [
@@ -169,5 +170,6 @@
     }
    ]
   }
- }
+ },
+ "_q2Why": "Q2FY27 update (16-Nov-2026): revenue growth and EBITDA margin re-derived from the revised lineBuild (see lineBuild._q2Why). Other drivers, the valuation method and the 26.5x P/E unchanged: the quarter does not change the evidence the multiple was derived from. Not modelled: further QIP-funded deals, and the BAPL/EITSPL merger (NCLT; management expects end-Q4FY27/Q1FY28)."
 }

@@ -8,7 +8,10 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const RD = path.join(ROOT, 'data', 'raw', 'NTPC', 'research');
-const S = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
+// As-of guard (TCS.js pattern): after a results update moves assumptions.asOf, this initiation script must not run
+// (it would re-sync the SOTP multiples via NTPC.val.js and rewrite the 30-Sep-2026 text).
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('NTPC: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const S =JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
 const SCR = S.tables.ratios;
 const keepR = SCR.periods.map(p => `${p.slice(-4)}-05-30` <= '2026-09-30' && +p.slice(-4) >= 2017);
 const RL = SCR.periods.filter((_, i) => keepR[i]).map(p => 'FY' + p.slice(-2));

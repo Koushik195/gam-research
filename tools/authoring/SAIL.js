@@ -6,6 +6,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'SAIL', 'research');
+// As-of guard (added with the Q2FY27 results update, as TCS.js): after the initiation the text and the derived multiples
+// stay frozen; tools/publish.js runs this script, so it must not rewrite initiation.json or re-derive the multiples.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SAIL: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const MOD = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'SAIL.json'), 'utf8')).annual;
 const keepR = SCR.periods.map(p => `${p.slice(4, 8)}-05-30` <= '2026-09-30' && /^Mar \d{4}$/.test(p));

@@ -6,7 +6,15 @@
 // per-share value would be ~1.7% off. We replace the row with Screener's own "Profit for EPS" schedule, as
 // MOTHERSON.patch.js / UPL.patch.js do (FY26 640 / 10.29 = 62.2 cr shares). Quarterly Jun-2026 becomes Rs180 cr
 // (company: Rs180.5 cr). Applied in memory by src/model.js on every build; the original row is kept under _gamPatch.
+// Daily closes for update dates (Screener's stored series is weekly); Screener daily series, fetched 22-Dec-2026.
+const DAILY = [['2026-10-27', 851.85]];
+function addDaily(S) {
+  const P = S.charts && S.charts.price && S.charts.price.Price; if (!P) return S;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+  return S;
+}
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-04",
  "_note": "GAM Research forecast drivers for Graphite India (consolidated, Rs crore). The company reports Graphite and Carbon, Steel and Others, but only segment results after depreciation, so we model the group as one line: revenue growth and operating EBITDA margin (Screener basis, before other income). The revenue build by segment (revenueBuild) is checked against the model in GRAPHITE.ctx.js. EBITDA forecasts carry no inventory write-downs or releases and no fair-value items (those sit in other income).",
  "years": [
   "FY27E",
@@ -15,17 +15,20 @@
   ],
   "_geWhy": "FY27E +11.8%: Q1 Rs687 cr x 4 = Rs2,748 cr at 97% utilisation and flat prices (~USD3,728/t, Emkay), plus a little price in H2 after GrafTech's 30%+ increase announcement (management: 'announcements rather than confirmations') and the first 13,000 t phase from Q4 (AR FY26: 'operational by fourth quarter of FY 2026-27'). FY28E +15%: volume +12% as the new phase fills (80,000 to 93,000 t of capacity) and realisation +3% (Emkay's base case FY28 realisation USD3,800/t vs USD3,728/t in Q1; we do not assume the 30% hike sticks). FY29E +8%: volume +6% (second 12,000 t phase, timing not given) and price +2%.",
   "steel": [
-   400,
-   440,
-   484
+   465,
+   512,
+   563
   ],
   "_steelWhy": "Powmex high-speed and alloy steel: Rs257 cr in FY26, Rs111 cr in Q1FY27 (Rs51 cr a year earlier). FY27E Rs400 cr (below Q1 x 4 as Q1 was unusually strong), +10% a year after.",
   "others": [
-   100,
-   100,
-   100
+   55,
+   20,
+   20
   ],
-  "_othersWhy": "Power sales, impervious-graphite equipment and the German speciality/coating units (being closed): Rs88 cr in FY25, Rs4 cr in FY26 (after a negative Q4), Rs45 cr in Q1FY27. Rs100 cr a year; the German closure removes some of it."
+  "_othersWhy": "Power sales, impervious-graphite equipment and the German speciality/coating units (being closed): Rs88 cr in FY25, Rs4 cr in FY26 (after a negative Q4), Rs45 cr in Q1FY27. Rs100 cr a year; the German closure removes some of it.",
+  "_q2SteelWhy": "Q2FY27 (results 3-Nov-2026): Steel revenue Rs119 cr (+86% YoY, +7% QoQ) after Rs111 cr in Q1, so H1 is Rs230 cr against our Rs400 cr for the year. FY27E Rs465 cr (H2 about flat on H1), +10% a year after, as before.",
+  "_q2OthersWhy": "Note 3 of the Q2 results shows that \"Others\" revenue is mostly the mark-to-market gain or loss on investments held by the NBFC subsidiary: +Rs42 cr of Q1's Rs45 cr and -Rs4 cr in Q2 (H1 +Rs38 cr). We had read Q1's Rs45 cr as operating revenue. FY27E Rs55 cr = H1 Rs45 cr plus ~Rs5 cr a quarter of power and other sales; Rs20 cr a year from FY28E as the German units close. No mark-to-market forecast.",
+  "_q2GeWhy": "Unchanged at Rs2,900 / 3,335 / 3,602 cr. H1 Graphite and Carbon revenue Rs1,394 cr (Q2 Rs707 cr, +2.9% QoQ on 8% lower utilisation, 96% vs 104%: realisation rose); H2 Rs1,505 cr assumes Q3 ~Rs720 cr and Q4 ~Rs785 cr with the first 13,000 t phase and a little more price."
  },
  "segments": [
   {
@@ -35,9 +38,9 @@
    "marginLabel": "EBITDA",
    "base": 2852,
    "growth": [
-    19.21,
-    13.97,
-    8.03
+    19.92,
+    13.07,
+    8.22
    ],
    "revPct": [
     100,
@@ -45,9 +48,9 @@
     100
    ],
    "marginPct": [
-    15,
-    20,
-    21
+    12.4,
+    15.5,
+    16.5
    ],
    "hist": {
     "driver": "consRev",
@@ -56,7 +59,9 @@
    },
    "_why": "Sum of the revenue build: Rs3,400 / 3,875 / 4,186 cr in FY27-29E (+19% / +14% / +8%). Emkay (15-Sep-2026) has Rs3,355 / 4,335 / 5,054 cr with higher prices and capacity.",
    "_revWhy": "All external revenue.",
-   "_marginWhy": "Operating EBITDA margin was 7.1% in FY26 (4.7% before the Rs66 cr write-down release), 17.1% in Q1FY27 (14.4% before the Rs23 cr release; Emkay: adjusted EBITDA USD781/t vs USD300/t a year earlier, on better fixed-cost absorption at 97% utilisation). FY27E 15% (Rs510 cr): Q1's underlying level plus some cost savings in H2. FY28E 20% and FY29E 21% (Rs775 / 879 cr): the cost programme management expects to cut FY28 costs further (power ~3,500 kWh/t, newer furnaces) and a modest price recovery; GrafTech's 51 kt exit removes high-cost supply. That is ~USD900-950/t of EBITDA at Rs95/USD. Emkay is higher (24.6% / 27.6%, Rs1,066 / 1,397 cr). FY19's 64% shows what a real shortage does; we do not assume one."
+   "_marginWhy": "Operating EBITDA margin was 7.1% in FY26 (4.7% before the Rs66 cr write-down release), 17.1% in Q1FY27 (14.4% before the Rs23 cr release; Emkay: adjusted EBITDA USD781/t vs USD300/t a year earlier, on better fixed-cost absorption at 97% utilisation). FY27E 15% (Rs510 cr): Q1's underlying level plus some cost savings in H2. FY28E 20% and FY29E 21% (Rs775 / 879 cr): the cost programme management expects to cut FY28 costs further (power ~3,500 kWh/t, newer furnaces) and a modest price recovery; GrafTech's 51 kt exit removes high-cost supply. That is ~USD900-950/t of EBITDA at Rs95/USD. Emkay is higher (24.6% / 27.6%, Rs1,066 / 1,397 cr). FY19's 64% shows what a real shortage does; we do not assume one.",
+   "_q2Why": "Revenue build Rs3420 / 3867 / 4185 cr (+19.92% / +13.07% / +8.22%): steel higher, \"Others\" lower (no mark-to-market). Was Rs3,400 / 3,875 / 4,186 cr.",
+   "_q2MarginWhy": "Cut from 15% / 20% / 21%. Our FY27E margin started from Q1's \"underlying\" 14.4%, but Q1's Rs144 cr of operating EBITDA held a Rs42 cr mark-to-market gain (in revenue, note 3) and a Rs23 cr inventory release: before both it was ~Rs79 cr (9.9%). Q2 was ~Rs74 cr (8.9%) on the same basis (Rs83 cr reported, plus the Rs4 cr mark-to-market loss, less the Rs13 cr standalone inventory release). The electrode business did improve (Graphite and Carbon segment profit before releases ~Rs69 cr vs ~Rs33 cr in Q1), but higher input costs, a weaker Steel quarter and Rs39 cr of unallocated costs held the group back. FY27E 12.4% (Rs424 cr) = H1 reported Rs227 cr (incl. Rs65 cr of mark-to-market and releases) + H2 ~Rs196 cr (11.2%: Q3 ~10.6%, Q4 ~11.8% with the new phase). FY28E 15.5% and FY29E 16.5%: the same drivers as at initiation (price +3% and +2%, volume +12% and +6% as the new phases fill, the power and furnace cost programme) plus the German closure, applied to an ~11% exit level instead of ~15%. Graphite and Carbon needs ~18-19% EBITDA (12.6% in Q2) for 15.5% at group level."
   }
  ],
  "unallocated": [
@@ -86,7 +91,7 @@
  ],
  "_treasuryWhy": "Other income is built from its parts, not from a yield on net cash.",
  "otherIncome": [
-  290,
+  340,
   260,
   240
  ],
@@ -232,5 +237,6 @@
     }
    ]
   }
- }
+ },
+ "_q2OtherIncomeWhy": "H1 other income Rs203 cr (Q1 Rs97 cr, Q2 Rs106 cr incl. fair-value gains of Rs73 cr and Rs57 cr; note 3). FY27E Rs340 cr = H1 plus ~Rs70 cr a quarter; FY28-29E unchanged at Rs260 / 240 cr. FY27E is before the Rs22 cr Q2 exceptional charge (German closure), which we leave out of the forecast as a one-off."
 }

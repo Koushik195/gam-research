@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-29",
  "_note": "GAM Research forecast drivers for PVR INOX (consolidated, Rs crore; FY26 = base year, continuing operations). One segment (cinema exhibition). The segment's 'EBITDA' is EBITDA BEFORE Ind AS 116 and before other income (rent charged as an expense: the basis the company presents and every broker values); the fixed lease rent that Ind AS 116 moves out of expenses is added back in the 'unallocated' line (a negative cost), so model EBITDA, depreciation, finance cost and profit are on the reported (Screener) basis. Revenue is built from admissions x average ticket price, admissions x food-and-beverage spend per head, advertising, convenience fees and other operating income (businessLines), and costs from a 29%-of-revenue variable cost plus fixed costs (costBuild); both are checked in PVRINOX.ctx.js. Shares are the 9.613 cr left after the buyback settled on 24-Sep-2026 (PVRINOX.patch.js) and the Rs300 cr paid is taken out of treasury (otherTreasury).",
  "years": [
   "FY27E",
@@ -18,9 +18,9 @@
    "driverLabel": "Revenue",
    "base": 6646.2,
    "growth": [
-    8.335,
-    8.182,
-    6.816
+    11.889,
+    7.911,
+    7.266
    ],
    "revPct": [
     100,
@@ -28,9 +28,9 @@
     100
    ],
    "marginPct": [
-    14.608,
-    15.54,
-    15.757
+    15.644,
+    16.422,
+    16.863
    ],
    "marginLabel": "EBITDA before Ind AS 116 and other income (rent as an expense)",
    "hist": {
@@ -40,7 +40,8 @@
    },
    "_why": "FY26 revenue +16.6% (admissions +9.6% to 150.1 mn, ATP +8.1% to Rs280, SPH +9.5% to Rs147) after -6.7% in FY25; Q1FY27 +11.9% (admissions +7.6%, ATP +7.5%, SPH +8.8%, advertising -2.1%, convenience fees +28.7%, other operating income -36.5% on lower film-distribution income). FY27-29E is built from admissions +5% / +4% / +3% (about 80 net new screens a year, +4.5%, most of them FOCO or asset-light and in smaller towns; occupancy held near FY26's 26%), ATP +4% / +4% / +3.5%, SPH +5% / +4.5% / +4%, advertising +4% / +8% / +8%, convenience fees +12% / +8% / +7% and other operating income -10% / +5% / +5%. Standing broker estimates for FY27E revenue: Rs7,139 cr (ICICI Direct), Rs7,151 cr (Motilal Oswal), Rs7,416 cr (PL); FY28E Rs8,010-8,178 cr.",
    "_marginWhy": "EBITDA before Ind AS 116 and other income: 11.7% (FY24), 6.9% (FY25), 13.1% (FY26: Rs871.6 cr); Q1FY27 12.9% (Rs209.5 cr) vs 7.1% a year earlier. Costs before Ind AS 116 were Rs5,774.6 cr in FY26: variable costs (film hire and food) 29.0% of revenue, fixed costs excluding film distribution Rs3,528.9 cr (+4.8%; rent Rs1,305.5 cr, common-area charges Rs377.3 cr, staff Rs706.3 cr, power Rs380.9 cr, other Rs758.9 cr) and film distribution and print costs Rs316.0 cr. We hold variable costs at 29.0% and grow fixed costs 7% / 6.5% / 6.5% (Q1FY27 +6.9%: wage revisions, rent escalation, new screens) and distribution costs with distribution income: 14.6% / 15.5% / 15.8%. Brokers: Motilal Oswal 12.8% / 15.5% / 15.4%, PL 14.1% / 15.7%, ICICI Direct 14.5% / 15.5%, JM Financial 16.9% / 17.0% / 17.6%.",
-   "_buildWhy": "Growth and margin are the outputs of businessLines and costBuild (admissions x ticket price, admissions x food spend, advertising, fees; variable costs 29% of revenue, fixed costs and distribution costs grown separately), kept to three decimals so the line build and the model agree to the crore."
+   "_buildWhy": "Growth and margin are the outputs of businessLines and costBuild (admissions x ticket price, admissions x food spend, advertising, fees; variable costs 29% of revenue, fixed costs and distribution costs grown separately), kept to three decimals so the line build and the model agree to the crore.",
+   "_q2fy27Why": "Q2FY27 (results and call 28-Oct-2026): revenue Rs2,105.1 cr (+17.0% YoY on continuing operations, +29.8% QoQ) on admissions of 46.3 mn (+4%, occupancy 30.4%), ATP Rs298 (+14%) and SPH Rs153 (+14%); EBITDA before Ind AS 116 and other income Rs447.2 cr (21.2%; the company's Rs475.2 cr includes Rs28 cr of other income). H1FY27: revenue Rs3,727.3 cr (+14.7%), EBITDA before Ind AS 116 Rs656.7 cr (+59%). FY27E = H1 actual + H2 at +9% (Rs3,709 cr vs Rs3,397 cr in H2FY26) = Rs7,436 cr (+11.9%, was Rs7,200 cr), margin 15.6% (was 14.6%). FY28E-29E keep the initiation's drivers on the higher base, except FY28E ATP +3.5% (was +4%; SMART cinemas price low) and FY29E admissions +3.5% (was +3%): openings rise to 150-175 screens a year from FY28 (call). Margins 16.4% / 16.9% (were 15.5% / 15.8%)."
   }
  ],
  "unallocated": [
@@ -69,42 +70,43 @@
    "sph": 147
   },
   "admitsGrowth": [
-   5,
-   4,
-   3
-  ],
-  "atpGrowth": [
-   4,
+   5.3,
    4,
    3.5
   ],
+  "atpGrowth": [
+   7.84,
+   3.5,
+   3.5
+  ],
   "sphGrowth": [
-   5,
+   7.68,
    4.5,
    4
   ],
   "adsGrowth": [
-   4,
+   6.58,
    8,
    8
   ],
   "convenienceGrowth": [
-   12,
+   20.54,
    8,
    7
   ],
   "otherOperatingGrowth": [
-   -10,
+   -14.84,
    5,
    5
-  ]
+  ],
+  "_q2fy27Why": "FY27E lines = H1FY27 actual (Q1 + Q2 presentation lines; Q2: tickets Rs1,160.4 cr +18.0%, F&B Rs668.2 cr +18.3%, advertising Rs131.0 cr +4.3%, convenience fees Rs84.5 cr +25.0%, other operating income ~Rs61 cr) + H2 on H2FY26 (FY26 continuing less H1FY26): tickets +10% (admissions +5%, ATP +5%), F&B +9% (admissions +5%, SPH +4%), advertising +12% (four tentpoles in H2: management expects a 'fairly healthy' full-year number), convenience fees +15%, other operating income -10%. That gives FY27E admissions +5.3% (H1 +5.6%), ATP +7.84%, SPH +7.68% (H1 about +11% each), advertising +6.58%, convenience +20.54%, other operating -14.84%. FY28E: unchanged except ATP +3.5% (was +4%: SMART cinemas price at ~Rs190 against Rs298); FY29E admissions +3.5% (was +3%)."
  },
  "costBuild": {
   "_why": "Costs before Ind AS 116 = 29.0% of revenue (film hire and food; FY26 Rs1,929.7 cr) + fixed costs excluding film distribution (FY26 Rs3,528.9 cr) + film distribution and print costs (FY26 Rs316.0 cr).",
   "variablePct": 29,
   "fixedFy26": 3528.9,
   "fixedGrowth": [
-   7,
+   8.59,
    6.5,
    6.5
   ],
@@ -113,20 +115,21 @@
    -10,
    5,
    5
-  ]
+  ],
+  "_q2fy27Why": "H1FY27 costs other than film hire and food (29% of revenue) were Rs1,990 cr, +5.1% YoY, with only 24 screens opened. H2 carries most of the 90-100 FY27 openings, rent with a revenue share (rent +11% in Q2, call) and marketing for the tentpoles: we assume H2 +9% on Rs1,951 cr, which gives FY27E fixed costs +8.59% (was +7%); FY28-29E +6.5% unchanged. The 29% variable share is kept (Q2's Hollywood-heavy mix carries a higher film-hire share: a risk to H2 margins)."
  },
  "capex": [
-  830,
+  800,
   980,
-  1080
+  1100
  ],
  "_capexWhy": "Cash capex plus net new lease liabilities, because lease liabilities sit in the model's net debt (MEDPLUS / ABLBL / BLUEDART treatment). Cash capex Rs333.5 cr (FY25), Rs254.2 cr (FY26: 93 screens opened, 55% of them capital-light); management guides about Rs350 cr for FY27 (cut from Rs400 cr) for 90-100 gross screens plus more renovation. We assume Rs350 / 380 / 400 cr. Net new leases (new leases less liabilities reversed on exits) were Rs231.2 cr in FY25 and Rs385.9 cr in FY26, while lease liabilities fell 4-5% a year; we assume Rs480 / 600 / 680 cr, which keeps the fall at about 4% a year as old leases come up for renewal (leaseBuild).",
  "capexBuild": {
   "_why": "Engine capex = cash capex + net new lease liabilities (checked in PVRINOX.ctx.js).",
   "cash": [
-   350,
+   320,
    380,
-   400
+   420
   ],
   "netNewLeases": [
    480,
@@ -149,7 +152,7 @@
   ],
   "ratePct": 9.46
  },
- "depRateOnGrossBlock": 6.4,
+ "depRateOnGrossBlock": 6.12,
  "_depWhy": "FY26 depreciation and amortisation Rs1,270.4 cr (right-of-use assets Rs801.6 cr, other assets Rs468.8 cr) = 6.7% of the average gross block on Screener (which includes right-of-use assets and goodwill); Q1FY27 Rs314.5 cr (Rs1,258 cr annualised). 6.4% gives FY27E about Rs1,258 cr. The engine never retires assets, so depreciation then rises about 5% a year (Rs1,316 cr and Rs1,381 cr), a little faster than the lease book suggests: a conservative bias in EPS, none in the EV/EBITDA target.",
  "treasuryYield": [
   0,
@@ -157,16 +160,16 @@
   0
  ],
  "otherIncome": [
-  140,
+  125,
   145,
   155
  ],
  "_treasuryWhy": "The model's net treasury is negative (lease liabilities Rs6,020.5 cr and borrowings Rs758.6 cr against Rs596.7 cr of cash and deposits at Mar-2026), so no yield is applied; interest on deposits is in the fixed other income.",
  "_otherIncomeWhy": "Company other income (continuing operations) was Rs183.5 cr in FY26: Rs96.4 cr before Ind AS 116 (interest on deposits and tax refunds, write-backs, miscellaneous) and Rs87.1 cr of Ind AS 116 items (liabilities written back when leases end, interest unwinding on security deposits), which are lumpy (Rs46 cr in Q4FY26, Rs6.0 cr in Q1FY27). Screener's FY26 line (Rs292 cr) also nets the Rs195.2 cr gain on the sale of Zea Maize (4700BC), the Rs48.3 cr Labour Code charge and the discontinued business. Q1FY27 was Rs26.1 cr (Rs20.1 cr + Rs6.0 cr). We assume Rs100 / 105 / 115 cr before Ind AS 116 plus Rs40 cr a year of Ind AS 116 items, and no exceptional items. That is below the trailing twelve months (about Rs165 cr on the same clean basis) because the lease write-backs of H2FY26 are not assumed to repeat and Rs300 cr of cash left in the buyback.",
  "interest": [
-  637,
-  588,
-  558
+  627,
+  578,
+  548
  ],
  "_interestLabel": "Finance cost (mostly lease interest)",
  "_interestWhy": "FY26 Rs732.8 cr = lease interest Rs582.1 cr + interest on borrowings and other Rs150.7 cr; Q1FY27 Rs164.5 cr (Rs141.1 cr + Rs23.4 cr) with gross debt down to Rs550.9 cr at June 2026 from Rs1,490.8 cr at March 2025. Lease interest Rs557 / 538 / 518 cr (9.46% of the average lease liability, leaseBuild); other interest Rs80 / 50 / 40 cr as the remaining term loans are repaid (Motilal Oswal assumes Rs85.5 cr for FY27E).",
@@ -307,5 +310,9 @@
  "otherTreasury": {
   "base": -297.3,
   "_why": "Cash, bank balances and deposits were Rs596.7 cr at Mar-2026 on the company's definition (incl. deposits in other financial assets) against Rs594 cr on Screener (cash Rs592 cr + investments Rs2 cr): +Rs2.7 cr. Less the Rs300 cr paid in the buyback settled on 24-Sep-2026 (Rs299.99 cr before costs). Net: -Rs297.3 cr. Engine side-effect: the same line enters the working-capital ratio (2.4% of revenue without the buyback, 6.9% with it); see gaps in deep.json."
- }
+ },
+ "_depQ2fy27Why": "Q2FY27 depreciation about Rs296 cr (Q1 Rs314.5 cr; Screener): the useful life of projectors and IT equipment was extended, lowering depreciation by Rs35-40 cr a year (CFO, call), and 25 screens closed in H1. 6.12% of the average gross block (was 6.4%) gives FY27E about H1 (about Rs610 cr) plus two quarters at the Q2 run-rate.",
+ "_otherIncomeQ2fy27Why": "Q2FY27 other income Rs34.2 cr (Screener), of which about Rs7 cr was one-off (provision reversals on distribution collections and interest on tax refunds; CFO, call); H1 Rs60.3 cr. FY27E Rs125 cr (was Rs140 cr): H2 at about the Q2 level without the one-off. FY28-29E unchanged.",
+ "_interestQ2fy27Why": "Q2FY27 finance cost about Rs156 cr (Q1 Rs164.5 cr; Screener) as gross debt fell to Rs501 cr at Sep-2026 (Rs758.6 cr at Mar-2026). Lease interest is unchanged (leaseBuild); other interest Rs70 / 40 / 30 cr (was Rs80 / 50 / 40 cr).",
+ "_capexQ2fy27Why": "Capex guidance cut to Rs300-320 cr for FY27 (H1 Rs132 cr) and \"more than Rs350 cr\" for FY28 (CFO, call); openings rise to 150-175 screens a year from FY28, mostly SMART, FOCO and asset-light. Cash capex Rs320 / 380 / 420 cr (was Rs350 / 380 / 400 cr). Net new leases unchanged (lease liabilities fell in H1 as 25 screens closed; the Sep-2026 figure is not in our sources), so the lease roll and the Sep-28E lease add-back in the valuation are unchanged."
 }

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-09-30",
- "_note": "CYIENT forecasts as of 30-Sep-2026 (Q1FY27 results basis). Single-line engine inputs (revenue growth, EBITDA margin) come from the segment build in segBuild, which CYIENT.ctx.js checks against the model. Net profit is attributable (after minorities): the engine has no minority line, so taxRate is 'tax plus minorities'. EPS is per post-buyback share (10.4726 cr; CYIENT.patch.js).",
+ "asOf": "2026-10-23",
+ "_note": "CYIENT forecasts as of 30-Sep-2026 (Q1FY27 results basis). Single-line engine inputs (revenue growth, EBITDA margin) come from the segment build in segBuild, which CYIENT.ctx.js checks against the model. Net profit is attributable (after minorities): the engine has no minority line, so taxRate is 'tax plus minorities'. EPS is per post-buyback share (10.4726 cr; CYIENT.patch.js). Revised 23-Oct-2026 for the Q2FY27 results (22-Oct-2026): each changed driver carries a _q2Why note.",
  "years": [
   "FY27E",
   "FY28E",
@@ -8,29 +8,29 @@
  ],
  "segBuild": {
   "fx": [
-   94.9,
-   96.5,
-   98
+   95.6,
+   97,
+   98.5
   ],
   "detOrganicUsdM": [
-   652,
-   684.6,
-   725.7
+   662,
+   695.1,
+   736.8
   ],
   "taoUsdM": [
-   45,
-   102,
-   114
+   57,
+   106,
+   119
   ],
   "detOrganicMarginPct": [
-   16.6,
-   17.2,
-   17.5
+   17.1,
+   17.5,
+   17.7
   ],
   "taoMarginPct": [
-   19,
-   20,
-   20.5
+   21,
+   21,
+   21.5
   ],
   "detOneOffs": [
    -14,
@@ -38,13 +38,13 @@
    0
   ],
   "dlmRev": [
-   1560,
-   1841,
-   2135
+   1620,
+   1912,
+   2218
   ],
   "dlmMarginPct": [
+   9.3,
    10,
-   10.5,
    10.5
   ],
   "semisUsdM": [
@@ -53,9 +53,9 @@
    118
   ],
   "semisEbitda": [
-   -50,
-   0,
-   57.8
+   -70,
+   -20,
+   46
   ],
   "othersRev": [
    35,
@@ -82,18 +82,23 @@
   "_detMarginWhy": "Organic DET EBITDA 16.1% in FY26 and 16.7% in Q1FY27 (normalised). FY27 16.6% after the H2 wage hike; 17.2% and 17.5% after (EBIT ~13.7-14%), short of management's 15% EBIT exit target for H1FY28 (already deferred once). TAO ~20% EBITDA before acquisition amortisation. FY27 carries Q1's Rs14 cr of M&A costs.",
   "_dlmWhy": "Cyient DLM revenue Rs374 cr in Q1FY27 (+34.5% YoY) on aerospace/defence and medical orders: FY27 +24%, then +18% and +16%. EBITDA margin 10-10.5% (FY26 10.2%, Q1FY27 10.4%).",
   "_semisWhy": "Q1FY27 US$17.9 mn (Kinetic US$10.4 mn from Apr-2026, organic US$7.5 mn); EBITDA -Rs17.6 cr. FY27 US$76 mn, then +25% and +24% (management: 4x by FY31). EBITDA losses narrow to breakeven in FY28 and 5% in FY29; management says breakeven in FY28 (we read that as EBITDA, not profit, given ~US$12 mn a year of Kinetic amortisation and the Kinetic debt).",
-  "_otherWhy": "Others (aerospace tooling, CSSL): small losses after the FY26 tooling impairment. Eliminations: DET's management fees to Cyient Semiconductors (FY26 Rs74.8 cr). Associates: share of Azimuth AI and Infotech HAL losses (FY26 Rs11.3 cr), which Screener nets inside operating profit."
+  "_otherWhy": "Others (aerospace tooling, CSSL): small losses after the FY26 tooling impairment. Eliminations: DET's management fees to Cyient Semiconductors (FY26 Rs74.8 cr). Associates: share of Azimuth AI and Infotech HAL losses (FY26 Rs11.3 cr), which Screener nets inside operating profit.",
+  "_fxQ2Why": "Q2FY27 averaged Rs95.57/US$ (Q1 94.71) and closed Sep-2026 at Rs95.97: H1 average 95.1, H2 ~96.1, so FY27E 95.6 (was 94.9); ~1.5% a year depreciation after (97.0 / 98.5, were 96.5 / 98.0).",
+  "_detQ2Why": "Organic DET Q2FY27 US$164.5 mn (+1.6% QoQ, +0.4% YoY cc) vs our ~US$161 mn: the war-related pauses reversed faster than expected (CEO), T&M +4.5% QoQ cc, record Q2 order intake US$158.4 mn (+21% YoY), a EUR50 mn-a-year framework agreement outside order intake ramping from H2. We assume Q3/Q4 US$166.5 / 168.5 mn (management: confident on organic H2 growth; Q3 recovers Q2 summer holidays): FY27E US$662 mn (was 652), FY28-29E growth unchanged at +5% / +6%. TAO: US$9.6 mn in its first month (Sep); CFO: run-rate close to US$100 mn a year, US$100-110 mn over the next 12 months, cautioning against extrapolating one month. FY27E US$57 mn (Sep 9.6 + ~US$7.9 mn a month), FY28E US$106 mn, FY29E US$119 mn (+12%); were 45 / 102 / 114.",
+  "_detMarginQ2Why": "DET EBITDA 17.8% in Q2FY27 (EBIT 14.2%, a ten-quarter high) on cost optimisation and billing days; organic ~17.6% after TAO at ~21%. Wage hikes in Q3 and Q4 in two equal steps; the CFO expects cost optimisation to hold margins at current levels. We assume ~17.2% organic in H2 (some slippage): FY27E 17.1% (was 16.6%), FY28E 17.5% (17.2%), FY29E 17.7% (17.5%), still short of the 15% DET EBIT target for H1FY28. TAO: CFO says its EBITDA margin is \"much higher\" than DET and its EBIT, after acquisition amortisation and interest, close to DET: 21% / 21% / 21.5% (were 19 / 20 / 20.5).",
+  "_dlmQ2Why": "Cyient DLM Q2FY27 (results 15-Oct-2026): revenue Rs393.1 cr (+26.5% YoY), EBITDA Rs34.2 cr (8.7%, -135 bp YoY) on sales and capability spending; H1 revenue +30.2%, EBITDA margin 9.6%; record order book Rs2,814 cr, book-to-bill 1.6x. Its CEO guides FY27 EBITDA margin at 9-10% (\"close to around 9%\") and double digits from FY28, and H2 growth above 30%. We model H2 +27%: FY27E Rs1,620 cr (was 1,560), then +18% / +16%; margin 9.3% / 10.0% / 10.5% (were 10 / 10.5 / 10.5).",
+  "_semisQ2Why": "Semiconductors Q2FY27: revenue US$19.3 mn (+8% QoQ; Kinetic US$11.9 mn), EBITDA -Rs17.8 cr (H1 -Rs35.4 cr vs our FY27E -Rs50 cr). Management: tight foundry supply and higher wafer and memory costs weigh on margins near term and growth may soften in coming quarters; breakeven still in FY28 but possibly \"deferred a quarter or two\". Revenue kept (US$76 / 95 / 118 mn: H2 flat on Q2); EBITDA -Rs70 cr in FY27E, -Rs20 cr in FY28E (breakeven reached late in the year) and 4% of revenue in FY29E (was -50 / 0 / 5%)."
  },
  "revenueGrowth": [
-  21.85,
-  16.37,
-  11.34
+  26.31,
+  15.04,
+  11.39
  ],
  "_revenueWhy": "Sum of the segment build (segBuild): FY27E Rs8,856 cr (+21.8%: TAO and Kinetic add ~Rs820 cr, organic DET is flat in dollars), FY28E Rs10,306 cr, FY29E Rs11,474 cr.",
  "ebitdaMargin": [
-  13.37,
-  14.68,
-  15.21
+  13.59,
+  14.71,
+  15.35
  ],
  "_marginWhy": "Sum of segment EBITDA (segBuild) less associates, on Screener's operating-profit basis (FY26 12.4%, which includes the Rs27.8 cr tooling impairment and the Rs8 cr Kinetic deal cost; 12.8% without them). FY27E 13.4% (semiconductor losses -Rs50 cr), FY28E 14.7%, FY29E 15.2%.",
  "capex": [
@@ -107,24 +112,24 @@
  "treasuryYield": 6.5,
  "_treasuryWhy": "Q1FY27 DET income from investments Rs26.5 cr on ~Rs1,650 cr of cash = 6.4% a year; FY26 group interest, MF and fair-value income Rs113 cr on ~Rs1,800 cr = 6.3%. Applied by the engine to opening net treasury (cash + investments - all borrowings incl. leases).",
  "otherIncome": [
-  -53,
-  104.7,
-  90.8
+  -58,
+  139.6,
+  126.6
  ],
- "_otherIncomeWhy": "Non-treasury parts of other income (CYIENT.build.js; see oiBuild._why): FY27E -53, FY28E +104.7, FY29E +90.8 Rs cr on top of the engine's 6.5% on opening net treasury.",
+ "_otherIncomeWhy": "Non-treasury parts of other income (CYIENT.build.js; see oiBuild._why): FY27E -58, FY28E +139.6, FY29E +126.6 Rs cr on top of the engine's 6.5% on opening net treasury.",
  "interest": [
-  110,
-  105,
-  85
+  145,
+  150,
+  130
  ],
  "_interestLabel": "Finance cost (incl. leases and acquisition debt)",
  "_interestWhy": "FY26 Rs61 cr (leases, DLM working capital). Q1FY27 Rs21.7 cr after the Kinetic loan (~Rs690 cr of Singapore-dollar debt at under 3%). TAO adds ~US$100 mn of USD debt at SOFR plus a spread (~5%) from Sep-2026 plus unwinding of the earn-out liability: FY27E Rs110 cr; FY28E Rs105 cr and FY29E Rs85 cr as debt is repaid from cash flow (gross debt Rs2,070 cr at Mar-27E, Rs1,800 cr at Mar-28E; management: DET leverage at most 0.5x).",
  "taxRate": [
-  36.28,
-  33.7,
-  32.34
+  38.69,
+  35.05,
+  33.6
  ],
- "_taxWhy": "Tax plus minorities (engine workaround: no minority line), from taxBuild: FY27E 36.3% (tax Rs244 cr + minorities Rs33 cr on PBT Rs764 cr); FY28E 33.7% (tax Rs316 cr + minorities Rs47 cr on PBT Rs1078 cr); FY29E 32.3% (tax Rs354 cr + minorities Rs59 cr on PBT Rs1277 cr).",
+ "_taxWhy": "Tax plus minorities (engine workaround: no minority line), from taxBuild: FY27E 38.7% (tax Rs270 cr + minorities Rs34 cr on PBT Rs787 cr); FY28E 35% (tax Rs344 cr + minorities Rs44 cr on PBT Rs1108 cr); FY29E 33.6% (tax Rs386 cr + minorities Rs60 cr on PBT Rs1329 cr).",
  "payout": [
   191,
   45,
@@ -180,11 +185,12 @@
       0.5
      ],
      "multiple": {
-      "base": 18.34,
-      "bull": 22.8,
-      "bear": 14.32
+      "base": 18.39,
+      "bull": 23.1,
+      "bear": 14.02
      },
-     "why": "How the street values Cyient: a sum of the parts (7 of the 8 brokers that disclose a method, Jul-Aug 2026): DET services on 9-12x FY28E P/E (Choice 10x, Nuvama and Antique 11x, PL and Emkay 12x, MOSL 9x) plus the Cyient DLM stake at market value less 15-30%; only Choice, Arihant and Nuvama value the semiconductor unit. Ours, on the house rule (PLAYBOOK §4/§7c; Cyient is outside the IT set): (1) services: own median one-year-forward P/E since Apr-2021 22.0x on EPS before exceptional items (58 points; 23.3x reported; no trough years) x the nine IT peers' five-year move (-31.30%) = 15.1x, rounded to 15x, on Sep-28E services EPS Rs73.2 (consolidated Rs75.4 less Rs5.7 of Cyient DLM profit and plus Rs3.4 of semiconductor losses) = Rs1097; (2) Cyient DLM: 52.11% x Rs914.1 x 7.934 cr shares less 20% = Rs3,023 cr = Rs289/share; (3) semiconductors: minus the present value of losses to breakeven (Rs38 cr) = Rs-3.7/share. Total Rs1382 = 18.34x consolidated Sep-28E EPS. Bull/bear: services at the 75th/25th percentile (29.4x / 14.5x) x the factor = 20x / 10x on scenario EPS, the same DLM and semiconductor values. FLAG (1-Dec decision): two regime breaks, shown as rows: ex-DLM services multiple since the Jul-2023 DLM listing 25.8x x its factor -31.2% = 18x; post-reset window from Feb-2025 25.1x x -28.0% = 18x. Other rows: last six months 12x; ER&D factor (-41.9%) 13x. Set by CYIENT.val.js."
+     "why": "Q2FY27 update (23-Oct-2026): multiples 18.39x / 23.1x / 14.02x from the same sum of the parts on revised estimates, with the Cyient DLM stake at the 23-Oct-2026 close of Rs753.50 (see _q2Why). Initiation derivation: How the street values Cyient: a sum of the parts (7 of the 8 brokers that disclose a method, Jul-Aug 2026): DET services on 9-12x FY28E P/E (Choice 10x, Nuvama and Antique 11x, PL and Emkay 12x, MOSL 9x) plus the Cyient DLM stake at market value less 15-30%; only Choice, Arihant and Nuvama value the semiconductor unit. Ours, on the house rule (PLAYBOOK §4/§7c; Cyient is outside the IT set): (1) services: own median one-year-forward P/E since Apr-2021 22.0x on EPS before exceptional items (58 points; 23.3x reported; no trough years) x the nine IT peers' five-year move (-31.30%) = 15.1x, rounded to 15x, on Sep-28E services EPS Rs73.2 (consolidated Rs75.4 less Rs5.7 of Cyient DLM profit and plus Rs3.4 of semiconductor losses) = Rs1097; (2) Cyient DLM: 52.11% x Rs914.1 x 7.934 cr shares less 20% = Rs3,023 cr = Rs289/share; (3) semiconductors: minus the present value of losses to breakeven (Rs38 cr) = Rs-3.7/share. Total Rs1382 = 18.34x consolidated Sep-28E EPS. Bull/bear: services at the 75th/25th percentile (29.4x / 14.5x) x the factor = 20x / 10x on scenario EPS, the same DLM and semiconductor values. FLAG (1-Dec decision): two regime breaks, shown as rows: ex-DLM services multiple since the Jul-2023 DLM listing 25.8x x its factor -31.2% = 18x; post-reset window from Feb-2025 25.1x x -28.0% = 18x. Other rows: last six months 12x; ER&D factor (-41.9%) 13x. Set by CYIENT.val.js.",
+     "_q2Why": "Q2FY27 update (23-Oct-2026): method and services multiple unchanged (15x Sep-28E services EPS; bull/bear 20x / 10x, derived at initiation). Services EPS Rs78.5 (consolidated Rs76.5 less Rs5.8 of Cyient DLM profit plus Rs7.8 of semiconductor losses) x 15 = Rs1178; Cyient DLM stake re-marked to the 23-Oct-2026 NSE close of Rs753.50 (was Rs914.1 on 30-Sep): 52.11% x 7.934 cr shares less 20% = Rs2,492 cr = Rs238/share (was Rs289); semiconductors minus the present value of losses to FY29E (Rs100 cr) = Rs-9.6/share (was Rs-3.7). Total Rs1406 = 18.39x consolidated Sep-28E EPS (was 18.34x). Bull Rs2008, bear Rs868."
     },
     {
      "key": "ev",
@@ -217,8 +223,8 @@
  "oiBuild": {
   "grossDebtOpen": [
    431,
-   2070,
-   1800
+   2650,
+   2380
   ],
   "buybackForgone": [
    -33,
@@ -226,27 +232,28 @@
    0
   ],
   "taoCash": [
-   -7,
+   -25,
    0,
    0
   ],
   "fxHedge": [
-   -45,
+   -50,
    0,
    0
   ],
   "misc": [
-   4,
+   22,
    4,
    4
   ],
-  "_why": "Other income from parts (CYIENT.build.js): (1) the engine yield on opening net treasury (cash + investments - all borrowings); (2) the same 6.5% on the cash Cyient carries alongside its gross debt (gross cash = gross debt + net treasury when net is negative), since interest on that debt is in the finance-cost line; (3) FY27E: Rs720 cr buyback paid mid-July (-Rs33 cr) and ~US$20 mn of TAO paid in cash from Sep (-Rs7 cr); (4) forward-contract and FX losses: Q1FY27 DET -Rs23.4 cr (realised forwards -Rs16.1 cr, unrealised FX -Rs7.3 cr) and ~-Rs22 cr more as hedges booked at lower rupee rates roll off; none assumed after FY27; (5) miscellaneous income ~Rs4 cr (FY26 Rs4.3 cr)."
+  "_why": "Other income from parts (CYIENT.build.js): (1) the engine yield on opening net treasury (cash + investments - all borrowings); (2) the same 6.5% on the cash Cyient carries alongside its gross debt (gross cash = gross debt + net treasury when net is negative), since interest on that debt is in the finance-cost line; (3) FY27E: Rs720 cr buyback paid mid-July (-Rs33 cr) and ~US$20 mn of TAO paid in cash from Sep (-Rs7 cr); (4) forward-contract and FX losses: Q1FY27 DET -Rs23.4 cr (realised forwards -Rs16.1 cr, unrealised FX -Rs7.3 cr) and ~-Rs22 cr more as hedges booked at lower rupee rates roll off; none assumed after FY27; (5) miscellaneous income ~Rs4 cr (FY26 Rs4.3 cr).",
+  "_q2Why": "Q2FY27 group other income Rs8.5 cr (H1 Rs15.4 cr): DET -Rs7.8 cr (forward-contract and FX losses -Rs17.5 cr; income from investments Rs8.5 cr, down from Rs26.5 cr after the buyback and, per the CFO, a fair-value change on the TAO earn-out liability) and Cyient DLM's Rs18.2 cr one-off earn-out reversal. FY27E: hedge and FX losses -Rs50 cr (was -45; hedge book ~US$70 mn at Rs95.6), TAO cash and earn-out fair-value change -Rs25 cr (was -7), misc incl. the DLM reversal +Rs22 cr (was +4), giving FY27E other income ~Rs42 cr. Gross debt incl. leases Mar-27E Rs2,650 cr and Mar-28E Rs2,380 cr (were 2,070 / 1,800): Sep-2026 borrowings were Rs2,759 cr and gross cash and investments ~Rs1,860 cr, so the cash held alongside the debt (and its income) is higher too."
  },
  "taxBuild": {
   "semisPbt": [
-   -114,
-   -66,
-   -9.2
+   -170,
+   -117,
+   -54
   ],
   "othersPbt": [
    -10,
@@ -259,18 +266,22 @@
    -8
   ],
   "dlmPbt": [
-   108,
-   139.3,
-   165.2
+   121,
+   137.2,
+   173.9
   ],
-  "detEtr": 27.5,
+  "detEtr": 28,
   "dlmEtr": 25.2,
   "dlmMinorityPct": 47.88,
   "semisMi": [
-   6,
-   3,
-   0
+   9,
+   5,
+   2
   ],
-  "_why": "Tax plus minorities from segment PBT: DET at 27.5% (FY27 guide 27-28%; Q1FY27 29.2%); Cyient DLM at 25.2% with 47.88% of its profit to minorities; semiconductor losses get no tax credit (Kinetic and EAAA minorities absorb ~Rs6/3/0 cr of them); tooling and associates untaxed. Semiconductor PBT = EBITDA - D&A (~Rs43-50 cr incl. Kinetic amortisation) - Kinetic loan interest (~Rs20 cr)."
- }
+  "_why": "Tax plus minorities from segment PBT: DET at 27.5% (FY27 guide 27-28%; Q1FY27 29.2%); Cyient DLM at 25.2% with 47.88% of its profit to minorities; semiconductor losses get no tax credit (Kinetic and EAAA minorities absorb ~Rs6/3/0 cr of them); tooling and associates untaxed. Semiconductor PBT = EBITDA - D&A (~Rs43-50 cr incl. Kinetic amortisation) - Kinetic loan interest (~Rs20 cr).",
+  "_q2Why": "DET tax rate 28.3% in Q2FY27; CFO expects ~28% for the rest of FY27: 28% (was 27.5%). Semiconductor loss after tax Rs36.2 cr in Q1 and Rs47.4 cr in Q2 (EBIT -Rs28.4 / -30.0 cr: interest and other items ~Rs25 cr in H1, ~Rs50 cr a year): FY27E -Rs170 cr, FY28E -Rs117 cr (EBITDA -20, D&A ~52, other ~45), FY29E -Rs54 cr (were -114 / -66 / -9.2); minorities absorb Rs9 / 5 / 2 cr (H1 Rs4.3 cr). Cyient DLM PBT Rs121 cr in FY27E incl. the Rs18.2 cr earn-out reversal, Rs137 cr and Rs174 cr after (EBITDA changes above; were 108 / 139.3 / 165.2)."
+ },
+ "_interestQ2Why": "Finance cost Rs37.3 cr in Q2FY27 (Q1 Rs21.7 cr) with only one month of the TAO loan (US$120 mn, SOFR-linked, swapped, five years: CEO); semiconductor and other finance costs rose ~Rs9 cr QoQ. Borrowings incl. leases were Rs2,759 cr at Sep-2026, above the Rs2,070 cr we had for Mar-27E. H2 ~Rs44 cr a quarter: FY27E Rs145 cr (was 110), FY28E Rs150 cr (105), FY29E Rs130 cr (85) as debt and the earn-out liability run down.",
+ "_revenueQ2Why": "Sum of the revised segment build: FY27E Rs9,180 cr, FY28E Rs10,561 cr, FY29E Rs11,764 cr (were 8,856 / 10,306 / 11,474).",
+ "_marginQ2Why": "Sum of revised segment EBITDA less associates: FY27E 13.6%, FY28E 14.7%, FY29E 15.3% (were 13.4 / 14.7 / 15.2%)."
 }

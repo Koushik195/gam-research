@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'CGPOWER', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'CGPOWER.json');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('CGPOWER: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./CGPOWER.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js CGPOWER, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

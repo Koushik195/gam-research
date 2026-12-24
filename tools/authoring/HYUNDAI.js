@@ -108,6 +108,9 @@ const statementNotes = {};
 module.exports = { financials, capital, balance, ownershipBase, statements, statementNotes, RD };
 
 if (require.main === module) {
+  // As-of guard (as in TCS.js): after the 30-Sep-2026 initiation, results updates move assumptions.asOf; the
+  // initiation text and its derived multiples stay as published (tools/publish.js runs this file on every publish).
+  if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('HYUNDAI: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
   require('./HYUNDAI.mult').syncMult();
   const B = fs.existsSync(path.join(__dirname, 'HYUNDAI.research.js')) ? require('./HYUNDAI.research') : null;
   const report = {

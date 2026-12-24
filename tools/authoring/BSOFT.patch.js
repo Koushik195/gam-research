@@ -12,7 +12,17 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'BSOFT', 'screener.json');
 const SHARES_ASOF = 27.9506; // crore
 
+// Q2FY27 update (29-Oct-2026): Screener's stored price series is weekly (23-Oct, 30-Oct). The 29-Oct-2026 close of
+// Rs342.50 is from Screener's daily series (api/company/1826/chart, days=180, fetched 22-Dec-2026); inserted so a
+// model as of 29-Oct prices on that day (ADANIENT/HDFCBANK.patch.js precedent).
+const DAILY = [['2026-10-29', 342.5]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'BSOFT.patch.js: Market Cap set to 27.9506 cr shares (AR FY26, 31-Mar-2026) x Current Price. Net Profit unchanged (no minorities). Original below.', fetchedAt: S.fetchedAt };
   const top = S.topRatios || {}, num = s => Number(String(s || '').replace(/[^0-9.\-]/g, ''));

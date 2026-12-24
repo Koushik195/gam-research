@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-16",
  "_note": "GAM Research forecast drivers for Eicher Motors (consolidated, Rs crore). Consolidated revenue and EBITDA are Royal Enfield only (motorcycles, spares, accessories, apparel, services; India plus the international subsidiaries). VE Commercial Vehicles (VECV, Eicher 54.4%, joint control with Volvo) is a joint venture accounted for by the equity method: none of its revenue or EBITDA is consolidated and Eicher books 54.4% of VECV's profit as one line ('share of profit of joint venture'), which Screener adds to other income. So the model is: RE volume x revenue per motorcycle (engine volume path; the domestic / international / allied build is in `build` and is checked against model revenue in tools/authoring/EICHERMOT.ctx.js) and VECV volume x realisation -> EBITDA -> PAT -> 54.4% share (block `vecv`), which enters `otherIncome`. Volumes are on the company's financial-statement basis (FY26 1,227,977 = domestic 1,107,343 + international 120,634), which differs slightly from the monthly sales releases (FY26 1,238,659) because CKD exports are counted differently. Screener's Net Profit equals Profit for EPS (no minorities), so no patchRaw. Valued on a sum of the parts (RE P/E + VECV P/E) as the street does; the engine carries the SOTP as an implied P/E on consolidated Sep-28E EPS (tools/authoring/EICHERMOT.sotp.js writes it).",
  "years": [
   "FY27E",
@@ -9,22 +9,23 @@
  "volume": {
   "base": 1227977,
   "growth": [
-   15.8,
+   17.62,
    10,
-   8.79
+   8.81
   ],
-  "_why": "Royal Enfield motorcycles, financial-statement basis (FY26 1,227,977, +22.4%). FY27E +15.8% to 1.422 mn: Q1FY27 332,940 (+27.4%; domestic 301,174 +32%, international 31,766 -2%); monthly releases show Jul +34% and Aug +11% (Apr-Aug 575,138, +23%; domestic +28%, exports -9%). We assume domestic +12% for Sep-Mar against the GST-boosted base of FY26 (domestic Sep-Mar FY26 ~699k) -> domestic FY27E 1.304 mn (+17.8%); international -2% to 118k (US tariffs, weak Europe and APAC; Brazil and LatAm strong). Capacity is not the limit: 1.5 mn annualised since late Jul-2026, a further module from Oct-2026, 2.0 mn at Cheyyar by Q2FY28. FY28E +10% (domestic +10% as the GST step-up laps; international +10% on Brazil CKD and a low base) and FY29E +8.8% (domestic +8.5%, international +12%). Brokers: FY27E 1.42-1.43 mn (PL, MOSL, ICICI Direct; monthly basis), FY28E 1.59-1.60 mn."
+  "_why": "Royal Enfield motorcycles, financial-statement basis (FY26 1,227,977, +22.4%). FY27E +15.8% to 1.422 mn: Q1FY27 332,940 (+27.4%; domestic 301,174 +32%, international 31,766 -2%); monthly releases show Jul +34% and Aug +11% (Apr-Aug 575,138, +23%; domestic +28%, exports -9%). We assume domestic +12% for Sep-Mar against the GST-boosted base of FY26 (domestic Sep-Mar FY26 ~699k) -> domestic FY27E 1.304 mn (+17.8%); international -2% to 118k (US tariffs, weak Europe and APAC; Brazil and LatAm strong). Capacity is not the limit: 1.5 mn annualised since late Jul-2026, a further module from Oct-2026, 2.0 mn at Cheyyar by Q2FY28. FY28E +10% (domestic +10% as the GST step-up laps; international +10% on Brazil CKD and a low base) and FY29E +8.8% (domestic +8.5%, international +12%). Brokers: FY27E 1.42-1.43 mn (PL, MOSL, ICICI Direct; monthly basis), FY28E 1.59-1.60 mn.",
+  "_q2Why": "Q2FY27 (16-Nov-2026): Q2 sales 376,722 (+15.2%, record; domestic +16%, exports +12.3%), H1 +20.6%. Bookings and enquiries +20-21% YoY and post-festive enquiries back to double digits (call, 13-Nov-2026); capacity goes to ~1.65 mn now and ~1.8 mn from Jan-2027 (Cheyyar module 2 brought forward to Q4FY27). FY27E raised to +17.6% (was +15.8%): domestic +19% (was +17.8%), international +5% (was -2%; Q1 -2%, Q2 +12%). FY28-29E unchanged."
  },
  "revPerUnitGrowth": [
-  2.24,
-  2.38,
-  2.29
+  2.43,
+  2.37,
+  2.28
  ],
  "_revPerUnitWhy": "Revenue per motorcycle = consolidated revenue / RE volume (FY26 Rs190,621; FY25 Rs188,158). Built in `build`: motorcycle realisation +2% a year (FY26 Rs162,440 = two-wheeler revenue Rs19,947 cr / volume; price rises of 0.85% in Jan-2026 and 1.75% on most 350cc models in Apr-2026, against a lower share of higher-priced international and >350cc bikes) plus allied revenue (spares, accessories, apparel, warranties, after-sales services, export incentives: Rs3,460 cr in FY26, +21.6%) growing +20% / +15% / +13%. Q1FY27 revenue per unit was Rs199,207 (+3.2% YoY) on a 15.3% international revenue share; H2 is domestic-heavy (festive), so the full year is lower.",
  "ebitdaMargin": [
-  24.2,
-  24.8,
-  25
+  23.8,
+  24.4,
+  24.7
  ],
  "_marginWhy": "EBITDA margin (Screener basis, before other income and JV share): 26.2% FY24, 25.0% FY25, 24.7% FY26, 24.0% in Q1FY27 (gross margin 41.5%, -270bp YoY: a 4-4.5% commodity and process-cost hit, offset 1.2% by the April price rise, 0.4% value engineering and lower marketing). FY27E 24.2%: commodities 'softening' (management, Jul-2026) but marketing is being ramped up again in the 125th year, Flying Flea (EV) start-up costs and new stores. FY28E 24.8% and FY29E 25.0%: operating leverage at Cheyyar, value engineering on the J-platform, commodities normal. We do not return to FY24's 26.2%: management now prioritises volume over margin (MOSL), and >350cc mix (higher margin) has not recovered. Street: FY27E 24.3-24.6%, FY28E 25.2-25.5%.",
  "capex": [
@@ -46,9 +47,9 @@
  ],
  "_treasuryWhy": "Engine workaround: Screener's 'investments' (Rs17,496 cr at Mar-26) include Rs3,723 cr carrying value of VECV (equity method) and Rs181 cr of strategic equity (Stark Future, Flamesun) that earn no interest, and the engine adds the whole VECV profit share to cash every year. The yield is set so that treasury income equals ~6.5% of the true average treasury (Mar-26: cash Rs256 cr + debt funds and bonds Rs13,591 cr + deposits Rs5,921 cr + bill discounting Rs451 cr - borrowings Rs514 cr = Rs19,705 cr). FY26 treasury income: interest Rs474 cr + fund gains Rs746 cr = Rs1,219 cr, 6.5% of average gross treasury. The build and reconciliation are in EICHERMOT.ctx.js.",
  "otherIncome": [
-  938,
-  1077,
-  1204
+  1022,
+  1157,
+  1277
  ],
  "_otherIncomeWhy": "Non-treasury other income = Eicher's 54.4% share of VECV profit (Rs838 / 967 / 1,084 cr, block `vecv`) + recurring items (facilitation income Rs69 cr, grants, write-backs, misc.: Rs100 / 110 / 120 cr). Exchange gains (Rs140 cr in FY26) are not forecast. FY26: other income Rs1,487 cr + VECV share Rs798 cr = Rs2,284 cr (Screener Rs2,225 cr after Rs57 cr exceptional items); TTM to Jun-26 Rs2,315 cr.",
  "interest": [
@@ -81,17 +82,17 @@
    "revenue": 23407.56
   },
   "domesticGrowth": [
-   17.76,
+   19,
    10,
    8.5
   ],
   "internationalGrowth": [
-   -2.18,
+   5,
    10,
    12
   ],
   "motoRealisationGrowth": [
-   2,
+   2.5,
    2,
    2
   ],
@@ -120,7 +121,7 @@
    "eicherShare": 797.8
   },
   "volumeGrowth": [
-   10,
+   16,
    6,
    6
   ],
@@ -130,8 +131,8 @@
    2.5
   ],
   "ebitdaMargin": [
-   8.6,
-   9,
+   8.8,
+   9.1,
    9.2
   ],
   "dep": [
@@ -154,7 +155,8 @@
    25.2,
    25.2
   ],
-  "_why": "Volume: Q1FY27 24,815 (+14.8%; HD trucks +15.2%, LMD +16.1%, SCV Pro X 1,041, buses +2%); FY26 103,404 (+14.7% vs industry +13%) helped by the Sep-2025 GST cut on trucks and buses (28% to 18%), so H2FY27 faces a high base. FY27E +10% (PARIVARTAN NCR replacement scheme, SCV ramp-up), FY28-29E +6% (mid-cycle). Realisation +1.5% in FY27 (2% price rise in Apr-2026, diluted by small trucks), then +2.5%. EBITDA margin 8.2% in Q1FY27 (commodities), 9.2% in FY26 (our basis): 8.6% / 9.0% / 9.2%. Street FY27E PAT Rs1,475-1,528 cr (MOSL, PL); ICICI Direct FY28E Rs1,730 cr."
+  "_why": "Volume: Q1FY27 24,815 (+14.8%; HD trucks +15.2%, LMD +16.1%, SCV Pro X 1,041, buses +2%); FY26 103,404 (+14.7% vs industry +13%) helped by the Sep-2025 GST cut on trucks and buses (28% to 18%), so H2FY27 faces a high base. FY27E +10% (PARIVARTAN NCR replacement scheme, SCV ramp-up), FY28-29E +6% (mid-cycle). Realisation +1.5% in FY27 (2% price rise in Apr-2026, diluted by small trucks), then +2.5%. EBITDA margin 8.2% in Q1FY27 (commodities), 9.2% in FY26 (our basis): 8.6% / 9.0% / 9.2%. Street FY27E PAT Rs1,475-1,528 cr (MOSL, PL); ICICI Direct FY28E Rs1,730 cr.",
+  "_q2Why": "Q2FY27: VECV volume 28,071 (+28.2%), revenue Rs7,569 cr (+24%), EBITDA Rs588 cr (+23%, margin ~7.8%), PAT Rs342 cr (+37%); Eicher share Rs186 cr (Q2FY26 Rs135 cr), H1 Rs354 cr. FY27E volume +16% (was +10%; H1 +21.5%, H2 faces the GST-boosted base); EBITDA margin 8.8% / 9.1% / 9.2% (was 8.6 / 9.0 / 9.2: H1 8.1%, H2 seasonally stronger, scale). Eicher share Rs922 / 1,047 / 1,157 cr (was 838 / 967 / 1,084)."
  },
  "dcf": {
   "rf": 6.5,
@@ -220,11 +222,12 @@
       0.5
      ],
      "multiple": {
-      "base": 22.53,
-      "bull": 24.06,
-      "bear": 20.52
+      "base": 22.47,
+      "bull": 24,
+      "bear": 20.46
      },
-     "why": "How the street values Eicher: a sum of the parts, Royal Enfield on P/E and VECV on P/E or EV/EBITDA. Royal Enfield: its own one-year-forward P/E median since Apr-2021 with VECV stripped out, cut by the auto-OEM sector de-rating; VECV: Ashok Leyland's forward P/E median (the closest listed CV maker) cut by the same de-rating. The engine has no P/E-based SOTP, so the SOTP value is carried as an implied multiple of consolidated Sep-28E EPS (written by tools/authoring/EICHERMOT.sotp.js)."
+     "why": "How the street values Eicher: a sum of the parts, Royal Enfield on P/E and VECV on P/E or EV/EBITDA. Royal Enfield: its own one-year-forward P/E median since Apr-2021 with VECV stripped out, cut by the auto-OEM sector de-rating; VECV: Ashok Leyland's forward P/E median (the closest listed CV maker) cut by the same de-rating. The engine has no P/E-based SOTP, so the SOTP value is carried as an implied multiple of consolidated Sep-28E EPS (written by tools/authoring/EICHERMOT.sotp.js).",
+     "_q2Why": "Q2FY27 (16-Nov-2026): SOTP multiples unchanged (RE 23.5x, VECV 16.5x Sep-28E; bull 25x/17.5x, bear 21.5x/15.5x). The implied consolidated P/E moves only because VECV is a larger share of Sep-28E EPS. Re-running the house derivation on prices to 16-Nov gives RE 23x / VECV 15.5x; we keep the initiation multiples, since a seven-week price move is not new evidence."
     },
     {
      "key": "ev",
@@ -253,5 +256,8 @@
     }
    ]
   }
- }
+ },
+ "_q2RevPerUnitWhy": "Q2FY27: motorcycle realisation growth raised to +2.5% for FY27E (was +2%): consolidated revenue per unit +4.4% YoY in Q2 (Rs197,000 vs Rs188,700, monthly-release volumes), a further ~0.7% price rise in Oct-2026, allied +20% kept. FY27E revenue Rs28,202 cr (was Rs27,714 cr).",
+ "_q2MarginWhy": "Q2FY27: EBITDA margin 23.7% (-79bp YoY, -27bp QoQ; our path ~24.3%). Raw-material cost +24.7% vs revenue +20.3%; only ~50% of the commodity hit (aluminium, steel, currency) is covered by price rises and the Oct-2026 ~0.7% rise does not offset it fully; management gives no margin guidance and targets absolute profit and growth (call, 13-Nov-2026). FY27E 23.8% (was 24.2%; H2 ~23.75%), FY28E 24.4% (was 24.8%), FY29E 24.7% (was 25.0%).",
+ "_q2OtherIncomeWhy": "Q2FY27: other income = new VECV share (Rs922 / 1,047 / 1,157 cr) + recurring items Rs100 / 110 / 120 cr (unchanged)."
 }

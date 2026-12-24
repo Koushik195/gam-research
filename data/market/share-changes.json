@@ -1,0 +1,9 @@
+{
+  "_note": "Bonus issues and splits since our reports, for the live list pages only (src/live-market.js). factor = shares after / shares before. A published target dated before exDate is divided by the factor before it is compared with a later price; Screener per-share inputs fetched before exDate are restated the same way. Reports themselves are not changed. Add a line whenever `node src/live-market.js` flags a stock.",
+  "changes": [
+    { "symbol": "JSWDULUX", "exDate": "2026-10-22", "factor": 10, "what": "1:10 split (face value ₹10 to ₹1)", "source": "Record date 22-Oct-2026 (company notice to the exchange, 22-Sep-2026); NSE close ₹3,079 on 30-Sep vs ₹264.40 on 30-Oct" },
+    { "symbol": "CONCORDBIO", "exDate": "2026-11-04", "factor": 2, "what": "1:1 bonus", "source": "NSE bhavcopy: ₹1,227.90 on 3-Nov, ₹655.50 on 4-Nov; tools/authoring/CONCORDBIO.patch.js" },
+    { "symbol": "TECHM", "exDate": "2026-11-30", "factor": 2, "what": "1:1 bonus", "source": "Record date 30-Nov-2026; NSE bhavcopy: ₹1,813.90 on 27-Nov, ₹950.50 on 30-Nov" },
+    { "symbol": "CHOICEIN", "exDate": "2026-12-18", "factor": 2, "what": "1:1 bonus", "source": "Record and ex-date 18-Dec-2026; NSE bhavcopy: ₹773.25 on 17-Dec, ₹390.75 on 18-Dec" }
+  ]
+}

@@ -403,7 +403,12 @@ async function load() {
   pdf.href = `/api/pdf/${encodeURIComponent(SYMBOL)}`;
   pdf.onclick = () => { pdf.textContent = '⏳ Preparing PDF…'; setTimeout(() => (pdf.textContent = '⬇ Download PDF'), 25000); };
   const r = await fetch(`/api/model/${encodeURIComponent(SYMBOL)}`);
-  const M = await r.json();
+  let M = await r.json();
+  // After a results update the live model carries the revised forecasts; the initiation is shown as published, from the
+  // model frozen at its as-of date (public/frozen/<SYM>.json, saved before the update). Added by Team B, 22-Dec-2026.
+  if (r.ok && M.research?.updates?.length) {
+    try { const f = await fetch(`/static/frozen/${encodeURIComponent(SYMBOL)}.json`); if (f.ok) { const F = await f.json(); F.research.updates = M.research.updates; M = F; } } catch (e) { /* fall back to the live model */ }
+  }
   if (!r.ok) { document.getElementById('app').innerHTML = `<div class="loading">Couldn't build ${esc(SYMBOL)}: ${esc(M.error)}</div>`; return; }
   if (!M.research?.initiation || !M.forecast) { document.getElementById('app').innerHTML = `<div class="loading"><h2 style="font-family:Georgia,serif;color:#0d1f44;font-weight:normal">${esc(M.meta.name)}</h2><p>GAM Research has not yet published an initiating-coverage report on this company.</p><p><a class="btn primary" href="/">← Back to coverage list</a></p></div>`; return; }
   render(M);

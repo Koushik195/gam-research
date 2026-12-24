@@ -7,6 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'VBL', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('VBL: model is past the initiation as-of; initiation.json and the multiples left unchanged (frozen).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keep = SCR.periods.map(p => /^Dec 20(1[6-9]|2[0-5])$/.test(p));
 const RL = SCR.periods.filter((_, i) => keep[i]).map(p => 'CY' + p.slice(-2)), RR = k => SCR.rows[k].filter((_, i) => keep[i]);

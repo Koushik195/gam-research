@@ -2,6 +2,9 @@
 // Part A (this file): chapters built on reported financials (Screener consolidated, Net Profit on the attributable basis
 // via EIDPARRY.patch.js; EID standalone from the FY26 annual report). Part B (EIDPARRY.research.js, merging
 // EIDPARRY.part2-6.js) adds the research chapters. Usage: node tools/authoring/EIDPARRY.js
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/EIDPARRY.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'EIDPARRY', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('EIDPARRY: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./EIDPARRY.ctx');
 const { fs, path, RD, SA, CO, n0, n1, divs, MU } = X;
 const FYS = SA.map(a => a.fy);

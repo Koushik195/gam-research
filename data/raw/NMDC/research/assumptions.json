@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-13",
  "_note": "GAM Research forecast drivers for NMDC (consolidated, Rs crore). Base year FY26 from Screener (consolidated; owners' profit = Profit for EPS, minorities negligible). Revenue is one growth path computed from the business-line build in `build` (iron ore tonnes sold x realisation, pellets, coal, other); EBITDA margin comes from the build's EBITDA per tonne by line. Both are checked against the model in tools/authoring/NMDC.ctx.js. We do not use the engine's volume x price path because its Excel labels are vehicle-specific (engine gap, as COALINDIA). Valued on EV/EBITDA (Sep-28E), as the street does; the multiple is derived in NMDC.ctx.js and written here by NMDC.val.js.",
  "years": [
   "FY27E",
@@ -7,19 +7,19 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  0.82,
-  12.853,
-  12.853
+  -2.586,
+  13.343,
+  13.217
  ],
  "_revenueWhy": "From the build. FY27E: iron ore sold 54 MT (FY26 50.24 MT; Apr-Aug 18.72 MT, +2%, while production rose 26% and stock built; Sep-Mar needs +11% with the rail doubling due by Dec-2026 and the slurry pipeline commissioned in late Sep-2026; guidance 60 MT production incl. ~1.5 MT at NCL; street 53.5-55.8 MT). Realisation Rs5,400/t (Q1FY27 Rs5,548; list prices cut in Jul and Aug, lump raised in Sep: Q2-Q4 about 3% below Q1). Pellets 2.8 MT at Rs9,800/t (FY26 2.87 MT, Rs9,965/t), coal 0.6 MT from Tokisud (guide 0.75-1 MT) at Rs5,500/t, other (gold curtailed, wind) Rs100 cr; no HR-coil trading (Rs3,961 cr in FY26; management: one-off). FY28-29E: 59 / 64 MT, realisation flat then +1%, pellets 3.5 / 4.0 MT (Nagarnar 2 MTPA plant), coal 2 / 4 MT (Tokisud 2.3 MT peak, Rohne from late FY27).",
  "ebitdaMargin": [
-  33.94,
-  33.557,
-  33.463
+  32.722,
+  33.063,
+  32.988
  ],
  "_marginWhy": "Build EBITDA per tonne of ore Rs1,975 / Rs1,975 / Rs2,000 (FY25 Rs1,836, FY26 Rs1,843, Q1FY27 Rs2,104 at a Rs5,548 realisation). Levies are ~Rs2,200-3,000/t and follow prices with a lag, so ~45-55% of a price change reaches EBITDA. FY27E: Q2-Q4 at ~Rs2,000/t on lower prices and the monsoon quarter; wage revision provided from Jan-2026 (management). Pellets Rs750/t (FY26 ~Rs730/t), coal Rs1,650/t (30% margin, management's 30-40%). Street FY27E EBITDA Rs10,390-10,868 cr; FY28E Rs11,332-13,685 cr.",
  "capex": [
-  6000,
+  4500,
   9000,
   10000
  ],
@@ -73,12 +73,12 @@
    "ebitda": 9260
   },
   "qty": [
-   54,
-   59,
-   64
+   51.5,
+   57,
+   62
   ],
   "realisation": [
-   5400,
+   5450,
    5400,
    5450
   ],
@@ -108,9 +108,9 @@
    100
   ],
   "ebitdaPerT": [
-   1975,
-   1975,
-   2000
+   1925,
+   1950,
+   1975
   ],
   "pelletEbitdaPerT": [
    750,
@@ -206,5 +206,12 @@
     }
    ]
   }
+ },
+ "_q2Why": {
+  "qty": "Q2FY27 sales 10.48 MT (-2% YoY) vs our ~11.3 MT path; H1 22.21 MT (flat) and October sales -11.6% YoY while production ran +18% and inventory built (Rs4,056 cr, +61% since March). Evacuation, not mining, is the constraint until the rail doubling and slurry pipeline carry load. FY27E 51.5 MT (was 54; H2 +4.5% YoY), FY28E 57 (59), FY29E 62 (64). MOSL post-results FY27E 53.2 MT.",
+  "realisation": "Q2 average Rs5,488/t, above our Rs5,382 path (Q1 Rs5,548 less ~3%): the Sep lump hike held. FY27E Rs5,450 (was 5,400); FY28-29E unchanged.",
+  "ebitdaPerT": "Q2 EBITDA Rs1,940 cr on Screener basis (ex other income) = ~Rs1,850/t of ore after pellets/coal: operating expenses +48% YoY, pellet job-work +73% QoQ, levies 43% of revenue and H1 expected-credit-loss provisions of Rs554 cr (Rs474 cr on RINL dues). FY27E Rs1,925/t (was 1,975), FY28E 1,950 (1,975), FY29E 1,975 (2,000).",
+  "capex": "H1 consolidated capex Rs958 cr, 16% of the Rs6,000 cr guide: FY27E cut to Rs4,500 cr (was 6,000); FY28-29E unchanged.",
+  "valuation": "Method and multiple unchanged (5x Sep-28E EV/EBITDA): one quarter does not change the evidence the multiple was derived from."
  }
 }

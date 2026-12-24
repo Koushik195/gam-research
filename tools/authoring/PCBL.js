@@ -7,6 +7,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'PCBL', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/PCBL.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('PCBL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research' };

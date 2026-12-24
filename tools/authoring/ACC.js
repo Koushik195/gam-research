@@ -8,7 +8,10 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ACC', 'research');
-const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ACC.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ACC: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const SCR =JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
 const MOD = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'ACC.json'), 'utf8')).annual;
 const CO = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const RT = SCR.tables.ratios, CF = SCR.tables['cash-flow'], BS = SCR.tables['balance-sheet'], CFS = SCR.schedules['cash-flow'], BSS = SCR.schedules['balance-sheet'];

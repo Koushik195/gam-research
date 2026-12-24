@@ -1,0 +1,227 @@
+{
+ "asOf": "2026-11-04",
+ "_note": "GAM Research forecast drivers for National Stock Exchange of India (app symbol 544937, BSE-only listing since 24-Sep-2026), consolidated, Rs crore, FY26 base (restated consolidated financials in the RHP dated 10-Sep-2026). Revenue from operations = transaction charges (cash, equity futures, equity options on premium, others) + non-transaction revenue (listing, colocation racks, connectivity, data feed and terminals, index licensing, clearing for other exchanges, income on operating investments, others). The build in revenueBuild is checked against model revenue in 544937.ctx.js. Other income = treasury yield on shareholders' own cash only: otherTreasury removes members' margins and settlement obligations, the Core SGF, members' deposits and other third-party money from Screener's cash and investments. One-offs (SEBI settlement fees, NSDL stake-sale gain, labour-code charge, interest on tax refunds) are not forecast.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "revenueBuild": {
+  "_note": "Transaction charges = ADTV (Rs cr) x trading days x implied rate (Rs per Rs1 crore of turnover, both sides); options on premium turnover. Non-transaction revenue grows separately. 544937.ctx.js checks the build against model revenue within 0.5%.",
+  "days": [
+   248,
+   248,
+   248
+  ],
+  "cashAdtv": [
+   123500,
+   132000,
+   145200
+  ],
+  "futAdtv": [
+   131500,
+   132500,
+   140450
+  ],
+  "premAdtv": [
+   57000,
+   63800,
+   70180
+  ],
+  "cashRate": 0.0000605,
+  "futRate": 0.000039,
+  "optRate": 0.000705,
+  "otherTxn": [
+   45,
+   50,
+   55
+  ],
+  "nonTxn": [
+   4000,
+   4400,
+   4840
+  ],
+  "fy26": {
+   "days": 247,
+   "cashAdtv": 105516.67,
+   "futAdtv": 159443.21,
+   "premAdtv": 57661.75,
+   "cash": 1554.64,
+   "fut": 1480.1,
+   "opt": 9997.57,
+   "otherTxn": 24.7,
+   "nonTxn": 3544.3,
+   "revenue": 16601.31
+  },
+  "q1fy27": {
+   "days": 60,
+   "cashAdtv": 135948.73,
+   "futAdtv": 153078.9,
+   "premAdtv": 64351.78,
+   "cash": 502.32,
+   "fut": 367.48,
+   "opt": 2743.95,
+   "otherTxn": 8.92,
+   "nonTxn": 937.79,
+   "revenue": 4560.41
+  },
+  "_why": "RHP KPIs (pp.8-11 of the abridged prospectus; MD&A pp.407-418). Trading days: FY26 cash turnover Rs260.63 tn / ADTV Rs1.0552 tn = 247; Q1FY27 Rs81.57 tn / Rs1.3595 tn = 60. Implied rates: options Rs9,997.6 cr / Rs142.42 tn of premium = Rs70.2 per Rs1 lakh (FY26), Rs71.1 (Q1FY27); cash Rs5.96 / Rs6.16 per Rs1 lakh; futures Rs3.76 / Rs4.00 per Rs1 lakh. We use Rs70.5, Rs6.05 and Rs3.90. Volumes: FY27E options premium ADTV Rs62,000 cr (Q1 Rs64,352 cr, +16% YoY, but NSE's share of premium fell to 68.5% in Q1 from 74.7% in FY26 and 87.4% in FY25; PL Capital ~65% YTD on 24-Sep-2026; STT on options selling raised to 0.15% from Apr-2026), then +10% a year (industry premium growing low teens, share drifting); cash ADTV Rs1.25 lakh cr (Q1 Rs1.36 lakh cr after Rs1.06 lakh cr in FY26), +10% a year; futures Rs1.45 lakh cr (Q1 Rs1.53 lakh cr, -9% YoY after the STT rise to 0.05%), +6% a year. Non-transaction revenue FY26 Rs3,544 cr (listing 352, racks 205, connectivity 1,129, data feed 470, licensing 152, clearing 251, income on operating investments 842, others 143); Q1FY27 Rs938 cr (Rs3,751 cr annualised; connectivity charges cut, racks +30%, data +41%): Rs3,850 cr, then +10% a year.",
+  "q2fy27": {
+   "days": 65,
+   "cashAdtv": 118377,
+   "futAdtv": 124574,
+   "premAdtv": 47977,
+   "cash": 474,
+   "fut": 328,
+   "opt": 2216,
+   "otherTxn": 17,
+   "nonTxn": 1032,
+   "revenue": 4067
+  },
+  "_q2Why": "Q2FY27 (3-Nov-2026 results): options premium ADTV Rs47,977 cr (Q1 Rs64,352 cr, -25% QoQ; +3% YoY), options charges Rs2,216 cr (Q1 Rs2,744 cr); NSE share of premium ~68% (management: close to 70% adjusting for expiry holidays). Cash ADTV Rs1,18,377 cr (Q1 Rs1,35,949 cr), futures Rs1,24,574 cr (Q1 Rs1,53,079 cr). Trading days in Q2 ~65 (cash charges Rs474 cr / ADTV / Q1 rate). October 2026 options premium ADTV recovered to ~Rs63,227 cr (BSE ~Rs35,481 cr, so NSE ~64%). H2 assumed: premium Rs58,000 cr, cash Rs1.20 lakh cr, futures Rs1.25 lakh cr over 123 days, giving FY27E averages of Rs57,000 cr / Rs1.235 lakh cr / Rs1.315 lakh cr (were Rs62,000 cr / Rs1.25 lakh cr / Rs1.45 lakh cr); FY28-29E grow from the H2 run-rate (+10% premium and cash, +6% futures). Non-transaction revenue Rs1,032 cr in Q2 (listing +70% YoY, data +43%): Rs4,000 / 4,400 / 4,840 cr (were 3,850 / 4,235 / 4,660). Rates unchanged (Q2 implied options Rs71.1, cash Rs6.16, futures Rs4.05 per Rs1 lakh)."
+ },
+ "revenueGrowth": [
+  3.2,
+  10.1,
+  9.7
+ ],
+ "_revenueWhy": "From the build above: Rs17,995 / 19,739 / 21,655 cr (FY26 Rs16,601 cr; Q1FY27 annualised Rs18,242 cr). FY26-29E CAGR ~9.3% against 11-12% at PL Capital, Emkay and Macquarie (24-Sep-2026): we assume NSE keeps losing some index-options share to BSE.",
+ "ebitdaMargin": [
+  76.3,
+  76.2,
+  76.2
+ ],
+ "_marginWhy": "Screener basis (revenue from operations less employee, regulatory fees, technology, clearing and other costs, SGF contributions). Reported FY26 67.9% includes the SEBI settlement provision of Rs1,431.6 cr and the labour-code charge of Rs126.4 cr; without them 77.2% (company's normalised operating EBITDA margin 76.2% excludes income on operating investments' share differently). Q1FY27 77.8% (normalised 77.75%). Costs Rs4,140 cr in FY27E (Q1 Rs1,014 cr; people +23% YoY, IT vendor and software costs +25-31%) and rising with turnover-linked SEBI fees: 77% each year. We assume no new SEBI settlements and no large Core SGF top-ups (Q1FY27 Rs5 cr).",
+ "capex": [
+  900,
+  950,
+  1000
+ ],
+ "_capexWhy": "Cash capex Rs1,740 cr in FY26 and Rs1,275 cr in FY25 (Screener CFO less FCF; buildings, colocation racks, technology); colocation racks grew to 1,868 FREs at Jun-2026 from 1,300 a year earlier. FY26 included premises (owned buildings rose to Rs783 cr of gross block in FY25); new premises since are leased (right-of-use assets +Rs1,836 cr in Q1FY27, not cash capex). Rs900 / 950 / 1,000 cr.",
+ "depRateOnGrossBlock": 12,
+ "_depWhy": "Depreciation Rs624 cr in FY26 on an average gross block of Rs4,836 cr (Screener) = 12.9%; Q1FY27 Rs163 cr (right-of-use assets rose by ~Rs1,836 cr in Q1 on new premises, so FY27E depreciation rises). 12%.",
+ "otherTreasury": {
+  "base": -49277,
+  "_why": "Screener's cash and bank balances (Rs47,245 cr) and investments (Rs29,342 cr) at Mar-2026 include money that is not shareholders': settlement obligations and margin money from members Rs30,146.7 cr, the Core Settlement Guarantee Fund Rs13,079.2 cr, deposits from members Rs4,050.9 cr and other current liabilities Rs4,868.97 cr (statutory dues collected and similar), and Screener counts associates (Rs527.7 cr) as investments. It leaves out bank deposits in other financial assets (non-current Rs2,334.97 cr + current Rs1,062.27 cr, part of the RHP's 'treasury investments'). Net: +3,397.2 - 30,146.7 - 13,079.2 - 4,050.9 - 4,869.0 - 527.7 = -Rs49,277 cr, leaving own net cash of ~Rs26,900 cr at Mar-2026. Cross-check: owners' equity Rs32,113.5 cr less fixed, right-of-use and intangible assets and goodwill (Rs2,087.4 cr), associates (Rs527.7 cr), income-tax assets (Rs891.3 cr) and other non-current assets (Rs1,718.8 cr, including the Rs776.5 cr deposit with SEBI) = Rs26,889 cr. RHP restated balance sheet (p.315-316)."
+ },
+ "treasuryYield": [
+  7.5,
+  7.5,
+  7.5
+ ],
+ "_treasuryWhy": "Other income 'investment income' Rs1,929.1 cr in FY26 (interest on deposits and bonds, mutual-fund gains) on average own funds of ~Rs26,000-26,900 cr = ~7.3%; Q1FY27 Rs682.2 cr (includes fair-value gains on FVTPL funds). 7.5% on own net cash (10-year G-sec ~6.5%; part of the book is in debt and equity-oriented funds with fair-value gains; Q1FY27 ran higher).",
+ "otherIncome": [
+  180,
+  190,
+  200
+ ],
+ "_otherIncomeWhy": "Other income 'others' Rs183.0 cr in FY26, of which interest on income-tax refund Rs133.1 cr (one-off, not forecast); share of associates' profit Rs108.2 cr (NSDL 15%, IGX 24.75%, others) in FY26 and Rs25.8 cr in Q1FY27, which the engine has no line for: Rs180 / 190 / 200 cr for associates plus recurring other income.",
+ "interest": [
+  45,
+  50,
+  55
+ ],
+ "_interestLabel": "Finance cost (lease interest)",
+ "_interestWhy": "No borrowings; lease interest Rs40 cr in FY26 (Screener); lease liabilities rose to Rs497 cr at Jun-2026 from Rs412 cr.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "Effective tax on continuing operations 26.7% in FY26 (Rs3,716.1 cr on Rs13,895.6 cr; the settlement provision was partly non-deductible), 25.1% in Q1FY27 (Rs1,047.6 cr on Rs4,169.5 cr). 25.2%.",
+ "payout": [
+  80,
+  80,
+  80
+ ],
+ "_payoutWhy": "Final dividend Rs35 a share for FY26 (Rs8,662.5 cr, 84% of EPS of Rs41.62) and Rs35 for FY25 (71% of Rs49.24); RHP p.~297. Dividend policy adopted 25-Aug-2025 (no fixed ratio disclosed in the parts we read). 80%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 72,
+  "fadeCapexPctTo": 4,
+  "depPctOfSales": 3.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt, so the cost of equity is the discount rate. Revenue is ~80% transaction charges, mostly equity options, which swing with markets and regulation: beta 1.0 (Ke 12.5%), as for MCX.",
+  "_tgWhy": "Indian capital-market participation should keep growing faster than nominal GDP for a long time; 6% after 15 years.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~10% (FY29E) to 8% by year 15.",
+  "_fadeMarginWhy": "EBITDA margin eases from 77% to 72%: competition from BSE and regulators' pressure on fees.",
+  "_fadeCapexWhy": "Capex ~5-6% of revenue now, 4% later; depreciation 3.5% of revenue (FY26 3.8%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "NSE wins back index-options share (monthly options, new contracts), cash volumes keep growing and data and colocation scale: revenue growth 5 points a year above our base and margin 1 point higher, on the bull multiple.",
+   "revenueGrowthDelta": 5,
+   "marginDelta": 1
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "SEBI curbs weekly options further, BSE takes more share and the STT rise keeps futures volumes down: revenue growth 8 points a year below our base and margin 3 points lower, on the bear multiple.",
+   "revenueGrowthDelta": -8,
+   "marginDelta": -3,
+   "fadeMarginTo": 68
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 32,
+      "bull": 46,
+      "bear": 27
+     },
+     "why": "Derived in 544937.ctx2.js (synced by 544937.val.js): thin own history, so the capital-market set's median one-year-forward P/E at the 30-Sep-2026 close."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 22.5,
+      "bull": 37.5,
+      "bear": 18
+     },
+     "why": "Derived in 544937.ctx2.js (synced by 544937.val.js). Cross-check only; EV on own net cash."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at Ke 12.5% (beta 1.0), 15 years, terminal growth 6%; own net cash only (members' money and the Core SGF excluded); a cross-check, not blended."
+    }
+   ]
+  }
+ },
+ "_q2RevenueWhy": "Revenue from the revised build: Rs17,136 / 18,867 / 20,702 cr (were 17,995 / 19,741 / 21,656): FY27E -4.8% on the Q2 options-volume drop (H1 actual Rs8,627 cr, H2 implied Rs8,509 cr or ~Rs4,250 cr a quarter after Q2 Rs4,067 cr), FY28-29E -4.4%.",
+ "_q2MarginWhy": "Q2FY27 EBITDA margin 75.7% (Q1 77.9%): costs held at Rs987 cr (Screener; Q1 Rs1,014 cr) while revenue fell 11% QoQ. H1 76.8%. With ~Rs4,000 cr of FY27E costs (employee +18% YoY, technology +22%) on the lower revenue, 76.3%; FY28-29E 76.2% (costs growing ~10% a year with revenue). Was 77%."
+}

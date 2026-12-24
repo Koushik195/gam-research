@@ -1,0 +1,185 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "base": [
+   "NUVAMA",
+   "ANANDRATHI",
+   "IIFLCAPS"
+  ],
+  "self": "360ONE",
+  "excluded": {
+   "CHOICEIN": "P/E above 100x inside the window (104.5x on Screener's series; 142x trailing at 30-Sep-2026)",
+   "GROWW": "listed 12-Nov-2025: no five-year history",
+   "5PAISA": "trough-distorted: FY26 EPS Rs9.42 under half of FY25's Rs21.87",
+   "MOTILALOFS": "reported EPS swings with mark-to-market gains on its ~Rs9,400 cr own-capital book; the street values it on core earnings / SOTP",
+   "ANGELONE": "in the candidate list but not in the base set that ANGELONE.ctx.js wrote (the set is wealth managers plus one broker); used in the 'with Angel One' sensitivity row"
+  },
+  "setNote": "Broking and wealth set written by the Angel One report (tools/authoring/ANGELONE.ctx.js): NUVAMA, 360ONE, ANANDRATHI, IIFLCAPS; each report excludes itself, so 360 ONE's base is NUVAMA, ANANDRATHI and IIFLCAPS (three usable names, the thin-peer minimum)",
+  "amc": [
+   "HDFCAMC",
+   "NAM-INDIA",
+   "UTIAMC",
+   "ABSLAMC"
+  ],
+  "capMkt": [
+   "CDSL",
+   "CAMS",
+   "KFINTECH"
+  ]
+ },
+ "street": {
+  "title": "The street: six Buy/Add calls, targets ₹1,240-1,700; everyone values 360 ONE on P/E on FY28E",
+  "text": "Every broker we found has a positive rating. Those that disclose a method use P/E on FY28E earnings: MOSL values recurring (ARR) profit at 36x and transactional and other profit at 20x (a blended ~32x FY28E EPS of ₹40.8); JM Financial uses a blended 29x FY28E EPS of ₹45; a 21-Jul-2026 note reported as UBS's uses 32x FY28E EPS of ₹38.7. Kotak (ADD, ₹1,250, 23-Sep-2026) cites 20-25% profit growth for three to four years; Jefferies raised its target to ₹1,340 after Q1. Citi's ₹1,700 is from January 2026 and we found no later confirmed figure.",
+  "methodText": "All three brokers that disclose a method value 360 ONE on P/E on FY28E: MOSL a sum of the parts on FY28E profit (recurring profit at 36x, transactional and other income at 20x: ₹55,206 cr in all, a blended ~32x its FY28E EPS of ₹40.8), JM Financial a blended 29x FY28E EPS of ₹45, and the note reported as UBS's 32x FY28E EPS of ₹38.7. None uses P/B or a DCF as its primary method, and no broker values the lending book separately. P/E is therefore our primary method, on Sep-28E EPS (half FY28E, half FY29E).",
+  "streetMultTxt": "29-32x FY28E EPS (JM 29x, MOSL ~32x blended, 'UBS' 32x)",
+  "brokers": [
+   {
+    "broker": "MOSL",
+    "rating": "Buy",
+    "tp": 1300,
+    "date": "2026-09-18",
+    "method": "SOTP on P/E",
+    "multiple": "ARR 36x, TBR/other 20x (~32x blended)",
+    "on": "FY28E PAT",
+    "thesis": "UHNI runway (4,000 of 40,000-45,000 families), flows 15-18% of opening AUM, cost-to-income to ~48% by FY28; FY27E/28E EPS ₹33.5/40.8",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/8c5f14c5_360ONE-20260918-MOFSL-CU-PG014.pdf",
+    "published": "2026-09-18"
+   },
+   {
+    "broker": "Kotak Institutional Equities",
+    "rating": "Add",
+    "tp": 1250,
+    "date": "2026-09-23",
+    "method": null,
+    "multiple": null,
+    "on": null,
+    "thesis": "Platform investment ahead of revenue; 20-25% PAT CAGR over three to four years; CEO change a surprise but no change to the rating",
+    "src": "https://insights.dsij.in/markets/reports/report-details/360-one-wam-ltd/45563",
+    "published": "2026-09-23",
+    "low": true
+   },
+   {
+    "broker": "Jefferies",
+    "rating": "Buy",
+    "tp": 1340,
+    "date": "2026-07-17",
+    "method": null,
+    "multiple": null,
+    "on": null,
+    "thesis": "Target raised from ₹1,300 after Q1FY27 (S&P Global listing); method not seen",
+    "src": "https://stockanalysis.com/quote/nse/360ONE/forecast/",
+    "published": "2026-07-17",
+    "low": true
+   },
+   {
+    "broker": "UBS (as reported)",
+    "rating": "Add",
+    "tp": 1240,
+    "date": "2026-07-21",
+    "method": "P/E",
+    "multiple": "32x",
+    "on": "FY28E EPS ₹38.7",
+    "thesis": "Recurring AUM +27.5% a year FY26-28E, net flows ₹43,700 cr / ₹56,300 cr, cost-to-income 50% / 48.4%; values the B&K warrants. Attribution uncertain (see conflicts)",
+    "src": "https://www.whalesbook.com/news/English/bankingfinance/360-One-WAM-Price-Target-Raised-to-indian-rupee1240-by-UBS/6a5f8065fe1c9287f4798f20",
+    "published": "2026-07-21",
+    "low": true
+   },
+   {
+    "broker": "JM Financial",
+    "rating": "Buy",
+    "tp": 1320,
+    "date": "2026-04-21",
+    "method": "P/E",
+    "multiple": "29x (blended)",
+    "on": "FY28E EPS ₹45",
+    "thesis": "Core UHNI + AMC cost-to-income 44-45%; wealth flows 12-15% of opening AUM; yields to pick up as FY26 hires mature. Still Buy before Q1 (Informist, 15-Jul-2026); later target not found",
+    "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-04/17768364330.82308200.pdf",
+    "published": "2026-04-21"
+   },
+   {
+    "broker": "Citi",
+    "rating": "Buy",
+    "tp": 1700,
+    "date": "2026-01-16",
+    "method": null,
+    "multiple": null,
+    "on": null,
+    "thesis": "Steady flows, carry income, productivity gains and better returns support a re-rating (press summary); later figure not confirmed",
+    "src": "https://tradebrains.in/midcap-stock-in-focus-after-citi-gives-a-buy-rating-with-42-upside-following-q3-results/",
+    "published": "2026-01-16",
+    "low": true
+   }
+  ],
+  "estimates": [
+   {
+    "broker": "MOSL (18-Sep-2026)",
+    "FY27E": {
+     "revOps": 3540,
+     "pat": 1440,
+     "eps": 33.5
+    },
+    "FY28E": {
+     "revOps": 4230,
+     "pat": 1760,
+     "eps": 40.8
+    },
+    "src": "MOSL company update 18-Sep-2026 p.1"
+   },
+   {
+    "broker": "MOSL (16-Jul-2026)",
+    "FY27E": {
+     "revOps": 3556,
+     "pat": 1449,
+     "eps": 33.7
+    },
+    "FY28E": {
+     "revOps": 4250,
+     "pat": 1760,
+     "eps": 41
+    },
+    "src": "MOSL 1QFY27 result update p.1"
+   },
+   {
+    "broker": "JM Financial (21-Apr-2026)",
+    "FY28E": {
+     "eps": 45
+    }
+   },
+   {
+    "broker": "UBS as reported (21-Jul-2026)",
+    "FY28E": {
+     "eps": 38.7,
+     "pat": 1700
+    }
+   }
+  ],
+  "consensus": {
+   "note": "S&P Global consensus via stockanalysis.com: 11 analysts, average ~₹1,322 on 19-Jun-2026 (range ₹1,200-1,525), before Q1FY27; MarketScreener: 11 analysts, mean ₹1,336 on 23-Jul-2026; Informist (15-Jul-2026): JM, MOSL and Kotak all Buy, average target ₹1,273"
+  }
+ },
+ "critiques": [
+  "Bull: 360 ONE is the largest listed pure-play wealth manager for India's richest families, with ~4,000 clients above ₹10 cr out of 40,000-45,000 households; ARR is ~75% of revenue and flows of 12-15% of opening AUM a year compound on top of markets.",
+  "Bear: recurring yields drift down (ex-carry 0.78% in FY21 to 0.68% in FY26) as clients move from distribution to advisory and the AMC loses listed-equity mandates; growth needs ever more AUM.",
+  "Bear: the cost base was rebuilt for growth (cost-to-income 45.9% in FY25, 49.9% in FY26, 51.3% in Q1FY27) with ET Money, the HNI business and B&K still sub-scale; the promised improvement is 100-150 bps, not a return to FY25.",
+  "Bear: reported ROE has halved (24% in FY24 to 13-14%) after ₹3,100 cr of goodwill and intangibles and a ₹2,250 cr QIP; tangible ROE is ~19%.",
+  "Bear: an income-tax order of ₹336 cr is disputed and not provided for; the auditor drew attention to the 2025 search.",
+  "Overhang: Bain Capital (18% at Mar-2026) has sold in blocks before; UBS (2.05 cr warrants at ₹1,030, at the money on 30-Sep-2026) and Saahil Murarka (33 lakh at ₹1,175) can convert by Jan-2027 and Nov-2026, adding ~5.9% to the share count.",
+  "Change: Karan Bhagat hands the CEO role to Aashish Agarwal (from Jefferies) in Feb-2027; Kotak called it a surprise. Founder-run firms sometimes lose people in a handover."
+ ],
+ "gaps": [
+  "Named shareholders at Jun-2026 (we use the Mar-2026 top-ten list in the annual report and Screener's Jun-2026 categories).",
+  "Full notes for Kotak, Jefferies and Citi: targets come from press and data-provider summaries; their methods and estimates are not disclosed there.",
+  "JM Financial's post-Q1 (Jul-2026) target: Informist reports a standing Buy but no target; we use its 21-Apr-2026 note.",
+  "Lending book asset quality (gross and net stage-3) for 360 ONE Prime: not in the Q1FY27 deck; the consolidated impairment charge was only ₹7.6 cr in FY26.",
+  "A Q1FY27 consolidated balance sheet (half-year balance sheets come with Q2 results, after the as-of date).",
+  "The value of the UBS India wealth book bought in 2025 (the AR shows goodwill of ₹277.72 cr for the Credit Suisse/UBS broking and PMS books, but not the deal price).",
+  "Primer used for orientation only (refreshed 4-Jul-2026); no number in this report comes from it."
+ ],
+ "conflicts": [
+  "Q1FY27 revenue: the company's revenue from operations is ₹822 cr (net of finance cost, depreciation, fees and impairment); the stock-exchange statement and Screener show ₹1,226 cr / ₹1,223 cr gross. Both are right on their own basis; our model uses Screener's gross lines and bridges from the deck (assumptions.json).",
+  "FY26 profit: ₹1,216 cr in the P&L (Screener, EPS basis) vs ₹1,225 cr in the deck (profit including other comprehensive income). We use ₹1,216 cr.",
+  "FY26 EPS: company basic ₹30.16, diluted ₹29.19, Screener ₹29.94 (on 40.62 cr shares). The model uses Screener's figure.",
+  "The ₹1,240 target of 21-Jul-2026 is reported by Whalesbook as UBS's; we could not open the underlying note, and UBS AG is also a warrant holder and strategic partner of 360 ONE, which makes the attribution uncertain. We keep it as reported and flag it low-confidence; dropping it leaves the median at ₹1,320.",
+  "Citi: ₹1,700 (16-Jan-2026, Tradebrains); a data page (ScanX) mentions ₹1,525 after Q4FY26 but could not be opened (HTTP 403); we keep ₹1,700 and flag it."
+ ]
+}

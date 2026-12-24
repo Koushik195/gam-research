@@ -10,7 +10,17 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'PPLPHARMA', 'screener.json');
 const SHARES = 132.9248; // crore shares in issue at 31-Mar-2026 (AR FY26 note 15)
 
+// Q2FY27 results update: Rs232.80 is the 28-Oct-2026 close (results 27-Oct) from Screener's daily series
+// (api/company/1275345/chart, days=365, fetched 22-Dec-2026); the weekly series has 23-Oct and 30-Oct only.
+const DAILY = [['2026-10-27', 198.72], ['2026-10-28', 232.8]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(x => x[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const pl = S.tables['profit-loss'], i26 = pl.periods.indexOf('Mar 2026');
   const pfe = S.schedules?.['profit-loss']?.['Net Profit']?.['Profit for EPS'];

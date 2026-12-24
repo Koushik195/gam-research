@@ -7,6 +7,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'TATAPOWER', 'research');
+// As-of guard (as in TCS.js): after a results update moves assumptions.asOf, the 30-Sep-2026 initiation text and the
+// valuation inputs TATAPOWER.val.js derives are frozen; tools/publish.js runs this script, so it must do nothing then.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TATAPOWER: model is past the initiation as-of; initiation.json and valuation inputs left unchanged (frozen).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const MODEL = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'TATAPOWER.json'), 'utf8')), MOD = MODEL.annual;
 const FT = MODEL.forecast.F.treasury.map(t => Math.round(-t));

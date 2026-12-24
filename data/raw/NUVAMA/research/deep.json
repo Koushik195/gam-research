@@ -1,0 +1,55 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "base": ["ANGELONE", "360ONE", "ANANDRATHI", "IIFLCAPS"],
+  "self": "NUVAMA",
+  "excluded": {
+   "CHOICEIN": "P/E above 100x inside the window (142x trailing at 30-Sep-2026)",
+   "GROWW": "listed 12-Nov-2025: no history over our window",
+   "5PAISA": "trough-distorted: FY26 EPS Rs9.42 is under half of FY25's Rs21.87",
+   "MOTILALOFS": "reported EPS swings with mark-to-market gains on its ~Rs9,400 cr own-capital book; the street values it on core earnings / SOTP"
+  },
+  "setNote": "Broking and wealth set written by the Angel One report (top of tools/authoring/ANGELONE.ctx.js): ANGELONE, NUVAMA, 360ONE, ANANDRATHI, IIFLCAPS; each report excludes itself, so Nuvama's base is Angel One, 360 ONE, Anand Rathi Wealth and IIFL Capital (four usable names). Because Nuvama listed in Sep-2023, its own window starts on 1-Apr-2024 and the peers are measured over the same window (recently-listed rule)",
+  "amc": ["NAM-INDIA", "UTIAMC", "ABSLAMC"],
+  "capMkt": ["CDSL", "CAMS", "KFINTECH"]
+ },
+ "street": {
+  "title": "The street: two Buys at ~Rs2,100 and one Hold at Rs1,900; the broker that shows its method uses a sum of the parts on FY28E P/E",
+  "text": "We found three dated, third-party broker views standing on 30-Sep-2026 (Nuvama's own research desk does not cover the stock). MOSL (Buy, Rs2,100, 1-Aug-2026) values the segments on FY28E earnings, a blended 23x FY28E EPS of Rs90, and expects 23% revenue and 25% profit growth a year over FY26-28E as asset services recovers, the equity capital-markets pipeline reopens and wealth keeps its flows. UBS initiated with a Buy and Rs2,095 on 13-Aug-2026, calling Nuvama a structural wealth compounder with a rising share of recurring revenue (press report; method not seen). Investec initiated with a Hold and a sum-of-the-parts Rs1,900 on 28-Jun-2026: it likes asset services but sees a more cyclical earnings mix than 360 ONE and noted the stock then traded at ~22x FY28E after a strong run (press report).",
+  "methodText": "MOSL, the only broker whose full note we read, values Nuvama as a sum of the parts on FY28E profit, which it states as an implied 23x FY28E P/E. Investec also uses a sum of the parts (segment multiples not reported in the press summary we read). We found no broker using P/B, EV/EBITDA or a DCF as the primary method, and none values the loan book separately. P/E is therefore our primary method, on Sep-28E EPS (half FY28E, half FY29E), with P/B and DCF as cross-checks.",
+  "streetMultTxt": "~23x FY28E EPS (MOSL, sum of the parts); Investec's Rs1,900 was set when the stock traded at ~22x FY28E",
+  "consensus": { "note": "an aggregator (Investing.com, 21-Aug-2026) showed eight analysts with an average target of Rs2,032 (high Rs2,165, low Rs1,800; seven Buy, one Sell), which we cannot attribute broker by broker", "src": "https://www.investing.com/equities/nuvama-wealth-management", "published": "2026-08-21", "low": true },
+  "brokers": [
+   { "broker": "MOSL", "rating": "Buy", "tp": 2100, "date": "2026-08-01", "method": "SOTP on P/E", "multiple": "23x implied", "on": "FY28E EPS Rs90", "thesis": "Asset services back to pre-exit levels, strong ECM pipeline, wealth flows; FY27E/28E EPS Rs74/90; revenue/PAT CAGR 23%/25% FY26-28E", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/b8e5394f_MORNING_INDIA-20260803-MOFSL-MI-PG108.pdf", "published": "2026-08-03" },
+   { "broker": "UBS", "rating": "Buy", "tp": 2095, "date": "2026-08-13", "method": null, "multiple": null, "on": null, "thesis": "Initiation: structural wealth compounder, net-new-money visibility, mix shift to recurring revenue, operating leverage (press summary)", "src": "https://businessupturn.com/finance/stock-market/brokerages/ubs-advises-to-buy-nuvama-wealth-shares-for-an-upside-of-23-5-from-current-levels/", "published": "2026-08-13", "low": true },
+   { "broker": "Investec", "rating": "Hold", "tp": 1900, "date": "2026-06-28", "method": "SOTP", "multiple": "n.d. (stock at ~22x FY28E)", "on": "FY28E", "thesis": "Initiation: full-spectrum capital-markets play; asset services has high entry barriers; revenue/PAT +16%/+18% a year FY26-29E, ROE ~27%; more cyclical than 360 ONE (press summary)", "src": "https://businessupturn.com/finance/stock-market/investec-initiates-nuvama-wealth-at-hold-with-a-rs-1900-target-calling-it-a-diversified-capital-markets-play/", "published": "2026-06-29", "low": true }
+  ],
+  "estimates": [
+   { "broker": "MOSL (1-Aug-2026)", "FY27E": { "rev": 3916, "pat": 1343, "eps": 74 }, "FY28E": { "rev": 4710, "pat": 1629, "eps": 90 }, "src": "MOSL 1QFY27 results update, Morning India 3-Aug-2026 pp.46-48 and valuation snapshot p.96" }
+  ]
+ },
+ "critiques": [
+  "Half the profit is market-linked. Asset services earns on clients' cash collateral and clearing volumes; capital markets on IPOs, blocks and bond flows. FY26 capital-markets revenue fell 19%, and Q1FY27's fixed-income income included Rs15-20 cr management says may not repeat.",
+  "Asset services is concentrated. The loss of one very large client in Q2FY26 (unnamed; the press has linked Nuvama to Jane Street as its local trading partner) took a year to make good, and the business depends on SEBI's derivatives rules and on FPI flows.",
+  "PAG's exit is the overhang. The promoter holds ~54% and press reports describe a sale process; a sale of control would trigger a 26% open offer (possibly supportive), while block sales would add supply.",
+  "The clearing disputes are not provided for. Nuvama Clearing Services lost at SAT in two cases over Rs482 cr of collateral it sold in 2020; the Supreme Court has admitted its appeals; the auditor draws attention to them.",
+  "Wealth economics are only average. Nuvama Private runs at a 66% cost-to-income (70% in Q1FY27) and ARR yields slipped to 0.83% (0.87%) as clients move to advisory; RMs are being bid up by banks and new entrants.",
+  "New share-based pay. The 2026 ESAR scheme could cost ~Rs300-400 cr over five years (front-loaded) and dilute up to ~3%; none of it is in our forecasts."
+ ],
+ "gaps": [
+  "Nuvama's data book (segment cost and variable-expense bridge to the financial statements) was not read; the deck-to-Screener bridge uses AR FY26 totals and GAM arithmetic.",
+  "Capital markets and asset services PBT are reported together; management does not split them (Q1FY27 call p.20).",
+  "FY21/FY22 capital-markets revenue (Rs336 / 331 cr) is read off a chart; Q2FY26 segment figures are FY26 less the other quarters.",
+  "UBS's and Investec's methods, multiples and estimates were seen only in press summaries; we found no other dated third-party target standing on 30-Sep-2026 (a JM Financial Buy at Rs1,800 on an aggregator is undated and excluded).",
+  "The status of PAG's stake sale on 30-Sep-2026 rests on press reports (Bloomberg Sep-2025; an unsourced Sahi Markets item, 2-Sep-2026); no filing.",
+  "The ESAR 2026 grant size and accounting charge were not disclosed by 30-Sep-2026; not modelled.",
+  "Primer (GAM Research NSE-750 primers, refreshed 10-Jul-2026) used for orientation only; no figure is taken from it."
+ ],
+ "conflicts": [
+  "Profit: the deck's FY26 operating PAT is Rs1,049 cr (before the Rs8 cr labour-code charge); the P&L profit to owners is Rs1,041.04 cr and Screener's Net Profit Rs1,040 cr. We use Screener.",
+  "EPS: Screener FY26 Rs57.19 (profit / shares in issue); AR basic Rs57.59 (weighted shares), diluted Rs56.06. We use Screener's.",
+  "PAG's stake: PAGAC Ecstasy 53.26% and promoter group 54.13% at Mar-2026 (AR); 53.98% promoter at Jun-2026 (BSE pattern); press reports quote 53.98-54.78%.",
+  "Asset management revenue: the deck's segment table shows Rs57 cr for FY26 (Rs59 cr FY25) while management fees were Rs77 cr; the deck says the YoY change shown is for management fees. We use the table for totals.",
+  "Consensus target: Investing.com Rs2,032 (21-Aug-2026, eight analysts) vs StockAnalysis/S&P Global Rs1,840 (Jun-2026). We use the three dated broker targets."
+ ]
+}

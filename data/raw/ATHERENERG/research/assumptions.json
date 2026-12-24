@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-27",
  "_note": "GAM Research forecast drivers for Ather Energy (FY26 consolidated, Rs crore). Revenue = scooters sold (wholesale) x revenue per unit (all operating revenue: vehicles net of discounts and PM E-DRIVE subsidy, AtherStack Pro software, accessories, service, charging). FY26 base: 262,942 units, revenue Rs3,671.76 cr, Rs139,642 per unit. The Konarc / existing-range split behind revenue per unit is in `build` and is checked against model revenue in tools/authoring/ATHERENERG.ctx.js. tools/authoring/ATHERENERG.patch.js puts the Mar-2026 balance sheet on a pro forma basis for the Rs2,500 cr raised in Jul/Aug-2026 (QIP, India Japan Fund shares, Hero/founder warrants incl. the 75% due on conversion) and restates FY26 EPS on 40.41 cr fully diluted shares. ESOP cost (Rs58 cr in FY26) is inside employee costs and therefore inside our EBITDA margin; no separate esop line (volume model). Valued on EV/Sales on Sep-28E revenue, as the street does; the multiple is derived in ATHERENERG.ctx.js and written here by ATHERENERG.mult.js.",
  "years": [
   "FY27E",
@@ -9,50 +9,51 @@
  "volume": {
   "base": 262942,
   "growth": [
-   63.53,
-   62.79,
-   22.86
+   58.21,
+   80.29,
+   26.67
   ],
-  "_why": "Wholesale units. FY27E 430,000 (+64%): Q1 83,173 actual; Q2 ~100k and Q3 ~105k with Hosur at its ~35,000-a-month ceiling (management: ~100% utilised by early August); Q4 ~142k as AURIC Phase 1 starts reliable output from January 2027 and ramps over 4-5 months toward 42,000 a month (we assume ~37k from AURIC in Q4). FY28E 700,000 (+63%): capacity ~77,000 a month (Hosur 35k + AURIC 42k, 'very high likelihood' by Q1FY28) used at ~76% on average, Konarc for a full year; this is ~19% of an e-2W market of ~3.7 mn if the industry grows ~45% a year from FY26's 1.40 mn, near Ather's 16-17% share in Q1FY27 and Apr-Aug FY27 plus Konarc's reach into cheaper segments. FY29E 860,000 (+23%): ~93% of Phase 1 capacity (9.2 lakh); AURIC Phase 2 (+5 lakh) is not committed, so we do not assume it before FY30. Street: Nomura FY28 volume ~7.94 lakh (+104% YoY) on faster EV adoption (10-Sep-2026)."
+  "_why": "Wholesale units. FY27E 430,000 (+64%): Q1 83,173 actual; Q2 ~100k and Q3 ~105k with Hosur at its ~35,000-a-month ceiling (management: ~100% utilised by early August); Q4 ~142k as AURIC Phase 1 starts reliable output from January 2027 and ramps over 4-5 months toward 42,000 a month (we assume ~37k from AURIC in Q4). FY28E 700,000 (+63%): capacity ~77,000 a month (Hosur 35k + AURIC 42k, 'very high likelihood' by Q1FY28) used at ~76% on average, Konarc for a full year; this is ~19% of an e-2W market of ~3.7 mn if the industry grows ~45% a year from FY26's 1.40 mn, near Ather's 16-17% share in Q1FY27 and Apr-Aug FY27 plus Konarc's reach into cheaper segments. FY29E 860,000 (+23%): ~93% of Phase 1 capacity (9.2 lakh); AURIC Phase 2 (+5 lakh) is not committed, so we do not assume it before FY30. Street: Nomura FY28 volume ~7.94 lakh (+104% YoY) on faster EV adoption (10-Sep-2026).",
+  "_q2Why": "Q2FY27 (27-Oct-2026): wholesale 93,211 (our ~100k; Hosur averaged 33k a month, not 35k). FY27E cut to 416,000 (was 430,000): H1 176,384 actual; Q3 ~105k (Hosur 35k, +6k a month from late Q3, board-approved 26-Oct); Q4 ~135k (Hosur ~41k a month, AURIC trial production in Q3, capex complete in Q4, base 42k takes \"2 quarters to ramp\"). FY28E raised to 750,000 (was 700,000) and FY29E to 950,000 (was 860,000): capacity now 11.4 lakh a year by Q2FY28 (Hosur +6k, AURIC Phase 1 +12k a month, Rs122 cr), demand well above supply (pre-orders 1.8 lakh in Q2, +108% YoY; management sees ~20k a month of unrealised retail). FY29E is ~83% of the 11.4 lakh capacity."
  },
  "revPerUnitGrowth": [
-  4.27,
-  -7.36,
-  0.37
+  8.56,
+  -7.65,
+  0.71
  ],
  "_revPerUnitWhy": "Revenue per unit Rs139,642 (FY26), Rs146,312 in Q1FY27 (+4.6% YoY; price rises, mix to higher-range variants, AtherStack Pro attach 94%, non-vehicle 14% of revenue). Ex-showroom ASP rose from ~Rs1.50 lakh (Q4FY26) to ~Rs1.61 lakh from June, so Q2 gets a full quarter of price rises (~Rs150.5k per unit). Konarc (launched 29-Aug-2026 from Rs99,999 to Rs1.45 lakh ex-showroom) dilutes from Q3: we assume Rs112-114k per Konarc unit vs Rs150-154k for the 450/Rizta range, and Konarc at ~10% of Q3, ~25% of Q4, 43% of FY28E and 47% of FY29E volume. FY27E Rs145.6k (+4.3%), FY28E Rs134.9k (-7.4%), FY29E Rs135.4k (+0.4%). PM E-DRIVE (Rs5,000 a vehicle, extended to Mar-2028) stays in realisations; its lapse after FY28 is a risk we do not model separately.",
  "build": {
-  "_note": "Mix build (units in '000, revenue per unit in Rs '000). Checked against model revenue in ATHERENERG.ctx.js.",
+  "_note": "Mix build (units in '000, revenue per unit in Rs '000). Checked against model revenue in ATHERENERG.ctx.js. Revised at Q2FY27 (27-Oct-2026); not re-run through ATHERENERG.ctx.js (initiation script left as published).",
   "konarcUnits": [
-   72,
-   300,
-   400
+   50,
+   320,
+   450
   ],
   "konarcRpu": [
-   113,
-   112,
-   114
+   125,
+   120,
+   122
   ],
   "coreUnits": [
-   358,
-   400,
-   460
+   366,
+   430,
+   500
   ],
   "coreRpu": [
-   152.1,
-   152,
-   154
+   155.2,
+   154.9,
+   158.1
   ]
  },
  "ebitdaMargin": [
-  -0.5,
-  3.5,
-  6
+  -0.1,
+  4.5,
+  7
  ],
  "_marginWhy": "EBITDA margin on Screener's basis (before other income): -40% FY23, -39% FY24, -26% FY25, -11.1% FY26, -2.7% Q1FY27 (company's definition, after other income: +0.8%, the first positive quarter). About three-quarters of costs below gross margin are fixed (management), so volume drives the margin. FY27E -0.5%: Q2-Q3 around breakeven to +1.5% (full-quarter price rises, tight fixed costs, no further material raw-material hit per management), Q4 slightly negative as AURIC's fixed costs and Konarc launch costs arrive before volume. FY28E 3.5%: revenue +51% on fixed costs up ~30% (AURIC staff and overheads, marketing for Konarc, ~8% of revenue variable: warranty, logistics) with gross margin ~20.5-21% (Screener basis; Konarc lower-priced, commodity index still high). FY29E 6.0%. Street: JPMorgan and Nirmal Bang had EBITDA breakeven 'by FY28E' at initiation; Nomura sees 15-20% long-term margin potential.",
  "capex": [
-  1000,
-  600,
+  1060,
+  660,
   900
  ],
  "_capexWhy": "No capex guidance. FY26 capex Rs506 cr (AR FY26 cash flow). FY27E Rs1,000 cr: AURIC Phase 1 completion (Rs788 cr of the IPO's Rs927 cr factory allocation unspent at Mar-2026) plus capitalised R&D (EL platform; Rs478 cr of the R&D allocation unspent) and Hosur tooling for Konarc. FY28E Rs600 cr: R&D capitalisation (~Rs250 cr), Phase 2 early works, charging and maintenance. FY29E Rs900 cr: AURIC Phase 2 (+5 lakh a year) build-out, needed if FY29E volumes approach the 9.2 lakh Phase 1 ceiling; the Rs2,500 cr raise was sized for it (Q1 call).",
@@ -172,5 +173,8 @@
     }
    ]
   }
- }
+ },
+ "_q2RevPerUnitWhy": "Q2FY27 revenue per unit Rs157,089 (+14.6% YoY; our ~Rs150.5k): average ex-showroom price Rs164k vs Rs150k in Q4FY26, AtherStack Pro attach 94%, non-vehicle revenue 15%. No further price rises in Q3 (management). FY27E Rs151.6k (was Rs145.6k): H1 Rs152.0k actual, Q3 ~Rs155k, Q4 ~Rs148k as Konarc SR1 (entry) launches by Q4. FY28E Rs140k (was Rs134.9k) and FY29E Rs141k (was Rs135.4k): Konarc is being sequenced mid variants first to protect margins and early AtherStack Pro attach on Konarc is \"as strong as Rizta\"; we still assume Konarc at ~43-47% of volume, at ~Rs120-122k per unit.",
+ "_q2MarginWhy": "Q2FY27 EBITDA margin (Screener basis, before other income) +0.8% (our ~+0.75%, consensus -2.7%); company basis after other income 4.9%; adjusted gross margin 24.0% (+160 bp QoQ) despite a 9.4 pt commodity hit vs Q4FY26. Management: 5.3 pt of gains are structural (price, VAVE), 2.7 pt (SKU management, lower incentives) is a temporary lever while supply is short. FY27E -0.1%, about breakeven (was -0.5%): H1 -0.8% actual (Rs-22 cr), Q3 ~+1.5%, Q4 ~0% as AURIC fixed costs arrive. FY28E 4.5% (was 3.5%): ~7% more volume than we had on the same fixed-cost plan, and Konarc expected 6-7 pt better gross margin than Rizta like-for-like over time; partly offset by the temporary 2.7 pt reversing as capacity catches up. FY29E 7.0% (was 6.0%).",
+ "_q2CapexWhy": "Adds the Rs122 cr capacity enhancement approved on 26-Oct-2026 (Rs58 cr Hosur, Rs64 cr AURIC Phase 1), split ~Rs60 cr each into FY27E and FY28E."
 }

@@ -1,0 +1,59 @@
+{
+ "symbol": "J&KBANK",
+ "asOf": "2026-09-30",
+ "_note": "Street, ownership, peers, events, gaps and conflicts for J&K Bank as of 30-Sep-2026.",
+ "street": {
+  "_method": "Only one broker with a dated, disclosed method was found for 2026: Anand Rathi values J&K Bank on price to book (1.0x FY28E P/BV on 6-May-2026, 1.1x on 29-Jul-2026; its table also shows P/ABV). Trendlyne lists no other report since Jul-2023 (Edelweiss, not rated). Aggregator pages mention JM Financial (Buy ₹180) and ICICI Securities (Neutral ₹165) without dates or notes: not used. The street method is therefore P/B on FY28E book, which is also the PSU-bank convention (SBIN.ctx.js note).",
+  "brokers": [
+   { "broker": "Anand Rathi", "date": "2026-07-29", "rating": "Buy", "tp": 218, "method": "P/B", "multiple": "1.1x", "on": "FY28E book (BV ₹199.9)", "thesis": "Headline NIM miss (3.28%) but core NIM flat ex a ₹105 cr one-off; credit growth in line with system, RoA >1.2% / RoE ~14%; asset quality improving (gross slippage 0.42%); ECL impact below ₹1,600-1,700 cr", "estimates": { "fy27": { "nii": 6594, "ppop": 3758, "provisions": 429, "pat": 2491, "eps": 22.6, "bv": 174.7 }, "fy28": { "nii": 7671, "ppop": 4541, "provisions": 832, "pat": 2774, "eps": 25.2, "bv": 199.9 } }, "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/JKBK_RU_290726.pdf", "published": "2026-07-29", "standing": "Standing on 30-Sep-2026 (no later note found before the as-of date)" }
+  ],
+  "earlier": [
+   { "broker": "Anand Rathi", "date": "2026-05-06", "rating": "Buy", "tp": 198, "method": "P/B", "multiple": "1.0x", "on": "FY28E book", "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/JKBK_CU_060526.pdf", "published": "2026-05-06" }
+  ],
+  "consensusNote": "No consensus panel; the single broker's FY27E/FY28E PAT is ₹2,491 / 2,774 cr. Anand Rathi does not assume a one-time ECL charge in book and shows no dividend for FY26-FY28E."
+ },
+ "events": [
+  { "date": "2026-07-10", "what": "All-time high ₹201.75 (NSE); market value above ₹20,000 cr for the first time", "src": "brief" },
+  { "date": "2026-07-29", "what": "Q1FY27: NIM 3.28%, PAT −12.5% YoY; stock −12.8% to ₹154.63 that day", "src": "https://tradebrains.in/jk-bank-shares-plunge-12-q1-net-profit-dips-12-5-yoy/", "published": "2026-07-29" },
+  { "date": "2026-09-30", "what": "As-of close ₹138.65 (NSE)", "src": "data/market/closes/2026-09-30.json" }
+ ],
+ "industry": {
+  "points": [
+   { "t": "Rate cuts lowered loan yields faster than deposit costs: nearly two-thirds of bank credit carries a rate below 9% vs ~44% a year earlier (RBI data quoted by the bank); J&K's yield on advances 8.56% vs 9.35% a year earlier, cost of deposits only 9bp lower.", "src": "brief", "published": "2026-07-29" },
+   { "t": "Deposit competition: term deposits rose from 58% (FY19) to 61% (FY26) of scheduled commercial banks' deposits; equities and mutual funds took 46% of household financial savings in FY25 vs 27% in FY20 (bank's figures).", "src": "brief", "published": "2026-07-29" },
+   { "t": "RBI final Expected Credit Loss directions (27-Apr-2026) apply from 1-Apr-2027.", "src": "iar26", "published": "2026-08-29" },
+   { "t": "IMF (Jul-2026) trimmed India's FY27 growth forecast by 10bp to 6.4%.", "src": "brief", "published": "2026-07-29" }
+  ]
+ },
+ "ownership": {
+  "period": "Jun-2026", "promoter": 59.40, "fii": 9.38, "mf": 6.36, "fi": 1.00, "individuals": 18.51, "corporates": 2.53, "nri": 1.90, "others": 0.92,
+  "holders": [["Governments of the UTs of J&K and Ladakh (promoter)", 59.40]],
+  "prior": { "period": "Jun-2025", "promoter": 59.40, "fii": 8.01, "mf": 3.49, "fi": 2.14, "individuals": 22.12 },
+  "src": "Earnings Update Jun-2026 p13 (shareholding pattern)", "published": "2026-07-29",
+  "note": "The split between the J&K and Ladakh administrations is not in the Jun-2026 pattern; AR FY22 notes the bank was transferring shares to the UT of Ladakh. Kotak Mahindra Bank has RBI approval (6-May-2026) to acquire up to 9.99% (reported); no holding by it is disclosed in the Jun-2026 pattern."
+ },
+ "peers": {
+  "set": "PSU-bank set (SBIN.ctx.js note; SBIN.psuset.js): SBIN, BANKBARODA, PNB, CANBK, UNIONBANK, INDIANB, BANKINDIA, CENTRALBK, IOB, UCOBANK, MAHABANK, IDBI, J&KBANK; excluding J&K itself and the distorted CENTRALBK (FY21 loss) and UCOBANK (P/E up to 114x), ten names.",
+  "streetView": "J&K Bank calls itself, and is classified as, an old private-sector bank (IAR FY26), but it is government-controlled (59.4%) and the government's banker. Its 0.8-1.0x book multiple sits with the PSU banks (0.65-1.3x), not with mid-size private banks (Federal 1.95x, Karur Vysya 2.2x, City Union 2.1x). Our reading: the market prices it as a PSU bank; the mid-private set is a sensitivity row."
+ },
+ "critiques": [
+  { "t": "Growth came from low-yield rest-of-India corporate loans funded by bulk deposits; an investor on the call (Kotak MF) asked whether growth 'is coming at the cost of profitability' and asked for guidance closer to delivery.", "src": "call", "published": "2026-07-29" },
+  { "t": "Profit in FY24-FY26 was helped by near-zero or negative provisions (write-backs, recoveries from written-off accounts ₹1,177 cr cumulative in FY26 incl. upgrades) — not repeatable once ECL starts.", "src": "iar26; euMar24-26", "published": "2026-08-29" },
+  { "t": "Concentration: 62% of gross advances and 83% of deposits in J&K and Ladakh; Valley tourism and security events move the book (Q1FY27 call).", "src": "euJun26; call", "published": "2026-07-29" }
+ ],
+ "gaps": [
+  "GAM primer page for J&K Bank shows 'Last refreshed 13 Oct 2026' (Q2FY27-period data): not used.",
+  "Only one broker (Anand Rathi) with a dated note and method in 2026; no consensus panel. JM Financial / ICICI Securities targets seen on aggregators were not verified and are not used.",
+  "No quarterly net-NPA history long enough for an own P/ABV series; P/B used (ABV ≈ 95% of book at Jun-26: ₹134.47 vs NAV ₹141.46).",
+  "Split of the promoter stake between the J&K and Ladakh administrations at Jun-2026 not disclosed in the pattern we read.",
+  "The Hindu (8-Jun-2019) article on the vigilance raid could not be fetched (site blocks automated access): only its headline (via Wikipedia's citation) is reported.",
+  "FY21 KPIs (GNPA, CASA, NIM) not captured; annual KPI table starts in FY22.",
+  "Size and timing of the revised Tier-I raise not disclosed by 30-Sep-2026; not modelled.",
+  "Book value per share: Screener's consolidated book (₹149.8 FY26) includes revaluation reserves; the bank's NAV (₹136.64) excludes them. Our P/B history and target both use Screener's basis consistently."
+ ],
+ "conflicts": [
+  { "t": "Q1FY27 PAT: standalone ₹424.18 cr (Earnings Update) vs consolidated ₹428.80 cr; one press report (Multibagg, 11-Aug-2026) headlined 'PAT up 17%' using last year's figure. We use the company's numbers.", "src": "euJun26" },
+  { "t": "FY22 provisions: ₹356.68 cr in AR FY22 vs ₹319.76 cr in the restated comparatives of the Mar-2023 update; we use ₹319.76 cr (ties to Screener).", "src": "ar22; euMar23" },
+  { "t": "EPS FY23: company ₹12.43 (weighted shares) vs Screener ₹11.44 (year-end shares); the model uses Screener.", "src": "euMar23" }
+ ]
+}

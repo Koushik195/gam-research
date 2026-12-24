@@ -7,6 +7,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ADANIPOWER', 'research');
+// As-of guard (as in TCS.js): after a results update moves the as-of, the 30-Sep-2026 initiation text and valuation inputs stay frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ADANIPOWER: model is past the initiation as-of; initiation.json and val inputs left unchanged (frozen).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const MOD = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'ADANIPOWER.json'), 'utf8')).annual;
 const SEG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8')).annual;

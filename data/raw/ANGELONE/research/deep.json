@@ -1,0 +1,141 @@
+{
+  "asOf": "2026-09-30",
+  "units": "Rs crore unless stated",
+  "peers": {
+    "base": [
+      "NUVAMA",
+      "360ONE",
+      "ANANDRATHI",
+      "IIFLCAPS"
+    ],
+    "note": "Broking and wealth set, written at the top of tools/authoring/ANGELONE.ctx.js (set by this report). Base: NUVAMA (from listing, Sep-2023), 360ONE, ANANDRATHI (from listing, Dec-2021), IIFLCAPS. Excluded: CHOICEIN (P/E above 100x inside the window), GROWW (listed Nov-2025), 5PAISA (trough-distorted: FY26 EPS under half FY25), MOTILALOFS (reported EPS swings with mark-to-market gains on its own treasury book). Capital-market and AMC-widened sets are sensitivity rows.",
+    "src": "Screener.in P/E series and 30-Sep-2026 NSE closes (asof-peers.js)"
+  },
+  "street": {
+    "title": "The street likes the franchise but has priced in a recovery that July and August did not deliver",
+    "text": "We found five brokers with a view standing on 30-Sep-2026: MOSL (Buy, 16-Jul-2026), Citi (Buy, 16-Jul-2026), UBS (Neutral, 16-Jul-2026), JM Financial (Add, 18-Apr-2026, before Q1) and Kotak Institutional Equities (Buy, 28-May-2026, target not reported). All like the diversification into client funding, wealth and distribution; the debate is order volumes after SEBI's F&O rules. The notes we read were written before the July and August business updates, which showed average daily orders down to 5.21 mn in August from 6.77 mn in Q1.",
+    "methodText": "The two brokers that disclose a method use **P/E on FY28E EPS**: MOSL 24x (₹17.6, 16-Jul-2026) and JM Financial 20x (₹18, 18-Apr-2026). JM's note says the stock's 22x / 19x FY27E / FY28E P/E 'reflects the risk to earnings from any regulatory action on derivatives'. Citi and UBS targets are from secondary sources without a method. We therefore value Angel One on P/E, with P/B on book and a DCF as cross-checks.",
+    "streetMultTxt": "20-24x FY28E EPS (JM, MOSL)",
+    "src": "Notes and summaries listed per broker",
+    "estimates": [
+      {
+        "broker": "MOSL",
+        "date": "2026-07-16",
+        "FY27E": {
+          "rev": 4616.8,
+          "pat": 1358.7,
+          "eps": 14.9
+        },
+        "FY28E": {
+          "rev": 5303.8,
+          "pat": 1602.5,
+          "eps": 17.6
+        },
+        "note": "MOSL revenue is total income net of fees and commission and finance cost (FY26 Rs3,995 cr)"
+      },
+      {
+        "broker": "JM Financial",
+        "date": "2026-04-18",
+        "FY28E": {
+          "eps": 18
+        },
+        "note": "ADO 7.3 mn / 8.4 mn assumed for FY27E / FY28E; EBDAT margin 40% / 42%"
+      }
+    ],
+    "brokers": [
+      {
+        "broker": "Motilal Oswal (MOSL)",
+        "rating": "BUY",
+        "tp": 420,
+        "date": "2026-07-16",
+        "method": "P/E",
+        "multiple": "24x",
+        "on": "FY28E EPS",
+        "postQ1": true,
+        "thesis": "'Improving operational efficiency drives an 18% PAT beat'; FY27/28E EPS raised 1%/3% to Rs14.9/17.6 on the MTF book surge, 'offset by a lower order run rate'; core margin >45%",
+        "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/05d55bc4_ANGELONE-20260716-MOFSL-RU-PG012.pdf"
+      },
+      {
+        "broker": "Citi",
+        "rating": "BUY",
+        "tp": 380,
+        "date": "2026-07-16",
+        "method": null,
+        "multiple": null,
+        "on": null,
+        "postQ1": true,
+        "low": true,
+        "thesis": "Strong margin improvement and continued overhead control; scope for further margin expansion (press summary)",
+        "src": "https://scanx.trade/stock-news/angel-broking-ltd"
+      },
+      {
+        "broker": "UBS",
+        "rating": "NEUTRAL",
+        "tp": 360,
+        "date": "2026-07-16",
+        "method": null,
+        "multiple": null,
+        "on": null,
+        "postQ1": true,
+        "low": true,
+        "thesis": "Target raised from Rs340 (Apr-2026); rating and target from UBS's public disclosure table only",
+        "src": "https://researchdmz.ibb.ubs.com/openaccess/compliance/3838372_1_new.html"
+      },
+      {
+        "broker": "JM Financial",
+        "rating": "ADD",
+        "tp": 350,
+        "date": "2026-04-18",
+        "method": "P/E",
+        "multiple": "20x",
+        "on": "FY28E EPS (Rs18)",
+        "postQ1": false,
+        "thesis": "Downgraded from Buy: 'the stock price now captures the near-term earnings momentum'; 30%+ EPS compounding FY26-28E 'largely priced in'; next leg needs distribution, wealth and AMC to mature",
+        "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-04/17766736020.44894700.pdf"
+      },
+      {
+        "broker": "Kotak Institutional Equities",
+        "rating": "BUY",
+        "tp": null,
+        "date": "2026-05-28",
+        "method": null,
+        "multiple": null,
+        "on": null,
+        "postQ1": false,
+        "low": true,
+        "thesis": "11% order CAGR FY27-29E with FY27 orders near the Q4 run-rate; 20% MTF book CAGR; non-broking 9% of revenue by FY29E (target not in the press text)",
+        "src": "https://www.businesstoday.in/markets/stocks/story/groww-angel-one-nippon-amc-360-one-hdfc-amc-shares-buy-sell-or-hold-533582-2026-05-28"
+      }
+    ]
+  },
+  "critiques": [
+    "**Bull:** the client base keeps growing (39.6 mn in August 2026, +18% a year) and every cohort keeps paying after its acquisition year (Q1FY27 deck p.14); client funding, distribution, wealth and AMC were ~40% of gross revenue in Q1FY27, so trading is no longer the whole story.",
+    "**Bull:** Angel One kept its share through the F&O rules (22.2% of retail F&O turnover, 17.4% of cash in Q1FY27), and costs flexed: normalised EBDAT margin 43.6% in Q1 against 21.8% reported a year earlier.",
+    "**Bear:** broking is still ~60% of revenue and three quarters of it is F&O, the product SEBI is trying to shrink; average daily orders fell to 5.21 mn in August 2026 (-9.8% YoY) and SEBI is reviewing the derivatives settlement price.",
+    "**Bear:** the funding book (Rs7,421 cr average in August, +40% YoY) is borrowed money lent against shares; it is short-dated and margined, but it makes earnings more sensitive to a market fall and to funding costs.",
+    "**Bear:** governance is adequate but not spotless: SEBI fined the company in Nov-2025 and settled AP-supervision proceedings for Rs4.28 cr in Jun-2026; the promoter group's share fell 6.6 points in Q1FY26 with no sale disclosure we could find.",
+    "**Our view:** a good franchise at a fair price. Our EPS is below the street because we use July-August order data the notes did not have; the multiple is close to the street's 20-24x."
+  ],
+  "ownership": {
+    "asOf": "2026-06-30",
+    "promoter": 28.59,
+    "fii": 13.76,
+    "dii": 20.34,
+    "public": 37.3,
+    "src": "Screener.in shareholding (BSE filing for the quarter ended 30-Jun-2026); named holders from Trendlyne's copy of the filing"
+  },
+  "gaps": [
+    "ICICI Securities' rating and target standing on 30-Sep-2026: not found. HDFC Securities, Nuvama, Emkay, Jefferies, Goldman Sachs Angel One notes to 30-Sep-2026: not found.",
+    "Citi (Rs380) and UBS (Rs360) from secondary sources only (ScanX summary, not opened: the site refused our fetch; UBS public disclosure table). Methods not disclosed. Press also cites Elara Rs350 and Investec Rs340 without dates: not used.",
+    "July and August 2026 business updates: the exchange PDFs (NSE archives) could not be downloaded; figures from Business Today (5-Aug-2026) and IIFL (4-Sep-2026).",
+    "Quarterly orders Q1-Q3 FY26 and market shares read from chart labels in the Q1FY27 deck (p.33); exact values may differ by rounding.",
+    "Annual report FY26 not read in full: contingent liabilities, related-party detail and client-money notes are from the Q1FY27 deck balance sheet only.",
+    "Promoter group change in Q1FY26 (35.55% to 28.97%): no reclassification or sale disclosure found; our reading that it is a reclassification is an inference.",
+    "Commodity and currency broking by quarter: not separately disclosed in what we read; derived as gross broking less F&O and cash."
+  ],
+  "conflicts": [
+    "Employee cost guidance 'about Rs11 billion' (Q1 call): it is not clear whether ESOP cost (Rs183 cr in FY26) is included; we include it (FY26 employee + ESOP Rs1,067 cr, i.e. 'more or less flat'). If ESOP is extra, FY27E EBITDA would be ~Rs170 cr lower (EPS ~Rs1.3).",
+    "Margin bases differ: the company's EBDAT margin is on total net income (after fees and finance cost); ours (Screener basis) is EBITDA on gross revenue. Q1FY27: company 32.7% reported / 43.6% normalised; ours 33.9%.",
+    "Screener's annual 'Tax %' and 'Dividend Payout %' arrive one column late; re-aligned in ANGELONE.patch.js."
+  ]
+}

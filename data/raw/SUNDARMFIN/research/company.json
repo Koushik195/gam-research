@@ -1,0 +1,72 @@
+{
+ "symbol": "SUNDARMFIN",
+ "asOf": "2026-09-30",
+ "_note": "Fact base for Sundaram Finance (standalone NBFC + subsidiaries), as of 30-Sep-2026. Standalone unless marked. Every figure has src + published. The FY26 annual report and the investor presentations sit on nsearchives.nseindia.com, which did not answer from this machine (connection timed out, twice); the company site answered HTTP 406 to our client and BSE's announcement API refused access. We did not work around either; primary figures come from the company's results releases as carried verbatim by news wires, and from three broker result notes.",
+ "sources": {
+  "q1rel": { "src": "https://businessnewsthisweek.com/?p=434366", "published": "2026-08-03", "what": "Q1FY27 results release (standalone and consolidated), board meeting 3-Aug-2026" },
+  "fy26rel": { "src": "https://businessnewsthisweek.com/business/sundaram-finance-logs-disbursements-of-rs-32321-crores-for-fy26/", "published": "2026-05-25", "what": "FY26 results release" },
+  "fy24hl": { "src": "https://sundaramfinance.in/assets/app_docs/investor-info/financial_information/performance_highlights/2023-2024/fy24.pdf", "published": "2024-05", "what": "FY24 performance highlights (FY24 results month; exact day not visible to us) (read via search snippet; the site refuses our client)" },
+  "pl": { "src": "https://plindia.com/ResReport/SUF-4-8-26-PL.pdf", "published": "2026-08-04", "what": "Prabhudas Lilladher Q1FY27 result update (AUM mix, SOTP, financial tables)" },
+  "idbi": { "src": "https://www.idbidirect.in/IDBIAdmin/Pdf/SUF_RR_04082026-04-August-2026-598881558.pdf", "published": "2026-08-04", "what": "IDBI Capital Q1FY27 result review (quarterly P&L detail)" },
+  "hsie": { "src": "https://www.hdfcsec.com/hsl.docs//HSIE%20Results%20Daily%20-%2004%20Aug%2026%20-%20HSIE-202608040629199073867.pdf", "published": "2026-08-04", "what": "HDFC Securities results daily p5 (Sundaram Finance)" },
+  "nb": { "src": "https://www.businesstoday.in/amp/markets/stocks/story/bajaj-finance-hdb-financial-mmfs-shriram-finance-cifc-buy-hold-or-sell-target-prices-535974-2026-06-10", "published": "2026-06-10", "what": "Nirmal Bang sector note via Business Today" },
+  "rsgi": { "src": "https://www.business-standard.com/article/pti-stories/sundaram-finance-to-divest-40-stake-in-royal-sundaram-118111400956_1.html", "published": "2018-11-14", "what": "Royal Sundaram stake sale to Ageas (40% for ₹1,520 cr; Sundaram Finance keeps 50%)" },
+  "rsgi2": { "src": "https://www.business-standard.com/article/pti-stories/sundaram-finance-ageas-insurance-complete-jv-transaction-119022200782_1.html", "published": "2019-02-22", "what": "Ageas transaction completed" }
+ },
+ "annualKpis": [
+  { "fy": "FY23", "aum": 34554, "src": "derived: FY24 AUM ₹43,987 cr was 'up 27.3% from Mar 23' (fy24hl)" },
+  { "fy": "FY24", "aum": 43987, "patExExceptional": 1334, "src": "fy24hl" },
+  { "fy": "FY25", "aum": 51476, "provisions": 242, "feeIncome": 898, "disbursements": 28405, "pat": 1543, "gs3": 1.44, "ns3": 0.75, "pcr": 49, "crar": 20.4, "tier1": 17.4, "roa": 2.85, "roe": 16.3, "dps": 35, "src": "fy26rel (prior-year column); pl p7 (provisions, interest income)" },
+  { "fy": "FY26", "aum": 59908, "provisions": 458, "feeIncome": 1124, "disbursements": 32321, "pat": 1834, "nii": 3376, "gs3": 1.44, "ns3": 0.69, "pcr": 53, "crar": 19.1, "tier1": 17.2, "roa": 3.03, "roe": 17.49, "dps": 40, "exceptional": -75, "src": "fy26rel; pl p7" }
+ ],
+ "quarterlyKpis": [
+  { "q": "Q1FY26", "aum": 53278, "disbursements": 7310, "pat": 429, "gs3": 1.91, "ns3": 1.08, "pcr": 44, "crar": 20.0, "src": "q1rel (prior-year column)" },
+  { "q": "Q4FY26", "aum": 59908, "disbursements": 8051, "pat": 608, "gs3": 1.44, "ns3": 0.69, "src": "fy26rel; pl p2" },
+  { "q": "Q1FY27", "aum": 62275, "disbursements": 8947, "pat": 522, "nii": 925, "gs3": 1.71, "ns3": 0.88, "pcr": 49, "gnpaRbi": 2.28, "nnpaRbi": 1.35, "crar": 18.5, "tier1": 16.9, "roa": 3.06, "roe": 17.69, "src": "q1rel" }
+ ],
+ "fy26": {
+  "aum": 59908, "aumGrowth": 16, "disbursements": 32321, "disbGrowth": 14, "nii": 3376, "ppop": 2151, "pat": 1834, "patPrev": 1543, "q4pat": 608, "costToIncome": 28.71, "gs3": 1.44, "ns3": 0.69, "pcr": 53, "gnpaRbi": 2.14, "nnpaRbi": 1.27, "crar": 19.1, "tier1": 17.2, "roa": 3.03, "roe": 17.49, "roeInclLabour": 17.0, "dps": 40, "dpsInterim": 16, "dpsFinal": 24, "exceptional": 75,
+  "consolPat": 2059, "consolPatPrev": 1879, "consolExceptional": 76, "consolLendingInsAum": 89541, "amcAum": 77457, "amcAumPrev": 71826, "amcProfit": 174, "amcProfitPrev": 154,
+  "shfDisb": 6805, "shfPat": 282, "shfPatPrev": 245, "shfGs3": 1.11, "shfNs3": 0.51, "rsgiGwp": 4638, "rsgiGwpPrev": 4065, "rsgiPat": 107, "rsgiPatPrev": 133,
+  "quoteViji": "steady and sustainable growth with best-in-class asset quality", "quoteLochan": "confident of our plan to gain market share",
+  "note": "PAT growth of 19% was helped by higher dividend income (from subsidiaries).", "src": "fy26rel", "published": "2026-05-25"
+ },
+ "q1fy27": {
+  "aum": 62275, "aumPrev": 53278, "disbursements": 8947, "disbPrev": 7310, "nii": 925, "niiPrev": 781, "profitOps": 598, "profitOpsPrev": 436, "pat": 522, "patPrev": 429, "costToIncome": 30.70, "costToIncomePrev": 29.84,
+  "gs3": 1.71, "ns3": 0.88, "pcr": 49, "gnpaRbi": 2.28, "nnpaRbi": 1.35, "roa": 3.06, "roe": 17.69, "crar": 18.5, "tier1": 16.9,
+  "consolPat": 636, "consolPatPrev": 475, "consolLendingInsAum": 92887, "amcAum": 90089, "amcAumPrev": 80501, "amcEquityShare": 80, "amcPat": 51, "amcPatPrev": 45,
+  "rsgiGwp": 1380, "rsgiGwpPrev": 1289, "rsgiPat": 135, "rsgiPatPrev": 127, "rsgiCombinedRatio": 116,
+  "shfDisb": 1643, "shfPat": 85, "shfPatPrev": 62, "shfGs3": 1.42, "shfNs3": 0.69, "shfAum": 20330, "shfAumGrowth": 13, "shfNonHousing": 51,
+  "interestIncome": 1764, "interestExpense": 972, "opex": 326, "provisions": 109, "cof": 6.96, "yieldChgBp": -19, "currentCollections": 92,
+  "mix": { "cv": 42.9, "car": 24.2, "ce": 10.6, "tractor": 6.8, "src": "pl p1" },
+  "growthBySegment": { "car": 15.9, "commercialLendingOthers": 44, "mhcv": 12.2, "retailCv": 8.4, "ce": 14.7, "tractor": 15.2, "src": "pl p1" },
+  "cvDisbGrowth": 2, "commercialLendingDisbGrowth": 228.9, "commercialLendingDisbShare": 21.5, "netNewBranches4q": 74, "coreRoe": 18.2,
+  "quoteViji": "opened with stronger demand than Q1FY26", "quoteLochan": "The operating environment is turning more supportive for growth.",
+  "src": "q1rel; pl p1-2; idbi p2; hsie p5", "published": "2026-08-03"
+ },
+ "guidance": { "formal": false, "text": "No numerical guidance and no earnings call ('There is no concall held by Company', IDBI p1). Management: gain market share; operating environment turning more supportive; geopolitical uncertainty and monsoon shortfalls are watch items.", "src": "q1rel; fy26rel; idbi p1" },
+ "subsidiaries": {
+  "_note": "Per-share values are Prabhudas Lilladher's SOTP (4-Aug-2026, Exhibit 3), the only broker we saw that itemises the parts; HSIE's SOTP (₹4,835) does not itemise them in the note we read.",
+  "shf": { "name": "Sundaram Home Finance", "stake": 100, "basis": "1.5x FY25 net worth", "ps": 311 },
+  "amc": { "name": "Sundaram Asset Management", "stake": 100, "basis": "10% of last reported AUM", "ps": 697 },
+  "rsgi": { "name": "Royal Sundaram General Insurance (JV with Ageas)", "stake": 50, "basis": "last transaction (Ageas bought 40% for ₹1,520 cr in Feb-2019)", "ps": 137 },
+  "others": { "name": "Other subsidiaries and associates", "basis": "net worth of other investments, FY26", "ps": 7 },
+  "holdDiscount": 20, "grossPs": 1152, "netPs": 922, "src": "pl p3", "published": "2026-08-04"
+ },
+ "management": [
+  { "name": "Harsha Viji", "role": "Executive Vice Chairman", "src": "q1rel" },
+  { "name": "Rajiv Lochan", "role": "Managing Director", "src": "q1rel" }
+ ],
+ "governance": {
+  "promoter": "TVS / Sundaram group families (promoter group 37.2% at Jun-2026, no pledge per PL p1 and HSIE p5)",
+  "flags": "None found in the sources we could read up to 30-Sep-2026: no regulatory action, auditor qualification or promoter pledge reported. The annual report (auditor's report, related-party note) could not be read: see gaps.",
+  "disclosure": "No earnings call; results releases and a quarterly presentation only (IDBI p1).",
+  "src": "pl p1; hsie p5; idbi p1"
+ },
+ "history": [
+  { "year": 1954, "event": "Incorporated in Chennai to finance commercial vehicles (hire purchase)", "src": "Screener.in company profile" },
+  { "year": 2019, "event": "Sold 25.9% of Royal Sundaram General Insurance to Ageas (Ageas bought 40% for ₹1,520 cr in all, completed Feb-2019); Sundaram Finance keeps 50%. Standalone FY19 other income of ₹611 cr includes the gain.", "src": "rsgi; rsgi2; Screener standalone P&L" },
+  { "year": 2024, "event": "FY24 PAT ₹1,454 cr includes an exceptional gain; ₹1,334 cr before it", "src": "fy24hl" },
+  { "year": 2026, "event": "FY26: ₹75 cr exceptional charge for the new Labour Codes", "src": "fy26rel" }
+ ]
+}

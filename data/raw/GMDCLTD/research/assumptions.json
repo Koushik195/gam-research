@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-02",
  "_note": "GAM Research forecast drivers for GMDC (consolidated, Rs crore). Base year FY26 from Screener (consolidated; revenue net of GST compensation cess; no minorities, 31.8 crore shares). Revenue is one growth path computed from the business-line build in `build` (lignite tonnes x realisation, other minerals, power, Odisha coal, less inter-segment); the EBITDA margin comes from the build (mining EBITDA per tonne, power, coal, corporate cost). Both are checked against the model in tools/authoring/GMDCLTD.ctx.js. We do not use the engine volume x price path because its Excel labels are vehicle-specific (engine gap, as NMDC and COALINDIA). Valued on EV/EBITDA (Sep-28E), the method the only covering broker (Nuvama) and the street use for mining peers; the multiple is derived in GMDCLTD.ctx.js and written here by GMDCLTD.val.js.",
  "years": [
   "FY27E",
@@ -7,20 +7,20 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  53.686,
-  7.608,
-  12.882
+  58.67,
+  6.757,
+  11.705
  ],
  "_revenueWhy": "From the build (see build._why). FY27E +54% on FY26 net-of-cess revenue: lignite 9.3 MT (+18%) at Rs3,750/t (+34%), power Rs450 cr (Rs216 cr) as Akrimota runs after its revamp. Q1FY27 revenue was Rs907 cr, +39% on Q1FY26 net of cess. FY28-29E: volumes up, prices easing, first Odisha coal.",
  "ebitdaMargin": [
-  24.487,
-  23.732,
-  22.909
+  23.171,
+  22.65,
+  21.822
  ],
  "_marginWhy": "From the build. FY26 17.6% was depressed by Rs145 cr of mine-closure charges (Rs48 cr in FY25), power-plant repairs and a Rs80 cr power loss; Q1FY27 21.1%; FY24-25 ~25%; FY23 peak 38%. FY27E ~24.5% assumes about 40% of the price rises after Q1 reach EBITDA (diesel, royalty and contractor rates follow prices). CARE (28-Sep-2026) expects a material improvement in FY27 profitability.",
  "capex": [
-  1300,
-  1700,
+  1000,
+  2000,
   2000
  ],
  "_capexWhy": "FY26 Rs1,034 cr, FY25 Rs644 cr (Screener). CARE (Sep-2026): over Rs8,750 cr in four years (~Rs4,000 cr lignite, ~Rs3,500 cr Odisha coal, the rest critical minerals and power); ~45% land and ~15% rehabilitation, both prone to delay, so we phase Rs5,000 cr over FY27-29E, which keeps FY29 net debt near what CARE expects (net debt below 0.75x operating profit). GMDC has spent less than budgeted before (FY25 board budget Rs3,041 cr vs Rs644 cr spent).",
@@ -50,9 +50,9 @@
  "_interestLabel": "Finance cost (GSFS term loan for the power-plant revamp, leases)",
  "_interestWhy": "FY26 Rs7 cr; Q1FY27 Rs6.6 cr after the power plant was capitalised (term loan from GSFS Rs279 cr at Mar-26). CARE expects need-based debt for capex; in the engine new debt shows up as lower net treasury.",
  "taxRate": [
-  25.5,
-  25.5,
-  25.5
+  27,
+  26.5,
+  26.5
  ],
  "_taxWhy": "Statutory 25.17%. FY26 24% and FY25 25% after earlier-year reversals (Rs50 cr, Rs43 cr); Q1FY27 28%.",
  "payout": [
@@ -77,12 +77,12 @@
    "powerResult": -80
   },
   "ligniteMt": [
-   9.3,
-   10.2,
-   11
+   9.7,
+   10.5,
+   11.2
   ],
   "ligniteReal": [
-   3750,
+   3725,
    3375,
    3200
   ],
@@ -112,9 +112,9 @@
    350
   ],
   "miningEbitdaPerT": [
-   1150,
-   1010,
-   940
+   1080,
+   960,
+   890
   ],
   "powerEbitda": [
    60,
@@ -153,7 +153,7 @@
  "scenarios": {
   "bull": {
    "label": "Bull",
-   "narrative": "Imported coal stays high: lignite prices hold near the Sep-2026 level (~₹3,900-4,000/t), volumes reach the 9.7 MT target and ~11.5 MT by FY29, diesel eases and Akrimota runs above 60%.",
+   "narrative": "Imported coal stays high: lignite prices hold at the Oct-2026 list level (~₹4,000-4,100/t realised), volumes beat the 9.7 MT target (H1 +28.5%) and reach ~12 MT by FY29, diesel eases and Akrimota runs above 60%.",
    "revenueGrowthDelta": 4,
    "marginDelta": 5,
    "fadeMarginTo": 25
@@ -215,5 +215,16 @@
     }
    ]
   }
+ },
+ "_q2fy27Why": {
+  "_note": "Q2FY27 update (2-Nov-2026): drivers changed after the 30-Oct-2026 results. Initiation values in brackets.",
+  "ligniteMt": "H1FY27 despatch 4.46 MT (+28.5% YoY; Ministry of Coal, Sep-2026 statistics), so Q2 2.05 MT (+38% YoY) against our ~1.74 MT path; September alone 0.72 MT (+50%). FY27E 9.7 MT, the company target (was 9.3): H2 needs 5.24 MT, +19% on H2FY26, below H1's +28.5%. FY28-29E 10.5 / 11.2 MT (10.2 / 11.0) off the higher Bhavnagar base.",
+  "ligniteReal": "Q2 realisation ~Rs3,705/t (GAM-derived: mining segment revenue ~Rs810 cr less ~Rs50 cr of other minerals, over 2.05 MT), +13% QoQ but ~5% below our ~Rs3,914 path (Q2-Q4 average implied by FY27E). List prices kept rising: medium-customer BA grade Rs3,495 (17-Sep) -> Rs3,570 (19-Oct), unchanged on 1-Nov; Tadkeshwar TA grade +8% on 1-Nov. H1 ~Rs3,480; H2 ~Rs3,950 (Q3 at current lists, some easing in Q4) gives FY27E Rs3,725 (3,750). FY28-29E unchanged (Rs3,375 / 3,200): the thesis that the imported-coal spike fades is untouched by one quarter.",
+  "miningEbitdaPerT": "Q2 mining EBITDA ~Rs1,050/t (mining result Rs194 cr plus ~Rs21 cr of mining D&A, over 2.05 MT; Q1 ~Rs950): realisation rose ~Rs430/t QoQ but only about a quarter reached EBITDA (other expenses +15% QoQ, +42% YoY; royalty and DMF are ad valorem; monsoon-quarter fixed costs). FY27E Rs1,080 (1,150): H1 ~Rs995, H2 ~Rs1,150 on higher volume and price. FY28-29E Rs960 / 890 (1,010 / 940): cost per tonne runs ~Rs50 above our path.",
+  "revenueGrowth": "From the build: FY27E revenue Rs4003 cr (Rs3,877 cr), FY28E Rs4274 cr (4,172), FY29E Rs4774 cr (4,710). H1FY27 revenue Rs1,810 cr (+45% YoY).",
+  "ebitdaMargin": "From the build: FY27E EBITDA Rs928 cr (949), FY28E Rs968 cr (990), FY29E Rs1042 cr (1,079). Q2 margin 21.1% (Q1 21.1%); power turned positive (segment result +Rs8.7 cr vs -Rs6 cr in Q1), so powerEbitda (Rs60 cr) is unchanged.",
+  "capex": "H1FY27 capex ~Rs296 cr (operating cash flow Rs672 cr less free cash flow Rs376 cr, as reported on results day), 23% of our FY27E Rs1,300 cr; GMDC has under-spent budgets before. FY27E Rs1,000 cr, with Rs300 cr moved to FY28E (Rs2,000 cr); the four-year total is unchanged.",
+  "taxRate": "Effective tax 28% in Q1 and 27% in Q2 (Screener); CSR (~Rs60 cr a year) is not deductible and we assume no earlier-year reversals. 27% / 26.5% / 26.5% (25.5%).",
+  "unchanged": "Other minerals, power revenue and EBITDA, Odisha coal (first output Q4FY27, 2 / 5 MT in FY28-29E), corporate cost, other income (Q2 Rs84 cr, H1 Rs160 cr: on track for FY27E Rs313 cr), finance cost (Rs6.6 cr a quarter), payout, DCF inputs and all valuation multiples (EV/EBITDA 10.5x Sep-28E base, 14.5x bull, 6x bear)."
  }
 }

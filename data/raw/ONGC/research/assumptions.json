@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "GAM Research forecast drivers for ONGC, standalone (domestic E&P), Rs crore. One segment ('ep') whose revenue and EBITDA come from the price x volume and cost build in 'build' (checked in tools/authoring/ONGC.ctx.js). ONGC is valued as the street values it: a sum of the parts of the standalone business on P/E (core profit, before dividends from the stakes), the listed stakes at the 30-Sep-2026 closes less a holding discount, ONGC Videsh and the unlisted subsidiaries. Parts are written by tools/authoring/ONGC.val.js.",
  "years": [
   "FY27E",
@@ -14,9 +14,9 @@
    "marginLabel": "EBITDA",
    "base": 132506,
    "growth": [
-    31.18,
-    -14.85,
-    3.49
+    36.88,
+    -13.07,
+    -4.46
    ],
    "revPct": [
     100,
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    55.17,
-    50.87,
-    50.99
+    54.89,
+    52.52,
+    50.53
    ],
    "hist": {
     "driver": "rev",
@@ -61,38 +61,38 @@
   },
   "_baseWhy": "FY26 actuals (AR FY26 ten-year table): crude Rs83,810 cr on 18.79 MMT sold, gas Rs36,330 cr on 15.491 BCM; Brent US$70.45 (AR MD&A), INR/US$ 88.31 (PPAC). Gas US$7.3/mmBtu = average 'overall' realisation of the FY26 quarters (JM: US$7.1-7.6). Each line scales with volume, price and the rupee.",
   "crudeSoldMmt": [
-   18.4,
-   18.9,
-   19.1
+   18,
+   18.5,
+   18.7
   ],
   "_crudeVolWhy": "Q1FY27 crude production -5% YoY (KG-98/2 reservoir problems, Western Offshore pipeline work, well shut-ins during project hook-ups); management expects oil to recover to about last year's level by year-end and +~0.5 MMT in FY28 (half of the ~1 MMTOE FY28 gain). PL cut FY27E standalone oil to 18.9 MMT production (-2%).",
   "brent": [
-   90.5,
-   69.5,
+   99.5,
+   77.5,
    70
   ],
   "_brentWhy": "FY27E: Q1 ~US$97.5 (management), Jul-Sep ~US$96, then the EIA Sep-2026 path (US$90 in 2H2026, ~US$85 in Q1-2027). FY28E: EIA's US$77 in Q2-2027 and ~US$67 in 2H2027 and after. FY29E: US$70, between EIA's 2027 exit and management's US$75+ long-run view. The street uses US$80 FY27E and US$70-75 from FY28E. Realisation tracks Brent (contracts with refiners at a small premium; Q1FY27 US.45 vs Brent ~US-98).",
   "inrUsd": [
-   95,
+   95.5,
    96.5,
    98
   ],
   "_fxWhy": "Rupee ~95.4/US$ in Aug-2026 (JM key data) vs 88.31 FY26 average; we assume ~1.5% a year depreciation thereafter.",
   "gasSoldBcm": [
-   15.2,
-   16,
-   16.4
+   15,
+   15.8,
+   16.2
   ],
   "_gasVolWhy": "Q1FY27 gas sales 3.7 BCM (-4% YoY; offtake problems at isolated fields). New gas from DUDP (+2 mmscmd by Dec-26), East Coast CPP (1.3), Tapti/Daman (0.5) and KG-98/2 (3 mmscmd by Q4FY27, 6-7 by Q4FY28): management guides +1 BCM in FY27 production and ~+0.5 MMTOE gas in FY28. PL: FY28E gas production 20.4 BCM (+5%).",
   "gasUsd": [
-   8.7,
-   7.8,
+   8.3,
+   8,
    7.8
   ],
   "_gasPriceWhy": "Q1FY27 US$9.2 overall (APM capped at US$7.00, new-well gas US$13.31 on 24% of sales). FY27E: formula price US$9.0 in Sep-2026 falls with crude, so new-well gas (1.2x the formula, uncapped) eases to ~US$10-11: US$8.7 average. FY28-29E: at ~US$70 crude the formula (10% of the Indian basket) is ~US$7.0, at or below the US$7.25-7.50 ceiling; new-well gas ~US$8.4 on 28-30% of volumes: ~US$7.8 overall.",
   "vapRev": [
-   14200,
-   12800,
+   15000,
+   13600,
    13100
   ],
   "_vapWhy": "LPG, naphtha, ethane-propane: FY26 Rs11,879 cr; Q1FY27 ~Rs3,830 cr (JM) at US$97 crude. Scaled with crude and the rupee.",
@@ -132,11 +132,18 @@
   ],
   "_explWhy": "Survey plus dry wells: FY25 Rs9,826 cr, FY26 Rs9,729 cr (Q4FY26 dry wells Rs5,110 cr). Q1FY27 low (dry wells Rs1,108 cr; surveys delayed by retendering) but management expects a big post-monsoon survey programme and more deepwater wells (Rs800-1,000 cr each) under Samudra Manthan.",
   "otherCosts": [
-   5000,
+   6800,
    4000,
    4000
   ],
-  "_otherWhy": "Provisions and write-offs (FY26 Rs3,948 cr) plus exchange loss (Rs2,699 cr) and other items: Rs6,702 cr in FY26. Q1FY27 implies ~Rs1,100 cr a quarter; the rupee's fall keeps FY27 high."
+  "_otherWhy": "Provisions and write-offs (FY26 Rs3,948 cr) plus exchange loss (Rs2,699 cr) and other items: Rs6,702 cr in FY26. Q1FY27 implies ~Rs1,100 cr a quarter; the rupee's fall keeps FY27 high.",
+  "_q2BrentWhy": "Q2FY27: was 90.5/69.5/70. EIA Oct-2026 STEO (6-Oct-2026) raised 4Q26 Brent to US$105 (+US$14) after the September East-West pipeline attacks (spot peak US$131), then US$95/87/80/74 in 1Q-4Q27. FY27E = Q1 US$103 + Q2 US$96 (actual) + EIA US$105/95 = ~US$99.5; FY28E = EIA US$87/80/74 plus ~US$70 for Jan-Mar-28 = ~US$77.5; FY29E unchanged at US$70. Realisation keeps the FY26 discount to Brent (Q2: nominated US$92.33 vs Brent US$95.95).",
+  "_q2CrudeVolWhy": "Q2FY27: was 18.4/18.9/19.1. H1 standalone crude 8.89 MMT (-4.6% YoY), Q2 flat QoQ at 4.44 MMT; KG-98/2 oil ~19 kb/d with no ramp-up timeline (call: reservoir much more complex than expected) and PRP-8/9 delays. Management keeps the ~39 MMTOE FY27 guidance, but H1 ran at ~37.9 annualised: we take ~2% off each year.",
+  "_q2GasVolWhy": "Q2FY27: was 15.2/16.0/16.4. Q2 standalone gas 4.84 BCM (-1.6% YoY) with onshore offtake losses (OTPC Tripura shutdown); the three KG-98/2 gas wells slipped to Q4FY27 (+~1.5 mmscmd).",
+  "_q2GasPriceWhy": "Q2FY27: was 8.7/7.8/7.8. Q2 APM gas US$7.00, new-well gas US$10.24 (H1 US$11.78; >34% of nomination gas revenue): ~US$7.8 overall in Q2, below our US$8.7. H2 new-well gas rises with the higher crude basket (~US$12): FY27E US$8.3. FY28E +US$0.2 on the higher Brent deck (new-well gas ~US$9.3 on ~30% of volume).",
+  "_q2FxWhy": "Q2FY27: FY27E was 95.0. Q2 realisation implies ~Rs95.6/US$ (Rs8,826/bbl at US$92.33).",
+  "_q2VapWhy": "Q2FY27: was 14,200/12,800/13,100; scaled with the higher Brent deck.",
+  "_q2OtherWhy": "Q2FY27: FY27E was 5,000. Q2 other expenses include a Rs1,861 cr provision against a terminal excise duty refund receivable from DGFT (under litigation): added to FY27E as a one-off."
  },
  "capex": [
   26500,
@@ -144,7 +151,7 @@
   28000
  ],
  "_capexWhy": "Guidance US$3.5-4.0 bn a year (Rs33,000-38,000 cr at Rs95); FY26 Rs35,878 cr. The engine adds capex to the gross block and the cost build already expenses dry wells, so we enter capex less ~Rs8,500-10,000 cr of exploratory wells that end up written off: Rs35,000 / 36,500 / 37,500 cr of total spend.",
- "depRateOnGrossBlock": 6.5,
+ "depRateOnGrossBlock": 6.9,
  "_depWhy": "Depletion, depreciation and amortisation (incl. impairment) Rs25,134 cr in FY26; Q1FY27 Rs6,283 cr (Rs25,100 cr a year). Rate set so FY27E is ~Rs25,500 cr.",
  "treasuryYield": [
   0,
@@ -153,13 +160,13 @@
  ],
  "_treasuryWhy": "Other income is built (below), not a yield on 'treasury', because the engine's treasury here also holds the stakes at book value.",
  "otherIncome": [
-  9600,
+  10400,
   10000,
   10500
  ],
  "_otherIncomeWhy": "FY26 Rs10,356 cr = interest Rs4,051 cr (bank deposits Rs2,174 cr on Rs28,660 cr cash; site-restoration fund Rs1,617 cr) + dividends Rs4,807 cr (HPCL 1,811, IOC+GAIL 2,202, MRPL 502, Petronet 188, OVL 51, PMHB 53) + other Rs1,498 cr. TTM Jun-26 Rs11,007 cr; Q1FY27 Rs1,861 cr (no dividends in Q1). FY27E: interest 4,100 + dividends 4,000 (HPCL's Q1 loss rules out interims) + other 1,500; FY28E 4,300 + 4,200 + 1,500; FY29E 4,500 + 4,500 + 1,500.",
  "dividendIncome": [
-  4000,
+  4400,
   4200,
   4500
  ],
@@ -171,9 +178,9 @@
  "_interestLabel": "Interest (mostly on leases)",
  "_interestWhy": "FY26 Rs4,529 cr, Q1FY27 Rs1,086 cr: mostly interest on Rs25,822 cr of lease liabilities (rigs, vessels); borrowings only Rs7,823 cr.",
  "taxRate": [
-  23.84,
-  23.2,
-  23.13
+  23.76,
+  23.4,
+  22.98
  ],
  "_taxWhy": "Statutory 25.17%; dividends received are deductible under section 80M, so the effective rate is ~25.17% x (PBT - dividends) / PBT. Set by ONGC.val.js from the build.",
  "payout": [
@@ -226,69 +233,69 @@
    {
     "name": "ONGC standalone (core): P/E on Sep-28E core profit",
     "adj": {
-     "base": 131635,
-     "bull": 258917,
-     "bear": 67304
+     "base": 134331,
+     "bull": 264107,
+     "bear": 68693
     },
-    "metricLabel": "Sep-28E core profit (½ FY28E + ½ FY29E, before dividends from the stakes) ₹37,610 cr × 3.5x (bull 5.5x on ₹47,076 cr, bear 2.5x on ₹26,922 cr)",
-    "note": "ONGC's own implied forward P/E on core profit since Apr-2021 (median 3.3x), times the +2.2% oil-and-gas sector move at 30-Sep-2026."
+    "metricLabel": "Sep-28E core profit (½ FY28E + ½ FY29E, before dividends from the stakes) ₹38,380 cr × 3.5x (bull 5.5x on ₹48,019 cr, bear 2.5x on ₹27,477 cr)",
+    "note": "Core multiple unchanged from the 30-Sep-2026 initiation (ONGC's own implied forward core P/E since Apr-2021, median 3.3x, times the +2.2% oil-and-gas sector move)."
    },
    {
     "name": "HPCL: 54.9% stake at market",
     "adj": {
-     "base": 40930,
-     "bull": 40930,
-     "bear": 40930
+     "base": 45230,
+     "bull": 45230,
+     "bear": 45230
     },
-    "metricLabel": "116.83 cr shares × ₹350.35 (NSE close, 30-Sep-2026)",
+    "metricLabel": "116.83 cr shares × ₹387.15 (NSE close, 6-Nov-2026)",
     "note": "Subsidiary; AR FY26 note 11.1."
    },
    {
     "name": "MRPL: 71.63% stake at market",
     "adj": {
-     "base": 21252,
-     "bull": 21252,
-     "bear": 21252
+     "base": 22053,
+     "bull": 22053,
+     "bear": 22053
     },
-    "metricLabel": "125.53 cr shares × ₹169.29 (NSE close, 30-Sep-2026)",
+    "metricLabel": "125.53 cr shares × ₹175.67 (NSE close, 6-Nov-2026)",
     "note": "Subsidiary (HPCL holds a further 16.96%); AR FY26 note 11.1."
    },
    {
     "name": "Indian Oil: 14.2% stake at market",
     "adj": {
-     "base": 27065,
-     "bull": 27065,
-     "bear": 27065
+     "base": 29335,
+     "bull": 29335,
+     "bear": 29335
     },
-    "metricLabel": "200.58 cr shares × ₹134.93 (NSE close, 30-Sep-2026)",
+    "metricLabel": "200.58 cr shares × ₹146.25 (NSE close, 6-Nov-2026)",
     "note": "Investment (FVTOCI); AR FY26 note 11.1."
    },
    {
     "name": "GAIL: 4.97% stake at market",
     "adj": {
-     "base": 5572,
-     "bull": 5572,
-     "bear": 5572
+     "base": 6070,
+     "bull": 6070,
+     "bear": 6070
     },
-    "metricLabel": "32.67 cr shares × ₹170.55 (NSE close, 30-Sep-2026)",
+    "metricLabel": "32.67 cr shares × ₹185.79 (NSE close, 6-Nov-2026)",
     "note": "Investment (FVTOCI); AR FY26 note 11.1."
    },
    {
     "name": "Petronet LNG: 12.5% stake at market",
     "adj": {
-     "base": 5334,
-     "bull": 5334,
-     "bear": 5334
+     "base": 5944,
+     "bull": 5944,
+     "bear": 5944
     },
-    "metricLabel": "18.75 cr shares × ₹284.50 (NSE close, 30-Sep-2026)",
+    "metricLabel": "18.75 cr shares × ₹317.00 (NSE close, 6-Nov-2026)",
     "note": "Associate; AR FY26 note 11.1."
    },
    {
     "name": "Less: holding discount on the listed stakes",
     "adj": {
-     "base": -20031,
-     "bull": -20031,
-     "bear": -25038
+     "base": -21726,
+     "bull": -21726,
+     "bear": -27158
     },
     "metricLabel": "Base 20%, bull 20%, bear 25% of the listed stakes",
     "note": "House rule for listed stakes inside an operating company: 20% unless the street clearly differs (JM and BOB 20%, MOSL and PL 25%, Geojit 50%)."
@@ -351,5 +358,7 @@
     }
    ]
   }
- }
+ },
+ "_q2DepWhy": "Q2FY27: was 6.5. Q2 depreciation, depletion and impairment Rs8,476 cr (Q1 Rs6,283 cr) as exploratory wells held for long periods were impaired on audit advice; management will revisit them as development plans firm up. Rate raised so FY27E is ~Rs27,000 cr (H1 Rs14,759 cr).",
+ "_q2OtherIncomeWhy": "Q2FY27: FY27E was 9,600 (dividends 4,000). H1 other income Rs6,327 cr (Q2 Rs4,466 cr, with the final dividends from the stakes): FY27E 10,400 incl. dividends 4,400."
 }

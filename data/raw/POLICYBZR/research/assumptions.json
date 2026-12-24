@@ -1,0 +1,159 @@
+{
+ "asOf": "2026-11-02",
+ "_note": "GAM Research forecast drivers for PB Fintech (consolidated, ₹ crore). Single-segment model: revenue grows at the rate of the business-line build below (checked to sum to model revenue in POLICYBZR.ctx.js); EBITDA margin is reported (after the ESOP charge); treasury income = yield × opening net cash (company cash, investments, fixed deposits in other financial assets and the PB Healthcare associate, less lease liabilities). Base case: IRDAI's 23-Sep-2026 draft on distribution commissions takes effect from 1-Apr-2027 broadly as proposed, with part of the hit offset by volume and cost cuts. Valued on P/E on Sep-28E EPS with a rule-derived multiple; DCF cross-check.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "base": {
+   "core": 3601,
+   "pbp": 2106,
+   "uaeCorp": 382.3,
+   "other": 704.7
+  },
+  "_baseWhy": "FY26: insurance broker services ₹6,089.3 cr and other services ₹704.7 cr (AR FY26 note 38). Within insurance, the AR's revenue mix (Policybazaar core online 53%, PB Partners 31% of ₹6,794 cr) gives ₹3,601 cr and ₹2,106 cr; the remaining ₹382.3 cr is the UAE (₹271 cr, geographical note) plus corporate broking and other insurance lines. The mix shares are rounded to whole per cent (±₹34 cr each).",
+  "names": {
+   "core": "Policybazaar core online (direct-to-consumer)",
+   "pbp": "PB Partners (point-of-sale agents)",
+   "uaeCorp": "UAE, corporate and other insurance",
+   "other": "Paisabazaar and other services"
+  },
+  "growth": {
+   "core": [
+    33,
+    -3,
+    22
+   ],
+   "pbp": [
+    35,
+    -40,
+    10
+   ],
+   "uaeCorp": [
+    20,
+    5,
+    15
+   ],
+   "other": [
+    0,
+    12,
+    15
+   ]
+  },
+  "_growthWhy": "FY27: core insurance revenue +46% and PB Partners +47% in Q1FY27, but Q3-Q4FY26 carried a one-off GST-cut boost ('Q1 has already started to fade', Q1 call) and the draft paper may pull some buying forward or unsettle insurers in H2; other services −1% in Q1 (Paisabazaar core +25%, PB Connect wholesale exited). FY28: no-draft path ~+28% for core, then the draft: management sees general-insurance NPV at one-third to 40% of today and core revenue ~30% lower before offsets, with 15-20% won back through volume (24-Sep call); we take −24% against the path, i.e. −3% y/y. PB Partners −40%: the draft pays POSPs out of the IDE's capped commission ('challenged', per management on 24-Sep). UAE unaffected; corporate group-health caps bite. FY29: core growth resumes on a lower base (+22%), PB Partners +10%.",
+  "_q2Why": "Q2FY27 (2-Nov-2026): H1 revenue +37% (core insurance +42% in Q2, PB Partners premium +36%, other services −12% y/y with core credit +19% but PB Connect wholesale gone). H2FY26 carries the GST-cut boost and management expects the industry's Q4 'may not even be a growth quarter' (30-Oct call), so H2 grows ~24%: FY27 core 36%→33%, PB Partners 38%→35%, other services 6%→0%. FY28-29 rates unchanged: the draft is still a draft, our base case (caps from 1-Apr-2027) stands."
+ },
+ "revenueGrowth": [
+  29.5,
+  -13.3,
+  18.1
+ ],
+ "_revenueWhy": "Sum of the business-line build (the authoring script checks it to within 0.3%).",
+ "ebitdaMargin": [
+  9,
+  9,
+  11
+ ],
+ "_marginWhy": "Reported EBITDA after the ESOP charge (Screener): 7.5% in FY26 (adjusted 10.7%), 7.3% in the seasonally weakest Q1FY27 (Q1FY26 2.5%). FY27E 10% (the ₹1,000 cr PAT target needs ~11%). FY28E 9.5%: the lost commission is high-margin, but PB Partners' revenue is mostly passed on to agents, hiring slows (6,000 hired in H1FY27) and management sees 10-15% of revenue in cost levers. FY29E 11% as fresh growth returns and the renewal book rebuilds.",
+ "capex": [
+  120,
+  110,
+  130
+ ],
+ "_capexWhy": "Asset-light: Screener FY26 capex ~₹77 cr (CFO ₹41 cr, FCF −₹36 cr); fixed assets ₹441 cr incl. leased offices. We include new leased space.",
+ "treasuryYield": [
+  7,
+  6.8,
+  6.8
+ ],
+ "_treasuryWhy": "FY26 other income ₹372 cr on opening company treasury of ~₹5,423 cr (Mar-25) = 6.9%; Q1FY27 ₹93 cr. Bonds and bank deposits at ~7-8% (AR note 7). Applied to the model's opening treasury (net of lease liabilities, with the ₹553 cr PB Healthcare associate inside it).",
+ "otherTreasury": {
+  "base": 1719.4,
+  "_why": "Fixed deposits inside other financial assets at Mar-26: ₹1,303.2 cr non-current + ₹416.2 cr current (AR FY26 note 7(g)); Screener carries them in 'other assets'."
+ },
+ "interest": [
+  45,
+  48,
+  52
+ ],
+ "_interestWhy": "Finance cost is lease interest (FY26 ₹38 cr; Q1FY27 ₹11 cr).",
+ "taxRate": [
+  9,
+  20,
+  25
+ ],
+ "_taxWhy": "FY26 effective 5%, Q1FY27 9%: accumulated business losses of ₹1,098 cr at Mar-26 (₹1,668 cr at Mar-25) shelter profit (AR FY26 note 24). At ~₹800-1,000 cr of taxable profit a year the pool is largely used in FY27-28, so the rate rises towards the 25.2% normal rate.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend has been paid; cash is kept for growth, PB Health and possible manufacturing/MGA options.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.2,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 10,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 1.2,
+  "depPctOfSales": 1.4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free but its earnings now carry regulatory risk on top of a high-growth profile: 1.2 gives a 13.7% cost of equity.",
+  "_tgWhy": "Insurance penetration in India is low and premiums grow faster than GDP: 6% nominal after 15 years.",
+  "_fadeWhy": "Growth fades from FY29E's ~18% to 10% by year 15; EBITDA margin rises to 18% (mature marketplace with a large renewal book at ~80% contribution, but capped commissions); capex 1.2% of revenue."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "IRDAI softens the caps after the consultation (for example a higher IDE cap or a quality-linked add-on, or an MGA route), POSP survives in a smaller form, and the volume response is stronger; revenue ~8 points a year above base, margin +2 points.",
+   "revenueGrowthDelta": 8,
+   "marginDelta": 2,
+   "fadeMarginTo": 20
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The caps arrive as written and apply to renewals of the existing book; PB Partners is wound down and insurers cut marketing support; revenue ~7 points a year below base, margin −3 points.",
+   "revenueGrowthDelta": -7,
+   "marginDelta": -3,
+   "fadeMarginTo": 15
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 70,
+      "bull": 94,
+      "bear": 65
+     },
+     "why": "House rule (PLAYBOOK §4/§7c, turnaround window): our own one-year-forward P/E since 1-Apr-2024 (the April after FY24, the first full year of profit) has a median of 94.0x (25th percentile 86.8x, 131 weekly closes); the peer set (Info Edge, IndiaMART, CDSL, CAMS, KFin Technologies) trades −25.3% against its own medians over the same window, so the base multiple is 94.0x × 0.75 = 70x to the nearest half-turn (bull 94x with no sector move; bear 65x = 25th percentile × move). Applied to Sep-28E EPS of ₹17.94."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "The method most brokers who disclose one use (MOSL; Bernstein until 30-Sep): 15-year FCFF, cost of equity 13.7%, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ },
+ "_q2MarginWhy": "Q2FY27 EBITDA margin 7.4% (after ESOP; adjusted 10%) against our ~8.2% path: advertising +60% y/y because 'demand has been very tough' (30-Oct call). H1 margin 7.3%; we assume H2 ~10.5% (H2FY26 9.7%), so FY27E 10%→9%. FY28E 9.5%→9%: management will cut marginal spend in line with lower NPVs and October hiring was 'a very, very small fraction', but will 'not step back' from growth and marketing. FY29E 11% unchanged.",
+ "_q2TaxWhy": "H1FY27 effective tax ~7% (Q1 9%, Q2 6%) as carried-forward losses shelter profit: FY27E 12%→9%."
+}

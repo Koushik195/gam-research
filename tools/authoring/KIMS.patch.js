@@ -15,6 +15,9 @@
 // 3. Minority interests (book Rs311 cr, inside Screener's "Other Liabilities") are NOT moved here: the Excel builder reads
 //    the unpatched schedules. They are counted as debt through assumptions.otherTreasury.base = -311 instead, which
 //    takes them out of working capital and into net debt identically in the engine and the Excel model.
+// 4. Q2FY27 results update: Rs731.05 is the 5-Nov-2026 close from Screener's daily series (api/company/1274885/chart,
+//    q=Price&days=90, fetched 22-Dec-2026); inserted so a model as of 5-Nov prices on that day (the weekly series has no
+//    5-Nov point). Points after an as-of are dropped by src/model.js as usual (APOLLOHOSP.patch.js precedent).
 // Usage (check only): node tools/authoring/KIMS.patch.js
 const fs = require('fs');
 const path = require('path');
@@ -24,7 +27,14 @@ PF.sharesCr = (PF.sharesMar26 + PF.qipShares + PF.warrants) / 1e7; // 42.7708 cr
 PF.capitalCr = (PF.qipShares + PF.warrants) * PF.fv / 1e7; // Rs5.51 cr
 PF.cashCr = PF.qipNetCr + PF.warrantCashCr; // Rs2,076.45 cr
 
+const DAILY = [['2026-11-05', 731.05]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit = Screener "Profit for EPS" (attributable); Mar-26 pro forma for the Jun-26 QIP and Aug-26 promoter warrants (fully diluted 42.77 cr shares). Originals below.', fetchedAt: S.fetchedAt, pf: PF, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

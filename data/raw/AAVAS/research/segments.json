@@ -1,0 +1,30 @@
+{
+ "symbol": "AAVAS",
+ "asOf": "2026-09-30",
+ "_note": "AUM by product (₹ crore) = product share × AUM. Shares from the Q4FY26 presentation p20 (Mar-25, Mar-26: home loans / MSME / LAP) and the Q1FY27 presentation p3 (Jun-26: home loans 64%, non-home loans 36%). Rounded to ₹10 cr; shares are whole percentages, so each line is ±0.5% of AUM.",
+ "lines": [
+  { "key": "hl", "name": "Home loans" },
+  { "key": "nhl", "name": "Non-home loans (LAP + MSME)" }
+ ],
+ "annual": [
+  { "fy": "FY25", "hl": 13890, "nhl": 6530, "total": 20420, "hlShare": 68, "lapShare": 19, "msmeShare": 13, "src": "q4ppt p20 (68 / 19 / 13%) × AUM ₹20,420 cr" },
+  { "fy": "FY26", "hl": 15240, "nhl": 8210, "total": 23452, "hlShare": 65, "lapShare": 22, "msmeShare": 13, "src": "q4ppt p20 (65 / 22 / 13%) × AUM ₹23,452 cr" }
+ ],
+ "quarterly": [
+  { "q": "Q1FY27", "hl": 15320, "nhl": 8610, "total": 23931, "hlShare": 64, "src": "q1ppt p3 (64 / 36%) × AUM ₹23,931 cr" }
+ ],
+ "occupation": { "Mar-25": { "selfEmployed": 61, "salaried": 39 }, "Mar-26": { "selfEmployed": 60, "salaried": 40 }, "Jun-26": { "selfEmployed": 62, "salaried": 38 }, "src": "q4ppt p20; q1ppt p3" },
+ "yieldGap": "Non-home loans yield 150-200bp more than home loans (Head of IR, Q1FY27 call p10)",
+ "stages": {
+  "_note": "Gross loan principal and ECL by stage, ₹ crore (q4ppt p32, q1ppt p29).",
+  "jun26": { "s1": 18393, "s2": 272, "s3": 210, "ecl1": 36.9, "ecl2": 26.5, "ecl3": 77.3 },
+  "mar26": { "s1": 18072, "s2": 237, "s3": 194, "ecl1": 36.4, "ecl2": 23.5, "ecl3": 69.7 },
+  "jun25": { "s1": 15878, "s2": 265, "s3": 199, "ecl1": 25.6, "ecl2": 25.9, "ecl3": 62.7 }
+ },
+ "kpiBlocks": [
+  { "title": "AUM by product (₹ crore)", "unit": "₹ cr", "rows": [
+   { "name": "Home loans", "values": { "FY25": 13890, "FY26": 15240 } },
+   { "name": "Non-home loans (LAP + MSME)", "values": { "FY25": 6530, "FY26": 8210 } }
+  ], "source": "Q4FY26 presentation p20 (product shares × AUM)" }
+ ]
+}

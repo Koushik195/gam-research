@@ -1,0 +1,60 @@
+// Jio Financial Services report, part B-6: valuation (method, parts, premium derivation, sensitivities, P/B cross-check, scenarios).
+const X = require('./JIOFIN.ctx');
+const { C, D, V, n0, n1, n2, price, sh, ps, P, VP, ltv, hist, now, all, medAll, medPre, medPost, med26, weekly, wkMed, wkMin, wkMax, derived, tpAt, up, chg, sens, beHold, beBuy,
+  hcF, HM, BD, jclBook, jclUplift, dilGain, marks, pbSer, pbV, pbDer, pb, med, rating, qlab, ASOF_TXT, X0, kAsOf, RN } = X;
+const partRows = P.map((p, i) => [`**${p.name}**`, `{{dcf.parts.${i}.value|num}}`, `{{dcf.parts.${i}.perShare|n1}}`, VP[i].metricLabel.replace(/Rs(?=[0-9])/g, '₹').replace(/ x /g, ' × ')]);
+const rowP = r => [qlab(r.d), n2(r.px), n1(r.ril), n0(r.rilV), n0(r.book), n0(r.ltv), n0(r.mcap), `${n1(r.prem)}%`];
+const hcP = ((1 + medAll / 100) * hcF - 1) * 100, mk = Math.round(marks / 5) * 5, RT = 1200;
+const S = [
+  sens('**Base case**', {}, `Median of 11 points since Mar-2024, ${derived.base}% premium`),
+  sens(`Premium stays at today's ${n1(now.prem)}%`, { p: now.prem }, 'Nothing changes: today\'s price, rounded. Used in the bear case'),
+  sens(`2024 median, ${n1(medPre)}% (four quarter-ends)`, { p: medPre }, 'Before the premium fell. Used in the bull case'),
+  sens(`Since Mar-2025 (seven points): median ${n1(medPost)}%`, { p: medPost }, '**Regime-break flag.** Quarter-end premiums of 10-42% since the March 2025 fall. **Changes the rating**'),
+  sens(`Since Mar-2026 (three points): ${n1(med26)}%`, { p: med26 }, 'Too short to use'),
+  sens(`Weekly median since Feb-2024, ${n1(wkMed)}%`, { p: wkMed }, `${weekly.length} weekly Screener prices; range ${n1(wkMin)}% to ${n1(wkMax)}%`),
+  sens(`Holdco set's same-window move (×${hcF.toFixed(3)}): ${n1(hcP)}%`, { p: hcP }, `Median of ${Object.keys(HM.ratios).length} listed holding companies in our library, today's multiple to their own median; not applied (no sector factor for holdcos)`),
+  sens('No premium: worth its look-through value', { p: 0 }, 'What a holding company with no operating value added would get'),
+  sens('20% discount', { p: -20 }, 'Close to the discount the market gives most Indian holding companies'),
+  sens(`RIL at our ₹${n0(RT)} RELIANCE target`, { ril: RT }, 'Our RELIANCE rating is HOLD'),
+  sens('RIL +10%', { ril: X0.RELIANCE * 1.1 }, 'Market move'), sens('RIL −10%', { ril: X0.RELIANCE * 0.9 }, 'Market move'),
+  sens('Bank of America deal completes at full size', { x: dilGain }, `Jio Credit gets ₹${n0(BD.total)} cr for ${BD.maxStake}%: JFS's share of its book rises by ₹${n0(dilGain)} cr. Pending approvals on ${ASOF_TXT}`),
+  sens('All 25 crore warrants converted', { x: C.warrants.dueOnOutstanding, s: sh + 25 }, `₹${n0(C.warrants.dueOnOutstanding)} cr more cash for 25 crore new shares at ₹316.50, above the value per share`),
+];
+S.push({ name: 'Jio Credit at the Bank of America price, no premium on the rest', t: mk, up: up(mk), rating: X.ratingFor(up(mk)), why: `Jio Credit at ₹${n0(BD.preMoney)} cr (BofA pre-money) instead of its ₹${n0(jclBook)} cr book; everything else at look-through value` });
+
+const valuation = {
+  id: 'valuation', nav: 'Valuation', kicker: 'Valuation', title: `Valuation: RIL shares and book value plus a ${derived.base}% premium give {{dcf.tp|inr}}`,
+  blocks: [
+    { h: 'Method' },
+    { p: `We value JFS as a **sum of the parts with one holding-company premium**, as our house rule for holding companies requires: the 82.56 crore RIL shares at the ${ASOF_TXT} close, the rest of the consolidated book (Jio Credit, the payments bank, payment solutions, the JVs, cash and investments) at book value, and a premium for the businesses taken from the stock's own history. The two brokers that disclose a method split: Motilal Oswal uses a sum of the parts and Geojit price to book. We follow the sum of the parts, which handles the RIL shares (77% of the look-through value) directly, and use price to book as a cross-check. We do not build a lending model or a DCF: ROE is about 2%, and the value lies in what the businesses become, which the market prices through the premium.` },
+    { h: 'Step 1: the parts' },
+    { exhibit: { type: 'table', title: 'Sum of the parts (base case)', head: ['Part', 'Value (₹ cr)', '₹ / share', 'Basis'], wide: [3], rows: [...partRows, { hl: true, cells: ['**Equity value / target (rounded)**', '**{{dcf.equity|num}}**', '**{{dcf.tp|num}}**', 'Price ₹{{P.last|n2}}: {{dcf.upside|chg}}'] }], source: `NSE close on ${ASOF_TXT} (RIL ₹${n0(X0.RELIANCE)}); FY26 annual report; Q1FY27 results; GAM Research. Shares: ${n2(sh)} crore` } },
+    { p: `Look-through value is ₹${n0(ltv)} cr, or ₹${n1(ps(ltv))} a share. "The rest of the book" (₹${n0(kAsOf)} cr) is the Mar-2026 consolidated net worth less the RIL shares at their Mar-2026 price, plus Q1FY27 profit and the ₹${n0(C.warrants.secondTranche)} cr warrant tranche, less the FY26 dividend. The market value of JFS on ${ASOF_TXT} was ₹${n0(now.mcap)} cr: a ${n1(now.prem)}% premium. We deduct no tax on a sale of RIL shares: there is no plan to sell, and the history below is measured the same way.` },
+    { h: 'Step 2: the premium, from the stock\'s own history' },
+    { exhibit: { type: 'table', title: 'Premium to look-through value at each quarter-end (₹ crore)', head: ['Quarter-end', 'JFS (₹)', 'RIL (₹)', 'RIL shares', 'Rest of book', 'Look-through', 'Market value', 'Premium'], rows: [...hist.map(rowP), { hl: true, cells: rowP(now).map(c => `**${c}**`) }, { hl: true, cells: ['**Median, 11 points**', '', '', '', '', '', '', `**${n1(medAll)}%**`] }],
+      source: 'Screener.in weekly closes (last close on or before each quarter-end; RIL bonus-adjusted) because NSE bhavcopy downloads failed; FY24-FY26 annual reports. Rest of book interpolated between audited Marches; Jun-2026 adds Q1 profit and the warrant tranche. Listed 21-Aug-2023: window starts six months after listing' } },
+    { p: `Through 2024 JFS traded 56-63% above its look-through value (median ${n1(medPre)}%). In March 2025 the premium fell to 17%; it recovered to about 40% in mid-2025 and has since slid to ${n1(now.prem)}%, as Jio Credit's book and the payments business grew but did not yet earn. The median of all 11 points is ${n1(medAll)}% (weekly prices: ${n1(wkMed)}%). **We use ${derived.base}%**, as the rule requires.` },
+    { pair: [
+      { type: 'line', title: 'Weekly premium to look-through value since February 2024', unit: 'Premium (%)', x: weekly.map(w => w[0]), series: [{ name: 'Premium', values: weekly.map(w => Math.round(w[1] * 10) / 10), fmt: 'pct', thin: true }], labels: 'last', yearTicks: true, yearStep: 1, min: 0, max: 80, lines: [{ v: derived.base, text: `Base ${derived.base}%`, color: '#cf8f1f' }, { v: derived.bear, text: `Today ${derived.bear}%` }], source: 'Screener.in weekly prices; rest of book interpolated between audited Marches; GAM Research' },
+      { type: 'hbar', title: 'What each premium is worth', unit: '₹ per share', x: [`${derived.bull}% (2024, bull)`, `${derived.base}% (base)`, `${n1(wkMed)}% (weekly)`, `${n1(medPost)}% (since Mar-25)`, `${derived.bear}% (today, bear)`, '0%', '−20%'], series: [{ name: 'Value', values: [derived.bull, derived.base, wkMed, medPost, derived.bear, 0, -20].map(p => tpAt({ p })), fmt: 'inr' }], labels: 'all', highlight: `${derived.base}% (base)`, lines: [{ v: 'P.last', axis: 'x', text: 'Price', color: '#b4232a' }], source: 'GAM Research' },
+    ] },
+    { p: `**Judged against today.** The rule asks the market to pay again what it paid on average since 2024: a ${derived.base}% premium for an NBFC now at ₹30,667 cr of AUM, a payments business and the BlackRock and Allianz JVs. The businesses are larger than in 2024 and Bank of America has agreed to pay about 2.6x book for half of Jio Credit, so the case that the premium was too high in 2024 is weaker than the price suggests. **Regime-break flag:** no quarter-end premium has been above 42% since March 2025. If that window is the right one (median ${n1(medPost)}%), the stock is worth ₹${n0(tpAt({ p: medPost }))} and is a HOLD. We show it as a sensitivity row and do not use it.` },
+    { h: 'Step 3: what changes the rating' },
+    { exhibit: { type: 'table', title: `Sensitivity: HOLD needs a value above ₹${n0(price * 0.95)}; BUY above ₹${n0(price * 1.15)}`, head: ['If instead…', 'Value (₹)', 'vs price', 'Rating', 'Changes it?', 'Note'], wide: [5], rows: S.map(s => [s.name, n0(s.t), chg(s.up), s.rating, s.rating === rating ? 'No' : '**Yes**', s.why]), source: 'GAM Research. One input changed at a time, the rest at base' } },
+    { callout: `**How firm is the BUY? Moderately.** It needs a premium of ${n1(beBuy)}% or more; below ${n1(beHold)}% the stock is a SELL. The premium was above ${n1(beBuy)}% at 6 of 11 quarter-ends but at none of the last three. The rating depends on the premium recovering toward its average, not on RIL: a 10% move in RIL changes the target by about ₹${n0(tpAt({}) - tpAt({ ril: X0.RELIANCE * 0.9 }))}.` },
+    { h: 'Step 4: cross-check on price to book' },
+    { pair: [
+      { type: 'line', title: 'Price to next year-end book since February 2024', unit: 'P/B (x)', x: pbSer.map(x => x[0]), series: [{ name: 'Forward P/B', values: pbSer.map(x => Math.round(x[1] * 100) / 100), fmt: 'x', thin: true }], labels: 'last', yearTicks: true, yearStep: 1, lines: [{ v: pb.multiple.base, text: `Median ${n2(med(pbV))}x` }], source: 'Screener.in prices; consolidated book per share FY24-26, GAM estimates FY27-29E' },
+      { type: 'table', title: 'Target and cross-check', head: ['Method', 'Role', 'Basis', 'Value (₹)', 'Bull (₹)', 'Bear (₹)'], rows: [
+        ['**Sum of the parts**', '**Target**', `Premium ${derived.base}% (bull ${derived.bull}%, bear ${derived.bear}%)`, '**{{dcf.blend.methods.0.value|num}}**', '{{scen.bull.blend.methods.0.value|num}}', '{{scen.bear.blend.methods.0.value|num}}'],
+        ['P/B', 'Cross-check only', `${n2(pb.mult)}x × Sep-28E book of ₹${n1(pb.metric)} (own median ${n2(med(pbV))}x; bull ${pbDer.bull}x, bear ${pbDer.bear}x)`, '{{dcf.blend.methods.1.value|num}}', '{{scen.bull.blend.methods.1.value|num}}', '{{scen.bear.blend.methods.1.value|num}}'],
+        { hl: true, cells: ['**12-month target (rounded)**', '', '{{dcf.upside|chg}} vs price', '**{{dcf.tp|inr}}**', '{{scen.bull.tp|inr}}', '{{scen.bear.tp|inr}}'] }], source: 'GAM Research' },
+    ] },
+    { p: `The P/B check gives ₹${n0(X.mv('pb').value)}. Our book excludes the rise in the RIL shares' value since March and the ₹5,934 cr warrant tranche received in Q1FY27, so it understates the parts; but the multiple is the stock's own median, set mostly in 2024 when the premium was high. Today the stock trades at ${n2(price / X.F.bvps[0])}x FY27E book. Motilal Oswal's part-by-part values (Jio Credit at 2.5x book, the RIL stake at its RIL target less 10%) give ₹315; Bank of America's price for Jio Credit, with no premium on anything else, gives ₹${n0(mk)}.` },
+    { h: 'Scenarios' },
+    { exhibit: { type: 'table', title: 'Bull, base and bear', head: ['Case', 'Target', 'vs price', 'What has to be true'], wide: [3], rows: [['**Bull**', '{{scen.bull.tp|inr}}', '{{scen.bull.upside|chg}}', X.AS.scenarios.bull.narrative.replace(/Rs(?=[0-9])/g, '₹')], { hl: true, cells: ['**Base**', '{{dcf.tp|inr}}', '{{dcf.upside|chg}}', `RIL at its ${ASOF_TXT} price; the rest at book; premium at its ${derived.base}% median.`] }, ['**Bear**', '{{scen.bear.tp|inr}}', '{{scen.bear.upside|chg}}', X.AS.scenarios.bear.narrative.replace(/Rs(?=[0-9])/g, '₹')]], source: 'GAM Research' } },
+    { exhibit: { type: 'table', title: 'Value by RIL price and premium (₹ a share)', head: ['Premium', 'RIL −20%', '−10%', 'At 30-Sep', '+10%', '+20%'], rows: [derived.bull, derived.base, Math.round(medPost), derived.bear, 0].map(p => [`${p}%`, ...[0.8, 0.9, 1, 1.1, 1.2].map(f => n0(tpAt({ p, ril: X0.RELIANCE * f })))]), source: 'GAM Research; rest of the book at base' } },
+  ],
+};
+module.exports = { valuation, S };
+if (require.main === module) S.forEach(s => console.log(s.name, s.t, chg(s.up), s.rating));

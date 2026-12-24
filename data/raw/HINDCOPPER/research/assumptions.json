@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-12",
  "_note": "GAM Research forecast drivers for Hindustan Copper (consolidated, Rs crore; minorities nil, so Net Profit = profit for EPS and the engine share count is the actual 96.70 crore). Revenue growth and EBITDA margin are computed from the business-line build in `build` by HINDCOPPER.val.js (MIC tonnes x LME x USD/INR x realisation factor, royalty %, cash cost per tonne) and checked in HINDCOPPER.ctx.js. Valued on EV/EBITDA (Sep-28E), the non-ferrous house method; the multiple is derived in HINDCOPPER.ctx.js and written here by HINDCOPPER.val.js.",
  "years": [
   "FY27E",
@@ -7,15 +7,15 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  29.912,
-  1.458,
-  5.705
+  40.18,
+  -0.689,
+  2.243
  ],
  "_revenueWhy": "From the build (see build._why): MIC sold 31,000 / 35,000 / 39,000 t at LME $13,100 / 12,000 / 11,500, USD/INR 95 / 96 / 97 and 103% / 100% / 98% of LME.",
  "ebitdaMargin": [
-  53.456,
-  49.214,
-  46.491
+  57.063,
+  51.7,
+  47.878
  ],
  "_marginWhy": "From the build: royalty, cess and DMF 9% of MIC revenue (FY26 9.0%); cash cost ₹4.85 / 4.85 / 4.90 lakh per tonne of MIC (FY26 ₹4.89 lakh calibrated to Screener EBITDA; Q1FY27 ~₹4.8 lakh at ~7,200 t). FY26 margin 47.5%, Q1FY27 54%: the margin falls with the LME in our numbers, not with costs.",
  "capex": [
@@ -33,7 +33,7 @@
  ],
  "_treasuryWhy": "FY26 interest on term deposits ₹17 cr on small average balances (cash rose from ₹68 cr to ₹810 cr during the year). We apply 6.5% (deposit rates after the repo cuts) to opening net treasury (cash ₹810 cr + investments ₹25 cr − borrowings ₹111 cr at Mar-26).",
  "otherIncome": [
-  25,
+  40,
   25,
   25
  ],
@@ -69,14 +69,14 @@
    "lmeUsd": 10817
   },
   "micT": [
-   31000,
-   35000,
+   32000,
+   35500,
    39000
   ],
   "lmeUsd": [
-   13100,
-   12000,
-   11500
+   13700,
+   12500,
+   11750
   ],
   "usdInr": [
    95,
@@ -89,14 +89,14 @@
    98
   ],
   "royaltyPct": [
-   9,
+   8.5,
    9,
    9
   ],
   "cashCostRsT": [
-   485000,
-   485000,
-   490000
+   465000,
+   475000,
+   485000
   ],
   "otherRev": [
    25,
@@ -110,6 +110,12 @@
    "realPctLme": "Realisation vs LME in rupees: FY26 ₹11.14 lakh/t at an average LME of $10,817 (rising through the year, so quotational-period gains added); Q1FY27 ~103% on Anand Rathi's 7,231 t estimate (₹12.95 lakh/t vs $13,349 x 94.7). Spot TC/RCs were −26 to −30 c/lb (a ~4% bonus) and the 2026 benchmark ~zero; a normal market is LME less ~$100-150 and 95-96% payable (management). We fade from 103% to 98% as concentrate supply recovers.",
    "royaltyPct": "Royalty (4.95% of LME on contained metal), DMF and NMET, cess and decretal amounts: ₹275.5 cr = 9.0% of MIC revenue in FY26 (₹208 cr = 10.3% in FY25).",
    "cashCostRsT": "FY26 calibrated ₹4.89 lakh per tonne of MIC sold (~$5,150 at Q1FY27's 94.7 rupee): consistent with management's ~$5,000 (Malanjkhand) to ~$6,000 (Khetri, ICC) cost of production and Anand Rathi's ~$2.8/lb. Volume growth spreads fixed costs, but the new mines (Kolihan, Kendadih, Surda) are higher-cost and wages and contract rates rise: flat in real terms."
+  },
+  "_q2Why": {
+   "micT": "Q2FY27: HCL does not disclose quarterly MIC sales; revenue of ₹1,175 cr at ~$14,120 LME, ~₹95/US$ and ~103% realisation implies ~8,400 t (Q1 ~7,200 t), so H1 is ~15,600 t, about half of the ~32,000 t guidance with H2 usually the stronger half. FY27E raised to 32,000 t (was 31,000); FY28E 35,500 t (was 35,000); FY29E unchanged.",
+   "lmeUsd": "Q2FY27 LME averaged ~$14,120 (initiation assumed ~$14,100); Sep cash average ~$14,483 and 1-14 Oct ~$14,566 (Westmetall), record ~$14,875 on 10-Sep. H1FY27 ~$13,735; we now assume H2 ~$13,650 (was ~$12,500), giving FY27E $13,700 (was 13,100). FY28E $12,500 (was 12,000) and FY29E $11,750 (was 11,500): concentrate stays tight longer (record-low TCs at LME Week), but we still fade toward the $11,000-12,000 consensus range.",
+   "cashCostRsT": "Q2 cash cost (revenue − EBITDA − royalty ₹99 cr) ~₹373 cr = ~₹4.4 lakh/t on the implied ~8,400 t, after ~₹4.8 lakh in Q1: total expenses rose only ~₹40 cr YoY while revenue rose ₹457 cr. We cut FY27E to ₹4.65 lakh (was 4.85) and FY28-29E to ₹4.75 / 4.85 lakh (was 4.85 / 4.90); volumes are inferred, so we keep a buffer above the Q2 run-rate.",
+   "royaltyPct": "Royalty & cess ₹99 cr in Q2 = 8.4% of revenue; FY27E 8.5% (was 9%), FY28-29E unchanged at 9%."
   }
  },
  "dcf": {
@@ -194,5 +200,7 @@
     }
    ]
   }
- }
+ },
+ "_q2WhyOtherIncome": "H1FY27 other income ₹58 cr (Q2 ₹41 cr) on cash of ₹1,274 cr at Sep-26; FY27E non-treasury other income raised to ₹40 cr (was 25).",
+ "_q2Why": "Q2FY27 (12-Nov-2026): revenue and EBITDA path from the revised build (build._q2Why); valuation method and the 20.5x Sep-28E EV/EBITDA multiple unchanged: the quarter changes the earnings, not the evidence for the multiple."
 }

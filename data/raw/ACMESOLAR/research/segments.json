@@ -1,0 +1,34 @@
+{
+ "_note": "ACME Solar Holdings, one reportable segment (generation and sale of power, incl. BESS; Ind AS 108). mw = contracted operating capacity at period end (AC); mu = generation (million units); cuf = company-reported CUF on contracted capacity; sales / ebitdaScr = Screener consolidated revenue and operating EBITDA (before other income); bessRev / bessEbitda = BESS power sales and EBITDA as disclosed; bessMwh = commissioned BESS at period end. Derived figures are marked in _derived.",
+ "src": "ar26 (FY26 capacity 2,982 MW, generation 6,464 MU +61.1%, CUF 25.9% vs 25.6%, BESS 1,324 MWh); ar25 (FY25 capacity, CUF 25.6%); q4ppt (Q4FY26 1,720 MU, CUF 26.9%); q1ppt / q1tr (Q1FY27 2,020 MU +23.4%, CUF 30.9% vs 28.5%, BESS ₹226 cr revenue and ₹189 cr EBITDA, 3,109 MWh); icici (Q3FY26 1.6 BU, PLF 24.3%); Screener.in (sales, ebitdaScr)",
+ "_derived": "FY25 generation = 6,464 / 1.611; Q1FY26 generation = 2,020 / 1.234; Q2FY26 = FY26 less Q1, Q3 and Q4.",
+ "annual": [
+  { "fy": "FY24", "sales": 1319, "ebitdaScr": 1094, "mwEnd": 1340, "note": "369 MW of operating assets sold during FY24 (AR FY25); ~1,350 MW at the start of FY25" },
+  { "fy": "FY25", "mw": 2540, "addMw": 1200, "mu": 4012, "cuf": 25.6, "sales": 1405, "ebitdaScr": 1237, "revPerKwh": 3.5, "bessMwh": 0 },
+  { "fy": "FY26", "mw": 2982, "addMw": 442, "mu": 6464, "cuf": 25.9, "sales": 2023, "ebitdaScr": 1785, "revPerKwh": 3.13, "bessMwh": 1324 }
+ ],
+ "quarterly": [
+  { "q": "Q1FY26", "sales": 511, "ebitdaScr": 458, "mu": 1637, "cuf": 28.5 },
+  { "q": "Q2FY26", "sales": 468, "ebitdaScr": 400, "mu": 1507 },
+  { "q": "Q3FY26", "sales": 497, "ebitdaScr": 444, "mu": 1600, "cuf": 24.3 },
+  { "q": "Q4FY26", "sales": 548, "ebitdaScr": 479, "mu": 1720, "cuf": 26.9, "mw": 2982, "bessMwh": 1324 },
+  { "q": "Q1FY27", "sales": 858, "ebitdaScr": 734, "mu": 2020, "cuf": 30.9, "mw": 2990, "bessMwh": 3109, "bessRev": 226, "bessEbitda": 189, "reRev": 632, "cufRajasthan": 32.5, "cufWind": 41.4 }
+ ],
+ "portfolioJun26": {
+  "_src": "q1ppt (portfolio slide, Jun-2026)",
+  "totalMw": 8070, "operatingMw": 2990, "operatingTariff": 3.4, "operatingBessGwh": 3.6,
+  "ucMw": 5080, "ucTariff": 4.4, "ucBessGwh": 20, "ucPpaSignedMw": 3880, "ucPpaBessGwh": 15, "ucLoaMw": 1200, "ucLoaBessGwh": 5, "ppaSignedTotalMw": 6870,
+  "mix": { "solar": 39, "wind": 2, "fdreHybrid": 59 },
+  "offtakeOperating": { "central": 67, "state": 28, "guvnl": 5 },
+  "offtakeTotal": { "central": 84, "state": 14, "guvnl": 2 }
+ },
+ "ucPpa": [
+  ["Surya", "FDRE", 250, "SJVN", 4.38], ["Sun Power", "FDRE", 320, "SJVN", 4.38], ["Urja One", "FDRE", 380, "SECI", 4.73], ["Renewtech", "Hybrid", 300, "NTPC", 3.36],
+  ["Platinum Urja", "FDRE", 350, "SECI", 3.42], ["Venus", "FDRE", 400, "NHPC", 4.64], ["Hybrid Urja", "FDRE", 280, "NHPC", 4.64], ["Sigma", "FDRE", 250, "NHPC", 4.56],
+  ["Sigma", "FDRE", 50, "Tata Power-D", 4.43], ["Urja One", "FDRE", 250, "NHPC", 4.33], ["Greentech Seventh", "FDRE", 450, "SJVN", 6.74], ["Renewtech Sixth", "FDRE", 300, "SECI", 6.28],
+  ["Renewtech Fifth", "Hybrid", 300, "SECI", 3.25]
+ ],
+ "ucLoa": [["Alpha", "Hybrid", 150, "NTPC", 3.32], ["Omega", "Solar", 300, "SJVN", 2.52], ["Marigold", "FDRE", 400, "NTPC", 4.7], ["Greentech Sixteen", "FDRE", 220, "MPPMCL", 2.764], ["Marigold", "FDRE", 130, "REMCL", 4.35]],
+ "fy27Commissioning": [["Sigma (NHPC 250 + Tata Power-D 50)", 300, "Neemuch substation charged Jun-26; phased from Aug-26"], ["Urja One (SECI)", 190, "from Sep/Oct-26"], ["Platinum Urja (SECI)", 150, "Feb/Mar-27"], ["Surya + Sun Power (SJVN)", 570, "plant ready Dec-26; GNA Jun-27"], ["Renewtech (NTPC hybrid)", 300, "plant ready Sep-26; GNA Sep-27"]],
+ "bessPlanMwh": { "Mar-26": 1324, "Jun-26": 3109, "Jul-26": 3621, "Q2FY27E": 1900, "Q3FY27E": 4450, "Q4FY27E": 1500, "Mar-27E": 10959, "ordered": 15000 }
+}

@@ -31,7 +31,16 @@ const NINE_M = { sales: 2234.84, pbt: 554.15, pat: 417.66, eps: 128.17, dps: 112
 const DPS = { 'Jun 2022': 69, 'Jun 2023': 85, 'Jun 2024': 130, 'Mar 2025': 112, 'Mar 2026': 240 }; // Rs per share declared for the year
 const r0 = v => Math.round(v), r2 = v => Math.round(v * 100) / 100;
 
+// Daily closes Screener's weekly series lacks (Screener daily chart API, fetched 22-Dec-2026): the Q2FY27 update date.
+const DAILY = [['2026-11-16', 7087.5]];
+function addDaily(S) {
+  const P = S.charts && S.charts.price && S.charts.price.Price; if (!P) return S;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+  return S;
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'GILLETTE.patch.js: FY25 P&L = 12 months Apr-2024 to Mar-2025 (sum of four quarters); payout row realigned. Originals below.', fetchedAt: S.fetchedAt, original: {} };
   const PL = S.tables['profit-loss'], Q = S.tables.quarters, RT = S.tables.ratios, BS = S.tables['balance-sheet'];

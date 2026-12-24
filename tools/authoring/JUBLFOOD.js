@@ -6,6 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'JUBLFOOD', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('JUBLFOOD: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keepR = SCR.periods.map(p => /^Mar 20(1[89]|2[0-9])$/.test(p) && `${p.slice(-4)}-05-30` <= '2026-09-30');
 const RL = SCR.periods.filter((_, i) => keepR[i]).map(p => 'FY' + p.slice(-2));

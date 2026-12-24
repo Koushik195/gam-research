@@ -14,7 +14,13 @@ const path = require('path');
 const FILE = path.join(__dirname, '..', '..', 'data', 'raw', 'LT', 'screener.json');
 const SHARES = 137.5632; // crore shares of Rs2 at 31-Mar-2026 (AR FY26 note on share capital: 1,37,56,32,190)
 
+// 3. Q2FY27 results update (28-Oct-2026): Screener's price series is weekly, and data/market/closes has no 28-Oct-2026
+//    file, so the NSE close on the update date (Rs3,801.30, Screener daily series) is added to the price series.
+const EXTRA_CLOSES = [['2026-10-28', 3801.3]];
+
 function patchRaw(S) {
+  const P = S.charts?.price?.Price;
+  if (P) for (const [d, v] of EXTRA_CLOSES) if (!P.some(([x]) => x === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'LT.patch.js: Net Profit = Screener "Profit for EPS" (after non-controlling interests); Tax % and payout rows re-aligned. Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

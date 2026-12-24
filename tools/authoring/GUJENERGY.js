@@ -5,7 +5,10 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'GUJENERGY', 'research');
-const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/GUJENERGY.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('GUJENERGY: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const SG =JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
 const CO = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const a25 = SG.annual.find(a => a.fy === 'FY25'), a26 = SG.annual.find(a => a.fy === 'FY26'), n0 = v => Math.round(v).toLocaleString('en-IN').replace('-', '−');
 

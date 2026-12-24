@@ -35,7 +35,13 @@ const STRATEGIC = 285.70, EQUITY_METHOD = 288.72, MOVE = +(STRATEGIC + EQUITY_ME
 const OT = +(-X + ICD + ICL - UNCLAIMED).toFixed(2); // -3,800.23 = assumptions.otherTreasury.base
 const COMPANY_NET_CASH = 2977.49, LEASES = 699.20, DEBT_LIKE = NONWC.commitment + NONWC.contingent; // AR FY26 notes 13-16, 34
 
+// Q2FY27 results update: Rs1,000.00 is the 27-Oct-2026 close from Screener's daily series (api/company/3367/chart, days=365,
+// fetched 22-Dec-2026); inserted so a model as of 27-Oct prices on that day (the weekly series has no 27-Oct point). Points
+// dated after an as-of are dropped by src/model.js as usual (AIAENG.patch.js precedent). Idempotent.
+const DAILY = [['2026-10-27', 1000.0]];
 function patchRaw(S) {
+  const P = S.charts?.price?.Price;
+  if (P) for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: `Net Profit rows -> Screener "Profit for EPS" (attributable); Mar-26 Investments +${X} -${MOVE} / CWIP -${X} +${MOVE} (non-operating balances out of working capital; strategic and equity-accounted stakes out of treasury). Originals below.`, fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

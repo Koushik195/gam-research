@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-04",
  "_note": "GAM Research forecast drivers for Zydus Wellness (consolidated; FY = April-March; ₹ crore; 31.816 cr shares of ₹2 after the Sep-2025 1:5 sub-division). One reported segment ('Consumer Products'), so the engine runs one revenue-growth path and one EBITDA-margin path; the two-line build (core business and Comfort Click) sits in `businessLines` and ZYDUSWELL.ctx.js checks that it sums to model revenue and EBITDA. The company is in net debt (₹3,118 cr incl. leases and deferred consideration at Mar-26), so the engine earns no treasury income: other income is built from the gross cash balance and recurring items, and the finance cost is built on the debt path (`interestBuild`, checked in ZYDUSWELL.ctx.js). EPS is reported EPS: after ~₹196 cr a year of amortisation of the acquired Comfort Click and RiteBite brands and at the full ~25-26% tax rate. Valued on P/E, the method of two of the four brokers that disclose one.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  34.92,
-  13.157,
-  11.769
+  33.615,
+  11.821,
+  10.83
  ],
  "_revenueWhy": "Built on two lines (businessLines; checked in ZYDUSWELL.ctx.js). FY27E +34.9%: Comfort Click is consolidated for twelve months against seven in FY26 and grows ~22% like-for-like; the core business grows 9.5%. FY28E +13.2% and FY29E +11.8%: core +11% / +10%, Comfort Click +16% / +14%. Street: Motilal Oswal ~26% revenue CAGR FY26-28E (Aug-2026; ours 23.6%); Anand Rathi ₹5,240 / 5,905 cr (Feb-2026); Sharekhan ₹5,130 / 5,833 cr (Nov-2025).",
  "businessLines": {
@@ -20,26 +20,26 @@
   },
   "growth": {
    "core": [
-    9.5,
+    12.4,
     11,
     10
    ],
    "comfortClick": [
-    94.37,
-    16,
-    14
+    83.23,
+    13,
+    12
    ]
   },
   "marginPct": {
    "core": [
-    13.5,
-    14.9,
-    15.7
+    13.1,
+    14.6,
+    15.4
    ],
    "comfortClick": [
-    14.7,
-    15,
-    15.2
+    14.5,
+    14.8,
+    15
    ]
   },
   "fy26": {
@@ -48,12 +48,23 @@
    "comfortClickPbt": 167.4,
    "comfortClickProForma": 1890,
    "_note": "Comfort Click EBITDA ~₹172 cr = its ₹167.4 cr profit before tax plus ~₹5 cr of its own depreciation and interest (GAM estimate); core = ₹509.7 cr company EBITDA less that."
+  },
+  "_q2Why": "Q2FY27 (3-Nov-2026 results, presentation and call): domestic +29.2% (seasonal brands +123.5% on a GST-hit, wet-summer base; skin and hair care +37.5%; food and nutrition +25.1%), H1 domestic +13.3%; international like-for-like (incl. Comfort Click) +12.4% (Q1 +24.8%, H1 +18.6%). GAM split (the company gives none): Comfort Click grew at the international like-for-like rate on its pro forma base (FY26 pro forma ₹1,890 cr less ₹1,026 cr consolidated in H2FY26 = ₹864 cr for H1FY26), i.e. ~₹539 cr in Q1 and ~₹485 cr in Q2; the core business is the rest, ~₹898 cr (+4.3%) and ~₹641 cr (+30.7%; Q2FY26 core ₹490 cr after ~₹160 cr of Comfort Click in its 33 days). CORE FY27E +12.4% (was 9.5%): H1 actual ~₹1,539 cr (+13.9%) plus the unchanged path for H2 (Q3 +13%, Q4 +10%); FY28-29E +11% / +10% unchanged on the higher base. COMFORT CLICK FY27E ₹2,174 cr (was ₹2,306 cr): H1 ~₹1,024 cr plus H2 at +12% on H2FY26 (management: 'double-digit growth for half year 2'), +15% like-for-like for the year (was +22%); FY28-29E +13% / +12% (was +16% / +14%): the CEO said competitive intensity is 'higher ... than we did imagine' and one or two markets saw an Amazon slowdown. MARGINS: Comfort Click at 14.5% / 14.8% / 15.0% (was 14.7% / 15.0% / 15.2%): management says it is 'holding rather well' within its 14-15% steady state but is stepping up middle- and top-of-funnel spend. Core at 13.1% / 14.6% / 15.4% (was 13.5% / 14.9% / 15.7%): at a 14.5% Comfort Click margin the core earned ~₹178 cr in H1 (11.6%, the same as H1FY26) on 14% more revenue, because gross-margin gains went back into brand spend (domestic A&P 12.5-13% of sales) and milk cost +17.8% YoY was met with price increases of 'less than 2%'; H2 assumes Q3 2.5% and Q4 20.5% (Q4FY25 20.8%, Q4FY26 ~20%).",
+  "q2fy27": {
+   "ccQ1": 538.9,
+   "ccQ2": 485.3,
+   "coreQ1": 898.1,
+   "coreQ2": 641.3,
+   "ccQ2fy26": 160,
+   "ccH2fy26": 1026.4,
+   "coreEbitdaH1": 178.7,
+   "_note": "GAM split of the reported quarters (see _q2Why); Comfort Click EBITDA at 14.5% of its revenue."
   }
  },
  "ebitdaMargin": [
-  14.02,
-  14.94,
-  15.47
+  13.68,
+  14.68,
+  15.23
  ],
  "_marginWhy": "Sum of the two lines (businessLines.marginPct; checked in ZYDUSWELL.ctx.js). EBITDA margin was 17.2% (FY22), 15.0% (FY23), 13.2% (FY24), 14.0% (FY25) and 12.9% (FY26); Q1FY27 16.8% against 18.1% (Q1 and Q4 carry the summer brands; Q2 and Q3 earn 3-7%). Gross margin rose from 52.5% to 60.2% in FY26 and 65.5% in Q1FY27, mostly because Comfort Click sells at ~75-80% gross margin and spends it on Amazon fees, freight and digital advertising. Management guides a 66-67% gross margin, 14%+ for Comfort Click and 16-18% for the base business 'in the next couple of years'. We model 14.0% / 14.9% / 15.5%, below Motilal Oswal (14.5% / 15.6%, Feb-2026), Sharekhan (15.8% / 16.2%) and Anand Rathi (16.9% by FY28E), because the base-business target has been missed for three years and needs a normal summer.",
  "capex": [
@@ -75,7 +86,7 @@
  ],
  "_treasuryWhy": "Not used: the engine pays a yield only on positive net cash and the company is in net debt through FY29E. Income on the gross cash balance is inside `otherIncome` below.",
  "otherIncome": [
-  10,
+  15,
   10,
   10
  ],
@@ -87,21 +98,22 @@
   "_why": "Gross cash, deposits and liquid funds held at ~₹133 cr (₹115 cr at Mar-26; surplus cash repays the euro loan) earning ~6% = ₹8 cr, plus ₹2 cr of other non-operating income (₹1.2 cr in FY26, ₹0.7 cr in FY25)."
  },
  "interest": [
-  103,
-  97,
-  85
+  107,
+  100,
+  88
  ],
  "_interestLabel": "Finance cost (euro acquisition loan, working-capital loans, leases, other)",
  "_interestWhy": "Built on the debt path (interestBuild; checked in ZYDUSWELL.ctx.js). FY26 ₹98.1 cr: term loans ₹84.1 cr (the ~GBP 240 mn bridge at ~5% from 29-Aug-2025, refinanced into a euro loan late in Q4), working-capital loans ₹9.9 cr, leases ₹1.0 cr, other ₹3.1 cr. Q1FY27 ₹26.3 cr on the euro loan (₹3,028 cr at Mar-26, EURIBOR plus a margin, repayable by FY29): ~3.0% on the term loan. Management: 'it should hover around this'. Free cash flow after dividends repays the loan.",
  "interestBuild": {
-  "termRatePct": 3,
+  "termRatePct": 3.1,
   "workingCapital": 10.5,
   "leasesAndOther": 3.5,
   "termLoanMar26": 3036.4,
-  "_why": "Term-loan interest = 3.0% (Q1FY27: ~₹22.5 cr a quarter on ~₹3,030-3,100 cr) x the average of opening and closing term debt, where term debt falls by the year's fall in net debt; working-capital loans ₹150 cr at ~7%; leases and other finance cost ₹3.5 cr. A 1-point rise in EURIBOR costs ~₹28 cr a year (~₹0.65 of EPS, ~5%). The euro loan is unhedged against the rupee: FY26 borrowings rose ₹167 cr on currency alone."
+  "_why": "Term-loan interest = 3.0% (Q1FY27: ~₹22.5 cr a quarter on ~₹3,030-3,100 cr) x the average of opening and closing term debt, where term debt falls by the year's fall in net debt; working-capital loans ₹150 cr at ~7%; leases and other finance cost ₹3.5 cr. A 1-point rise in EURIBOR costs ~₹28 cr a year (~₹0.65 of EPS, ~5%). The euro loan is unhedged against the rupee: FY26 borrowings rose ₹167 cr on currency alone.",
+  "_q2Why": "Term rate 3.1% (was 3.0%): Q2FY27 finance cost ₹27.2 cr less ~₹3.5 cr of working-capital, lease and other cost on ~₹3,050 cr of term debt; the rupee weakened against the euro."
  },
  "taxRate": [
-  26.5,
+  27,
   26,
   25.5
  ],
@@ -194,5 +206,10 @@
     }
    ]
   }
- }
+ },
+ "_revenueQ2Why": "Sum of the two revised lines (businessLines._q2Why): 33.6% / 11.8% / 10.8% (was 34.9% / 13.2% / 11.8%). Revenue barely moves for FY27E (−1%): a stronger core offsets a slower Comfort Click; the cut grows in FY28-29E as Comfort Click compounds from a lower base at lower rates.",
+ "_marginQ2Why": "Sum of the two revised lines: 13.7% / 14.7% / 15.2% (was 14.0% / 14.9% / 15.5%). H1FY27 EBITDA was ₹327 cr (12.8% of revenue); FY27E implies H2 ₹397 cr, +20% on H2FY26 (₹331 cr), with a normal Q4 for the summer brands.",
+ "_otherIncomeQ2Why": "FY27E ₹15 cr (was ₹10 cr): H1 other income was ₹10.2 cr (Q1 ₹3.8 cr, Q2 ₹6.4 cr, Screener); H2 at the ~₹2.5 cr a quarter of the gross-cash build. FY28-29E unchanged at ₹10 cr (otherIncomeBuild).",
+ "_taxQ2Why": "FY27E 27.0% (was 26.5%): H1 tax was 26.9% of profit before tax (Q1 26.7%, Q2 32.9% on a small profit) because the UK thin-capitalisation disallowance is a fixed amount; FY28-29E unchanged.",
+ "_interestQ2Why": "Finance cost ₹26.3 cr in Q1 and ₹27.2 cr in Q2 (H1 ₹53.5 cr; Screener). FY27E ₹107 cr = H1 plus H2 on the build; FY28-29E ₹100 / 88 cr on the build (interestBuild, term rate 3.1%: the Q2 run-rate on ~₹3,030-3,100 cr of term debt) with the slower debt repayment that lower cash flow brings (was ₹103 / 97 / 85 cr)."
 }

@@ -6,6 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'SUNPHARMA', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SUNPHARMA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
 const M = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'SUNPHARMA.json'), 'utf8'));
 const A = M.annual, b = A.labels.length - 1, ix = l => A.labels.indexOf(l);

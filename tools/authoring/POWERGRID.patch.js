@@ -25,7 +25,18 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'POWERGRID', 'screener.json');
 const FY26 = { Expenses: 8753.80, 'Operating Profit': 37979.07, 'Other Income': 819.22, 'Profit before tax': 17321.03, pat: 15927.95 };
 
+// Exact closes for later report dates (Screener's stored series is weekly; data/market/closes has no file for them).
+// Source: Screener daily chart API (api/company/2523/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops
+// points after the as-of date, so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-11-04', 262.05]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) { P.push([d, v]); }
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'POWERGRID.patch.js: FY26 P&L on the company presentation (regulatory deferral movement out of expenses; Screener gross-up removed). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   const pl = S.tables['profit-loss'], j = pl.periods.indexOf('Mar 2026');

@@ -1,6 +1,9 @@
 // Authoring source for the Aditya Birla Real Estate (ABREL) initiating-coverage report (as of 30-Sep-2026, Q1FY27 basis).
 // Basis: consolidated, continuing operations. Method note: top of ABREL.ctx.js (follows DLF.ctx.js and EMBDL.ctx.js).
 // Part A (this file): reported financials. Part B: ABREL.research.js (part2-6). Usage: node tools/authoring/ABREL.js
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ABREL.update-Q2FY27.js instead, and initiation.json is left as published.
+if (require.main === module && JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'ABREL', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ABREL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./ABREL.ctx');
 const { fs, path, RD, C, SG, M, A, F, Q, N, n0, n1, n2, SH, price, mcap, b } = X;
 const f26 = C.fy26, f25 = C.fy25, q1 = C.q1fy27, K = C.kpis, SU = C.surplus, DB = C.debt, PS = C.paperSale, NB = N.now.by;

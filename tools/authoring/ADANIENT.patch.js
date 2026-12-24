@@ -15,7 +15,17 @@
 //    merger of Adani Emerging Business / Adani Infra (India) into AEL.
 const SHARES_ASOF = 135.37; // crore, see ADANIENT company.json shares
 
+// Q2FY27 update (29-Oct-2026): Screener's stored price series is weekly (23-Oct, 30-Oct). The 29-Oct-2026 close of
+// ₹2,607.90 is from Screener's daily series (api/company/56/chart, days=365, fetched 22-Dec-2026); inserted so a
+// model as of 29-Oct prices on that day (HDFCBANK.patch.js precedent).
+const DAILY = [['2026-10-29', 2607.9]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: `Net Profit = Screener "Profit for EPS"; FY26 EPS pro forma on ${SHARES_ASOF} cr shares. Originals below.`, fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

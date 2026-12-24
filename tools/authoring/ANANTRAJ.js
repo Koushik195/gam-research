@@ -1,6 +1,9 @@
 // Authoring source for the ANANTRAJ initiating-coverage report (as of 30-Sep-2026, Q1FY27 basis). Basis: consolidated.
 // Method note: top of ANANTRAJ.ctx.js (and DLF.ctx.js). Part A (this file): reported financials. Part B: ANANTRAJ.research.js (part2-6).
 // Usage: node tools/authoring/ANANTRAJ.js
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ANANTRAJ.update-Q2FY27.js instead, and initiation.json is left as published.
+if (require.main === module && JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'ANANTRAJ', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ANANTRAJ: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./ANANTRAJ.ctx');
 const { fs, path, RD, C, SG, A, Q, n0, n1, n2, SH, price, mcap, b } = X;
 const f26 = C.fy26, f25 = C.fy25, f24 = C.fy24, q1 = C.q1fy27, B26 = f26.bs, B25 = f25.bs, SA = SG.annual, SQ = SG.quarterly, R = C.resi, DC = C.dc, RP = C.relatedParties;

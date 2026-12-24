@@ -1,0 +1,56 @@
+// Tata Investment report, part B-6: valuation (method, sum of the parts, discount derivation, sensitivities, P/E cross-check, scenarios).
+const X = require('./TATAINVEST.ctx');
+const { C, V, SC, n0, n1, n2, price, sh, ps, P, VP, ltv, listed, all, hist, now, medAll, medHist, medPre, medPost, medPostTax, medExSpike, derived, tpAt, up, chg, sens, beDisc, beBuy, peSer, peV, peDer, pe, med, rating, qlab, ASOF_TXT, mv, tgtDelta, amcExtra, amcPe, tsExtra, tpPost, mvJun, mvSep, dtlJun26, roll, paid, t26 } = X;
+const partRows = P.map((p, i) => [`**${p.name}**`, `{{dcf.parts.${i}.value|num}}`, `{{dcf.parts.${i}.perShare|num}}`, VP[i].metricLabel.replace(/Rs(?=[0-9])/g, '₹').replace(/ x /g, ' × ')]);
+const rowD = r => [qlab(r.d), n1(r.px), n0(r.te), n0(r.dtl), n0(r.up), n0(r.ltv), n0(r.mcap), `${n1(r.disc)}%`, `${n1(r.discPost)}%`];
+const S = [
+  sens('**Base case**', {}, `Median of 22 points since Jun-2021, ${derived.base}%`),
+  sens(`Discount stays at today's ${n1(now.disc)}%`, { d: now.disc }, 'Nothing changes: today\'s price, rounded'),
+  sens(`Since Mar-2024 (11 points): median ${n1(medPost)}%`, { d: medPost }, '**Regime-break flag.** The market has priced it near its holdings since the Tata Sons listing story took hold'),
+  sens(`Median before the re-rating, ${n1(medPre)}% (Jun-2021 to Dec-2023)`, { d: medPre }, 'Used in the bear case'),
+  sens(`Without the Sep-2025 spike (21 points): ${n1(medExSpike)}%`, { d: medExSpike }, 'One quarter-end at a 47% premium around the listing deadline'),
+  { name: `On the company's after-tax total equity: median ${n1(medPostTax)}%`, t: tpPost, up: up(tpPost), rating: X.ratingFor(up(tpPost)), why: `Same method on the reported (after-tax) figure; today ${n1(now.discPost)}%` },
+  sens('Discount 20%', { d: 20 }, 'The cut we use for listed stakes inside operating companies'),
+  sens(`Tata AMC at listed AMCs' ${n1(amcPe)}x P/E (+₹${n0(amcExtra)} cr)`, { x: amcExtra }, 'Not in the base: the history carries Tata AMC at equity value'),
+  sens(`Tata Sons at ₹10.5 lakh crore (+₹${n0(tsExtra)} cr)`, { x: tsExtra }, 'Middle of the ₹9-12 lakh crore range reported (Business Today, 18-Sep-2026); illustrative'),
+  sens('Tata stocks at our published targets', { x: tgtDelta }, 'Titan, Trent, Indian Hotels, Tata Chemicals SELL; Tata Consumer, Tata Steel HOLD; Voltas BUY'),
+  sens('All listed holdings +10%', { f: 1.1 }, 'Market move'),
+  sens('Deduct tax on a sale of the listed book (~₹3,700 cr)', { x: -3700 }, 'Illustrative: roughly the deferred tax booked at 30-Jun-2026; the history is measured before tax, so not used'),
+];
+
+const valuation = {
+  id: 'valuation', nav: 'Valuation', kicker: 'Valuation', title: `Valuation: the holdings less a ${derived.base}% discount give {{dcf.tp|inr}}`,
+  blocks: [
+    { h: 'Method' },
+    { p: 'We value Tata Investment as a **sum of the parts**: listed shares (March 2026 counts) at the 30-Sep-2026 close; unlisted shares, funds, bonds and associates from the company\'s own 30-Jun-2026 total equity, before deferred tax; less one holding-company discount. The discount is the median of this stock\'s own discount since April 2021 (our house rule for holding companies). No broker covers the stock, so there is no street method to follow. We show no cash-flow valuation: the cash it receives is dividends and says little about the value of what it owns.' },
+    { h: 'Step 1: the parts' },
+    { exhibit: { type: 'table', title: 'Sum of the parts (base case)', head: ['Part', 'Value (₹ cr)', '₹ / share', 'Basis'], wide: [3], rows: [...partRows, { hl: true, cells: ['**Equity value / target (rounded)**', '**{{dcf.equity|num}}**', '**{{dcf.tp|num}}**', 'Price ₹{{P.last|n1}}: {{dcf.upside|chg}}'] }], source: 'NSE closes on 30-Sep-2026; FY26 annual report; Q1FY27 results; GAM Research' } },
+    { p: `Value before the discount is ₹${n0(ltv)} cr, or ₹${n0(ps(ltv))} a share. How we get there: the company reported total equity of ₹${n0(C.q1fy27.standalone.te)} cr at 30-Jun-2026; we add back deferred tax (₹${n0(dtlJun26)} cr: the March balance plus the tax booked in Q1) and ₹388 cr for associates at equity value. From 30-Jun to 30-Sep the March holdings fell ₹${n0(-roll)} cr in value (₹${n0(mvJun)} cr to ₹${n0(mvSep)} cr), and the ₹${n0(paid)} cr FY26 dividend was paid. The market value of Tata Investment was ₹${n0(now.mcap)} cr, so the discount on ${ASOF_TXT} was ${n1(now.disc)}%. On the company\'s own after-tax measure the stock traded at a ${n1(-now.discPost)}% premium.` },
+    { h: 'Step 2: the discount, from the stock\'s own history' },
+    { exhibit: { type: 'table', title: 'Discount to look-through value at each quarter-end (₹ crore)', head: ['Quarter-end', 'Price (₹)', 'Total equity', 'Deferred tax', 'Associates', 'Look-through', 'Market value', 'Discount', 'After-tax basis'], rows: [...hist.map(rowD), { hl: true, cells: rowD(now).map(c => `**${c}**`) }, { hl: true, cells: ['**Median, 22 points**', '', '', '', '', '', '', `**${n1(medAll)}%**`, `${n1(medPostTax)}%`] }],
+      source: 'NSE bhavcopies (closes before the Oct-2025 split divided by 10); tatainvestment.com/nav (standalone total equity, after tax); annual reports FY21-FY26 (deferred tax and consolidated net worth at March, scaled or interpolated between Marches); Q1FY27 results. Negative = premium' } },
+    { p: `The history has two halves. From June 2021 to December 2023 the discount was 29-67% (median ${n1(medPre)}%). From March 2024 the stock has traded close to its holdings (median ${n1(medPost)}%), with one quarter-end at a 47% premium. Over the whole window the median is ${n1(medAll)}% (${n1(medHist)}% without the ${ASOF_TXT} reading). **We use ${derived.base}%**, as the rule requires. Because the two halves barely overlap, the median falls in a gap: small changes to the window move it a lot (21 points without the September 2025 spike give ${n1(medExSpike)}%).` },
+    { pair: [
+      { type: 'line', title: 'Discount at each quarter-end since June 2021', unit: 'Discount to look-through value (%)', x: all.map(r => qlab(r.d)), series: [{ name: 'Before tax (our basis)', values: all.map(r => Math.round(r.disc * 10) / 10), fmt: 'pct' }, { name: 'After tax (company basis)', values: all.map(r => Math.round(r.discPost * 10) / 10), fmt: 'pct' }], labels: 'last', min: -70, max: 70, lines: [{ v: derived.base, text: `Base ${derived.base}%`, color: '#cf8f1f' }], source: 'GAM Research. Weekly values are not possible: total equity is published quarterly' },
+      { type: 'hbar', title: 'What each discount is worth', unit: '₹ per share (base-case holdings)', x: [`${n1(medPost)}% (since Mar-2024)`, `${derived.bull}% (today, bull)`, `${derived.base}% (base)`, `${n1(medExSpike)}% (without the spike)`, `${derived.bear}% (bear)`], series: [{ name: 'Value', values: [medPost, derived.bull, derived.base, medExSpike, derived.bear].map(d => tpAt({ d })), fmt: 'inr' }], labels: 'all', highlight: `${derived.base}% (base)`, lines: [{ v: 'P.last', axis: 'x', text: 'Price', color: '#b4232a' }], source: 'GAM Research' },
+    ] },
+    { p: `**Judged against today.** At ${n1(now.disc)}% the stock trades well inside its median and close to its post-2024 level. Nothing in the company changed in 2023-24: the portfolio, payout and management are the same. What changed is the Tata Sons listing story, and the stake behind it is 326 shares. That argues against treating the post-2024 level as the new normal. **Regime-break flag:** if the market keeps pricing Tata Investment near its holdings, the post-2024 median (${n1(medPost)}%) applies and the stock is a HOLD. We show that window as a sensitivity row.` },
+    { h: 'Step 3: what changes the rating' },
+    { exhibit: { type: 'table', title: `Sensitivity: HOLD needs a value above ₹${n0(price * 0.95)}; BUY above ₹${n0(price * 1.15)}`, head: ['If instead…', 'Value (₹)', 'vs price', 'Rating', 'Changes it?', 'Note'], wide: [5], rows: S.map(s => [s.name, n0(s.t), chg(s.up), s.rating, s.rating === rating ? 'No' : '**Yes**', s.why]), source: 'GAM Research. One input changed at a time, the rest at base' } },
+    { callout: `**How firm is the SELL?** It turns to HOLD if the discount settles below ${n1(beDisc)}% (${n1(derived.base - beDisc)} points below our base), and the post-2024 window gives HOLD. Tata AMC at listed-AMC multiples alone takes it to the edge of HOLD. A BUY would need the stock to trade at a ${n1(-beBuy)}% premium to its holdings. We publish the rule's answer and say plainly that it rests on whether the 2021-23 history still counts.` },
+    { h: 'Step 4: cross-check on P/E' },
+    { pair: [
+      { type: 'line', title: 'Price to next-year EPS since April 2021', unit: 'P/E (x)', x: peSer.map(x => x[0]), series: [{ name: 'Forward P/E', values: peSer.map(x => Math.round(x[1] * 10) / 10), fmt: 'x', thin: true }], labels: 'last', yearTicks: true, yearStep: 1, lines: [{ v: pe.multiple.base, text: `Median ${n1(med(peV))}x` }], source: 'Screener.in prices; consolidated EPS (split-adjusted), GAM estimates FY27-29E' },
+      { type: 'table', title: 'Target and cross-check', head: ['Method', 'Role', 'Basis', 'Value (₹)', 'Bull (₹)', 'Bear (₹)'], rows: [
+        ['**Sum of the parts**', '**Target**', `Discount ${derived.base}% (bull ${derived.bull}%, bear ${derived.bear}%)`, '**{{dcf.blend.methods.0.value|num}}**', '{{scen.bull.blend.methods.0.value|num}}', '{{scen.bear.blend.methods.0.value|num}}'],
+        ['P/E', 'Cross-check only', `${pe.mult}x × Sep-28E EPS of ₹${n1(pe.metric)} (own median ${n1(med(peV))}x; bull ${peDer.bull}x, bear ${peDer.bear}x)`, '{{dcf.blend.methods.1.value|num}}', '{{scen.bull.blend.methods.1.value|num}}', '{{scen.bear.blend.methods.1.value|num}}'],
+        { hl: true, cells: ['**12-month target (rounded)**', '', '{{dcf.upside|chg}} vs price', '**{{dcf.tp|inr}}**', '{{scen.bull.tp|inr}}', '{{scen.bear.tp|inr}}'] }], source: 'GAM Research' },
+    ] },
+    { p: `The P/E check gives more (₹${n0(mv('pe').value)}). It is weak evidence: the forward P/E more than doubled when the stock re-rated (20-30x in 2021-22, 60-100x since 2024), so its median carries the same regime question as the discount; and EPS leaves out gains on selling shares. Today the stock trades at ${n1(price / X.F.eps[0])}x FY27E EPS against a median of ${n1(med(peV))}x.` },
+    { h: 'Scenarios' },
+    { exhibit: { type: 'table', title: 'Bull, base and bear', head: ['Case', 'Target', 'vs price', 'What has to be true'], wide: [3], rows: [['**Bull**', '{{scen.bull.tp|inr}}', '{{scen.bull.upside|chg}}', X.AS.scenarios.bull.narrative], { hl: true, cells: ['**Base**', '{{dcf.tp|inr}}', '{{dcf.upside|chg}}', `Holdings stay at their 30-Sep-2026 prices; discount at its ${derived.base}% median.`] }, ['**Bear**', '{{scen.bear.tp|inr}}', '{{scen.bear.upside|chg}}', X.AS.scenarios.bear.narrative]], source: 'GAM Research' } },
+    { exhibit: { type: 'table', title: 'Value by holdings and discount (₹ a share)', head: ['Discount', 'Listed −20%', '−10%', 'At 30-Sep', '+10%', '+20%'], rows: [0, derived.bull, derived.base, 40, derived.bear].map(d => [`${d}%`, ...[0.8, 0.9, 1, 1.1, 1.2].map(f => n0(tpAt({ d, f })))]), source: 'GAM Research; unlisted and other assets at base' } },
+  ],
+};
+module.exports = { valuation, S };
+if (require.main === module) S.forEach(s => console.log(s.name, s.t, chg(s.up), s.rating));

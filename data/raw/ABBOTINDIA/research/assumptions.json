@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "GAM Research forecast drivers for Abbott India (standalone; no subsidiaries; FY = April-March, ₹ crore). One reported segment, so the engine runs one revenue-growth path and one EBITDA-margin path; the business-line build (own brands vs Novo Nordisk partner brands) sits in `businessLines` and the authoring script checks that it sums to model revenue. Other income = treasury yield x opening net cash on the company's basis (cash + all bank term deposits incl. those over 12 months, less lease liabilities: Rs4,238 cr at Mar-26) + recurring non-treasury income. Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  5.75,
-  7.8,
-  7.9
+  7.93,
+  8.28,
+  8.23
  ],
  "_revenueWhy": "Built by business (see businessLines; the script checks the sum). FY27E +5.75%: own brands +11% (Q1FY27 ~+11% on Pharmarack; IQVIA ~12% for the June quarter; most power brands +10-12%; Thyronorm +12.7%, Cremaffin Plus +19.8%, Vertin +18.3%, Influvac +25.2% on MAT Jul-26, but Udiliv +3%, Digene -1%, Duphaston +6% (Pharmarack); price growth limited: NLEM ceiling +0.65% from Apr-2026 on ~26% of the own portfolio) and Novo partner brands -4% (cartridge and pen insulins discontinued from 2025, Mixtard -31% and Rybelsus -16% on MAT Jul-26, partly offset by Extensior from Mar-2026). Q1FY27 was +4.3%; Q2-Q4 at the Q1 run-rate with normal seasonality gives ~Rs7,320 cr. FY28E +7.8%: own +10.5%, partner +2% (Extensior volume, Novo decline annualised). FY29E +7.9%: own +10%, partner +3%. Below the street (BOBCAPS +8% FY27E, ICICI Direct +8%) because we take the Q1 partner decline as lasting.",
  "businessLines": {
@@ -20,21 +20,22 @@
   },
   "growth": {
    "own": [
+    13,
     11,
-    10.5,
-    10
+    10.5
    ],
    "partner": [
-    -4,
-    2,
+    -1.5,
+    2.5,
     3
    ]
-  }
+  },
+  "_q2Why": "Q2FY27: the company still does not split revenue; the split is re-fitted to the higher H1 run-rate (see _q2Why). Own brands reach 68% of FY27E revenue and 71% by FY29E."
  },
  "ebitdaMargin": [
-  28.5,
-  29,
-  29.5
+  28.8,
+  29.3,
+  29.8
  ],
  "_marginWhy": "EBITDA before other income: 26.4% (FY25), 27.3% (FY26), 28.8% in Q1FY27 (gross margin +283bp to 48.6% as low-margin partner sales fell and own brands grew). Mix does most of the work: BOBCAPS puts the core portfolio's EBITDA margin at 41.8% (Q4FY26) against a distribution margin of a few per cent on Novo products, so each point of mix shift adds ~0.4pp. FY27E 28.5%: Q1 28.8%, with Q3 carrying the annual salary cycle (Q3FY26 26.9%) and FY26's labour-code charge (Rs18 cr) not repeating. FY28E 29.0% and FY29E 29.5%: own brands rise from 68% to 71% of revenue; we hold the own-brand margin roughly flat (more launches, field-force investment). BOBCAPS models 28.2/29.2/30.3%, ICICI Direct 27.6/28.1%.",
  "capex": [
@@ -162,5 +163,7 @@
     }
    ]
   }
- }
+ },
+ "_q2Why": "Q2FY27 update (6-Nov-2026). Revenue Rs1,951 cr in Q2 (+11.0% YoY, +7.6% QoQ) against our implied ~Rs1,866 cr; H1FY27 Rs3,765 cr (+7.7% YoY). Parent Abbott said on 21-Oct-2026 that its Key Emerging Markets grew on double-digit growth in India. The Novo partner decline we took as lasting (Q1 +4.3% in total) has eased as the 2025 insulin-cartridge discontinuation laps, and own brands are running ahead of our +11%. FY27E +7.9% (was +5.75%): H2 +8.2% YoY (Q3 carries the cold-and-flu and vaccine season less strongly than Q2) to Rs7,479 cr; own brands +13% (was +11%), partner brands -1.5% (was -4%). FY28E +8.3% (own +11%, partner +2.5%); FY29E +8.2% (own +10.5%, partner +3%).",
+ "_marginQ2Why": "Q2FY27 operating EBITDA margin 29.1% (+53bp YoY; Q1 28.8%), so H1 is 28.95% against our full-year 28.5%. Employee cost +13.5% YoY (9.3% of revenue) and other expenses +21% YoY (launch and promotion spend) absorbed part of the mix gain. We raise FY27E to 28.8% (H2 ~28.6%, with the Q3 salary cycle) and FY28-29E by 30bp each to 29.3% / 29.8%: the higher own-brand share is the same mix lever as at initiation, one year earlier."
 }

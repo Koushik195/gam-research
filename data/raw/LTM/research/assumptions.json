@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-19",
  "_note": "GAM Research forecast drivers for LTM Ltd (LTIMindtree; consolidated, Rs crore). Revenue is built in US dollars by the four segments LTM reports from Q1FY27 (usdBuild) and converted at a stated INR/USD path; the INR growth that results is entered in revenueGrowth (LTM.ctx.js checks the build against model revenue). LTM reports EBIT after depreciation; the engine's EBITDA margin = our EBIT margin + engine depreciation / revenue. Forecasts are organic and before one-offs: the Randstad 360 acquisition (announced Jul-2026, not closed at 30-Sep-2026) is left out (shown as a sensitivity), and so are the FY26 Labour Codes charge (Rs528 cr pre-tax) and the Q1FY27 Voicing.AI fair-value gain (Rs198 cr). Net Profit is on the attributable basis (LTM.patch.js). Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -23,45 +23,47 @@
   },
   "growthPct": {
    "fs": [
-    2,
+    3,
     5,
     6
    ],
    "cons": [
-    10,
+    8,
     8,
     7.5
    ],
    "tech": [
-    7.5,
+    7,
     7.5,
     7.5
    ],
    "prod": [
-    4,
+    2.5,
     7,
     7.5
    ]
   },
   "inrPerUsd": [
-   95.44,
-   96.87,
-   98.32
+   95.52,
+   96.96,
+   98.41
   ],
   "inrPerUsdFy26": 88.81,
   "_why": "FY26 mix is the revenue-weighted average of LTM's restated quarterly mix for the four new segments (Q1-Q4FY26 US$1,153 / 1,180 / 1,208 / 1,222 m; Q1FY27 fact sheet). USD growth, cross-currency held flat. FY27E +5.5% (CC FY26 +5.3%): Q1FY27 US$1,223.5 m annualised is +2.7% on FY26 already, and management expects FY27 growth 'better than FY26' with Q2 better than Q1 and H2 stronger; we add ~1.5-2% QoQ in Q2-Q4, below the guide because Q1 was +0.3% QoQ CC, new deals are priced ~15% lower for the same scope and the CBDT (income-tax) deal ramp slipped. By segment: Financial Services +2% (Q1 -2.5% YoY CC; the productivity pass-through at its largest clients is 'behind us', and Q1 grew +3.2% QoQ); Consumer +10% (Q1 +18.2% YoY on vendor-consolidation wins, slowing as they annualise); Technology & Services +7.5% (Q1 +10.0% YoY); Production +4% (Q1 -5.7% QoQ, +5.3% YoY; Middle East disruption, CBDT delay). FY28E +6.7% and FY29E +7.0%: order inflow of US$6.6 bn in FY26 (1.4x revenue) and large deals doubling, against 2-4% a year of AI-led price deflation on renewals. Well below the Lakshya 2031 aim (~13% organic CAGR FY26-31) and close to the street (MOSL CC +6.6%/+7.9%, PL CC +6.0%/+7.0%). Randstad (US$500 m+ revenue, closing expected end-Q2 or early Q3FY27) is not included.",
-  "_fxWhy": "INR/USD (LTM's effective rate = INR revenue / USD revenue): FY26 88.81; Q1FY27 94.87 (period-end 94.66). FY27E 95.44 = Q1 actual, Q2 ~95.3 and H2 at ~95.8, the 30-Sep-2026 spot (same path as our TCS report). FY28E-29E: 1.5% a year depreciation. LTM books the result of its cash-flow hedges in other income, not revenue, so the rupee's fall lifts EBIT but the hedge book gives much of it back below EBIT (see _otherIncomeWhy)."
+  "_fxWhy": "INR/USD (LTM's effective rate = INR revenue / USD revenue): FY26 88.81; Q1FY27 94.87 (period-end 94.66). FY27E 95.44 = Q1 actual, Q2 ~95.3 and H2 at ~95.8, the 30-Sep-2026 spot (same path as our TCS report). FY28E-29E: 1.5% a year depreciation. LTM books the result of its cash-flow hedges in other income, not revenue, so the rupee's fall lifts EBIT but the hedge book gives much of it back below EBIT (see _otherIncomeWhy).",
+  "_q2Why": "Q2FY27 (16-Oct-2026): US$1,235.2 m, +1.0% QoQ USD / +1.1% CC (our path ~+1.75%); Saudi/Middle East cost ~0.6-0.7 pt (CEO). H1 US$2,458.7 m. We assume Q3 +1.7% and Q4 +2.1% QoQ (CEO: \"Q3 and Q4 will be better quarters\"; FY27 growth near FY26 is an \"endeavor\"), giving FY27E USD +4.9% (was +5.5%). By segment FY27E: Financial Services +3% (was +2%; +3.1% QoQ CC in Q2, back to YoY growth, new US$100 m client); Consumer +8% (was +10%; +0.3% QoQ); Technology & Services +7% (was +7.5%; -4% QoQ on the top client renewal cycle and Saudi JV); Production +2.5% (was +4%; CBDT ramp tied to hardware delivery). FY28-29E segment growth unchanged: order inflow fell to US$1.26 bn (Q1 US$1.68 bn) as deals turn short-tenure, but the pipeline is called healthy. Randstad digital (closing expected by end-Q3) still excluded.",
+  "_q2FxWhy": "Q2FY27 effective rate 95.59 (Q1 94.87); H2 kept at ~95.8 (period-end 95.83). FY27E 95.53 (was 95.44), then 1.5% a year."
  },
  "revenueGrowth": [
-  13.367,
-  8.279,
-  8.597
+  12.865,
+  8.275,
+  8.588
  ],
  "_revenueWhy": "INR revenue growth from usdBuild: US$5,025 m x 95.44 = Rs47,963 cr (+13.4%: +5.5% USD, +7.5% rupee); US$5,361 m x 96.87 = Rs51,934 cr (+8.3%); US$5,736 m x 98.32 = Rs56,399 cr (+8.6%).",
  "ebitdaMargin": [
-  18.05,
-  18.3,
-  18.45
+  17.9,
+  18.2,
+  18.35
  ],
  "_marginWhy": "EBIT margin 15.8% / 16.0% / 16.1% plus engine depreciation of ~2.3% of revenue. FY27E 15.8%: Q1 15.5% after the ~100 bp wage hike (offset by the rupee) and +40 bp from New Horizons efficiencies; no wage hike in Q2-Q4, utilisation 86-87% target, SG&A ~10.2%, so ~15.9-16.0% in Q2-Q4; held back by rising subcontracting on vendor-consolidation deals (+320 bp YoY in Q1) and lower-priced renewals. FY28E 16.0% and FY29E 16.1%: a slow step towards Lakshya 2031's ~+200 bp by FY31; we give +70 bp by FY29 because AI deflation is passed to clients. Street FY28E EBIT: MOSL 16.0%, Emkay 16.2%, ICICI Direct 15.0% (with Randstad).",
  "capex": [
@@ -83,8 +85,8 @@
  ],
  "_treasuryWhy": "Applied to Screener cash + investments - lease liabilities (Rs2,310 cr; LTM has no other debt) = Rs13,070 cr at Mar-26. LTM reports a return on investments of 7.7% in FY25 and 7.8% in FY26 (AR FY26); FY26 treasury income (interest Rs295 + Rs200 + Rs36 cr, FVTPL gains Rs432 cr incl. Rs508 cr realised on mutual funds, dividends Rs5 cr) was Rs969 cr, ~6.9% of average cash and investments (Rs13,980 cr); Q1FY27 investment income ~Rs324 cr (ex the Voicing.AI gain) is ~8.5% annualised. We use 7.5%.",
  "otherIncome": [
-  -778,
-  -317,
+  -688,
+  -250,
   -59
  ],
  "_otherIncomeWhy": "Non-treasury items, built from sourced parts: (1) 7.5% on the slice of treasury that offsets lease liabilities (the engine applies the yield to net cash): +Rs173 / 180 / 188 cr; (2) strategic stakes inside Screener investments earn nothing: -Rs41 cr a year (7.5% x Rs552 cr); (3) recurring other items (lease-modification gains, rent, miscellaneous: Rs31 cr FY25, Rs60 cr FY26): +Rs40 / 44 / 44 cr; (4) foreign exchange, the big swing: -Rs950 / 500 / 250 cr. LTM's cash-flow hedge reserve was a loss of Rs1,746 cr after tax (~Rs2,330 cr pre-tax) at Mar-26 against a gain of Rs224 cr a year earlier (AR FY26 note 19 VII): the rupee fell from 85.5 to 94.8 against hedges of US$4.71 bn. That loss moves to the P&L as hedged revenue is billed, over up to 60 months; 48% of the derivatives' notional (Rs20,203 cr of Rs42,260 cr) matures within twelve months. FY26 already carried Rs393 cr of hedge losses (offset by revaluation gains, net FX +Rs66 cr) and Q1FY27 an FX loss of Rs266 cr with the rupee flat. FY27E -Rs950 cr = Q1 actual plus ~Rs228 cr a quarter; FY28E -Rs500 cr and FY29E -Rs250 cr as hedges roll to rates near spot. The Q1FY27 Voicing.AI gain (Rs198 cr) is left out. Total other income ~Rs200 / 1,000 / 1,380 cr vs Rs1,094 cr in FY26 (gross, AR) and Q1FY27's Rs58 cr ex the gain (Rs255 cr reported). The street (Emkay Rs1,076 / 1,286 cr; MOSL net of finance costs Rs831 / 933 cr) does not show the hedge losses; this is the main reason our FY27E EPS is below consensus.",
@@ -96,7 +98,7 @@
  "_interestLabel": "Finance costs (interest on lease liabilities)",
  "_interestWhy": "FY26 Rs276 cr, Q1FY27 Rs76 cr (Rs305 cr annualised); lease liabilities Rs2,431 cr at Jun-26 (Rs2,008 + Rs423 cr) rising with new offices.",
  "taxRate": [
-  25.5,
+  25.8,
   25.5,
   25.5
  ],
@@ -189,5 +191,9 @@
     }
    ]
   }
- }
+ },
+ "_q2MarginWhy": "EBIT margin cut to 15.65% / 15.9% / 16.0% (was 15.8% / 16.0% / 16.1%): Q2 was 15.6% (+10 bp QoQ) against our ~15.9-16.0% path; H1 15.55%. CFO: FY27 margin \"similar levels to last year\" including Randstad, organic margins to \"hold on and improve further\"; we model H2 ~15.75%. Engine depreciation ~2.25% of revenue added as before.",
+ "_q2OtherIncomeWhy": "Q2FY27 other income Rs92 cr (Q1 Rs255 cr incl. the Rs198 cr Voicing.AI gain): H1 Rs149 cr ex the gain, ahead of our ~Rs50 cr a quarter path; hedges outstanding US$4.83 bn at an average Rs96.17, above the 95.83 period-end rate, so the drag eases sooner. FY27E non-treasury items -Rs688 cr (was -Rs778 cr), FY28E -Rs250 cr (was -Rs317 cr); FY29E unchanged.",
+ "_q2TaxWhy": "Q1 and Q2FY27 effective tax 25.8%: FY27E 25.8% (was 25.5%).",
+ "_q2RevenueWhy": "After Q2FY27: US$4,999 m x 95.52 = Rs47,750 cr (+12.9%; was Rs47,963 cr); US$5,332 m x 96.96 = Rs51,701 cr (+8.3%); US$5,705 m x 98.41 = Rs56,142 cr (+8.6%)."
 }

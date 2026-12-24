@@ -6,6 +6,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'OLAELEC', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/OLAELEC.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('OLAELEC: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research. Mar-2026 balance sheet pro forma for the ₹780 cr QIP of Jun-2026 (see Balance sheet)' };
 
 const financials = {

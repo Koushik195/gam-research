@@ -1,12 +1,12 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-16",
  "type": "lender",
  "years": [
   "FY27E",
   "FY28E",
   "FY29E"
  ],
- "_note": "L&T Finance (consolidated) lender model, as of 30-Sep-2026 on a Q1FY27 basis. AUM = the company's consolidated 'book' (retail + wholesale loans, ₹1,21,728 cr at Mar-26); it excludes the net security receipts (SRs, ₹4,808 cr) from wholesale loans sold to ARCs, which sit in investments. Sources: Q1FY27 presentation and call (13-Jul-2026); Q4FY26 presentation and call (27-Apr-2026); Annual Reports FY22, FY24, FY25 and FY26 for revenue splits and credit losses; Screener.in for statements (FY24 revenue and expenses put on the audited basis by tools/authoring/LTF.patch.js).",
+ "_note": "L&T Finance (consolidated) lender model, as of 16-Oct-2026 on a Q2FY27 basis (initiation 30-Sep-2026 on Q1FY27). AUM = the company's consolidated 'book' (retail + wholesale loans, ₹1,21,728 cr at Mar-26); it excludes the net security receipts (SRs, ₹4,808 cr) from wholesale loans sold to ARCs, which sit in investments. Sources: Q1FY27 presentation and call (13-Jul-2026); Q4FY26 presentation and call (27-Apr-2026); Annual Reports FY22, FY24, FY25 and FY26 for revenue splits and credit losses; Screener.in for statements (FY24 revenue and expenses put on the audited basis by tools/authoring/LTF.patch.js).",
  "history": {
   "_why": "aum = consolidated book at March (company presentations: FY19-FY20 Q4FY20 deck p61, FY21 Q4FY21 deck p51, FY22 Q4FY22 deck p51, FY23-FY26 Q4FY26 deck p66/p68). provisions = all credit and investment losses in the audited consolidated P&L: impairment on financial instruments + net loss on derecognition (write-offs) + net loss on fair value changes (mostly mark-downs of security receipts and wholesale assets), the same definition Motilal Oswal uses; FY23 also includes the ₹2,687 cr exceptional fair-valuation loss on the wholesale book (reclassified for accelerated sell-down), which Screener puts in Expenses. feeIncome = revenue from operations less interest income (fees and commission incl. insurance distribution, dividends, fair-value gains). Up to FY24 most insurance distribution income sat in 'other income', which Screener shows below the line, so FY21-FY24 fee ratios are understated.",
   "aum": {
@@ -127,13 +127,13 @@
  ],
  "_feeIncomePctWhy": "Fees & other operating income ÷ average book: 1.29% FY25, 1.18% FY26. Distribution income (insurance) was ₹1,047 cr in FY26 (life ₹880 cr, general ₹151 cr): 0.95% of average book and ~26% of PBT. IRDAI's consultation paper (23-Sep-2026) proposes a 2% cap on credit-life commission (28% now), nil on loan-packaged motor TP, 5% on health, and a ban on compulsory bundling (IIFL summary); IIFL estimates a 12% PBT hit for LTF even after 50% mitigation, the highest among NBFCs. We assume a third of distribution income is lost from FY28E net of mitigation (−0.30pp of book); the bear case loses most of it.",
  "costOfFunds": [
-  6.75,
-  6.85,
-  6.85
+  6.65,
+  6.8,
+  6.8
  ],
  "_costOfFundsWhy": "Interest expense ÷ average Screener borrowings: 7.1% FY25, 6.65% FY26 (the company's weighted average cost of borrowing was 7.35% in FY26; our measure, on the average of year-end borrowings, runs ~0.7pp lower, so we model the change rather than the level). Q1FY27 WACB 7.20%; CFO guides FY27 WACB to 7.35-7.40% assuming one or two rate rises (13-Jul-2026); a majority of economists polled expected a 25bp repo hike at the October policy (Moneycontrol, 28-Sep-2026). FY28E carries a full year of higher rates; LTF is AAA-rated with PSL access, so it reprices less than AA peers.",
  "opexPct": [
-  4,
+  4.05,
   3.9,
   3.85
  ],
@@ -273,5 +273,7 @@
    "sustainableRoe": 12,
    "narrative": "A weak (El Niño) monsoon and another microfinance cycle: AUM +19/16/15%, credit cost back to ~3% (FY25's level before provision releases), most insurance distribution income lost to IRDAI caps (−0.6pp of book vs FY26), funding 25bp dearer; ROE stuck near 10-11%, 12% long run."
   }
- }
+ },
+ "_q2CostOfFundsWhy": "Q2FY27 (16-Oct-2026): was 6.75/6.85/6.85. Company WACB fell 25bp QoQ to 6.95% (lowest ever; Q1 7.20%) on CP and short-tenor bank-line repricing while interest expense was flat QoQ at ₹1,970 cr. On our basis H1FY27 interest ÷ average Screener borrowings (Mar-26 ₹1,10,298 cr, Sep-26 ₹1,23,869 cr) is 6.73% annualised, and Q2 alone ~6.55-6.6%. The CFO still expects two repo hikes in H2 and incremental borrowing 30-40bp dearer, but the base is lower: FY27E 6.65% (−10bp), FY28-29E 6.80% (−5bp).",
+ "_q2OpexPctWhy": "Q2FY27: FY27E raised from 4.00% to 4.05%. Company opex 4.08% of average book in Q2 (Q1 4.03%); H1 opex ₹2,635 cr is ~4.07% of average book annualised, with 172 new gold branches in H1 and ~500 gold / 200 micro-LAP branches still to come. CFO: no major movement in opex to book in the near term. FY28-29E unchanged (Lakshya 2031 corridor 3.75-4.0%)."
 }

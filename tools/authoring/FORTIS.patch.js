@@ -13,7 +13,15 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'FORTIS', 'screener.json');
 
 // In-memory version, applied by src/model.js on every build so a fresh Screener fetch cannot undo it.
+// Results-update close (Screener daily series, fetched 22-Dec-2026): Screener's stored series is weekly.
+const DAILY = [['2026-11-06', 766.9]];
+function addDaily(S) {
+  const P = S.charts && S.charts.price && S.charts.price.Price; if (!P) return S;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+  return S;
+}
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners, after minorities). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

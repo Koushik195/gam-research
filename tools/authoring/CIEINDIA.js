@@ -5,7 +5,10 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'CIEINDIA', 'research');
-const SCR = require('./CIEINDIA.patch').patchRaw(JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'))).tables.ratios;
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/CIEINDIA.update-Q3CY26.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('CIEINDIA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const SCR =require('./CIEINDIA.patch').patchRaw(JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'))).tables.ratios;
 const keepR = SCR.periods.map(p => /^Dec \d{4}$/.test(p) && `${p.slice(-4)}-12-31` <= '2026-09-30');
 const RL = SCR.periods.filter((_, i) => keepR[i]).map(p => 'CY' + p.slice(-2));
 const RR = k => SCR.rows[k].filter((_, i) => keepR[i]);

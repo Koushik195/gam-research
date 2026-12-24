@@ -5,6 +5,7 @@
 // Usage: node tools/authoring/UNITDSPR.js
 const fs = require('fs');
 const path = require('path');
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', 'UNITDSPR', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('UNITDSPR: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./UNITDSPR.ctx');
 const { C, F, A, n0, n1, pc, SA, SQ, sa, FY26, FY25, RD, core26, core25, und26, RCB_PS, netCash26 } = X;
 const SRC = { co: 'United Spirits annual reports and results releases; Screener.in (consolidated); GAM Research', est: 'Company, GAM Research estimates' };

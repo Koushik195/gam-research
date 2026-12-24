@@ -6,6 +6,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'APOLLOHOSP', 'research');
+// As-of guard (TCS.js precedent): after a results update moves assumptions.asOf, the initiation text stays frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('APOLLOHOSP: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));
 const SRC = { co: 'Company filings, Screener.in (consolidated, post-Ind AS 116; profit attributable to owners), GAM Research' };

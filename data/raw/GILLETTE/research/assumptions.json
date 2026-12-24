@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-16",
  "_note": "GAM Research forecast drivers for Gillette India (standalone = the whole company; Rs crore; FY = April-March from FY26). FINANCIAL-YEAR CHANGE: the company moved from July-June to April-March; its FY2024-25 was nine months (Jul-2024 to Mar-2025). GILLETTE.patch.js replaces that short P&L column with the comparable 12 months April 2024 to March 2025 (sum of four reported quarters), so growth from FY25 to FY26 and into the forecasts is like for like; June years before that stay as reported (engine labels Jun22, Jun23, Jun24). Two reported segments (Grooming, Oral Care); the engine runs one revenue-growth path and one EBITDA-margin path, the segment build sits in `businessLines`, and GILLETTE.ctx.js checks that it sums to model revenue. EBITDA margin on Screener's basis. Other income = yield on opening cash + interest on the cash that builds up between dividends + recurring items. Valued on P/E, as the brokers that disclose a method do.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  9.8974,
-  9.3724,
-  8.7837
+  7.6976,
+  8.9792,
+  8.3905
  ],
  "_revenueWhy": "Built by segment in businessLines (checked in GILLETTE.ctx.js). Grooming +9% / +9% / +8.5%, Oral Care +14% / +11% / +10%. Comparable April-March growth was +10.5% in FY25 and +7.6% in FY26 (company: +8%), and +10.8% in Q1FY27. Five-year comparable CAGR FY21-26 is ~10%.",
  "businessLines": {
@@ -20,28 +20,29 @@
   },
   "growth": {
    "grooming": [
-    9,
-    9,
-    8.5
+    6.1,
+    8.5,
+    8
    ],
    "oralCare": [
-    14,
+    15,
     11,
     10
    ]
   },
   "_groomingWhy": "Grooming grew +14.3% in FY25 and +6.7% in FY26 on the comparable basis; FY26 was held back by the end of the Bangladesh distribution agreement (sales to P&G Bangladesh fell from Rs44.9 cr in the nine months to Mar-2025 to Rs5.2 cr) and weak exports in Q4FY26 (+1.3%). Q1FY27 grooming grew +9.0% with that base effect gone. Management (16-Jun-2026): male grooming category growing ~12%, offtake +8% in the last six months and +12% in the last twelve; Guard growing in double digits (70 mn users), premium razors in early teens, Venus 20%+; Guard 3-in-1 and trimmers launched in Apr-2026. Against that, shaving frequency is under pressure from beards and trimmers, D2C brands are active, and the company gives no guidance. 9% (FY27-28E), then 8.5%.",
-  "_oralWhy": "Oral Care fell 5.0% in FY25 (entry-level competition) and grew +12.1% in FY26 and +18.9% in Q1FY27: manual toothbrushes growing in high single digits (Sensitive Care launch), power toothbrushes doubled in three years from a small base. 14% in FY27E (Q1 run-rate fading on a tougher base from Q3), 11% and 10% after."
+  "_oralWhy": "Oral Care fell 5.0% in FY25 (entry-level competition) and grew +12.1% in FY26 and +18.9% in Q1FY27: manual toothbrushes growing in high single digits (Sensitive Care launch), power toothbrushes doubled in three years from a small base. 14% in FY27E (Q1 run-rate fading on a tougher base from Q3), 11% and 10% after.",
+  "_q2Why": "Q2FY27 (13-Nov-2026): Grooming Rs679.0 cr, +2.0% YoY (Q1 +9.0%; H1 +5.2%), Oral Care Rs167.1 cr, +15.3% (H1 +17.0%). Grooming FY27E cut to +6.1% (was +9%): H1 actual plus +7% in H2 on H2FY26 (Rs1,300 cr); FY28E 8.5% (was 9%), FY29E 8% (was 8.5%): two quarters of the year now show slower razor/blade growth than we assumed, and the company gives no reason or guidance. Oral Care FY27E raised to +15% (was 14%): H1 +17%, +13% assumed for H2 on a tougher base; FY28-29E unchanged at 11% / 10%."
  },
  "ebitdaMargin": [
+  28.7,
   29.5,
-  30,
-  30.3
+  29.8
  ],
  "_marginWhy": "Screener-basis EBITDA margin: 21.4% (June-2022 year), 21.8% (June-2023), 24.2% (June-2024), 26.9% (FY25, comparable 12 months), 30.5% (FY26). The 630bp rise since June-2024 came from gross margin (58.2% to 63.4%: premium mix, more local manufacture and fewer traded goods, the exit of low-margin distribution sales to Bangladesh, pricing, Rs38 cr of FY26 productivity savings) and from other expenses (13.4% to 11.8% of revenue); advertising and promotion did not fall over the period (13.8% to 14.1% of revenue), though it was cut to 10.9% in Q4FY26 (EBITDA margin 35%) and 13.2% in Q1FY27. Q1FY27: gross margin 62.5% (69.4% a year earlier), EBITDA margin 29.1% (29.75%). On 16-Jun-2026 the CFO said crude was up ~50% and resins ~50% (West Asia conflict), with availability 'significantly challenged', and declined to comment on FY27 margins. FY27E 29.5%: ~100bp below FY26 (input inflation net of pricing and savings; the Rs15.7 cr FY26 voluntary-retirement cost does not repeat, +0.5pp; promotion spend normalises from Q4FY26's low). FY28E 30.0% and FY29E 30.3%: mix and operating leverage.",
  "capex": [
-  55,
-  60,
+  110,
+  65,
   65
  ],
  "_capexWhy": "Capex (cash): Rs116 cr (June-2022 year), Rs79 cr, Rs67 cr, Rs44 cr (nine months to Mar-2025), Rs43 cr (FY26, 1.4% of revenue); capital commitments Rs10.5 cr and Rs20 cr of capex payables at Mar-26; all capex is in Grooming (oral care is sourced). Rs55 / 60 / 65 cr (~1.6% of revenue) for new razor and trimmer lines. Management gave no capex number at the Aug-2026 AGM.",
@@ -164,5 +165,9 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "Revenue growth now follows the revised segment build: FY27E 7.7% (was 9.9%), FY28E 9.0%, FY29E 8.4%. H1FY27 revenue Rs1,629 cr, +7.4% YoY.",
+ "_q2MarginWhy": "Q2FY27 EBITDA margin 26.9% (Screener basis; Q1 29.1%, Q2FY26 25.6%) vs our 29.5% for the year: gross margin fell to 56.5% (Q1 62.5%, Q2FY26 57.6%) on what the company calls significant commodity headwinds, with traded-goods purchases up to Rs210 cr (Rs95 cr in Q1); A&P was cut to 12.8% of sales (13.9% a year earlier) and employee cost to 6.1%. H1 margin 27.9%. FY27E 28.7% (was 29.5%) assumes H2 at ~29.5%, below H2FY26 (33.2%, with Q4 A&P at 10.9%) as resin and crude costs stay high. FY28E 29.5% (was 30.0%) and FY29E 29.8% (was 30.3%): we keep the step-up from mix and productivity but from a lower base.",
+ "_q2CapexWhy": "H1FY27 capex was Rs70.8 cr (H1FY26 Rs42.7 cr), already above our full-year Rs55 cr. FY27E Rs110 cr (H2 ~Rs40 cr), FY28E Rs65 cr (was 60), FY29E unchanged. No guidance was given with the results.",
+ "_q2ValuationWhy": "Method and multiple unchanged (29x Sep-28E EPS, P/E primary; EV/EBITDA 27x and DCF cross-checks): one quarter does not change the multiple evidence. Only estimates move."
 }

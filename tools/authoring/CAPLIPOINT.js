@@ -6,6 +6,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'CAPLIPOINT', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/CAPLIPOINT.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('CAPLIPOINT: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = fs.existsSync(path.join(__dirname, 'CAPLIPOINT.ctx.js')) ? require('./CAPLIPOINT.ctx') : null;
 const n1c = v => v.toLocaleString('en-IN', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research', est: 'Company, GAM Research estimates' };

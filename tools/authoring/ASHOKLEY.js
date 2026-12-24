@@ -6,6 +6,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ASHOKLEY', 'research');
+// As-of guard (TCS/3MINDIA precedent): after a results update moves assumptions.asOf, tools/publish.js still runs this script;
+// the 30-Sep-2026 initiation text must not be regenerated from the revised model.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ASHOKLEY: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
 const SRC = { co: 'Company filings, Screener.in (standalone), GAM Research' };
 
 const financials = {

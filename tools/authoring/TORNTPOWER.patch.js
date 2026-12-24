@@ -8,7 +8,16 @@
 // rule. Called by src/model.js before the build.
 const SHARES = 50.3903543; // crore
 
+// Q2FY27 results update: ₹1,265.40 is the 5-Nov-2026 close (₹1,234.40 on 4-Nov, the results day) from Screener's daily
+// series (api/company/3446/chart, days=365, fetched 22-Dec-2026); inserted so a model as of 5-Nov prices on that day
+// (the weekly series has 30-Oct then 8-Nov). Points after an as-of are dropped by src/model.js as usual (3MINDIA precedent).
+const DAILY = [['2026-11-04', 1234.4], ['2026-11-05', 1265.4]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit → Profit for EPS (owners); FY25/FY26 EPS on 50.39 cr shares', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

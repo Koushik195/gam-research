@@ -1,0 +1,235 @@
+{
+ "asOf": "2026-11-04",
+ "_note": "GAM Research drivers for Bajaj Holdings & Investment, consolidated, Rs crore, profit after minorities (BAJAJHLDNG.patch.js). One revenue block (the holdco's own investment income plus Maharashtra Scooters); the share of Bajaj Auto's and Bajaj Finserv's profit enters as other income, net of minorities, because the engine has no associate or minority line. The target is a sum of the parts at market prices and audited March values less one holding-company discount; these forecasts feed only the P/E cross-check and the statements.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "inv",
+   "name": "Investment income (interest, dividends from non-associates, gains, rent)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 1121,
+   "growth": [
+    -39,
+    0,
+    8
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "invRev",
+    "revenue": "invRev",
+    "adjEbitda": "invRev"
+   },
+   "_why": "FY26 Rs1,121 cr included Rs471 cr of gains on selling debt securities (standalone) as BHIL sold about Rs14,000 cr of financial investments to meet the core-investment-company rules; financial investments fell from Rs14,842 cr (Mar-25) to Rs2,025 cr (Mar-26). Interest (Rs435 cr in FY26) and gains therefore shrink. Q1FY27 revenue was Rs394 cr, mostly Rs348 cr of standalone dividends. FY27E Rs785 cr (-30%), FY28E -10%, then +8% as dividends from the insurance stakes and Maharashtra Scooters' holdings grow.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Costs are shown separately below.",
+   "_q2Why": "Q2FY27 (3-Nov-2026): revenue Rs182 cr (Q1 Rs394 cr), H1 Rs576 cr, mostly dividends from non-associate holdings received in Q1-Q2. With the debt book down to ~Rs2,000 cr, H2 brings little beyond interest: we assume ~Rs55 cr a quarter, FY27E Rs686 cr (-39%, was -30%). FY28E flat (the dividend base holds while interest stays low; was -10% on a higher FY27), FY29E +8% unchanged."
+  }
+ ],
+ "unallocated": [
+  190,
+  200,
+  210
+ ],
+ "_unallocLabel": "Staff, managing director, CSR and other costs (consolidated)",
+ "_unallocWhy": "FY26 Rs162 cr (Screener consolidated expenses; standalone Rs191 cr including Rs22.2 cr paid to the managing director). Q1FY27 Rs53 cr. Rs190 cr in FY27E, +Rs10 cr a year.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  5,
+  5,
+  5
+ ],
+ "_capexWhy": "Office assets only (property, plant and equipment Rs6.9 cr and right-of-use assets Rs9.6 cr at Mar-26, standalone).",
+ "depRateOnGrossBlock": 8,
+ "_depWhy": "Depreciation was Rs32 cr in FY26 but mostly lease (right-of-use) amortisation that ends as the lease runs off (Q2FY27 Screener shows Rs1 cr). 8% of gross block keeps it small.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury line holds the equity-accounted stakes (Rs84,865 cr of investments at Mar-26), which earn the share of associates' profit, not a yield; interest on the small debt book is inside revenue.",
+ "otherIncome": [
+  9440,
+  11150,
+  13060
+ ],
+ "_otherIncomeWhy": "Share of associates' profit less minorities. Bajaj Auto: our published Bajaj Auto profit (Rs13,028 / 14,844 / 16,792 cr) x 36.66%. Bajaj Finserv: FY26 attributable profit Rs9,801 cr (Screener) +14% / +15% / +15% (Q1FY27 +12%) x 40.78%. Both x 0.957, the ratio of reported share to these stakes in FY26 and Q1FY27 (consolidation adjustments). Less minorities (49% of Maharashtra Scooters) Rs130 / 140 / 150 cr (FY26 Rs152 cr). FY26 share of associates Rs7,606 cr; Q1FY27 Rs2,359 cr.",
+ "interest": [
+  0,
+  0,
+  0
+ ],
+ "_interestWhy": "No borrowings (Rs10 cr of lease liabilities at Mar-26).",
+ "taxRate": [
+  3,
+  2,
+  2
+ ],
+ "_taxWhy": "Tax falls on the holdco's own income only; associates' profit is after tax. FY26 2.7% of profit before tax (including the block-sale gain), FY25 1.8%, FY24 1.7%.",
+ "payout": [
+  18,
+  18,
+  18
+ ],
+ "_payoutWhy": "FY26 Rs195 a share (22.5% of consolidated EPS, including the Rs130 final); FY25 Rs93 (16%). FY27 interim Rs65 already declared. 18% of consolidated EPS, in line with the policy of paying out at least half of standalone distributable profit.",
+ "otherTreasury": {
+  "base": -11885,
+  "_why": "Moves Rs12,027 cr of other liabilities (mostly the Rs9,268 cr minority interest in Maharashtra Scooters, plus deferred tax) less Rs142 cr of other assets out of working capital, so forecast cash flow is not distorted by them; neither moves with revenue (JSWHL precedent)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The stakes hold their 4-Nov-2026 prices and the discount narrows to 50% (52% at the 4-Nov-2026 price).",
+   "segments": {
+    "inv": {
+     "growthDelta": 5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The stakes hold their 4-Nov-2026 prices and the discount returns to 56%, its median before the late-2024 holding-company re-rating (Jun-2021 to Sep-2024).",
+   "segments": {
+    "inv": {
+     "growthDelta": -10
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Bajaj Auto: 9.55 crore shares (34.2%) at market",
+    "adj": {
+     "base": 101356.5,
+     "bull": 101356.5,
+     "bear": 101356.5
+    },
+    "metricLabel": "9,55,47,251 shares x Rs10,608 (NSE close, 4-Nov-2026)",
+    "note": "FY26 annual report, note 31. Not tendered in the Jul-2026 Bajaj Auto buyback (promoter group stayed out)."
+   },
+   {
+    "name": "Bajaj Finserv: 61.27 crore shares (38.3%) at market",
+    "adj": {
+     "base": 107628.2,
+     "bull": 107628.2,
+     "bear": 107628.2
+    },
+    "metricLabel": "61,27,42,140 shares x Rs1,756.50 (NSE close, 4-Nov-2026)",
+    "note": "After selling 1.04 crore shares on 6-Jun-2025."
+   },
+   {
+    "name": "Maharashtra Scooters: 51% at market",
+    "adj": {
+     "base": 6863.1,
+     "bull": 6863.1,
+     "bear": 6863.1
+    },
+    "metricLabel": "58,28,560 shares x Rs11,775 (NSE close, 4-Nov-2026)",
+    "note": "Listed subsidiary; its own holdings (Bajaj group shares and 3.04% of BHIL) are inside its price."
+   },
+   {
+    "name": "Bajaj General and Bajaj Life: 18.10% each at audited fair value",
+    "adj": {
+     "base": 21857.5,
+     "bull": 21857.5,
+     "bear": 21857.5
+    },
+    "metricLabel": "Bajaj General Rs12,056 cr + Bajaj Life Rs9,801 cr (31-Mar-2026, level 3); bought from Allianz for Rs16,333 cr in Jan-2026",
+    "note": "Unlisted. No later value was public."
+   },
+   {
+    "name": "Other group companies at Mar-26 market value",
+    "adj": {
+     "base": 1194.7,
+     "bull": 1194.7,
+     "bear": 1194.7
+    },
+    "metricLabel": "Bajaj Electricals, Bajel Projects, Indef, Mukand, Hercules Investments",
+    "note": "FY26 annual report, MD&A table 2."
+   },
+   {
+    "name": "Financial investments and properties at Mar-26 market value",
+    "adj": {
+     "base": 2360,
+     "bull": 2360,
+     "bear": 2360
+    },
+    "metricLabel": "Certificates of deposit Rs1,722 cr, unlisted shares and AIFs Rs268 cr, funds Rs35 cr, properties Rs335 cr",
+    "note": "FY26 annual report, MD&A table 1."
+   },
+   {
+    "name": "Other net assets after known dividends",
+    "adj": {
+     "base": -1548.6,
+     "bull": -1548.6,
+     "bear": -1548.6
+    },
+    "metricLabel": "Mar-26 minus Rs812 cr (mostly deferred tax) + Bajaj Auto FY26 dividend Rs1,433 cr - BHIL final Rs1,447 cr - FY27 interim Rs723 cr",
+    "note": "Standalone net worth less investments and investment property at carrying value."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -129444.2,
+     "bull": -119855.7,
+     "bear": -134238.4
+    },
+    "metricLabel": "Discount x look-through value (base 54%, bull 50%, bear 56%)",
+    "note": "Median of BHIL's own discount at 22 points, quarter-ends Jun-2021 to Jun-2026 plus 30-Sep-2026 (see Valuation)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Almost all the value is listed stakes. The only broker we found (Sharekhan, last note Mar-2025) uses a sum of the parts; so does our house holding-company rule."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on consolidated EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12,
+      "bull": 14,
+      "bear": 10
+     },
+     "why": "Own median price to next-year EPS before exceptional items since Apr-2021, with the 25th and 75th percentiles as bear and bull. Rough: most of the profit is the associates' share and only their dividends reach BHIL as cash."
+    }
+   ]
+  },
+  "_q2Why": "Method, holding-company discount (54% base, 50% bull, 56% bear) and the unlisted and other parts unchanged; the three listed stakes are marked to the 4-Nov-2026 close (Bajaj Auto Rs10,608, Bajaj Finserv Rs1,756.50, Maharashtra Scooters Rs11,775; Screener daily series). Look-through value Rs2,39,711 cr (30-Sep: Rs2,41,157 cr)."
+ },
+ "_q2OtherIncomeWhy": "Q2FY27 share of associates Rs2,269 cr (+39% YoY, -5% QoQ), in line with the 0.957 calibration: (Bajaj Auto Q2 PAT to owners Rs3,436 cr x 36.66% + Bajaj Finserv Q2 PAT after minorities Rs2,758 cr x 40.78%) x 0.957 = Rs2,282 cr. We now use GAM's published post-results forecasts for both: Bajaj Auto (28-Oct-2026) Rs13,235 / 15,129 / 17,148 cr and Bajaj Finserv (4-Nov-2026) Rs12,696 / 15,416 / 18,516 cr (the initiation had used Screener FY26 +14-15% a year for Bajaj Finserv, Rs11,173 cr for FY27E, below our own Bajaj Finserv initiation). Both x 0.957, less minorities Rs160 / 170 / 180 cr (H1FY27 already Rs146 cr: Maharashtra Scooters' dividend income lands in Q2).",
+ "_q2TaxWhy": "H1FY27 tax ~Rs281 cr (Q2 Rs275 cr, 11% of PBT), 5.5% of H1 PBT. In FY26 the Q2 charge (Rs286 cr) was largely reversed in Q4, giving 2.7% for the year; we use 3% for FY27E and keep 2% after."
+}

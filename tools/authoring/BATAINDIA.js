@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'BATAINDIA', 'research');
 const ROOT = path.join(__dirname, '..', '..');
+// As-of guard (TCS.js precedent): after a results update moves assumptions.asOf, the 30-Sep-2026 initiation text and the
+// derived multiples stay frozen; the initiation is kept in versions/2026-09-30-initiation.json and public/frozen/.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('BATAINDIA: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'models', 'BATAINDIA.json'), 'utf8'));
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));

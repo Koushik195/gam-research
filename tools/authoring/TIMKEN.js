@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'TIMKEN', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'TIMKEN.json');
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TIMKEN: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./TIMKEN.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js TIMKEN, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.match(/\d{4}/)[0].slice(2));

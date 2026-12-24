@@ -5,6 +5,9 @@
 // Usage: node tools/authoring/SUPREMEIND.js
 const fs = require('fs');
 const path = require('path');
+// As-of guard: once a results update moves assumptions.asOf past the initiation date, the 30-Sep text (and the multiples
+// derived then) stay frozen: do not re-sync assumptions or rewrite initiation.json (tools/publish.js runs this script).
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', 'SUPREMEIND', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SUPREMEIND: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const { financials, capital, RD } = require('./SUPREMEIND.partA');
 const { balance, ownershipBase, statements } = require('./SUPREMEIND.partA2');
 

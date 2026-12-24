@@ -6,6 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'CRAFTSMAN', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('CRAFTSMAN: model is past the initiation as-of; initiation.json and the initiation multiples left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
 const RT = SCR.tables.ratios;
 const keepR = RT.periods.map(p => /^Mar 20(19|2[0-6])$/.test(p));

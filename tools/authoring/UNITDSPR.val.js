@@ -38,7 +38,11 @@ function sync({ check = false } = {}) {
   as.volume.growth = rows.map(r => r4(r.volG)); as.revPerUnitGrowth = rows.map(r => r4(r.rpuG));
   const linesChanged = JSON.stringify(as) !== before;
   for (const k of Object.keys(require.cache)) if (/UNITDSPR\.mult/.test(k)) delete require.cache[k];
-  const X = require('./UNITDSPR.mult');
+  const X0 = require('./UNITDSPR.mult');
+  // After the initiation the core multiples stay as derived at 30-Sep-2026 (results updates keep the method and multiple;
+  // re-running UNITDSPR.mult.js on revised forecasts would move the forward-P/E history, not the evidence).
+  const FROZEN = { pe: { base: 34.5, bull: 41, bear: 31.5 }, ev: { base: 25, bull: 29, bear: 21.5 } };
+  const X = as.asOf > '2026-09-30' ? { ...X0, MULT: FROZEN } : X0;
   const pe = as.valuation.blend.methods.find(m => m.key === 'pe'), ev = as.valuation.blend.methods.find(m => m.key === 'ev');
   const met = (kase, key) => (kase === 'base' ? M.forecast.dcf.blend : M.forecast.scenarios[kase].blend).methods.find(m => m.key === key).metric;
   const comp = {}, compEv = {};

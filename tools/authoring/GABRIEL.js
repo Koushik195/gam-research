@@ -7,6 +7,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'GABRIEL', 'research');
+// As-of guard (added with the Q2FY27 results update, TCS precedent): past the 30-Sep-2026 initiation the text is frozen and
+// the ctx syncs (multiples re-derived at a later price) must not touch assumptions.json.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('GABRIEL: model is past the initiation as-of; initiation.json and assumptions left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
 const STD = JSON.parse(fs.readFileSync(path.join(RD, 'screener-standalone.json'), 'utf8'));
 const f0 = v => Math.round(v).toLocaleString('en-IN');

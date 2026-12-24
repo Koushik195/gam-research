@@ -13,7 +13,17 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'MEDANTA', 'screener.json');
 
 // In-memory version, applied by src/model.js on every build so a fresh Screener fetch cannot undo it.
+// Q2FY27 update (22-Dec-2026): Screener's daily close for 4-Nov-2026 (chart API, days=365, fetched 22-Dec-2026),
+// inserted so a model as of 4-Nov prices on that day (the weekly series has no 4-Nov point). Points after an
+// as-of are dropped by src/model.js as usual (APOLLOHOSP.patch.js precedent).
+const DAILY = [['2026-11-04', 1402]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners, after minorities). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

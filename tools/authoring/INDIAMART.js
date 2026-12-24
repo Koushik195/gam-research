@@ -6,7 +6,10 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'INDIAMART', 'research');
-const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/INDIAMART.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('INDIAMART: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const SG =JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
 const CO = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const SA = SG.annual, FYS = SA.map(a => a.fy), n0 = v => Math.round(v).toLocaleString('en-IN');
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research', deck: 'IndiaMART Q1FY27 investor presentation (21-Jul-2026: five-year tables, legal-entity view)' };

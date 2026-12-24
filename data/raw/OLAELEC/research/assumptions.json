@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-13",
  "_note": "GAM Research forecast drivers for Ola Electric (consolidated, Rs crore). Revenue = vehicles delivered x revenue per delivery (all operating revenue: scooters and motorcycles net of discounts, PLI-Auto incentive booked as operating revenue, service and parts, and cell / energy-storage sales to outsiders). FY26 base: 173,794 deliveries, revenue Rs2,253 cr, Rs129,637 per delivery. The vehicle / service / storage split behind revenue per delivery is in `build` and is checked against model revenue in tools/authoring/OLAELEC.ctx.js. tools/authoring/OLAELEC.patch.js puts the Mar-2026 balance sheet on a pro forma basis for the Rs780 cr QIP of Q1FY27 and restates FY26 EPS on the post-QIP share count. Valued on EV/Sales on Sep-28E revenue; the multiple is derived in OLAELEC.ctx.js and written here by OLAELEC.mult.js.",
  "years": [
   "FY27E",
@@ -9,29 +9,30 @@
  "volume": {
   "base": 173794,
   "growth": [
-   3.5709,
-   22.2222,
+   -1.0323,
+   27.907,
    18.1818
   ],
-  "_why": "Deliveries. FY27E 180,000 (+3.6%): Q1 39,192 actual (~13,000 a month); Vahan share 7.7% in Aug-2026, so Q2 ~42k; Q3-Q4 ~48-50k a quarter as the first dealers (live from early Sep-2026) add reach in the festive season. Management gives no volume guidance ('steady growth'); its May-2026 aim of a 15-20% share 'in six months' has not been met (8.4% in Q1FY27). FY28E 220,000 (+22%): ~8% of an e-2W market of ~2.75 mn (FY27E ~2.2 mn after +70% in Apr-Aug 2026, then +25%), helped by dealers and Roadster motorcycles. FY29E 260,000 (+18%): ~8% of a market growing ~20%. Breakeven needs 20,000-25,000 a month (240,000-300,000 a year, company): we reach that range only in FY29E. Emkay (9-Aug-2026) has FY28E revenue of Rs2,680 cr, below ours. Capacity (1 mn a year at the Futurefactory) is not a constraint."
+  "_why": "Deliveries. FY27E 180,000 (+3.6%): Q1 39,192 actual (~13,000 a month); Vahan share 7.7% in Aug-2026, so Q2 ~42k; Q3-Q4 ~48-50k a quarter as the first dealers (live from early Sep-2026) add reach in the festive season. Management gives no volume guidance ('steady growth'); its May-2026 aim of a 15-20% share 'in six months' has not been met (8.4% in Q1FY27). FY28E 220,000 (+22%): ~8% of an e-2W market of ~2.75 mn (FY27E ~2.2 mn after +70% in Apr-Aug 2026, then +25%), helped by dealers and Roadster motorcycles. FY29E 260,000 (+18%): ~8% of a market growing ~20%. Breakeven needs 20,000-25,000 a month (240,000-300,000 a year, company): we reach that range only in FY29E. Emkay (9-Aug-2026) has FY28E revenue of Rs2,680 cr, below ours. Capacity (1 mn a year at the Futurefactory) is not a constraint.",
+  "_q2Why": "Q2FY27 deliveries 34,667 (KPI data book, 12-Nov-2026) vs our ~42,000: -11.5% QoQ, -34% YoY and ~5.8% of the 599,317 e-2W industry volume of the quarter (company). About 4,000-5,000 September vehicles were delivered in October for want of chargers (CMD, call). For H2, production was 14,092 in October and 5,526 in 1-11 November and dealer wholesale 13,505 in October (company); management expects ~20,000 / 25,000 vehicles produced in November / December and 450 stores by December, 700 by March 2027. As at initiation we forecast from the run-rate, not the target: Q3 ~46,000 (October actual, November at the 1-11 November pace, December ~17,000) and Q4 ~52,000 give FY27E 172,000 (was 180,000). FY28E 220,000 and FY29E 260,000 are unchanged (~18,000 a month in FY28E, below management's own December 2026 production target of 25,000 a month; ~7% of a ~3 mn market): the dealer network is new evidence of reach, Q2's share loss the evidence against."
  },
  "revPerUnitGrowth": [
-  -8.12,
-  7.996,
-  5.725
+  -12.3415,
+  8.7992,
+  5.9559
  ],
  "_revPerUnitWhy": "Revenue per delivery Rs129,637 in FY26 (incl. Rs96 cr PLI, ~Rs130 cr service), Rs116,095 in Q1FY27 (mix: 90% of the drop per management; ASP guided ~Rs1.25 lakh +/-5%). Build (Rs '000 per vehicle; service and storage in Rs cr): vehicles Rs108k / 110k / 111k (Roadster and premium mix up; dealer margins and LFP-led price points down); service Rs180 / 260 / 350 cr (management target Rs400-500 cr by FY28; we are slower); cell and energy-storage sales to outsiders Rs20 / 150 / 300 cr (Shakti Gen-2 and Mahashakti from Q3FY27, ~0.1-0.25 GWh a year; the 20 GWh Axis Energy MoU is non-binding and not in our base). Blended Rs119.1k / 128.6k / 136.0k per delivery.",
  "build": {
   "_note": "Revenue build (units; vehicle revenue per unit in Rs '000; service and storage in Rs crore). Checked against model revenue in OLAELEC.ctx.js.",
   "units": [
-   180000,
+   172000,
    220000,
    260000
   ],
   "vehicleRpu": [
-   108,
-   110,
-   111
+   102.3,
+   105,
+   106
   ],
   "service": [
    180,
@@ -39,24 +40,24 @@
    350
   ],
   "storage": [
-   20,
+   15,
    150,
    300
   ]
  },
  "ebitdaMargin": [
-  -25,
-  -11.7,
-  -4.4
+  -37.2,
+  -16.6,
+  -7.2
  ],
  "_marginWhy": "EBITDA before other income (Screener basis = the company's 'operating EBITDA', before lease rent): -38% FY25, -43% FY26, -36% Q1FY27. Gross margin 30.5% in Q1FY27 (target 30-32%); opex is ~85-90% fixed (company). FY27E -25.0%: gross profit ~Rs677 cr (vehicles 30%, service ~50%, storage ~20%) less opex excl. lease rent of ~Rs1,215 cr (Q1 Rs304 cr incl. the one-off Rs55 cr ACC-PLI penalty reversal; then ~Rs320 / 300 / 290 cr as the store network shrinks and dealers take over). FY28E -11.7%: gross profit ~Rs910 cr on revenue +32%, opex ~Rs1,240 cr. FY29E -4.4%: gross profit ~Rs1,145 cr, opex ~Rs1,300 cr. Emkay (9-Aug-2026): EBITDA -Rs600 cr FY27E, -Rs530 cr FY28E. Breakeven on our numbers around FY30. Management's own math (20-25k units a month at Rs300-350 cr quarterly opex incl. leases) has moved twice: 15,000 a month at Rs250-300 cr in Feb-2026.",
  "capex": [
-  350,
+  450,
   200,
   220
  ],
  "_capexWhy": "FY26 capex Rs718 cr incl. Rs191 cr of capitalised development (AR cash flow). FY27E Rs350 cr: Q1 Rs136 cr (FCF less CFO), the tail of the 6 GWh cell plant in Q2 (capital commitments Rs630 cr at Mar-26, partly debt-funded), Rs30-50 cr in the vehicle business (management) and capitalised R&D. FY28E-29E Rs200-220 cr: R&D capitalisation and maintenance. The 6 -> 20 GWh cell expansion is to be funded with separate equity in the cell subsidiary and is not in our numbers (it would dilute Ola's ownership of the cell business).",
- "depRateOnGrossBlock": 11.5,
+ "depRateOnGrossBlock": 10.9,
  "_depWhy": "FY26 depreciation Rs684 cr = 15.6% of average gross block (Rs4,329 cr FY25, Rs4,467 cr FY26, excl. Rs1,067 cr of CWIP and intangibles under development). From Q1FY27 the useful lives of some assets were lengthened to industry norms (Rs10-20 cr a quarter less): Q1 Rs127 cr (~Rs510 cr a year). The engine holds CWIP flat, so the 6 GWh cell line (in CWIP) never reaches the block; 11.5% on the growing block gives ~Rs535 / 565 / 590 cr, allowing for the cell line's depreciation from H2FY27.",
  "treasuryYield": [
   0,
@@ -75,9 +76,9 @@
   "_why": "Bank deposits inside 'other financial assets' (Rs6 cr current + Rs6 cr non-current, AR FY26 note 8)."
  },
  "interest": [
-  280,
-  270,
-  270
+  250,
+  235,
+  235
  ],
  "_interestLabel": "Interest cost (term loans, NCDs, working-capital lines, leases)",
  "_interestWhy": "FY26 Rs360 cr; Q1FY27 Rs73 cr. Borrowings Rs2,476 cr + leases Rs287 cr at Mar-26; ~Rs400 cr of repayments due in FY27 (management), but continuing cash burn needs new debt: we hold interest at Rs270-280 cr.",
@@ -179,5 +180,11 @@
     }
    ]
   }
- }
+ },
+ "_q2Note": "Q2FY27 results update dated 13-Nov-2026 (results filed after market hours on 12-Nov-2026; earnings call 12-Nov-2026, 17:00 IST). Changed: volume, revPerUnitGrowth, build, ebitdaMargin, capex, depRateOnGrossBlock, interest (each with a _q2 note). Unchanged: otherIncome (H1 Rs56 cr, H2 ~Rs44 cr), tax, payout, working capital, DCF inputs, scenarios and the valuation method and multiples (6x Sep-28E EV/Sales; Ather cross-check 3.5x). Rights issue (37,02,72,665 partly paid shares at Rs27, 2 for 25, allotted 2-Nov-2026; Rs16.20 paid on application = Rs599.84 cr; Rs10.80 compulsory call not yet dated = Rs399.89 cr): OLAELEC.patch.js item 5 counts every rights share (499.87 cr shares) and adds the full Rs999.74 cr to the pro forma Mar-2026 cash and equity for builds dated on or after 2-Nov-2026; the interest line reflects the Rs350 cr of proceeds earmarked for debt repayment (_q2InterestWhy).",
+ "_q2RevPerUnitWhy": "Revenue per delivery Rs121,440 in Q2 (company ASP Rs121k vs Rs114k in Q1, on premium mix and small price increases); H1 Rs118,600. From Q3 most volume is billed to dealers, whose commission comes out of realisation and gross margin (\"whatever we offer will be subtracted from the gross margin\", CMD on the call; an analyst's Rs11,000 a vehicle was not confirmed), moderating over two to three quarters. H2 ~Rs110k. Build (Rs '000 a vehicle; service and storage in Rs cr): vehicles 102.3 / 105 / 106 (was 108 / 110 / 111), service 180 / 260 / 350 (unchanged), cell and storage sales to outsiders 15 / 150 / 300 (FY27E was 20; Shakti Gen 2 launches in Q4FY27). Blended Rs113.6 / 123.6 / 131.0k a delivery (was 119.1 / 128.6 / 136.0); revenue Rs1955 / 2720 / 3406 cr.",
+ "_q2MarginWhy": "Q2 EBITDA before other income -Rs218 cr (-51.8%) vs our implied ~-Rs160 cr (-31.7%) and Kotak's -Rs140 cr: gross margin 29.9% (our path 31.9%; 26.5% before PLI) and opex excluding lease rent Rs344 cr (our ~Rs320 cr; Rs369 cr including leases). H1 -Rs383 cr. H2: gross margin ~26% after dealer commission (\"gross margins will come down a bit, but operating margins will meaningfully improve\", CMD), opex excluding leases ~Rs325 cr in Q3 and ~Rs300 cr in Q4 as the company stores close (a further ~Rs50 cr a quarter, company): H2 EBITDA ~-Rs345 cr. FY27E -37.2% (was -25.0%). FY28E -16.6% (was -11.7%): gross margin ~27.5% as the introductory commission eases and own NMC and LFP cells enter the vehicles from Q4FY27, opex ~Rs1,200 cr. FY29E -7.2% (was -4.4%): gross margin ~29.5%, opex ~Rs1,250 cr. Breakeven moves beyond FY30 on our numbers.",
+ "_q2CapexWhy": "H1 capex ~Rs319 cr (FCF less CFO: Q1 Rs136 cr, Q2 Rs183 cr), mostly the cell plant (commissioned 23-Sep-2026; tail-end payments for a few more months, funded by SBI project finance, CMD on the call). FY27E Rs450 cr (was 350); FY28-29E unchanged. The 6 -> 20 GWh expansion stays outside our numbers (external equity in the cell company, \"not in the next couple of quarters\", CMD).",
+ "_q2DepWhy": "Q2 depreciation Rs108 cr (Q1 Rs127 cr) after the change in useful lives; the 6 GWh cell line (CWIP Rs1,067 cr at Mar-26, Rs39 cr at Sep-26) moved into the block at COD and depreciates from Q3. FY27E ~Rs510 cr (H1 Rs235 cr plus ~Rs135-140 cr a quarter): 10.9% of average gross block (was 11.5%).",
+ "_q2InterestWhy": "Finance cost Rs73 cr in Q1 and Rs63 cr in Q2 (H1 Rs136 cr) as auto debt was repaid from the QIP (Sep-26 borrowings Rs1,819 cr: auto Rs337 cr, cell Rs1,482 cr; leases Rs220 cr). Interest on the cell project loan is no longer capitalised after COD (~Rs65 cr a quarter in H2 before the rights money), and Rs350 cr of the rights proceeds is for repaying or prepaying debt (letter of offer, via Inc42 3-Nov-2026): ~Rs9 cr a quarter less from November at ~10%. FY27E Rs250 cr (was 280); FY28-29E Rs235 cr (was 270), the initiation's flat Rs270 cr less the repaid debt. Interest saved on the Rs400 cr call money and on borrowing avoided later is not modelled."
 }

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-05",
  "_note": "GAM Research forecast drivers for BLS International (consolidated, Rs crore). Two reported segments on the company's EBITDA basis: Visa & Consular (incl. Citizenship Invest, iDATA, UK hotel and the new UIDAI Aadhaar Seva Kendras) and Digital Services (BLS E-Services group, incl. Atyati from 2-Jul-2026). Each segment's growth and margin come from a business-line build kept in `businessLines` and checked in tools/authoring/BLS.ctx.js. Screener's annual P&L moves bank charges (Rs29.9 cr in FY26) from costs to interest, so the 'unallocated' line adds them back to EBITDA (negative) and `interest` carries them. Net Profit is attributable to owners (BLS.patch.js: Screener 'Profit for EPS'); the tax line also carries minorities. Valued on P/E; the multiple is derived in BLS.ctx.js and written here by BLS.val.js.",
  "years": [
   "FY27E",
@@ -10,16 +10,17 @@
   "visaCore": {
    "base": 1840.3,
    "growth": [
-    13,
+    9,
     11,
     10
    ],
    "margin": [
-    40.5,
+    41.5,
     40.5,
     40.5
    ],
-   "_why": "Visa & Consular ex-Aadhaar. FY26 +11.3%; Q1FY27 +21.6% reported, ~+15% excluding Aadhaar (Rs17.5 cr) and the UK hotel (Rs16 cr vs Rs2.5 cr): volumes flat at 11.3 lakh (West Asia war), net revenue per application +11%, Citizenship Invest Rs17.5 cr vs Rs11 cr. Management: 12-15% growth (travel 7-8% + ~5% pricing/mix), or 10-15% after expiries and wins (Aug-2026). +13% FY27E (Q1 at ~+15%), +11%, +10%. Margin 40.1% in FY26 and 40.3% in Q1FY27, guided 'maintain ~40%': 40.5% on the business ex-Aadhaar."
+   "_why": "Visa & Consular ex-Aadhaar. FY26 +11.3%; Q1FY27 +21.6% reported, ~+15% excluding Aadhaar (Rs17.5 cr) and the UK hotel (Rs16 cr vs Rs2.5 cr): volumes flat at 11.3 lakh (West Asia war), net revenue per application +11%, Citizenship Invest Rs17.5 cr vs Rs11 cr. Management: 12-15% growth (travel 7-8% + ~5% pricing/mix), or 10-15% after expiries and wins (Aug-2026). +13% FY27E (Q1 at ~+15%), +11%, +10%. Margin 40.1% in FY26 and 40.3% in Q1FY27, guided 'maintain ~40%': 40.5% on the business ex-Aadhaar.",
+   "_q2Why": "Q2FY27 (5-Nov-2026): Visa & Consular revenue Rs509.9 cr, +11.2% YoY but only ~+5% ex Aadhaar (on our ~Rs30 cr Aadhaar estimate; not disclosed); net revenue (ex Citizenship Invest and hotels) +6.5%, applications 10.9 lakh (-3% YoY, West Asia war plus Q2 seasonality), net revenue per application +10.2%. H1 core ex-Aadhaar ~Rs1,022 cr, +11%. We assume +7% in H2 (seasonally softer Q3, volumes still weak): FY27E growth 9% (was 13%); 11% / 10% for FY28-29E unchanged (CFO: NRPA +5-6% a year; JMD: target to sustain at least 15%). Margin: H1 core ~42.4% (segment 41.1% incl. Aadhaar): 41.5% for FY27E (was 40.5%); FY28-29E kept at 40.5% as the CFO says visa margins have stabilised at around 38-40%."
   },
   "aadhaar": {
    "revenue": [
@@ -32,21 +33,23 @@
     12.5,
     12.5
    ],
-   "_why": "UIDAI work order Rs2,055 cr over six years (management: ~Rs2,500 cr of revenue over the term, i.e. ~Rs400-420 cr a year at full run-rate), plus Bihar enrolment centres (Rs100 cr). Rs17.5 cr in Q1FY27; phase 3 completes in Q2, full revenue 'from Q4 to Q1'. FY27E ~Rs180 cr (Q1 17.5, Q2 ~30, Q3 ~50, Q4 ~80), FY28E Rs400 cr, FY29E Rs420 cr. Margin: management said 15-20% (May-2026) and 10-15% (Aug-2026): we take 12.5%."
+   "_why": "UIDAI work order Rs2,055 cr over six years (management: ~Rs2,500 cr of revenue over the term, i.e. ~Rs400-420 cr a year at full run-rate), plus Bihar enrolment centres (Rs100 cr). Rs17.5 cr in Q1FY27; phase 3 completes in Q2, full revenue 'from Q4 to Q1'. FY27E ~Rs180 cr (Q1 17.5, Q2 ~30, Q3 ~50, Q4 ~80), FY28E Rs400 cr, FY29E Rs420 cr. Margin: management said 15-20% (May-2026) and 10-15% (Aug-2026): we take 12.5%.",
+   "_q2Why": "Q2FY27: Aadhaar revenue not disclosed separately (deck and call); management only says the Aadhaar Seva Kendras are being deployed. Path unchanged (gap)."
   },
   "digitalOrganic": {
    "base": 1157.9,
    "growth": [
-    20,
+    30,
     17,
     15
    ],
    "margin": [
-    7.8,
-    8.1,
-    8.4
+    7.6,
+    7.9,
+    8.2
    ],
-   "_why": "BLS E-Services ex-Atyati. FY26 +114% (Aadifidelis consolidated from Nov-2024); Q1FY27 +32% organically (both quarters include Aadifidelis): BC GTV +13%, loan distribution, Aadhaar-linked assisted services. +20%, +17%, +15%. Margin 7.0% in FY26, 8.0% in Q1FY27; management: margins rise with scale but stay structurally low (loan distribution earns 4-5%)."
+   "_why": "BLS E-Services ex-Atyati. FY26 +114% (Aadifidelis consolidated from Nov-2024); Q1FY27 +32% organically (both quarters include Aadifidelis): BC GTV +13%, loan distribution, Aadhaar-linked assisted services. +20%, +17%, +15%. Margin 7.0% in FY26, 8.0% in Q1FY27; management: margins rise with scale but stay structurally low (loan distribution earns 4-5%).",
+   "_q2Why": "Q2FY27: Digital revenue Rs462.8 cr (+66% YoY), EBITDA Rs34.4 cr (7.4%). Ex Atyati (~Rs69 cr a quarter at its FY26 run-rate) organic revenue ~Rs394 cr, +42% YoY (Q1 +32%): BC GTV Rs41,400 cr, loan disbursements >Rs9,500 cr. H1 organic +37%; we assume ~+24% in H2 (higher base from Q3FY26): FY27E +30% (was +20%), FY28-29E unchanged. Margin: H1 organic ~7.7%, so 7.6% / 7.9% / 8.2% (was 7.8 / 8.1 / 8.4)."
   },
   "atyati": {
    "revenue": [
@@ -71,9 +74,9 @@
    "marginLabel": "EBITDA",
    "base": 1840.3,
    "growth": [
-    22.78,
-    19.86,
-    9.26
+    18.78,
+    20.16,
+    9.24
    ],
    "revPct": [
     100,
@@ -81,9 +84,9 @@
     100
    ],
    "marginPct": [
-    38.27,
-    36.36,
-    36.53
+    39.11,
+    36.24,
+    36.4
    ],
    "hist": {
     "driver": "visaRev",
@@ -91,7 +94,9 @@
     "adjEbitda": "visaEbitda"
    },
    "_why": "Sum of the visa core and Aadhaar lines (businessLines). FY27E +22.8% (Q1 +21.6%), FY28E +19.9% (first full Aadhaar year), FY29E +9.3%.",
-   "_marginWhy": "Mix: ~40.5% on visa and consular, 12.5% on Aadhaar, so the segment margin falls from 40.1% (FY26) to 38.3% (FY27E) and ~36.4-36.5% (FY28-29E)."
+   "_marginWhy": "Mix: ~40.5% on visa and consular, 12.5% on Aadhaar, so the segment margin falls from 40.1% (FY26) to 38.3% (FY27E) and ~36.4-36.5% (FY28-29E).",
+   "_q2Why": "Q2FY27 revision: sum of visa core (+9% FY27E, was +13%) and Aadhaar: 18.78% / 20.16% / 9.24%.",
+   "_q2MarginWhy": "Visa core margin 41.5% in FY27E (H1 ~42.4%), 40.5% after: segment 39.11% / 36.24% / 36.4%."
   },
   {
    "key": "dig",
@@ -100,9 +105,9 @@
    "marginLabel": "EBITDA",
    "base": 1157.9,
    "growth": [
-    37.79,
-    20.7,
-    14.22
+    47.79,
+    20.45,
+    14.27
    ],
    "revPct": [
     100,
@@ -110,9 +115,9 @@
     100
    ],
    "marginPct": [
-    7.76,
-    8.01,
-    8.26
+    7.59,
+    7.84,
+    8.1
    ],
    "hist": {
     "driver": "digRev",
@@ -120,13 +125,15 @@
     "adjEbitda": "digEbitda"
    },
    "_why": "Organic digital plus Atyati (businessLines): +37.8% in FY27E (+20% organic, ~18 points from Atyati), +20.7%, +14.2%.",
-   "_marginWhy": "7.0% in FY26, 8.0% in Q1FY27; 7.8-8.3% (Atyati at 7.5%)."
+   "_marginWhy": "7.0% in FY26, 8.0% in Q1FY27; 7.8-8.3% (Atyati at 7.5%).",
+   "_q2Why": "Q2FY27 revision: organic digital +30% in FY27E (was +20%) plus Atyati: 47.79% / 20.45% / 14.27%.",
+   "_q2MarginWhy": "Organic margin cut 20 bp a year (H1 ~7.7%): segment 7.59% / 7.84% / 8.1%."
   }
  ],
  "unallocated": [
-  -38.55,
-  -46.34,
-  -51.59
+  -38.97,
+  -46.88,
+  -52.25
  ],
  "_unallocLabel": "Bank charges added back (Screener's annual P&L shows them in interest)",
  "_unallocWhy": "Company EBITDA = sum of segments (FY26: Rs737.8 + Rs81.0 = Rs818.8 cr vs Rs818.9 cr reported). Screener's annual EBITDA (Rs849 cr) excludes bank charges (Rs29.9 cr in FY26, 1.0% of revenue; AR note 26), which it puts in interest. We keep 1.0% of revenue and add the same amount to interest, so PBT is unaffected.",
@@ -141,7 +148,7 @@
   200
  ],
  "_capexWhy": "Cash capex Rs137 cr in FY26, Rs161 cr in FY25. FY27E: remaining Aadhaar phases (Rs125 cr in all, Rs75 cr spent by Aug-2026), new visa centres and technology; Screener's gross block also takes new leased centres (right-of-use assets), which the engine adds only through capex, so the figures include ~Rs50-60 cr of new leases a year.",
- "depRateOnGrossBlock": 6.7,
+ "depRateOnGrossBlock": 7.3,
  "_depWhy": "FY26 D&A Rs94 cr on an average gross block of ~Rs1,800 cr (which includes ~Rs1,213 cr of goodwill and intangibles; goodwill is not amortised). Q1FY27 Rs31.7 cr, 'a little higher' in Q2 as the Aadhaar centres complete: ~Rs140 cr in FY27E. 6.7% on gross block gives ~Rs141 cr.",
  "otherTreasury": {
   "base": -172,
@@ -160,9 +167,9 @@
  ],
  "_otherIncomeWhy": "Non-treasury other income (AR note 23): insurance and commission Rs7.2 cr, miscellaneous Rs10.1 cr, other interest Rs0.7 cr = Rs18.0 cr in FY26. The FX gain (Rs7.9 cr, mostly one-off) is not forecast. FY27E total ~Rs91 cr vs Rs95.2 cr in FY26 and Rs22.7 cr x 4 = Rs91 cr in Q1FY27.",
  "interest": [
-  71.55,
-  82.34,
-  89.59
+  70.97,
+  82.88,
+  90.25
  ],
  "_interestLabel": "Finance cost (leases, borrowings) plus bank charges (Screener basis)",
  "_interestWhy": "Finance cost Rs23.2 cr in FY26 and Rs7.7 cr in Q1FY27 (new Aadhaar leases): Rs33 cr, Rs36 cr, Rs38 cr; plus bank charges at 1.0% of revenue (see unallocated).",
@@ -276,5 +283,8 @@
     }
    ]
   }
- }
+ },
+ "_q2InterestWhy": "Finance cost Rs7.7 cr in each of Q1 and Q2FY27: Rs32 cr FY27E (was 33), 36, 38; bank charges stay at 1.0% of (higher) revenue in both unallocated and interest.",
+ "_q2DepWhy": "Q2FY27 D&A Rs40.5 cr (Q1 Rs31.7 cr; our path ~Rs35 cr): higher amortisation of intangibles from the Atyati purchase (deck) on top of the Aadhaar centres. H2 ~Rs41 cr a quarter: FY27E ~Rs155 cr (was ~Rs143 cr): 7.3% of gross block (was 6.7%).",
+ "_q2TaxWhy": "Q2FY27 tax Rs21.1 cr (9.5% of PBT) plus minorities Rs15.4 cr = 16.4% leakage (Q1 19.3%); H1 ~18%. 17.5% / 18% / 18% kept."
 }

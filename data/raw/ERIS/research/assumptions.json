@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-27",
  "_note": "GAM Research forecast drivers for Eris Lifesciences (consolidated, ₹ crore), as of 30-Sep-2026 on Q1FY27 results. The acquisitions of FY23-FY25 (Oaknet, the Glenmark, Dr Reddy's and Biocon brands, Swiss Parenterals, Biocon's insulin business) are fully in the FY26 base, so the forecast carries a full year of their revenue, EBITDA, brand amortisation (~₹220 cr a year) and acquisition interest. One reportable segment in the accounts, so the engine runs on a single revenue-growth path and margin; the business-line build (DBF, International, other) sits in `businessLines` / `lineMargins` and ERIS.ctx.js checks it sums to model revenue and EBITDA. Net Profit is the attributable figure (ERIS.patch.js). Valued on P/E on Sep-28E EPS (the street's majority method: BOBCAPS, Motilal Oswal), on EPS before one-off items and after minorities; EV/EBITDA (PL's method) and a DCF are cross-checks.",
  "years": [
   "FY27E",
@@ -7,8 +7,8 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  12,
-  12.8,
+  11,
+  12.5,
   12.2
  ],
  "_revenueWhy": "Sum of the business-line build below on FY26 revenue of ₹3,129 cr. DBF (domestic branded formulations, 89% of revenue) +13.5% / +12.5% / +12%: Q1FY27 +14.2% (insulin +27.7%, semaglutide ₹12 cr in its first full quarter, onco-nephro +31%, VMN +20%; OAD +1.9% and cardiac +11.1% lagging); management guides ~300 bp above a market growing ~11% (i.e. ~14%) for FY27; we stay 50 bp below that because OAD (20% of DBF) needs the Glimisave-MV base effect to pass and cardiac depends on the Esaxerenone launch. FY28-29E: insulin share gains with in-house Bhopal supply, insulin aspart (CY26) and other analogs (pipeline from FY28), semaglutide scaling; OAD at mid-single digits. International (Swiss Parenterals) +1% in FY27E (guided flat, low single digit either side, while EU-GMP remediation runs), +15% / +14% in FY28-29E as the EU CDMO business (₹120-140 cr deferred from FY27) starts after re-inspection and Unit-3 adds capacity. 'Other' (₹3 cr of trade generics in FY26) goes to zero.",
@@ -21,13 +21,13 @@
   },
   "growth": {
    "dbf": [
-    13.5,
+    12.7,
     12.5,
     12
    ],
    "intl": [
-    1,
-    15,
+    -2,
+    12,
     14
    ],
    "other": [
@@ -35,39 +35,41 @@
     0,
     0
    ]
-  }
+  },
+  "_q2Why": "Q2FY27 (26-Oct-2026 results, deck and call): DBF ₹809 cr (+14.1% YoY; +16.5% excluding the portfolio out-licensed to Zorvia Healthcare), H1 ₹1,610 cr (+14.2%; +14.9% ex Zorvia). Eris has handed a ~₹100 cr a year injectables and acute portfolio to Zorvia (keeps the brands, earns a 7% royalty); its revenue leaves from Q3. FY27E DBF +12.7% (was 13.5%): H2 = H2FY26 ₹1,368 cr x 1.145 (underlying growth 50 bp below the guided ~300 bp over a market of 11-12%, as at initiation) less ~₹50 cr of Zorvia sales plus ~₹3.5 cr royalty = ₹1,521 cr (+11.2%). FY28E +12.5% unchanged (underlying ~13.5% less ~1 pt for the H1 Zorvia base); FY29E +12% unchanged. International (Swiss Parenterals) Q2 ₹83 cr (flat YoY), H1 ₹155 cr (+2.3%); management now guides FY27 revenue within ±5% of FY26 with a plant shutdown in November for EU-GMP remediation, auditors invited back near year-end, the new block's validation batches in Mar-Apr 2027 and no turnaround before Q1FY28: FY27E -2% (was +1%; H2 -5% YoY), FY28E +12% (was +15%), FY29E +14% unchanged."
  },
  "lineMargins": {
   "_why": "EBITDA margin by line (checked in ERIS.ctx.js against the single engine margin). DBF: FY26 37.0%, Q1FY27 35% (gross margin −300 bp on biologics mix and higher solvent costs); management expects Q2 similar, recovery from Q3 as Bhopal makes cartridges in-house and semaglutide pens are insourced. We take 35.8% for FY27E (below the 37% guidance given in May), 36.5% and 36.8% after. International: FY26 32%, Q1FY27 25%; guided −200-300 bp for FY27 → 29%, then 31% and 32% as volumes return.",
   "dbf": [
-   35.8,
-   36.5,
-   36.8
+   36.1,
+   37.2,
+   37.5
   ],
   "intl": [
-   29,
-   31,
-   32
+   25,
+   28,
+   31
   ],
   "other": [
    0,
    0,
    0
-  ]
+  ],
+  "_q2Why": "DBF EBITDA margin Q2 35.7% (Q1 34.8%, Q2FY26 37.6%), H1 35.2%; gross margin 74.7% (Q1 72.6%) on product mix. Management raised its H2 EBITDA margin guidance from ~35% to ~36% (consolidated): ~100 bp of gross margin from the Zorvia exit (a business that was not EBITDA-positive) and ~100 bp from in-house insulin at Bhopal over the next two quarters, 150-200 bp by Q2FY28. FY27E DBF 36.1% (was 35.8%) = H1 35.2% and H2 37.0% (Q2 35.7% + ~1.2 pt from removing the Zorvia sales + ~0.3 pt Bhopal, rounded down); FY28E 37.2% (was 36.5%) and FY29E 37.5% (was 36.8%): the Zorvia exit is structural, the Bhopal benefit is in full from Q2FY28, less biologics and semaglutide mix. International Q2 25% (Q1 25%); guided ~25% for FY27: FY27E 25% (was 29%), FY28E 28% (was 31%), FY29E 31% (was 32%) as volumes return after re-inspection."
  },
  "ebitdaMargin": [
-  35.1,
-  35.9,
-  36.3
+  35,
+  36.3,
+  36.9
  ],
  "_marginWhy": "Weighted from the line margins above: FY27E 35.1% (FY26 35.8% on Screener's basis, Q1FY27 33.9%), FY28E 35.9%, FY29E 36.3%. PL models 35.0% / 36.2% and BOBCAPS 35.4% / 36.8% for FY27-28E. Each 1pp of margin is ~₹40 cr of FY28E EBITDA (~₹2.2 of EPS).",
  "capex": [
-  300,
+  320,
   180,
   200
  ],
  "_capexWhy": "Guided ₹750-800 cr in total over FY26-FY28 with some strategic spend brought forward (Q2FY26 deck): FY26 ₹297 cr, Q1FY27 ₹88 cr, open commitments ₹191 cr at Mar-26 (Bhopal biologics fill-finish, own drug-substance capacity, Swiss Unit-3 commissioning in FY28). FY27E ₹300 cr and FY28E ₹180 cr complete the guided range (₹777 cr); FY29E ₹200 cr (~4.5% of revenue). Not included: up to ₹100 cr that Eris Bionxt may invest in its joint venture Levim (AR FY26 note 31b), and any acquisition (management: none planned for now).",
- "depRateOnGrossBlock": 4.6,
+ "depRateOnGrossBlock": 4.85,
  "_depWhy": "FY26 D&A ₹279.5 cr = 4.57% of average gross block (Screener ₹6,112 cr, of which ₹4,298 cr acquired brands and ₹912 cr goodwill). D&A is mostly brand amortisation (₹223 cr in FY26; ₹57 cr in Q1FY27); depreciation is ₹56 cr. 4.6% gives ~₹290 / 298 / 303 cr (Q1FY27 ₹73 cr, ₹292 cr annualised). CWIP (₹171 cr at Mar-26) is held flat by the engine.",
  "treasuryYield": [
   0,
@@ -82,9 +84,9 @@
  ],
  "_otherIncomeWhy": "Built from AR FY26 note 19 (₹7.75 cr): interest income ₹3.5 cr rising to ~₹5 cr with a full year on the ₹47 cr loan to the Levim joint venture (₹0.91 cr accrued in FY26), capital-subsidy release ₹0.6 cr, miscellaneous income ₹3 cr (FY26 ₹2.95 cr). No investment gains or FX gains assumed. ₹8.6 cr vs ₹7.75 cr in FY26 and ₹7.9 cr in the twelve months to Jun-26 (Screener, before exceptional items).",
  "interest": [
-  169.5,
-  125.4,
-  65
+  181,
+  154,
+  105
  ],
  "_interestLabel": "Interest on borrowings (₹1,250 cr NCDs at 8.73%, term loans, working-capital lines) and leases",
  "_interestWhy": "Built in ERIS.ctx.js from our net-debt path: 8.1% on average gross debt (net debt plus ~₹70 cr of operating cash). FY26 finance cost ₹192.7 cr on average borrowings of ₹2,366 cr = 8.1%; Q1FY27 ₹47 cr. NCD ₹625 cr due Dec-2026 and ₹625 cr Dec-2027; term loans amortise quarterly. We assume all free cash after dividends repays debt.",
@@ -150,11 +152,12 @@
       0.5
      ],
      "multiple": {
-      "base": 29.75,
-      "bull": 36.72,
-      "bear": 26.24
+      "base": 29.73,
+      "bull": 36.7,
+      "bear": 26.23
      },
-     "why": "How the street values Eris: two of the three notes standing on 30-Sep-2026 use P/E (BOBCAPS 28x Jun-28E EPS, Motilal Oswal 25x 12-month-forward EPS; PL uses 17x FY28E EV/EBITDA). 30x Sep-28E EPS to shareholders = Eris's 27.6x median one-year-forward P/E since Apr-2021 on EPS before one-off items (FY26 excludes the ₹150 cr deferred-tax credit and the ₹17 cr labour-code charge; PLAYBOOK §4; no trough years) x the pharma sector factor of 1.082 (nine-peer set's trailing P/E at the 30-Sep close vs five-year medians: +8.2% for names outside the set, §7c A21) = 29.9x, nearest half-turn. Bull 37x / bear 26.5x = 75th / 25th percentile (34.3x / 24.7x) x the factor. The engine values its EPS before minorities, so the multiple here is the equivalent on engine EPS (30x x owners' ÷ engine Sep-28E EPS = 29.75x). Checked in ERIS.val.js; written by ERIS.mult.js."
+     "why": "How the street values Eris: two of the three notes standing on 30-Sep-2026 use P/E (BOBCAPS 28x Jun-28E EPS, Motilal Oswal 25x 12-month-forward EPS; PL uses 17x FY28E EV/EBITDA). 30x Sep-28E EPS to shareholders = Eris's 27.6x median one-year-forward P/E since Apr-2021 on EPS before one-off items (FY26 excludes the ₹150 cr deferred-tax credit and the ₹17 cr labour-code charge; PLAYBOOK §4; no trough years) x the pharma sector factor of 1.082 (nine-peer set's trailing P/E at the 30-Sep close vs five-year medians: +8.2% for names outside the set, §7c A21) = 29.9x, nearest half-turn. Bull 37x / bear 26.5x = 75th / 25th percentile (34.3x / 24.7x) x the factor. The engine values its EPS before minorities, so the multiple here is the equivalent on engine EPS (30x x owners' ÷ engine Sep-28E EPS = 29.75x). Checked in ERIS.val.js; written by ERIS.mult.js.",
+     "_q2Why": "Unchanged at 30x Sep-28E EPS to shareholders before one-off items (bull 37x, bear 26.5x), the 30-Sep-2026 derivation (27.6x own forward-P/E median since Apr-2021 x the pharma factor 1.082). Only the translation onto the engine's pre-minority EPS moves with the new estimates: 29.73x / 36.7x / 26.23x (was 29.75x / 36.72x / 26.24x), because the fixed ₹7-8 cr of minorities is a larger share of lower EPS. Re-running ERIS.mult.js mechanically would re-derive the multiple from a forward-P/E history that uses our own revised FY27-28E EPS for the recent dates: a by-product of the estimate change, not new market evidence, so we do not take it."
     },
     {
      "key": "ev",
@@ -183,5 +186,11 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "Sum of the revised business-line build (businessLines._q2Why): FY27E +11.0% (was 12.0%), FY28E +12.5% (was 12.8%), FY29E +12.2% (unchanged). FY27E revenue ₹3,472 cr (was ₹3,504 cr): ~₹65 cr of Zorvia sales leave and Swiss Parenterals is ~₹10 cr lower.",
+ "_q2MarginWhy": "Weighted from the revised line margins (lineMargins._q2Why): FY27E 35.0% (was 35.1%; H1 34.3%, H2E 35.7% vs management's ~36%), FY28E 36.3% (was 35.9%), FY29E 36.9% (was 36.3%). FY28-29E EBITDA is ~unchanged in rupees (₹1,417 / 1,614 cr vs ₹1,419 / 1,610 cr): a higher margin on lower revenue.",
+ "_q2CapexWhy": "H1FY27 capex ₹220 cr; management expects ~₹100 cr more in H2 and the cycle to cool significantly in FY28: FY27E ₹320 cr (was ₹300 cr); FY28-29E unchanged.",
+ "_q2DepWhy": "H1FY27 D&A ₹145.5 cr (Q1 ₹72.1 cr, Q2 ₹73.4 cr). The CFO expects Bhopal's capitalisation (₹200-300 cr) to add ~₹30 cr a year of depreciation. 4.85% of average gross block (was 4.6%) gives ~₹307 / 319 / 328 cr for FY27-29E (was ₹290 / 301 / 310 cr), against ~₹300 cr for FY27 and ~₹325-330 cr a year after on the run-rate plus Bhopal.",
+ "_q2InterestWhy": "Net debt fell only ₹111 cr in H1 to ~₹2,145 cr at Sep-26 (Mar-26 ₹2,255 cr; capex ₹220 cr and the ₹100 cr interim dividend), and management now targets a ₹150-200 cr reduction for FY27 (our initiation path implied ~₹410 cr) and \"should be\" ₹400-500 cr in FY28 once capex cools. Interest is set on that path rather than the engine's cash build: Mar-27 ₹2,055 cr (top of the guided range), Mar-28 ₹1,605 cr (-₹450 cr), Mar-29 ₹855 cr (-₹750 cr, close to FY29E free cash after dividends), at the initiation's 8.1% on average net debt plus ₹70 cr of cash. FY27E = H1 actual ₹93.1 cr + H2 ₹88 cr = ₹181 cr (was ₹170 cr); FY28E ₹154 cr (was ₹125 cr); FY29E ₹105 cr (was ₹65 cr). Q2 finance cost ₹46.4 cr. The engine's cash-flow net debt (which assumes every rupee of free cash repays debt) runs ahead of this path, by ~₹190 cr at Mar-27 and ~₹400 cr at Mar-28; only the EV/EBITDA cross-check uses it.",
+ "_q2Note": "Revised 27-Oct-2026 on the Q2FY27 results (26-Oct-2026: exchange filing, investor presentation and the 16:30 IST earnings call). Changed drivers carry a _q2Why note; the 30-Sep-2026 initiation drivers are in versions/2026-09-30-initiation.json and public/frozen/ERIS.json. Unchanged: tax 21% (guided 20-21% for FY27 and FY28; Q2's ₹65 cr tax write-back and ₹35.9 cr write-off are one-offs kept out of FY27E), other income, payout, DCF inputs, scenarios, the EV/EBITDA multiples and the 30x P/E on EPS to shareholders (only its translation onto engine EPS moves; see valuation pe._q2Why)."
 }

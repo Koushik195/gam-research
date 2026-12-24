@@ -38,7 +38,18 @@ const COMPANY_TREASURY = 859 + 1118 + 1157, LEASES = 407, BORROW = 6; // AR FY26
 const JV = 14, NET_CASH = COMPANY_TREASURY - (NOT_TREASURY - JV) - LEASES - BORROW; // 2,655 (company treasury already excludes the JV stakes)
 const FY25 = { Sales: 11573, Expenses: 9520, 'Operating Profit': 2053, 'OPM %': 18, 'Other Income': 397, Interest: 89, Depreciation: 274, 'Profit before tax': 2087, 'Tax %': 24, 'Net Profit': 1582 };
 
+// Exact close for the Q2FY27 results-update date, 29-Oct-2026 (Screener's stored series is weekly). Source: Screener daily
+// chart API (api/company/3555/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops points after the as-of date,
+// so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-10-29', 1289.5]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: `Net Profit -> Profit for EPS; FY25 P&L restated to continuing operations (RCB out); Mar-26 Investments -${Y} / CWIP +${Y}. Originals below.`, fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

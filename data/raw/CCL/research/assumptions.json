@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-16",
  "_note": "GAM Research forecast drivers for CCL Products (consolidated; FY = April-March; ₹ crore). Two business lines: B2B instant coffee (private label and bulk, exports plus Indian clients) and B2C (Continental Coffee in India). B2B revenue and EBITDA come from a volume build (volumeBuild: volume growth, realisation change, EBITDA-per-kg change; CCL.mult.js writes the segment growth and margin from it and CCL.ctx.js checks it). Segment EBITDA is on Screener's basis (before other income, after the FX line inside other expenses), so nothing is unallocated. Finance cost is built on the model's own debt path (CCL.mult.js).",
  "years": [
   "FY27E",
@@ -13,17 +13,18 @@
    11
   ],
   "realisationChange": [
-   -4,
+   -6,
    0,
    0
   ],
   "ebitdaPerKgChange": [
+   -2,
    0,
-   2,
-   2
+   0
   ],
   "fy26B2bEbitda": 712,
-  "_why": "Volume: FY26 +18-20%, Q1FY27 ~+20%; management guides ~15% for FY27 and ~15% a year for 3-4 years, ICRA 10-12% for FY27. We take 15% for FY27E, then 13% and 11% as utilisation (ICRA ~60%, management 65-70%) approaches 85-90% by FY29E on 77,000 t with no capacity capex in the books for two years. Realisation: revenue follows green coffee under cost-plus pricing; Q1FY27 net realisation −6% YoY (IDBI) as robusta fell from FY26's high levels (ICO Robustas 263 US c/lb in Feb-2025, 167-185 since mid-2025); −4% for FY27E (July 2026 rally +9%), flat thereafter (no coffee-price view). EBITDA per kg: ~₹140 in FY26 and Q1FY27, guided flat for FY27 ('sustain at these levels only for this year'); +2% a year in FY28-29E from freeze-dried, small packs and direct clients, below management's 3-4% aspiration. FY26 B2B EBITDA ₹712 cr = Screener EBITDA ₹734 cr less B2C ₹22 cr (5%)."
+  "_why": "Volume: FY26 +18-20%, Q1FY27 ~+20%; management guides ~15% for FY27 and ~15% a year for 3-4 years, ICRA 10-12% for FY27. We take 15% for FY27E, then 13% and 11% as utilisation (ICRA ~60%, management 65-70%) approaches 85-90% by FY29E on 77,000 t with no capacity capex in the books for two years. Realisation: revenue follows green coffee under cost-plus pricing; Q1FY27 net realisation −6% YoY (IDBI) as robusta fell from FY26's high levels (ICO Robustas 263 US c/lb in Feb-2025, 167-185 since mid-2025); −4% for FY27E (July 2026 rally +9%), flat thereafter (no coffee-price view). EBITDA per kg: ~₹140 in FY26 and Q1FY27, guided flat for FY27 ('sustain at these levels only for this year'); +2% a year in FY28-29E from freeze-dried, small packs and direct clients, below management's 3-4% aspiration. FY26 B2B EBITDA ₹712 cr = Screener EBITDA ₹734 cr less B2C ₹22 cr (5%).",
+  "_q2Why": "Q2FY27 (16-Oct-2026): volume growth kept at 15% / 13% / 11%: Q2 volume was \"in the range of 10% to 15%\" after ~20% in Q1 (H1 ~15-17%), and management kept the ~15% FY27 guide on a \"robust\" Q3-Q4 order book (call, 16-Oct-2026). Realisation FY27E −6% (was −4%): revenue grew 7.5% YoY in Q2 and 10.5% in H1 on double-digit volume, so realisation fell ~5-6% in H1; green coffee is \"range bound\" at US$3,400-3,800/t, below the H2FY26 level (ICO composite −8.7% MoM in Sep-2026). EBITDA per kg FY27E −2% (was flat): Screener-basis EBITDA grew 7.6% YoY in Q2 and ~14% in H1 against ~15-17% volume, as the FX gain fell to ₹11 cr in H1 (cash flow; ~₹39-40 cr in H1FY26 per an analyst on the call, which the CEO accepted) and freight, insurance and A&P rose (other expenses +36% YoY). FY28-29E flat (was +2% a year): the CEO now says \"I don't see much of a change in EBITDA per kilo going forward from here\" (mix gains are in the base). Sources: Q2FY27 results filing (15-Oct-2026), earnings call (16-Oct-2026)."
  },
  "segments": [
   {
@@ -33,7 +34,7 @@
    "marginLabel": "EBITDA",
    "base": 4017.37,
    "growth": [
-    10.4,
+    8.1,
     13,
     11
    ],
@@ -43,9 +44,9 @@
     100
    ],
    "marginPct": [
-    18.46,
-    18.83,
-    19.21
+    18.48,
+    18.48,
+    18.48
    ],
    "hist": {
     "driver": "b2bRev",
@@ -54,7 +55,8 @@
    },
    "_why": "Growth = (1 + volume growth) × (1 + realisation change) − 1 from volumeBuild.",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "Margin = B2B EBITDA (FY26 ₹712 cr × volume × EBITDA per kg) ÷ B2B revenue: 17.7% in FY26 (19.3% in FY25, when coffee prices and so revenue per kg were lower). Includes FX gains as in FY26 (₹78 cr); the bear case takes most of that out."
+   "_marginWhy": "Margin = B2B EBITDA (FY26 ₹712 cr × volume × EBITDA per kg) ÷ B2B revenue: 17.7% in FY26 (19.3% in FY25, when coffee prices and so revenue per kg were lower). Includes FX gains as in FY26 (₹78 cr); the bear case takes most of that out.",
+   "_q2Why": "Q2FY27: growth and margin re-derived from the revised volume build (realisation −6% and EBITDA per kg −2% in FY27E; per-kg flat in FY28-29E)."
   },
   {
    "key": "b2c",
@@ -84,7 +86,8 @@
    },
    "_why": "FY26 ₹440 cr (+47%: ~25-30% volume plus GST cut and coffee prices); Q1FY27 ₹125 cr (+26%). Guidance ₹550-600 cr in FY27 (25-30%); we take the bottom (+25%), then 22% and 20% as the base grows and the North and West are entered.",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "Management runs the brand at a 5-6% EBITDA margin and ploughs the rest into growth (Q1FY27 call); 5% / 5.5% / 6%."
+   "_marginWhy": "Management runs the brand at a 5-6% EBITDA margin and ploughs the rest into growth (Q1FY27 call); 5% / 5.5% / 6%.",
+   "_q2Why": "Q2FY27: unchanged. Continental sold ~₹140 cr in Q2 (+25% YoY, all volume) and ~₹265 cr in H1; management keeps the ~₹550 cr FY27 guide with Q3-Q4 seasonally stronger (call, 16-Oct-2026). Higher A&P is inside the 5% margin."
   }
  ],
  "unallocated": [
@@ -101,7 +104,7 @@
  ],
  "capex": [
   40,
-  60,
+  250,
   300
  ],
  "_capexWhy": "Capex ₹190 / 332 / 513 / 418 / 70 cr in FY22-26 (the 55,000 → 77,000 t expansion). Guidance: ₹25-50 cr in FY27, no capacity capex for two years; expansion planned above ~75% utilisation and needed at 85-90%, brownfield in 9-12 months (Q1FY27 call). FY27E ₹40 cr, FY28E ₹60 cr (maintenance), FY29E ₹300 cr for a brownfield addition as utilisation nears 90% (our assumption; not guided).",
@@ -114,7 +117,7 @@
  ],
  "_treasuryWhy": "Net debt throughout (engine treasury negative), so no treasury yield; interest on cash is in the other-income build.",
  "otherIncome": [
-  9.5,
+  14,
   9.5,
   9.5
  ],
@@ -125,21 +128,21 @@
    4.5
   ],
   "miscIncome": [
-   5,
+   9.5,
    5,
    5
   ]
  },
  "_otherIncomeWhy": "AR FY26 note 2.19: other income ₹8.43 cr = interest income ₹3.29 cr (2.1% on average cash of ~₹158 cr) + miscellaneous income ₹5.14 cr (₹6.36 cr in FY25). Interest on cash ₹4.5 cr = ~2% on the ₹220 cr of cash and investments held at Mar-26 (kept flat in the debt path); miscellaneous ₹5.0 cr. Total ₹9.5 cr vs ₹8.4 cr in FY26 and ₹9 cr in the twelve months to Jun-26 (Screener quarters). FX gains are not other income: CCL books them inside other expenses (₹78.2 cr in FY26), so they sit in EBITDA.",
  "interest": [
-  97.9,
-  67.3,
-  39.8
+  102,
+  74,
+  57.1
  ],
  "_interestLabel": "Finance cost (interest on borrowings incl. leases, other borrowing costs)",
  "_interestWhy": "Built on the debt path (CCL.ctx.js), not plugged. FY26 finance cost ₹128.75 cr = interest on borrowings ₹121.96 cr (7.8% on average borrowings incl. leases of ₹1,570 cr; ~₹25-30 cr was capitalised in FY25 while Vietnam was being built, none in FY26) + other borrowing costs ₹6.79 cr. Q1FY27 ₹28.7 cr (₹34 cr a year earlier) on gross debt of ₹1,268 cr; the CFO puts the cost of borrowing at 7-7.5%. Forecast: 8% on average borrowings incl. leases, where borrowings follow the model's own net debt with Mar-26 cash and investments of ₹221 cr held flat: ₹961 / 558 / 276 cr at year-end (management: ~₹200 cr of term-loan repayment a year, gross ~₹1,000 cr and net ~₹800 cr in FY27); other borrowing costs ₹6.5 cr. Total ₹98 / 67 / 40 cr.",
  "taxRate": [
-  14,
+  13,
   14,
   14
  ],
@@ -248,5 +251,9 @@
     }
    ]
   }
- }
+ },
+ "_q2OtherIncomeWhy": "Q2FY27: FY27E ₹14 cr (was ₹9.5 cr): H1 other income was ₹8.4 cr (Q1 ₹3.1 cr, Q2 ₹5.2 cr; results filing), of which interest received ₹1.6 cr (cash flow); H2 at the FY26 pace (~₹5.6 cr). FY28-29E unchanged.",
+ "_q2TaxWhy": "Q2FY27: FY27E 13% (was 14%): H1 effective tax 11.8% (Q1 9.4%, Q2 13.8%; results filing); H2 at 14%. FY28-29E unchanged.",
+ "_q2CapexWhy": "Q2FY27: FY28E ₹250 cr and FY29E ₹300 cr (were ₹60 cr / ₹300 cr). The CEO put a ~6,000 t freeze-dried block at \"around INR500-odd crores\", built in 9-12 months, with a decision \"end of Q4 or starting Q1 next year\" as freeze-dried nears full use in 1-1.5 years (call, 16-Oct-2026). We spread ~₹450 cr of it over FY28-29E plus ~₹50 cr a year of maintenance. Management may instead use a strategic tie-up (contract manufacturing or a JV); then capex is lower. FY27E ₹40 cr unchanged (H1 ₹25 cr; guide ₹25-50 cr).",
+ "_q2InterestWhy": "Q2FY27: FY27E ₹102 cr (was ₹97.9 cr) = H1 actual ₹54.6 cr (Q1 ₹28.7 cr, Q2 ₹26.0 cr; results filing) + ~₹47 cr for H2: Q2's ~8.2% annualised cost incl. other borrowing costs on gross debt incl. leases of ~₹1,150 cr, the middle of the ₹1,000-1,200 cr FY27 guide (CFO: gross ₹1,192 cr and net ₹742 cr at 30-Sep, average cost 7-7.5%, debt may rise in the Vietnam procurement season; call, 16-Oct-2026). The company now carries more cash (₹450 cr at Sep-26) and more gross debt than our net-debt path assumes. FY28-29E stay on the debt path (CCL.ctx.js formula: 8% on average borrowings incl. leases, with Mar-26 cash and investments of ₹221 cr held flat, + ₹6.5 cr other borrowing costs): year-end borrowings ₹938 / 750 / 514 cr; ₹74 / 57.1 cr."
 }

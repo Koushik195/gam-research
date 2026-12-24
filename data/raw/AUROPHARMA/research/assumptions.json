@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-05",
  "_note": "GAM Research forecast drivers for Aurobindo Pharma (consolidated, Rs crore; profit attributable to owners, see tools/authoring/AUROPHARMA.patch.js). Aurobindo reports one segment and revenue by business (US, Europe, Growth Markets, ARV formulations; APIs), so the engine runs on one revenue-growth path and one EBITDA-margin path; the business-line build (US and Growth Markets/ARV in US dollars, Europe in euros, each times an assumed rate; APIs in rupees) sits in `businessLines` and AUROPHARMA.ctx.js checks that it equals model revenue. Engine workarounds: (1) the Lannett acquisition (US$247mn paid in Q1FY27, Rs2,335 cr) and A1 Biochem (US$13.6mn) are carried in FY27E capex because the engine has no acquisitions line (Lannett's price buys a plant, products and working capital that are depreciated/amortised like capex); (2) the Rs800 cr buyback of Apr-May 2026 is carried in the FY27E payout (no buyback line) and the per-share target uses the post-buyback count of 57.54 cr shares through an implied multiple written by AUROPHARMA.mult.js; (3) other income is built from gross cash (Aurobindo holds ~Rs8,800 cr of cash and ~Rs8,400 cr of debt at the same time), so treasuryYield is 0 and the build sits in `otherIncomeBuild`; interest is built from gross debt in `interestBuild`. Valued on P/E on Sep-28E EPS, as the street does.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  16.74,
-  9.82,
-  7.31
+  20.23,
+  10.32,
+  7.34
  ],
  "_revenueWhy": "Built by business (businessLines; the script checks the sum). FY27E +16.7%, of which roughly 9pp is the weaker rupee (FY27E Rs94.5/US$ vs Rs88.3 in FY26; Europe Rs110/EUR vs ~Rs102.5) and ~5pp Lannett: US US$1,800mn (Q1 US$399mn; Q2-Q4 base US$390-410mn a quarter with ~10 launches a quarter offsetting price erosion, plus Lannett ~US$60-70mn a quarter from 29-Jun-2026 incl. gAdvair from Aug-2026); Europe EUR1,105mn (+10%: Q1 EUR267mn, +11% in constant currency, management guides double digits); Growth Markets US$460mn (+16%: Q1 US$113mn incl. the Khandelwal brands from Jan-2026); ARV US$140mn (Q1 US$35mn; tender business); APIs +10% (Q1 +14.6%; Pen-G/6-APA external sales). FY28E +9.8%: US US$1,940mn (base +2.5%, Lannett ~US$290mn full year), Europe EUR1,200mn (+8.5%), Growth Markets US$505mn, ARV US$135mn, APIs +8%, rupee Rs96.5/US$. FY29E +7.3%: US US$2,000mn, Europe EUR1,290mn, Growth Markets US$555mn, ARV US$130mn, APIs +7%, Rs98.5/US$. No biosimilar US revenue and no TheraNym (MSD) revenue before FY29 beyond what is inside Europe and Growth Markets.",
  "businessLines": {
@@ -22,34 +22,34 @@
    "api": 4047
   },
   "usUsdMn": [
-   1800,
-   1940,
-   2000
+   1850,
+   2010,
+   2070
   ],
   "europeEurMn": [
-   1105,
-   1200,
-   1290
+   1145,
+   1250,
+   1350
   ],
   "gmUsdMn": [
-   460,
-   505,
-   555
+   455,
+   500,
+   550
   ],
   "arvUsdMn": [
-   140,
-   135,
-   130
+   143,
+   138,
+   133
   ],
   "apiGrowth": [
-   10,
+   11.5,
    8,
    7
   ],
   "fxUsd": [
-   94.5,
-   96.5,
-   98.5
+   95.4,
+   97.3,
+   99.2
   ],
   "fxEur": [
    110,
@@ -59,14 +59,14 @@
  },
  "ebitdaMargin": [
   21,
-  21.5,
-  21.5
+  21.7,
+  21.9
  ],
  "_marginWhy": "Company EBITDA before forex and other income: 20.8% (FY25), 20.4% (FY26), 20.6% reported / 21.0% operating in Q1FY27 (before a Rs43 cr one-time lease-receivable write-off). Guidance: 'north of 21%' and EBITDA above Rs8,000 cr in FY27 (6-Aug-2026). FY27E 21.0% (Rs8,250 cr): Pen-G and 6-APA swing from a Rs200 cr+ EBITDA loss in FY26 to profit (PLI Rs240 cr per 10,000 t; minimum import price to Jan-2027), China from a ~US$7mn loss to positive, R&D down to Rs1,450-1,500 cr (4.7% -> 3.8% of revenue) as biosimilar phase-3 trials end; offset by the end of gRevlimid, US price erosion, Eugia remediation, Lannett integration (lower margin at first) and biosimilar launch costs. FY28E-29E 21.5%: Lannett synergies (SG&A, procurement, utilisation from ~40%), Europe above 20%, China scale; we stop short of ICICI Direct's 22.3% because Eugia's best plants cannot launch new products. Each 1pp of FY28E margin is ~Rs430 cr of EBITDA (~6% of EPS).",
  "capex": [
-  5300,
-  2700,
-  2550
+  5800,
+  2800,
+  2600
  ],
  "_capexWhy": "Screener cash capex Rs3,562 / 2,520 / 3,105 cr in FY24-26 (FY26 net capex US$341mn, company). Q1FY27 net capex US$78mn. CFO (10-Feb-2026): no greenfield beyond biologics, capex not beyond ~US$150-200mn a year plus US$80-120mn for the biologics CMO over two years; TheraNym Unit 2 US$150-180mn from Oct-2026 to 2029; 10,000 L of new bioreactors at CuraTeQ. FY27E = US$300mn organic (~Rs2,835 cr) + Lannett US$247mn (Rs2,335 cr at Rs94.53, paid in Q1FY27; engine workaround, no acquisitions line) + A1 Biochem US$13.6mn (~Rs130 cr) = Rs5,300 cr (ICICI Direct models Rs5,325 cr). FY28E US$280mn (Rs2,700 cr); FY29E US$260mn (Rs2,550 cr), ~5.5% of revenue.",
  "depRateOnGrossBlock": 6.4,
@@ -78,7 +78,7 @@
  ],
  "_treasuryWhy": "Set to zero: Aurobindo carries gross cash and gross debt side by side (Mar-26: Rs10,676 cr of cash and investments, Rs7,673 cr of debt; Jun-26: Rs8,790 cr and Rs8,393 cr), so a yield on the engine's small net cash would understate both income and interest. Treasury income is built on gross cash in otherIncomeBuild and interest on gross debt in interestBuild.",
  "otherIncome": [
-  542,
+  600,
   488,
   586
  ],
@@ -118,8 +118,8 @@
   "leaseInterest": 30
  },
  "taxRate": [
-  30,
-  28.5,
+  31.5,
+  29,
   28
  ],
  "_taxWhy": "Effective rate 31.5% in FY26 and 31.9% in Q1FY27, high because no deferred-tax credit is booked on losses of new subsidiaries (CuraTeQ, TheraNym, China); CFO guides 28-29% by FY27-end as those turn profitable. FY27E 30% (Q1 32%, then 29%), 28.5% and 28% after.",
@@ -217,5 +217,10 @@
    "bear": 14,
    "_note": "Derived P/E on EPS per post-buyback share (57.54 cr); pe.multiple is the same value restated on the engine EPS (58.09 cr shares)."
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 (5-Nov-2026): revenue Rs10,263 cr, 2% above our implied path. US US$477mn (our ~US$467mn; first full Lannett quarter, gAdvair from mid-quarter, injectables), Europe EUR288mn (our ~EUR279mn; +18% cc), Growth Markets US$107mn (our ~US$116mn), ARV US$38mn, APIs Rs1,162 cr (+11% QoQ). New FY27E: US US$1,850mn (Q3-Q4 ~US$485-495mn with a full quarter of gAdvair), Europe EUR1,145mn (management: double-digit growth sustained), Growth Markets US$455mn, ARV US$143mn, APIs +11.5% (H1 Rs2,211 cr). FY28E US US$2,010mn (full-year Lannett, gQVAR and the in-house MDI), Europe EUR1,250mn, GM US$500mn; FY29E US US$2,070mn, Europe EUR1,350mn, GM US$550mn. Rupee Rs95.4 / 97.3 / 99.2 per US$ (Q2 average Rs95.55, Sep-26 close Rs95.83; was 94.5 / 96.5 / 98.5). Revenue +3.0% / +3.5% / +3.5% vs the initiation.",
+ "_q2Why_margin": "Q2FY27 EBITDA margin 21.0% (Q1 20.6%), gross margin 61.2%, in line with our 21.1% Q2-Q4 path despite higher input and freight costs. Management reiterated FY27 'north of 21%' and EBITDA above Rs8,000 cr, and for the first time said 'upwards of 22% in the coming years' (FY28); Lannett runs at about the group margin (not dilutive as we assumed), China breaks even in Q3, Pen-G is EBITDA-positive before PLI. Overheads guided to ~Rs2,450 cr a quarter and Gulf-related raw-material costs are still to flow through, so FY27E stays 21.0%; FY28E 21.7% (was 21.5%) and FY29E 21.9% (was 21.5%), still below the 22%+ ambition.",
+ "_q2Why_capex": "H1FY27 net capex US$167mn (Q1 US$78mn, Q2 US$89mn: US$47mn development, US$42mn strategic incl. biologics), ahead of the ~US$300mn organic year we assumed; A1 Labs LLC (US$15.2mn, Oct-2026) added. FY27E = Lannett Rs2,335 cr + A1 Biochem ~Rs130 cr + A1 Labs LLC ~Rs127 cr + organic ~US$340mn (Rs3,240 cr) = Rs5,800 cr (was Rs5,300 cr). FY28E Rs2,800 cr, FY29E Rs2,600 cr (TheraNym Unit 2, US$180mn to 2030). The Lightning VMS acquisition (19-Dec-2026) is after this note and not modelled.",
+ "_q2Why_otherIncome": "Q2 other income Rs165 cr (Q1 Rs212 cr) on gross cash of Rs10,044 cr (Sep-26). FY27E Rs600 cr (was Rs542 cr) = H1 Rs377 cr + ~Rs110-115 cr a quarter; FY28E-29E unchanged (the initiation's gross-cash build).",
+ "_q2Why_tax": "Q2 effective tax 33.4% (Q1 31.9%): losses in new subsidiaries (China, CuraTeQ, TheraNym) still carry no deferred-tax credit. FY27E 31.5% (was 30%), FY28E 29% (was 28.5%); FY29E 28% unchanged as China and biosimilars turn profitable."
 }

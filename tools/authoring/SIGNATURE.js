@@ -1,6 +1,9 @@
 // Authoring source for the Signatureglobal initiating-coverage report (as of 30-Sep-2026, Q1FY27 basis).
 // Basis: consolidated. Part A (this file): chapters on reported financials. Part B: SIGNATURE.research.js, merging part2-6.
 // Usage: node tools/authoring/SIGNATURE.js
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/SIGNATURE.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'SIGNATURE', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SIGNATURE: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./SIGNATURE.ctx');
 const { fs, path, RD, C, D, SG, M, n0, n1, n2, SH, price, F, A, N } = X;
 const Q = M.quarterly, f26 = C.fy26, f25 = C.fy25, q1 = C.q1fy27, SQ = SG.quarterly, H = D.evHistory, DB = C.debt;

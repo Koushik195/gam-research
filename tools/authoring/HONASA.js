@@ -4,6 +4,9 @@
 // the research chapters, cover, rating and statement notes. Usage: node tools/authoring/HONASA.js
 const fs = require('fs');
 const path = require('path');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/HONASA.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', 'HONASA', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('HONASA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./HONASA.ctx');
 const { F, A, AS0, n0, n1, pc, SA, SQ, sa, ix, FY26, FY25, Q1, RD, b } = X;
 const SRC = { co: 'Honasa annual reports and investor presentations; Screener.in (consolidated); GAM Research', est: 'Company, GAM Research estimates' };

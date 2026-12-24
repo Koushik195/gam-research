@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'HFCL', 'research');
+// As-of guard (added with the Q2FY27 results update, as in TCS.js): after the 30-Sep-2026 initiation the text and the
+// derived multiples (HFCL.val.js) stay as published; tools/publish.js runs this file on every publish.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('HFCL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keepR = SCR.periods.map(p => /^Mar 20(19|2[0-6])$/.test(p));
 const RL = SCR.periods.filter((_, i) => keepR[i]).map(p => 'FY' + p.slice(6, 8));

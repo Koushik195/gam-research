@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ELECON', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'ELECON.json');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ELECON.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ELECON: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./ELECON.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js ELECON, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.match(/\d{4}/)[0].slice(2));

@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'BHEL', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'BHEL.json');
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('BHEL: model is past the initiation as-of; initiation.json and the multiples left unchanged (frozen).'); process.exit(0); }
 if (require.main === module && require('./BHEL.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js BHEL, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

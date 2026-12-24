@@ -9,6 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'JSWENERGY', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('JSWENERGY: model is past the initiation as-of; initiation.json and valuation inputs left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const MODEL = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'JSWENERGY.json'), 'utf8'));
 const MOD = MODEL.annual, QIP = 4000, FT = MODEL.forecast.F.treasury.map(t => Math.round(-t - QIP));

@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'BALKRISIND', 'research');
 const ROOT = path.join(__dirname, '..', '..');
+// As-of guard (Q2FY27 update, 5-Nov-2026): after the as-of moves past the initiation, do not regenerate the 30-Sep text or
+// re-derive the multiples (tools/publish.js runs this script); TCS.js precedent.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('BALKRISIND: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'models', 'BALKRISIND.json'), 'utf8'));
 const A = M.annual, ix = l => A.labels.indexOf(l);

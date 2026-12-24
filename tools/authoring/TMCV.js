@@ -6,6 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'TMCV', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TMCV: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Company filings, Screener.in (standalone incl. Tata Cummins joint operation; FY25 = nine months, Jul-2024 to Mar-2025), GAM Research' };
 
 const financials = {

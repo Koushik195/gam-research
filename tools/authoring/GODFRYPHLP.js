@@ -6,6 +6,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'GODFRYPHLP', 'research');
+// As-of guard (as in TCS.js / 3MINDIA.js): after a results update moves assumptions.asOf, the 30-Sep-2026 initiation text is frozen.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('GODFRYPHLP: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
 const SRC = { co: 'Godfrey Phillips annual reports FY22-FY26; Screener.in (consolidated); GAM Research', est: 'Company, GAM Research estimates' };
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));

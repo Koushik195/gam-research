@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-27",
  "_note": "GAM Research forecast drivers for Mankind Pharma (consolidated, ₹ crore), as of 30-Sep-2026 on Q1FY27 results. Bharat Serums and Vaccines (BSV) has been consolidated since 23-Oct-2024, so the base year FY26 already holds a full year of BSV revenue, EBITDA, purchase-price amortisation (~₹450 cr a year on ₹8,253 cr of acquired intangibles, not tax-deductible; a deferred-tax credit offsets it in book tax) and acquisition interest. One reportable segment (pharmaceuticals), so the engine runs on a single revenue-growth path; the business-line build (domestic prescription business incl. BSV India, consumer healthcare, exports incl. BSV international) sits in `businessLines` and the authoring script checks it sums to model revenue. Net Profit is the attributable figure (MANKIND.patch.js). Valued on P/E on Sep-28E EPS (the street's majority method: Motilal Oswal, Geojit, HDFC Securities), on EPS before the BSV amortisation so the forecast matches the basis of the multiple's history (see MANKIND.ctx.js); EV/EBITDA (JM Financial's method) and a DCF are cross-checks.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  12.05,
-  11.35,
-  10.81
+  14.39,
+  12.15,
+  11.21
  ],
  "_revenueWhy": "Sum of the business-line build below on FY26 revenue of ₹14,278 cr. FY27E ₹15,999 cr (+12.1%): domestic prescription business (ex-consumer) +11% (Q1FY27 +11.0%: chronic +15.8%, acute +10.9%, BSV domestic +17%; management 'double-digit' for FY27; IQVIA secondary +12.7% vs IPM +13.0%), consumer healthcare +7% (Q1 +3.9% after the cash-and-carry channel was shut; guided 'high single digit to double digit' from Q2), exports +20% (Q1 +29%, of which 12-13pp currency; 'high teens' constant-currency guidance for both Mankind and BSV international; the rupee was ~₹95-96 to the dollar in Jul-2026). FY28-29E: domestic +11% / +10.5% (in line with an IPM growing ~10%, chronic share rising toward 50% over 4-5 years), consumer +9% a year, exports +14% / +13% as the currency tailwind fades.",
  "businessLines": {
@@ -21,26 +21,27 @@
   },
   "growth": {
    "domesticRx": [
-    11,
-    11,
-    10.5
+    13.3,
+    12,
+    11
    ],
    "consumer": [
-    7,
+    3.3,
     9,
     9
    ],
    "exports": [
-    20,
+    25.1,
     14,
     13
    ]
-  }
+  },
+  "_q2Why": "H1FY27 actual by line (Q2 deck): domestic ex-CH Rs6,608 cr (+13.5%), consumer healthcare Rs475 cr (+2.6%), exports Rs1,285 cr (+30.7%; Q2 +32.7%, ~20% constant currency plus the weaker rupee). H2 assumed: domestic ex-CH +13% on H2FY26 Rs5,516 cr (management now guides 1.1-1.2x IPM outperformance for the next two quarters; volume growth 6.2% in Q2; IPM ~12-14%), consumer +4% (management now expects single-digit growth for FY27, down from high single to low double digit; recovery promised for FY28), exports +20% (currency tailwind narrows). FY27E by line: +13.3% / +3.3% / +25.1%. FY28E domestic +12% (was 11%) on the restored outperformance; FY29E +11% (was 10.5%)."
  },
  "ebitdaMargin": [
-  26,
   26.5,
-  26.8
+  26.9,
+  27.1
  ],
  "_marginWhy": "Screener basis (revenue less operating costs, before exceptional items): FY26 25.4% (company adjusted EBITDA 25.4%, reported 24.5% after the ₹130 cr labour-code and other one-off charges), Q1FY27 26.2%. FY27E 26.0% = the middle of management's 25.5-26.5% guidance, reiterated on 30-Jul-2026 even as gross margin is expected to compress from Q2 (West Asia crisis lifting raw-material and freight costs, a weaker rupee); Q1's 72.8% gross margin was helped by low-cost inventory and a weak base. FY28-29E +50bp / +30bp from chronic mix (40% of domestic sales, rising ~1pp a year), BSV's specialty brands growing faster than the base, and employee cost held near 22% of sales (management's stated range). R&D stays at 2.8-3% of sales. Each 1pp of margin is ~₹178 cr of FY28E EBITDA (~₹3.2 of EPS).",
  "capex": [
@@ -58,20 +59,20 @@
  ],
  "_treasuryWhy": "Set to zero because the engine applies the yield to net cash, which is negative until FY29E (net debt ₹3,932 cr at Mar-26, ₹3,377 cr at Jun-26). Treasury income on the gross cash and liquid-fund balance is built in otherIncome instead.",
  "otherIncome": [
-  227,
+  265,
   198,
   280
  ],
  "_otherIncomeWhy": "Built from sourced parts (AR FY26 note 30; checked in MANKIND.ctx.js). (1) Treasury income: FY26 interest ₹58 cr + mutual-fund gains ₹127 cr (₹64 cr unrealised) = ₹185 cr on ~₹2,500 cr of average cash, deposits and liquid funds (~7.4%). We apply 6.25% to average gross cash on our path: ₹2,272 cr at Mar-26 (company), ~₹1,560 cr at Mar-27 after repaying ₹2,500 cr of NCDs, ~₹1,320 cr at Mar-28 after the last ₹2,500 cr, ~₹4,190 cr at Mar-29 = ₹120 / 90 / 172 cr. (2) Government grants and export incentives ₹60 cr (FY26 ₹61 cr, FY25 ₹88 cr). (3) Scrap, liabilities written back, insurance and miscellaneous ₹35 cr (FY26 ₹42 cr). (4) Share of associates ₹12 cr (FY26 ₹11.7 cr; Screener counts it in other income). Not forecast: foreign-exchange gains (FY26 ₹70 cr, FY25 ₹20 cr). Excluded as one-offs: exceptional items (FY26 −₹130 cr) and the FY25 ₹164 cr gain on selling Mahananda Spa & Resorts. Total ₹227 / 198 / 280 cr vs FY26 ₹370 cr before exceptional items, ₹336 cr in the twelve months to Jun-26 and ₹49 cr in Q1FY27 (lower cash after the Apr-2026 NCD repayment).",
  "interest": [
-  368,
+  400,
   235,
   110
  ],
  "_interestLabel": "Interest on borrowings (₹5,000 cr acquisition NCDs at 7.97-7.99%, working-capital lines, related-party loans) and leases",
  "_interestWhy": "Built from the debt schedule (AR FY26 note 22; checked in MANKIND.ctx.js). NCDs: ₹1,250 cr at 7.99% repaid 16-Apr-2026 (15 days in FY27), ₹1,250 cr at 7.99% due 16-Oct-2026 (198 days), ₹2,500 cr at 7.97% due 16-Nov-2027 (full FY27, 229 days of FY28) = ₹258 / 125 / 0 cr; plus 7.5% on ₹1,204 cr of other borrowings (working-capital loans ₹639 cr, related-party loans ₹339 cr, term loans and accrued interest; held flat) = ₹90 cr; leases ~₹10 cr; other finance costs ~₹10 cr. Total ₹368 / 235 / 110 cr. Q1FY27 actual ₹110 cr (₹142 cr in Q4FY26) after the Apr-2026 repayment; FY26 ₹639 cr. We assume the NCDs are repaid from cash, not refinanced (management: acquisition debt repaid by FY28).",
  "taxRate": [
-  25.3,
+  24.5,
   25.2,
   25.2
  ],
@@ -132,11 +133,12 @@
       0.5
      ],
      "multiple": {
-      "base": 47.31,
-      "bull": 50.72,
-      "bear": 42.95
+      "base": 47.09,
+      "bull": 50.51,
+      "bear": 42.71
      },
-     "why": "How the street values Mankind: three of the four notes standing on 30-Sep-2026 that disclose a method use P/E (Motilal Oswal 40x 12-month-forward EPS, Geojit 37x FY28E, HDFC Securities 34x Q2FY28E; JM Financial uses EV/EBITDA). 43x Sep-28E EPS BEFORE the BSV acquisition amortisation (~₹450 cr a year, ~₹8.2 a share after its deferred-tax credit) and after minorities, because Mankind's short P/E history mixes years with no, partial and full amortisation (handled as in our Torrent report): Mankind's median one-year-forward P/E since 1-Nov-2023 (listed May-2023; IPO months skipped; every weekly close) on EPS before exceptional items and the BSV amortisation, 38.8x, x 1.110 (nine pharma peers' trailing P/E at the 30-Sep close vs their medians over the same window: +11.0%, PLAYBOOK §7c; reproduced +11.0%) = 43.1x, nearest half-turn 43x. The engine values reported EPS, so the multiple here is the equivalent on reported Sep-28E EPS (43 x adjusted ÷ reported = 47.31x; bull 46.5x and bear 38.5x adjusted = the 75th/25th percentiles x 1.110, translated the same way). Checked in MANKIND.ctx.js; written by MANKIND.mult.js."
+     "why": "How the street values Mankind: three of the four notes standing on 30-Sep-2026 that disclose a method use P/E (Motilal Oswal 40x 12-month-forward EPS, Geojit 37x FY28E, HDFC Securities 34x Q2FY28E; JM Financial uses EV/EBITDA). 43x Sep-28E EPS BEFORE the BSV acquisition amortisation (~₹450 cr a year, ~₹8.2 a share after its deferred-tax credit) and after minorities, because Mankind's short P/E history mixes years with no, partial and full amortisation (handled as in our Torrent report): Mankind's median one-year-forward P/E since 1-Nov-2023 (listed May-2023; IPO months skipped; every weekly close) on EPS before exceptional items and the BSV amortisation, 38.8x, x 1.110 (nine pharma peers' trailing P/E at the 30-Sep close vs their medians over the same window: +11.0%, PLAYBOOK §7c; reproduced +11.0%) = 43.1x, nearest half-turn 43x. The engine values reported EPS, so the multiple here is the equivalent on reported Sep-28E EPS (43 x adjusted ÷ reported = 47.31x; bull 46.5x and bear 38.5x adjusted = the 75th/25th percentiles x 1.110, translated the same way). Checked in MANKIND.ctx.js; written by MANKIND.mult.js.",
+     "_q2Why": "Unchanged at 43x Sep-28E EPS before the BSV amortisation (bull 46.5x, bear 38.5x), the 30-Sep-2026 derivation. Only the translation onto the engine reported-EPS basis moves (43 x adjusted / reported Sep-28E EPS = 47.09x, was 47.31x) because the fixed ~Rs7.4/share amortisation add-back is a smaller share of higher EPS. Re-running MANKIND.ctx.js mechanically would give 41.5x, only because its forward-P/E history uses the current forecast EPS for FY27-29 and the post-results price: a by-product of our own estimate change, not new market evidence, so we do not take it."
     },
     {
      "key": "ev",
@@ -170,5 +172,11 @@
   "base": -1515.28,
   "label": "Offset: net deferred tax (₹1,840 cr liability, mostly on BSV brands, less ₹325 cr of assets) in other liabilities/assets",
   "_why": "Engine workaround (MANKIND.patch.js note 3). Screener's Mar-26 other liabilities, which the Excel reads unpatched, include the ₹1,839.98 cr deferred tax liability (₹1,799.87 cr of it created on BSV's acquired intangibles) and other assets include ₹324.70 cr of deferred tax assets; neither is working capital. This entry takes the net ₹1,515.28 cr out of working capital (13.4% of FY26 revenue, close to the company's 52 days) in the engine and the Excel alike; investments are raised by the same amount in the patch, so net debt is unchanged, and CWIP is lowered by it so the balance sheet balances."
- }
+ },
+ "_q2Note": "Revised 27-Oct-2026 on Q2FY27 results (26-Oct-2026: press release, investor presentation, earnings call). Changed drivers carry a _q2Why note; the 30-Sep-2026 initiation drivers are in versions/2026-09-30-initiation.json. Valuation method and the 43x adjusted P/E are unchanged; only its translation onto reported EPS moves with the new EPS (MANKIND.mult.js).",
+ "_q2RevenueWhy": "Sum of the revised business-line build (businessLines._q2Why): FY27E +14.39% (was 12.05%), FY28E +12.15%, FY29E +11.21%.",
+ "_q2MarginWhy": "H1FY27 EBITDA margin 26.7% (Q2 27.1%: gross margin 72.2%, +90bp YoY on price increases, chronic mix and a GST-transition base; R&D 2.5% of sales vs 2.9%; 80bp operating leverage). Management kept the 25.5-26.5% FY27 guidance and expects R&D at the top of 2.8-3% including Armed Cell Therapeutics (CAR-T, 70% stake, EUR48m commitment through FY28), so H2 is lower: FY27E 26.5% (was 26.0%) implies ~26.3% in H2. FY28-29E 26.9% / 27.1% (was 26.5% / 26.8%): management says operating leverage should keep lifting margins, with FY28 guidance to come.",
+ "_q2InterestWhy": "H1FY27 finance cost Rs215 cr (Q1 110, Q2 105) after the Rs1,250 cr NCD repayment; ~Rs93 cr a quarter in H2 gives Rs400 cr (was 368). FY28-29E unchanged: acquisition debt repaid by FY28 (CFO, 26-Oct-2026); net debt Rs2,639 cr at Sep-26 (Rs3,377 cr Jun-26).",
+ "_q2OtherIncomeWhy": "H1FY27 other income Rs148 cr (Q1 49, Q2 99); ~Rs58 cr a quarter in H2 gives Rs265 cr (was 227). FY28-29E unchanged.",
+ "_q2TaxWhy": "H1FY27 effective tax rate 24% (new tax regime after the exemption expired; CFO). FY27E 24.5% (was 25.3%); FY28-29E unchanged."
 }

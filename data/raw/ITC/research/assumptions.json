@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-03",
  "_note": "GAM Research forecast drivers for ITC (consolidated, Rs crore). Segment build on reported segment results, which are PBIT (after depreciation): each segment's 'adjEbitda' field carries segment EBIT. Depreciation is added back through 'unallocated' (= corporate costs net of unallocated income LESS group depreciation), so the engine's EBITDA = sum of segment EBIT - corporate costs + depreciation, and its EBIT = sum of segment EBIT - corporate costs (checked in ITC.ctx.js). Cigarette revenue is net of excise duty/NCCD on sales. Minorities (Surya Nepal, ~1.2% of PBT) sit in the tax rate; tools/authoring/ITC.patch.js puts Net Profit on the attributable basis.",
  "years": [
   "FY27E",
@@ -14,8 +14,8 @@
    "marginLabel": "EBIT",
    "base": 32103.7,
    "growth": [
-    -13.097,
-    13.5974,
+    -13.5593,
+    14.1542,
     7.1
    ],
    "revPct": [
@@ -35,7 +35,8 @@
    },
    "_why": "Net revenue = volume x net realisation per stick (businessLines.cig). FY27E: volume -6% (Q1 -5%; a deeper Q2 as the remaining 12-13% price increases land, per ICICI Direct; recovery by Q4) and net realisation -7.6% (ITC absorbed part of the ~35% tax increase: Q1 consolidated net cigarette revenue -22%, standalone -25%). FY28E: volume +2% on a low base, realisation +11.4% (full-year effect of the FY27 price increases restoring pre-hike EBIT/stick, plus ~3% cost-led pricing). FY29E: volume +2%, realisation +5%. Base = FY26 on the on-sales basis (Rs32,104 cr; see company.json fy26.cigNetBasis).",
    "_revWhy": "Driver is net revenue itself.",
-   "_marginWhy": "EBIT margin on net revenue: FY21-FY25 71-74%, FY26 69.3% (on-sales basis), Q1FY27 60.9% consolidated (62.5% standalone). FY27E 65.2% = Q1 Rs3,770 cr then ~Rs4,300 / 4,900 / 5,250 cr as staggered price increases restore EBIT/stick by Q4 (JM, ICICI Direct); FY28E 69.0% (pre-hike EBIT/stick on lower volumes); FY29E 69.3%."
+   "_marginWhy": "EBIT margin on net revenue: FY21-FY25 71-74%, FY26 69.3% (on-sales basis), Q1FY27 60.9% consolidated (62.5% standalone). FY27E 65.2% = Q1 Rs3,770 cr then ~Rs4,300 / 4,900 / 5,250 cr as staggered price increases restore EBIT/stick by Q4 (JM, ICICI Direct); FY28E 69.0% (pre-hike EBIT/stick on lower volumes); FY29E 69.3%.",
+   "_q2Why": "Q2FY27 (2-Nov-2026): standalone cigarette net revenue -21% YoY, EBIT Rs3,813 cr (-27% YoY, +14% QoQ), in line with our path; volume -8% (HSIE, PL) against our deeper-Q2 assumption. ~75-80% of the 24-25% price increase is in place, the rest due in Q3. FY27E volume -6.5% (was -6%: Q3 also weak as the last hikes land), FY28E +2.5% (was +2%) off the lower base; realisation and EBIT margin unchanged."
   },
   {
    "key": "fmcg",
@@ -44,7 +45,7 @@
    "marginLabel": "EBIT",
    "base": 24321.55,
    "growth": [
-    13,
+    16,
     11,
     11
    ],
@@ -54,9 +55,9 @@
     100
    ],
    "marginPct": [
-    7.4,
-    8,
-    8.5
+    7.8,
+    8.2,
+    8.6
    ],
    "hist": {
     "driver": "fmcgRev",
@@ -65,7 +66,8 @@
    },
    "_why": "FY26 +10.5% (consolidated), Q1FY27 +15% consolidated (+12% standalone, +16% ex-staples), helped by Sproutlife (Yoga Bar) consolidated from 1-Apr-2026. FY27E +13%, then +11% a year (FY20-FY26 CAGR 11%, FAQ Q8).",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "EBIT margin FY24 8.5%, FY25 7.2% (input inflation), FY26 7.45%, Q1FY27 7.2% consolidated; segment EBITDA margin ~10% (D&A ~2.5% of revenue). FY27E 7.4% (West Asia input inflation in Q2 per PL/MOSL), 8.0%, 8.5% as scale and premium mix help; still far below FMCG peers."
+   "_marginWhy": "EBIT margin FY24 8.5%, FY25 7.2% (input inflation), FY26 7.45%, Q1FY27 7.2% consolidated; segment EBITDA margin ~10% (D&A ~2.5% of revenue). FY27E 7.4% (West Asia input inflation in Q2 per PL/MOSL), 8.0%, 8.5% as scale and premium mix help; still far below FMCG peers.",
+   "_q2Why": "Q2FY27: consolidated FMCG-Others revenue +19% YoY (LTL 17.3%, ex-atta 23%; 14-quarter high), EBIT +31% (margin ~8.0%, +50 bp segment EBITDA margin YoY and QoQ despite input inflation). H1 ~+17%. FY27E growth 16% (was 13%), EBIT margin 7.8% / 8.2% / 8.6% (was 7.4% / 8.0% / 8.5%)."
   },
   {
    "key": "agri",
@@ -114,9 +116,9 @@
     100
    ],
    "marginPct": [
-    8.4,
-    9,
-    9.5
+    8.8,
+    9.3,
+    9.7
    ],
    "hist": {
     "driver": "paperRev",
@@ -125,7 +127,8 @@
    },
    "_why": "Organic +7% / +6% / +7% (Q1FY27 +9%) plus Century Pulp and Paper from 1-Aug-2026 (Rs3,063 cr revenue in FY26): ~Rs2,040 cr in FY27E (8 months), ~Rs3,150 cr in FY28E.",
    "_revWhy": "Driver is revenue itself.",
-   "_marginWhy": "EBIT margin FY23 25.3% (peak), FY25 10.5%, FY26 8.6%, Q1FY27 9.5% (MIP support, softer wood). Blended 8.4% / 9.0% / 9.5% with CPP assumed at ~5% (not disclosed) and ITC's own mills recovering toward 10-11%."
+   "_marginWhy": "EBIT margin FY23 25.3% (peak), FY25 10.5%, FY26 8.6%, Q1FY27 9.5% (MIP support, softer wood). Blended 8.4% / 9.0% / 9.5% with CPP assumed at ~5% (not disclosed) and ITC's own mills recovering toward 10-11%.",
+   "_q2Why": "Q2FY27: segment revenue +36% YoY (LTL +10%, CPP from 1-Aug-2026), PBIT +48% (LTL +52%), margin 9.1% (base business 11.4%). Revenue path unchanged; EBIT margin 8.8% / 9.3% / 9.7% (was 8.4% / 9.0% / 9.5%) as pricing offsets wood costs."
   },
   {
    "key": "oth",
@@ -253,8 +256,8 @@
   "cig": {
    "base": 32103.7,
    "volumeGrowth": [
-    -6,
-    2,
+    -6.5,
+    2.5,
     2
    ],
    "realisationGrowth": [

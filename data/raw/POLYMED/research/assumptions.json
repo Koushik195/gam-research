@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "GAM Research forecast drivers for Poly Medicure (consolidated, ₹ crore), as of 30-Sep-2026 on Q1FY27 results. One reportable segment (medical devices), so the engine runs on a single revenue-growth path; the build (India + international organic + PendraCare/Citieffe + export incentives) sits in `revenueBuild` and POLYMED.ctx.js checks it reproduces model revenue. Revenue and EBITDA are on Screener's basis (FY26 ₹1,875 cr and ₹446 cr = 23.8%; the company's 'operating EBITDA' of ₹457.7 cr also includes the Egyptian associate's ₹5.7 cr, which Screener and we carry in other income, and excludes the ₹6.8 cr labour-code charge). Net Profit history is the attributable figure (POLYMED.patch.js); PendraCare's 10% minority (a share of losses) is carried in the tax line, so model EPS is EPS to Polymed's shareholders. No acquisitions beyond those closed by 30-Sep-2026. Valued on P/E on Sep-28E EPS (the method of the brokers that disclose one: Waya 50x FY28E, IIFL 52x FY27 in Feb-2025, LKP ~50x FY27E, FundsIndia 61x FY26E; ICICI Securities used EV/EBITDA); EV/EBITDA and a DCF are cross-checks.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  22.12,
-  13.78,
-  13.24
+  22.41,
+  13.8,
+  13.26
  ],
  "_revenueWhy": "Written by POLYMED.mult.js from `revenueBuild`. FY27E +22%: a full year of PendraCare and Citieffe (₹292 cr vs ₹117 cr for 4-6 months in FY26) plus organic growth of ~13% (Q1FY27 +12.4%); slightly below the ₹2,300-2,400 cr guidance because the Middle East (6-8% of revenue, −32% in Q1) is still blocked by shipping. FY28-29E +13-14%: India +16-17%, international organic +12.5-13% as new CE/FDA registrations, the two new plants and the recovery of West Asia come through; acquisitions +10% (Citieffe 10-12% in EUR guided; PendraCare flat until the Middle East recovers). Management's 'Vision 2030' (2x revenue by FY30, ~18% a year incl. ~20% acquired) needs more M&A than we assume.",
  "revenueBuild": {
@@ -19,28 +19,29 @@
   "acquisitions": 116.7,
   "otherOp": 13.3,
   "indiaGrowth": [
-   18,
+   19,
    17,
    16
   ],
   "intlGrowth": [
-   11.5,
+   12.5,
    13,
    12.5
   ],
   "acqLevel": [
-   292,
-   321.2,
-   353.3
+   280,
+   308,
+   338.8
   ],
   "otherOpLevel": [
    14,
    15,
    16
-  ]
+  ],
+  "_q2Why": "Q2FY27 (results and call, 5-Nov-2026; Q2 presentation pp.27-29): revenue ₹580.5 cr (+30.8%), organic ₹514.4 cr (+16.3%), acquisitions ₹66.1 cr (Q1 ₹72.3 cr; Citieffe +3-4% year to date on Italian tender delays, PendraCare's Middle East sales at a standstill). H1: India ₹317.8 cr (+19.3%), international organic ₹643.1 cr (+12.1%; Q2 +13.6%, Europe +39.6%, RoW −6.8%). FY27E India +19% (was 18; implies H2 +18.8% vs ~20% guidance), international organic +12.5% (was 11.5; H2 +12.9% vs ~15% standalone guidance), acquisitions ₹280 cr (was ₹292 cr; H1 ₹138.4 cr), then +10% a year (₹308 / 339 cr, was ₹321 / 353 cr). FY28-29E growth rates unchanged."
  },
  "ebitdaMargin": [
-  23.5,
+  23.7,
   23.8,
   24.3
  ],
@@ -60,30 +61,30 @@
  ],
  "_treasuryWhy": "Set to zero: the engine's treasury is net of ₹354 cr of borrowings and leases, so treasury income is built on gross cash and investments in otherIncome instead (POLYMED.ctx.js).",
  "otherIncome": [
-  101,
-  110,
-  125
+  102,
+  113,
+  127
  ],
  "_otherIncomeWhy": "Built from sourced parts (AR FY26 note 29, AR FY25 note 25; checked in POLYMED.ctx.js): (1) treasury income at 6.33% (FY26 return on mutual funds, AR FY26 key ratios; FY26 treasury income ₹64.0 cr = 6.19% of average gross cash) on average gross cash and investments on our path (engine net cash plus debtBuild): ₹54.8 / 60.2 / 69.7 cr; (2) share of profit of the Egyptian associate (Ultra for Medical Products, 30%; FY25 ₹5.2 cr, FY26 ₹5.7 cr, Q1FY27 ₹1.6 cr; Screener books it in other income) ₹6.3 / 6.9 / 7.6 cr; (3) recurring government grants and miscellaneous income ₹10 cr (FY24 ₹6.2 cr, FY25 ₹8.4 cr, FY26 ₹15.4 cr); (4) foreign-exchange gains at 2.27% of international organic revenue, the FY24-26 average (FY24 ₹15.7 cr = 1.63%, FY25 ₹21.6 cr = 1.85%, FY26 ₹38.6 cr = 3.32%): ₹29.4 / 33.2 / 37.4 cr. Exporters gain when the rupee drifts down while receivables are outstanding; a flat rupee would remove this part (~₹2.2-2.7 of EPS). Not forecast: provisions written back. FY26 ₹120.1 cr (treasury ₹64.0 cr, forex ₹38.6 cr, grants/misc ₹15.4 cr, other ₹2.0 cr); twelve months to Jun-26 ₹117 cr (Screener). FY27E is lower because the QIP cash was spent on PendraCare, Citieffe and capex (gross cash ₹1,227 cr at Mar-25, ₹842 cr at Mar-26).",
  "debtBuild": {
   "_why": "Borrowings and leases ₹354 cr at Mar-26 on Screener (₹341.6 cr of debt: ~₹250 cr standalone revolving working-capital lines, Citieffe's ~€9 mn of loans repaid at €1.5-2 mn a year, PendraCare none; plus ₹12 cr of leases). We hold working-capital lines flat and repay ~₹15-20 cr a year: ₹340 / 320 / 300 cr. Interest at 7.3% of average debt (Q1FY27 ₹6.5 cr annualised on ~₹354 cr; FY26 ₹18.3 cr on a lower average).",
   "mar26": 354,
   "closing": [
-   340,
-   320,
-   300
+   375,
+   355,
+   335
   ],
-  "rate": 7.3
+  "rate": 7.6
  },
  "interest": [
-  25.3,
-  24.1,
-  22.6
+  27.7,
+  27.7,
+  26.2
  ],
  "_interestLabel": "Interest on working-capital and acquisition debt and leases",
  "_interestWhy": "Built from `debtBuild` (checked in POLYMED.ctx.js).",
  "taxRate": [
-  25.57,
+  26.07,
   25.32,
   25.2
  ],
@@ -91,7 +92,7 @@
  "taxBuild": {
   "_note": "Engine tax rate = (tax on PBT + minorities) / PBT. ₹ crore. Minorities are negative while PendraCare makes losses.",
   "taxOnPbt": [
-   26,
+   26.5,
    25.5,
    25.2
   ],
@@ -191,5 +192,11 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_margin": "Q2FY27 EBITDA on our (Screener) basis ₹137.5 cr, 23.7% (company operating EBITDA incl. the Egyptian associate ₹139.1 cr, 24.0%); H1 ₹262.6 cr, 23.7%. Standalone guidance raised to 26-27.5% (from 25-27%) but consolidated kept at 23-25% (5-Nov call): PendraCare is loss-making at EBITDA, Citieffe and Plan 1 Health run in the mid-teens, and H1 carries UK/Brazil set-up costs. FY27E 23.7% (was 23.5%) = the H1 rate; FY28-29E unchanged at 23.8 / 24.3%.",
+ "_q2Why_interest": "Debt ₹377.1 cr at 30-Sep-2026 (₹341.6 cr at Mar-26): working-capital lines rise with the business and the subsidiaries' leases came on balance sheet under Ind AS 116 from Apr-2026 (5-Nov call). Closing debt ₹375 / 355 / 335 cr (was ₹340 / 320 / 300 cr: Citieffe repays €1.5-2 mn a year); rate 7.6% (was 7.3%; H1 finance cost ₹13.6 cr on ~₹359 cr average). Interest ₹27.7 / 27.7 / 26.2 cr (was ₹25.3 / 24.1 / 22.6 cr).",
+ "_q2Why_tax": "H1FY27 tax ₹62.3 cr on PBT before the exceptional gain of ₹233.2 cr = 26.7% (Q1 27.3%, Q2 26.1%, taking the ₹9.6 cr contingent-consideration gain as untaxed): subsidiary losses earn no tax credit. FY27E tax on PBT 26.5% (was 26%); FY28-29E and minorities unchanged.",
+ "_q2Why_exceptional": "Q2FY27 exceptional gain of ₹9.6 cr (reversal of the PendraCare contingent consideration after a CDMO project missed its earn-out milestone, 5-Nov call) is not in FY27E: forecasts carry no exceptional items.",
+ "_q2Why_otherIncome": "Rebuilt by the initiation's method on the revised path (treasury income at 6.33% on average gross cash and investments ₹55.9 / 62.4 / 71.8 cr; Egyptian associate ₹6.3 / 6.9 / 7.6 cr; grants and miscellaneous ₹10 cr; forex at 2.27% of international organic revenue ₹29.7 / 33.5 / 37.7 cr): ₹102 / 113 / 127 cr (was ₹101 / 110 / 125 cr). H1FY27 other income incl. the associate ₹55.5 cr (Q1 ₹35.0 cr, Q2 ₹20.5 cr; the presentation gives no split), excluding the ₹9.6 cr exceptional gain.",
+ "_q2Why_revenueGrowth": "Written from revenueBuild (see revenueBuild._q2Why): FY27E ₹2,295 cr (+22.41%), at the bottom of the reaffirmed ₹2,300-2,400 cr guidance; FY28-29E +13.8% / +13.26% (was +22.12 / 13.78 / 13.24%)."
 }

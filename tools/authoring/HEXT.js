@@ -7,6 +7,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'HEXT', 'research');
+// As-of guard (as in TCS.js): after a results update moves assumptions.asOf, neither re-derive the multiples nor rewrite the frozen 30-Sep text.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('HEXT: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keep = SCR.periods.map(p => /^Dec 20(1[6-9]|2[0-5])$/.test(p));
 const RL = SCR.periods.filter((_, i) => keep[i]).map(p => 'CY' + p.slice(-2)), RR = k => SCR.rows[k].filter((_, i) => keep[i]);

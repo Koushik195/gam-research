@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'APOLLOTYRE', 'research');
+// As-of guard (as in TCS.js): after a results update moves assumptions.asOf, the 30-Sep-2026 initiation text and
+// multiples stay frozen; do not resync multiples or rewrite initiation.json.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('APOLLOTYRE: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const ROOT = path.join(__dirname, '..', '..');
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'models', 'APOLLOTYRE.json'), 'utf8'));

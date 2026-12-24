@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-30",
  "_note": "GAM Research forecast drivers for Coal India (consolidated, Rs crore). Base year FY26 from Screener after COALINDIA.patch.js (stripping activity credit back in operating costs for FY25/FY26; owners' profit). Revenue is one growth path computed from the business-line build in `build` (coal sold x realisation by channel, plus other charges and other operating revenue); EBITDA margin comes from the build's EBITDA per tonne. Both are checked against the model in tools/authoring/COALINDIA.ctx.js. We do not use the engine's volume x price path because its Excel labels are vehicle-specific (engine gap). Valued on EV/EBITDA (Sep-28E), as the street does; the multiple is derived in COALINDIA.ctx.js and written here by COALINDIA.val.js.",
  "years": [
   "FY27E",
@@ -7,15 +7,15 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  7.39,
-  4.65,
-  4.66
+  11.73,
+  4.62,
+  4.62
  ],
  "_revenueWhy": "From the build. FY27E: coal sold +4.5% to 777 MT (Apr-Aug offtake +6.7% to 322.9 MT as pithead stocks were drawn down; we assume +3% for Sep-Mar against a weak H2FY26 base, below the 815 MT production target), e-auction 13% of volume (11.3% FY26, 13.4% Q1FY27), FSA price flat at Rs1,445/t (no notified increase), e-auction Rs2,380/t (+5%; premium ~43% Apr-Jul), other charges Rs675/t (Rs650 FY26, Rs682 Q1 after the Jharkhand land cess). FY28-29E: volume +3.5% a year, FSA +1%, e-auction +1%. Street FY27E revenue: PL Rs1,75,080 cr, ICICI Direct Rs1,87,298 cr.",
  "ebitdaMargin": [
-  24.28,
-  24.43,
-  24.58
+  22.85,
+  23.3,
+  23.46
  ],
  "_marginWhy": "Build EBITDA per tonne sold: Rs565 / Rs575 / Rs585 (FY24 Rs637, FY25 Rs620, FY26 Rs555 incl. the Rs2,201 cr one-off executive pay provision, i.e. ~Rs584 before it; Q1FY27 Rs609 vs Rs661). FY27E: higher e-auction volume and premium and no repeat of the pay provision, offset by diesel/explosives (+27% materials in Q1), outsourcing (+11%), inventory drawdown and a provision for the NCWA-XII wage settlement due from 1-Jul-2026 (our assumption: ~Rs2,300 cr in FY27, ~Rs3,000 cr a year after). Street: PL Rs599/t on 758 MT, ICICI Rs610/t on 800 MT.",
  "capex": [
@@ -73,7 +73,7 @@
    "ebitda": 41243
   },
   "qtyGrowth": [
-   4.5,
+   5.5,
    3.5,
    3.5
   ],
@@ -88,14 +88,14 @@
    18
   ],
   "pFsa": [
-   1445,
-   1460,
-   1475
+   1480,
+   1495,
+   1510
   ],
   "pEa": [
-   2380,
-   2400,
-   2420
+   2320,
+   2340,
+   2360
   ],
   "pWash": [
    3550,
@@ -103,9 +103,9 @@
    3690
   ],
   "otherChargesPerT": [
-   675,
-   690,
-   705
+   725,
+   740,
+   755
   ],
   "services": [
    1300,
@@ -118,16 +118,17 @@
    1000
   ],
   "ebitdaPerT": [
+   548,
    565,
-   575,
-   585
+   575
   ],
   "wageProvision": [
    2300,
    3000,
    3100
   ],
-  "_why": "E-auction premium over FSA (ex charges) ~65% FY27E vs 57% FY26 and 62% in Q1FY27 (Rs2,320 vs Rs1,435). Washed coal rises with new washeries (Bhojudih 2 MTPA from May-2026). Stripping-provision reversal declines as the old ratio-variance provision runs off (balance not disclosed: gap). wageProvision is the part of EBITDA per tonne set aside for NCWA-XII (assumption: ~10% on ~Rs30,000 cr of non-executive pay from 1-Jul-2026)."
+  "_why": "E-auction premium over FSA (ex charges) ~65% FY27E vs 57% FY26 and 62% in Q1FY27 (Rs2,320 vs Rs1,435). Washed coal rises with new washeries (Bhojudih 2 MTPA from May-2026). Stripping-provision reversal declines as the old ratio-variance provision runs off (balance not disclosed: gap). wageProvision is the part of EBITDA per tonne set aside for NCWA-XII (assumption: ~10% on ~Rs30,000 cr of non-executive pay from 1-Jul-2026).",
+  "_q2Why": "Q2FY27 (30-Oct-2026): offtake 186.34 MT (+12% YoY), H1 384.2 MT (+8%); we now assume +3% for H2 against H2FY26 (~388 MT), i.e. 784 MT (+5.5%, was +4.5%) as pithead stocks (66.6 MT at 30-Sep, -49% since March) limit further drawdown. FSA Rs1,510/t in Q2 (+3.8% YoY, grade mix; Q1 Rs1,435): Rs1,480 (was 1,445). E-auction Rs2,283/t (flat YoY, -1.5% QoQ; premium 51% vs 57%): Rs2,320 (was 2,380), FY28-29E Rs2,340/2,360. Other charges Rs724/t in Q2 and ~Rs740 in Q1 (levies, transport): Rs725 (was 675). EBITDA per tonne: H1 Rs535 (Q2 Rs456 incl. the Rs1,105 cr stripping credit); H2FY26 was ~Rs569; we take ~Rs560 for H2FY27 with the NCWA-XII wage cost and contract-mining costs (+18% YoY in Q2), so FY27E Rs548 (was 565), FY28E Rs565 (575), FY29E Rs575 (585) on a structurally lower e-auction premium (~57% vs 65%)."
  },
  "dcf": {
   "rf": 6.5,
@@ -211,5 +212,7 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "Q2FY27 revision (30-Oct-2026): build re-run with higher volume, FSA price and other charges, lower e-auction price (see build._q2Why). Revenue growth 11.73/4.62/4.62% (was 7.39/4.65/4.66).",
+ "_q2MarginWhy": "Q2FY27 revision: EBITDA per tonne Rs548/565/575 (was 565/575/585) on more levies in revenue (margin dilution), a lower e-auction premium and higher contract and wage costs: margins 22.85/23.3/23.46% (was 24.28/24.43/24.58)."
 }

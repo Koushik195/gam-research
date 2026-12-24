@@ -5,6 +5,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ETERNAL', 'research');
+// As-of guard (as in TCS.js): once a results update moves assumptions past the initiation date, leave the frozen initiation text alone.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ETERNAL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research' };
 
 const financials = {

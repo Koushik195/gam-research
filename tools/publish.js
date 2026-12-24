@@ -3,6 +3,7 @@
 // Usage:
 //   node tools/publish.js SRF --asof 2026-09-30                      (initiation as of that date)
 //   node tools/publish.js SRF --asof 2026-11-17 --type results-update --note "Q2FY27: ..."
+//        [--basis Q2FY27 --update updates/Q2FY27.json]   (quarter the update is written on; update file is look-ahead checked and snapshotted)
 //   node tools/publish.js SRF --asof ... --rating BUY --reason "..."   (override the rule; reason required)
 const fs = require('fs');
 const path = require('path');
@@ -27,12 +28,13 @@ if (fs.existsSync(authoring)) require('child_process').execFileSync(process.exec
 const M = writeModel(SYM);
 // Look-ahead check: a report frozen at its as-of date must not carry later-dated data points.
 if (asOf) {
-  const { late, monthHits } = require('./lookahead').lookahead(SYM, asOf);
+  const LA = require('./lookahead').lookahead, files = ['initiation.json'].concat(arg('update') ? [arg('update')] : []);
+  const hits = files.map(f => LA(SYM, asOf, f)), late = hits.flatMap(h => h.late), monthHits = hits.flatMap(h => h.monthHits);
   if (late.length && !rest.includes('--allow-late')) { console.error(`${SYM}: report contains dates after the as-of date ${asOf}: ${late.slice(0, 8).join(', ')}. Fix the source (or pass --allow-late if intended).`); process.exit(1); }
   // Month-name dates after the as-of month are listed for review (forward guidance is allowed).
   if (monthHits.length) console.warn(`${SYM}: ${monthHits.length} later month-dates to review with: node tools/lookahead.js ${SYM} ${asOf}`);
 }
-const ev = publish(M, { type: arg('type'), date: asOf, rating: arg('rating'), reason: arg('reason'), note: arg('note'), updateFile: arg('update') });
+const ev = publish(M, { type: arg('type'), date: asOf, rating: arg('rating'), reason: arg('reason'), note: arg('note'), updateFile: arg('update'), basisQuarter: arg('basis') });
 const M2 = writeModel(SYM); // rebuild so the model carries the new history and published rating
 console.log(`${SYM} ${ev.type} ${ev.date}: ${ev.rating} (rule ${ev.ruleRating}), target ₹${ev.tp} vs ₹${ev.price} on ${ev.priceDate} = ${ev.upside}% upside; basis ${ev.basisQuarter}; change: ${ev.change.rating}${ev.change.from ? ` from ${ev.change.from} ₹${ev.change.tpFrom}` : ''}`);
 const s = M2.coverage; if (s?.flags?.length) console.log('  flags:', s.flags.map(f => f.t).join(' | '));

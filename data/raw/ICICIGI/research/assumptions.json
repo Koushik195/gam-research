@@ -1,0 +1,136 @@
+{
+ "asOf": "2026-10-15",
+ "_note": "GAM Research forecast drivers for ICICI Lombard General Insurance (standalone, Indian GAAP: the company stays on IGAAP in FY27; Screener's history is the same basis, so no restatement is needed). Engine mapping (src/forecast.js insurer model) = the company's own combined-ratio definition: lossRatio = net incurred claims / NEP; expenseRatio = (net commission + operating expenses) / NWP; combined ratio = the sum (company 1/n CoR: 102.8% FY25, 103.4% FY26, 107.2% Q1FY27). investmentIncome = policyholders' plus shareholders' investment income (incl. realised gains); otherCosts = shareholders' account expenses. Check FY26: GWP 30,618 x 76.34% = NWP 23,375 x 95.25% = NEP 22,264; claims 71.1% = 15,829; expenses 32.27% of NWP = 7,543; underwriting result -1,108 (MOSL -1,108); investment income 4,824 on an average book of 55,965 = 8.62%; other costs 58; PBT 3,659 (company 3,659). Rs crore.",
+ "type": "insurer",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "base": {
+  "gwp": 30618,
+  "aum": 58421,
+  "netWorth": 16847,
+  "pat": 2772,
+  "shares": 49.9
+ },
+ "gwpGrowth": [
+  10.5,
+  12.5,
+  12.5
+ ],
+ "_gwpWhy": "GWP +10% in Q1FY27 (GDPI +7.5% vs industry +10.9%): motor +14%, health +24% (retail health +69.5%), commercial lines -13.8% as the company let fire business go at 'irrational' prices. FY27E +11% (MOSL +11.6%, Emkay +9.9%); +12.5% after as fire pricing stabilises and retail health compounds (Emkay +13.3%/+13.3%, MOSL +12.7% FY28E).",
+ "retention": [
+  77,
+  77.5,
+  77.5
+ ],
+ "earnedRatio": [
+  96,
+  95,
+  95
+ ],
+ "_retentionWhy": "NWP/GWP 76.3% FY26, 74.5% Q1FY27 (seasonal), 78.6% in Emkay's FY27-29E; NEP/NWP 95.3% FY26, 95.1% in MOSL's FY27-28E.",
+ "lossRatio": [
+  72.5,
+  71.3,
+  70.8
+ ],
+ "expenseRatio": [
+  32.3,
+  32,
+  31.8
+ ],
+ "_ratioWhy": "Claims ratio 70.6% FY25, 71.1% FY26, 76.4% Q1FY27 (73.0% Q1FY26) including two fire losses (Rs63 cr, 1.0 pt of CoR) and the Rs165 cr motor TP reserve after the Supreme Court ruling (2.8 pts): ~72.6% before them, against 73.0% a year earlier. The two items are ~0.9 pt of FY27E NEP, so FY27E 72.2% (an underlying ~71.3%, as FY26, plus the one-offs), with no TP tariff hike; 71.3% / 70.8% after (Emkay 72.7/71.6/71.2; MOSL 71.4/70.4). Expenses (commission + opex) / NWP 32.2% FY25, 32.3% FY26, 30.8% Q1FY27; we assume 32.0% easing 0.2 pt a year. Combined ratio 104.2% / 103.1% / 102.4% (Emkay 104.5/102.6/101.2; MOSL 103.3/102.2; HSIE 106/104).",
+ "floatToNwp": 1.779,
+ "_floatWhy": "Investment book Rs58,421 cr at Mar-2026 less net worth Rs16,847 cr = Rs41,574 cr of float = 1.779 x FY26 NWP (1.72x at Mar-2025).",
+ "investmentYield": [
+  8.7,
+  8.3,
+  8.3
+ ],
+ "_yieldWhy": "Investment income (incl. realised gains) / average book 8.3% FY25, 8.6% FY26; Q1FY27 Rs1,174 cr = 7.9% annualised as realised gains halved (Rs183 cr vs Rs380 cr). FY27E 8.2% (Q1 plus ~8.3% for the rest of the year); 8.3% after (Emkay PH yield 8.3-8.4%, SH 7.8%).",
+ "otherCosts": [
+  75,
+  85,
+  95
+ ],
+ "_otherWhy": "Shareholders' account expenses Rs58 cr FY26 (Rs98 cr FY25); MOSL Rs106 cr FY27E. We use Rs75-95 cr.",
+ "taxRate": 24.5,
+ "payout": [
+  25,
+  25,
+  25
+ ],
+ "_payoutWhy": "DPS Rs13.50 for FY26 (Rs12.50 FY25), ~24% of EPS; solvency 2.71x at Jun-2026 vs the 1.5x minimum.",
+ "valuation": {
+  "method": "residual-income",
+  "basis": "IGAAP",
+  "rf": 6.5,
+  "beta": 0.9,
+  "erp": 6,
+  "sustainableRoe": 17.5,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "peYear": "FY28E",
+  "_why": "Cost of equity 11.9% (6.5% + 0.9 x 6%), as for Star Health (Emkay uses 12.0%). ROE 17.2% FY24, 19.1% FY25, 17.8% FY26; 9.6% in Q1FY27 (13.6% before the one-offs). Sustainable 17.5%: the FY24-26 average less a little for weaker motor and fire pricing.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 28.5,
+      "bull": 32.5,
+      "bear": 25.5
+     },
+     "why": "The street's method (MOSL 25x FY28E EPS, 29-Sep-2026; Nuvama 25x FY27E; Emkay residual earnings = 29.3x FY28E). House rule: own one-year-forward P/E since 1-Apr-2021 (57 house points, Screener IGAAP EPS history + our forecasts, no trough years), median 32.9x, x the insurer set's P/E move over the same window (Star Health, GIC Re, SBI Life: median -13.0%; set note at the top of STARHEALTH.ctx.js) = 28.6x, rounded to 28.5x. Bull / bear = own 75th / 25th percentile (37.3x / 29.1x) x the same move."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Intrinsic value on book and a 17.5% sustainable ROE (Emkay values ICICI Lombard on an economic-value-added / residual-earnings model)."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "gwpGrowthDelta": 2,
+   "combinedRatioDelta": -1.5,
+   "sustainableRoe": 19.5,
+   "narrative": "A motor TP tariff hike lands in FY28, fire pricing recovers and retail health keeps gaining share: combined ratio ~101-102% and ROE back near 19%; the market pays the upper part of ICICI Lombard's range again."
+  },
+  "bear": {
+   "label": "Bear",
+   "gwpGrowthDelta": -3,
+   "combinedRatioDelta": 1.5,
+   "sustainableRoe": 15.5,
+   "narrative": "No TP tariff hike, more court-driven reserving, commercial-line price war and health claims inflation keep the combined ratio near 104-105%; ROE stays at ~15% and the de-rating continues."
+  }
+ },
+ "_q2GwpWhy": "Q2FY27 (14-Oct-2026): GWP ~Rs7,700 cr, +9% YoY (MOSL); GDPI Rs6,790 cr, +3.0% (industry +7%) as crop and mass health were let go, +13.9% excluding them (industry +13.2%); fire -21.2%. H1 GWP ~+10%. FY27E trimmed to +10.5% (was +11%); FY28-29E unchanged (retail health +64%, motor new-vehicle +38.5%, fire base effect from H2).",
+ "_q2EarnedWhy": "NEP Rs6,652 cr, +17.7% YoY against GWP +9%: the 1/n unwind on long-term policies and lower reinsurance cession lift earned premium. FY27E NEP/NWP 96% (was 95%); FY28-29E unchanged.",
+ "_q2RatioWhy": "Q2 claims ratio 72.7% (Q2FY26 72.1%; our path 72.3%) with Rs118 cr of catastrophe losses (0.5 pt of FY27E NEP) and group health at 97.9%; motor 61.7% was better. FY27E claims 72.5% (was 72.2%). Commission 20.4% (+140 bp YoY, richer retail mix) and opex 13.9%: (commission + opex) / NWP 34.3% in Q2 vs 30.8% in Q1. FY27E 32.3% (was 32.0%), FY28-29E 32.0% / 31.8% (was 31.8% / 31.6%). Combined ratio ~104.8% / 103.3% / 102.6%.",
+ "_q2YieldWhy": "Q2 investment income ~Rs1,600 cr (+28% YoY) on a Rs64,332 cr book, with realised gains Rs453 cr (Q2FY26 Rs236 cr) helped by the NSE stake dilution: H1 Rs2,774 cr. H2 at ~8.3% on the larger book gives FY27E ~8.7% (was 8.2%). FY28-29E unchanged at 8.3%: the Q2 gains are not recurring."
+}

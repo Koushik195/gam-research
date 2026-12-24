@@ -4,6 +4,8 @@
 // (PPLPHARMA.research.js + part2-6, shared PPLPHARMA.ctx.js) adds the research chapters, cover, rating and statement notes.
 // PPLPHARMA.sotp.js first syncs the sum of the parts into assumptions.json as an implied EV/EBITDA on Sep-28E EBITDA.
 // Usage: node tools/authoring/PPLPHARMA.js
+// As-of guard (added with the Q2FY27 update): once assumptions move past 30-Sep-2026 the initiation text is frozen.
+if (JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'PPLPHARMA', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('PPLPHARMA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const { fs, path, RD, A, b, ix, RR, n0, n1, sum, SRC, FY } = require('./PPLPHARMA.base');
 
 const financials = {

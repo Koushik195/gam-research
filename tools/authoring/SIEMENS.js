@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'SIEMENS', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'SIEMENS.json');
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SIEMENS: model is past the initiation as-of; initiation.json and the multiples left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./SIEMENS.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js SIEMENS, then this script again.'); process.exit(0); }
 const MOD = JSON.parse(fs.readFileSync(MP, 'utf8'));
 const CO = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));

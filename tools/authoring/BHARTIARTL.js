@@ -95,6 +95,9 @@ const statements = {
 module.exports = { financials, capital, balance, ownershipBase, statements, RD };
 
 if (require.main === module) {
+  // As-of guard (as in TCS.js): after a results update moves assumptions.asOf, leave the 30-Sep initiation text and the
+  // update's assumptions (stake marks, net debt) alone; tools/publish.js runs this script on every publish.
+  if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('BHARTIARTL: model is past the initiation as-of; initiation.json and assumptions.json left unchanged (frozen text).'); process.exit(0); }
   require('./BHARTIARTL.sync').syncAll();
   const B = fs.existsSync(path.join(__dirname, 'BHARTIARTL.research.js')) ? require('./BHARTIARTL.research') : null;
   const report = {

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-05",
  "_note": "GAM Research forecast drivers for Zydus Lifesciences (consolidated, Rs crore). Zydus reports three segments (Pharmaceuticals, Consumer Products = Zydus Wellness, Medical Technologies = mainly Amplitude Surgical) and discloses revenue by business; it does not disclose EBITDA by business, so the engine runs on one revenue-growth path and a consolidated EBITDA margin (company basis: EBITDA includes the forex gains Zydus books inside other expenses, Rs1,280 cr in FY26 and Rs57 cr in Q1FY27). The business-line build (US$ North America x Rs/$, India formulations, international markets, APIs, alliances, Consumer Wellness, MedTech, other operating revenue) is in `businessLines` and is checked against model revenue in tools/authoring/ZYDUSLIFE.ctx.js. Profit is attributable to owners (ZYDUSLIFE.patch.js puts Screener's Net Profit on the 'Profit for EPS' basis); the tax line carries tax plus the 42.41% minority in Zydus Wellness, net of the tax-free JV share (built in `taxBuild`). Engine workarounds: (1) the Mirabegron licence fee (US$75 mn prepaid on 10-Feb-2026, amortised over 19 months to Sep-2027) is reported inside D&A; the engine has one depreciation rate, so the licence amortisation is carried as a negative item inside other income (`otherIncomeBuild`), and reported-basis D&A = engine depreciation + licence amortisation; (2) the Rs1,100 cr buyback of Jun-2026 (8,730,158 shares at Rs1,260) is carried as part of the FY27E payout (the engine has no buyback line), and the per-share target uses the post-buyback count of 99.75 cr shares through an implied multiple written by tools/authoring/ZYDUSLIFE.mult.js; (3) the Assertio acquisition (US$166.4 mn, completed 16-Jun-2026) is carried in FY27E capex because the engine has no acquisitions line; its purchase price is mostly intangibles that are amortised like capex. Valued on P/E on Sep-28E EPS, as the street does.",
  "years": [
   "FY27E",
@@ -7,15 +7,15 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  17.825,
-  8.651,
-  10.261
+  19.484,
+  8.686,
+  10.276
  ],
  "_revenueWhy": "Sum of the business-line build (`businessLines`): FY26 revenue from operations Rs27,148 cr = North America Rs11,682 cr (US$1,323 mn) + India formulations Rs6,574 cr + international markets Rs3,070 cr + APIs Rs641 cr + alliances Rs59 cr + Consumer Wellness Rs3,913 cr + MedTech Rs780 cr + other operating revenue Rs429 cr (Q4FY26 presentation; FY26 business-wise sales Rs267,197 mn). FY27E +17.8% to Rs31,987 cr (Q1FY27 +22%; management guided 'high teens' in May-2026 and 'strong double-digit' in Aug-2026; PL Rs32,207 cr, MOSL Rs32,242 cr). About 6 points of FY27E growth are acquisitions annualising (Comfort Click from 29-Aug-2025, Amplitude from 29-Jul-2025, Assertio from Q2FY27) and ~4 points the weaker rupee (FY26 average Rs88.3/US$, Rs95.81 on 30-Sep-2026). FY28E +8.7% (gMirabegron erosion, Saroglitazar launch year, no acquisitions annualising) and FY29E +10.3% (Saroglitazar and biosimilars ramping).",
  "ebitdaMargin": [
   24,
-  23.5,
-  24.5
+  23,
+  24
  ],
  "_marginWhy": "Company-basis EBITDA margin (= Screener operating profit; includes forex gains booked in other expenses). History: 27.5% FY24, 30.4% FY25, 31.2% FY26 (26.8% excluding Rs1,198 cr of operating forex gains), 24.1% in Q1FY27 (23.4% excluding the Rs57 cr forex gain). The step down is gRevlimid's end (volume-limited exclusivity; Zydus's sales were 'very little' in Q3FY26 and nil from Q4FY26), lower-margin acquired businesses (Comfort Click, Amplitude), the Mirabegron per-unit licence fee (in cost of goods until Sep-2027) and Saroglitazar pre-launch spending (~US$70 mn in FY27, mostly H2). FY27E 24.0%: management guides '~24%' including Saroglitazar (11-Aug-2026); other expenses ex-R&D at Rs1,900-2,000 cr a quarter; R&D ~8% of revenue. FY28E 23.5%: the Saroglitazar launch year (US launch targeted Apr-2027; 'the first 2 years will be a build-out phase') and more generic competition in Mirabegron, partly offset by India/EM mix and a full year of Rolvedon. FY29E 24.5%: Saroglitazar and specialty revenue scaling (management aims for 28-30% 'as we move closer to the 5-year period'). Street: FY27E 23.8% (PL, ex-forex), 24.2% (MOSL); FY28E 24.1% (PL), 23.4% (MOSL), 22.8% (JM).",
  "capex": [
@@ -33,26 +33,26 @@
  ],
  "_treasuryWhy": "Zydus is a net borrower (net debt Rs4,305 cr at Mar-26 and Rs5,904 cr at Jun-26, company basis), so the engine's treasury line is negative and earns nothing; treasury interest is built explicitly in `otherIncomeBuild` from the gross cash and investments Zydus still holds (Rs7,464 cr at Mar-26: current investments Rs5,776 cr, cash Rs855 cr, bank balances Rs561 cr and other liquid holdings) and interest cost is entered separately. Screener's net cash (Rs-3,539 cr at Mar-26) differs from the company's net debt because it adds the JV stakes (Rs1,167 cr, equity method) and deducts lease liabilities (Rs727 cr).",
  "otherIncome": [
-  82,
-  273,
-  480
+  152,
+  298,
+  495
  ],
  "_otherIncomeWhy": "Built in `otherIncomeBuild` from sourced parts: treasury and other income Rs400 / 380 / 360 cr + share of JV profit (Zydus Takeda, Bayer Zydus; tax-paid) Rs100 / 110 / 120 cr - Mirabegron licence amortisation Rs418 / 187 / 0 cr (engine workaround). Before the licence item: Rs500 / 490 / 480 cr against Rs607 cr in FY26 (other income Rs509.5 cr + JV Rs97.1 cr, AR FY26 notes 4 and 34) and Rs561 cr in the twelve months to Jun-26 as filed (other income Rs460.7 cr + JV Rs100.5 cr). The gap to FY26 is the smaller treasury after Rs7,000+ cr of acquisitions and the buyback: FY26 included a swap gain of Rs38 cr and fair-value gains of Rs29 cr, which we do not repeat. Exceptional items (Screener nets them into other income: Rs-516.6 cr in FY26, Rs-18.2 cr in Q1FY27) are not forecast.",
  "interest": [
-  620,
-  470,
-  360
+  690,
+  520,
+  400
  ],
  "_interestLabel": "Finance cost (term and short-term loans, leases, unwinding of acquisition contingent consideration)",
  "_interestWhy": "FY26 Rs438.9 cr (interest Rs365 cr: term loans Rs156 cr, short-term loans Rs172 cr, leases Rs5 cr, others Rs31 cr; unwinding of contingent consideration on LiqMeds and other deals Rs63 cr; other Rs11 cr, AR FY26 note 39). Q1FY27 Rs156 cr (Rs624 cr annualised) after the Assertio purchase and the buyback lifted net debt to Rs5,904 cr. Net debt falls with free cash flow (management is 'comfortable around 1x net debt to EBITDA' and plans only bolt-on deals), so FY28-29E fall to Rs520 / 430 cr. Checked against the engine's net-debt path in ZYDUSLIFE.ctx.js.",
  "taxRate": [
-  27.13,
-  26.91,
-  26.91
+  27.41,
+  27.19,
+  26.81
  ],
  "_taxWhy": "Tax plus minorities (engine workaround: no minority line), net of the JV share, which is already after tax. Built in `taxBuild`: tax at 25.5% / 25% / 25% of PBT excluding the JV share (FY26 22.3% before exceptional items; Q1FY27 27.1% with a UK tax disallowance; FY25 23.4%) plus the 42.41% minority in Zydus Wellness (Rs83.5 cr in FY26, Rs50.4 cr in Q1FY27; GAM estimates Rs110 / 140 / 170 cr on Zydus Wellness PAT of Rs260 / 330 / 400 cr). Checked each year in ZYDUSLIFE.ctx.js.",
  "payout": [
-  31.8,
+  31.1,
   15,
   15
  ],
@@ -74,7 +74,7 @@
    "revenue": 27148
   },
   "naUsdGrowth": [
-   2.5,
+   3.5,
    3,
    7
   ],
@@ -84,12 +84,12 @@
    99.5
   ],
   "indiaGrowth": [
-   15,
+   17,
    12,
    11
   ],
   "imGrowth": [
-   22,
+   28,
    14,
    12
   ],
@@ -104,12 +104,12 @@
    0
   ],
   "consumerGrowth": [
-   32,
+   34,
    12,
    12
   ],
   "medtechGrowth": [
-   54,
+   45,
    10,
    10
   ],
@@ -118,19 +118,20 @@
    500,
    500
   ],
-  "_why": "North America (US$): Q1FY27 US$327 mn (-12% YoY in constant currency after gRevlimid; +1.5% QoQ); management guides a US$300-310 mn base plus launches and 'around single-digit growth' for FY27 (May and Aug-2026 calls). FY27E +2.5% to US$1,356 mn: Rolvedon (Assertio) US$15-20 mn a quarter from Q2, Nufymco (ranibizumab), 30-40 launches, against gMirabegron competition. FY28E +3% (Saroglitazar launch Apr-2027 with little first-year revenue, a full year of Rolvedon, palbociclib; more Mirabegron erosion) and FY29E +7% (Saroglitazar year two, PBC peak sales guided at US$200-300 mn; first biosimilars). Rs/US$: 95.6 (Q1FY27 average ~94.7; 95.81 on 30-Sep-2026), then ~2% a year weaker. India formulations: Q1FY27 +19.5%; guidance mid-teens, 300-500bp above the market (IPM +10.7% in Aug-2026); +15% / +12% / +11%. International markets: +40% in FY26, +34% in Q1FY27 (Europe, UK, new EMs, weaker rupee); +22% / +14% / +12%. Consumer Wellness: FY26 had seven months of Comfort Click (Rs1,186 cr; Rs1,890 cr for a full year); domestic +5% in Q1FY27; 'double-digit growth' guided: +32% / +12% / +12%. MedTech: FY26 had eight months of Amplitude (Rs772 cr; Rs1,158 cr for a full year); Q1FY27 Rs283 cr: +54% / +10% / +10%. APIs +8% / +6% / +6%. Other operating revenue (export incentives, licence and milestone income): Rs429 cr in FY26, Rs215 cr in Q1FY27; Rs600 / 500 / 500 cr."
+  "_why": "North America (US$): Q1FY27 US$327 mn (-12% YoY in constant currency after gRevlimid; +1.5% QoQ); management guides a US$300-310 mn base plus launches and 'around single-digit growth' for FY27 (May and Aug-2026 calls). FY27E +2.5% to US$1,356 mn: Rolvedon (Assertio) US$15-20 mn a quarter from Q2, Nufymco (ranibizumab), 30-40 launches, against gMirabegron competition. FY28E +3% (Saroglitazar launch Apr-2027 with little first-year revenue, a full year of Rolvedon, palbociclib; more Mirabegron erosion) and FY29E +7% (Saroglitazar year two, PBC peak sales guided at US$200-300 mn; first biosimilars). Rs/US$: 95.6 (Q1FY27 average ~94.7; 95.81 on 30-Sep-2026), then ~2% a year weaker. India formulations: Q1FY27 +19.5%; guidance mid-teens, 300-500bp above the market (IPM +10.7% in Aug-2026); +15% / +12% / +11%. International markets: +40% in FY26, +34% in Q1FY27 (Europe, UK, new EMs, weaker rupee); +22% / +14% / +12%. Consumer Wellness: FY26 had seven months of Comfort Click (Rs1,186 cr; Rs1,890 cr for a full year); domestic +5% in Q1FY27; 'double-digit growth' guided: +32% / +12% / +12%. MedTech: FY26 had eight months of Amplitude (Rs772 cr; Rs1,158 cr for a full year); Q1FY27 Rs283 cr: +54% / +10% / +10%. APIs +8% / +6% / +6%. Other operating revenue (export incentives, licence and milestone income): Rs429 cr in FY26, Rs215 cr in Q1FY27; Rs600 / 500 / 500 cr.",
+  "_q2Why": "Q2FY27 (4-Nov-2026): North America US$347 mn (+7% QoQ; Q1 US$327 mn) on base-business volume, five launches and Rolvedon (specialty 16% of US sales, +550bp QoQ); Riociguat (first generic, launched Oct-2026) adds from Q3 and management expects the base to hold \"at least for the next 2 quarters\" with gMirabegron erosion \"factored in\". FY27E US$ growth 3.5% (was 2.5%; H2 ~US$347 mn a quarter), within the single-digit constant-currency guidance. India +18.3% YoY (H1 ~19-20%; outgrowing the IPM by 200-400bp on a 10-11% market): FY27E 17% (was 15%). International markets +33% YoY (H1 ~33%): 28% (was 22%). Consumer Wellness +76% (Comfort Click in the base for one month only; domestic +29%): 34% (was 32%). MedTech Rs220 cr (seasonally lean European summer; H1 Rs503 cr): 45% (was 54%). FY28-29E growth rates unchanged."
  },
  "otherIncomeBuild": {
   "_note": "Engine 'other income' = treasury and other + JV share - Mirabegron licence amortisation (Rs crore).",
   "treasury": [
-   400,
-   350,
+   450,
+   360,
    360
   ],
   "jv": [
-   100,
-   110,
-   120
+   120,
+   125,
+   135
   ],
   "licenceAmort": [
    418,
@@ -161,14 +162,14 @@
  "taxBuild": {
   "_note": "Engine tax rate = (tax on PBT ex-JV + minorities) / PBT incl. JV. Rs crore.",
   "taxOnPbtExJv": [
+   26.5,
    25.5,
-   25,
    25
   ],
   "minorities": [
-   110,
-   140,
-   170
+   80,
+   130,
+   165
   ],
   "zwPat": [
    260,
@@ -266,5 +267,10 @@
    "bear": 13.5,
    "_note": "Derived P/E on EPS per post-buyback share (99.75 cr); pe.multiple is the same value restated on the engine EPS (100.62 cr shares)."
   }
- }
+ },
+ "_q2RevenueWhy": "Q2FY27 revenue Rs7,910 cr (+29% YoY, -1.3% QoQ), H1 Rs15,927 cr (+25%). The business-line build (see businessLines._q2Why) now gives FY27E +19.5% (was +17.8%), FY28E +8.7% and FY29E +10.3%; H2FY27E ~Rs8,250 cr a quarter (Riociguat, stable Rolvedon, seasonal Consumer Wellness).",
+ "_q2MarginWhy": "Q2FY27 EBITDA margin 24.0% (Q1 24.1%), including Rs137 cr of operating forex gains and ~Rs115-120 cr of Saroglitazar commercial spend (management: +150bp before it). FY27E 24.0% unchanged: management \"maintain[s] that guidance of 24% EBITDA margin for the full year\" and expects H2 similar to H1 (Riociguat offset by more Saroglitazar spend). FY28E 23.0% (was 23.5%) and FY29E 24.0% (was 24.5%): the call set Saroglitazar commercial spend at \"around $100 million every year\" (~Rs975 cr, ~2.8% of revenue) from a March-2027 launch, with \"not any meaningful revenue\" in FY28 and revenue \"mostly starting from FY29, but more realistically FY30\" (10-12% patient share by FY30); we had assumed a launch in Apr-2027 with revenue building from FY28. Palbociclib (Sep/Oct-2027, six-month exclusivity) partly offsets in H2FY28.",
+ "_q2InterestWhy": "Finance cost Rs187 cr in Q2FY27 (Q1 Rs156 cr) after the Assertio purchase and buyback; net debt fell to Rs5,200 cr at Sep-26 (Rs5,900 cr at Jun-26; 0.62x EBITDA). FY27E Rs690 cr (was Rs620 cr), FY28-29E Rs520 / 400 cr (was 470 / 360) as debt is repaid from free cash flow.",
+ "_q2OtherIncomeWhy": "Q2FY27 other income Rs130 cr and JV share Rs27.5 cr (H1: Rs236 cr and Rs65 cr). Treasury and other FY27E Rs450 cr (was Rs400 cr), JV Rs120 / 125 / 135 cr (was 100 / 110 / 120); Mirabegron licence amortisation unchanged (engine workaround). Engine other income = treasury + JV - licence amortisation.",
+ "_q2TaxWhy": "Tax was 27.1% of PBT excluding the JV share in both Q1 and Q2FY27 (UK tax disallowance); FY27E 26.5% (was 25.5%), FY28E 25.5% (was 25%). Minorities Rs50.4 cr in Q1 and Rs2.2 cr in Q2 (Zydus Wellness off-season and Comfort Click interest/amortisation): Rs80 / 130 / 165 cr (was 110 / 140 / 170). Engine tax rate refitted from the built PBT."
 }

@@ -6,6 +6,8 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'AIAENG', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'AIAENG.json');
+// As-of guard (TCS.js precedent): once a results update moves assumptions.asOf past the initiation, initiation.json stays as published.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('AIAENG: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./AIAENG.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js AIAENG, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

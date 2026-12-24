@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-03",
  "_note": "GAM Research forecast drivers for Wockhardt (consolidated, Rs crore; profit attributable to owners, see tools/authoring/WOCKPHARMA.patch.js). One reported segment, so the engine runs one revenue-growth path and one EBITDA-margin path; the build by region and the separate Zaynich line sit in `businessLines` (WOCKPHARMA.ctx.js checks they sum to model revenue and EBITDA). Forecasts carry no exceptional items and no minorities (14.15% of Wockhardt Bio AG; FY26 minorities absorbed Rs14 cr of losses). Valued on P/E on Sep-28E EPS (no broker note standing on 30-Sep-2026 discloses a method; P/E is the house and sector yardstick), multiple from Wockhardt's own forward P/E since the earnings break (1-Oct-2025) x the nine pharma peers' move over the same window (PLAYBOOK §7c turnaround rule).",
  "years": [
   "FY27E",
@@ -7,8 +7,8 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  15.06,
-  15.94,
+  14.99,
+  16.72,
   16.33
  ],
  "_revenueWhy": "Built by region (businessLines; the script checks the sum). FY26 base Rs3,373 cr = UK Rs1,318 cr (GBP 111mn) + Ireland/Europe Rs357 cr (EUR 35mn) + India branded Rs523 cr + India others Rs217 cr + emerging markets Rs958 cr. FY27E Rs3,881 cr (+15.1%): UK GBP 114mn at Rs126 (Q1FY27 GBP 27mn, flat in sterling; Rs127/GBP), Europe EUR 40mn at Rs110 (Q1 EUR 11mn, Ireland +28%), India branded +16% (Q1 +21%; Emrok +29%, Miqnaf, diabetes, regenerative derma), India others Rs205 cr (FY26 Rs217 cr, Q1 Rs46 cr, falling), emerging markets +22% (Q1 +64% on insulin; FY26 +35%; tender-driven and lumpy, Q4FY26 Rs320 cr vs Q1FY27 Rs263 cr), Zaynich Rs24 cr (India launch Dec-26/Jan-27, US stocking from early 2027). FY28E +16.0% (base +10.4%, Zaynich Rs243 cr) and FY29E +16.3% (base +9.5%, Zaynich Rs575 cr): biosimilars doubling in 24-36 months (management) drives emerging markets +18% / +15%; UK +3-4% in sterling. Management's press-reported ambition of Rs6,000 cr by FY28 is well above our Rs4,500 cr.",
@@ -23,7 +23,7 @@
    "zaynich": 0
   },
   "ukGbpMn": [
-   114,
+   112,
    118,
    122
   ],
@@ -44,12 +44,12 @@
   ],
   "growth": {
    "indiaBranded": [
-    16,
+    13,
     14,
     13
    ],
    "em": [
-    22,
+    26,
     18,
     15
    ]
@@ -89,16 +89,16 @@
     22.3
    ],
    "zaynichEbitda": [
-    -60,
-    -45,
-    100
+    -100,
+    -70,
+    80
    ]
   }
  },
  "ebitdaMargin": [
-  19.62,
-  19.62,
-  21.76
+  18.59,
+  19.08,
+  21.38
  ],
  "_marginWhy": "19.62% / 19.62% / 21.76% = the base business (21.3% / 21.8% / 22.3%) and Zaynich (-Rs60 / -45 / +100 cr), see businessLines.margin. Reported EBITDA keeps excluding most R&D because NCE development is capitalised (FY26: ~10% of revenue spent, 3.6% expensed); the cost returns as amortisation (depreciation line). Each 1pp of FY28E margin is ~Rs45 cr of EBITDA, ~10% of FY28E EPS.",
  "capex": [
@@ -123,7 +123,7 @@
  ],
  "_treasuryWhy": "The engine applies the yield only to positive net cash; the model's net cash stays negative (net debt ~Rs1.6-1.9k cr) in all three years, so treasury income is entered in otherIncome on gross liquid funds instead.",
  "otherIncome": [
-  74,
+  70,
   60,
   62
  ],
@@ -136,7 +136,7 @@
  "_interestLabel": "Finance cost + Zaynich amortisation (engine workaround)",
  "_interestWhy": "Finance cost Rs205 / 190 / 175 cr plus Zaynich amortisation Rs22 / 88 / 88 cr (see zaynichAmortisation). Finance cost: FY26 Rs213 cr (leases Rs11 cr); Q1FY27 Rs52 cr; external repayments of Rs171 cr (FY27) and Rs198 cr (FY28) per ICRA plus some reduction of ~Rs950 cr of promoter loans (5.9-12.3%). Refinancing at the improved A- rating is upside.",
  "taxRate": [
-  12,
+  8,
   18,
   22
  ],
@@ -238,5 +238,12 @@
   205,
   190,
   175
- ]
+ ],
+ "_q2Why": {
+  "revenue": "Q2FY27 (2-Nov-2026): revenue Rs969 cr (+24% YoY), H1 Rs1,898 cr (+25%). Emerging markets Rs310 cr (+52%), H1 Rs574 cr (+54%) on biosimilars (EM biotech ~+110% in H1): FY27E EM growth raised to 26% from 22% (implies H2 +8% YoY against the Rs585 cr H2FY26 base, which held the Q4FY26 tender peak). India branded Rs146 cr, +8% (H1 +14%): FY27E cut to 13% from 16%. UK GBP 28mn (+4%), H1 GBP 55mn: FY27E GBP 112mn (was 114). Europe, India others, Zaynich revenue and FY28-29E unchanged.",
+  "margin": "Q2 EBITDA Rs165 cr company basis (17.0%), Rs173 cr on Screener's basis (17.9%), after Rs36 cr of pre-launch Zaynich expenses (H1 Rs45 cr; company: EBITDA ex these Rs201 cr Q2, Rs398 cr H1). The base business ran at ~21.6% on Screener's basis, in line with our 21.3%, which we keep. Zaynich EBITDA FY27E -Rs100 cr (was -60: costs are already ~Rs36 cr a quarter before launch), FY28E -Rs70 cr (was -45) and FY29E +Rs80 cr (was +100): the cost base is higher than we assumed; revenue path unchanged.",
+  "otherIncome": "FY27E Rs70 cr (was 74): H1 Rs42 cr (Q2 Rs11 cr) plus the recurring ~Rs14 cr a quarter.",
+  "tax": "FY27E 8% (was 12%): H1 tax ~Rs9 cr on PBT Rs189 cr (~5%; Q2 ~0%) as losses in Wockhardt Bio AG and deferred tax assets shelter the profitable standalone. FY28-29E unchanged.",
+  "valuation": "Method and multiple unchanged (78x P/E on Sep-28E EPS): one quarter does not change the turnaround evidence the multiple rests on; target moves only with earnings."
+ }
 }

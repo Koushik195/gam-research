@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-26",
  "_note": "GAM Research forecast drivers for Dr. Reddy's Laboratories (consolidated, Ind AS basis as on Screener, Rs crore). The company reports and guides on IFRS; the business-line build uses IFRS segment revenue plus a reconciliation line to Ind AS revenue (Rs107 cr in FY26). The engine runs on one revenue path and one EBITDA margin on Screener's basis (Ind AS operating profit: excludes other income, i.e. interest, mutual-fund gains, forex and divestment gains, and is after impairments; FY26 19.2% vs 22.8% IFRS EBITDA). Profit is attributable to equity holders (DRREDDY.patch.js); the tax line carries tax less the minority's share of losses in the Nestle nutraceutical JV (built in `taxBuild`). Other income is built in `otherIncomeBuild`: treasury income at 6.5% on gross yield-earning cash (the engine applies the yield to its opening net cash; the yield on the gross borrowings held as cash, plus forex, recurring miscellaneous income and the JV share, sit in `otherIncome`). Valued on P/E on Sep-28E EPS, as the street does.",
  "years": [
   "FY27E",
@@ -7,19 +7,19 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  4.1715,
-  11.8209,
-  9.9864
+  4.4175,
+  10.3764,
+  9.6323
  ],
  "_revenueWhy": "Sum of the business-line build (`businessLines`), checked against model revenue in tools/authoring/DRREDDY.ctx.js. FY26 IFRS revenue Rs33,593 cr (NA Rs11,374 cr after the Rs453 cr lenalidomide SSA, Europe Rs5,550 cr, India Rs6,219 cr, EM Rs6,761 cr, PSAI Rs3,477 cr, others Rs213 cr; ar26 table 1) + Rs107 cr to Ind AS Rs33,700 cr. FY27E +4.2% to Rs35,106 cr: Q1FY27 Rs8,100 cr (Ind AS, -5.5% YoY) is the trough; bosutinib and sugammadex first-to-market launches from Q2, semaglutide back from Nov-2026 (6-7 mn pens guided Nov-Mar; we assume ~5 mn, ~Rs1,500 cr across segments), India +15%, EM +17% with a weaker rupee. Street FY27E: MOSL Rs34,653 cr, PL Rs34,505 cr, Elara Rs35,371 cr, Emkay Rs35,288 cr, ICICI Direct Rs34,335 cr (Ind AS). FY28E +11.8%: a full year of semaglutide (~Rs2,450 cr), abatacept's first year in the US (~US$80 mn), India +12%; FY29E +10.0%: abatacept US$180 mn incl. the SC launch (Feb/Mar-2028), semaglutide price erosion offset by volume.",
  "ebitdaMargin": [
-  16,
-  19,
-  20
+  17.3,
+  20,
+  20.5
  ],
  "_marginWhy": "Screener basis (Ind AS operating profit, excludes other income, after impairments). History: 23.0% FY23, 28.3% FY24, 26.2% FY25, 19.2% FY26 (22.4% before the SSA, VAT, labour-code and impairment items), 4.7% in Q4FY26 (14.7% before them), 10.6% in Q1FY27 (13.6% before the Rs240 cr semaglutide provision; ~1 point of Middle East freight and solvent costs). Management's 'neighbourhood of 20%' is IFRS EBITDA, which also includes other operating income and forex (about 1.5-2 points more than our basis) and ignores the Q1 provision. FY27E 16.0%: Q1 10.6% actual, then a 15-16% base with bosutinib exclusivity in Q2-Q3 and semaglutide's high contribution in Q3-Q4 (ICICI Direct Ind AS FY27E 16.3%; Elara IFRS 15.8%, MOSL 16.0%, PL 17.3%, Emkay 17.8%). FY28E 19.0% (~20.5% IFRS): base ~15% plus semaglutide (~Rs1,450 cr contribution) and abatacept (~Rs430 cr) with SG&A flat in nominal terms (management: 'gap of 10-12%' between sales and cost growth); street IFRS 17.4% (Elara) to 21.6% (MOSL). FY29E 20.0%: abatacept scales; semaglutide prices fall as competitors enter.",
  "capex": [
-  1800,
+  1650,
   1800,
   1800
  ],
@@ -37,7 +37,7 @@
  ],
  "_treasuryWhy": "FY26 interest income Rs373 cr + fair-value gains on mutual funds Rs236 cr = Rs609 cr on ~Rs8,400 cr of average gross cash and investments (7.2%; ar26 note 2.16); we use 6.5% (Indian short-term rates lower in 2026; part of the cash is in foreign-currency deposits). The engine applies it to its opening net cash; the same 6.5% on the cash that is funded by borrowings is in `otherIncome` (see `otherIncomeBuild`).",
  "otherIncome": [
-  766,
+  616,
   696,
   696
  ],
@@ -78,7 +78,7 @@
    "revenueIndas": 33700.2
   },
   "naUsdMn": [
-   1060,
+   1095,
    1200,
    1300
   ],
@@ -88,27 +88,27 @@
    99.5
   ],
   "europeGrowth": [
-   9,
-   8,
-   8
+   2,
+   6,
+   6
   ],
   "indiaGrowth": [
-   15,
+   16,
    12,
    12
   ],
   "emGrowth": [
-   17,
+   22,
    12,
    10
   ],
   "psaiGrowth": [
-   5,
-   8,
-   8
+   -2,
+   6,
+   7
   ],
   "others": [
-   100,
+   80,
    100,
    100
   ],
@@ -143,7 +143,7 @@
    411
   ],
   "forex": [
-   150,
+   0,
    80,
    80
   ],
@@ -225,7 +225,7 @@
      ],
      "multiple": {
       "base": 21,
-      "bull": 25.5,
+      "bull": 25,
       "bear": 17
      },
      "why": "How the street values Dr. Reddy's: P/E on one-year-forward EPS (MOSL 20x 12m fwd, PL 23x FY28E, ICICI Direct 22x FY28E, BOB 21x Jun-28E, Elara 28x FY28E core EPS plus cash, ICICI Securities 20x FY28E). Our multiple: Dr. Reddy's own one-year-forward P/E median since Apr-2021 on EPS before one-off items (trough years excluded) x the pharma sector factor (+8.2%, the median of the nine-peer set, PLAYBOOK §7c), nearest half-turn; bull = 75th percentile x factor, bear = 25th percentile x factor. Written by tools/authoring/DRREDDY.mult.js."
@@ -243,7 +243,7 @@
      ],
      "multiple": {
       "base": 13,
-      "bull": 15.5,
+      "bull": 15,
       "bear": 10
      },
      "why": "Own one-year-forward EV/EBITDA median since Apr-2021 (EV from Screener's EV multiple x trailing EBITDA; forward EBITDA on Screener's basis before impairments and the FY26 specific items) x the nine peers' EV/EBITDA factor, nearest half-turn; plus the engine's net cash at Sep-28E (DRREDDY.ctx.js)."
@@ -257,5 +257,10 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 update (26-Oct-2026): H1FY27 Ind AS revenue Rs16,798 cr (Q1 Rs8,100 cr, Q2 Rs8,698 cr on Screener). Mix changed, total barely: India (+17% YoY in Q2) and Emerging Markets (+24%, with Russia milestones and forex) beat; Europe (-6% in euros) and PSAI (-19% in US$, lower API volumes) missed; North America US$264 mn (+12% QoQ: bosutinib, sugammadex). Business lines now: NA US$1,095 mn (H1 US$500 mn + H2 ~US$595 mn incl. Canada semaglutide from Nov; bosutinib's 180-day SKU fades), Europe +2% (was 9%), India +16% (15%), EM +22% (17%), PSAI -2% (+5%), others Rs80 cr. FY27E Rs35,189 cr (+4.4%, was Rs35,106 cr). FY28-29E: Europe +6% (was 8%) and PSAI +6/7% (was 8%) from the lower base; semaglutide (6-7 mn pens FY27 reiterated; 12-15 mn pen run-rate from Apr-2027, 23-Oct call) and abatacept unchanged.",
+ "_q2Why_margin": "Q2FY27 update: Screener-basis EBITDA margin 19.8% in Q2 (IFRS 20.6% incl. other income) vs ~15.5% on our path: gross margin 52.1% (+562 bp QoQ) on mix (India, EM, NRT now 53% of revenue) and high-margin US launches, SG&A down 3% QoQ, R&D only 6% of revenue (Rs524 cr). H1 15.4%. H2 ~19%: R&D back to 7-8% of revenue (CFO) and ~100 bp of Middle East input/freight costs persist, offset by semaglutide from Nov; management 'will have 20% plus' (IFRS). FY27E 17.3% (was 16.0%), FY28E 20.0% (19.0%), FY29E 20.5% (20.0%): the base business now runs at ~18-19% before semaglutide and abatacept.",
+ "_q2Why_otherIncome": "Q2FY27 update: other income Rs156 cr in Q2 (Q1 Rs356 cr); net cash fell to Rs2,502 cr at Sep-26 from Rs3,057 cr after the US$50 mn SSA payment. We drop the FY27E forex gain (Rs150 cr) to nil: FY27E otherIncome Rs616 cr (was Rs766 cr); FY28-29E unchanged.",
+ "_q2Why_capex": "Q2FY27 update: H1 cash capex ~Rs493 cr (Q2 Rs186 cr); CFO now expects Rs1,600-1,700 cr for FY27 (23-Oct call), so FY27E Rs1,650 cr (was Rs1,800 cr).",
+ "_q2Note": "Q2FY27 results update (as of 26-Oct-2026): drivers changed are revenueGrowth (business lines), ebitdaMargin, otherIncome (forex) and capex; valuation method and 21x Sep-28E P/E multiple unchanged (the quarter raises earnings, not the evidence on the multiple). Initiation drivers in versions/2026-09-30-initiation.json."
 }

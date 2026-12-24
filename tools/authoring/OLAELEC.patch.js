@@ -9,9 +9,24 @@
 // ₹37.74 floor), ₹780.24 cr gross, ₹744.87 cr net of issue costs (Autocar Pro, Entrackr 4-Jun-2026; Angel One
 // 5-Jun-2026). Shares = gross ÷ price = 21.758 cr ("about 21.76 crore" reported; equity capital ₹4,411 cr → ₹4,628 cr).
 // Cash is added net of issue costs.
+// 5) Rights issue (added 23-Dec-2026 for the Q2FY27 results update; authorised by Team A for this purpose). The Rights
+//    Issue Committee allotted 37,02,72,665 partly paid shares on 2-Nov-2026 (Autocar Pro and Inc42, 2/3-Nov-2026; basis of
+//    allotment finalised with NSE): issue price ₹27 (2 for 25, record date 13-Oct-2026), ₹16.20 paid on application (₹6
+//    toward the ₹10 face value + ₹10.20 premium; ₹599.84 cr), ₹10.80 payable on a compulsory call not yet dated (₹399.89 cr;
+//    "40% will come in when we make the next call", CMD, Q2FY27 call 12-Nov-2026). Paid-up capital ₹4,628.41 cr → ₹4,850.57 cr
+//    alongside 4,62,84,08,313 fully paid shares. For builds whose assumptions.asOf is on or after 2-Nov-2026 every rights share
+//    is counted in full and the full ₹999.74 cr consideration is added to the pro forma Mar-2026 cash and equity (the call as
+//    cash to come; issue costs not disclosed in the sources used, so none deducted); FY26 EPS and Market Cap use the
+//    post-rights count (Screener's own market cap counts the partly paid shares in full). Builds at the initiation as-of
+//    (30-Sep-2026) are unchanged.
 const QIP = { date: '2026-06-04', shares: 217579476, price: 35.86, grossCr: 780.24, costsCr: 35.37, netCr: 744.87 };
+const RIGHTS = { date: '2026-11-02', shares: 370272665, price: 27, appPaid: 16.2, callDue: 10.8 };
+RIGHTS.grossCr = RIGHTS.shares * RIGHTS.price / 1e7; RIGHTS.appCr = RIGHTS.shares * RIGHTS.appPaid / 1e7; RIGHTS.callCr = RIGHTS.shares * RIGHTS.callDue / 1e7;
 const SHARES_MAR26 = 441.0829885; // crore (AR FY26 note 38: 4,41,08,29,885 weighted = year-end; no issue in FY26)
 const SHARES_PF = SHARES_MAR26 + QIP.shares / 1e7; // crore, after the QIP
+const SHARES_POST = SHARES_PF + RIGHTS.shares / 1e7; // crore, after the rights issue (partly paid shares counted in full)
+const fs = require('fs'), path = require('path');
+const asOfNow = () => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', 'OLAELEC', 'research', 'assumptions.json'), 'utf8')).asOf || ''; } catch (e) { return ''; } };
 
 function patchRaw(S) {
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
@@ -28,8 +43,18 @@ function patchRaw(S) {
     const ce = S.schedules?.['balance-sheet']?.['Other Assets']?.['Cash Equivalents'];
     if (ce && ce['Mar 2026'] != null) { keep.cashOriginal = ce['Mar 2026']; ce['Mar 2026'] += QIP.netCr; }
   }
+  const postRights = asOfNow() >= RIGHTS.date, SH = postRights ? SHARES_POST : SHARES_PF;
+  if (postRights && i >= 0) { // item 5: the rights issue, full consideration (call as cash to come), all shares counted
+    keep.rights = { note: 'Item 5: Mar-26 pro forma also includes the Nov-2026 rights issue (full ₹999.74 cr; 37.03 cr shares).', grossCr: RIGHTS.grossCr, appCr: RIGHTS.appCr, callCr: RIGHTS.callCr, shares: SHARES_POST };
+    const fv = RIGHTS.shares / 1e7 * 10;
+    bs.rows['Equity Capital'][i] += fv;
+    bs.rows.Reserves[i] += RIGHTS.grossCr - fv;
+    for (const k of ['Other Assets', 'Total Liabilities', 'Total Assets']) bs.rows[k][i] += RIGHTS.grossCr;
+    const ce = S.schedules?.['balance-sheet']?.['Other Assets']?.['Cash Equivalents'];
+    if (ce && ce['Mar 2026'] != null) ce['Mar 2026'] += RIGHTS.grossCr;
+  }
   const pl = S.tables['profit-loss'], j26 = pl.periods.indexOf('Mar 2026');
-  if (j26 >= 0) { keep.epsOriginal = pl.rows['EPS in Rs'][j26]; pl.rows['EPS in Rs'][j26] = pl.rows['Net Profit'][j26] / SHARES_PF; }
+  if (j26 >= 0) { keep.epsOriginal = pl.rows['EPS in Rs'][j26]; pl.rows['EPS in Rs'][j26] = pl.rows['Net Profit'][j26] / SH; }
   // 4) FY18 and FY19 (standalone, before any sales: revenue ₹0) make every growth formula in the Excel Model sheet
   //    divide by zero. They carry no information for this report, so we drop them from all statements.
   for (const t of Object.values(S.tables || {})) {
@@ -51,9 +76,9 @@ function patchRaw(S) {
     for (const k of Object.keys(T.rows)) T.rows[k] = T.rows[k].filter((_, i) => keepIdx[i]);
   }
   const top = S.topRatios || {}, num = s => Number(String(s || '').replace(/[^0-9.\-]/g, ''));
-  if (num(top['Current Price']) > 0) { keep.marketCapOriginal = top['Market Cap']; top['Market Cap'] = `₹ ${Math.round(SHARES_PF * num(top['Current Price']))} Cr.`; }
+  if (num(top['Current Price']) > 0) { keep.marketCapOriginal = top['Market Cap']; top['Market Cap'] = `₹ ${Math.round(SH * num(top['Current Price']))} Cr.`; }
   S._gamPatch = keep;
   return S;
 }
 
-module.exports = { patchRaw, SHARES_PF, SHARES_MAR26, QIP };
+module.exports = { patchRaw, SHARES_PF, SHARES_MAR26, SHARES_POST, QIP, RIGHTS };

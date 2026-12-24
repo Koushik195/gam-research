@@ -1,0 +1,66 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "demand": "India uses ~200 mmscmd of gas; PNGRB's Vision 2030 path is 297 mmscmd (CGD 45-46 -> 80-85 mmscmd, fertiliser +10-12, power 25-26 -> 30-35, industry and LNG trucks the rest), per GAIL's Q1FY27 call. Gas is ~6% of India's energy mix.",
+  "supply": "About half of India's gas is imported LNG. The West Asia crisis from March-2026 cut Qatari supply: Petronet declared force majeure on 3-Mar-2026 and GAIL's RLNG allocation under that contract went to zero from 4-Mar-2026 (AR FY26 note 69); the government declared gas an essential commodity and diverted feed gas to priority sectors (Pata was shut until mid-May-2026).",
+  "regulation": "PNGRB sets pipeline tariffs on a discounted-cash-flow return (unified zonal tariff for GAIL's integrated network: interim Rs65.69/mmBtu from 1-Jan-2026, review petition for +Rs15 pending). PNGRB withdrew the unbundling clause (5A) in 2026; a transport system operator will monitor the 25% open-access capacity. New rule: system-use gas must be bought on contracts of three years or more.",
+  "prices": "Brent ~US$97-98 in Q1FY27 (GAIL call: US$96-97), ~US$96 in Jul-Sep-2026; EIA (Sep-2026) sees ~US$90 in 2H2026 and ~US$67 in 2H2027. Henry Hub stays well below Asian LNG, so GAIL's US contracts earn a cross-index margin on the 25-30% not sold back-to-back.",
+  "src": "GAIL Q1FY27 call (31-Jul-2026), AR FY26, Q3FY26 call (2-Feb-2026); EIA STEO via ONGC research file"
+ },
+ "peers": {
+  "set": ["PETRONET", "IGL", "MGL", "ATGL", "GUJENERGY", "GSPL"],
+  "excluded": {
+   "GAIL": "Self.",
+   "GSPL": "Gujarat State Petronet was amalgamated into Gujarat Gas (now Gujarat Energy) under the GSPC group scheme completed in May-2026; its last Screener price is 11-May-2026, so it has no 30-Sep-2026 multiple.",
+   "GUJENERGY": "Distorted: Gujarat Gas absorbed GSPC, GSPL and GSPC Energy in May-2026 and was renamed Gujarat Energy (transmission demerged into GSPL Transmission, first traded 30-Sep-2026). Its trailing EV/EBITDA on 30-Sep mixes three pre-merger quarters with the merged balance sheet (Q1FY27 sales Rs9,545 cr vs Rs5,792 cr in Q4FY26): 6.5x vs a 12.3x five-year median is a change of company, not a de-rating. Shown as a sensitivity row."
+  },
+  "notInSet": { "GSPLTRANS": "GSPL Transmission listed on 30-Sep-2026: no history." },
+  "widened": ["ONGC", "OIL", "IOC", "BPCL", "COALINDIA", "RELIANCE", "MRPL", "CHENNPETRO"],
+  "widenedExcluded": { "HINDPETRO": "Distorted (Q1FY27 marketing loss; trailing EV/EBITDA 11.9x vs 5.7x median), as in IOC.ctx.js." },
+  "subsets": { "cgd": ["IGL", "MGL", "ATGL"], "lng": ["PETRONET"] },
+  "note": "Brief's gas set. Four usable names (PETRONET, IGL, MGL, ATGL) is above the minimum of three, so no widening in the base; the widened oil-and-gas set and the set with Gujarat Energy are sensitivity rows. EV/EBITDA analogue of the house factor (GAIL is valued on EV/EBITDA, as IOC): trailing EV/EBITDA at the 30-Sep-2026 close vs each name's five-year median (Screener weekly, from 30-Sep-2021). MGL's Screener EV/EBITDA series is shorter (177 weekly points); its median uses what exists. ATGL is richly valued but its earnings are not distorted (P/E 103x vs 132x median), so it stays in."
+ },
+ "street": {
+  "coverage": "Notes read or seen summarised from the Q1FY27 cycle (1 Aug - 24 Sep 2026): Motilal Oswal, Emkay (2-Aug, upgraded 24-Sep), Prabhudas Lilladher, Geojit; rating-only for Morgan Stanley (Equal-weight, target raised, figure not in our sources) and Macquarie (Outperform).",
+  "method": "Mostly a sum of the parts of the standalone segments on EV/EBITDA (MOSL: transmission 8.5x, trading 6.5x, LPG transmission 7.5x, petchem and LPG 6.5x; Emkay Jun-28E: 7.5x / 6.0x / 7.0x / 6.0x / 6.0x, others 5.5x, blended 6.7x) or on PBIT (Geojit FY28E: 7x transmission, 6x marketing, 5x LHC), plus investments: listed stakes at market or target less 20-30% (Geojit 20%, PL 25%, Emkay 30%), unlisted at book (Emkay 1.0x). PL uses 12x FY28E core EPS plus Rs39/share of investments.",
+  "assumptions": "Transmission volumes FY28E 127 mmscmd (MOSL), 128 (PL), 133 (Emkay); marketing EBITDA FY28E Rs5,200 cr (MOSL SOTP) to Rs6,530 cr (Emkay); petchem breakeven in FY27. Emkay (24-Sep) assumes Brent US$85.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "short": "MOSL", "rating": "BUY", "tp": 206, "prevTp": 206, "date": "2026-08-02", "method": "SOTP EV/EBITDA: transmission 8.5x (EBITDA Rs81bn), trading 6.5x (Rs52bn), LPG transmission 7.5x, petchem 6.5x, LPG 6.5x; investments Rs355bn; net debt Rs172bn", "multiple": "Blended ~7.6x on Rs154bn EBITDA", "earningsYear": "FY28E", "eps": "FY27E 14.3 / FY28E 15.8", "thesis": "Transmission 127 mmscmd by FY28; marketing PBT >= Rs4,500 cr; ~1x forward core P/B, dividend yield and FCF limit downside; tariff review a trigger", "standing": "Current", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/5e4e4c55_GAIL-20260802-MOFSL-RU-PG012.pdf" },
+   { "broker": "Emkay Global", "short": "Emkay", "rating": "BUY (upgraded from ADD)", "tp": 200, "prevTp": 200, "date": "2026-09-24", "method": "SOTP EV/EBITDA on Jun-28E: transmission 7.5x, LPG transmission 7.0x, marketing 6.0x, petchem 6.0x, LPG & LHC 6.0x, others 5.5x (blended 6.7x); listed investments at TP/CMP less 30%; unlisted at 1.0x book", "multiple": "6.7x blended EV/EBITDA", "earningsYear": "Jun-28E", "eps": "FY27E 16.9 (Sep; 16.5 in Aug) / FY28E 16.2 / FY29E 18.0", "thesis": "Steady core, attractive valuation; July-Aug gas demand only -2% YoY; expects a sizable beat on marketing guidance; urea projects at assured 12-16% returns", "standing": "Current", "src": "https://www.businesstoday.in/markets/stocks/story/gail-shares-emkay-upgrades-stock-sees-16-upside-check-target-price-557599-2026-09-24" },
+   { "broker": "Prabhudas Lilladher", "short": "PL", "rating": "BUY", "tp": 206, "prevTp": 206, "date": "2026-08-01", "method": "12.0x FY28E core EPS (Rs13.7) = Rs167 + listed investments Rs24 + unlisted Rs15 (both after a 25% holdco discount)", "multiple": "12.0x P/E", "earningsYear": "FY28E", "eps": "FY27E 16.1 / FY28E 15.3", "thesis": "Q1 beat from temporary trading gains; transmission volume raised to 123 mmscmd; petchem breakeven", "standing": "Current", "src": "https://plindia.com/ResReport/GAIL-1-8-26-PL.pdf" },
+   { "broker": "Geojit", "short": "Geojit", "rating": "BUY", "tp": 200, "prevTp": null, "date": "2026-08-19", "method": "FY28E SOTP on PBIT: transmission 7x, marketing 6x, LPG & LHC 5x, petchem 7x, other 8x; JVs and investments with a 20% holding discount", "multiple": "Segment PBIT multiples", "earningsYear": "FY28E", "eps": "EBITDA FY27E Rs15,085 cr / FY28E Rs16,235 cr; adj. PAT Rs9,585 / 10,098 cr", "thesis": "Gasification, transmission growth, strong balance sheet; marketing and LPG margins to ease", "standing": "Current", "src": "https://insights.dsij.in/markets/reports/report-details/gail-india-ltd/44915" },
+   { "broker": "Morgan Stanley", "short": "MS", "rating": "Equal-weight", "tp": null, "prevTp": null, "date": "2026-08-03", "method": "n.a. in our sources", "multiple": "", "earningsYear": "", "eps": "", "thesis": "Target raised after Q1; earnings tied to global LNG conditions", "standing": "Current (rating only)", "src": "https://www.indiainfoline.com/news/companies/gail-share-price-falls-nearly-5-despite-strong-q1-fy27-results-check-brokerages-views-and-outlook" },
+   { "broker": "Macquarie", "short": "Macquarie", "rating": "Outperform", "tp": null, "prevTp": null, "date": "2026-08-03", "method": "n.a. in our sources", "multiple": "", "earningsYear": "", "eps": "", "thesis": "", "standing": "Current (rating only)", "src": "https://www.indiainfoline.com/news/companies/gail-share-price-falls-nearly-5-despite-strong-q1-fy27-results-check-brokerages-views-and-outlook" }
+  ]
+ },
+ "ownership": {
+  "asOf": "Jun-2026 (Screener/BSE categories); named holders from AR FY26 (31-Mar-2026)",
+  "promoter": 51.79, "fii": 15.0, "dii": 19.09, "government": 7.59, "public": 6.52,
+  "named": [["President of India", 51.52], ["LIC (annuity non-par)", 7.69], ["ONGC (cross-holding)", 4.97], ["Magnum Hybrid Long Short Fund", 4.75], ["Indian Oil (cross-holding)", 2.48], ["NPS Trust - LIC Pension Fund", 1.5], ["DSP Aggressive Hybrid Fund", 1.03], ["Bharat 22 ETF", 1.01], ["HDFC Large and Mid Cap Fund", 0.94], ["Deutsche Bank Trust Co. Americas (GDRs)", 0.69]],
+  "note": "Screener's 'Government' 7.6% = ONGC 4.97% + IOC 2.48% (state companies). The state and its companies plus LIC hold ~67%. No disinvestment by the government in FY26 (AR FY26)."
+ },
+ "stockEvents": [["Sep-2022", "1:2 bonus issue"], ["Sep-2024", "All-time high ~Rs238 (adjusted)"], ["Jan-2026", "Interim tariff +12.1% takes effect"], ["Mar-2026", "West Asia crisis: Qatar force majeure, gas diverted to priority sectors"], ["31-Jul-2026", "Q1FY27: standalone PAT Rs4,292 cr (3.4x QoQ) on trading and LPG gains"], ["3-Aug-2026", "Share falls ~5% to ~Rs173 as investors treat the beat as one-off"], ["24-Sep-2026", "Emkay upgrades to BUY"], ["30-Sep-2026", "Close Rs170.55"]],
+ "moat": "Real but regulated: GAIL owns ~65% of India's gas pipeline network (a natural monopoly where it is built; tariffs set by PNGRB at a regulated return) and the largest LNG portfolio (16.5 mmtpa). The trading book has scale but no pricing power; petrochemicals are a commodity business with a gas-cost handicap; LPG extraction depends on government gas allocation.",
+ "critiques": [
+  "Earnings swing with LNG index timing: Q1FY27 marketing EBIT Rs3,481 cr was 77% of the full-year guidance and management called most of it one-off; Q4FY26 marketing EBIT was -Rs151 cr.",
+  "Transmission volumes have gone nowhere: 127 mmscmd in FY25, 122 in FY26 and ~123 guided for FY27, against capacity built for far more (MNJPL, JHBDPL).",
+  "Pata has lost money for two years (FY26 EBITDA -Rs1,008 cr); GAIL is adding PDH-PP (Rs11,256 cr) and a PTA plant (GMPL) in the same cycle.",
+  "State-directed investments (Talcher coal gasification, fertiliser plants, OPaL, BCPL) earn low or no returns at the parent.",
+  "No independent directors since 27-Mar-2026: the board fails SEBI's composition rule until the government appoints them."
+ ],
+ "gaps": [
+  "FY20 segment data: AR FY21 text could not be extracted; the segment history starts in FY21.",
+  "FY23-FY25 ordering of LPG-transmission and LHC volumes read from presentation charts; FY22-FY23 transmission/marketing volumes also from charts.",
+  "China Gas (HKEX) has no NSE close: valued at its AR FY26 implied market value (quoted investments Rs22,307 cr less the NSE-listed stakes at 31-Mar-2026 prices).",
+  "Morgan Stanley's raised target and Macquarie's target are not in our sources; JM Financial, ICICI Securities, Kotak, Nuvama, Jefferies and CLSA Q1FY27 notes not found (their 2025 notes are stale).",
+  "Bonus (Sep-2022) and FY23 buyback sizes not taken from a primary source; prices and EPS are adjusted by Screener.",
+  "Unlisted investments carried at cost: GAIL Gas, BCPL, Konkan LNG and OPaL net worth not read; Emkay values unlisted at 1.0x book (Rs146bn) vs our cost (Rs11,259 cr).",
+  "Quarterly marketing EBITDA for FY25 not in our sources (MOSL gives EBIT only)."
+ ],
+ "conflicts": [
+  "Q1FY27 PAT: Rs4,292 cr standalone vs Rs4,665-4,671 cr consolidated: both correct; we model standalone.",
+  "Q1FY27 marketing: segment EBIT Rs3,481 cr (MOSL/Geojit) vs 'PBT' Rs3,353 cr (management on the call): allocation differences; we use the segment figures.",
+  "Promoter holding: 51.52% (AR, President of India, 31-Mar-2026) vs 51.79-51.88% (Screener category); we quote the AR for the named holding and Screener for the category trend."
+ ]
+}

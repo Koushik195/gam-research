@@ -6,7 +6,10 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'JBMA', 'research');
-const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/JBMA.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('JBMA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const SCR =JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
 const RT = SCR.tables.ratios;
 const keepR = RT.periods.map(p => /^Mar 20(19|2[0-6])$/.test(p));
 const RL = RT.periods.filter((_, i) => keepR[i]).map(p => 'FY' + p.slice(-2));

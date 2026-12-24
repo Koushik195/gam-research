@@ -32,7 +32,13 @@ const DROP = /^Mar 2015$/;
 const DTL = 1839.98, DTA = 324.70, OFFSET = Math.round((DTL - DTA) * 100) / 100; // assumptions.otherTreasury.base = -OFFSET
 const r2 = v => Math.round(v * 100) / 100;
 
+// Daily closes for GAM report dates that are not Fridays (Screener's stored series is weekly and no exchange
+// close file exists for the date). Source: Screener daily chart API (Price), fetched 22-Dec-2026.
+const EXTRA_CLOSES = [['2026-10-27', 2502.5]]; // Q2FY27 results-update date (results 26-Oct-2026)
+
 function patchRaw(S) {
+  const P = S.charts?.price?.Price;
+  if (Array.isArray(P)) for (const [d, v] of EXTRA_CLOSES) if (!P.some(x => x[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit = Screener "Profit for EPS" (attributable to owners); Mar 2015 annual column dropped (FY16-19 missing). Originals below.', fetchedAt: S.fetchedAt, original: {}, dropped: {} };
   for (const tab of ['profit-loss', 'quarters']) {

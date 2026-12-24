@@ -7,6 +7,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'NTPCGREEN', 'research');
+// As-of guard (TCS.js precedent): once a results update moves assumptions.asOf past the initiation, initiation.json stays as published.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('NTPCGREEN: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const MODEL = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'NTPCGREEN.json'), 'utf8'));
 const MOD = MODEL.annual, F = MODEL.forecast.F, FT = F.treasury.map(t => Math.round(-t));

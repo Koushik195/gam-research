@@ -5,6 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ONGC', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ONGC: model is past the initiation as-of; initiation.json and the valuation parts left unchanged (frozen text; updates use ONGC.update-*.js).'); process.exit(0); }
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
 const CO = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const SA = SG.annual, FYS = SA.map(a => a.fy), FY5 = CO.fiveYear, n0 = v => Math.round(v).toLocaleString('en-IN');

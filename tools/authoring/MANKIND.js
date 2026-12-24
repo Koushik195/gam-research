@@ -5,6 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'MANKIND', 'research');
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('MANKIND: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = fs.existsSync(path.join(__dirname, 'MANKIND.ctx.js')) ? require('./MANKIND.ctx') : null;
 const n0 = v => Math.round(v).toLocaleString('en-IN');
 

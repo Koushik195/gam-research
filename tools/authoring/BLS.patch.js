@@ -19,8 +19,14 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'BLS', 'screener.json');
 const PF = { atyati: 156.82, blseStake: 45.22 };
 const r1 = v => Math.round(v * 10) / 10;
+// 3. Q2FY27 results update: Rs226.87 is the 5-Nov-2026 close from Screener's daily series (api/company/1273377/chart, days=365,
+//    fetched 22-Dec-2026); inserted so a model as of 5-Nov prices on that day (the weekly series has no 5-Nov point). Points
+//    dated after an as-of are dropped by src/model.js as usual (AIAENG.patch.js precedent).
+const DAILY = [['2026-11-05', 226.87]];
 
 function patchRaw(S) {
+  const P = S.charts?.price?.Price;
+  if (P) for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit = Screener "Profit for EPS" (attributable); Mar-26 pro forma for the Atyati purchase (2-Jul-2026) and BLS E-Services share purchases (Apr-Aug 2026). Originals below.', fetchedAt: S.fetchedAt, pf: PF, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

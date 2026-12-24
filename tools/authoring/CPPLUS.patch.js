@@ -9,7 +9,18 @@
 // assumptions.json otherIncome (engine gap; the DCF and EV cross-checks exclude it, see the report).
 const SHARES_POST_QIP = 12.2626942; // crore
 
+// Exact close for the Q2FY27 results-update date, 6-Nov-2026 (Screener's stored series is weekly). Source: Screener daily chart
+// API (api/company/1285570/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops points after the as-of date, so the
+// 30-Sep-2026 initiation build is unaffected (ABB.patch.js precedent).
+const EXTRA_CLOSES = [['2026-11-06', 4131.4]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const pl = S.tables?.['profit-loss']; if (!pl) return S;
   const j = pl.periods.indexOf('Mar 2026');

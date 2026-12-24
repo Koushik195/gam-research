@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-13",
  "_note": "GAM Research forecast drivers for P&G Hygiene and Health Care (standalone = the whole company; Rs crore; FY = April-March from FY26). FINANCIAL-YEAR CHANGE: the company moved from July-June to April-March; its FY2024-25 was nine months (Jul-2024 to Mar-2025). PGHH.patch.js replaces that short P&L column with the comparable 12 months April 2024 to March 2025 (sum of four reported quarters), so growth from FY25 to FY26 and into the forecasts is like for like; June years before that stay as reported (engine labels Jun22, Jun23, Jun24). One reported segment; the engine runs one revenue-growth path and one EBITDA-margin path, the product build sits in `businessLines`, and PGHH.ctx.js checks that it sums to model revenue. Other income = yield on opening cash + interest on the cash that builds up between dividends + recurring items. Valued on P/E, as the one broker with a dated note does.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  1.1495,
-  4.5,
-  5.3355
+  -0.1479,
+  4.1642,
+  5.3352
  ],
  "_revenueWhy": "Built by product line in businessLines (checked in PGHH.ctx.js). Hygiene +0.5% / +4.5% / +5.5%, health care +2.5% / +4.5% / +5.0%. Comparable April-March growth was +4.4% in FY25, -0.4% in FY26 and -4.9% in Q1FY27; FY27E therefore needs about +2.8% over the last three quarters, against a March-2026 quarter that fell 5.1%.",
  "businessLines": {
@@ -20,23 +20,24 @@
   },
   "growth": {
    "hygiene": [
-    0.5,
-    4.5,
+    -0.7,
+    4,
     5.5
    ],
    "healthcare": [
-    2.5,
+    1,
     4.5,
     5
    ]
   },
   "_hygieneWhy": "Hygiene revenue was Rs2,919 cr in the June-2024 year and Rs2,897 cr in FY26: flat for almost two years while management puts category growth at mid to high single digits and says Whisper lost about 2.5 points of share in three years (AGM, 8-Sep-2026). We assume share keeps slipping in FY27, then a partial catch-up with the category as period pants (10 crore sold last year, about three times the year before) and night pads grow and brand investment rises. 4.5-5.5% is still below the category growth management describes.",
-  "_healthcareWhy": "Health care grew from Rs1,329 cr (June-2022 year) to Rs1,393 cr (FY26), under 2% a year; the CFO says low single digits over three years and 6-7% over five to ten. The 2026 monsoon was poor (AGM). 2.5% in FY27E, then 4.5% and 5% with the cough syrup going offline and a normal winter."
+  "_healthcareWhy": "Health care grew from Rs1,329 cr (June-2022 year) to Rs1,393 cr (FY26), under 2% a year; the CFO says low single digits over three years and 6-7% over five to ten. The 2026 monsoon was poor (AGM). 2.5% in FY27E, then 4.5% and 5% with the cough syrup going offline and a normal winter.",
+  "_q2Why": "Q2FY27 (update of 13-Nov-2026): FY27E hygiene -0.7% (was +0.5%) and health care +1.0% (was +2.5%), so the product build gives FY27E revenue of Rs4,284 cr (-0.1%) after H1 at -2.4% and H2 at +2.0%. FY28E hygiene +4.0% (was +4.5%); health care and FY29E unchanged. No product split is reported each quarter: see _q2RevenueWhy."
  },
  "ebitdaMargin": [
-  24.5,
-  25.5,
-  26
+  23.4,
+  25,
+  25.5
  ],
  "_marginWhy": "Screener-basis EBITDA margin on comparable years: 21.4% (FY22), 18.8% (FY23), 25.9% (FY24), 23.0% (FY25), 27.3% (FY26). Of the 4.3-point rise in FY26, 1.9 points came from lower advertising and promotion (14.1% to 12.2% of revenue) and 1.5 points from gross margin (62.0% to 63.5%). Q1FY27: 19.1% against 28.4%, gross margin 57.3% against 63.6%, on resin and pulp costs. Management says investment will step up in FY27 and a price increase is 'the last thing'. FY27E 24.5%: the other three quarters need to average ~26% (27.0% a year earlier). FY28E 25.5% and FY29E 26.0%: some input-cost relief and mix, with advertising held at ~13% of revenue; we do not assume a return to FY26's 27.3%.",
  "capex": [
@@ -58,7 +59,7 @@
  ],
  "_treasuryWhy": "Applied by the engine to opening (March) net cash. 4.25% is the rate implied by group company Gillette India’s Q1FY27 deposit income after the cuts in the RBI repo rate; PGHH earned Rs38.2 cr on its deposits in FY26, ~4.9% on an implied ~Rs780 cr average balance. 4.25% on Rs557 cr = Rs23.7 cr in FY27E.",
  "otherIncome": [
-  14.5,
+  22.5,
   15,
   15.5
  ],
@@ -164,5 +165,8 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "Q2FY27 (results 12-Nov-2026; update 13-Nov-2026): revenue Rs1,145.1 cr, -0.4% YoY, against +2.8% on the path implied by the initiation and +6.5% in Motilal Oswal's preview; H1 Rs2,036.5 cr, -2.4% YoY. It is the third straight quarter of decline, though the smallest (Q4FY26 -5.1%, Q1FY27 -4.9%). We now assume +2% YoY in H2 (Rs2,248 cr against Rs2,203 cr: Q3 laps a +1% quarter, Q4 a -5% one), giving FY27E revenue of Rs4,284 cr (-0.1%; was Rs4,339 cr, +1.1%). The company reports no product split each quarter; we put most of the shortfall in hygiene (-0.7%, was +0.5%) because of the Whisper share loss management described at the AGM (8-Sep-2026), and health care at +1.0% (was +2.5%). FY28E hygiene +4.0% (was +4.5%): the quarter gave no sign that the share loss has stopped. Health care FY28E and all FY29E rates unchanged.",
+ "_q2MarginWhy": "Q2FY27 EBITDA margin 22.7% (Rs260.1 cr) against 24.8% a year earlier, 23.8% on our implied path and 25.8% in Motilal Oswal's preview. The 204 bp fall from a year earlier is gross margin (58.9% vs 61.3%: raw materials consumed +20% on flat sales; the company cites raw-material, energy and currency headwinds with a \"double-digit impact on profitability\", partly offset by productivity) and staff cost (4.8% of revenue vs 4.2%). Advertising and promotion was 14.6% of revenue, below 15.3% a year earlier (-5% in rupees) though double Q1's 9.3%. H1 margin 21.1% (26.4% a year earlier). FY27E 23.4% (was 24.5%) assumes H2 at about 25.5%, roughly 2.7 points below H2FY26 (28.1%), as input costs stay high. FY28E 25.0% (was 25.5%) and FY29E 25.5% (was 26.0%): input-cost relief comes later than we assumed.",
+ "_q2OtherIncomeWhy": "H1FY27 other income Rs26.4 cr (Q2 Rs17.0 cr against Rs9.9 cr a year earlier), against about Rs19 cr on our path. The H1 cash-flow statement shows interest income of Rs16.4 cr and Rs7.8 cr of liabilities and provisions written back, which we take to be the one-off inside Q2 other income. We add Rs8 cr to FY27E only (non-treasury other income Rs22.5 cr, was Rs14.5 cr) and leave FY28-29E unchanged."
 }

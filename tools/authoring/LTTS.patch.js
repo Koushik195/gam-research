@@ -15,7 +15,18 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'LTTS', 'screener.json');
 const SHARES_ASOF = 10.608; // crore
 
+// 3. Exact close for the Q2FY27 results-update date (Screener's stored series is weekly). Source: Screener daily chart API
+//    (api/company/1273505/chart/?q=Price&days=365), fetched 22-Dec-2026. src/model.js drops points after the as-of date, so the
+//    30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-10-21', 3996.3]];
+function addCloses(S) {
+  const P = S.charts && S.charts.price && S.charts.price.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'LTTS.patch.js: Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners); Market Cap set to 10.608 cr shares (106.08 mn, PL 15-Jul-2026) x Current Price. Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

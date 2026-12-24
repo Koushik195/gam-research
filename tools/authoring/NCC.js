@@ -6,6 +6,8 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'NCC', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'NCC.json');
+// As-of guard (as in TCS.js): after a results update moves assumptions.asOf, the 30-Sep initiation text stays frozen.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('NCC: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./NCC.val').syncMultiples().changed) { console.log('Inputs changed: run node src/model.js NCC, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

@@ -1,0 +1,452 @@
+{
+ "asOf": "2026-10-29",
+ "_note": "GAM Research forecast drivers for Vedanta Ltd after the 1-May-2026 demerger (consolidated continuing operations, Rs crore; Screener basis via VEDL.patch.js). Segments: Zinc India = Hindustan Zinc (HZL) at 100%, taken from our published HINDZINC model (EBITDA exactly; revenue scaled to the segment definition); Zinc International = mined tonnes x EBITDA per tonne (US$) x INR/USD (ziBuild); Copper and Others = revenue x margin; 'other operating income' outside the segments at 0% margin. Net Profit is attributable to owners: the tax line carries tax plus minorities (39.29% of HZL, 26% of Black Mountain and Gamsberg). Valued as a holding company: the HZL stake at its 30-Sep-2026 market value plus the unlisted businesses at EV/EBITDA, less ex-HZL net debt, less one holding-company discount derived from Vedanta's own discount to that look-through value since the demerger (VEDL.ctx.js). P/E cross-check.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "zinc",
+   "name": "Zinc India (Hindustan Zinc, 60.71% owned)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 39057,
+   "growth": [
+    37.9863,
+    -7.3262,
+    2.4469
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    63.4996,
+    61.3556,
+    60.1696
+   ],
+   "_why": "Our HINDZINC model (published, as of 30-Sep-2026): EBITDA Rs32,999 / 29,424 / 29,510 cr at LME zinc US$3,725 / 3,300 / 3,150 and silver US$64 / 60 / 60 an ounce, INR/USD 94.5. Segment revenue = HZL's Screener revenue x 39,057 / 40,844 (FY26 segment vs Screener revenue: the gap is other operating income reported outside the segment). Synced by VEDL.val.js.",
+   "hist": {
+    "driver": "zincRev",
+    "revenue": "zincRev",
+    "adjEbitda": "zincEbitda"
+   },
+   "_q2Why": "Synced to our HINDZINC Q2FY27 update (21-Oct-2026): EBITDA Rs34,222 / 30,644 / 30,787 cr (was 32,999 / 29,424 / 29,510) on silver US$65/oz in FY27 (was 64), LME zinc US$3,675 (was 3,725), Rs95/US$ and a US$100/t lower net cash cost after HZL cut its FY27 cost guidance to US$825-850/t. Zinc India Q2 EBITDA Rs9,243 cr, CoP ex-royalty US$703/t (deck, 28-Oct-2026)."
+  },
+  {
+   "key": "zi",
+   "name": "Zinc International (Gamsberg and Black Mountain 74%, Skorpion 100%)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 4860,
+   "growth": [
+    49.5993,
+    20.9496,
+    15.7025
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    25.6102,
+    30.303,
+    35.4809
+   ],
+   "_why": "Mined metal x EBITDA per tonne x INR/USD (ziBuild); revenue = tonnes x 0.85 x LME zinc x INR/USD (FY26 0.82, Q1FY27 0.88).",
+   "hist": {
+    "driver": "ziRev",
+    "revenue": "ziRev",
+    "adjEbitda": "ziEbitda"
+   }
+  },
+  {
+   "key": "cu",
+   "name": "Copper (Silvassa, Fujairah, VCI)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 31069,
+   "growth": [
+    15.8711,
+    1.3889,
+    2.7397
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0.75,
+    1.5,
+    2
+   ],
+   "_why": "Revenue Rs34,000 / 35,000 / 36,000 cr (Q1FY27 Rs8,538 cr with Fujairah sales halved by the Strait of Hormuz closure; Silvassa's best first quarter in eight years). EBITDA margin 0.75% / 1.5% / 2%: Q1FY27 Rs11 cr (0.1%) after ~Rs86 cr of common costs; FY26 -0.2%. Management says the brand fee for copper falls from 3% to 0.75% and the margin goes 'from roughly 1% ... to at least 5% in FY27' (call, 29-Apr-2026); we bank under half of that, because the first post-demerger quarter showed no lift.",
+   "hist": {
+    "driver": "cuRev",
+    "revenue": "cuRev",
+    "adjEbitda": "cuEbitda"
+   },
+   "_q2Why": "Revenue Rs36,000 / 36,500 / 37,500 cr (was 34,000 / 35,000 / 36,000): H1 Rs17,818 cr at an average LME copper of US$13,729/t (Q2 Rs9,280 cr, LME US$14,104; Copper India sales 52 kt, +16% YoY) even with Fujairah rod sales down 74% YoY on the Strait of Hormuz closure (target 20+ kt a quarter by Q3FY27). Margin unchanged at 0.75% / 1.5% / 2%: Q2 EBITDA Rs80 cr (0.9%), H1 Rs91 cr (0.5%), still far from the \"at least 5%\" management talked of (deck, 28-Oct-2026)."
+  },
+  {
+   "key": "oth",
+   "name": "Others (FACOR, port, glass substrate, nickel, cables, power)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2300,
+   "growth": [
+    13.0435,
+    7.6923,
+    7.1429
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    13.4615,
+    14.2857,
+    14.3333
+   ],
+   "_why": "Revenue Rs2,600 / 2,800 / 3,000 cr; EBITDA Rs350 / 400 / 430 cr. FY26 Rs90 cr (Q4 -Rs76 cr); Q1FY27 Rs112 cr, of which FACOR a record Rs101 cr on Ostapal ore. The 330 ktpa FACOR smelter (H2FY28) is not in our numbers until it runs.",
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbitda"
+   }
+  },
+  {
+   "key": "oth2",
+   "name": "Other operating income and eliminations (outside segments)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 1151,
+   "growth": [
+    73.7619,
+    0,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "_why": "Screener revenue less segment revenue: FY26 Rs1,151 cr; Q1FY27 Rs675 cr (other operating income Rs749 cr, mostly HZL's). Rs2,000 cr a year. Its profit sits inside the segment EBITDA as the company reports it, so 0% here.",
+   "hist": {
+    "driver": "oth2Rev",
+    "revenue": "oth2Rev",
+    "adjEbitda": "zero"
+   }
+  }
+ ],
+ "zincBuild": {
+  "src": "data/models/HINDZINC.json (our published HINDZINC initiation, as of 30-Sep-2026)",
+  "revRatio": 0.95625,
+  "hzlSales": [
+   56359,
+   52230,
+   53508
+  ],
+  "hzlEbitda": [
+   34222,
+   30644,
+   30787
+  ],
+  "hzlPat": [
+   23203,
+   20412,
+   19930
+  ],
+  "hzlCapex": [
+   8000,
+   11000,
+   12000
+  ],
+  "nciPct": 39.29
+ },
+ "ziBuild": {
+  "base": {
+   "fy": "FY26",
+   "kt": 225,
+   "usdT": 664,
+   "fx": 88.37,
+   "lme": 2970
+  },
+  "kt": [
+   245,
+   330,
+   400
+  ],
+  "usdT": [
+   800,
+   850,
+   950
+  ],
+  "lmeRatio": 0.85,
+  "lme": [
+   3675,
+   3300,
+   3150
+  ],
+  "fx": [
+   95,
+   95,
+   95
+  ],
+  "nciPct": 26,
+  "fixedCost": 1100,
+  "_why": "Mined metal: FY26 225 kt; Q1FY27 48 kt (Black Mountain's Deeps mine nearing end of life). Gamsberg Phase 2 charged first ore in Aug-2026 and takes capacity to ~450 ktpa over a 12-18 month ramp-up; we assume 230 / 330 / 400 kt (management's 'immediate goal' is 300 kt). EBITDA per tonne: FY26 US$664 (Rs1,321 cr), Q1FY27 US$551 (Rs250 cr); US$650 / 850 / 950 as unit costs fall from US$1,898/t (Q1) toward management's US$1,200/t at full rate, at LME US$3,725 / 3,300 / 3,150 (as HINDZINC). That is US$150 / 280 / 380 mn, below management's indicated ~US$300 mn for FY27 rising to ~US$500 mn. Minorities: 26% of Black Mountain and Gamsberg; their profit approximated as (EBITDA - Rs1,100 cr of depreciation and interest) x 73%.",
+  "_q2Why": "Q2FY27: mined metal 53 kt (H1 102 kt) and EBITDA Rs550 cr (Q1 Rs250 cr), ~US$1,086/t at LME zinc US$3,825 and Rs95.57/US$; H1 ~US$825/t. Gamsberg Phase 2 was commissioned in Q2 (capacity 500 ktpa, running at ~70% of rated throughput), but FY27 guidance was lowered to Gamsberg 250-270 kt + Black Mountain 30-35 kt (Apr-26 deck: 280-300 + 35-40 kt) (deck, 28-Oct-2026). FY27E: 245 kt (was 230; H2 ~143 kt, still below guidance) at US$800/t (was 650) on our HINDZINC update's LME zinc US$3,675 (was 3,725) and Rs95/US$ (was 94.5); FY28-29E unchanged at 330 / 400 kt and US$850 / 950 a tonne, Rs95/US$. Cost is still US$1,678/t against FY27 guidance of US$1,500-1,550/t."
+ },
+ "unallocated": [
+  100,
+  100,
+  100
+ ],
+ "_unallocLabel": "Segment EBITDA less Screener operating profit",
+ "_unallocWhy": "FY26: segment EBITDA Rs23,419 cr vs Screener operating profit Rs23,183 cr = Rs236 cr; Q1FY27 -Rs32 cr. Rs100 cr a year.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "Share-based pay is inside employee costs; not separated.",
+ "capex": [
+  11000,
+  13000,
+  14000
+ ],
+ "_capexWhy": "FY27 guidance for Vedanta Ltd: ~Rs7,000 cr growth (Rs5,000 cr at Zinc India) plus ~Rs4,000 cr maintenance (~70% Zinc India) (call, 30-Jul-2026). FY28E-29E: HZL Rs11,000 / 12,000 cr in our HINDZINC model (Debari 250 ktpa smelter, tailings plant, start of the ~650 ktpa smelter) plus ~Rs2,000 cr a year elsewhere (Gamsberg sustaining, FACOR smelter, VCI rod mill).",
+ "depRateOnGrossBlock": 6.3,
+ "_depWhy": "FY26 continuing depreciation Rs4,810 cr on Mar-26 gross block of Rs72,529 cr (6.6%); Q1FY27 Rs1,192 cr. 6.3% of average gross block as capitalised expansion carries longer lives.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is net debt in forecasts (negative), so no yield; investment income is in otherIncome.",
+ "otherIncome": [
+  2000,
+  1800,
+  1800
+ ],
+ "_otherIncomeWhy": "FY26 continuing other income ~Rs1,570 cr after removing the demerged businesses' profit (Rs12,616 cr) that Screener books there; Q1FY27 investment income Rs449 cr plus Rs125 cr of FX and other gains on ~Rs20,000 cr of cash (most of it HZL's).",
+ "interest": [
+  2600,
+  2400,
+  2300
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 Rs2,817 cr (re-allocated on the 30-Apr-2026 debt split); Q1FY27 Rs662 cr. Gross debt Rs28,291 cr at an 8.4% average cost; falling with repayments at Vedanta Ltd standalone.",
+ "taxRate": [
+  55.7897,
+  55.8262,
+  55.1934
+ ],
+ "_taxWhy": "This line is tax PLUS minorities, as % of profit before tax (the engine has no minority line; our Net Profit is attributable to Vedanta shareholders). Tax 26% (management's normalised rate; Q1FY27 26.4%). Minorities: 39.29% of HZL's profit in our HINDZINC model (Rs22,192 / 19,403 / 18,857 cr) plus 26% of Black Mountain and Gamsberg. FY26: continuing tax Rs4,646 cr + minorities Rs5,423 cr = 58.8% of PBT; Q1FY27: tax Rs1,895 cr + minorities ~Rs2,190 cr = 56.8%. Synced by VEDL.val.js.",
+ "payout": [
+  35,
+  40,
+  40
+ ],
+ "_payoutWhy": "Management: model a 3-5% yield on each group company's market value (call, 30-Jul-2026). 35-40% of attributable profit is ~Rs12 a share (~4.5% yield). Vedanta Ltd receives 60.71% of HZL's dividends: ~Rs6,900-8,100 cr a year at the 60% payout in our HINDZINC model (HZL paid Rs11 a share, Rs4,648 cr, in Q1FY27).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 5,
+  "fadeMarginTo": 30,
+  "fadeCapexPctTo": 7,
+  "depPctOfSales": 5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Cost of equity 13.1% (beta 1.1: a commodity holding company inside a leveraged promoter group). Shown for completeness only: the engine's DCF values 100% of consolidated cash flows against owners' shares, so it overstates owners' value by HZL's 39% minority; it is NOT in the blend.",
+  "_tgWhy": "5% in rupees (metal demand ~3-4% plus price inflation).",
+  "_fadeGrowthWhy": "Revenue growth fades to 5%.",
+  "_fadeMarginWhy": "Consolidated EBITDA margin fades to 30% (FY26 29.6%), below FY27E-29E as zinc and silver prices normalise.",
+  "_fadeCapexWhy": "Capex fades to 7% of revenue.",
+  "_depWhy": "Depreciation ~5% of revenue (FY26 6.1%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Silver holds above US$60 an ounce and zinc above US$3,300 a tonne, HZL re-rates, Gamsberg reaches 400+ kt at US$1,200/t and the discount narrows as the real-estate demerger and dividends show cash reaching Vedanta's shareholders.",
+   "fadeMarginTo": 33,
+   "segments": {
+    "zinc": {
+     "growthDelta": 3,
+     "marginDelta": 2
+    },
+    "zi": {
+     "growthDelta": 5,
+     "marginDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Silver and zinc fall back toward FY26 levels, Gamsberg's ramp-up slips again, copper stays a break-even trading business, and the promoter's debt and the regulatory overhang (ED search, short-seller allegations) keep the discount wide.",
+   "fadeMarginTo": 27,
+   "segments": {
+    "zinc": {
+     "growthDelta": -5,
+     "marginDelta": -3
+    },
+    "zi": {
+     "growthDelta": -8,
+     "marginDelta": -4
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Hindustan Zinc: 60.71% stake at market",
+    "adj": {
+     "base": 132496,
+     "bull": 132496,
+     "bear": 132496
+    },
+    "metricLabel": "256.53 cr shares × ₹516.50 (NSE close, 29-Oct-2026)",
+    "note": "256,52,71,353 HZL shares (60.71%), marked at the 29-Oct-2026 close (₹566 at initiation). 4.28 cr of them (~1.0% of HZL) are pledged for a copper-division facility. Our HINDZINC target is ₹580 (HOLD, 21-Oct-2026): at that price the stake would be worth ₹1,48,786 cr."
+   },
+   {
+    "name": "Zinc International (74% of Gamsberg and Black Mountain)",
+    "seg": "zi",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x 74% x EV/EBITDA",
+    "multiple": {
+     "base": 5.55,
+     "bull": 5.55,
+     "bear": 4.81
+    },
+    "note": "Vedanta's 74% of Black Mountain and Gamsberg (Skorpion, 100%, is on care and maintenance) × Sep-28E EBITDA × the EV/EBITDA we already apply to Hindustan Zinc (7.5x; bull 7.5x, bear 6.5x; HINDZINC report), so the multiple field is 7.5 × 0.74. Same metal and owner; ZI's higher cost is in its lower EBITDA, its ramp-up risk in the bear case."
+   },
+   {
+    "name": "Copper",
+    "seg": "cu",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 3.5,
+     "bull": 4,
+     "bear": 3
+    },
+    "note": "HINDALCO's copper (India) multiple (3.5x; bull 4x, bear 3x), the only listed Indian copper refining business we value. Copper is ~₹2,179 cr of value: the 'at least 5%' margin management talks of is not in our numbers."
+   },
+   {
+    "name": "Others (FACOR, port, glass, nickel, cables)",
+    "seg": "oth",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA x EV/EBITDA",
+    "multiple": {
+     "base": 3.5,
+     "bull": 4,
+     "bear": 3
+    },
+    "note": "Same 3.5x (HINDALCO's Indian aluminium and copper parts) for FACOR, the port, glass substrate, nickel and cables: small, mixed, mostly commodity businesses."
+   },
+   {
+    "name": "Unallocated (segment vs Screener EBITDA)",
+    "unalloc": true,
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E x EV/EBITDA",
+    "multiple": {
+     "base": 3.5,
+     "bull": 4,
+     "bear": 3
+    },
+    "note": "Segment EBITDA less Screener operating profit (a negative line) at 3.5x."
+   },
+   {
+    "name": "Less: net debt outside HZL (Sep-26)",
+    "adj": {
+     "base": -14943,
+     "bull": -14943,
+     "bear": -14943
+    },
+    "metricLabel": "Group net debt ₹3,675 cr + HZL's net cash ₹11,268 cr (Sep-26)",
+    "note": "HZL's own cash is inside its market value, so only the debt outside HZL is deducted: Vedanta standalone ₹6,779 cr, THL Zinc Ventures ₹4,990 cr, Zinc International ₹1,778 cr, Fujairah ₹945 cr, FACOR ₹308 cr and others (Q2FY27 deck, entity-wise net debt). Jun-26: ₹13,871 cr; group net debt fell but the cash built up inside HZL."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -38735,
+     "bull": -32741,
+     "bear": -43461
+    },
+    "metricLabel": "Discount × look-through value (base 28%, bull 23%, bear 33%)",
+    "note": "Derived from Vedanta's own discount to its look-through value (HZL at each weekly close, the unlisted businesses at our base value, net debt as published by that date) on 22 weekly closes from 2026-05-01 (ex-date) to 30-Sep-2026: median 28.4%, 25th percentile 22.6%, 75th percentile 32.4%, range 17.4-34.4%, 33.3% at 30-Sep. Base = median 28%; bull = 25th percentile 23%; bear = the 30-Sep level 33%. Only five months of history exist since the demerger: Nuvama uses 30% and ICICI Direct used 20% before the demerger. Q2FY27 update: percentages unchanged; the amount is re-struck on the 29-Oct-2026 look-through value (base ₹1,38,339 cr)."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (holding company)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Vedanta: a sum of the parts with Hindustan Zinc at market less a holding-company discount (Nuvama 30% on the HZL stake; ICICI Direct 20% before the demerger), the rest at EV/EBITDA. HZL is 95.6% of our look-through value of ₹1,51,925 cr (₹389 a share). Derived from Vedanta's own discount to its look-through value (HZL at each weekly close, the unlisted businesses at our base value, net debt as published by that date) on 22 weekly closes from 2026-05-01 (ex-date) to 30-Sep-2026: median 28.4%, 25th percentile 22.6%, 75th percentile 32.4%, range 17.4-34.4%, 33.3% at 30-Sep. Base = median 28%; bull = 25th percentile 23%; bear = the 30-Sep level 33%. Only five months of history exist since the demerger: Nuvama uses 30% and ICICI Direct used 20% before the demerger."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7.5,
+      "bull": 9,
+      "bear": 7.5
+     },
+     "why": "Own one-year-forward P/E (FY28E EPS ₹30.15) on the same 22 weekly closes since 2026-05-01: median 9.16x × the non-ferrous peers' P/E move over the same window (Hindalco −19.8%, Hindustan Zinc −11.9%, NALCO −13.9%, Hindustan Copper −21.4%; median −16.9%; VAML listed only on 15-Jun) = 7.62x → 7.5x (bull 9x = no move, bear 7.5x = 25th percentile × move). Rough: Vedanta's EPS is ~95% HZL's profit after minorities, at a price that carries the holding-company discount."
+    }
+   ]
+  }
+ },
+ "_q2Why": "Q2FY27 results update (29-Oct-2026). Changed: Zinc India (HINDZINC update), Zinc International volume and US$/t for FY27, copper revenue, the HZL stake at the 29-Oct close, Sep-26 net debt outside HZL, the tax+minorities line (re-synced) and the discount amount on the new look-through value. Unchanged: method, multiples, the 28% / 23% / 33% discount, the 7.5x P/E cross-check, others, other income, interest, capex and payout."
+}

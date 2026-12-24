@@ -6,7 +6,10 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'DEVYANI', 'research');
-const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/DEVYANI.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('DEVYANI: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const SCR =JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keepR = SCR.periods.map(p => /^Mar 20(1[89]|2[0-9])$/.test(p) && `${p.slice(-4)}-05-30` <= '2026-09-30');
 const RL = SCR.periods.filter((_, i) => keepR[i]).map(p => 'FY' + p.slice(-2));
 const RR = k => SCR.rows[k].filter((_, i) => keepR[i]);

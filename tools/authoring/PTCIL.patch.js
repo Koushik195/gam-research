@@ -8,8 +8,19 @@
 // profit and valuation are untouched). Precedents: AETHER, CROMPTON, JUBLINGREA ("drop empty early years entirely").
 // screener.json itself is never edited. Idempotent. Usage: node tools/authoring/PTCIL.patch.js (prints the periods).
 const DROP = /^Mar 20(0\d|1\d|20)\b/;
+// Q2FY27 results update (16-Nov-2026): the QIP allotted 8,54,700 shares at Rs 21,060 on 9-Oct-2026 (Rs 1,800 cr; listed
+// 13-Oct-2026), taking the count to 1,58,47,249. For a model as of 9-Oct-2026 or later (assumptions.asOf), FY26 EPS is
+// restated pro forma on the post-QIP count (engine shares = FY26 profit / FY26 EPS; it has no share-issue line, as for
+// ADANIENSOL.patch.js), the market cap uses the same count, and the post-Jun-2026 shareholding columns are left to the
+// engine's own as-of freeze. Builds as of 30-Sep-2026 are unchanged. Also adds the 16-Nov-2026 close (Rs 23,850, Screener
+// daily series api/company/1270757/chart days=365, fetched 22-Dec-2026; the weekly series has 13-Nov and 20-Nov).
+const ASOF = (() => { try { return JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'PTCIL', 'research', 'assumptions.json'), 'utf8')).asOf || ''; } catch { return ''; } })();
+const POSTQIP = ASOF >= '2026-10-09', SHARES = POSTQIP ? 1.5847249 : 1.4992549;
+const DAILY = [['2026-11-16', 23850]];
 function patchRaw(S) {
   const dropped = [];
+  const P = S.charts?.price?.Price;
+  if (P) for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
   for (const t of ['profit-loss', 'balance-sheet', 'cash-flow', 'ratios']) {
     const T = S.tables?.[t]; if (!T || !Array.isArray(T.periods)) continue;
     const keepIdx = T.periods.map((p, i) => (DROP.test(p) ? -1 : i)).filter(i => i >= 0);
@@ -26,16 +37,17 @@ function patchRaw(S) {
   // 6-Oct-2026, after our as-of date, and is deliberately left out).
   const pl = S.tables['profit-loss'], j = pl.periods.indexOf('Mar 2026');
   if (j >= 0 && pl.rows['Net Profit'][j] === 102) { (S._gamPatch ||= { fetchedAt: S.fetchedAt }).netProfitFY26 = { original: 102, patched: 101.56 }; pl.rows['Net Profit'][j] = 101.56; }
+  if (POSTQIP && j >= 0 && pl.rows['EPS in Rs'][j] === 67.74) { (S._gamPatch ||= { fetchedAt: S.fetchedAt }).epsFY26 = { original: 67.74, patched: 'pro forma on 1.5847 cr post-QIP shares' }; pl.rows['EPS in Rs'][j] = Math.round(101.56 / SHARES * 10000) / 10000; }
   // Market cap: the engine scales Screener's live market cap to the as-of close (live mcap ÷ live price × as-of price), so
   // the live share count leaks in. Screener's Dec-2026 market cap includes the 8,54,700 QIP shares allotted in Oct-2026
   // (after our as-of date). Restate the live market cap on the 31-Mar-2026 count (1,49,92,549 shares, AR FY26 note 19), so the
   // as-of market value is 1.4993 cr x ₹22,190 = ~₹33,270 cr.
   const top = S.topRatios || {}, px = Number(String(top['Current Price'] || '').replace(/[^0-9.]/g, ''));
-  if (px > 0 && !S._gamMcap) { S._gamMcap = top['Market Cap']; top['Market Cap'] = `₹ ${Math.round(1.4992549 * px)} Cr.`; }
+  if (px > 0 && !S._gamMcap) { S._gamMcap = top['Market Cap']; top['Market Cap'] = `₹ ${Math.round(SHARES * px)} Cr.`; }
   // Shareholding: Screener carries an "Oct 2026" column (the pattern filed for the post-as-of QIP allotment). The engine's
   // as-of freeze drops "Sep 2026" but not "Oct 2026", so we drop every quarterly column after Jun-2026 here.
   const sh = S.shareholding?.quarterly;
-  if (sh && Array.isArray(sh.periods)) {
+  if (!POSTQIP && sh && Array.isArray(sh.periods)) {
     const late = p => { const [m, y] = p.split(' '); return +y > 2026 || (+y === 2026 && ['Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'].includes(m)); };
     const keep = sh.periods.map((p, i) => (late(p) ? -1 : i)).filter(i => i >= 0);
     if (keep.length < sh.periods.length) {

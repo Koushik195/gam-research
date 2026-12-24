@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-09",
  "_note": "GAM Research forecast drivers for Bosch Ltd (consolidated, Rs crore). FY26 is the last reported year and excludes Bosch Chassis Systems India (RBIC), bought from the parent in Jul-2026 for Rs9,068.68 cr (99.9% cash). As a common-control deal it is pooled: FY27 consolidates RBIC for the whole year (and FY26 will be restated in the FY27 accounts, after our as-of date). The engine has no acquisition line, so (1) tools/authoring/BOSCHLTD.patch.js puts the Mar-26 balance sheet on a pro forma basis (investments and reserves down by the Rs8,020 cr net cash outflow) and puts back the as-reported Q2FY26 and Q1FY27 quarters that Screener has overwritten with later restated numbers; (2) revenue is a single growth path computed from the business-line build in `build` (Automotive, Consumer Goods, Others, RBIC), and EBITDA margin is the build's blended margin; both are checked in tools/authoring/BOSCHLTD.ctx.js. Valued on P/E, as the street does; the multiple is derived in BOSCHLTD.ctx.js and written here by BOSCHLTD.val.js.",
  "years": [
   "FY27E",
@@ -7,21 +7,21 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  41.47,
-  10.29,
-  9.39
+  44.92,
+  9.59,
+  9.41
  ],
  "_revenueWhy": "From the build below. FY27E +41.5% = Bosch's own businesses +14.7% (Rs22,976 cr) plus a full year of RBIC (Rs5,368 cr, pooled from 1-Apr-2026). Bosch alone: Q1FY27 +22% (mobility +25.7%, power tools +20.9%), but from Q3 it laps the GST 2.0 boost of Sep-2025 and management's FY27 production outlook (May-2026) was 'flattish' (26.9-28.3 mn vehicles vs 26.86 mn); we assume Automotive +15.5% for the year (Q2 +18%, Q3 +13%, Q4 +9%). FY28E +10.3% and FY29E +9.4%: vehicle production +3-5%, content gains from CAFE Phase 3 (draft, Apr-2027) and CV ADAS (Jan/Oct-2027), RBIC +11-12% on ESP/ABS and airbag-ECU penetration. Street: MOSL Rs28,944 cr / Rs31,607 cr (FY27E/FY28E, 11-Aug-2026).",
  "ebitdaMargin": [
-  14.62,
-  14.68,
-  14.74
+  13.62,
+  14.1,
+  14.29
  ],
  "_marginWhy": "Blended from the build: Bosch alone 13.6% / 13.7% / 13.8% (FY24 12.5%, FY25 12.8%, FY26 13.2%, Q1FY27 14.0%; management says the margin is sustainable, but gross margin fell 420bp in Q1 as traded goods rose, royalty and group service fees grew 29% and 24% in FY26, and the >Rs500 cr Q4FY26-Q1FY27 run-rate includes the GST surge) and RBIC 19.0% / 18.8% / 18.6% (12.8% FY23, 15.2% FY24, 19.3% FY25; 'we will hold margins very steady for the next 5 years or so... margins will be under some pressure', Apr-2026). Street: MOSL 14.2% / 14.4%.",
  "capex": [
-  600,
-  650,
-  700
+  750,
+  700,
+  750
  ],
  "_capexWhy": "Bosch's capex was Rs410 cr in FY26 (company; Rs316 cr cash per Screener) and Rs330-640 cr a year in FY22-FY25 (cash). Plus RBIC, whose capex the company called 'a reasonable percentage of TNS' without a number (gap): we assume ~3% of its revenue (~Rs160-200 cr). Investments in the Tata AutoComp and TSF joint ventures are not in capex and not in our treasury forecast (amounts not quantified in our sources).",
  "depRateOnGrossBlock": 9.1,
@@ -37,7 +37,7 @@
  ],
  "_treasuryWhy": "Applied by the engine to opening net treasury, which includes ~Rs1,237 cr of strategic equity and associates that yield only dividends (Rs19 cr in FY26). 5.45% on the total = ~6.25% on the interest-bearing part plus dividends (checked in BOSCHLTD.ctx.js). FY26 treasury income (deposit interest Rs296 cr + group ICDs Rs112 cr + bonds Rs1 cr + fund gains Rs385 cr = Rs794 cr) was ~6.7% of the average interest-bearing treasury; we take 6.25% after the repo rate fell to 5.25% (RBI, held in Aug-2026).",
  "otherIncome": [
-  141,
+  210,
   0,
   0
  ],
@@ -68,15 +68,15 @@
    "auto": 17807.4,
    "cg": 1836,
    "others": 391.3,
-   "rbic": 4750
+   "rbic": 4893.5
   },
   "autoGrowth": [
-   15.5,
-   10,
+   17.2,
+   9,
    9
   ],
   "cgGrowth": [
-   12,
+   14.2,
    10,
    10
   ],
@@ -86,19 +86,19 @@
    3
   ],
   "rbicGrowth": [
-   13,
+   16.8,
    12,
    11
   ],
   "boschMargin": [
-   13.6,
-   13.7,
-   13.8
+   13.4,
+   13.5,
+   13.6
   ],
   "rbicMargin": [
-   19,
-   18.8,
-   18.6
+   14.5,
+   16.5,
+   17
   ],
   "rbicDep": [
    100,
@@ -189,5 +189,9 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 update (9-Nov-2026): FY27E raised to +44.92% (was +41.47%). H1FY27 revenue was Rs14,822 cr consolidated incl. RBIC (Q2 Rs7,655 cr, +28.2% YoY restated), ~11% above our Q2 path: Bosch alone +28.6% in Q2 (Power Solutions +36.4%, record quarter, pre-festive OEM build) and RBIC +27.9%. Management expects a modest H2 (high GST-boosted base, weak monsoon, inflation, RBI hike to 5.50%): we assume H2 +8-10% YoY, so Automotive +17.2% (was +15.5%), Consumer Goods +14.2% (H1 +19%), RBIC +16.8% on its now-disclosed FY26 revenue of Rs4,893.5 cr (was our estimate Rs4,750 cr). FY28E +9.7% / FY29E +9.4%: Automotive +9% a year (CAFE Phase 3 notified for Apr-2027, BS7 draft for 2029/2031), RBIC +12%/+11%.",
+ "_q2Why_margin": "Q2FY27 update: cut to 13.62% / 14.1% / 14.29% (was 14.62% / 14.68% / 14.74%). Q2 consolidated EBITDA margin was 13.5% (14.1% in Q2FY26 restated): aluminium and ECU prices and a weaker rupee against the euro raised material cost to 66% of sales. RBIC is the main change: Q2 margin 15.6% and H1 13.8% vs 18.5% in FY26 (one-time ESP10 start-up and ABS-line costs, depreciation-method change, commodities recovered with a lag and not always in full, CFO). We now model RBIC at 14.5% / 16.5% / 17.0% (was 19.0% / 18.8% / 18.6%) and Bosch alone at 13.4% / 13.5% / 13.6% (was 13.6-13.8%; standalone H1 13.5%, Q2 13.0%).",
+ "_q2Why_capex": "Q2FY27 update: H1 capex already ~Rs350 cr and the CFO said spend peaks in Q3 (line upgrades for volume): FY27E Rs750 cr (was Rs600 cr), FY28-29E Rs700 / Rs750 cr.",
+ "_q2Why_otherIncome": "Q2FY27 update: Q2 other income before the Rs130 cr exceptional credit was Rs97 cr (we had ~Rs75 cr a quarter); H1 Rs323 cr on the reported basis. With H2 at the Q2 run-rate (~Rs97 cr a quarter), FY27E other income ~Rs517 cr = Rs307 cr from the yield plus Rs210 cr (was Rs141 cr). The Rs130.4 cr reversal of the long-service award provision (exceptional, Q2) is not in our estimates."
 }

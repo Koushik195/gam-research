@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-26",
  "_note": "GAM Research forecast drivers for Adani Power (consolidated, ₹ crore). One segment: power generation (all plants, PPA and merchant sales, consolidated incl. 49%-held MPGL). Segment revenue = power sold (MU) × continuing revenue per kWh; EBITDA = power sold × continuing operating EBITDA per kWh (the build in `powerBuild`, checked against the model in ADANIPOWER.ctx.js). Forecasts carry no prior-period regulatory income (FY26 had ₹2,146 cr net; Q1FY27 ₹1,386 cr, which will sit in reported FY27 but not in our FY27E). The FY26 base (Screener revenue ₹54,241 cr) includes ₹459 cr of one-time revenue. Net Profit and EPS are attributable to owners (ADANIPOWER.patch.js); the tax line also carries minorities. Valued on EV/EBITDA (the street's method) on Sep-28E EBITDA.",
  "years": [
   "FY27E",
@@ -14,9 +14,9 @@
    "marginLabel": "EBITDA",
    "base": 54241,
    "growth": [
-    18.4215,
-    11.0644,
-    11.5223
+    24.8502,
+    7.2061,
+    12.3967
    ],
    "revPct": [
     100,
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    35.7265,
-    36.7241,
-    38.4615
+    34.8631,
+    36.3333,
+    38
    ],
    "hist": {
     "driver": "sales",
@@ -34,7 +34,8 @@
     "adjEbitda": "ebitdaScr"
    },
    "_why": "Revenue = power sold × continuing revenue per kWh (see powerBuild). FY27E ₹64,233 cr: 109,800 MU (+11%; Q1 28,777 MU at 78% PLF, then ~81,000 MU for Q2-Q4, +9% YoY, as Korba Ph-II's first unit and Churk add little before Q4) at ₹5.85/kWh (Q1 ₹6.10 with high import-coal pass-through; FY26 ₹5.42). FY28E ₹71,340 cr: 123,000 MU (Korba Ph-II 1,320 MW full year, Mahan Ph-II 1,600 MW from Q1/Q3FY28) at ₹5.80. FY29E ₹79,560 cr: 136,000 MU (part-year contribution from the 4,000 MW guided for FY29, assuming slippage of ~2 quarters) at ₹5.85 as new PPAs with ₹3.6-4.3/kWh capacity charges start.",
-   "_marginWhy": "Continuing operating EBITDA per kWh (before other income): ₹1.44 (FY23), 2.21 (FY24, Godda's first year and high merchant prices), 2.04 (FY25), 1.97 (FY26), 2.29 (Q1FY27, peak-season PLF and merchant ₹7.04/kWh after the Middle East disruption). FY27E ₹2.09: Q1 plus ~₹2.02 for Q2-Q4 (FY26 Q2-Q4: ₹1.91). FY28E ₹2.13 and FY29E ₹2.25: new units earn ~₹3+/kWh on tied capacity charges while merchant prices normalise. Street FY29E EBITDA is ~₹35,000 cr (MOFSL ₹35,310 cr); ours ₹30,600 cr is ~13% lower because we assume part of the FY29 capacity slips."
+   "_marginWhy": "Continuing operating EBITDA per kWh (before other income): ₹1.44 (FY23), 2.21 (FY24, Godda's first year and high merchant prices), 2.04 (FY25), 1.97 (FY26), 2.29 (Q1FY27, peak-season PLF and merchant ₹7.04/kWh after the Middle East disruption). FY27E ₹2.09: Q1 plus ~₹2.02 for Q2-Q4 (FY26 Q2-Q4: ₹1.91). FY28E ₹2.13 and FY29E ₹2.25: new units earn ~₹3+/kWh on tied capacity charges while merchant prices normalise. Street FY29E EBITDA is ~₹35,000 cr (MOFSL ₹35,310 cr); ours ₹30,600 cr is ~13% lower because we assume part of the FY29 capacity slips.",
+   "_q2Why": "Revenue and EBITDA re-derived from the revised powerBuild (Q2FY27 update): FY27E ₹67720 cr / ₹23609.3 cr, FY28E ₹72600 / 26378 cr, FY29E ₹81600 / 31008 cr."
   }
  ],
  "powerBuild": {
@@ -51,36 +52,37 @@
    22750
   ],
   "plf": [
-   72.9,
-   73.4,
+   71.5,
+   71.5,
    73
   ],
   "salesMu": [
-   109800,
-   123000,
+   109050,
+   121000,
    136000
   ],
   "revPerKwh": [
-   5.85,
-   5.8,
-   5.85
+   6.21,
+   6,
+   6
   ],
   "ebitdaPerKwh": [
-   2.09,
-   2.13,
-   2.25
+   2.165,
+   2.18,
+   2.28
   ],
   "revenue": [
-   64233,
-   71340,
-   79560
+   67720,
+   72600,
+   81600
   ],
   "ebitda": [
-   22948.2,
-   26199,
-   30600
+   23609.3,
+   26378,
+   31008
   ],
-  "_capWhy": "Average effective capacity: FY27E 18,150 MW + Churk 180 MW (revival from ~Q3) + Korba Ph-II 1,320 MW (first unit by Dec-2026, guided); FY28E adds Korba Ph-II full year and Mahan Ph-II (U1 Q1FY28, U2 Q2/Q3FY28); FY29E adds ~1,500 MW average from the 4,000 MW guided for FY29 (Raipur and Raigarh Ph-II at 62%/54% progress in Jul-2026). PLF ~73% (FY25 71%, FY26 67%, Q1FY27 78%) with ~6.5% auxiliary use (FY26: 99,148 MU sold from ~105,600 MU generated)."
+  "_capWhy": "Average effective capacity: FY27E 18,150 MW + Churk 180 MW (revival from ~Q3) + Korba Ph-II 1,320 MW (first unit by Dec-2026, guided); FY28E adds Korba Ph-II full year and Mahan Ph-II (U1 Q1FY28, U2 Q2/Q3FY28); FY29E adds ~1,500 MW average from the 4,000 MW guided for FY29 (Raipur and Raigarh Ph-II at 62%/54% progress in Jul-2026). PLF ~73% (FY25 71%, FY26 67%, Q1FY27 78%) with ~6.5% auxiliary use (FY26: 99,148 MU sold from ~105,600 MU generated).",
+  "_q2Why": "Q2FY27 (26-Oct-2026 update): H1 sold 55,147 MU at continuing ₹6.27/kWh revenue and ₹2.25/kWh operating EBITDA. H2FY27E 53,900 MU (+6% YoY; management: \"normal expectation\" PLF ~65% once hydro normalises, Korba Ph-II U1 from Q3, U2 around Dec) at ₹6.15/kWh and ₹2.08/kWh (H2FY26 ₹1.85; Gujarat base-rate revision now in the running tariff, Mutiara on 35-40% domestic coal, medium-term PPAs replace merchant) → FY27E 109,050 MU, ₹6.21 and ₹2.165/kWh. FY28E volume trimmed to 121,000 MU (65% normal PLF on the old fleet); FY28-29E revenue/kWh ₹6.00 (higher imported-coal pass-through, Uttarakhand-type capacity charges ₹4.30/kWh) and EBITDA/kWh +₹0.05 (₹2.18 / 2.28) for the structural gains above. Excludes the ₹2,422 cr Q2 prior-period income (and the ₹1,970 cr Haryana reversal) as before."
  },
  "unallocated": [
   0,
@@ -116,9 +118,9 @@
  ],
  "_otherIncomeWhy": "Built from the FY26 note (continuing part only; prior-period LPS/carrying cost excluded): interest on deposits/margin money ₹458 cr → ₹450 cr a year; amortised government grant ₹400 cr (₹400.31 cr in both FY25 and FY26) → ₹400 cr; current-period LPS and other customer interest ~₹200 cr in FY26 → ₹250 / 150 / 150 cr as Bangladesh arrears (~US$400 mn) are collected; scrap, write-backs and other ~₹300 cr; FX gains (₹313 cr) not forecast; plus share of associates (JPVL from Q1FY27: ₹118 cr in Q1) ₹400 / 400 / 400 cr. Screener's Q1FY27 other income ₹538 cr = continuing ₹385.5 cr + associates ₹118 cr + one-time ₹34 cr.",
  "interest": [
-  3800,
-  5000,
-  6400
+  3300,
+  4600,
+  6000
  ],
  "_interestLabel": "Finance cost",
  "_interestWhy": "Finance cost ₹3,367 cr in FY26 on average borrowings of ~₹47,000 cr (~7.2% after capitalisation); Q1FY27 ₹901 cr on ₹58,381 cr gross debt. Borrowings rise with the ~₹60,000 cr funding gap (our model: ~₹64,000 cr Mar-27E, ~₹80,000 cr Mar-28E); interest on project debt is capitalised until the units start, so P&L interest steps up as Korba Ph-II (FY27-28) and Mahan Ph-II (FY28) and the FY29 units are commissioned. MOFSL: ₹4,200 / 7,400 / 9,500 cr.",
@@ -266,5 +268,6 @@
     }
    ]
   }
- }
+ },
+ "_interestQ2Why": "Q2FY27 finance cost ₹760 cr (Q1 ₹901 cr) despite gross debt of ₹61,860 cr: net debt flat at ₹45,846 cr after ~₹6,000 cr GUVNL receipts, AA+ upgrade; CFO expects finance cost \"largely flat\". FY27E ₹3,300 cr (H2 ~₹820 cr a quarter); FY28-29E cut by ₹400 cr each (peak debt ~₹1 lakh cr by FY30-31, CFO)."
 }

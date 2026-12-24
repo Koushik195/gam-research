@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-05",
  "_note": "Standalone model (Exide Industries Ltd = the lead-acid business), the basis the street uses for the core (MOFSL, ICICI Securities report standalone numbers). The lithium-ion subsidiary EESL, the HDFC Life stake and other investments are valued separately in the sum of the parts. FY26 base = Screener standalone (revenue Rs17,269 cr, EBITDA Rs1,946 cr, PAT Rs1,111 cr). One segment ('core') so that bull/bear deltas flow through the engine's SOTP scenarios. Core, HDFC Life and EESL values are computed in tools/authoring/EXIDEIND.ctx.js and written here by EXIDEIND.val.js.",
  "years": [
   "FY27E",
@@ -14,9 +14,9 @@
    "marginLabel": "EBITDA",
    "base": 17269,
    "growth": [
-    12.91,
-    9.35,
-    9.11
+    15.61,
+    9.38,
+    9.12
    ],
    "revPct": [
     100,
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    11.6,
-    11.9,
-    12
+    12.2,
+    12.2,
+    12.3
    ],
    "hist": {
     "driver": "coreRev",
@@ -34,7 +34,9 @@
     "adjEbitda": "coreEbitda"
    },
    "_why": "Revenue = sum of five business lines (assumptions.build, checked in EXIDEIND.ctx.js). FY27E +12.9%: Q1FY27 +17.6% (volume double digit in most lines, prices +4-6% YoY), a low Q2 base (Q2FY26 -2% after the GST washout), then a high auto-OEM base in H2 (management, 3-Aug-2026). FY28-29E ~9%: management's medium-term 'high single digit to early double digit' for the core (5-year CAGR 11% +/-1%, Q4FY26 call), replacement demand from the FY26-27 OEM surge (2.5-3 years later), solar and exports recovering; telecom and e-rickshaw keep shifting to lithium.",
-   "_marginWhy": "EBITDA margin (Screener basis): FY26 11.3%, Q1FY27 12.3% (seasonal peak: inverter season; Q2FY26 was 9.5%). FY27E 11.6%: input costs (rupee lead, sulphur up from Rs15 to Rs75/kg, polypropylene) are being passed on in steps; cost-excellence savings. FY28-29E 11.9-12.0%: operating leverage on ~9% growth. Street: MOFSL 11.2%/12.0% FY27-28E, ICICI Securities 11.9%/12.4%."
+   "_marginWhy": "EBITDA margin (Screener basis): FY26 11.3%, Q1FY27 12.3% (seasonal peak: inverter season; Q2FY26 was 9.5%). FY27E 11.6%: input costs (rupee lead, sulphur up from Rs15 to Rs75/kg, polypropylene) are being passed on in steps; cost-excellence savings. FY28-29E 11.9-12.0%: operating leverage on ~9% growth. Street: MOFSL 11.2%/12.0% FY27-28E, ICICI Securities 11.9%/12.4%.",
+   "_q2Why": "FY27E revenue +12.9% -> 15.61%: H1FY27 Rs10,331 cr (+18.9%); H2 assumed +12% (management: OEM to moderate to low double digit on a high base, aftermarket to hold its H1 pace; cumulative price increases of 9-10% on 4W and ~5% on 2W since January). FY28-29E business-line growth unchanged.",
+   "_q2MarginWhy": "EBITDA margin FY27E 11.6% -> 12.2%, FY28E 11.9% -> 12.2%, FY29E 12.0% -> 12.3%: H1FY27 12.2% (Q2 12.1% even in the seasonally weak quarter); management will stay in a 12-12.5% corridor at current lead and rupee levels, passing input costs through calibrated price increases (call, 5-Nov-2026)."
   }
  ],
  "unallocated": [
@@ -62,9 +64,9 @@
  ],
  "_treasuryWhy": "Set to zero: the engine's 'treasury' includes the HDFC Life stake (Rs5,140 cr at Mar-26 fair value) and the EESL investment at cost (Rs4,802 cr), which earn no interest. Treasury income is built on liquid funds only, in otherIncome.",
  "otherIncome": [
-  58.3,
-  85.5,
-  175.9
+  80,
+  95,
+  180
  ],
  "_otherIncomeWhy": "Built (EXIDEIND.ctx.js checks it): 7% on average liquid funds (cash Rs165 cr + liquid mutual funds Rs254 cr at Mar-26; FY26 treasury income Rs32 cr: mutual-fund gains Rs30.6 cr + interest Rs1.2 cr) after funding EESL infusions, + dividends on investments Rs21-23 cr (HDFC Life, Faering, LIC Housing: Rs18.5 cr in FY26; subsidiaries Rs2.0 cr) + guarantee commission from EESL Rs6 cr (FY26 Rs5.6 cr) + foreign-exchange gains Rs10 cr (FY26 Rs27.9 cr, FY25 Rs9.5 cr; not forecast at the FY26 level) + other Rs7 cr. FY26 (Screener) Rs82 cr; TTM to Jun-2026 Rs79 cr; Q1FY27 Rs14 cr as cash went to EESL.",
  "interest": [
@@ -96,27 +98,27 @@
   },
   "growth": {
    "autoDomestic": [
-    14,
+    17,
     9,
     9
    ],
    "homeUps": [
-    12,
+    16,
     9,
     8
    ],
    "solar": [
-    15,
+    30,
     14,
     12
    ],
    "exports": [
-    12,
+    18,
     10,
     10
    ],
    "industrialDomestic": [
-    11,
+    9,
     9,
     9
    ]
@@ -185,7 +187,8 @@
     "bear": 30
    }
   },
-  "otherInvestmentsBook": 538.13
+  "otherInvestmentsBook": 538.13,
+  "_q2Why": "Q2FY27 (5-Nov-2026): auto OEM +25% for a fourth quarter and replacement double digit for a fourth quarter (auto line 14% -> 17% for FY27E); home inverters +20% YoY, solar +40%+, exports +20%+ (second quarter running), industrial ex-telecom only high single digit with railway and power tenders still muted (11% -> 9%). FY28-29E unchanged."
  },
  "dcf": {
   "rf": 6.5,
@@ -234,12 +237,13 @@
    {
     "name": "Lead-acid core: P/E on Sep-28E standalone EPS (ex HDFC Life dividend)",
     "adj": {
-     "base": 25550,
-     "bull": 31073,
-     "bear": 13909
+     "base": 27170,
+     "bull": 32943,
+     "bear": 14869
     },
-    "metricLabel": "Sep-28E standalone EPS Rs19.6 less HDFC Life dividend Rs0.16 x 15.5x (bull 17x on Rs21.7, bear 10x on Rs16.5) x 85.00 cr shares",
-    "note": "Core P/E = Exide's own forward P/E net of its investments (median 17x since the Exide Life sale, Jan-2022 to Sep-2026) x the auto-component sector move (−7.8%), nearest half-turn."
+    "metricLabel": "Sep-28E standalone EPS Rs20.8 less HDFC Life dividend Rs0.16 x 15.5x (bull 17x on Rs23.0, bear 10x on Rs17.7) x 85.00 cr shares",
+    "note": "Core P/E = Exide's own forward P/E net of its investments (median 17x since the Exide Life sale, Jan-2022 to Sep-2026) x the auto-component sector move (−7.8%), nearest half-turn.",
+    "_q2Why": "Q2FY27 update (5-Nov-2026): multiples unchanged (15.5x / 17x / 10x core P/E, derived at initiation); only the Sep-28E EPS changes. Was {\"base\":25550,\"bull\":31073,\"bear\":13909}. HDFC Life, EESL and other investments kept at the initiation values."
    },
    {
     "name": "HDFC Life: 8.70 cr shares at market less discount",
@@ -309,5 +313,6 @@
     }
    ]
   }
- }
+ },
+ "_q2OtherIncomeWhy": "FY27E Rs58 cr -> Rs80 cr: H1FY27 other income Rs56 cr (Q2 Rs42 cr, incl. investment dividends and FX gains); FY28-29E raised modestly for the higher cash path."
 }

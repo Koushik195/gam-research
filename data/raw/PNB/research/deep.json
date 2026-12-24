@@ -1,0 +1,51 @@
+{
+ "symbol": "PNB",
+ "asOf": "2026-09-30",
+ "_note": "Street, peers, ownership, gaps and conflicts as they stood on 30-Sep-2026.",
+ "street": {
+  "_method": "Every broker that discloses a method values PNB on P/ABV (book less net NPA) or P/B of FY28E / Jun-28E book: Motilal Oswal 0.9x FY28E ABV, Nirmal Bang 0.75x Jun-28E ABV, JM Financial 0.8x FY28E BVPS. Citi's method was not disclosed in the source we found. No SOTP: subsidiaries (PNB Housing 28%, PNB MetLife 30%) are not added separately by these brokers.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-07-19", "rating": "Buy", "tp": 135, "method": "P/ABV", "multiple": "0.9x", "on": "FY28E ABV", "thesis": "Q1 beat on lower provisions; ROA ~1.06% / ROE 15.4% FY27E; estimates raised 8.5%/4.0% FY27/28E", "src": "https://investmentguruindia.com/newsdetail/buy-punjab-national-bank-for-the-target-rs-135-by-motilal-oswal-financial-services-ltd543698", "published": "2026-07-20" },
+   { "broker": "Nirmal Bang", "date": "2026-07-20", "rating": "Hold", "tp": 115, "method": "P/ABV", "multiple": "0.75x", "on": "Jun-28E ABV", "thesis": "Steady Q1, but ROA to trend below the 1% guidance (FY27E 0.93%, FY28E 0.90%); ROE ~13%", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-07/17845256170.16832700.pdf", "published": "2026-07-20" },
+   { "broker": "Citi", "date": "2026-07-03", "rating": "Sell", "tp": 103, "method": null, "multiple": null, "on": null, "thesis": "Deposit growth 8.5% missed the 9-10% target; retail growth lags; Q1 ROA estimate 0.80-0.85%", "src": "https://univest.in/blogs/pnb-share-price-citi-sell-rating-target-103", "published": "2026-07-03" },
+   { "broker": "JM Financial", "date": "2026-05-06", "rating": "Reduce", "tp": 110, "method": "P/B", "multiple": "0.8x", "on": "FY28E BVPS", "thesis": "Core trends muted; FY27 NIM guidance of 2.6-2.7% looks difficult; non-core fees 40% of FY26 PBT and will fade", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-05/17780564280.78000000.pdf", "published": "2026-05-06" }
+  ],
+  "consensusNote": "Median of the four targets standing on 30-Sep-2026 (latest note per broker that we could read): ₹112.5. A post-Q1 upgrade of JM Financial to Add (₹120) was reported in a retail-broker blog we could not open; with it the median would be ₹117.5 (gap). IDBI Capital (Buy ₹174, 17-Mar-2026) predates the FY26 results and is left out as stale.",
+  "streetEstimates": {
+   "motilalMay": { "src": "MOSL 4QFY26 note (5-May-2026), bsmedia 2026-05/17780455060", "published": "2026-05-05", "eps": { "FY27E": 18.2, "FY28E": 21.4 }, "abv": { "FY26": 115, "FY27E": 128, "FY28E": 144 }, "pat": { "FY27E": 20970, "FY28E": 24600 }, "nim": { "FY27E": 2.4, "FY28E": 2.5 } },
+   "nirmalBang": { "src": "Nirmal Bang 1QFY27 (20-Jul-2026)", "published": "2026-07-20", "pat": { "FY27E": 19522, "FY28E": 21204 }, "roa": { "FY27E": 0.93, "FY28E": 0.90 }, "roe": { "FY27E": 13.0, "FY28E": 12.7 } },
+   "jmMay": { "src": "JM Financial 4QFY26 (6-May-2026)", "published": "2026-05-06", "bv": { "FY27E": 128.1, "FY28E": 140.3 } }
+  }
+ },
+ "peers": { "_note": "PSU-bank set per the note at the top of tools/authoring/SBIN.ctx.js (SBIN.psuset.js, read only): the thirteen listed PSU banks, PNB excluded as self; members with a loss year FY21-FY26 or a trailing P/E above 100x since Apr-2021 excluded from the move (computed there). Large four private banks for a sensitivity row." },
+ "events": [
+  { "date": "2018-01-29", "event": "PNB files a CBI complaint over fraudulent letters of undertaking at its Brady House branch (total later ~₹14,357 cr)", "src": "Wikipedia", "published": "2018-05" },
+  { "date": "2020-04-01", "event": "Oriental Bank of Commerce and United Bank of India amalgamated into PNB", "src": "AR FY22", "published": "2022-06" },
+  { "date": "2021-05", "event": "QIP of ₹1,800 cr at ₹33.75 (53.3 cr shares)", "src": "AR FY22 p.180", "published": "2022-06" },
+  { "date": "2024-09", "event": "QIP of ₹5,000 cr at ₹103.75 (48.2 cr shares); Government stake 73.15% → 70.08%", "src": "AR FY25 p.66, p.378", "published": "2025-06" },
+  { "date": "2025-04-01", "event": "Q1FY26: one-time tax charge on moving to the new tax regime (tax ₹5,083 cr; profit ₹1,675 cr)", "src": "Q1FY27 deck p.23; Business Today 18-Jul-2026", "published": "2026-07-18" },
+  { "date": "2026-07-18", "event": "Q1FY27 results: profit ₹5,253 cr, GNPA 2.78%, NNPA 0.28%, CRAR 18.13%; ₹390 cr floating provision for the ECL switch (1-Apr-2027)", "src": "Q1FY27 deck", "published": "2026-07-18" }
+ ],
+ "ownership": { "asOf": "Jun-2026", "promoter": 70.08, "promoterName": "President of India (Government of India)", "fii": 5.93, "dii": 16.06, "mf": 6.51, "fiBanksInsurance": 9.54, "public": 7.91, "shareholders": 2231532, "shares": 1149.29, "src": "Q1FY27 deck p.32; Screener shareholding (BSE pattern, Jun-2026)" },
+ "critiques": [
+  "JM Financial (6-May-2026): FY27 NIM guidance of 2.6-2.7% 'looks difficult'; treasury and write-off recoveries were ~40% of FY26 PBT, 'finite and will gradually fade'.",
+  "Nirmal Bang (20-Jul-2026): ROA likely below management's 1% guidance over the medium term; return trajectory to moderate.",
+  "Citi (3-Jul-2026): deposit growth (8.5%) missed the 9-10% target; retail growth lags corporate and overseas lending.",
+  "Motilal Oswal (19-Jul-2026): controlled credit cost and opex drive the beat; Buy at 0.9x FY28E ABV."
+ ],
+ "gaps": [
+  "JM Financial's post-Q1FY27 note (reported upgrade to Add, ₹120) could not be read; we use its 6-May-2026 note (Reduce, ₹110) and show the effect on the median.",
+  "Motilal Oswal's 19-Jul-2026 note itself was not readable (Trendlyne login); method and target from investmentguruindia's summary, absolute estimates from MOSL's 5-May-2026 note.",
+  "Citi's valuation method and estimates are not disclosed in the source we found.",
+  "No consensus estimate standing on 30-Sep-2026 was available to us.",
+  "Named institutional holders above 1% (e.g., LIC) at Jun-2026 were not extracted; only category totals are shown.",
+  "Exact allotment date of the 2024 QIP not found in the documents we read; the shareholding pattern places it in the Sep-2024 quarter (Government 73.15% at Jun-2024, 70.08% at Sep-2024).",
+  "Consolidated net advances and provisions for FY21-FY24 come from older annual reports (AR FY22, AR FY24); provisions excluding tax are our derivation (provisions and contingencies less tax implied by Screener PBT and profit).",
+  "The ECL one-time impact (₹9,500-10,000 cr gross, management) and whether it goes through profit or reserves was not settled by 30-Sep-2026; not in our forecasts."
+ ],
+ "conflicts": [
+  "IANS / Angel One reported Q1FY27 profit of ₹5,339 cr; the company's standalone figure is ₹5,253 cr (deck p.23); Screener's consolidated Q1FY27 profit is ₹5,835 cr. We use the company's standalone figure for KPIs and Screener's consolidated figures in the model.",
+  "Q1FY27 NIM: 2.50% global vs 2.64% domestic (both company); press reports quote one or the other.",
+  "Screener carries a Sep-2026 quarter and half-year balance sheet published in Oct-2026: never used (the model freezes at Q1FY27)."
+ ]
+}

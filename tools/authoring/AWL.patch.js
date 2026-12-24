@@ -26,7 +26,18 @@ const OPERATIONAL = {
 };
 const r1 = v => Math.round(v * 10) / 10, r2 = v => Math.round(v * 100) / 100;
 
+// Exact close for the Q2FY27 results-update date (Screener's stored series is weekly). Source: Screener daily chart API
+// (api/company/1275165/chart/?q=Price&days=90), fetched 22-Dec-2026: 27-Oct-2026 ₹176.35, 28-Oct-2026 ₹165.49.
+// src/model.js drops points after the as-of date, so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-10-28', 165.49]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Operating Profit on the company\'s operational-EBITDA basis (derivative gains/losses regrouped); Other Income reduced by the same amount. Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const [tab, map] of Object.entries(OPERATIONAL)) {

@@ -1,0 +1,194 @@
+{
+ "asOf": "2026-10-27",
+ "_note": "GAM Research forecast drivers for One 97 Communications (Paytm), consolidated, ₹ crore. Single-segment engine model: revenue grows at the rate of the business-line build (payments, financial-services distribution, marketing, other; checked to model revenue in PAYTM.ctx.js). EBITDA is REPORTED (after the ESOP charge, before other income): the company discontinued adjusted metrics in FY27, and our multiple history uses the same basis. Treasury = the company's own \"cash balance\" (customer and escrow money taken out) less lease liabilities. Valued on P/E on Sep-28E EPS with a rule-derived multiple; EV/EBITDA and DCF cross-checks.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "base": {
+   "payments": 4646,
+   "finserv": 2594,
+   "marketing": 952,
+   "other": 245
+  },
+  "_baseWhy": "FY26 revenue by line: payment services ₹4,646 cr, distribution of financial services ₹2,594 cr, marketing services ₹952 cr, other operating revenue ₹245 cr (Q4FY26 earnings release p.13, 6-May-2026).",
+  "names": {
+   "payments": "Payment services",
+   "finserv": "Distribution of financial services",
+   "marketing": "Marketing services",
+   "other": "Other operating revenue (PIDF subsidy until Dec-2025)"
+  },
+  "growth": {
+   "payments": [
+    26.45,
+    30.45,
+    17.5
+   ],
+   "finserv": [
+    42.9,
+    30,
+    22
+   ],
+   "marketing": [
+    10,
+    5,
+    5
+   ],
+   "other": [
+    -83,
+    5,
+    5
+   ]
+  },
+  "mdr": [
+   30,
+   650,
+   800
+  ],
+  "_growthWhy": "Payments: +20% in FY26, +33% in Q1FY27 (merchant GMV +31%, processing margin above 4 bp); ex-MDR we take +28% / +20% / +17%. UPI MDR: NPCI announced on 15-Sep-2026 a 0.4% fee on merchant UPI payments above ₹2,000 from 15-Oct-2026, small merchants exempt and the split between banks, apps and acquirers still to be set. Brokers put Paytm's FY28E MDR revenue at ₹470 cr (JM Financial), ~₹1,000 cr (Macquarie) and ₹1,120 cr (Emkay); we take ₹100 cr in FY27E (5½ months, ramp-up), ₹550 cr in FY28E and ₹700 cr in FY29E, inside payments, because merchants may steer large payments to other modes and the sharing formula is not settled. Financial services: +52% in FY26, +45% in Q1FY27 (merchant loans, Postpaid, personal loans, broking); we fade to +40% / +28% / +22%. Marketing: −18% in FY26, −3% in Q1FY27: roughly flat. Other operating revenue: PIDF ended in Dec-2025 (₹8 cr in Q1FY27 vs ₹54 cr a year earlier), so −80% in FY27E. Total FY27E +26.4%, above the \"higher than 22%\" guide, in line with Q1 (+28%).",
+  "_q2Why": "Q2FY27 (26-Oct-2026): payments ₹1,434 cr (+25% YoY, +3.6% QoQ) on merchant GMV flat QoQ at ₹7.1 lakh cr; financial services ₹912 cr (+49% YoY, +12% QoQ); marketing ₹287 cr; other ₹15 cr (PIDF ₹12 cr). H2 path: payments ex-MDR +4% / +3% QoQ (FY27E ex-MDR +25.8%, was +28%), financial services +6% / +5% QoQ (FY27E +42.9%, was +40%), marketing +10% (festive Q2), other −83%. UPI MDR: NPCI deferred the 15-Oct-2026 start to after Diwali with no new date (13-Oct-2026), so FY27E MDR is cut to ₹30 cr (was ₹100 cr); management calls its 2.5 bp processing-margin uplift the \"most conservative\" case (≈₹700 cr a year on current GMV), so FY28E/FY29E MDR rise to ₹650 / 800 cr (was ₹550 / 700 cr), still below that, for steering and the 2-3 quarters management expects the outcome to take to stabilise. Totals: FY27E ₹10,672 cr (+26.5%), FY28E ₹13,628 cr (+27.7%), FY29E ₹16,087 cr (+18.0%)."
+ },
+ "revenueGrowth": [
+  26.49,
+  27.7,
+  18.04
+ ],
+ "_revenueWhy": "Sum of the business-line build (checked in PAYTM.ctx.js to within 0.3%).",
+ "ebitdaMargin": [
+  10.6,
+  16.4,
+  19
+ ],
+ "_marginWhy": "Reported EBITDA (after the ESOP charge) was 5.9% in FY26 and 8.3% in Q1FY27 (₹203 cr). Excluding MDR we assume 9.5% / 13% / 15.5% for FY27-29E: indirect costs grew 6% y/y in Q1FY27 against revenue +28% (47% of revenue vs 56%), ESOP cost rises to ₹250-300 cr (guide), and management targets 15-20% in \"two and a half to three years\" (May-2026). MDR revenue is added at ~85% EBITDA conversion (JM Financial: ₹470 cr revenue → ₹440 cr EBITDA in FY28E). Street: MOSL FY28E EBITDA ₹2,080 cr (15.2%, before MDR; Jul-2026), Morgan Stanley ~19% by FY29.",
+ "adjBridge": {
+  "esop": [
+   275,
+   300,
+   325
+  ],
+  "_why": "ESOP charge inside reported EBITDA: ₹174 cr in FY26, guided ₹250-300 cr for FY27; we assume ₹275 / 300 / 325 cr. Shown for reference only (EBITDA before ESOP is no longer a company metric)."
+ },
+ "capex": [
+  500,
+  550,
+  600
+ ],
+ "_capexWhy": "Capex (Screener) ₹479 cr in FY26, ₹322 cr in FY25: devices (1.57 crore subscription merchants, +27 lakh y/y) and technology; device cost has come down (D&A −21% y/y in Q1FY27).",
+ "depRateOnGrossBlock": 15,
+ "_depWhy": "15% of average gross block gives ₹580 cr of D&A in FY27E, inside the ₹550-600 cr guide (Q1FY27 release p.8); the engine's implied FY26 rate (16.6%) would give ~₹640 cr.",
+ "treasuryYield": [
+  5.5,
+  5.5,
+  5.5
+ ],
+ "_treasuryWhy": "Own treasury at Mar-26 ₹13,143 cr: the company's \"cash balance\" ₹13,315 cr (excludes Paytm Money customer funds and escrow/nodal balances, includes ₹700 cr pre-funded by the PA subsidiary) less ₹172 cr of lease liabilities (no borrowings). Other income was ₹854 cr in FY26 before exceptional items (~6.5% on average cash) and ₹182 cr in Q1FY27; management expects it \"broadly steady through FY 2027\" after the repo-rate cuts, and part of the cash sits in lower-yield USD assets. 5.5% gives ~₹723 cr in FY27E.",
+ "otherTreasury": {
+  "base": -4211,
+  "_why": "Screener's cash + investments at Mar-26 (₹17,526 cr) less the company-defined cash balance (₹13,315 cr): customers' money in escrow/nodal accounts for merchant settlement (₹4,459 cr restricted escrow; AR FY26 note 9) and Paytm Money client funds, matched by ₹5,130 cr \"payable to merchants\" inside working capital. Taken out of treasury so it nets inside working capital."
+ },
+ "interest": [
+  25,
+  28,
+  30
+ ],
+ "_interestWhy": "No borrowings; finance cost is lease interest (₹18 cr in FY26, ₹7 cr in Q1FY27).",
+ "taxRate": [
+  16,
+  17,
+  20
+ ],
+ "_taxWhy": "Tax ₹30 cr on ₹738 cr of profit before exceptional items in FY26 and ₹27 cr on ₹247 cr in Q1FY27 (11%): Paytm carries unrecognised deferred tax assets on ₹7,792 cr of tax losses (tax effect ₹1,961 cr, expiring FY27-FY34; AR FY26 tax note), so the rate rises only gradually toward 25%.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend has ever been paid; management prefers to keep cash for MTF, AI, capex and selective acquisitions (Q4FY26 release p.11).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 10,
+  "fadeMarginTo": 25,
+  "fadeCapexPctTo": 3.5,
+  "depPctOfSales": 3.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free, but a newly profitable, regulation-exposed payments and loan-distribution business: 1.1 gives a 13.1% cost of equity.",
+  "_tgWhy": "Digital payments and credit distribution grow faster than nominal GDP: 6% after 15 years.",
+  "_fadeWhy": "Growth fades from FY29E ~18% to 10% by year 15; reported EBITDA margin rises to 25% (management: structural margins \"significantly higher than the 15-20%\" near-term target); capex and depreciation 3.5% of revenue."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "UPI MDR monetises as Macquarie and Emkay assume (~₹1,000 cr of FY28E revenue), loan distribution keeps compounding 35%+, and margins reach the top of the 15-20% range a year early; revenue ~3 points a year above base, margin +3 points.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 3,
+   "fadeMarginTo": 28
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The MDR split leaves acquirers little, lenders pull back from merchant loans in a credit cycle, and a fresh regulatory action (PA, wallet, lending rules) slows payments; revenue ~4 points a year below base, margin −3 points.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -3,
+   "fadeMarginTo": 20
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 38,
+      "bull": 41.5,
+      "bear": 34.5
+     },
+     "why": "How the street values Paytm: of the four brokers whose method we could find, two use P/E (Macquarie 45x FY28E EPS; Motilal Oswal 20x FY32E profit discounted to FY28E), one EV/EBITDA (JM Financial 40x FY28E) and one a DCF (Emkay). House rule (PLAYBOOK §4/§7c, turnaround rule): Paytm lost money every year to FY25 and FY26 was its first full profit year, so the own window starts on 1-Apr-2026; its one-year-forward P/E on every weekly close from then to 30-Sep-2026 has a median of 41.7x (25th percentile 38.2x, 27 closes); the peers (Info Edge, IndiaMART, CDSL, CAMS, KFin Technologies) trade −9.4% against their own P/E medians over the same window, so the base multiple is 41.7x × 0.91 = 38x to the nearest half-turn (bull 41.5x with no sector move; bear 34.5x = 25th percentile × move). Applied to Sep-28E EPS of ₹33.34. Flag: the window straddles NPCI's 15-Sep-2026 UPI MDR notification (a regime break); the post-break multiple is a sensitivity row."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 27,
+      "bull": 30.5,
+      "bear": 24
+     },
+     "why": "Cross-check: own forward EV/EBITDA median over the same window 30.4x × the EV/EBITDA move of the same peers (−11.7%) = 27x Sep-28E EBITDA of ₹2,534 cr, plus own net cash at the target date."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "The method of Emkay (DCF plus the present value of the UPI MDR stream): 15-year FCFF, cost of equity 13.1%, terminal growth 6%, plus own net cash (customers' money excluded)."
+    }
+   ]
+  }
+ },
+ "_revenueQ2Why": "Sum of the revised business-line build (build._q2Why).",
+ "_marginQ2Why": "Q2FY27 reported EBITDA ₹270 cr (10.2%, first double-digit quarter; Q1 8.3%), indirect costs +14% YoY against revenue +28%. H1 ₹473 cr; we take Q3 ~₹300 cr and Q4 ~₹330 cr (management guides continued absolute QoQ EBITDA growth) plus ~₹25 cr from MDR: FY27E 10.6% (was 10.2%). FY28-29E: ex-MDR margin unchanged at 13% / 15.5%, MDR at ~85% conversion on the higher MDR revenue: 16.4% / 19.0% (was 16.0% / 18.6%).",
+ "_taxQ2Why": "Effective tax rose to 23% in Q2FY27 (Screener; ₹67 cr on ₹292 cr) from 11% in Q1: H1 17%. We lift FY27E to 16% (was 12%) and FY28E to 17% (was 15%); FY29E unchanged at 20%.",
+ "_valuationQ2Why": "Q2FY27: method and multiples kept as at initiation (38x Sep-28E P/E; 27x EV/EBITDA). PAYTM.val.js re-derives the forward-multiple history on the revised EPS path (it would give 37x); that is a by-product of the estimate change, not new market evidence, so it is not applied."
+}

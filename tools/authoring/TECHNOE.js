@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'TECHNOE', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/TECHNOE.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TECHNOE: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./TECHNOE.val').syncMultiples().changed) { console.log('Inputs changed: run node src/model.js TECHNOE, then this script again.'); process.exit(0); }
 const X = require('./TECHNOE.ctx');
 const { A, F, FY26, C, n0, n1, n2, b, ix, T0, TR } = X;

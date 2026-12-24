@@ -1,0 +1,70 @@
+// ACME Solar report, part 5: the street and the valuation (EV/EBITDA on Sep-28E as a one-part SOTP less net debt, plus
+// the June-2026 QIP cash; own-P/E and DCF cross-checks). Recent-listing rule: own forward EV/EBITDA since 1-Jan-2025 ×
+// the ten Power names' move over the same window (PLAYBOOK §4, §7c). Sensitivities, scenarios, DCF and peers in part 5b.
+const X = require('./ACMESOLAR.ctx');
+const { F, n0, n1, n2, pc, pc1, pc2, price, mv, OWN, OWNW, evByFy, evNow, sectorMv, peMv, k, EVMV, PEMV, EV5, RENMV, SET, REN, SENSMV, shortName, MULT, PEMULT, PEOWN, PEREP,
+  SP, ebSep, ndSep, SENS, STREETX, rating, buyBelow, sellAbove, ST, medTp, ASOF_TXT, fwdEvNow, fwdEv27, fwdEvSep, CC, shares, evRows, evRowsOther, sep, EVALT, EPSADJ, QIPNET, BASIS } = X;
+const { ruleText } = require('../../src/ratings');
+if (BASIS !== 'match') throw new Error('ACMESOLAR.part5: text assumes the match dating');
+const dt = s => s.split('-').reverse().join('-');
+const r0 = v => n0(Math.round(v));
+const tmpl = SENS[7], f28 = SENS[4], y5 = SENS[1];
+const implied = (price * shares + ndSep - QIPNET) / ebSep; // what ₹439 pays on our Sep-28E EBITDA
+const breakEb = (price * shares + ndSep - QIPNET) / MULT.base; // EBITDA needed at our multiple to justify the price
+
+const street = {
+  id: 'street', nav: 'Street view', kicker: 'Street', title: `The street: seven Buys, targets ₹325-450, median ₹${n0(medTp)}; six of seven value ACME on EV/EBITDA, at 9-11.7x FY28E`,
+  blocks: [
+    { p: `Seven broker targets stood on ${ASOF_TXT} (latest public note per broker): ${ST.map(s => `${s.broker} ${s.rating} ₹${n0(s.tp)} (${dt(s.date)})`).join(', ')}. ${X.D.street._note} The September notes (HSBC, Nuvama) were written after the stock had doubled from its June low; the older notes (ICICI, HDFC, Antique) have targets below the 30-Sep price. S&P's consensus at end-July was ₹418.80 from 10 analysts. The positive case: ACME is the early mover in batteries, its contracted book is central-buyer and Rajasthan-sun quality, and FY28 EBITDA triples. The negative case (nobody publishes a Sell): the FY27 jump comes from short-term battery sales that will not last at today's spreads, and growth is bought with debt.` },
+    { exhibit: { type: 'table', title: 'Critiques we take seriously', head: ['Argument'], wide: [0], rows: X.D.critiques.map(c => [c]), source: 'Broker coverage, company calls and filings as cited; GAM Research' } },
+    { callout: `**Where we part company:** less on FY27 than on FY28 and on the multiple. Our FY28E EBITDA (₹${n0(F.ebitda[1])} cr) is ~${Math.round((1 - F.ebitda[1] / 6550) * 100)}% below Motilal Oswal's because we assume transmission keeps pushing FDRE dates out and battery spreads narrow. The bigger gap is the multiple: the street pays 9-11.7x FY28E for a company whose own forward multiple has had a median of ${n1(OWN.med)}x since January 2025 (net debt dated as the target's), and whose power peers have de-rated since.` },
+  ],
+};
+
+const valuation = {
+  id: 'valuation', nav: 'Valuation', kicker: 'Valuation', title: `Valuation: ${MULT.base}x Sep-28E EBITDA less net debt gives {{dcf.tp|inr}}; at ₹439 the stock pays ${n1(implied)}x our EBITDA`,
+  blocks: [
+    { callout: `**Read this first: the price already assumes the street's multiple.** ACME has traded for 22 months. Its forward EV/EBITDA (net debt at the start of the forward year) was ${n1(evByFy.FY26.med)}x in the first quarter after listing (on FY26 EBITDA), ${n1(evByFy.FY27.med)}x from Apr-2025 to Mar-2026 (on FY27E) and ${n1(evByFy.FY28.med)}x since Apr-2026 (on FY28E); it stood at ${n1(evNow.m)}x on ${dt(evNow.d)}. The recent-listing rule (own median since 1-Jan-2025 × the ten Power names' same-window move; PLAYBOOK §7c) gives ${n1(OWN.med)}x × ${k.toFixed(4)} → **${MULT.base}x → {{dcf.tp|inr}} ({{dcf.upside|chg}}, ${rating})**. Alternatives, none of which lifts the rating out of SELL: FY28-forward months only ${f28.mult}x → ₹${r0(f28.tp)}; five-year factor ${y5.mult}x → ₹${r0(y5.tp)}; the street's 9-11.7x on our EBITDA → ₹${r0(STREETX[0].tp)}-${r0(STREETX[3].tp)}. To justify ₹439 at ${MULT.base}x, Sep-28E EBITDA would need to be ₹${n0(breakEb)} cr, ${Math.round((breakEb / ebSep - 1) * 100)}% above ours.` },
+    { h: 'How the street values ACME Solar' },
+    { exhibit: { type: 'table', title: 'How the street values the stock (standing on 30-Sep-2026)', head: ['Broker', 'Date', 'Rating', 'Target (₹)', 'Method', 'Multiple', 'On', 'Thesis'], wide: [7], rows: [
+      ...ST.map(s => [s.broker, dt(s.date), s.rating, n0(s.tp), s.method || 'n.d.', s.multiple || '–', s.on || '–', s.thesis]),
+      { hl: true, cells: ['**GAM Research**', '30-09-2026', `**${rating}**`, '**{{dcf.tp|num}}**', '**EV/EBITDA less net debt**', `**${MULT.base}x**`, '**Sep-28E**', 'Same method; multiple from the stock\'s own history since Jan-2025 × the power set\'s de-rating'] },
+    ], source: 'Business Today (HSBC, 15-Sep-2026), DSIJ (Motilal Oswal, 30-Jul-2026), HDFC Securities and ICICI Securities PDFs, press summaries of Nuvama, Antique and Dolat, as cited in deep.json. n.d. = not disclosed.' } },
+    { h: `Our target multiple: ${MULT.base}x, and why` },
+    { p: `**Window.** ACME listed on 13-Nov-2024, so it has no five-year history. Under the recent-listing rule the own window starts on 1-Jan-2025 (the IPO weeks skipped) and is paired with the ten Power names' move over the same window. The **trough rule** (forward EBITDA below half the best of the prior three years) never triggers, and the **turnaround rule** does not apply (EBITDA ₹1,237 cr FY25 → ₹1,785 cr FY26 → our FY27E/FY28E). **Measure:** EV = market value (60.60 cr shares to 3-Jun-2026, 70.62-70.69 cr after the QIP) + borrowings incl. leases + minorities + capital creditors − cash − investments, over next year's Screener operating EBITDA (FY26 actual, our FY27E/FY28E). **Dating of net debt:** at the start of the forward year (Mar-25 for FY26-forward points, Mar-26 for FY27-forward, our Mar-27E less the QIP cash for FY28-forward), the same timing as the target (Sep-27E net debt against Sep-28E EBITDA). The template dating (latest published balance sheet, as in our NTPC Green report) leaves out one to two years of the debt that builds the forward EBITDA (net debt rose ₹6,000 cr in FY26 and rises ₹11,000-12,000 cr a year in our model): it gives ${n1(EVALT.other.med)}x → ${tmpl.mult}x → ₹${r0(tmpl.tp)}, shown as a sensitivity. **One-offs:** none inside operating EBITDA; the P/E cross-check uses FY26 profit before ₹130 cr of derivative gains and the surcharge catch-up (EPS ₹${n2(EPSADJ.eps26)}).` },
+    { exhibit: { type: 'table', title: 'Deriving the multiple (recent-listing rule, PLAYBOOK §4 and §7c)', head: ['Yardstick', 'Evidence', 'What it implies'], wide: [1], rows: [
+      ['1. Own history since 1-Jan-2025', `Forward EV/EBITDA, ${OWN.n} weekly points: median ${n1(OWN.med)}x (25th-75th percentile ${n1(OWN.p25)}-${n1(OWN.p75)}x; range ${n1(OWN.min)}-${n1(OWN.max)}x). By forward year: ${Object.entries(evByFy).map(([f, o]) => `${f} ${n1(o.med)}x (${o.n} weeks)`).join(', ')}. Trough and turnaround rules: not triggered`, `${n1(OWN.med)}x`],
+      ['2. Sector move (same window)', `Ten Power names, EV/EBITDA at the ${ASOF_TXT} close vs their medians since 1-Jan-2025 (Screener; = sector-factor.js --from 2025-01-01): ${SET.map(s => `${shortName(s)} ${pc1(EVMV[s].mv)}`).join(', ')}`, `Median ${pc2(sectorMv)}`],
+      ['3. Result (nearest half-turn)', `${n1(OWN.med)}x × ${k.toFixed(4)} = ${n2(OWN.med * k)}x`, `**${MULT.base}x**`],
+      ['4. Bull / bear', `75th percentile ${n1(OWN.p75)}x and 25th percentile ${n1(OWN.p25)}x, each × ${k.toFixed(4)}`, `${MULT.bull}x / ${MULT.bear}x`],
+      ['5. Later windows (sensitivity)', `Since Oct-2025 ${n1(OWNW.ltm.med)}x; since Apr-2026 (FY28-forward) ${n1(OWNW.f28.med)}x, each × the same-window peer move (${pc2(SENSMV.ltm)} / ${pc2(SENSMV.f28)})`, `${SENS[3].mult}x / ${f28.mult}x`],
+      ['6. Five-year factor and renewables pair (sensitivity)', `Outside-the-set five-year factors ${pc2(SENSMV.ev5)} (EV/EBITDA) and ${pc2(SENSMV.pe5)} (P/E); NTPC Green / Adani Green move since Jan-2025 ${pc2(SENSMV.ren)}`, `${y5.mult}x / ${SENS[2].mult}x`],
+      ['7. Where the stock trades', `${n1(evNow.m)}x FY28E on our dating (${dt(evNow.d)}); on Mar-26 net debt after the QIP ${n1(fwdEv27)}x FY27E, ${n1(fwdEvNow)}x FY28E, ${n1(fwdEvSep)}x Sep-28E`, 'Upper part of its own range'],
+      ['8. Street multiples', 'HSBC 11.7x, MOSL 11x core, Antique 10.5x, HDFC and ICICI 9x (FY28E or locked-in)', 'Shown, not applied'],
+    ], source: `Screener.in prices and balance sheets to ${ASOF_TXT}; AR FY25-26 (capital creditors); GAM FY27-28E; peers from their Screener files at the NSE close` } },
+    { exhibit: { type: 'table', title: 'Peer moves', head: ['Peer', 'EV/EBITDA now', 'Median since Jan-2025', 'Move', 'P/E move (same window)', 'EV/EBITDA five-year move'], rows: [
+      ...SET.map(s => [shortName(s), n1(EVMV[s].cur), n1(EVMV[s].md), pc1(EVMV[s].mv), PEMV[s] ? pc1(PEMV[s].mv) : '–', EV5[s] ? pc1(EV5[s].mv) : '–']),
+      { hl: true, cells: ['**Median of ten**', '', '', `**${pc2(sectorMv)}**`, `**${pc2(peMv)}**`, `**${pc2(SENSMV.ev5)}**`] },
+      ...REN.map(s => [`${shortName(s)} (renewables, sensitivity)`, n1(RENMV.ev[s].cur), n1(RENMV.ev[s].md), pc1(RENMV.ev[s].mv), pc1(RENMV.pe[s].mv), '–']),
+      { hl: true, cells: ['**Renewables pair median**', '', '', `**${pc2(SENSMV.ren)}**`, `**${pc2(SENSMV.renPe)}**`, '–'] },
+      ['ACME Solar itself (trailing, for reference)', n1(RENMV.self.cur), n1(RENMV.self.md), pc1(RENMV.self.mv), pc1(RENMV.selfPe.mv), '–'],
+    ], source: 'Screener.in EV/EBITDA and P/E charts (trailing, positive values), NSE close 30-Sep-2026; moves rounded as tools/authoring/sector-factor.js.' } },
+    { exhibit: { type: 'table', title: 'Sum of the parts (base case)', head: ['Part', 'Basis', 'Multiple', 'Value (₹ cr)', '₹ / share'], wide: [1], rows: [
+      ...SP.map(p => [p.name, p.mult ? `₹${n0(p.metric)} cr Sep-28E EBITDA` : (/net debt/i.test(p.name) ? `₹${n0(-p.metric)} cr (½ Mar-27E + ½ Mar-28E)` : 'Net cash raised 4-Jun-2026, not in the Mar-26 balance sheet'), p.mult ? `${p.mult}x` : '–', n0(p.value), n1(p.perShare)]),
+      { hl: true, cells: ['**Equity value / target (rounded)**', '', '', `**${n0(SP.reduce((s, p) => s + p.value, 0))}**`, '**{{dcf.tp|num}}**'] },
+    ], source: `GAM Research. ${n2(shares)} cr shares (after the QIP and ESOP-trust allotment). Net debt from our model incl. ₹${n0(CC[2026])} cr of capital creditors (Mar-26); no new equity assumed after the QIP.` } },
+    { exhibit: { type: 'table', title: 'Target price and cross-checks', head: ['Method', 'Role', 'Basis', 'Multiple', 'Value / share (₹)', 'vs target', 'Bull (₹)', 'Bear (₹)'], rows: [
+      ['**EV/EBITDA (SOTP)**', '**Target**', `Sep-28E EBITDA ₹${n0(ebSep)} cr − net debt ₹${n0(ndSep)} cr + QIP cash ₹${n0(QIPNET)} cr`, `${MULT.base}x (bull ${MULT.bull}x, bear ${MULT.bear}x)`, '**{{dcf.blend.methods.0.value|num}}**', '–', '{{scen.bull.blend.methods.0.value|num}}', '{{scen.bear.blend.methods.0.value|num}}'],
+      ['Own forward P/E', 'Cross-check', `Sep-28E EPS ₹${n2(sep(F.eps))}`, `${PEMULT.base}x (bull ${PEMULT.bull}x, bear ${PEMULT.bear}x)`, '{{dcf.blend.methods.1.value|num}}', pc(mv('pe').vsTarget), '{{scen.bull.blend.methods.1.value|num}}', '{{scen.bear.blend.methods.1.value|num}}'],
+      ['DCF', 'Cross-check', 'FCFF FY28-39E, WACC {{dcf.ke|n1}}%, g 5% (QIP cash not included)', '–', '{{dcf.blend.methods.2.value|num}}', pc(mv('dcf').vsTarget), '{{scen.bull.blend.methods.2.value|num}}', '{{scen.bear.blend.methods.2.value|num}}'],
+      { hl: true, cells: ['**12-month target (rounded)**', '', '', '', '**{{dcf.tp|inr}}**', '{{dcf.upside|chg}} vs CMP', '{{scen.bull.tp|inr}}', '{{scen.bear.tp|inr}}'] },
+    ], source: 'GAM Research' } },
+    { pair: [
+      { type: 'line', title: `Forward EV/EBITDA since Jan-2025: ${n1(OWN.med)}x median; the dating of net debt matters`, unit: 'EV ÷ next year\'s operating EBITDA (x)', x: evRows.map(r => r.d), series: [{ name: 'Net debt at start of forward year (base)', values: evRows.map(r => Math.round(r.m * 100) / 100), fmt: 'x', thin: true }, { name: 'Latest balance sheet (template)', values: evRowsOther.map(r => Math.round(r.m * 100) / 100), fmt: 'x', thin: true }], labels: 'last', yearTicks: true, yearStep: 1, lines: [{ v: OWN.med, text: `Median ${n1(OWN.med)}x` }], source: 'Screener.in prices and balance sheets; GAM FY27-28E and Mar-27E net debt. Steps in April are the forward year rolling on.' },
+      { type: 'hbar', title: 'Target, cross-checks and alternatives vs the share price', unit: '₹ per share (base case)', x: ['EV/EBITDA (target)', 'Own P/E (cross-check)', 'Five-year factor', 'FY28-forward window', 'Street median target', 'Street 11x on our EBITDA', 'DCF (cross-check)', 'Share price'], series: [{ name: 'Value', values: [Math.round(mv('sotp').value), Math.round(mv('pe').value), Math.round(y5.tp), Math.round(f28.tp), medTp, Math.round(STREETX[2].tp), Math.round(mv('dcf').value), price], fmt: 'inr' }], labels: 'all', source: 'GAM Research; street as cited.' },
+    ] },
+    { callout: `**What the cross-checks tell us.** P/E: ACME's own forward P/E since Jan-2025 (median ${n1(PEOWN.med)}x on profit before one-offs; ${n1(PEREP.med)}x on the house sampling of reported EPS) × the power set's same-window P/E move (${pc2(peMv)}) gives ${PEMULT.base}x Sep-28E EPS: ₹${n0(mv('pe').value)}, above the target because FY29E profit jumps as FY28's plants earn a full year. DCF: ₹${n0(mv('dcf').value)}, but ${Math.round(X.V.tvShare)}% of its enterprise value is the terminal value (the explicit years are negative: capex runs ahead of cash flow until the mid-2030s), so it says what ACME is worth if 5% growth for ever at ~12-14% EBITDA yields on new capex comes true, not what today's assets are worth. ${ruleText} The target gives {{dcf.upside|chg}}: **${rating}** (BUY below ₹${n0(buyBelow)}, SELL above ₹${n0(sellAbove)}).` },
+  ],
+};
+
+module.exports = { street, valuation };

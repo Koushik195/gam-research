@@ -1,0 +1,269 @@
+{
+ "asOf": "2026-11-03",
+ "_note": "GAM Research drivers for Tata Investment Corporation, consolidated, Rs crore. One revenue block (dividends, interest, fair-value gains on funds, rent); the share of associates (mostly Tata Asset Management) enters as other income. Gains on selling shares go to reserves, not profit, so EPS understates what the portfolio earns. The target is a sum of the parts at the 30-Sep-2026 closes less one holding-company discount; these forecasts feed only the P/E cross-check and the statements.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "inv",
+   "name": "Investment income (dividends, interest, fund gains, rent)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Contribution",
+   "base": 403,
+   "growth": [
+    -14,
+    10,
+    8
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    100,
+    100,
+    100
+   ],
+   "hist": {
+    "driver": "rev",
+    "revenue": "rev",
+    "adjEbitda": "rev"
+   },
+   "_why": "FY26 Rs403 cr (standalone dividends Rs291 cr, interest Rs30 cr, fund gains Rs87 cr). Q1FY27 standalone dividend income +51% to Rs206 cr (more shares in Tata Consumer-type payers, Tata Capital now paying) but fund gains turned to a Rs10 cr loss; consolidated revenue +5% to Rs152 cr. FY27E +9%, then +7% / +8%, about the dividend growth of a Nifty-like portfolio.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Costs are shown separately below.",
+   "_initGrowth": [
+    9,
+    7,
+    8
+   ],
+   "_q2Why": "H1FY27 consolidated revenue Rs274 cr (dividends Rs228 cr, interest Rs20 cr, fund gains Rs20 cr, rent Rs7 cr). Q2 revenue fell 21% YoY to Rs122 cr: dividends flat at Rs114 cr (the big Q1 jump was timing, not run-rate), interest halved to Rs7 cr and fund marks turned to a Rs2 cr loss (Rs27 cr gain a year ago). H2 is the seasonally light half (FY26 H2 Rs98 cr, incl. Rs34 cr of fund gains); we assume Rs71 cr (dividends ~Rs42 cr, interest ~Rs14 cr, fund gains ~Rs8 cr, rent ~Rs7 cr), so FY27E ~Rs347 cr, -14% on FY26 (was +9%). FY28E +10% as fund marks normalise, FY29E +8%."
+  }
+ ],
+ "unallocated": [
+  50,
+  53,
+  56
+ ],
+ "_unallocLabel": "Staff, CSR and other costs (consolidated)",
+ "_unallocWhy": "FY26 Rs42 cr; Q1FY27 Rs12 cr. +Rs3 cr a year.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  2,
+  2,
+  2
+ ],
+ "_capexWhy": "Office assets only; investment property (Rs155 cr) is not added to.",
+ "depRateOnGrossBlock": 2.5,
+ "_depWhy": "FY26 depreciation Rs4 cr on about Rs171 cr of fixed assets and investment property.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury line holds the investment book (Rs32,453 cr at Mar-26, at fair value); what it earns is the dividend income in revenue, so no separate yield.",
+ "otherIncome": [
+  133,
+  148,
+  163
+ ],
+ "_otherIncomeWhy": "Mostly the share of profit of associates: Rs117 cr in FY26 (Tata Asset Management Rs117 cr, Tata Trustee Rs0.1 cr), Rs103 cr in FY25. Q1FY27 other income Rs42 cr (+20%). +Rs15 cr a year with Tata AMC's profit.",
+ "interest": [
+  0,
+  0,
+  0
+ ],
+ "_interestWhy": "No borrowings (Rs1 cr of lease liabilities).",
+ "taxRate": [
+  15,
+  15,
+  15
+ ],
+ "_taxWhy": "Dividends taxed in the holdco; associates' profit is after tax. FY26 8.5%, FY25 15.3%, Q1FY27 standalone 17%. 10%.",
+ "payout": [
+  40,
+  40,
+  40
+ ],
+ "_payoutWhy": "FY26 Rs3.40 a share (40% of consolidated EPS); FY25 Rs2.70 (44%). The dividend policy links payout to income received; 40%.",
+ "otherTreasury": {
+  "base": -3402,
+  "_why": "Moves Rs3,430 cr of other liabilities (almost all deferred tax on unrealised gains) less Rs28 cr of other assets out of working capital, so forecast cash flow is not distorted by them; neither moves with revenue (BAJAJHLDNG / JSWHL precedent)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Holdings stay at their 3-Nov-2026 prices and the discount narrows to 10%, its 30-Sep-2026 level.",
+   "segments": {
+    "inv": {
+     "growthDelta": 4
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Holdings stay at their 3-Nov-2026 prices and the discount returns to 58%, its median before the 2024 re-rating (Jun-2021 to Dec-2023).",
+   "segments": {
+    "inv": {
+     "growthDelta": -8
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Titan: 1.79 crore shares at market",
+    "adj": {
+     "base": 8142.4,
+     "bull": 8142.4,
+     "bear": 8142.4
+    },
+    "metricLabel": "1,78,75,640 shares x Rs4,555 (BSE close, 3-Nov-2026)",
+    "note": "FY26 annual report, note 7.5.1.",
+    "_initBase": 8199.6
+   },
+   {
+    "name": "Trent: 1.52 crore shares at market",
+    "adj": {
+     "base": 4610.9,
+     "bull": 4610.9,
+     "bear": 4610.9
+    },
+    "metricLabel": "1,52,07,540 shares x Rs3,032",
+    "note": "FY26 annual report, note 7.5.1.",
+    "_initBase": 3986.8
+   },
+   {
+    "name": "Tata Consumer Products: 4.60 crore shares at market",
+    "adj": {
+     "base": 4923.1,
+     "bull": 4923.1,
+     "bear": 4923.1
+    },
+    "metricLabel": "4,59,75,806 shares x Rs1,070.8",
+    "note": "FY26 annual report, note 7.5.1.",
+    "_initBase": 4365.4
+   },
+   {
+    "name": "Tata Capital: 8.29 crore shares at market",
+    "adj": {
+     "base": 2763,
+     "bull": 2763,
+     "bear": 2763
+    },
+    "metricLabel": "8,29,36,767 shares x Rs333.15",
+    "note": "Unlisted at Mar-25; FY26 annual report, note 7.5.1.",
+    "_initBase": 2719.9
+   },
+   {
+    "name": "Other listed Tata companies at market",
+    "adj": {
+     "base": 5835.2,
+     "bull": 5835.2,
+     "bear": 5835.2
+    },
+    "metricLabel": "Voltas, Indian Hotels, Tata Chemicals, Tata Steel, Tata Motors (both), Tata Elxsi, Tata Power, TCS",
+    "note": "Mar-26 share counts x 3-Nov-2026 BSE closes.",
+    "_initBase": 5632.2
+   },
+   {
+    "name": "Other listed shares at market",
+    "adj": {
+     "base": 4843.2,
+     "bull": 4843.2,
+     "bear": 4843.2
+    },
+    "metricLabel": "61 non-Tata holdings (banks, financials, FMCG, pharma, energy); Rs34 cr held at Mar-26 value",
+    "note": "Mar-26 share counts x 3-Nov-2026 BSE closes (three at Mar-26 value).",
+    "_initBase": 4752.2
+   },
+   {
+    "name": "Unlisted shares, funds, bonds, associates and other net assets",
+    "adj": {
+     "base": 5214.5,
+     "bull": 5214.5,
+     "bear": 5214.5
+    },
+    "metricLabel": "30-Sep-2026 total equity Rs30,791 cr + deferred tax Rs3,693 cr + associates at equity value Rs388 cr, less listed holdings at 30-Sep closes",
+    "note": "Re-based on the Q2FY27 balance sheet (was Rs5,338 cr from 30-Jun-2026). Before tax on any sale. Includes NSE, Tata Autocomp, Tata Sons, funds and bonds.",
+    "_initBase": 5337.5
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -7993.1,
+     "bull": -3633.2,
+     "bear": -21072.8
+    },
+    "metricLabel": "Discount x look-through value (base 22%, bull 10%, bear 58%)",
+    "note": "Median of the stock's own discount at 22 points, quarter-ends Jun-2021 to Jun-2026 plus 30-Sep-2026, unchanged. At the 3-Nov-2026 close the discount is 23%, at the median.",
+    "_initAdj": {
+     "base": -7698.6,
+     "bull": -3499.4,
+     "bear": -20296.3
+    }
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Almost all the value is listed shares at market prices. No broker covers the stock; our house holding-company rule is a sum of the parts less the stock's own median discount."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on consolidated EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 62.5,
+      "bull": 73,
+      "bear": 28.5
+     },
+     "why": "Own median price to next-year EPS since Apr-2021, 25th and 75th percentiles as bear and bull. Rough: gains on selling shares bypass profit, and the 2023-24 re-rating doubled the multiple."
+    }
+   ]
+  },
+  "_q2Why": "Method and discount unchanged. Look-through value Rs36,332 cr (was Rs34,994 cr): listed holdings +Rs1,463 cr at 3-Nov closes (Trent +16%, Tata Consumer +13%, Indian Hotels +14%, TCS +22%; Titan -1%), residual -Rs123 cr on the 30-Sep books."
+ },
+ "_q2Note": "Q2FY27 results update, 3-Nov-2026 (results 2-Nov-2026). Holdings re-marked at 3-Nov-2026 BSE closes; the unlisted/other residual re-based on the 30-Sep-2026 balance sheet; income forecasts cut for a weak Q2 (fund marks, interest) and a higher tax rate. Initiation values in the _init fields.",
+ "_initUnallocated": [
+  46,
+  49,
+  52
+ ],
+ "_unallocQ2Why": "H1FY27 costs Rs25.8 cr (Q1 Rs12.8 cr, Q2 Rs13.0 cr incl. CSR Rs2.9 cr): run-rate ~Rs50 cr, was Rs46 cr.",
+ "_initOtherIncome": [
+  140,
+  155,
+  170
+ ],
+ "_otherIncomeQ2Why": "Share of associates H1 Rs68 cr (Q1 Rs42 cr, Q2 Rs27 cr vs Rs24 cr a year ago) plus Rs1 cr other income. FY26 H2 associates were Rs59 cr; we assume Rs63 cr, so FY27E Rs133 cr (was Rs140 cr), then +Rs15 cr a year as before.",
+ "_initTaxRate": [
+  10,
+  10,
+  10
+ ],
+ "_taxQ2Why": "H1FY27 consolidated tax Rs58 cr on PBT Rs318 cr = 18% (Q2 15%). FY26 8.5% was flattered by a Q4 tax credit; FY25 15.3%. 15% (was 10%)."
+}

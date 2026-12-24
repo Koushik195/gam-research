@@ -5,7 +5,10 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ERIS', 'research');
-const X = fs.existsSync(path.join(__dirname, 'ERIS.val.js')) ? require('./ERIS.val') : null;
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ERIS.update-Q2FY27.js instead, and initiation.json is left as published.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ERIS: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const X =fs.existsSync(path.join(__dirname, 'ERIS.val.js')) ? require('./ERIS.val') : null;
 
 const FYS = ['FY20', 'FY21', 'FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 const financials = X && (() => {

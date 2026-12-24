@@ -7,6 +7,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'SCHAEFFLER', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'SCHAEFFLER.json');
+// The initiation text and multiples are frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update is
+// written by tools/authoring/SCHAEFFLER.update-Q3CY26.js, and initiation.json and the valuation multiples are left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SCHAEFFLER: model is past the initiation as-of; initiation.json left unchanged (frozen text and multiples).'); process.exit(0); }
 if (require.main === module && require('./SCHAEFFLER.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js SCHAEFFLER, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'CY' + p.match(/\d{4}/)[0].slice(2));

@@ -7,7 +7,8 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const RD = path.join(ROOT, 'data', 'raw', 'TATATECH', 'research');
-const S = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TATATECH: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
+const S =JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
 const SCR = S.tables.ratios;
 const keepR = SCR.periods.map(p => `${p.slice(-4)}-05-30` <= '2026-09-30' && +p.slice(-4) >= 2020);
 const RL = SCR.periods.filter((_, i) => keepR[i]).map(p => 'FY' + p.slice(-2));

@@ -14,7 +14,17 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'WOCKPHARMA', 'screener.json');
 const SHARES_ASOF = 16.2492169; // crore shares, shareholding pattern 31-Mar-2026 (unchanged at 30-Jun-2026)
 
+// Q2FY27 results update: Rs1,868.00 is the 3-Nov-2026 close from Screener's daily series (api/company/3767/chart/?q=Price&days=90,
+// fetched 22-Dec-2026); inserted so a model as of 3-Nov prices on that day (the weekly series has no 3-Nov point). Points dated
+// after an as-of are dropped by src/model.js as usual (AIAENG.patch.js precedent).
+const DAILY = [['2026-11-03', 1868.0]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners, after the 14.15% minority in Wockhardt Bio AG). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

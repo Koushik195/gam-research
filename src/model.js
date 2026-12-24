@@ -334,6 +334,10 @@ function buildModel(symbol) {
   if (fs.existsSync(patchFile)) { const p = require(patchFile); if (typeof p.patchRaw === 'function') raw = p.patchRaw(raw); }
   const research = {};
   for (const k of ['street', 'company', 'industry', 'story', 'assumptions', 'initiation', 'deepdive', 'governance', 'products', 'statements', 'segments', 'history']) research[k] = readJson(path.join(rawDir(symbol), 'research', `${k}.json`));
+  // Quarterly results updates (research/updates/Q2FY27.json …), read by public/update.html. Added by Team B, 22-Dec-2026.
+  const updDir = path.join(rawDir(symbol), 'research', 'updates');
+  const upd = fs.existsSync(updDir) ? fs.readdirSync(updDir).filter(f => /^Q[1-4](FY|CY)\d\d\.json$/.test(f)).map(f => readJson(path.join(updDir, f))).filter(Boolean) : [];
+  if (upd.length) research.updates = upd.sort((a, b) => String(a.date).localeCompare(String(b.date)));
   // The report is frozen at its as-of date (assumptions.asOf); live values are kept for the library.
   const asOf = research.assumptions?.asOf || null;
   // Year-end month from the last annual column before the freeze (March unless Screener shows otherwise).

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-26",
  "_note": "GAM Research forecast drivers for Torrent Pharmaceuticals (consolidated, ₹ crore), on the basis that holds over the target horizon: Torrent with 100% of J.B. Chemicals & Pharmaceuticals (JB) merged in (scheme effective 8-Jul-2026, appointed date 21-Jan-2026) and 38.04 cr shares (4.19 cr allotted on 20-Jul-2026). The base year FY26 is a pro forma combined year (TORNTPHARM.patch.js: revenue ₹17,352 cr per AR FY26 note 42; acquisition interest for the full year), so FY27E growth is like-for-like. One reportable segment (generic formulations), so the engine runs on a single revenue-growth path; the business-line build (India base, JB India, Brazil, US, Germany, rest of world, JB international & CDMO) sits in `businessLines` and the authoring script checks it sums to model revenue. Depreciation includes ₹1,340 cr a year of amortisation of JB's brands and customer relationships created in the purchase accounting (not tax-deductible; a deferred-tax credit offsets it in book tax). No minorities from FY27. Valued on EV/EBITDA on Sep-28E EBITDA, as Prabhudas Lilladher and ICICI Direct do (unaffected by the JB amortisation and the new debt); P/E on EPS before the JB amortisation (Motilal Oswal's method) and a DCF are cross-checks.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  12.46,
-  11.16,
-  10.66
+  13.2,
+  11.27,
+  10.63
  ],
  "_revenueWhy": "Sum of the business-line build below, on the pro forma FY26 base of ₹17,352 cr (reported FY26 ₹13,980 cr had JB for 70 days). FY27E ₹19,513 cr = +40% on reported FY26, +12.5% like-for-like: India base +16% (Q1 +19%, management 'mid-teens', semaglutide injectable out of stock Jul-Aug), JB India +10% (Q1 +13%; brand transfers to Torrent divisions disrupt Q2-Q3; management 'double-digit still possible'), Brazil +16% in rupees (Q1 +3% in BRL after a one-off channel destocking; mid-teens from Q2), US +12% in rupees (Q1 +23% in dollars incl. one-offs; single-digit dollar growth guided), Germany +4% (supplier out of business, lost tenders), rest of world +8%, JB international and CDMO +10% ('high single to low double digit'). FY28-29E: India base +14%/+13%, JB India +11% (revenue synergies only from FY28), Brazil +13%/+12%, US +6%/+5%, Germany +4%, rest of world +8%, JB international +10%.",
  "businessLines": {
@@ -25,29 +25,29 @@
   },
   "growth": {
    "indiaBase": [
-    16,
+    18.5,
     14,
     13
    ],
    "jbIndia": [
-    10,
-    11,
+    10.5,
+    12,
     11
    ],
    "brazil": [
-    16,
-    13,
+    24,
+    14,
     12
    ],
    "us": [
-    12,
+    18,
     6,
     5
    ],
    "germany": [
-    4,
-    4,
-    4
+    -6,
+    -2,
+    2
    ],
    "rowBase": [
     8,
@@ -55,16 +55,16 @@
     8
    ],
    "jbIntl": [
-    10,
-    10,
+    2,
+    12,
     10
    ]
   }
  },
  "ebitdaMargin": [
-  33.8,
-  34.7,
-  35.3
+  33.7,
+  34.6,
+  35.2
  ],
  "_marginWhy": "Q1FY27 33.8% (Torrent base 33.3%, JB 35.3% vs 28.8% a year earlier). Built from the two businesses: Torrent base margin +50bp a year (management's standing guidance: 32.8% FY26 → 33.3% / 33.8% / 34.3%); JB 35.5% / 37.5% / 38.5% as the ₹400-450 cr cost synergies (guided for year 3, 'tracking ahead', FY27 'definitely above ₹100 cr') are delivered, against 26.7% in JB's own FY26 books. Weighted: 33.8% / 34.7% / 35.3%. Each 1pp of margin is ~₹217 cr of FY28E EBITDA (~₹4.2 of EPS).",
  "capex": [
@@ -73,7 +73,7 @@
   900
  ],
  "_capexWhy": "FY26 ₹677 cr (incl. JB for 70 days), FY25 ₹612 cr; JB's own capex ~₹110-200 cr a year (cash flow FY24-26). Combined ~₹800 cr in FY27E rising with revenue (~4% of sales). No acquisitions assumed: management will wait 12-18 months before the next deal.",
- "depRateOnGrossBlock": 5.83,
+ "depRateOnGrossBlock": 5.95,
  "_depWhy": "Q1FY27 D&A ₹593 cr (₹2,372 cr annualised): Torrent ~₹205 cr a quarter, JB's own ~₹45 cr, ~₹335 cr of amortisation of JB brands and customer relationships (₹1,340 cr a year: the Q4FY26 stub was ₹257 cr for 70 days and the CFO said to use it for the full year; brands ₹19,627 cr amortised over up to 15 years). 5.83% of the average gross block (₹40,426 cr at Mar-26 incl. ₹20,691 cr of JB intangibles) gives ₹2,380 / 2,428 / 2,479 cr. CWIP is held flat by the engine.",
  "treasuryYield": [
   0,
@@ -82,20 +82,20 @@
  ],
  "_treasuryWhy": "Set to zero because the engine applies the yield to net cash, which is negative (net debt ₹12,684 cr at Mar-26). Treasury income on the gross cash and fund balance is built in otherIncome instead.",
  "otherIncome": [
-  13,
-  57,
-  77
+  -60,
+  30,
+  65
  ],
  "_otherIncomeWhy": "Built from sourced parts (AR FY26 note 29). (1) Treasury income: interest ₹38.4 cr + mutual-fund gains ₹30.9 cr = ₹69.4 cr in FY26, when JB's ₹1,155 cr of cash and funds came in only in January; gross cash, bank and funds ₹2,031 cr at Mar-26, assumed ₹1,500 cr from Mar-27 as surplus cash repays commercial paper; 6.25% gives ₹110 cr in FY27E and ₹94 cr a year after. (2) Foreign exchange and hedging: +₹170 cr FY22, -₹18 cr FY23, -₹4 cr FY24, -₹17 cr FY25, -₹183 cr FY26 (forward-cover losses as the rupee fell; ~₹45 cr in Q3FY26 alone), still negative in Q1FY27 (PL: other income -₹12 cr 'led by forex loss'): we take -₹100 cr in FY27E, -₹40 cr in FY28E and -₹20 cr in FY29E as the old hedges run off (FY23-25 average -₹13 cr). (3) Recurring miscellaneous non-operating income ₹3 cr (FY26 ₹2.8 cr). Left out as one-offs: asset-sale gains (₹17.7 cr in FY26) and exceptional items (FY26 -₹89 cr: ₹70 cr deal costs and ₹19 cr JB distribution severance; Q1FY27 -₹21 cr). Total ₹13 / 57 / 77 cr vs FY26 -₹94 cr (reported other income) and -₹69 cr in the twelve months to Jun-26 (Screener, before exceptional items).",
  "interest": [
-  1100,
-  890,
-  680
+  1180,
+  950,
+  720
  ],
  "_interestLabel": "Interest on borrowings (₹10,990 cr acquisition NCDs at 7.45-7.80%) and leases",
  "_interestWhy": "Q1FY27 finance cost ₹305 cr on ₹14,798 cr of borrowings (Mar-26: NCDs ₹11,161 cr, commercial paper ₹1,420 cr, working-capital loans ₹1,495 cr, term loans ₹723 cr) plus ₹227 cr of leases. Acquisition debt raised in Jan-2026: ₹1,500 cr one-year CP and NCDs of ₹2,000 / 2,500 / 3,000 / 3,500 cr maturing in 2, 3, 4 and 5 years at 7.45% / 7.60% / 7.70% / 7.80% (weighted 7.66%). Built as 7.7% on average gross borrowings (our net-debt path in the authoring script plus ₹1,500-2,031 cr of gross cash) plus ~₹55 cr of lease and other finance costs: borrowings fall from ₹14,798 cr to ~₹12,700 / 9,900 / 6,700 cr at Mar-27/28/29 as free cash flow repays CP and working-capital lines, then the ₹2,100 cr and ₹2,590 cr NCD maturities (FY28, FY29).",
  "taxRate": [
-  25,
+  25.5,
   25.5,
   25.5
  ],
@@ -194,5 +194,11 @@
   "base": -14866.44,
   "label": "Offset: minority interest (₹9,196 cr, now equity) and deferred tax on JB brands (₹5,670 cr) in other liabilities",
   "_why": "Engine workaround (TORNTPHARM.patch.js note 2). Screener's Mar-26 other liabilities, which the Excel model reads unpatched, include the ₹9,196.40 cr non-controlling interest (now owners' equity after the merger) and the ₹5,670.04 cr deferred tax liability; neither is working capital. This negative entry takes both out of working capital (13.45% of pro forma revenue) in the engine and the Excel alike; investments are raised by the same amount in the patch, so net debt is unchanged at ₹12,913 cr incl. leases, and CWIP is lowered by the DTL so the balance sheet balances."
- }
+ },
+ "_q2Why_revenue": "Q2FY27 (26-Oct-2026): revenue ₹4,979 cr, H1 ₹9,900 cr. Torrent base +18% (India +20% vs IPM 12%, Brazil +38% in rupees / +21% in BRL, US +24% in rupees / +13% in dollars, Germany -7% / -13% in euros); JB flat (India +7%, international -7% on integration disruption). Business lines revised: India base FY27E +18.5% (was 16), JB India +10.5% (10; H2 \"higher than\" H1 10%), Brazil +24% (16; mid-teens guided in BRL plus a firmer real), US +18% (12; H2 price erosion from new competitors), Germany -6% (+4; \"best case slight decline\"), JB international +2% (10; recovery \"may take slightly longer\"). FY28E: JB India +12% and JB international +12% (revenue synergies and recovery from a low base), Brazil +14%, Germany -2%. FY27E revenue ₹19,642 cr implies H2 ₹9,742 cr, +12% on pro forma H2FY26.",
+ "_q2Why_margin": "Q2 33.5% (Q1 33.8%) after R&D rose to 4.2% of revenue (3.5% in Q1), which the CFO expects to stay at 4-4.5% for 2-3 years (more US filings). Offsetting: cost synergies run ahead (about half of the ₹450 cr in FY27, \"most of it\" by FY28, two years instead of three). Management: H2 \"a little higher than 33.5%\". FY27E 33.7% (H1 33.6%, H2 ~33.8%; was 33.8%); FY28E 34.6% and FY29E 35.2% (each -10bp: the extra ~0.7pp of R&D is only partly offset by earlier synergies).",
+ "_q2Why_dep": "Q2 D&A ₹609 cr (Q1 ₹593 cr), ~₹2,430 cr annualised: rate raised from 5.83% to 5.95%.",
+ "_q2Why_interest": "Q2 finance cost ₹300 cr (Q1 ₹305 cr): FY27E ₹1,180 cr (was ₹1,100 cr). The second tranche (~₹950 cr) for JB's Novartis ophthalmology portfolio is payable in Dec-2026 (call), which slows deleveraging: FY28-29E ₹950 / 720 cr (was 890 / 680). Net debt / EBITDA 1.8x at Sep-26.",
+ "_q2Why_otherIncome": "Other income stayed negative: -₹33 cr in Q1 and -₹20 cr in Q2 (forex/hedging losses continue). FY27E -₹60 cr (was +₹13 cr), FY28E ₹30 cr (57), FY29E ₹65 cr (77): the hedge losses run off more slowly than we assumed.",
+ "_q2Why_tax": "H1 effective tax 25.4% (Q1 22.8%, Q2 28%): FY27E 25.5% (was 25%)."
 }

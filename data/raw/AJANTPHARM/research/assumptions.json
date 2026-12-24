@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-02",
  "_note": "GAM Research forecast drivers for Ajanta Pharma (consolidated, ₹ crore). Ajanta has no minority interests (all subsidiaries wholly owned; Q1FY27 results note 2), so Screener's Net Profit is profit to shareholders and no patch is needed. Ajanta reports one segment (pharmaceuticals) and sales by market (India branded generics, Asia branded, Africa branded, US generics, Africa institutional), so the engine runs one revenue-growth path and one EBITDA-margin path; the market build sits in `businessLines` and AJANTPHARM.ctx.js checks that it sums to model revenue (AJANTPHARM.mult.js writes revenueGrowth from it). EBITDA margin is the company's 'adjusted EBITDA' basis (before the mark-to-market hedge loss booked in other expenses), the same basis as Screener's annual operating profit; FX gains in other income are not forecast either (net FX assumed nil). Other income = 7.5% on net cash added after Mar-26 + FY26 treasury income on the Mar-26 book + miscellaneous income (built in AJANTPHARM.ctx.js). Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  14.908,
-  10.613,
-  10.133
+  17.974,
+  8.964,
+  10.145
  ],
  "_revenueWhy": "Built by market (businessLines; AJANTPHARM.ctx.js checks the sum). FY27E: India branded +17% (Q1 +24%, IQVIA MAT Jun-26 +15% vs IPM +11%; guidance 'mid-teens'; 8 launches in Q1, 250-300 reps being added); Asia branded +10% (Q1 −16% as Middle East war disrupted shipping; management expects the deferred shipments in Q2 and cut its FY27 guidance from 'high teens' to 'mid-to-high teens' on 30-Jul-2026; we stay below because the war had not ended by 30-Sep); Africa branded +20% (Q1 +29%; guidance 'high double digit', Q1 'a little higher' than the year will be); US generics +14% in rupees (Q1 +57%, but no launches until Q4; guidance mid-to-upper-mid single digit in constant currency; the rupee was ~₹95/$ in Q1FY27 vs ~₹92 in Q4FY26 per PL's US$51 mn = ₹487 cr; Q2-Q4 need only +3% YoY on a base that included a strong flu season); Africa institutional +15% (Q1 ₹70 cr vs ₹38 cr; lumpy tenders); other operating income flat at ₹45.6 cr. FY28E: India +14%, Asia +13% (recovery from a war-hit base, 15 launches in FY26), Africa +15%, US +4% (price erosion on the eight FY25-26 launches; FY27 filings cut to 5-7 from the 8-12 target in the FY26 annual report), institutional flat. FY29E: India +13%, Asia +12%, Africa +14%, US +4%, institutional flat.",
  "businessLines": {
@@ -23,28 +23,28 @@
   },
   "growth": {
    "india": [
-    17,
+    17.5,
     14,
     13
    ],
    "asia": [
-    10,
+    11,
     13,
     12
    ],
    "africa": [
-    20,
-    15,
+    26,
+    14,
     14
    ],
    "us": [
-    14,
-    4,
+    15,
+    2,
     4
    ],
    "inst": [
-    15,
-    0,
+    65,
+    -20,
     0
    ]
   },
@@ -55,7 +55,7 @@
   ]
  },
  "ebitdaMargin": [
-  27.6,
+  27.8,
   27.8,
   28
  ],
@@ -88,9 +88,9 @@
  "_interestLabel": "Finance cost (working-capital loans, leases, other)",
  "_interestWhy": "FY26 ₹16.1 cr (incl. lease interest on ₹48 cr of leases and the US subsidiary's new working-capital loans, ₹212 cr at Mar-26, which replaced receivable factoring); Q1FY27 ₹3.2 cr (₹12.7 cr annualised). We hold ₹13 cr a year.",
  "taxRate": [
-  26,
-  26,
-  26
+  26.5,
+  26.5,
+  26.5
  ],
  "_taxWhy": "Effective tax 22.6% FY25, 23.3% FY26, 25.2% in Q1FY27. Guidance ~26% for FY27 (30-Jul-2026); on 5-May-2026 the CFO guided 26-26.5% because a manufacturing facility exits its tax-exemption period. We use 26% for all three years.",
  "payout": [
@@ -181,5 +181,8 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 (30-Oct-2026): H1 sales by market (company presentation as reported): India ₹1,013 cr (+20%), Asia ₹621 cr (+1%), Africa branded ₹607 cr (~+35%), US ₹971 cr (+49%), Africa institutional ₹187 cr (+164%). FY27E: India +17.5% (was 17; H2 +14% vs guidance mid-teens), Asia +11% (was 10; Q2 +18% as Q1 shipments caught up; guidance mid-teens needs H2 +30%, we assume +22%), Africa branded +26% (was 20; H2 +18% on a strong H2FY26 base, as guided), US +15% (was 14; guidance raised to high single digit in constant currency, H2 down ~9% YoY as a limited-competition product meets new entrants), Africa institutional +65% (was 15; H2 ₹77 cr, below H1 as management warned). FY28E: US +2% (was 4; high base from the one-off product), institutional -20% (was 0; tenders revert), Africa +14% (was 15; higher base). FY29E unchanged except as above.",
+ "_q2Why_margin": "Q2FY27 adjusted EBITDA ₹543 cr, 30.3% (Q1 27.9%); H1 29.1%. Guidance unchanged at ~27% ±1pp; CFO agreed H2 implies ~26% (US and institutional softer, R&D step-up). H2 at 26.5% on our H2 sales gives FY27E 27.8% (was 27.6). FY28-29E unchanged.",
+ "_q2Why_tax": "Q2 effective tax 27.5%, H1 26.4%; guidance raised to ~26.5% (30-Oct-2026 call). Was 26%."
 }

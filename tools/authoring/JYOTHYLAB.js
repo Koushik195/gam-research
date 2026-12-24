@@ -8,6 +8,8 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'JYOTHYLAB', 'research');
 const ROOT = path.join(__dirname, '..', '..');
+// As-of guard (TCS.js pattern): after a results update moves assumptions.asOf, the 30-Sep-2026 initiation text stays frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('JYOTHYLAB: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'models', 'JYOTHYLAB.json'), 'utf8'));
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));

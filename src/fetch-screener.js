@@ -54,7 +54,10 @@ const CHARTS = {
 };
 
 async function main(symbol) {
-  const outDir = path.join(__dirname, '..', 'data', 'raw', symbol);
+  // --out <dir>: write screener.json there instead of data/raw/<SYMBOL> (the Financials tracker keeps
+  // consolidated copies of companies whose report is on a standalone basis in data/financials/<SYMBOL>).
+  const oi = process.argv.indexOf('--out');
+  const outDir = oi > 0 && process.argv[oi + 1] ? path.resolve(process.argv[oi + 1]) : path.join(__dirname, '..', 'data', 'raw', symbol);
   fs.mkdirSync(outDir, { recursive: true });
   // Prefer consolidated statements; fall back to standalone when the company doesn't publish them
   // (Screener's consolidated page then has an empty P&L table).

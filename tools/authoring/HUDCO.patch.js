@@ -23,7 +23,18 @@ const PERP = 1442, FX = 936.63, FROM = 'Mar 2026';
 const isP = p => /^[A-Z][a-z]{2} \d{4}$/.test(p);
 const ym = p => +p.slice(4) * 100 + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'].indexOf(p.slice(0, 3));
 
+// 4. Exact close for the Q2FY27 results-update date (Screener's stored series is weekly). Source: Screener daily chart
+//    API (api/company/<id>/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops points after the as-of
+//    date, so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-11-05', 158.03]];
+function addCloses(S) {
+  const P = S.charts && S.charts.price && S.charts.price.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'HUDCO.patch.js: perpetual bonds moved from Reserves to Borrowing from Mar-2026; FY26 FX/derivative loss moved from Expenses to Other Income; Tax % and payout rows re-aligned. Originals below.', fetchedAt: S.fetchedAt, original: {} };
   const bs = S.tables['balance-sheet'];

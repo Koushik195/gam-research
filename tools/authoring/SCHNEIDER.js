@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'SCHNEIDER', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'SCHNEIDER.json');
+// The initiation text and multiples are frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update is
+// written by tools/authoring/SCHNEIDER.update-<Q>.js and initiation.json / the derived multiples are left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SCHNEIDER: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
 if (require.main === module && require('./SCHNEIDER.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js SCHNEIDER, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

@@ -7,7 +7,16 @@
 // UPL.patch.js and MOTHERSON.patch.js do. FY26: 637 / 32.90 = 19.36 cr shares (19,35,52,869 at Mar-2026). EPS
 // needs no patch. Applied in memory by src/model.js on every build (patchRaw); the original row is kept under
 // _gamPatch.
+// Q2FY27 update (6-Nov-2026): Screener's price series is weekly; add the daily NSE closes around the 5-Nov results
+// (Screener daily series, fetched 22-Dec-2026) so the model priced at 6-Nov uses that day's close. Filtered by as-of.
+const DAILY = [['2026-11-05', 2300.0], ['2026-11-06', 2170.0]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!Array.isArray(P)) return;
+  for (const [d, v] of DAILY) if (!P.some(x => x[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners, after minorities). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-26",
  "_note": "GAM Research forecast drivers for Infosys (consolidated, Rs crore). Infosys is modelled in US dollars first: US$ revenue by vertical (the eight business segments the company discloses) in `usdBuild`, converted at a stated Rs/US$ path; the engine then runs on the resulting rupee revenue growth (`revenueGrowth`) and an EBITDA margin. EBITDA = Screener operating profit before other income and depreciation; the company's EBIT (operating) margin = EBITDA margin less depreciation & amortisation, which we show next to it. The authoring script checks that the US$ build times the Rs/US$ rate equals model revenue. Net profit is attributable to shareholders (tools/authoring/INFY.patch.js); the tax line also carries minorities. Other income = treasury yield on opening net cash + non-treasury items, built from the AR FY26 other-income note (2.19). Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -30,8 +30,8 @@
   },
   "growth": {
    "fs": [
-    3.1,
-    4.5,
+    2.5,
+    3.75,
     4.5
    ],
    "mfg": [
@@ -40,27 +40,27 @@
     3
    ],
    "eurs": [
-    2.5,
+    4,
     4,
     4.5
    ],
    "retail": [
-    -1,
-    1,
+    -4,
+    0.5,
     2
    ],
    "comm": [
-    -0.5,
-    2,
+    1,
+    1.5,
     2.5
    ],
    "hitech": [
-    0,
-    2.5,
+    -6.5,
+    1,
     3
    ],
    "ls": [
-    22,
+    24,
     6,
     5
    ],
@@ -79,20 +79,22 @@
    "hitech": "FY27 flat: Q1 +1.6% YoY; tech clients are the earliest adopters of AI coding tools, which compresses classic work.",
    "ls": "FY27 +22%: Optimum Healthcare IT (agreement Mar-2026 for up to US$465 mn incl. earn-outs; closed in Q1FY27; ~1.5% of company revenue a year at a ~1.7% combined acquisition contribution less Stratus) plus ~2% organic. Q1FY27 life sciences +26.8% YoY. FY28 +6% (small carry-over), FY29 +5%.",
    "others": "Shrinking for two years (-12% YoY in Q1FY27); held flat after FY27."
-  }
+  },
+  "_q2Why": "Q2FY27 (23-Oct-2026): US$5,145 mn, +1.2% QoQ / +1.5% YoY cc; H1 +1.9% cc. Guidance cut to 1-2% cc (was 1.5-3%), which implies H2 slightly down QoQ. Vertical YoY (cc) in Q2: life sciences +32.5%, EURS +7.3%, communication +4.1%, FS +2.1%, manufacturing -0.7%, retail -7.7%, Hi-Tech -17.3%. We move FY27 verticals toward the H1 run rate (Hi-Tech -6.5% from 0%, retail -4% from -1%, FS +2.5% from +3.1%; EURS +4%, communication +1%, life sciences +24% up) for US$ growth of 1.4% (was 2.0%), just below the new guidance midpoint: Q3 -0.5% and Q4 -0.3% QoQ (furloughs, the European manufacturing client exits in December, softer volumes). FY28 2.6% (was 3.0%): the >US$2 bn seven-year mega deal (~1.4% of revenue a year at run rate) ramps up, but from a lower exit rate and with FS growth trimmed to 3.75%; FY29 unchanged at 3.6%."
  },
  "fx": {
   "inrPerUsd": [
-   95.5,
+   95.55,
    97.5,
    99.5
   ],
-  "_why": "Rs/US$ conversion rate. FY26 average 88.6 (Rs178,650 cr / US$20,158 mn); Q1FY27 94.9 (Rs48,211 cr / US$5,082 mn); spot 95.81 at the 30-Sep-2026 close (PTI). FY27 95.5 = Q1 actual, ~95.6 for Q2 and the 30-Sep spot for H2. FY28-29: ~2% depreciation a year, roughly the rupee's forward premium and well below its ~3.7% a year average fall since FY20 on Infosys's own conversion rates (71.0 in FY20). Each 1% of rupee depreciation adds 15-17 bp to the operating margin (CFO, Jul-2026), before any reinvestment."
+  "_why": "Rs/US$ conversion rate. FY26 average 88.6 (Rs178,650 cr / US$20,158 mn); Q1FY27 94.9 (Rs48,211 cr / US$5,082 mn); spot 95.81 at the 30-Sep-2026 close (PTI). FY27 95.5 = Q1 actual, ~95.6 for Q2 and the 30-Sep spot for H2. FY28-29: ~2% depreciation a year, roughly the rupee's forward premium and well below its ~3.7% a year average fall since FY20 on Infosys's own conversion rates (71.0 in FY20). Each 1% of rupee depreciation adds 15-17 bp to the operating margin (CFO, Jul-2026), before any reinvestment.",
+  "_q2Why": "FY27 95.55 (was 95.5): Q2 conversion 95.7 (Rs49,244 cr / US$5,145 mn), H2 ~95.8. FY28-29 unchanged."
  },
  "revenueGrowth": [
-  9.89,
-  5.17,
-  5.67
+  9.37,
+  4.67,
+  5.68
  ],
  "_revenueWhy": "Rupee revenue = US$ build x Rs/US$. US$ growth +2.0% (FY27E), +3.0% (FY28E), +3.6% (FY29E); rupee growth +9.9% / +5.2% / +5.7%, of which ~7.8 / 2.1 / 2.1 points are the weaker rupee. FY27: Q1 US$5,082 mn; we assume Q2 +1.5% QoQ (full quarter of Optimum), Q3-Q4 roughly flat (furloughs, the European client's deal ending in December), i.e. ~2% cc, close to the 2.25% guidance midpoint and PL's 2.0%. FY28-29: organic growth of 3-3.5% - AI services (8.2% of revenue in Q1FY27, growing double digits a quarter) and large-deal ramp-ups offset 3-3.5% a year of AI-led price deflation on the rest (Kotak's assumption, Jul-2026). No acquisitions after Optimum/Stratus are assumed; Versent (75% for up to A$233 mn, pending regulatory approval) is excluded, as in the company's guidance.",
  "ebitdaMargin": [
@@ -222,5 +224,7 @@
     }
    ]
   }
- }
+ },
+ "_revenueQ2Why": "Rupee growth = new US$ build x Rs/US$: +9.4% / +4.7% / +5.7% (was +9.9% / +5.2% / +5.7%). FY27E revenue Rs195,370 cr: H1 actual Rs97,455 cr plus H2 ~US$10,220 mn at ~95.8.",
+ "_marginQ2Why": "Unchanged at 23.6/23.7/23.7% EBITDA (EBIT ~21%). Q2 EBIT margin 21.0% (Q1 21.1%), H1 21.0%; Screener-basis EBITDA margin 23.7%. Guidance 20-22% kept. H2 absorbs wage hikes (Oct-2026, Jan-2027) against rupee and Project Maximus gains; the mega-deal transition costs are a risk we do not yet model."
 }

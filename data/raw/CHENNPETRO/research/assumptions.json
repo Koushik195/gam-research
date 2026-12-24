@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-23",
  "_note": "GAM Research forecast drivers for Chennai Petroleum (consolidated, Rs crore). One segment, refining. Revenue = crude throughput x realisation per tonne; EBITDA = throughput x (GRM x barrels per tonne x Rs/US$ - cash cost per tonne) + one-offs (the build in `grmBuild`, checked against the model in CHENNPETRO.ctx.js). CBRPL (Nagapattinam JV) project assets held for transfer (Rs1,437.76 cr net at Mar-26) are taken out of working capital and carried at book inside net cash (`otherTreasury`), so the target values the JV at invested book; treasury yield is set to zero and interest income is built in otherIncome. Valued on a sum of the parts: EV/EBITDA on Sep-28E EBITDA plus net cash.",
  "years": [
   "FY27E",
@@ -14,8 +14,8 @@
    "marginLabel": "EBITDA",
    "base": 63148,
    "growth": [
-    46.6781,
-    -15.531,
+    46.9257,
+    -15.6667,
     1
    ],
    "revPct": [
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    5.6829,
-    5.3703,
-    4.8459
+    8.6034,
+    5.3699,
+    4.8455
    ],
    "hist": {
     "driver": "refRev",
@@ -34,7 +34,8 @@
     "adjEbitda": "refEbitda"
    },
    "_why": "Revenue net of excise = throughput x realisation (see grmBuild). Throughput 11.3 / 11.5 / 11.5 MMT (FY26 a record 11.71 MMT, 112% of capacity; FY24 11.64, FY25 10.45 with shutdowns; Q1FY27 2.848 MMT): a scheduled maintenance of one unit around Sep-Oct 2026 (Q4 call) and crude-supply disruption keep FY27E below FY26. Realisation +52% in FY27E (Q1FY27 ~Rs96,100/t on an Indian crude basket of ~US$100.7/bbl and lower excise, vs Rs53,900/t in FY26); we assume crude eases through the year, then -17% in FY28E as it normalises and +1% in FY29E.",
-   "_marginWhy": "EBITDA per tonne = GRM x 7.35 bbl/t x Rs/US$ - cash cost: Rs4,317 / 3,654 / 3,330 per tonne (FY26 actual Rs4,062, FY23 5,035, FY24 3,845, FY25 993). GRM US$9.0 / 8.0 / 7.5 per bbl vs US$8.85, 11.91, 8.64, 4.22, 9.28 in FY22-FY26 (average 8.58) and US$8.78 in Q1FY27 (after export duties). FY27E sits near Q1 because export duties and the RTP adjustment take most of the war windfall (Singapore ~US$25 in Q1); FY28E-FY29E fade towards a mid-cycle GRM a little below the FY22-26 average, which included the 2022 boom. FY27E adds the Rs385 cr retrospective price revision booked in Q1 (relates to Mar-26 supplies)."
+   "_marginWhy": "EBITDA per tonne = GRM x 7.35 bbl/t x Rs/US$ - cash cost: Rs4,317 / 3,654 / 3,330 per tonne (FY26 actual Rs4,062, FY23 5,035, FY24 3,845, FY25 993). GRM US$9.0 / 8.0 / 7.5 per bbl vs US$8.85, 11.91, 8.64, 4.22, 9.28 in FY22-FY26 (average 8.58) and US$8.78 in Q1FY27 (after export duties). FY27E sits near Q1 because export duties and the RTP adjustment take most of the war windfall (Singapore ~US$25 in Q1); FY28E-FY29E fade towards a mid-cycle GRM a little below the FY22-26 average, which included the 2022 boom. FY27E adds the Rs385 cr retrospective price revision booked in Q1 (relates to Mar-26 supplies).",
+   "_q2Why": "Growth and margin recomputed from grmBuild after the Q2FY27 revisions (see grmBuild._q2Why). FY27E EBITDA ~₹7,982 cr (was ₹5,264 cr): H1 actual ₹4,756 cr (incl. the ₹385 cr Q1 one-off) plus H2 ~₹5,700/t on 5.66 MMT. FY28E-29E revenue and EBITDA unchanged."
   }
  ],
  "grmBuild": {
@@ -46,17 +47,17 @@
    "ebitda": 4757
   },
   "throughput": [
-   11.3,
+   11.1,
    11.5,
    11.5
   ],
   "realGrowth": [
-   52,
-   -17,
+   55,
+   -18.6,
    1
   ],
   "grm": [
-   9,
+   12.6,
    8,
    7.5
   ],
@@ -77,7 +78,8 @@
    0
   ],
   "_fxWhy": "Rupee 85.48 at Mar-25 -> 94.84 at Mar-26, ~95.5 in Q1FY27 (IOC Q4FY26 and Q1FY27 calls); we assume ~1.5% a year of depreciation. 7.35 bbl/t: CPCL's crude basket (API ~32.5, ppt25); the company's rupee GRM implies ~7.4 bbl/t in FY23-FY24.",
-  "_costWhy": "FY26 employee cost Rs592 cr, manufacturing Rs781 cr, other Rs1,089 cr (ten-year profile), incl. exchange loss ~Rs350-400 cr (Q4 call); Q1FY27 employees Rs141 cr and other expenses Rs485 cr. Held near Rs2,000/t, rising ~Rs50/t a year with wages and power."
+  "_costWhy": "FY26 employee cost Rs592 cr, manufacturing Rs781 cr, other Rs1,089 cr (ten-year profile), incl. exchange loss ~Rs350-400 cr (Q4 call); Q1FY27 employees Rs141 cr and other expenses Rs485 cr. Held near Rs2,000/t, rising ~Rs50/t a year with wages and power.",
+  "_q2Why": "Q2FY27 (results 22-Oct-2026): throughput 2.590 MMT (98% of capacity, one crude unit in planned turnaround), H1 5.438 MMT (103%). FY27E throughput 11.1 MMT (was 11.3): H2 5.66 MMT at Q1's ~108% run rate (11.3 would need the FY26 record of 112% in H2). GRM: Q2 US$20.41/bbl (Q2FY26 9.04), H1 US$14.34 against our US$9.0 for the year. FY27E GRM US$12.6 = H1 actual plus H2 at US$11 (cracks off the Q2 peak; the diesel export levy stays, ₹19/litre SAED + ₹1 cess from 1-Sep-2026; inventory gains are not disclosed, so we do not extrapolate Q2). FY28E/FY29E US$8.0/7.5 unchanged: one peak quarter does not move the mid-cycle (the same call as MRPL on 15-Oct). Realisation: H1 net sales ₹47,927 cr = ~₹88,100/t (Q1 ₹96,100, Q2 ₹79,400); H2 at Q2's level gives FY27E ~₹83,600/t, +55% (was +52%); FY28E-29E realisation per tonne unchanged in rupees (~₹68,000, +1% in FY29E), so FY28E becomes -18.6% (was -17%)."
  },
  "unallocated": [
   0,
@@ -116,7 +118,7 @@
  ],
  "_otherIncomeWhy": "Screener other income (incl. share of JV profit) Rs62 cr FY25, Rs135 cr FY26; Q1FY27 Rs32 cr (other income Rs17.7 cr + JV share Rs14.7 cr). Build: JV share (Indian Additives) ~Rs60 cr a year + other recurring ~Rs40 cr + interest at ~6% on average cash excluding CBRPL (checked against the model's net cash in CHENNPETRO.ctx.js).",
  "interest": [
-  170,
+  225,
   110,
   100
  ],
@@ -253,6 +255,9 @@
      "why": "Tests whether cash flows support the price: 10-year FCFF at 13.1% (near debt-free, WACC ≈ cost of equity), terminal growth 4%, plus net cash (CBRPL at book)."
     }
    ]
-  }
- }
+  },
+  "_q2ValWhy": "23-Oct-2026: method (SOTP: EV/EBITDA on Sep-28E refining EBITDA plus Sep-27E net cash with CBRPL at book), multiples (2x / bull 2.5x / bear 1.5x; P/E cross-check 2.5x) and the CBRPL bear write-down unchanged; three weeks on, only the estimates change."
+ },
+ "_q2InterestWhy": "Q2 finance cost ₹62 cr (Q1 ₹52 cr), H1 ₹114 cr; borrowings ₹2,202 cr at 30-Sep-2026 (Mar-26 ₹1,964 cr) and cash and equivalents ₹0.28 cr (Mar-26 ₹905 cr) as payables fell and receivables rose (results filing). FY27E ₹225 cr (was 170) with H2 at ~₹55 cr a quarter; FY28E-29E unchanged (₹110 / 100 cr) as working capital normalises with crude.",
+ "_q2WcWhy": "Working capital left at the engine default (FY26 operating working capital 3.7% of sales, a low year: FY22-26 3.3-8.9%, median 5.3%). The 30-Sep-2026 balance sheet shows ~₹6,220 cr (other assets less cash and the ₹1,438 cr CBRPL assets, less other liabilities), up ~₹3,860 cr in H1, against the model's Mar-27E ~₹3,470 cr: the model therefore assumes H2 releases ~₹2,750 cr. We keep the default because crude-linked payables and receivables swing within a quarter, and show the sensitivity in the Q2FY27 note."
 }

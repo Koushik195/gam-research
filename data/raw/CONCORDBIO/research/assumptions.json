@@ -1,5 +1,6 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-28",
+ "_q2Why": "Q2FY27 results update, dated 28-Oct-2026 (the trading day after the results declared on 27-Oct-2026 at 19:11 IST; Q2FY27 investor presentation filed 27-Oct-2026; earnings call held 28-Oct-2026). Changed: API and formulation growth (so revenue growth), EBITDA margin, FY27E tax rate, other income (re-derived on the new cash path), as-of date. Unchanged: capex, depreciation rate, interest, payout, DCF inputs, scenarios, and the valuation method and multiples (61x P/E on Sep-28E EPS). Per-share figures stay on the 10.46 cr pre-bonus shares: shareholders have approved the 1:1 bonus, which 'will take effect in the coming weeks' (CEO, Q2FY27 call), so on this update's date the shares still traded on the pre-bonus count and CONCORDBIO.patch.js still undoes Screener's bonus restatement (halve every per-share figure for the post-bonus basis).",
  "_note": "GAM Research forecast drivers for Concord Biotech (consolidated, Rs crore). Per-share figures are on the 10.46 cr shares that traded on 30-Sep-2026: the 1:1 bonus approved on 23-Sep-2026 had not been allotted by then, so tools/authoring/CONCORDBIO.patch.js undoes Screener's bonus restatement (and puts Net Profit on the attributable basis: 25% of Stellon Biotech Inc. belongs to outsiders). Concord reports one operating segment; its decks split revenue into APIs and formulations. The engine runs one revenue-growth path and the two-line build sits in businessLines, checked against model revenue in tools/authoring/CONCORDBIO.ctx.js. EBITDA is before other income. Other income is built in CONCORDBIO.ctx.js and entered here (treasuryYield 0). Valued on P/E, the method of every broker that discloses one.",
  "years": [
   "FY27E",
@@ -7,11 +8,12 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  16.77,
-  16.77,
-  15.59
+  18.5,
+  16.74,
+  15.57
  ],
  "_revenueWhy": "Sum of the two-line build below (checked in CONCORDBIO.ctx.js): +16.8% / +16.8% / +15.6%. FY27: management expects growth 'slightly better' than its historical ~18% (Q4FY26 call, 1-Jun-2026) and 'better than our historical growth rates' (Q1FY27 call, 3-Aug-2026); ICRA (23-Sep-2026) expects 14-15%; Choice (2-Jun-2026) models a ~15% CAGR for FY26-29E. Q1FY27 revenue Rs257.5 cr (+26%) covers 21% of our FY27, and Q2-Q4 need Rs974 cr vs Rs851 cr a year earlier (+14%), against a Q4FY26 that fell 24%. We sit below management because FY26 showed how fast procurement can stall, and price-led wallet-share gains (Q1FY27 call) lift volume more than value. FY28-29: the Rs3,000 cr revenue potential of today's plants (Q4FY26 and Q1FY27 calls) is a 5-6 year goal (~19-20% a year); we assume 16-17%.",
+ "_q2RevenueWhy": "FY27E revenue +18.5% (was +16.8%), the sum of the two lines below; FY28E +16.7% and FY29E +15.6% (line growth unchanged, on the higher FY27E base: revenue +1.4% in both years). H1FY27 revenue Rs566.6 cr (+25.6%); our numbers need H2 Rs683 cr, +13.2% on H2FY26 (Rs604 cr). Management: FY27 growth 'slightly better than our historical growth of 18%' with 'a fair amount of visibility' on Q3 (Q2FY27 call, 28-Oct-2026). We sit at the bottom of that range: part of H1 is FY26 business that customers postponed (CEO: work that 'did not fructify in the last year because of the risk aversion of our customers is getting fructified in this financial year'), which does not recur, and the injectable contracts are still under discussion.",
  "businessLines": {
   "base": {
    "fy": "FY26",
@@ -21,24 +23,26 @@
   },
   "growth": {
    "api": [
-    20,
+    23,
     16,
     15
    ],
    "formulations": [
-    5,
+    2,
     20,
     18
    ]
   },
-  "_why": "APIs +20% in FY27: Q1FY27 API revenue Rs218.9 cr (+42%) on wallet-share gains at existing customers, new products (Nystatin, fusidic acid) and spill-over of FY26 orders; Q2-Q4 need Rs776 cr vs Rs675 cr a year earlier (+15%). +16% / +15% in FY28-29: Unit III (Limbasi) at ~55% utilisation has room, 2-3 launches a year, one CDMO project expected in FY27, but immunosuppressants (74% of API revenue, ICRA) are mature molecules with some price give-backs. Formulations +5% in FY27: Q1FY27 fell 23% to Rs38.6 cr (Middle East tender and the US Veterans Affairs tender still on hold, ~Rs25 cr each, Q4FY26 call); injectables (5% utilisation, Rs600 cr peak potential) supply third parties only from H2FY27 and Stellon Biotech began US sales in Q1FY27. +20% / +18% in FY28-29 as emerging-market registrations for injectables (12-15 months, Q1FY27 call) and US ANDAs (mycophenolate mofetil, tofacitinib tablets, approved Q1FY27) start to sell."
+  "_why": "APIs +20% in FY27: Q1FY27 API revenue Rs218.9 cr (+42%) on wallet-share gains at existing customers, new products (Nystatin, fusidic acid) and spill-over of FY26 orders; Q2-Q4 need Rs776 cr vs Rs675 cr a year earlier (+15%). +16% / +15% in FY28-29: Unit III (Limbasi) at ~55% utilisation has room, 2-3 launches a year, one CDMO project expected in FY27, but immunosuppressants (74% of API revenue, ICRA) are mature molecules with some price give-backs. Formulations +5% in FY27: Q1FY27 fell 23% to Rs38.6 cr (Middle East tender and the US Veterans Affairs tender still on hold, ~Rs25 cr each, Q4FY26 call); injectables (5% utilisation, Rs600 cr peak potential) supply third parties only from H2FY27 and Stellon Biotech began US sales in Q1FY27. +20% / +18% in FY28-29 as emerging-market registrations for injectables (12-15 months, Q1FY27 call) and US ANDAs (mycophenolate mofetil, tofacitinib tablets, approved Q1FY27) start to sell.",
+  "_q2Why": "APIs FY27E +23% (was +20%): Q2 Rs250.2 cr (+30%) was 14% above our path (Rs220 cr); H1 Rs469.1 cr (+35.7%) (Q2FY27 deck p.7). Growth came from every category: immunosuppressants on wallet share and second-source wins, and anti-infectives, antifungals and oncology faster (oncology nearly doubled; Nystatin, mupirocin, fidaxomicin, romidepsin) (call). FY27E needs H2 APIs Rs550 cr, +13.9% on H2FY26. Formulations FY27E +2% (was +5%): Q2 Rs58.9 cr (+6%) was 6% below our path (Rs62.5 cr); H1 Rs97.5 cr (-7.6%), as emerging-market customers buy the API instead of the finished product and US business moves from Advergent to Stellon (call). FY27E needs H2 Rs133 cr, +10.4%: domestic formulations grew 29% in Q2, Stellon sales start 'in the second half', tofacitinib is supplied and MMF oral suspension follows next quarter (call). FY28-29E unchanged: APIs +16% / +15% (CEO: 'safe to build on' the historical 18-19% for APIs; we stay below it), formulations +20% / +18% (injectables at 5% utilisation; Rs300 cr of injectables revenue targeted over 3-4 years, call)."
  },
  "ebitdaMargin": [
-  36,
-  38,
-  38.5
+  34.4,
+  37,
+  38
  ],
  "_marginWhy": "Before other income: 40.2% (FY23), 42.4% (FY24), 42.2% (FY25), 34.8% (FY26), 32.0% in Q1FY27. FY26 carried ~Rs38-39 cr of injectable-plant costs and ~Rs10 cr of Stellon Biotech costs with almost no revenue (Q4FY26 call): excluding them the company puts FY26 at 38.8% and Q1FY27 at 37%. FY27 36%: operating leverage on those now fully built costs and 1-1.5 points of solar-power savings (Q4FY26 call), partly offset by price-led wallet-share gains and dearer fuel; Choice expects +100-150 bp. FY28 38% / FY29 38.5%: management targets ~40% in FY28 once injectables and Stellon break even ('next financial year'); we stay below it because the injectable ramp has already slipped 'a couple of quarters' and gross margins are guided flat.",
+ "_q2MarginWhy": "EBITDA margin before other income FY27E 34.4% (was 36%), FY28E 37% (was 38%), FY29E 38% (was 38.5%). Q2 33.8% against our 37.0% path; H1 33.0% (H1FY26 33.2%). Gross margin 76.2% (Q2FY26 80.2%) on dearer raw materials, mainly solvents, a less favourable API product mix and higher power and fuel costs; excluding the injectable plant and Stellon, Q2 37.1% and H1 37.8% (deck p.6). FY27E needs H2 35.6% (H2FY26 36.1%): management expects to 'recover the margin impact' over the full year and Stellon to contribute from H2, but will not pass input costs on to customers ('quite challenging'), and the injectable plant runs at 5% with its contracts not yet signed (call). FY28-29E: management now says 38-40% 'over the next few years' once Stellon and the injectables ramp up (call), a less definite timetable than the ~40% in FY28 it gave in June; we cut 100 bp and 50 bp.",
  "capex": [
   100,
   90,
@@ -54,11 +58,12 @@
  ],
  "_treasuryWhy": "Treasury income is built in tools/authoring/CONCORDBIO.ctx.js on AVERAGE yield-bearing cash (engine net cash less the Palvella Therapeutics shares and the Japan JV stake) and entered in otherIncome.",
  "otherIncome": [
-  41.4,
-  47.8,
-  56.6
+  40.8,
+  46.4,
+  55.1
  ],
  "_otherIncomeWhy": "Built from sourced parts (checked in CONCORDBIO.ctx.js; written by CONCORDBIO.mult.js): (1) treasury income at 6% on average yield-bearing cash = engine net cash (Rs503 / 585 / 718 / 877 cr, Mar-26 to Mar-29E) less the Palvella Therapeutics shares (Rs84.1 cr, fair value through OCI) and the Japan JV stake (Rs3.7 cr), plus Rs2.3 cr of leases: Rs417 / 499 / 632 / 791 cr. FY26 earned 6.4% (bank interest Rs2.5 cr, gains on sale of funds Rs11.5 cr, fair-value gains Rs9.6 cr on average cash and funds of ~Rs367 cr); (2) Gujarat (GSBTM) power-tariff and employment incentives for the Limbasi plant Rs7.9 cr (FY25 Rs7.9 cr, FY26 Rs7.9 cr); (3) write-backs and miscellaneous income Rs4 cr (FY25 Rs4.4 cr, FY26 Rs4.9 cr); (4) share of the 50% Japan JV Rs2 cr (FY26 Rs2.9 cr, FY25 -Rs1.3 cr; Screener includes it in other income). No forex gains are forecast (FY26 Rs16.0 cr, FY25 Rs8.2 cr). FY26 other income Rs52.4 cr, Rs36.3 cr before forex; twelve months to Jun-26 Rs52.0 cr (Screener).",
+ "_q2OtherIncomeWhy": "Other income Rs40.8 / 46.4 / 55.1 cr (was Rs41.4 / 47.8 / 56.6 cr), on the initiation's build (6% on average yield-bearing cash, plus Rs7.9 cr of Gujarat incentives, Rs4 cr of write-backs and Rs2 cr of Japan JV share) with the engine's lower cash path after the margin cut. H1FY27 other income Rs23.0 cr plus a Rs0.6 cr JV share (Q2: Rs10.2 cr and a Rs0.7 cr JV loss; deck p.10). Cash, bank balances and current investments Rs445.8 cr at 30-Sep-2026 (Rs415.7 cr at Mar-2026; CFO: 'around Rs. 445 crores', call), no borrowings.",
  "interest": [
   0.4,
   0.4,
@@ -66,11 +71,12 @@
  ],
  "_interestWhy": "No borrowings (Rs2 cr on Screener's Mar-26 balance sheet is lease liabilities); FY26 finance cost Rs0.3 cr, FY25 Rs0.5 cr. Rs0.4 cr a year.",
  "taxRate": [
-  25.2,
+  25.8,
   25.2,
   25.2
  ],
  "_taxWhy": "FY26 24.8% (Rs85.4 cr on Rs344.6 cr), FY25 24.8%, Q1FY27 26.9% (Rs21 cr on Rs78 cr); statutory 25.17%.",
+ "_q2TaxWhy": "FY27E 25.8% (was 25.2%): H1 26.8% (Rs46.6 cr on Rs173.8 cr; Q2 27.1%, deck p.10); management expects 24-25% for the rest of FY27 and for FY28, with no further one-off items (call). FY28-29E 25.2% unchanged.",
  "payout": [
   30,
   30,

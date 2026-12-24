@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'SYRMA', 'research');
+// As-of guard (added with the Q2FY27 update): once assumptions move past the 30-Sep-2026 initiation, this script (and
+// SYRMA.val.js, which it runs) must not rewrite the initiation text or re-derive the multiples. tools/publish.js runs it.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('SYRMA: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keepR = SCR.periods.map(p => `${p.slice(4, 8)}-05-30` <= '2026-09-30' && /^Mar 20(2[1-9])$/.test(p));
 const RL = SCR.periods.filter((_, i) => keepR[i]).map(p => 'FY' + p.slice(6, 8));

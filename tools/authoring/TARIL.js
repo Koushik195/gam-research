@@ -6,6 +6,8 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'TARIL', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'TARIL.json');
+// As-of guard (added with the Q2FY27 results update, 14-Oct-2026): after the initiation the text stays frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TARIL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./TARIL.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js TARIL, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

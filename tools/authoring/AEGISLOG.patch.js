@@ -25,7 +25,18 @@ const FILE = path.join(__dirname, '..', '..', 'data', 'raw', 'AEGISLOG', 'screen
 
 const NCI = { 'Mar 2024': 568, 'Mar 2025': 1091, 'Mar 2026': 2729 }; // Q1FY27 presentation p.27; Q4FY26/Q1FY26 presentations
 
+// Exact close for the Q2FY27 results-update date (Screener's stored series is weekly). Source: Screener daily chart API
+// (api/company/84/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops points after the as-of date, so the
+// 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-11-04', 1224.9]];
+function addCloses(S) {
+  const P = S.charts && S.charts.price && S.charts.price.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners, after minorities). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

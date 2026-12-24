@@ -7,7 +7,16 @@
 // as Net Profit / EPS (175.0 cr instead of the 177.37 cr in issue), so we replace the row with Screener's own "Profit for
 // EPS" schedule (UPL / TATACHEM / BRITANNIA precedent). The Sep-2026 quarter and balance-sheet columns in the 26-Nov fetch
 // are dropped by the engine's as-of freeze, not here.
+// Q2FY27 results update: ₹385.00 is the 5-Nov-2026 close from Screener's daily series (api/company/757/chart, days=90,
+// fetched 22-Dec-2026); inserted so a model as of 5-Nov prices on that day (the weekly series has no 5-Nov point). Points
+// dated after an as-of are dropped by src/model.js as usual (MARICO.patch.js precedent).
+const DAILY = [['2026-11-05', 385.0]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (owners\' share). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

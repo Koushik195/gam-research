@@ -1,0 +1,179 @@
+{
+ "asOf": "2026-11-02",
+ "_note": "GAM Research forecast drivers for Delhivery, consolidated (incl. Ecom Express from 18-Jul-2025), Rs crore. FY26 (Mar-2026) is the last reported year; Q1FY27 (Jun-2026, results 8-Aug-2026) is the last quarter known on 30-Sep-2026. Single-segment engine (revenueGrowth x ebitdaMargin); DELHIVERY.ctx.js checks that the service-line build below sums to model revenue. EBITDA is Screener's: revenue less operating costs after Ind AS 116 (rent sits in depreciation and interest), after the non-cash ESOP charge and after Ecom integration costs. LEASES count as debt: Screener 'Borrowings' (Rs1,463 cr at Mar-26) are lease liabilities Rs1,460 cr + loans Rs2.5 cr, so the engine's net cash deducts them, and new right-of-use (lease) assets are in the capex line. CASH: otherTreasury adds the Rs1,684.8 cr of deposits and margin money held inside other financial assets, so opening gross cash equals the company figure of Rs4,555 cr plus the Rs335.5 cr Falcon Autotech associate that Screener counts in Investments (associate at book). 74.86 cr shares; ESOP dilution not modelled (up to ~6.9% fully diluted, q1ppt).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "_note": "Service-line revenue (Rs cr). FY26 base from q4ppt (express 6,685; PTL 2,254; SCS 729; others 770; new initiatives 47 = 10,486 revenue from services) plus Rs22 cr of other operating revenue in the reported Rs10,508 cr (held at the FY26 share).",
+  "base": {
+   "fy": "FY26",
+   "express": 6685,
+   "ptl": 2254,
+   "scs": 729,
+   "others": 770,
+   "newInit": 47,
+   "otherOp": 22.3
+  },
+  "growth": {
+   "express": [
+    22.6,
+    16,
+    14
+   ],
+   "ptl": [
+    22.9,
+    18,
+    16
+   ],
+   "scs": [
+    7,
+    15,
+    15
+   ],
+   "others": [
+    3,
+    6,
+    6
+   ],
+   "newInit": [
+    325,
+    60,
+    40
+   ],
+   "otherOp": [
+    20,
+    16,
+    14
+   ]
+  },
+  "_why": "Express FY27E +22%: shipments +25-30% (guidance 20-30%, mid-to-upper end; Q1 +55% on the Ecom base, Q4FY26 +73%) less ~5% lower revenue per parcel as small parcels and Ecom's volumes lift the mix (yield ~Rs58 in Q1FY27 vs ~Rs67.5 a year earlier; q1call); Q1 express revenue +33%, but Q2-Q4FY26 already include Ecom. FY28-29E +16% / +14%: volume ~18-20% with yields 'holding' (q1call). PTL +21% FY27E: tonnage +18-22% guided, yield ~Rs12/kg rising (Q1 revenue +24.5%); +18% / +16% after. SCS: two large contracts started in Q1 (q1call), FY26 revenue fell 20% on exits; +10% then +15%. Others (full truckload, cross-border) +4-6%. New initiatives (Local, Rapid, Direct) Rs47 cr FY26 and Rs32 cr in Q1 alone.",
+  "_q2Why": "Q2FY27 (2-Nov-2026): H1FY27 express revenue Rs3,830 cr (+27.1%), PTL Rs1,305 cr (+23.8%), SCS Rs390 cr (+4.6%), others Rs390 cr (+2%), new initiatives Rs81 cr (q2ppt). H2 assumed: express +19% (shipments at/above the top of the 20-30% guide, yields up 4% QoQ to ~Rs60 on price revisions), PTL +22% (tonnage +14% but yield +5.6% QoQ; tonnage growth to return to 20%+, q2call), SCS +9%, Local ARR >Rs200 cr. FY28-29E growth rates unchanged."
+ },
+ "revenueGrowth": [
+  21.49,
+  16.44,
+  14.61
+ ],
+ "_revenueWhy": "From the service-line build (checked in DELHIVERY.ctx.js). Q1FY27 +27.8% y/y includes a full quarter of Ecom against none in Q1FY26; from Q2 the base already has Ecom, so growth slows to ~18-20%. Emkay (9-Aug) FY27E/FY28E/FY29E revenue +20.6% / +14.7% / +13.6%; PL (10-Aug) +17.8% / +18.4%.",
+ "ebitdaMargin": [
+  7.1,
+  9,
+  10.6
+ ],
+ "_marginWhy": "Screener basis. FY25 4.2%, FY26 6.1% (7.5% in Q3-Q4FY26; Rs148 cr of Ecom integration cost = 1.4 points and Rs86 cr of ESOP charge inside). Q1FY27 4.8%: fuel not yet passed through, minimum-wage revisions, labour shortages and Rs17 cr of integration cost. FY27E 6.9%: fuel pass-through from Q2 and price revisions for wages (q1call), express service margin back in the 16-18% band in H2 (CFO), PTL exit 15-15.5%; integration cost ~Rs50 cr; the ESOP charge rises to Rs139 cr (+Rs53 cr). FY28E 9.0% and FY29E 10.6%: operating leverage on corporate overheads (9.3-9.6% of revenue), integration cost gone, ESOP charge falling to Rs94 cr / Rs42 cr (~0.4 points a year), PTL margins rising ~1.5 points a year. Emkay 7.1% / 9.1% / 11.0%; PL ~6.7% / 9.5%; JM (Jun) 9.6% / 12.7% / 14.9%.",
+ "capex": [
+  1030,
+  1130,
+  1250
+ ],
+ "_capexWhy": "Cash capex plus new right-of-use (lease) assets, because leases are treated as debt. Cash capex ~4.4% / 4.2% / 4.1% of revenue (Rs560 / 640 / 710 cr): FY26 Rs468 cr (4.5%), FY25 Rs405 cr; 'we will get to our 4% target' (q4call); automation and AGVs inside that (q4call). Right-of-use additions Rs470 / 490 / 540 cr: FY26 Rs409 cr (plus Rs98 cr taken over with Ecom), FY25 Rs685 cr; gateways rose from 129 to 136 in Q1FY27 alone.",
+ "depRateOnGrossBlock": 9.6,
+ "_depWhy": "Calibrated so FY27E depreciation is ~Rs780 cr, about the Q1FY27 run-rate (Rs189 cr, of which right-of-use ~Rs87 cr and ~Rs13 cr on unused Ecom assets awaiting disposal), FY26 Rs695 cr (6.6% of revenue). The engine never retires expired leases or written-off assets from gross block, so the rate is set for depreciation to stay ~6-6.5% of revenue.",
+ "otherTreasury": {
+  "base": 1684.8,
+  "_why": "Rs1,684.8 cr of deposits and margin money held inside other financial assets (company cash Rs4,555 cr less cash, other bank balances and current/non-current investments of Rs2,870.2 cr; q4ppt slide 12, AR26 notes 5, 9, 12, 13). Screener also counts the Rs335.5 cr Falcon Autotech associate in Investments, so the engine opening net cash (Rs3,428 cr = Rs4,555 cr + Rs335.5 cr - Rs1,463 cr of leases and loans) carries the associate at book (~Rs4.5 a share)."
+ },
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The engine's treasury is cash less borrowings including leases; a yield on it would understate income on the Rs4,555 cr gross cash, so treasury income is built in otherIncome.",
+ "otherIncome": [
+  320,
+  320,
+  350
+ ],
+ "_otherIncomeWhy": "Other income FY26 Rs359 cr (AR; Screener Rs340 cr), FY25 Rs440 cr, as cash fell from Rs5,493 cr to Rs4,555 cr after the Ecom payment: ~7% on gross cash plus small items. Q1FY27 Rs114 cr (incl. mark-to-market gains), TTM Rs332 cr. Forecast ~7% on gross cash of ~Rs4,500-5,000 cr; cash grows little because new leases and capex absorb most operating cash.",
+ "interest": [
+  140,
+  150,
+  165
+ ],
+ "_interestLabel": "Finance cost (almost all interest on lease liabilities)",
+ "_interestWhy": "FY26 Rs144 cr, of which lease interest Rs139 cr (AR26 note 27); Q1FY27 Rs34 cr. Grows with the lease book (effective rates 7.75-9.0%, AR26 note 34).",
+ "taxRate": [
+  0,
+  0,
+  0
+ ],
+ "_taxWhy": "No deferred tax asset is recognised on Rs1,348 cr of brought-forward losses, Rs690 cr of unabsorbed depreciation and other deductible differences (unrecognised DTA Rs955 cr; AR26 note 30-31); FY26 tax was a Rs12 cr credit and Q1FY27 a Rs2 cr credit. The new regime (25.17%) has no MAT, so we assume no tax through FY29E (cumulative FY27-29E PBT stays below the Rs3,800 cr shield). ENGINE: the DCF applies the last forecast year's rate forever; DELHIVERY.ctx.js shows a DCF with tax at 25.17% after FY29E as a sensitivity.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend has ever been paid; the company has accumulated losses (net deficit Rs6,380 cr in the standalone books at Mar-26, AR26).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 6,
+  "years": 12,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 13.5,
+  "fadeCapexPctTo": 6.5,
+  "depPctOfSales": 6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A volatile, recently profitable platform with high operating leverage: beta 1.1 (top of the house range) gives a 13.1% cost of equity, in line with Emkay's 13% WACC. Leases are debt (in net cash) and new leases are in capex; there is no other debt, so the cost of equity is the discount rate.",
+  "_tgWhy": "6%: e-commerce parcels and organised B2B freight should outgrow nominal GDP for a long time (Emkay uses 6%).",
+  "_fadeGrowthWhy": "Revenue growth fades from 14.5% (FY29E) to 9% by year 12.",
+  "_fadeMarginWhy": "13.5% long term (Screener basis, i.e. before rent): express service EBITDA 16-18% and PTL 16-18% targets less ~8% corporate overheads gives adjusted EBITDA of ~9-10%, plus ~4% of revenue of rent that Ind AS 116 moves below EBITDA.",
+  "_fadeCapexWhy": "Cash capex ~3.5-4% plus right-of-use additions ~3% of revenue; depreciation incl. right-of-use 6% (FY26 6.6%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Express volumes grow 30%+ as the market consolidates around Delhivery and Shadowfax, yields hold, fuel and wages are passed through within a quarter, and the 16-18% express / PTL service-margin targets are reached by FY28.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1.5,
+   "fadeMarginTo": 15.5,
+   "volumeGrowthDelta": 0
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "E-commerce platforms insource more logistics (Meesho's Valmo, Flipkart's Ekart), price competition returns, wage and fuel inflation outrun price rises and margins stall near FY26 levels.",
+   "revenueGrowthDelta": -5,
+   "marginDelta": -2,
+   "fadeMarginTo": 10.5,
+   "volumeGrowthDelta": 0
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 23,
+      "bull": 28,
+      "bear": 19.5
+     },
+     "why": "Primary (PL 35x and JM 30x FY28E EV/EBITDA; MOSL, Emkay and ICICI Securities use DCFs that they also express as EV/EBITDA): own one-year-forward EV/EBITDA median since 1-Apr-2025 (turnaround rule: FY25 was the first full year of profit; leases in net debt) times the logistics peers' EV/EBITDA move against their medians over the same window (DELHIVERY.ctx.js), nearest half-turn. Net cash after leases at the target date is added."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "The method most brokers use (MOSL, Emkay, ICICI Securities): FCFF after cash capex and new leases at a 13.1% cost of equity (beta 1.1), terminal growth 6%, net cash after leases."
+    }
+   ]
+  }
+ },
+ "_q2RevenueWhy": "Q2FY27: revenue Rs3,066 cr (+19.8% YoY, +4.6% QoQ), 1.5% above our implied quarter; FY27E raised to ~Rs12,770 cr (+21.5%) from the service-line build above. FY28-29E rates are the build's (unchanged service-line growth on a higher base).",
+ "_q2MarginWhy": "Q2FY27 Screener EBITDA 6.7% (Rs204 cr) vs our implied 6.5%; adjusted EBITDA 4.0% (Q1 2.6%). FY27E 6.9% -> 7.1%: H1 5.7%, H2 ~8.3% (H2FY26 7.5%) as price revisions stick (PL: <50% of the express and <30% of PTL revisions are inflation-linked), Q3 seasonality and the CFO/CEO guide that transport margins expand 130-150 bp in FY27 with express service EBITDA ~17%. FY28-29E margins unchanged at 9.0% / 10.6%: the ESOP schedule is a little heavier (Rs141/109/52 cr vs our Rs139/94/42 cr, q2ppt slide 12, ~0.1 pt in FY28) but offset by PTL pricing."
+}

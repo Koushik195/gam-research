@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "GAM Research forecast drivers for NBCC (India) (consolidated, Rs crore). Single-segment model: revenue growth and one company-level EBITDA margin (Screener basis: before other income). The revenue build by segment is in businessLines and is checked against model revenue by NBCC.ctx.js. Most of the Rs6,516 cr of cash on the balance sheet is client money; otherTreasury removes it so that the model counts only the cash management calls its own plus the seed money lent to the Amrapali projects. Net profit is after minorities (NBCC.patch.js); the engine has no minority line, so the tax rate carries them.",
  "years": [
   "FY27E",
@@ -33,34 +33,35 @@
    "other": 32
   },
   "FY27E": {
-   "pmc": 13380,
-   "realEstate": 250,
+   "pmc": 13500,
+   "realEstate": 650,
    "epc": 385,
-   "other": 34
+   "other": 30
   },
   "FY28E": {
-   "pmc": 15250,
-   "realEstate": 450,
+   "pmc": 15325,
+   "realEstate": 750,
    "epc": 410,
    "other": 46
   },
   "FY29E": {
-   "pmc": 17130,
-   "realEstate": 800,
+   "pmc": 17458,
+   "realEstate": 900,
    "epc": 440,
    "other": 48
-  }
+  },
+  "_q2Why": "Q2FY27 revision: real estate includes the Jaipur land parcels (Rs433 cr) in FY27E and further parcel sales (Meerut, Ghaziabad) in FY28-29E; PMC is the residual to model revenue."
  },
  "revenueGrowth": [
-  9,
-  15,
+  13,
+  13.5,
   14
  ],
  "_revenueWhy": "FY26 +7.0% (Rs12,889 cr) after +15.7% in FY25 and +17.3% in FY24; Q1FY27 -5.6% consolidated (standalone +10%). Management guides Rs16,000-17,000 cr for FY27 (+24% to +32%), about Rs21,000 cr for FY28 and Rs24,000-25,000 cr for FY29. It said in February 2026 that FY26 would be \"around Rs14,000 cr\" and delivered Rs12,889 cr. Only 26% of the order book is running. We take +9% (Rs14,049 cr), then +15% and +14% (Rs18,418 cr in FY29E, about a quarter below guidance).",
  "ebitdaMargin": [
-  5.8,
-  6,
-  6.3
+  7.2,
+  6.4,
+  6.5
  ],
  "_marginWhy": "Screener basis (before other income): 5.0% FY24, 5.3% FY25, 4.8% FY26; 6.9% in Q1FY27 (4.6% a year earlier) because marketing fees on the Bharat Business Park sale came with little cost; 5.2% over the four quarters to June 2026. Management guides 6.5-7% \"minimum\". More of the work now is redevelopment, which pays a marketing fee on what is sold as well as the PMC fee, and real estate earns more than PMC. We take 5.8%, 6.0% and 6.3%, below guidance. FY26 revenue also included Rs217 cr of old credit balances written back against Rs174 cr of write-offs; we assume these roughly cancel, as they did.",
  "capex": [
@@ -188,5 +189,8 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 (6-Nov-2026): consolidated revenue Rs3,396 cr, +16.5% YoY and 4% above our implied Rs3,273 cr; standalone +38%. H1 Rs5,656 cr (+6.6%). Management repeated Rs13,000-14,000 cr standalone and Rs15,000-17,000 cr consolidated for FY27, and said two Jaipur land parcels sold in Q3 (Rs433 cr sale value, book about Rs195 cr) will be booked in Q4. FY27E: we raise growth from 9% to 13% (Rs14,565 cr): about Rs8,910 cr in H2, +17.5% on H2FY26, of which Rs433 cr is the land sale; still below guidance, which NBCC missed by 8% in FY26. FY28E +13.5% and FY29E +14% (was 15%/14%): the underlying growth is unchanged, but FY27E now carries the one-off land sale; Supertech (Rs9,600 cr tendered) and J&K awards should start billing from Q4FY27.",
+ "_q2Why_margin": "Q2FY27 EBITDA margin 6.6% (Screener basis; our implied 5.6%), H1 6.7%: about Rs100 cr of marketing fees in H1 (Rs88 cr in Q1) and fixed costs spread over higher revenue; the Director (Finance) called it perennial, not one-off. FY27E 7.2% (was 5.8%) = H2 base margin about 5.6% on revenue excluding the land sale, plus about Rs238 cr profit on the Jaipur land (sale Rs433 cr less book about Rs195 cr; CMD: about Rs239 cr over the next two quarters), which alone adds about 1.6 pp. FY28E 6.4% and FY29E 6.5% (was 6.0%/6.3%): marketing fees guided at about Rs250 cr in FY28 (1% of sale value, 7 GPRA bulk sales of Rs8,000-10,000 cr) and more land parcels on sale (Rs1,400 cr market value left), still below the 6.5-7% management calls the minimum.",
+ "_q2Why_valuation": "Q2FY27: method and multiples kept as at initiation (P/E 21.5x Sep-28E primary; EV/EBITDA 21.5x and DCF cross-checks; bull 25x, bear 16.5x). tools/publish.js runs the initiation script, whose NBCC.val.js re-derived the multiples on 6-Nov-2026 history (EV/EBITDA 20.5x, bull 24.5x); five weeks of price history is not new evidence, so we restored the initiation values."
 }

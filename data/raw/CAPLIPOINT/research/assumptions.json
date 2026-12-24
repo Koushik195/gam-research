@@ -1,5 +1,6 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-13",
+ "_q2Why": "Q2FY27 results update, as of 13-Nov-2026 (results filed and call held 12-Nov-2026). Changed: segment growth (_q2RevenueWhy), FY27E EBITDA margin (_q2MarginWhy), FY27E other income (_q2OtherIncomeWhy), tax and minorities (_q2TaxWhy). Unchanged: FY28-29E margins, the treasury yield, capex (H1 ₹135 cr; the press release keeps the programme at ~₹1,000 cr+, about half done; the CFO's project figures on the call, COL-II ₹500-600 cr over 12-18 months, Pondicherry OSD ₹120-150 cr, Thervoy API ₹100-120 cr, total ₹720-870 cr against our ₹485 cr for H2FY27-FY28, so ₹250-400 cr more if all of it is new spend; a risk to cash, not to the P/E target), depreciation and the valuation method and multiple (19x Sep-28E P/E): the quarter does not change the evidence behind the multiple.",
  "_note": "GAM Research forecast drivers for Caplin Point Laboratories (consolidated, ₹ crore), as of 30-Sep-2026 on Q1FY27 results. Net Profit history is the attributable figure (tools/authoring/CAPLIPOINT.patch.js: Screener 'Profit for EPS'); minorities (mainly the 31% of the Guatemala distributor the group does not own) are carried in the tax line (taxBuild), so the model's profit and EPS are to Caplin Point's shareholders. Caplin reports two segments, Rest of the World (Latin America and Africa, 79% of FY26 revenue) and USA (Caplin Steriles, 21%); the engine runs one revenue-growth path and one EBITDA-margin path, the segment build sits in `businessLines` and CAPLIPOINT.ctx.js checks that it sums to model revenue (CAPLIPOINT.mult.js writes revenueGrowth from it). EBITDA is Screener's operating profit, i.e. before other income (the company's own 'EBITDA' of ₹876 cr in FY26 includes ₹116 cr of other income). Other income = treasury yield on the gross treasury book + government grants and miscellaneous income, no FX gains (built in CAPLIPOINT.ctx.js). Screener files the ₹216.6 cr of Caplin Steriles CCPS held by Eight Roads / F-Prime as borrowings; we leave them there (a claim on Caplin Steriles, not Caplin Point equity). Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -7,9 +8,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  16.28,
-  12.228,
-  12.383
+  17.244,
+  11.726,
+  11.823
  ],
  "_revenueWhy": "Built by segment (businessLines; CAPLIPOINT.ctx.js checks the sum). Rest of the World (Latin America + Africa) +14% in FY27E: Q1FY27 +18% (El Salvador tender spill-over, $7 mn of Central American emergency tenders over two quarters, Chile tenders of $12 mn over 18 months); the Vice-Chairman's AR letter lists ~$24 mn of tender wins in Guatemala, El Salvador and Nicaragua plus Chile's $9.5 mn for FY27 against $18 mn a year earlier; in dollars LatAm grew only 3% in FY26 ($150 mn to $155 mn) and Central America 7%, so roughly 6-7 points of FY27E growth is the rupee (FY26 average ₹88.4/$, Mar-26 close ₹94.65/$; AR FY26 AOC-1). FY28E and FY29E +10%: no further currency gain assumed; Chile and Mexico registrations (29 Mexican approvals, 120+ filings planned) start to contribute, management talks of 18-24 months of 'gestation'. USA (Caplin Steriles, incl. its US front-end) +25% in FY27E: guided 25-30% for FY27 (14-May-2026 call), Q1 +26%, own label targeted at ~₹200 cr vs ~₹100 cr; but the plant is 'booked out till February' and Line 7 starts only in 6-7 months (12-Aug-2026 call), and the 10-observation Form 483 of 21-Aug-2026 adds risk. FY28E and FY29E +20%: new capacity (Line 7, then five lines in the COL-II block from Q1FY28) needs 9-10 months of post-approval supplements per product before it sells into the US, so growth slows from FY26's 28% until FY29.",
  "businessLines": {
@@ -20,19 +21,19 @@
   },
   "growth": {
    "row": [
-    14,
+    16,
     10,
     10
    ],
    "us": [
-    25,
-    20,
-    20
+    22,
+    18,
+    18
    ]
   }
  },
  "ebitdaMargin": [
-  35,
+  35.2,
   34.8,
   35.2
  ],
@@ -52,7 +53,7 @@
  ],
  "_treasuryWhy": "FY26 treasury income ₹85.3 cr (interest ₹66.34 cr, realised gains ₹16.81 cr, fair-value gains ₹2.14 cr; AR FY26 note 27) on an average treasury book of ₹1,331 cr (cash, bank deposits and current and non-current investments: ₹1,181.9 cr at Mar-25, ₹1,480.1 cr at Mar-26) = 6.4%. The engine applies the yield to its opening net cash, which deducts the ₹216.6 cr CCPS and ₹4.6 cr of leases and loans that Screener files as borrowings; the yield on that gap is added back in otherIncome (CAPLIPOINT.ctx.js), so in effect 6.4% is earned on the whole gross book. Management is moving 'up the risk chain' into credit and debt funds (12-Aug-2026 call); we assume no change in yield.",
  "otherIncome": [
-  25.8,
+  39.6,
   25.8,
   25.8
  ],
@@ -65,22 +66,22 @@
  "_interestLabel": "Finance cost (leases, small working-capital loans)",
  "_interestWhy": "FY26 ₹0.87 cr (interest on borrowings ₹0.54 cr, leases ₹0.33 cr; AR FY26 note 31); Q1FY27 ₹0.18 cr. No bank debt (Vice-Chairman, 12-Aug-2026).",
  "taxRate": [
-  21.55,
-  21.55,
-  21.52
+  22.23,
+  21.75,
+  21.69
  ],
  "_taxWhy": "Tax plus minorities (engine workaround: no minority line). Built in `taxBuild`: tax at 20.5% of PBT (FY26 19.1%, Q1FY27 20.5% 'in line with our target of 20%', CFO 12-Aug-2026; ~21% per the Q3FY26 call) plus minorities. Engine rate = (20.5% x PBT + minorities) / PBT, written from the build by CAPLIPOINT.mult.js. The model's profit and EPS are therefore to Caplin Point's shareholders.",
  "taxBuild": {
   "_note": "Engine tax rate = (tax on PBT + minorities) / PBT. ₹ crore.",
   "taxOnPbt": [
-   20.5,
+   21,
    20.5,
    20.5
   ],
   "minorities": [
-   9.5,
-   10.5,
-   11.5
+   11.5,
+   12.5,
+   13.5
   ],
   "_why": "Minorities: FY24 ₹4 cr, FY25 ₹4.78 cr, FY26 ₹8.49 cr, Q1FY27 ₹2.18 cr (Q1FY26 −₹2.04 cr): mainly the 31% of Nuevos Eticos Neo Ethicals S.A., Guatemala (AR FY26 note 43), plus 0.1% of Argus Salud. Grown in line with the Rest of World business. The Eight Roads / F-Prime CCPS in Caplin Steriles take no share of profit in the accounts (they sit inside equity attributable to owners); their claim is shown separately in the valuation."
  },
@@ -173,5 +174,9 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "Rest of the World FY27E +16% (was +14%): Q2 ₹500.1 cr, +17.1% YoY and +5.1% QoQ; H1 ₹976.2 cr, +17.5% (₹830.6 cr), on the El Salvador tender (₹45 cr of inventory built in H1 for billing in Q3), new Central American tenders of US$5.3 mn over the next three quarters, Chile tenders of US$5 mn over 18 months, and CIF orders at higher prices; +16% for the year needs +14.6% in H2 on a ₹903 cr base. FY28-29E +10% unchanged. USA FY27E +22% (was +25%): Q2 ₹129.7 cr, +21.3% YoY but −3.4% QoQ; H1 ₹264.0 cr, +23.6%; management now guides \"around 20%-25%\" (25-30% in May) as lines 1 and 3 are slowed for upgrades until December and B2B milestone income falls away (milestone plus profit share 18% of Caplin Steriles' H1 revenue); +22% needs +20.6% in H2 on ₹240 cr. USA FY28E and FY29E +18% (were +20%): the COL-II block now completes in Aug-2027 (Q2FY28; we had lines from Q1FY28) and needs 15-18 months of site transfers, stability and filings before it sells, so little COL-II revenue before late FY29; 10 US launches planned for FY28 (was 14+). The own label (CSU) is the offset: H1 sales ₹103 cr vs ₹92 cr in all of FY26, US$61,330 a day vs US$32,936 in FY26.",
+ "_q2OtherIncomeWhy": "otherIncome FY27E ₹39.6 cr (was ₹25.8 cr), so that FY27E other income = the H1 actual ₹66.8 cr (Q1 ₹33.6 cr, Q2 ₹33.3 cr) plus H2 at the initiation build (half of ₹106 cr, ₹53 cr): about ₹120 cr. H1 ran ahead of our build because interest income was ₹45.3 cr (H1FY26 ₹36.7 cr) and FX and miscellaneous income added ~₹15 cr; we take the reported half but do not extrapolate FX, so H2 stays at the treasury build. FY28-29E unchanged (₹25.8 cr carry plus 6.4% on the treasury book).",
+ "_q2MarginWhy": "EBITDA margin (before other income, Screener basis) FY27E 35.2% (was 35.0%): H1 35.2% (Q1 35.0%, Q2 35.4%; the company's figure including other income is 38.5%). Gross margin rose to 62.1% in Q2 (Q1 59.8%) on CIF orders at higher prices, but freight and agents' commissions lifted other expenses 16.6% QoQ, so little reached EBITDA. The Chairman expects current margins to hold for the next 18 months (\"in the next one and a half year, we will maintain actually what is happening now\"). FY28E 34.8% and FY29E 35.2% unchanged.",
+ "_q2TaxWhy": "Tax on PBT FY27E 21.0% (was 20.5%): Q2 21.7%, H1 21.1%, and the CFO's \"target is around 20%-21%\" for the year; FY28-29E 20.5% unchanged. Minorities FY27E ₹11.5 cr (was ₹9.5 cr): H1 ₹6.4 cr (Q2 ₹4.25 cr) vs ₹3.7 cr in H1FY26 and ₹8.5 cr in FY26; FY28-29E ₹12.5 / 13.5 cr (were ₹10.5 / 11.5 cr), growing with the Rest of World business. Engine rate (tax plus minorities over PBT) recomputed from the build on the revised PBT."
 }

@@ -31,7 +31,14 @@ const Q1 = { Sales: 7354, 'YoY Sales growth': 208, Expenses: 4572, 'Operating Pr
 const Q1SCHED = { 'Minority share': -7, 'Profit excl Excep': 1734, 'Profit for PE': 1727, 'Profit for EPS': 1727, 'Other income normal': 128.3 };
 const Q1MARGINS = { 'Quarter Sales': 7354.4, OPM: 37.82, NPM: 23.58 };
 
+// 4. Q2FY27 results update: Rs1,810.50 is the 5-Nov-2026 close from Screener's daily series (api/company/1902/chart,
+//    days=90, fetched 22-Dec-2026); inserted so a model as of 5-Nov prices on that day (the weekly series has no 5-Nov
+//    point). Points dated after an as-of are dropped by src/model.js as usual (AIAENG.patch.js precedent).
+const DAILY = [['2026-11-05', 1810.5]];
+
 function patchRaw(S) {
+  const PX = S.charts?.price?.Price;
+  if (PX) for (const [d, v] of DAILY) if (!PX.some(p => p[0] === d)) { PX.push([d, v]); PX.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Jun-2026 quarter as reported on 10-Aug-2026 (Screener shows Nov-2026 restated figures); Net Profit rows = Screener "Profit for EPS" (to owners); FY21 PBT, depreciation, interest, other income and net profit unrounded (AR FY21). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   // 2. Q1FY27 as reported (before step 1, so the Profit-for-EPS swap picks up the as-reported Rs1,727 cr)

@@ -5,6 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ABBOTINDIA', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ABBOTINDIA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Abbott India annual reports; Screener.in (standalone); GAM Research', est: 'Company, GAM Research estimates' };
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));

@@ -5,6 +5,9 @@
 // Usage: node tools/authoring/CEMPRO.js  (runs CEMPRO.val.js first; if multiples or finance costs change, rebuild the model and re-run)
 const fs = require('fs');
 const path = require('path');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/CEMPRO.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', 'CEMPRO', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('CEMPRO: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./CEMPRO.val').syncMultiples().changed) { console.log('Inputs changed: run node src/model.js CEMPRO, then this script again.'); process.exit(0); }
 const X = require('./CEMPRO.ctx');
 const { RD, C, A, F, V, S, SQ, n0, n1, b, GD, GDM, epsMgmtDebt, tpMgmtDebt, Q1, FY26 } = X;

@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'BRITANNIA', 'research');
+// As-of guard (added with the Q2FY27 update, TCS.js precedent): after the as-of moves past 30-Sep-2026 the initiation text and
+// its multiples stay as published; tools/publish.js runs this script, so it must not re-derive the multiple or rewrite initiation.json.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('BRITANNIA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Britannia annual reports; Screener.in (consolidated); GAM Research', est: 'Company, GAM Research estimates' };
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));

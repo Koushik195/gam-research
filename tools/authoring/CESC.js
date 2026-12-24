@@ -7,6 +7,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'CESC', 'research');
+// As-of guard (as in TCS.js): after a results update moves assumptions.asOf, the 30-Sep-2026 initiation text and the
+// valuation inputs CESC.val.js derives are frozen; tools/publish.js runs this script, so it must do nothing then.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('CESC: model is past the initiation as-of; initiation.json and valuation inputs left unchanged (frozen).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const MODEL = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'CESC.json'), 'utf8'));
 const MOD = MODEL.annual, FF = MODEL.forecast.F, NDF = FF.treasury.map(t => Math.round(-t)), NDE = NDF.map((x, i) => (x / FF.ebitda[i]).toFixed(1));

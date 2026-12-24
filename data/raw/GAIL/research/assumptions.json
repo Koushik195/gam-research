@@ -1,0 +1,541 @@
+{
+ "asOf": "2026-11-02",
+ "_note": "GAIL forecast drivers, standalone, Rs crore. Six reported segments plus an inter-segment elimination line (zero margin) and unallocated costs; segment revenue = driver (revPct 100), EBITDA = driver x margin. Transmission revenue comes from the volume x tariff build in 'ngtBuild' (checked in GAIL.ctx.js). GAIL is valued as the street values it: a sum of the parts of standalone segment EBITDA on EV/EBITDA, less net debt, plus the listed stakes at the 30-Sep-2026 closes less a holding discount (the multiple and stake values are written by tools/authoring/GAIL.val.js).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "ngt",
+   "name": "Natural gas transmission",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 11205.94,
+   "growth": [
+    13.273,
+    4.762,
+    3.03
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    69,
+    68.5,
+    68.5
+   ],
+   "hist": {
+    "driver": "ngtRev",
+    "revenue": "ngtRev",
+    "adjEbitda": "ngtEbitda"
+   },
+   "_why": "Revenue = volume x tariff (ngtBuild). EBITDA margin 67.9% in FY26 (65.3% FY25, 59.9% FY24, 46.8% FY23 when system-use gas was costly); Q1FY27 70.4% with the full interim tariff and lower provisions. 69% in FY27E, 68.5% after (PNGRB now wants system-use gas bought on 3-year contracts, which may cost more than the HPHT gas GAIL uses now).",
+   "_q2Why": "Q2FY27: volume 130.1 mmscmd (Q1 122.4) on power, fertiliser and petchem demand; management raised FY27 guidance to 126-127 mmscmd (was ~123) and gave 134-135 for FY28. We take 126 / 132 / 136 (FY28E below guidance: GAIL has over-guided volume before) and a tariff of Rs2.76/scm (Q1 2.76, Q2 ~2.77: revenue Rs3,311 cr on 130.1 mmscmd over 92 days). Margin unchanged."
+  },
+  {
+   "key": "lpgt",
+   "name": "LPG transmission",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 916.18,
+   "growth": [
+    1.5,
+    2,
+    8
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    60,
+    60,
+    60
+   ],
+   "hist": {
+    "driver": "lpgtRev",
+    "revenue": "lpgtRev",
+    "adjEbitda": "lpgtEbitda"
+   },
+   "_why": "Pipelines run at 100%: revenue grows with tariff only until the JLPL augmentation (July-2028) lifts FY29E. Margin 57-62% in FY24-FY26 (FY26 56.9% after a Rs58 cr provision); Q1FY27 61%."
+  },
+  {
+   "key": "mkt",
+   "name": "Natural gas marketing",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 124244.41,
+   "growth": [
+    20,
+    -10,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    6.8414,
+    4.1734,
+    3.9747
+   ],
+   "hist": {
+    "driver": "mktRev",
+    "revenue": "mktRev",
+    "adjEbitda": "mktEbitda"
+   },
+   "_why": "Revenue follows price (Brent US$90.5 FY27E, ~US$70 after; rupee 95-98) more than volume (Q1FY27 93.8 mmscmd after the Qatar force majeure; ~104 in FY26). EBITDA = Rs6,000 cr FY27E (Q1 Rs3,766 cr, then ~Rs745 cr a quarter as the JCC lag reverses with falling Brent and Pata absorbs Henry Hub gas), Rs5,200 cr FY28E and Rs5,500 cr FY29E (EBIT ~Rs4,200-4,500 cr: the ~Rs4,500 cr PBT management has guided for three years, plus new Vitol/ADNOC volumes). Adjusted FY26 EBITDA Rs4,459 cr; FY25 Rs5,852 cr ex-settlement; FY24 Rs6,756 cr.",
+   "_q2Why": "Q2FY27 marketing EBIT Rs3,284 cr (Q1 Rs3,481 cr) against ~Rs460 cr on our path: the JCC lag and the Henry Hub-linked book stayed profitable longer than we assumed. Management now guides marketing PBT of Rs9,000-9,500 cr for FY27 (H1 Rs6,766 cr) and Rs4,500-5,000 cr for FY28. We take EBITDA Rs10,200 cr in FY27E (EBIT ~Rs9,050 cr, the low end; H2 ~Rs1,150 cr a quarter), Rs5,600 cr in FY28E (was 5,200; guidance mid-point plus D&A) and Rs5,600 cr in FY29E (was 5,500). Revenue +20% in FY27E (H1 Rs75,650 cr at higher LNG prices; was +10%)."
+  },
+  {
+   "key": "pc",
+   "name": "Petrochemicals",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 7574.42,
+   "growth": [
+    3.638,
+    12.357,
+    28.118
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    4.459,
+    5.102,
+    6.637
+   ],
+   "hist": {
+    "driver": "pcRev",
+    "revenue": "pcRev",
+    "adjEbitda": "pcEbitda"
+   },
+   "_why": "Pata sold only 37 kt in Q1FY27 (shut to mid-May), ~600 kt in Q2-Q4 at ~Rs120/kg: revenue Rs7,850 cr; ~840 kt at ~Rs105/kg in FY28E; FY29E adds ~Rs2,500 cr from PDH-PP Usar (500 KTA, commissioning ~Dec-2027). EBITDA Rs350 / 450 / 750 cr: management guides breakeven (EBIT) in FY27 at US$10.5 landed gas; FY26 was -Rs1,008 cr and FY24-25 only Rs420-535 cr, so we stay below the street (Emkay Rs230-550 cr; MOSL ~Rs500 cr)."
+  },
+  {
+   "key": "lhc",
+   "name": "LPG & liquid hydrocarbons",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 4293.33,
+   "growth": [
+    53.03,
+    -23.9,
+    3
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    29.68,
+    18.4,
+    18.447
+   ],
+   "hist": {
+    "driver": "lhcRev",
+    "revenue": "lhcRev",
+    "adjEbitda": "lhcEbitda"
+   },
+   "_why": "Output ~930 kt a year on the bigger gas allocation (232 kt in Q1FY27). Q1 EBITDA Rs802 cr at Rs90,796/t; prices have fallen, so ~Rs300 cr a quarter after: FY27E Rs1,700 cr. FY28-29E at ~US$70 crude: ~Rs10,000/t margin (FY25 Rs13,500/t, FY26 Rs7,500/t) = Rs920-950 cr.",
+   "_q2Why": "Q2FY27 EBIT Rs442 cr (EBITDA ~Rs470 cr) vs ~Rs300 cr on our path; output 256 kt (Q1 232). H2 ~Rs350 cr a quarter as LPG prices ease: FY27E EBITDA ~Rs1,950 cr (was 1,700). FY28-29E unchanged."
+  },
+  {
+   "key": "oth",
+   "name": "Other (city gas, E&P, CBG, power)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2210.76,
+   "growth": [
+    10,
+    10,
+    10
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    31,
+    31,
+    31
+   ],
+   "hist": {
+    "driver": "othRev",
+    "revenue": "othRev",
+    "adjEbitda": "othEbitda"
+   },
+   "_why": "GAIL's own six city-gas areas (~20,000 PNG connections a quarter) plus small E&P and renewables: revenue +10% a year (FY21-26 CAGR 18%), EBITDA margin 31% (FY24-26 31-36%)."
+  },
+  {
+   "key": "elim",
+   "name": "Inter-segment elimination",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": -11844.04,
+   "growth": [
+    20,
+    -10,
+    5
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "elimRev",
+    "revenue": "elimRev",
+    "adjEbitda": "elimEbitda"
+   },
+   "_why": "Gas sold by marketing to the other segments (Pata feed, LHC feed, system-use gas): moves with the marketing price. Base = Screener FY26 sales less the sum of segment revenues (-Rs11,749 cr inter-segment, -Rs95 cr rounding/other).",
+   "_q2Why": "Moves with marketing revenue (FY27E +20%)."
+  }
+ ],
+ "ngtBuild": {
+  "base": {
+   "rev": 11205.94,
+   "vol": 122.18,
+   "tariff": 2.5128
+  },
+  "vol": [
+   126,
+   132,
+   136
+  ],
+  "tariff": [
+   2.76,
+   2.76,
+   2.76
+  ],
+  "_why": "Volume: FY27 guidance ~123 mmscmd (Q1 122.36); FY28E 127 (MOSL 127, PL 128, Emkay 133) as MNJPL, KKMBPL-II and Gurdaspur-Jammu fill and the PNGRB demand path (CGD +10-12% a year) resumes; FY29E 131. Tariff (Rs per scm of transmission revenue): Q1FY27 Rs2.762 (MOSL) with the interim Rs65.69/mmBtu tariff for the full quarter vs Rs2.513 in FY26 (one quarter of it); we hold Rs2.74 flat in nominal terms: the +Rs15/mmBtu review petition and the next regular revision are not in our base (bull case).",
+  "_q2Why": "Q2FY27: volume 130.1 mmscmd (Q1 122.4) on power, fertiliser and petchem demand; management raised FY27 guidance to 126-127 mmscmd (was ~123) and gave 134-135 for FY28. We take 126 / 132 / 136 (FY28E below guidance: GAIL has over-guided volume before) and a tariff of Rs2.76/scm (Q1 2.76, Q2 ~2.77: revenue Rs3,311 cr on 130.1 mmscmd over 92 days). Margin unchanged."
+ },
+ "unallocated": [
+  2300,
+  2250,
+  2350
+ ],
+ "_unallocLabel": "Corporate costs and segment-level non-operating income (reported EBITDA - segments)",
+ "_unallocWhy": "Screener operating profit less the sum of segment EBITDA: Rs1,440 / 1,780 / 1,768 / 1,775 / 1,765 / 2,176 cr in FY21-FY26 (corporate costs ~Rs1,450 cr plus write-backs and other income the segments carry but Screener shows below EBITDA; Q1FY27 ~Rs640 cr). That income sits in our other-income line instead.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  10000,
+  9000,
+  8000
+ ],
+ "_capexWhy": "FY27 capital outlay guided at ~Rs11,500-11,600 cr including ~Rs700 cr of equity in JVs and ship-charter right-of-use assets; FY26 outlay Rs9,594 cr (Rs1,594 cr equity). Pipelines (JHBDPL, KKMBPL-II, Gurdaspur-Jammu, three LPG lines ~Rs6,700 cr over three years) and PDH-PP's last tranche keep fixed-asset capex ~Rs9,000 cr; it eases as PDH-PP finishes.",
+ "depRateOnGrossBlock": 3.95,
+ "_depWhy": "Management: ~Rs3,200-3,300 cr a year after the pipeline life change to 40 years (Q4FY26), plus ~Rs312 cr a year for PDH-PP; Q1FY27 Rs865 cr. Rate set so FY27E is ~Rs3,450 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Other income is built (below): the engine's 'treasury' holds the investments at book, which earn dividends, not a yield.",
+ "otherIncome": [
+  2450,
+  2450,
+  2550
+ ],
+ "_otherIncomeWhy": "FY26 Rs2,787 cr (AR note 22) = interest Rs838 cr (Rs716 cr on loans to JVs/subsidiaries) + dividends Rs1,233 cr (ONGC ~Rs409 cr at Rs13.25, Petronet, IGL, MGL, GAIL Gas) + other Rs715 cr (Rs535 cr provisions written back, Rs113 cr grants). FY27E: interest 850 + dividends 1,300 + other 300; FY28E 900 + 1,250 + 300; FY29E 950 + 1,300 + 300. Q1FY27 Rs572 cr (dividends come in Q2-Q4).",
+ "dividendIncome": [
+  1300,
+  1250,
+  1300
+ ],
+ "interest": [
+  1250,
+  1450,
+  1700
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Q1FY27 Rs310 cr; management ~Rs1,200-1,300 cr for FY27, plus ~Rs440 cr a year once PDH-PP's ~Rs6,000 cr loan stops being capitalised (commissioning ~Dec-2027).",
+ "taxRate": [
+  22.8,
+  22.5,
+  22.6
+ ],
+ "_taxWhy": "Statutory 25.17%; dividends received are deductible under section 80M (GAIL pays out more than it receives), so the effective rate is ~25.17% x (PBT - dividends) / PBT: FY26 22.3%, FY25 23.7%.",
+ "payout": [
+  45,
+  45,
+  45
+ ],
+ "_payoutWhy": "DPS Rs5.50 in FY26 (52% of EPS), Rs7.50 in FY25 (44%); DIPAM asks CPSEs for at least 30% of PAT or 4% of net worth. 45%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.72,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 10,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 2.4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity 11.9% (beta 0.9); debt incl. leases Rs21,846 cr is ~16% of capital at market; post-tax cost of debt ~5.3% -> WACC ~10.8%; beta 0.72 gives 10.82%.",
+  "_tgWhy": "5%: India's gas use is ~200 mmscmd vs PNGRB's 297 by 2030, and transmission is a regulated return on capital; but marketing and petchem are cyclical, so the low end of the house range.",
+  "_fadeWhy": "Growth fades to 6% nominal; EBITDA margin to 10% (FY21-FY26 Screener margins 11.4, 15.1, 4.6, 10.3, 10.4, 7.4%: average 9.9%); capex to 5% of revenue (~6% now); depreciation 2.4% of revenue."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "PNGRB grants the +Rs15/mmBtu review (tariff ~+23% on the interim), volumes reach Emkay's 133 mmscmd by FY28E, the Henry Hub-Brent spread keeps marketing near Rs6,000 cr, Pata earns ~Rs1,000 cr; the sector re-rates to its five-year medians.",
+   "segments": {
+    "ngt": {
+     "growthDelta": 3,
+     "marginDelta": 2
+    },
+    "mkt": {
+     "marginDelta": 0.7
+    },
+    "pc": {
+     "marginDelta": 3
+    },
+    "lhc": {
+     "marginDelta": 4
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Brent falls to ~US$60 and the JCC lag turns into a loss, LNG stays costly so volumes stall near 120 mmscmd, Pata loses money again, a higher system-use-gas cost eats the tariff gain; listed stakes at a 30% discount (Emkay) and OPaL written off.",
+   "segments": {
+    "ngt": {
+     "growthDelta": -2,
+     "marginDelta": -3
+    },
+    "mkt": {
+     "marginDelta": -1.2
+    },
+    "pc": {
+     "marginDelta": -6
+    },
+    "lhc": {
+     "marginDelta": -6
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Natural gas transmission",
+    "seg": "ngt",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 3.5
+    },
+    "note": "Own one-year-forward core EV/EBITDA since Apr-2021 (core EV = market value + debt − cash − listed stakes at market less 20% − unlisted investments at book; forward standalone EBITDA; FY23 left out as a trough): median 6.7x, × the gas-set move vs five-year medians (Petronet LNG −6.9%, IGL −26.9%, MGL +4.2%, Adani Total Gas −30.7%; median −16.9%) = 5.5x → 5.5x (bull 6.5x = no move; bear 3.5x = 25th percentile 4.2x × move)."
+   },
+   {
+    "name": "LPG transmission",
+    "seg": "lpgt",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA × EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 3.5
+    },
+    "note": "Own one-year-forward core EV/EBITDA since Apr-2021 (core EV = market value + debt − cash − listed stakes at market less 20% − unlisted investments at book; forward standalone EBITDA; FY23 left out as a trough): median 6.7x, × the gas-set move vs five-year medians (Petronet LNG −6.9%, IGL −26.9%, MGL +4.2%, Adani Total Gas −30.7%; median −16.9%) = 5.5x → 5.5x (bull 6.5x = no move; bear 3.5x = 25th percentile 4.2x × move)."
+   },
+   {
+    "name": "Natural gas marketing",
+    "seg": "mkt",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA × EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 3.5
+    },
+    "note": "Own one-year-forward core EV/EBITDA since Apr-2021 (core EV = market value + debt − cash − listed stakes at market less 20% − unlisted investments at book; forward standalone EBITDA; FY23 left out as a trough): median 6.7x, × the gas-set move vs five-year medians (Petronet LNG −6.9%, IGL −26.9%, MGL +4.2%, Adani Total Gas −30.7%; median −16.9%) = 5.5x → 5.5x (bull 6.5x = no move; bear 3.5x = 25th percentile 4.2x × move)."
+   },
+   {
+    "name": "Petrochemicals",
+    "seg": "pc",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA × EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 3.5
+    },
+    "note": "Own one-year-forward core EV/EBITDA since Apr-2021 (core EV = market value + debt − cash − listed stakes at market less 20% − unlisted investments at book; forward standalone EBITDA; FY23 left out as a trough): median 6.7x, × the gas-set move vs five-year medians (Petronet LNG −6.9%, IGL −26.9%, MGL +4.2%, Adani Total Gas −30.7%; median −16.9%) = 5.5x → 5.5x (bull 6.5x = no move; bear 3.5x = 25th percentile 4.2x × move)."
+   },
+   {
+    "name": "LPG & liquid hydrocarbons",
+    "seg": "lhc",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA × EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 3.5
+    },
+    "note": "Own one-year-forward core EV/EBITDA since Apr-2021 (core EV = market value + debt − cash − listed stakes at market less 20% − unlisted investments at book; forward standalone EBITDA; FY23 left out as a trough): median 6.7x, × the gas-set move vs five-year medians (Petronet LNG −6.9%, IGL −26.9%, MGL +4.2%, Adani Total Gas −30.7%; median −16.9%) = 5.5x → 5.5x (bull 6.5x = no move; bear 3.5x = 25th percentile 4.2x × move)."
+   },
+   {
+    "name": "Other (city gas, E&P, CBG, power)",
+    "seg": "oth",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA × EV/EBITDA",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 3.5
+    },
+    "note": "Own one-year-forward core EV/EBITDA since Apr-2021 (core EV = market value + debt − cash − listed stakes at market less 20% − unlisted investments at book; forward standalone EBITDA; FY23 left out as a trough): median 6.7x, × the gas-set move vs five-year medians (Petronet LNG −6.9%, IGL −26.9%, MGL +4.2%, Adani Total Gas −30.7%; median −16.9%) = 5.5x → 5.5x (bull 6.5x = no move; bear 3.5x = 25th percentile 4.2x × move)."
+   },
+   {
+    "name": "Less: unallocated corporate costs",
+    "unalloc": true,
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E unallocated costs × the same multiple",
+    "multiple": {
+     "base": 5.5,
+     "bull": 6.5,
+     "bear": 3.5
+    },
+    "note": "Own one-year-forward core EV/EBITDA since Apr-2021 (core EV = market value + debt − cash − listed stakes at market less 20% − unlisted investments at book; forward standalone EBITDA; FY23 left out as a trough): median 6.7x, × the gas-set move vs five-year medians (Petronet LNG −6.9%, IGL −26.9%, MGL +4.2%, Adani Total Gas −30.7%; median −16.9%) = 5.5x → 5.5x (bull 6.5x = no move; bear 3.5x = 25th percentile 4.2x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (investments at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings and leases less cash and all investments at Mar-26 book",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Listed stakes: 30-Sep-2026 market value less 20%, minus book",
+    "adj": {
+     "base": 8159,
+     "bull": 8159,
+     "bear": 6009
+    },
+    "metricLabel": "Oil and Natural Gas Corporation 30.8 cr × ₹225.80; Petronet LNG 18.8 cr × ₹284.50; Indraprastha Gas 31.5 cr × ₹145.61; Mahanagar Gas 3.2 cr × ₹1058.00; Gujarat Industries Power 0.1 cr × ₹179.68; China Gas Holdings ₹1,214 cr (AR FY26 implied) = ₹21,506 cr at market; less 20% (bear 30%), minus Mar-26 book ₹9,045 cr already inside net debt",
+    "note": "PLAYBOOK §7c: listed stakes in an operating company at the 30-Sep-2026 market value less 20% (Geojit 20%, PL 25%, Emkay 30%: our bear case)."
+   },
+   {
+    "name": "Unlisted investments: OPaL at zero in the bear case",
+    "adj": {
+     "base": 0,
+     "bull": 0,
+     "bear": -995
+    },
+    "metricLabel": "Unlisted subsidiaries, JVs and associates stay at Mar-26 book (cost, Rs11,259 cr) inside net debt; bear writes off OPaL (Rs995 cr)",
+    "note": "AR FY26 note 5"
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts (EV/EBITDA)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values GAIL (MOSL and Emkay on segment EV/EBITDA, Geojit on segment PBIT, each plus investments). Segment EBITDA on Sep-28E × 5.5x, less net debt at Sep-27E, plus listed stakes at market less 20%. Own one-year-forward core EV/EBITDA since Apr-2021 (core EV = market value + debt − cash − listed stakes at market less 20% − unlisted investments at book; forward standalone EBITDA; FY23 left out as a trough): median 6.7x, × the gas-set move vs five-year medians (Petronet LNG −6.9%, IGL −26.9%, MGL +4.2%, Adani Total Gas −30.7%; median −16.9%) = 5.5x → 5.5x (bull 6.5x = no move; bear 3.5x = 25th percentile 4.2x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10.5,
+      "bull": 11.5,
+      "bear": 7.5
+     },
+     "why": "Own one-year-forward P/E since Apr-2021 on standalone EPS before the FY25 LNG-supplier settlement (no trough years): median 11.5x, × the gas-set P/E move vs five-year medians (−9.6%): 10.5x Sep-28E EPS. Bull = no move; bear = 25th percentile × move. It prices the stakes through their dividends."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at a ~10.8% WACC, terminal growth 5%, less net debt (investments at book)."
+    }
+   ]
+  }
+ },
+ "_q2CapexWhy": "FY27 planned capital outlay raised to ~Rs12,900 cr (was ~Rs11,500 cr; H1 Rs7,600 cr, of which Rs4,776 cr operational incl. ship charters): fixed-asset capex Rs10,000 cr in FY27E (was 9,500)."
+}

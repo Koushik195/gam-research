@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-05",
  "_note": "GAM Research forecast drivers for Biocon Ltd (consolidated, Rs crore; Net Profit on the attributable basis via tools/authoring/BIOCON.patch.js; 162.97 cr shares). Biocon Biologics (BBL, biosimilars) became wholly owned on 29-Jun-2026 (MOSL 6-Aug-2026; Q1FY27 press release); Syngene (research services, 52.4% owned, AR FY26 note 39) is consolidated. Revenue is Screener's revenue from operations; EBITDA is Screener's basis, i.e. BEFORE other income (Biocon's own 'EBITDA' includes other income: FY26 Rs3,798 cr vs Rs3,471 cr here). The business-line build (businessLines: biosimilars, generics, services on the AR FY26 note 40 external-revenue basis) and the segment EBITDA build are checked against model revenue and EBITDA in BIOCON.ctx.js. The engine has no minority line: Syngene's minorities (47.6%) are deducted inside otherIncome on a pre-tax-equivalent basis so that forecast EPS stays attributable (syngene block). Valuation: sum of the parts carried by BIOCON.sotp.js as an implied P/E on Sep-28E EPS.",
  "years": [
   "FY27E",
@@ -7,8 +7,8 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  11.38,
-  11.58,
+  9.11,
+  11.56,
   10
  ],
  "_revenueWhy": "From the business-line build (businessLines; the ctx script checks it within 0.3%). FY27E +11.4%: Q1FY27 revenue from operations +10% (biosimilars +16%, generics +21%, services -16%; Q1FY27 press release). About 8 points of the biosimilars and generics growth is the rupee: Biocon is 'largely a dollarized company' (CFO, Q4FY26 call) and the rupee averaged ~88.5/$ in FY26 vs ~94.7 in Q1FY27 and 95.81 at 30-Sep-2026 (PTI, as in SUNPHARMA). FY28E +11.6% and FY29E +10.0% at a flat rupee: full-year aflibercept, denosumab and aspart in the US, then slower. MOSL (6-Aug-2026) has Rs18,970 cr / Rs21,507 cr for FY27E / FY28E; Axis Securities (19-Sep-2026) Rs20,971 cr / Rs22,344 cr. We are in line with MOSL and 6-10% below Axis.",
@@ -22,7 +22,7 @@
   },
   "growth": {
    "biosimilars": [
-    17,
+    14,
     13,
     10
    ],
@@ -32,7 +32,7 @@
     10
    ],
    "services": [
-    -8,
+    -10,
     6,
     10
    ]
@@ -40,37 +40,39 @@
   "margin": {
    "_why": "Segment EBITDA BEFORE other income (Screener basis), from AR FY26 note 40: total revenue less segment costs less inter-segment costs. FY26: biosimilars Rs2,565.9 cr (24.7% of external revenue; company's segment EBITDA incl. Rs184.9 cr of other income = Rs2,751 cr, 26%), generics Rs43.0 cr (1.5%; company Rs166 cr incl. Rs122.4 cr of other income), services Rs918.5 cr (24.9%), eliminations and unallocated -Rs72.1 cr; total Rs3,455 cr vs Screener Rs3,471 cr. FY25: biosimilars Rs1,900 cr (21.3%), generics Rs297 cr (10.8%, incl. one-time US lenalidomide), services Rs1,042 cr. Q1FY27 (company basis, incl. other income): biosimilars Rs728 cr (25%), generics Rs56 cr (7%), Syngene operating EBITDA margin 12%. Biosimilars 25.0% / 26.0% / 26.5%: management guides to 'mid-20s' and says FY26's 27% (company basis) was flattered by a North America-heavy allocation in Q3; launches carry higher margins but US price erosion is 'real' (Q1 call). Generics 6% / 9% / 11%: Q4FY26 8% and Q1FY27 7% on the company basis; gross margin 'early 40s'; new plants (Vizag, Hyderabad, Bengaluru peptides, Cranbury US) still under-used. Services 18% / 23% / 24.5% (Syngene operating EBITDA; FY26 24.6% on Syngene's own numbers, Q1FY27 12.4%; the company talks of a return to the mid-20s, which needs a much stronger second half). Corporate and eliminations -80 / -85 / -90.",
    "biosimilars": [
-    25,
-    26,
+    24,
+    25.5,
     26.5
    ],
    "generics": [
-    6,
+    7,
     9,
     11
    ],
    "services": [
     18,
-    23,
+    22,
     24.5
    ],
    "corporate": [
     -80,
     -85,
     -90
-   ]
+   ],
+   "_q2Why": "Q2FY27 segment EBITDA (company basis, incl. other income): biosimilars Rs623 cr (22%; H1 24%), generics Rs64 cr (8%; H1 8%, from 1% a year ago), services Rs175 cr (20%; H1 18%). Biosimilars FY27E 24.0% (was 25.0%): H1 was 24% on the company basis (~23% on ours), and management's \"mid-20s\" is for the year with H2 carrying the deferred sales and launch inventory; FY28E 25.5% (was 26.0%): Q2 showed US price competition in denosumab/bevacizumab and higher freight and solvent costs (~US$10 mn in H1). Generics FY27E 7% (was 6%) on the better utilisation. Services FY28E 22% (was 23%): Syngene's recovery from the lost biologics client looks slower."
   },
   "fx": {
    "fy26Avg": 88.5,
    "q1fy27Avg": 94.7,
    "spot": 95.81,
    "_why": "FY26 average ~88.5 and Q1FY27 ~94.7 Rs/$ as used in SUNPHARMA (implied by Sun's US sales in rupees and dollars); spot 95.81 at 30-Sep-2026 (PTI). Biocon does not disclose its own average rates."
-  }
+  },
+  "_q2Why": "Q2FY27 (5-Nov-2026 update): biosimilars Rs2,809 cr (+3% YoY, -2% QoQ) after ~5% of the quarter's revenue (~US$20 mn, insulin and mAbs) slipped into October on shipping delays (CEO, CFO, 4-Nov-2026 call); H1 +9%. FY27E biosimilars +14% (was +17%): H2 must grow ~19% in rupees (incl. the ~Rs135-175 cr spill-over, management's \"strong double-digit\" dollar growth plus 6-8% currency). Generics +16% unchanged (H1 +15%). Services -10% (was -8%): H1 -12% (Rs1,569 cr); Q2 Rs833 cr (+13% QoQ) but FY27 is \"a transition year\". FY28-29E growth unchanged (Brazil pertuzumab PDP US$400 mn over 10 years from Q4FY27 and EU pertuzumab from early CY27 support FY28 biosimilars +13%)."
  },
  "ebitdaMargin": [
-  19.98,
-  22.08,
-  23.03
+  19.44,
+  21.52,
+  22.97
  ],
  "_marginWhy": "Consolidated EBITDA before other income = sum of the segment builds (businessLines.margin): FY27E Rs3,766 cr (20.0%), FY28E Rs4,644 cr (22.1%), FY29E Rs5,328 cr (23.0%), vs 20.5% in FY26 (Screener) and 19.5% in Q1FY27 (Rs847 cr). Each 1pp of consolidated margin is ~Rs210 cr of FY28E EBITDA, ~14% of FY28E EPS: Biocon's earnings are very sensitive to the margin because interest and amortisation absorb most of EBITDA. MOSL has 21.1% / 22.0% on the same basis (Rs4,012 cr / Rs4,742 cr); Axis Securities Rs4,446 cr / Rs4,782 cr. Management's 'mid-20s' FY27 margin talk (MOSL's reading of the Q1 call) is on the company's basis including other income and still looks ambitious to us.",
  "capex": [
@@ -88,20 +90,20 @@
  ],
  "_treasuryWhy": "Not used: the engine applies the yield only to positive net cash, and Biocon has net debt (Screener basis Rs10,461 cr at Mar-26). Interest on Biocon's gross cash is built inside otherIncome instead.",
  "otherIncome": [
-  155,
-  57,
-  -2
+  122,
+  73,
+  8
  ],
  "_otherIncomeWhy": "Built from sourced parts, then reduced by Syngene's minorities (the engine has no minority line). (1) Gross other income Rs220 / 230 / 240 cr: AR FY26 note 22 shows Rs342.5 cr in FY26 = interest on deposits Rs96.6 cr + other interest Rs18.8 cr + gains on current investments Rs83.7 cr + fair-value gains Rs79.5 cr + other non-operating income Rs63.9 cr; Q1FY27 was Rs55 cr (Rs80 cr a year earlier), i.e. ~Rs220 cr a year. We take interest at ~5.5% on ~Rs2,800 cr of cash and liquid investments (Rs2,833 cr at Jun-26: cash Rs1,518 cr + other bank balances Rs836 cr + current investments Rs479 cr) = ~Rs155 cr, plus ~Rs65-85 cr of fund gains and sundry income; no forex gains (none guided; the dollar debt is a natural hedge). (2) Less Syngene's minorities on a pre-tax-equivalent basis: 47.6% x Syngene profit (syngene block: Rs112 / 284 / 392 cr) = Rs54 / 135 / 187 cr after tax, grossed up at Biocon's tax rate = Rs65 / 173 / 242 cr. Result: Rs155 / 57 / -2 cr (the ctx script rebuilds it and checks it within Rs3 cr). BBL has no minorities from 29-Jun-2026 (Q1FY27 minorities were a net credit of Rs4 cr, Syngene's share of its loss).",
  "interest": [
-  820,
-  745,
-  630
+  910,
+  830,
+  720
  ],
  "_interestLabel": "Finance costs (BBL's $800 mn 6.67% notes and syndicated loan, working-capital debt, leases, Syngene)",
  "_interestWhy": "FY26 Rs990 cr (Screener; Q1FY26 Rs277 cr falling to Rs213 cr in Q1FY27 after the structured instruments were redeemed with the June-2025 QIP: ~Rs300 cr a year of savings, CFO Q4FY26 call). Gross debt Rs15,551 cr at Jun-26 incl. Rs598 cr of leases (balance sheet), ~5.5% average cost (Q1 annualised Rs852 cr). Rs820 / 745 / 630 cr = 5.5% on our own average gross-debt path: Rs15,434 cr at Mar-26 falling to ~Rs10,300 cr at Mar-29 as free cash goes to debt (CFO); the path is the model's net debt plus the working capital the engine misses, with cash held at Mar-26 levels. BIOCON.ctx.js rebuilds it and checks it within 5%. The $800 mn notes are callable from Oct-2026 at a premium; we assume no refinancing.",
  "taxRate": [
-  18,
+  16,
   22,
   23
  ],
@@ -138,54 +140,64 @@
   "price": 365.3
  },
  "sotp": {
-  "_why": "Written by tools/authoring/BIOCON.sotp.js from BIOCON.ctx.js (derived multiples and the parts per case). Do not edit by hand.",
+  "_why": "Initiation parts written by BIOCON.sotp.js (30-Sep-2026); from 5-Nov-2026 recomputed by tools/authoring/BIOCON.update-Q2FY27.assump.js --sotp (same multiples and logic; stakes marked to market).",
   "syngeneDiscountPct": 20,
   "bicara": {
    "shares": 5523897,
-   "usd": 18.61,
+   "usd": 8.5,
    "fx": 95.81
   },
+  "syngenePrice": 402.7,
   "base": {
    "biosimilarsMultiple": 21,
    "genericsMultiple": 9.5,
-   "sep28Eps": 9.05,
+   "sep28Eps": 7.9,
+   "bsEbitda": 3566,
+   "genEbitda": 392,
    "parts": {
-    "bs": 77630,
+    "bs": 74890,
     "gen": 3722,
-    "nd": -9193,
-    "syn": 6171,
-    "bic": 788
+    "nd": -9726,
+    "syn": 6803,
+    "bic": 360
    },
-   "totalCr": 79119,
-   "perShare": 485.47
+   "totalCr": 76049,
+   "perShare": 466.64,
+   "implied": 59.07
   },
   "bull": {
    "biosimilarsMultiple": 22,
    "genericsMultiple": 11.5,
-   "sep28Eps": 12.4,
+   "sep28Eps": 11.15,
+   "bsEbitda": 4075,
+   "genEbitda": 448,
    "parts": {
-    "bs": 92780,
-    "gen": 5146,
-    "nd": -8100,
-    "syn": 6171,
-    "bic": 788
+    "bs": 89641,
+    "gen": 5153,
+    "nd": -8647,
+    "syn": 6803,
+    "bic": 360
    },
-   "totalCr": 96784,
-   "perShare": 593.87
+   "totalCr": 93310,
+   "perShare": 572.55,
+   "implied": 51.35
   },
   "bear": {
    "biosimilarsMultiple": 19.5,
    "genericsMultiple": 8,
-   "sep28Eps": 5.05,
+   "sep28Eps": 3.95,
+   "bsEbitda": 2956,
+   "genEbitda": 324,
    "parts": {
-    "bs": 59891,
-    "gen": 2601,
-    "nd": -10537,
-    "syn": 6171,
-    "bic": 788
+    "bs": 57644,
+    "gen": 2595,
+    "nd": -11051,
+    "syn": 6803,
+    "bic": 360
    },
-   "totalCr": 58914,
-   "perShare": 361.5
+   "totalCr": 56352,
+   "perShare": 345.78,
+   "implied": 87.54
   }
  },
  "dcf": {
@@ -239,11 +251,12 @@
       0.5
      ],
      "multiple": {
-      "base": 53.62,
-      "bull": 47.89,
-      "bear": 71.58
+      "base": 59.07,
+      "bull": 51.35,
+      "bear": 87.54
      },
-     "why": "How the street values Biocon: a sum of the parts (MOSL 6-Aug-2026: biosimilars 22x EV/EBITDA, generics 10x, Syngene at market less 15%; Axis Securities 19-Sep-2026 and Nuvama, JM Financial earlier: SOTP). Biosimilars 21x Sep-28E EBITDA = Biocon's own look-through one-year-forward EV/EBITDA for the business since Apr-2023 (median 19.4x on 183 weekly points: market value less the Syngene stake at market less 20%, plus net debt, less generics at Aurobindo's forward median, with BBL's minorities taken pro rata) x the pharma EV/EBITDA factor of +7.46% (nine-name set; Biocon is outside it; PLAYBOOK §7c), rounded to the half-turn. Generics 9.5x = Aurobindo's forward EV/EBITDA median since Apr-2021 (8.9x) x the same factor (stated peer basis: no own history). Less biopharma net debt at Sep-28E; plus 52.4% of Syngene and the Bicara stake at 30-Sep market value less 20% (house precedent; MOSL uses 15%). No minorities left in parts valued at 100% (BBL wholly owned from 29-Jun-2026). Sum Rs485 a share = 53.62x Sep-28E EPS (Rs9.1). Bull 22x / 11.5x (75th percentiles) on bull EBITDA => 47.89x; bear 19.5x / 8x (25th percentiles) on bear EBITDA => 71.58x."
+     "why": "How the street values Biocon: a sum of the parts (MOSL 6-Aug-2026: biosimilars 22x EV/EBITDA, generics 10x, Syngene at market less 15%; Axis Securities 19-Sep-2026 and Nuvama, JM Financial earlier: SOTP). Biosimilars 21x Sep-28E EBITDA = Biocon's own look-through one-year-forward EV/EBITDA for the business since Apr-2023 (median 19.4x on 183 weekly points: market value less the Syngene stake at market less 20%, plus net debt, less generics at Aurobindo's forward median, with BBL's minorities taken pro rata) x the pharma EV/EBITDA factor of +7.46% (nine-name set; Biocon is outside it; PLAYBOOK §7c), rounded to the half-turn. Generics 9.5x = Aurobindo's forward EV/EBITDA median since Apr-2021 (8.9x) x the same factor (stated peer basis: no own history). Less biopharma net debt at Sep-28E; plus 52.4% of Syngene and the Bicara stake at 30-Sep market value less 20% (house precedent; MOSL uses 15%). No minorities left in parts valued at 100% (BBL wholly owned from 29-Jun-2026). Sum Rs485 a share = 53.62x Sep-28E EPS (Rs9.1). Bull 22x / 11.5x (75th percentiles) on bull EBITDA => 47.89x; bear 19.5x / 8x (25th percentiles) on bear EBITDA => 71.58x.",
+     "_q2Why": "5-Nov-2026: same method and segment multiples as the initiation (biosimilars 21x, generics 9.5x Sep-28E EBITDA; bull 22x / 11.5x, bear 19.5x / 8x). Parts recomputed on the revised build: biosimilars incl. corporate Rs3,566 cr x 21 = Rs74,890 cr; generics Rs392 cr x 9.5 = Rs3,722 cr; less biopharma net debt Rs9,726 cr (initiation Rs9,193 cr plus the cumulative FY27-29E profit cut); Syngene 52.4% at Rs402.7 (30-Oct-2026 close, the last on file before the update; Screener) less 20% = Rs6,803 cr; Bicara 5.52 mn shares at ~US$8.5 (after its 28-Oct-2026 fall; low US$7.93 on 2-Nov) x Rs95.81 less 20% = Rs360 cr (was Rs788 cr). Sum Rs467 a share = 59.07x Sep-28E EPS (Rs7.9). Bull Rs573 (51.35x), bear Rs346 (87.54x)."
     },
     {
      "key": "ev",
@@ -272,5 +285,10 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "5-Nov-2026: revenue growth 9.11 / 11.56 / 10% for FY27-29E from the revised business-line build (was 11.38 / 11.58 / 10.0). Q2FY27 revenue from operations Rs4,389 cr (+2% YoY, +1% QoQ), 4% below our path (biosimilars shipments deferred into October; Syngene). FY27E Rs18,469 cr needs H2 of ~Rs9,744 cr (+12% YoY).",
+ "_q2MarginWhy": "5-Nov-2026: EBITDA margin 19.44 / 21.52 / 22.97% (was 19.98 / 22.08 / 23.03) = the revised segment build: EBITDA Rs3,590 / 4,433 / 5,205 cr. Q2FY27 EBITDA Rs831 cr on our (Screener) basis, 18.9%, vs our ~20.1% path; H1 Rs1,678 cr (19.2%).",
+ "_q2InterestWhy": "Q2FY27 finance cost Rs240 cr (Q1 Rs213 cr): working capital for the launches and the rupee (CFO, 4-Nov call: \"unlikely that there will be a large increase hereafter\", lower as debt is retired). H1 Rs453 cr + ~Rs230 cr a quarter in H2 = Rs910 cr (was 820); FY28-29E Rs830 / 720 cr (was 745 / 630): debt falls more slowly on the lower profit and the inventory build.",
+ "_q2TaxWhy": "H1FY27 tax was a net credit (Q1 -7%, Q2 -3% of PBT on Screener); FY27E 16% (was 18%) = a ~22% rate on H2 PBT plus the H1 credit. FY28-29E unchanged.",
+ "_q2OtherIncomeWhy": "Gross other income Rs180 / 220 / 240 cr (was 220 / 230 / 240): Q1 Rs41 cr, Q2 Rs28 cr (Screener), cash used for working capital. Less Syngene's minorities pre-tax on the revised services build (Syngene PAT Rs102 / 242 / 375 cr): Rs122 / 73 / 8 cr (was 155 / 57 / -2)."
 }

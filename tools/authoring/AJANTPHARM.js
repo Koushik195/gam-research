@@ -6,6 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'AJANTPHARM', 'research');
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('AJANTPHARM: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = fs.existsSync(path.join(__dirname, 'AJANTPHARM.ctx.js')) ? require('./AJANTPHARM.ctx') : null;
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research', est: 'Company, GAM Research estimates' };
 const FYS = ['FY20', 'FY21', 'FY22', 'FY23', 'FY24', 'FY25', 'FY26'];

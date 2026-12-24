@@ -1,0 +1,342 @@
+{
+ "asOf": "2026-09-30",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "re",
+   "name": "Renewable power and storage (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2023,
+   "growth": [
+    109.9948,
+    45.8879,
+    42.7185
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    84.6753,
+    84.8942,
+    85.4198
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "ebitdaScr"
+   },
+   "_why": "Revenue = capacity build (capBuild): contracted generation (operating MW × MU per MW × ₹/kWh, by vintage) plus BESS power sales on short-term contracts and the exchanges. FY27E ₹4,248 cr: the 2,990 MW operating fleet at 2.44 MU/MW (27.9% CUF; FY26 25.9% while Sikar and wind ramped up, Q1FY27 30.9%) × ₹3.13/kWh (FY26 realisation) = ₹2,284 cr; 640 MW of FDRE/hybrid added from Aug-2026 (Sigma 300 MW at Neemuch, Urja One 190 MW, Platinum 150 MW; 35% of a year on average) at 3.7 MU/MW × ₹4.40 = ₹365 cr; BESS ₹1,600 cr (₹1,400 cr+ locked in short-term contracts for 70-80% of the ~10 GWh due by Mar-27; Q1 ₹226 cr). FY28E: +1,800 MW (SJVN 570 MW once GNA arrives in Jun-27, NTPC 300 MW hybrid in Sep-27, NHPC/SECI FDRE) at 40% of a year; BESS ₹1,700 cr. FY29E: +1,800 MW incl. the LoA projects at ₹4.00 and 3.5 MU/MW; BESS ₹1,600 cr as spreads narrow.",
+   "_marginWhy": "Blended Screener operating margin: contracted generation 87.5% (FY26 88.2% consolidated; Q1FY27 ~86% on the Screener basis after BESS) and BESS 80% / 78% / 76% (Q1FY27 ~82-84%; the CFO's 75-80% on a ₹6/kWh spread; charging power is in operating cost). The mix moves from 37% BESS revenue (FY27E) to 18% (FY29E), so the blend rises from 84.7% to 85.4%."
+  }
+ ],
+ "capBuild": {
+  "_note": "Consolidated (ACME Solar Holdings + SPVs). Checked against the model in ACMESOLAR.ctx.js. MW are contracted AC capacity; FDRE MW are contracted peak/RTC capacity (the installed solar, wind and battery behind them is larger).",
+  "base": {
+   "fy": "FY26",
+   "mw": 2982,
+   "mu": 6464,
+   "sales": 2023,
+   "revPerKwh": 3.13
+  },
+  "existing": {
+   "mw": 2990,
+   "muPerMw": [
+    2.44,
+    2.44,
+    2.42
+   ],
+   "revPerKwh": [
+    3.13,
+    3.13,
+    3.13
+   ]
+  },
+  "vintages": [
+   {
+    "fy": "FY27E",
+    "addMw": 640,
+    "firstYearWeight": 0.35,
+    "muPerMw": 3.7,
+    "revPerKwh": 4.4,
+    "what": "Sigma 300 MW (NHPC 250 at ₹4.56, Tata Power-D 50 at ₹4.43), Urja One 190 MW (SECI ₹4.73), Platinum 150 MW (SECI ₹3.42)"
+   },
+   {
+    "fy": "FY28E",
+    "addMw": 1800,
+    "firstYearWeight": 0.4,
+    "muPerMw": 3.7,
+    "revPerKwh": 4.4,
+    "what": "Surya + Sun Power 570 MW (SJVN ₹4.38; GNA Jun-27), Renewtech 300 MW hybrid (NTPC ₹3.36; GNA Sep-27), Venus 400 / Hybrid Urja 280 (NHPC ₹4.64), part of Greentech Seventh and Renewtech Sixth"
+   },
+   {
+    "fy": "FY29E",
+    "addMw": 1800,
+    "firstYearWeight": 0.4,
+    "muPerMw": 3.5,
+    "revPerKwh": 4,
+    "what": "Balance of PPA-signed FDRE plus the LoA projects (Alpha 150 at ₹3.32, Omega 300 at ₹2.52, Marigold 400 at ₹4.70, Greentech Sixteen 220 at ₹2.76, Marigold 130 at ₹4.35)"
+   }
+  ],
+  "bess": {
+   "endMwh": [
+    10959,
+    12000,
+    12000
+   ],
+   "revenue": [
+    1600,
+    1700,
+    1600
+   ],
+   "marginPct": [
+    80,
+    78,
+    76
+   ]
+  },
+  "reMarginPct": [
+   87.5,
+   87.5,
+   87.5
+  ],
+  "_capWhy": "Additions of 640 / 1,800 / 1,800 MW (end-FY29E 7,230 MW) against guidance of 1,510 MW for FY27 (cut from 1.89 GW in May-2025) and all PPA-signed capacity by FY28. Record: FY25 +1,200 MW on time, FY26 +442 MW vs 450 guided; but the Q1FY27 call moved GNA for SJVN's 570 MW to Jun-27 and NTPC's 300 MW to Sep-27, and management will not commission solar on temporary connectivity. The UC yield (3.7 MU/MW at ₹4.40 = ₹1.63 cr of revenue per MW) is close to ICICI Securities' ~₹1.5 cr of EBITDA per MW on the tied-up UC book (₹4,000 cr on 2.6 GW, Feb-2026)."
+ },
+ "otherTreasury": {
+  "base": -527,
+  "label": "Capital creditors (unpaid capex), counted in net debt",
+  "_why": "Engine workaround (NTPCGREEN precedent). Screener's other liabilities (₹3,188 cr at Mar-26) include ₹527 cr owed to contractors for capex (AR FY26 note 29, ₹5,270.79 mn; ₹119.46 cr at Mar-25). We count them in net debt in the target and in the own EV/EBITDA history; working capital is then −51% of revenue (mostly ₹2,075 cr of deferred government-grant income and deferred tax, which grow with the asset base)."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  17000,
+  15000,
+  13000
+ ],
+ "_capexWhy": "Consolidated cash capex (Screener 'fixed assets purchased' ₹5,321 cr in FY26; ₹6,445 cr incurred per the company). FY27 guidance ₹15,000-20,000 cr (raised at Q1; ₹2,958 cr spent in Q1): ~9.6 GWh of BESS at ~₹0.93 cr/MWh (~₹8,900 cr) plus solar and wind behind the FY27-28 FDRE plants. FY28-29E: the remaining PPA-signed and LoA capacity at ~₹6.5 cr per contracted MW (excluding batteries already built) plus ~5 GWh a year of new BESS to keep 10-12 GWh in the short-term market as older batteries move into FDRE PPAs.",
+ "depRateOnGrossBlock": 3,
+ "_depWhy": "3.0% of average gross block incl. the year's capex = ₹819 / 1,299 / 1,719 cr (FY26 2.8% of average gross block; Q1FY27 ₹155 cr on a ₹19,613 cr block = 3.2% a year, so FY27E needs ~₹221 cr a quarter for Q2-Q4 as ~7.9 GWh of batteries arrive). Batteries depreciate over 20 years (5%), solar over ~25-30 years; the engine puts capex into the block at once while much of it sits in CWIP, so the rate stays near FY26's.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "otherIncome": [
+  380,
+  360,
+  380
+ ],
+ "oiBuild": {
+  "_src": "AR FY26 note 34 (other income); Q1FY27 presentation and call",
+  "rows": [
+   [
+    "Interest on bank deposits and DSRA (incl. QIP money until spent)",
+    [
+     220,
+     200,
+     220
+    ],
+    "FY26 ₹162.1 cr; Q1FY27 ₹62 cr (QIP cash from 4-Jun-2026); DSRA deposits ₹556 cr pledged at Mar-26 grow with project debt"
+   ],
+   [
+    "Interest on NCDs and ICDs",
+    [
+     35,
+     35,
+     35
+    ],
+    "FY26 ₹38.0 cr (NCDs ₹35.75 cr, ICDs ₹2.28 cr); FY25 ₹50.2 cr"
+   ],
+   [
+    "Amortisation of deferred revenue (government grants on assets; non-cash)",
+    [
+     85,
+     85,
+     85
+    ],
+    "FY26 ₹71.1 cr; Q1FY27 ₹22 cr; ₹2,075 cr of deferred grant income on the balance sheet at Mar-26"
+   ],
+   [
+    "Late-payment surcharge and interest on discom dues",
+    [
+     10,
+     10,
+     10
+    ],
+    "FY26 ₹53.1 cr (LPS ₹42.1 cr, mostly the AP/Telangana catch-up under the LPS rules; discom interest ₹11.0 cr); FY25 ₹4.6 cr"
+   ],
+   [
+    "Insurance claims, miscellaneous",
+    [
+     30,
+     30,
+     30
+    ],
+    "FY26 ₹29.1 cr (misc ₹21.8 cr, insurance ₹5.0 cr, other ₹2.3 cr); Q1FY27 misc ₹12 cr"
+   ]
+  ],
+  "check": "Screener other income FY26 ₹482 cr (company ₹483.7 cr) = ₹130.3 cr gain on derivatives (hedging, non-recurring) + ₹353 cr of the rows above; less the derivative gain and ~₹32 cr of LPS catch-up = ~₹321 cr recurring. Q1FY27 ₹96 cr (₹384 cr annualised: FD ₹62 cr, deferred revenue ₹22 cr, misc ₹12 cr). FY27E ₹380 cr; no derivative gains forecast.",
+  "fy26": [
+   162.11,
+   38.03,
+   71.14,
+   53.11,
+   29.06
+  ],
+  "fy26Derivative": 130.25
+ },
+ "interest": [
+  1750,
+  2800,
+  3650
+ ],
+ "_interestWhy": "Finance cost expensed: FY26 ₹1,123 cr (7.3% of average borrowings after interest capitalised into CWIP); Q1FY27 ₹344 cr. Weighted cost on operating projects 8.4% (refinanced ₹3,300 cr at −150 bps in FY26); construction loans from REC/PFC ~8.5-9%. Borrowings rise ~₹12,000-13,000 cr a year; interest on batteries is expensed from commissioning (₹32 cr in Q1). FY27E is ~₹170 cr lower for the ₹2,772 cr of QIP cash (8.4% on the debt it avoids, for ~10 months).",
+ "taxRate": [
+  26,
+  26,
+  26
+ ],
+ "_taxWhy": "FY26 26.4% (₹178.9 cr on ₹676.8 cr; current tax ₹168.5 cr); Q1FY27 29% (₹96 cr on ₹331 cr). Old-regime SPVs and the 25.17% regime; we use 26%.",
+ "payout": [
+  1.5,
+  1.5,
+  1.5
+ ],
+ "_payoutWhy": "A ₹0.20 interim a year (FY25 for the period to Dec-2024; FY26 on 29-Jan-2026; no final): ~₹14 cr on 70.69 cr shares, ~1.5% of EPS. Capex needs come first.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.5,
+  "terminalGrowth": 5,
+  "years": 12,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 85,
+  "fadeCapexPctTo": 50,
+  "depPctOfSales": 20,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP, so beta is set to make the rate equal our WACC of 9.5%: cost of equity ~13% (Antique uses 13%), post-tax cost of debt ~6.3% (8.4% pre-tax, AA−), debt ~50% of capital at market values over the build-out. NTPC Green's report uses 8.5% (AAA, NTPC-backed), Adani Green's 10.0%.",
+  "_tgWhy": "5%: 25-year fixed-tariff PPAs on assets with 30-year lives; India's power demand grows ~6% a year and storage demand faster.",
+  "_fadeWhy": "Revenue growth fades from ~43% (FY29E) to 6% by FY41E; EBITDA margin 85.4% → 85%; capex from ~147% of revenue (FY29E) to 50% (a plant costs ~8-10 years of its revenue, so 5% terminal growth needs ~45% plus maintenance); depreciation 20% of revenue (FY29E 19%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Transmission arrives on the CTU dates, all PPA-signed capacity is running by FY28 as guided, BESS short-term revenue holds above ₹1,400 cr a year and the market pays the upper quartile of its own multiple since 2025.",
+   "fadeMarginTo": 86,
+   "segments": {
+    "re": {
+     "growthDelta": 8,
+     "marginDelta": 0.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "GNA slips another 6-12 months, BESS spreads compress as storage floods the exchanges after an El Niño year, and the stock trades at the lower quartile of its own multiple.",
+   "fadeMarginTo": 83,
+   "segments": {
+    "re": {
+     "growthDelta": -10,
+     "marginDelta": -1.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Renewable power and storage (consolidated)",
+    "seg": "re",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E operating EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 8,
+     "bull": 9,
+     "bear": 7.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Jan-2025 (listed 13-Nov-2024, IPO months skipped; no trough or turnaround; EV = market value on the shares in issue + net debt at the start of the forward year (borrowings incl. leases + minorities + capital creditors − cash − investments: Mar-25 and Mar-26 actual, Mar-27E from our model; QIP cash added from 4-Jun-2026), the same timing as the target (Sep-27E net debt against Sep-28E EBITDA); forward Screener operating EBITDA, FY26 actual then our FY27E/FY28E): median 8.6x (91 weekly closes), × the ten Power names' EV/EBITDA move over the same window (NTPC +4.3%, Power Grid +8.3%, Tata Power −8.9%, JSW Energy −16.2%, NHPC −5.0%, Torrent Power −7.2%, NLC India −8.9%, SJVN −34.8%, CESC −12.3%, Nava +2.4%; median −8.05%) = 7.9x → 8x (bull 9x = 75th percentile 9.8x × move; bear 7.5x = 25th percentile 7.9x × move). Flagged for review: on the NTPCGREEN template's dating (net debt at the latest published balance sheet, ~12 months before the forward year starts) the median is 6.7x, because ACME's net debt doubles inside that gap; that row is a sensitivity. Five-year outside-the-set factor (−0.75%) and the renewables pair (−5.20%) are sensitivities."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (incl. capital creditors)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases + capital creditors − cash − investments (engine, before the QIP cash)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Add: QIP proceeds (4-Jun-2026)",
+    "adj": {
+     "base": 2772,
+     "bull": 2772,
+     "bear": 2772
+    },
+    "metricLabel": "10,01,78,890 shares × ₹279.50 = ₹2,800 cr gross; ₹2,772 cr net (Jun-26 net worth ₹8,067 cr − Mar-26 ₹5,060 cr − Q1 profit ₹235 cr)",
+    "note": "Raised after the Mar-26 balance sheet the model starts from; the engine has no equity-issue line, so the cash is added here; the post-QIP share count is in the patch."
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values ACME Solar (EV/EBITDA less net debt: HSBC 11.7x core FY28E; Motilal Oswal 11x FY28E core + 6x merchant BESS; Antique 10.5x FY28E; HDFC Securities 9x FY28E; ICICI Securities 9x locked-in EBITDA; Nuvama n.d.; Dolat DCF). Screener operating EBITDA on Sep-28E × 8x, less net debt at Sep-27E (incl. capital creditors, ₹527 cr at Mar-26), plus the ₹2,772 cr of June-2026 QIP cash. Own one-year-forward EV/EBITDA since 1-Jan-2025 (listed 13-Nov-2024, IPO months skipped; no trough or turnaround; EV = market value on the shares in issue + net debt at the start of the forward year (borrowings incl. leases + minorities + capital creditors − cash − investments: Mar-25 and Mar-26 actual, Mar-27E from our model; QIP cash added from 4-Jun-2026), the same timing as the target (Sep-27E net debt against Sep-28E EBITDA); forward Screener operating EBITDA, FY26 actual then our FY27E/FY28E): median 8.6x (91 weekly closes), × the ten Power names' EV/EBITDA move over the same window (NTPC +4.3%, Power Grid +8.3%, Tata Power −8.9%, JSW Energy −16.2%, NHPC −5.0%, Torrent Power −7.2%, NLC India −8.9%, SJVN −34.8%, CESC −12.3%, Nava +2.4%; median −8.05%) = 7.9x → 8x (bull 9x = 75th percentile 9.8x × move; bear 7.5x = 25th percentile 7.9x × move). Flagged for review: on the NTPCGREEN template's dating (net debt at the latest published balance sheet, ~12 months before the forward year starts) the median is 6.7x, because ACME's net debt doubles inside that gap; that row is a sensitivity. Five-year outside-the-set factor (−0.75%) and the renewables pair (−5.20%) are sensitivities."
+    },
+    {
+     "key": "pe",
+     "name": "P/E (own forward, since Jan-2025)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 16.5,
+      "bull": 20,
+      "bear": 13.5
+     },
+     "why": "Own one-year-forward P/E since 1-Jan-2025 (house sampling: every fifth weekly close; market value on the shares in issue ÷ forward owners' profit, FY26 before the ₹130 cr derivative gain and the LPS catch-up, then our FY27E/FY28E less the QIP's interest saving for pre-QIP dates): median 19.0x (18 points; 25th-75th percentile 15.3-23.1x) × the ten Power names' same-window P/E move (−12.70%) = 16.6x → 16.5x Sep-28E EPS (bull 20x, bear 13.5x; half-turns). Five-year factor −5.90%, renewables pair −1.95%. FY26 EPS before one-offs ₹6.21 on the pre-QIP count."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 12-year FCFF at a 9.5% WACC, terminal growth 5%, revenue growth fading from ~43% to 6%, EBITDA margin 85.4% → 85% and capex from ~147% to 50% of revenue; less net debt at Mar-27E (incl. capital creditors). The QIP cash (₹2,772 cr, ₹39 a share) is not in the DCF (engine gap)."
+    }
+   ]
+  }
+ }
+}

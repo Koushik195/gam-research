@@ -5,7 +5,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'AETHER', 'research');
-const X = fs.existsSync(path.join(__dirname, 'AETHER.val.js')) ? require('./AETHER.val') : null;
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('AETHER: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
+const X =fs.existsSync(path.join(__dirname, 'AETHER.val.js')) ? require('./AETHER.val') : null;
 const n0 = v => Math.round(v).toLocaleString('en-IN');
 const FYS = ['FY20', 'FY21', 'FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 

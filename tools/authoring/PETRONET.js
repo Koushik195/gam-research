@@ -107,6 +107,9 @@ const statementNotes = {};
 module.exports = { financials, seasons, balance, ownershipBase, statements, statementNotes, RD };
 
 if (require.main === module) {
+  // The initiation text and multiples are frozen at 30-Sep-2026 (as in tools/authoring/TCS.js). Once the model rolls to a
+  // results-update date, updates are written by PETRONET.update-<Q>.js and initiation.json is left as published.
+  if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('PETRONET: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
   require('./PETRONET.val').syncMultiples();
   const B = fs.existsSync(path.join(__dirname, 'PETRONET.research.js')) ? require('./PETRONET.research') : null;
   const report = {

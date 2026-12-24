@@ -1,0 +1,160 @@
+{
+ "asOf": "2026-10-13",
+ "_note": "Anand Rathi Wealth, consolidated, reported basis: revenue = revenue from operations (ANANDRATHI.patch.js splits Screener's annual sales into revenue and other income); EBITDA is AFTER the ESOP 2025 charge (a real, recurring cost to FY30); other income carries no fair-value gains on the ARGFL stake (unrealised revaluations of a related-party holding: the one-off rule, so forecasts carry none). The company's 'adjusted' figures exclude both and are shown alongside. EPS on 16.61 cr shares (FY26 profit to owners ÷ EPS; 16,60,41,268 in issue after the Jun-2026 bonus). ESOP 2025 options (24.8 lakh shares after the bonus, vesting Jan-2027 to Jan-2030) are not in the base count: a sensitivity row. Q2FY27 (reported 9-Oct-2026, call 12-Oct-2026) is the last reported quarter; Q2FY27 revisions dated 13-Oct-2026 (_q2Why notes).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "coreBuild": {
+  "_note": "Margin build (₹ crore). ebitdaMargin = (revenue × core margin − ESOP charge) ÷ revenue; ANANDRATHI.val.js writes it and ANANDRATHI.ctx1.js checks it.",
+  "coreMarginPct": [
+   47,
+   47,
+   47.5
+  ],
+  "esopCharge": [
+   167.5,
+   98.3,
+   59.5
+  ],
+  "_why": "Core EBITDA margin (before the ESOP charge): FY24 41.9%, FY25 42.6%, FY26 45.4% (481.8 + 39.3 on 1,148.8), Q1FY26 46.6%, Q1FY27 48.0% (108.6 + 46.0 on 322.0). Revenue per RM rises faster than pay (AUM per RM ₹198 cr Mar-25, ₹226 cr Mar-26, ₹249 cr Jun-26), but the company keeps adding RMs (401 to 417 in a quarter) and incentives are ~30% of pay: we take +1 point in FY27E, then +0.5 a year. FY27E then lands close to guidance: revenue + other income ₹1,414 cr vs ₹1,415 cr guided; PAT before ESOP ₹472 cr vs ₹460 cr guided (FY26 beat by 3%). ESOP charge: graded vesting of ₹388.1 cr (12.4 lakh options × ₹3,130 fair value; tranches of 20/20/30/30% vesting each January 2027-2030), GAM schedule in company.json esopSchedule (Q1FY27 actual ₹46.0 cr fits it).",
+  "_q2Why": "Core EBITDA margin (before ESOP) Q2FY27 47.4% (₹163.0 cr = revenue ₹344.0 cr less employee cost ex-ESOP ₹141.4 cr and other opex ₹39.6 cr), H1 47.7%. FY27E raised to 47.0% (was 46.5%); FY28E kept at 47.0% and FY29E at 47.5%: management reinvests above a ~40% PBT margin (\"If it became 48 ... I would bring it back down by investing\", call 12-Oct-2026). ESOP charge ₹46 cr in Q2 (CFO, call) matches our schedule: unchanged."
+ },
+ "revenueGrowth": [
+  20,
+  19,
+  19
+ ],
+ "_revenueWhy": "Revenue from operations. FY27E +18% = guidance (₹1,415 cr total revenue incl. ~₹58 cr of other income ⇒ ~₹1,356 cr from operations; Q1 ₹322 cr, +17.5%). AUM ₹1,06,300 cr at Jun-2026 (+21% YoY); net flows ₹13,457 cr in FY26 (17% of opening AUM) and ₹2,743 cr in Q1; guidance ₹1,20,000 cr by Mar-2027. Revenue ÷ average AUM fell from 1.53% (FY23) to 1.35% (FY26) and ~1.29% in Q1FY27 (markets and mix): we assume AUM +22-23% a year and ~3 bps a year less yield, so revenue +20% in FY28E and +19% in FY29E (MOSL: +21.5% in FY28E).",
+ "ebitdaMargin": [
+  34.85,
+  41.01,
+  44.45
+ ],
+ "_marginWhy": "After the ESOP charge (coreBuild): FY26 41.9%, Q1FY27 33.7%; derived, not a driver in itself.",
+ "capex": [
+  25,
+  30,
+  35
+ ],
+ "_capexWhy": "Offices and technology: FY26 cash capex ~₹13-20 cr plus new leases (right-of-use assets ₹60.8 cr); ₹25-35 cr a year with branch openings and the UK office.",
+ "depRateOnGrossBlock": 11,
+ "_depWhy": "Depreciation ₹34.1 cr in FY26 (incl. right-of-use assets), Q1FY27 ~₹9 cr: ~₹37-42 cr a year.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Other income is built directly (below): the engine's treasury line mixes cash with structured-product and fixed-deposit holdings.",
+ "otherIncome": [
+  55,
+  68,
+  80
+ ],
+ "_otherIncomeWhy": "FY26 other income ₹104.3 cr = interest ₹40.7 cr + realised gains ₹9.0 cr + unrealised gains ₹54.6 cr (the ARGFL revaluation) (AR FY26 note 23). Recurring part ~₹50 cr; Q1FY27 ₹110.3 cr less the ~₹95.9 cr fair-value gain = ₹14.4 cr (~₹58 cr a year). We build ~6.5% on yield-bearing treasury (cash, fixed deposits, structured-product holdings and ARGFL debentures: ~₹750 cr at Mar-2026, growing with retained cash) plus small realised gains: ₹58 / 68 / 80 cr. No fair-value gains forecast (one-off rule); the Q1FY27 gain is left out of FY27E.",
+ "interest": [
+  14,
+  17,
+  18
+ ],
+ "_interestLabel": "Finance cost (mostly lease interest)",
+ "_interestWhy": "FY26 ₹15.8 cr, Q1FY27 ₹3.6 cr: mostly interest on lease liabilities (₹66.4 cr) and a small overdraft.",
+ "taxRate": [
+  25.5,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "FY26 25.9%; Q1FY27 20.9% (fair-value gains taxed later as capital gains); MOSL 25.9%. We assume the ESOP charge is deductible at the normal rate (gap).",
+ "payout": [
+  30,
+  30,
+  30
+ ],
+ "_payoutWhy": "FY26 ₹13 a share before the bonus (₹6.5 after) = 27% of EPS; FY22-26 26-36%; MOSL 27-28%. Buybacks (₹164.7 cr in FY25) not forecast.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 46,
+  "fadeCapexPctTo": 1.5,
+  "depPctOfSales": 2,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Revenue moves with equity markets and structured-product demand; no debt: 1.0 (cost of equity 12.5%).",
+  "_tgWhy": "Financial wealth of affluent households compounding faster than GDP, less fee compression: 6%.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~19% (FY29E) to 9% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin settles at 46% once the ESOP grant is expensed (core margin today ~46-48%).",
+  "_fadeCapexWhy": "Offices and technology ~1.5% of revenue; depreciation ~2% incl. leases."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Markets rise, net flows run above 18% of opening AUM and structured-product issuance keeps growing ~20% a year: revenue growth 4 points a year above our base and EBITDA margin 2 points higher, on the bull multiple",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 2
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "A market fall or a rule change on structured products: AUM and issuance stall, revenue growth 8 points a year below our base and EBITDA margin 4 points lower as RM pay is sticky, on the bear multiple",
+   "revenueGrowthDelta": -8,
+   "marginDelta": -4
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 46.5,
+      "bull": 66,
+      "bear": 20
+     },
+     "why": "Street method (MOSL: P/E on FY28E). Recently-listed rule: own one-year-forward P/E median from 14-Jun-2022 (six months after the Dec-2021 listing) 41.5x (forwardMedian, 44 points) x the broking-and-wealth set's move over the same window +12.1% (ANGELONE +22.4%, NUVAMA +1.8%, 360ONE -5.9%, IIFLCAPS +66.2%; trailing P/E at 30-Sep-2026 vs own median since 14-Jun-2022) = 46.5x, nearest half-turn 46.5x. Bull/bear: own 75th/25th percentile (59.0x/17.8x) x same move. On reported EPS after the ESOP charge."
+    },
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 16,
+      "bull": 19,
+      "bear": 6.5
+     },
+     "why": "Cross-check only (no broker uses P/B): own one-year-forward P/B median from 14-Jun-2022, every weekly close, no sector move, 16.1x -> 16x; bull/bear 75th/25th percentile 18.8x/6.4x."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at 12.5% (beta 1.0), 15 years, terminal growth 6%; cross-check only."
+    }
+   ]
+  }
+ },
+ "_q2Why_revenue": "Q2FY27 revenue from operations ₹344.0 cr (+15.7% YoY, +6.8% QoQ) vs our ~₹333 cr path; H1 ₹666.0 cr = 49% of FY27E. Record net flows ₹4,186 cr and equity-MF flows ₹2,867 cr in a quarter when Nifty fell ~8%; AUM ₹1,08,377 cr (+18.4% YoY). We assume Q3 +3% and Q4 +2% QoQ: FY27E +20% (was +18%). FY28E trimmed to +19% (was +20%): AUM is growing ~18% YoY, not the 22-23% we assumed, as mark-to-market turned negative (~₹2,000 cr loss in Q2, per the call). FY29E +19% unchanged.",
+ "_q2Why_otherIncome": "Q2FY27 other income ₹12.6 cr (total revenue ₹356.6 cr less ₹344.0 cr), no fair-value gain; Q1 recurring ₹14.4 cr: FY27E ₹55 cr (was ₹58 cr). FY28-29E unchanged.",
+ "_q2Why_interest": "Q2FY27 finance cost ~₹3 cr (Q1 ₹3.6 cr): FY27E ₹14 cr (was ₹16 cr).",
+ "_q2Why_valuation": "Method and multiple unchanged (46.5x Sep-28E P/E; bull 66x, bear 20x): the quarter changes earnings, not the evidence behind the multiple."
+}

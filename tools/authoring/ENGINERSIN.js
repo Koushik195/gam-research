@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ENGINERSIN', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'ENGINERSIN.json');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ENGINERSIN.update-<Q>.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ENGINERSIN: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./ENGINERSIN.val').syncMultiples().changed) { console.log('Inputs changed: run node src/model.js ENGINERSIN, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RI = SCR.periods.map((p, i) => /^Mar \d{4}$/.test(p) ? i : -1).filter(i => i >= 0), RL = RI.map(i => 'FY' + SCR.periods[i].slice(-2));

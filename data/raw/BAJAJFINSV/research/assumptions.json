@@ -1,0 +1,242 @@
+{
+ "asOf": "2026-11-04",
+ "_note": "GAM Research drivers for Bajaj Finserv, consolidated, Rs crore, profit after minorities (BAJAJFINSV.patch.js). Two blocks add up to reported revenue and operating profit: lending (Bajaj Finance consolidated) and insurance and other (the two insurers, the emerging businesses, the holding company and eliminations). The tax line also carries minorities, because the engine has no minority line (TVSHLTD precedent). The target is a sum of the parts at the 30-Sep-2026 Bajaj Finance price and audited insurer values less one holding-company discount; these forecasts feed only the P/E cross-check and the statements. We do not model the lender or the insurers in detail.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "lend",
+   "name": "Lending (Bajaj Finance consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Operating profit before cost of funds",
+   "base": 81985,
+   "growth": [
+    22.6,
+    22.8,
+    21
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    71.2,
+    71.8,
+    71.8
+   ],
+   "hist": {
+    "driver": "lendRev",
+    "revenue": "lendRev",
+    "adjEbitda": "lendEbitda"
+   },
+   "_why": "Follows our published Bajaj Finance model (revenue +21.2% / +21.7% / +21.0%; AUM growth 22-25%). Q1FY27 Bajaj Finance revenue +18.6% on Screener, AUM +23.9% to Rs5,46,944 cr.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Revenue less operating costs and loan losses, before interest: FY24 70.7%, FY25 69.7%, FY26 68.3% (Rs1,406 cr accelerated provision in Q3FY26); Q1FY27 70.7%. Our Bajaj Finance model gives 71.4% / 71.8% / 71.8% as credit costs ease.",
+   "_q2Why": "Q2FY27: follows our revised Bajaj Finance model (results update 21-Oct-2026): revenue Rs1,00,493 / 1,23,361 / 1,49,292 cr (was 99,384 / 1,20,923 / 1,46,342) after the FY27 AUM growth guide rose to 26-27%. Q2FY27 Bajaj Finance revenue Rs24,546 cr, +23% YoY.",
+   "_q2MarginWhy": "Q2FY27 70.99% (Q1 70.67%), H1 70.8%, with Rs633 cr of management overlays in H1. FY27E trimmed 20 bp to 71.2%; FY28-29E unchanged."
+  },
+  {
+   "key": "ins",
+   "name": "Insurance and other (Bajaj General, Bajaj Life, emerging businesses, holding company)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Operating profit",
+   "base": 68545,
+   "growth": [
+    14,
+    14,
+    13
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    2,
+    2.75,
+    3
+   ],
+   "hist": {
+    "driver": "insRev",
+    "revenue": "insRev",
+    "adjEbitda": "insEbitda"
+   },
+   "_why": "Premiums plus investment income of the insurers (including policyholders' returns on unit-linked funds, which swing with markets) and the small businesses. FY26 +6.9%, Q1FY27 +19.7% (Bajaj Life GWP +35%, Bajaj General GWP +11%). 14% / 14% / 13%.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Thin because most insurance revenue is paid out as claims and policyholder benefits: FY24 3.6%, FY25 2.4%, FY26 1.6% (GST and labour-code charges, Bajaj Life profit Rs226 cr), Q1FY27 4.1%. 2.5% / 3% / 3%.",
+   "_q2MarginWhy": "Q2FY27 operating profit of insurance and other was only Rs83 cr (0.4% of revenue; Q1 4.1%, H1 2.3%): Bajaj General combined ratio 104.5% (102.3% a year ago) with nat-cat claims and lower capital gains, and a small loss at Bajaj Life on the consolidated basis. FY27E 2.0% (was 2.5%), FY28E 2.75% (was 3%), FY29E 3% unchanged.",
+   "_q2Why": "Growth unchanged at 14%: H1FY27 revenue +14.4% YoY (Q1 +19.7%, Q2 +9.5%; Bajaj General GWP +10%, Bajaj Life VNB +40%)."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Costs not in either block",
+ "_unallocWhy": "Insurance and other is defined as the remainder, so nothing is left over.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1700,
+  1900,
+  2100
+ ],
+ "_capexWhy": "Mostly Bajaj Finance branches, offices and technology: fixed assets rose from Rs6,297 cr to Rs6,729 cr in FY26 after Rs1,291 cr of depreciation (about Rs1,700 cr of spending).",
+ "depRateOnGrossBlock": 12.5,
+ "_depWhy": "FY26 depreciation Rs1,291 cr; Q1FY27 Rs380 cr (about Rs1,520 cr a year). The rate gives about Rs1,550 cr in FY27E.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "The insurers' and the lender's investments earn inside revenue; there is no separate treasury.",
+ "otherIncome": [
+  20,
+  20,
+  20
+ ],
+ "_otherIncomeWhy": "FY26 -Rs382 cr (mostly the Q3FY26 labour-code charge at Bajaj Finance, booked below operating profit by Screener); Q1FY27 Rs5 cr.",
+ "interest": [
+  34900,
+  44630,
+  55190
+ ],
+ "_interestLabel": "Interest (Bajaj Finance's cost of funds)",
+ "_interestWhy": "Our Bajaj Finance model (Rs35,003 / 43,845 / 54,102 cr) less about Rs360-450 cr of inter-company elimination (FY26: Rs28,541 cr consolidated vs Rs28,899 cr at Bajaj Finance).",
+ "taxRate": [
+  65.4,
+  65.5,
+  65.1
+ ],
+ "_taxWhy": "The tax line also carries minorities: 48.7% of Bajaj Finance and 22.67% of the insurers. FY26: tax plus minorities = 63.5% of profit before tax; Q1FY27 64.9%. Set so profit after minorities = 51.3% of our Bajaj Finance attributable profit (Rs25,508 / 30,190 / 35,711 cr) plus Rs0 / 300 / 600 cr from the insurers and the rest (FY26 about Rs40 cr, Q1FY27 about Rs60 cr, after emerging-business losses).",
+ "payout": [
+  2.5,
+  2.5,
+  2.5
+ ],
+ "_payoutWhy": "FY26 Rs1.50 a share (2.4% of EPS); FY25 Rs1 (1.8%). The holding company keeps most cash for the group's capital needs.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Bajaj Finance holds its 4-Nov-2026 price and the discount returns to 16%, its median before late 2024 (Jun-2021 to Sep-2024).",
+   "segments": {
+    "lend": {
+     "growthDelta": 2
+    },
+    "ins": {
+     "growthDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Bajaj Finance holds its 4-Nov-2026 price and the discount widens to 32%, its 30-Sep-2026 level and the widest since 2021.",
+   "segments": {
+    "lend": {
+     "growthDelta": -4,
+     "marginDelta": -1
+    },
+    "ins": {
+     "growthDelta": -4
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Bajaj Finance: 319.37 crore shares (51.3%) at market",
+    "adj": {
+     "base": 317449.9,
+     "bull": 317449.9,
+     "bear": 317449.9
+    },
+    "metricLabel": "3,19,36,61,300 shares x Rs994.00 (NSE close, 4-Nov-2026)",
+    "note": "Marked to the update-date close (was Rs959.40 on 30-Sep-2026). Before the Rs5,800 cr of warrants approved by the Bajaj Finance board on 1-Oct-2026 (cash out, shares in at issue price: value-neutral before the discount)."
+   },
+   {
+    "name": "Bajaj General Insurance: 77.33% at audited fair value",
+    "adj": {
+     "base": 50019.8,
+     "bull": 50019.8,
+     "bear": 50019.8
+    },
+    "metricLabel": "100% = Rs66,609 cr (Bajaj Holdings' 18.10% at Rs12,056 cr, 31-Mar-2026) less the Rs1,925 cr dividend paid in Q1FY27",
+    "note": "Unlisted; level 3. Same value as in our Bajaj Holdings report."
+   },
+   {
+    "name": "Bajaj Life Insurance: 77.33% at audited fair value",
+    "adj": {
+     "base": 41875,
+     "bull": 41875,
+     "bear": 41875
+    },
+    "metricLabel": "100% = Rs54,151 cr (Bajaj Holdings' 18.10% at Rs9,801 cr, 31-Mar-2026); 2.14x Mar-26 embedded value",
+    "note": "Unlisted; level 3."
+   },
+   {
+    "name": "Holding company net assets (incl. emerging businesses at cost)",
+    "adj": {
+     "base": 7113.9,
+     "bull": 7113.9,
+     "bear": 7113.9
+    },
+    "metricLabel": "Standalone net worth Rs11,586 cr (30-Jun-2026) less cost of Bajaj Finance and the insurers Rs4,232 cr, less the Rs240 cr FY26 final dividend",
+    "note": "Surplus funds Rs3,321 cr; Health, Direct, AMC, Alternates at cost."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -79127.1,
+     "bull": -66633.4,
+     "bear": -133266.8
+    },
+    "metricLabel": "Discount x look-through value (base 19%, bull 16%, bear 32%)",
+    "note": "Median of Bajaj Finserv's own discount at 22 points, quarter-ends Jun-2021 to Jun-2026 plus 30-Sep-2026 (see Valuation)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Nine-tenths of the value is the listed Bajaj Finance stake and the two insurers. Every broker note we read (Motilal Oswal, ICICI Direct, Emkay, 1-Aug-2026) uses a sum of the parts with a 15-20% holding-company discount; so does our house holding-company rule."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on consolidated EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 27,
+      "bull": 30.5,
+      "bear": 24.5
+     },
+     "why": "Own median price to next-year EPS (after minorities) since Apr-2021, with the 25th and 75th percentiles as bear and bull. Rough: most of the profit is Bajaj Finance's, whose own multiple has halved since 2021."
+    }
+   ]
+  }
+ },
+ "_q2InterestWhy": "Revised Bajaj Finance interest (Rs35,257 / 45,026 / 55,638 cr) less ~Rs360-450 cr of inter-company elimination, as at initiation. Q2FY27: consolidated Rs8,483 cr vs Bajaj Finance Rs8,602 cr.",
+ "_q2TaxWhy": "Tax plus minorities, set so profit after minorities = Bajaj Finserv share of our revised Bajaj Finance attributable profit (Rs25,893 / 30,583 / 36,108 cr) at 50.6% in FY27E and 50.8% in FY28-29E (diluted by the Rs11,700 cr QIP, partly restored by the Rs5,800 cr of warrants Bajaj Finserv takes), plus the insurers, emerging businesses and holding company: -Rs400 cr in FY27E (H1FY27 -Rs399 cr: Q1 +Rs61 cr, Q2 -Rs460 cr), +Rs100 cr in FY28E and +Rs400 cr in FY29E (were 0 / 300 / 600), less ~Rs200 cr a year of lost treasury income on the warrant money from FY28E.",
+ "_q2ValWhy": "Q2FY27 update: method, discount (19% base, 16% bull, 32% bear) and the audited insurer values are unchanged; only the Bajaj Finance price moves to the 4-Nov-2026 close."
+}

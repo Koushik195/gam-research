@@ -11,10 +11,19 @@
 //     not FY26 or Dec-25; we restate those two so FY27E growth is measured on the base the company guides on ("double-digit
 //     growth to cross ₹15,000 cr"). FY25 and earlier were not restated by the company (FY26 growth is therefore ~1pp
 //     understated). The Sep-2026 quarter and balance-sheet columns in the 26-Nov fetch are dropped by the as-of freeze.
+// (3) Q2FY27 results update: ₹878.40 is the 3-Nov-2026 close from Screener's daily series (api/company/2014/chart, days=365,
+//     fetched 22-Dec-2026); inserted so a model as of 3-Nov prices on that day (the weekly series has no 3-Nov point). Points
+//     dated after an as-of are dropped by src/model.js as usual (BRITANNIA.patch.js precedent).
+const DAILY = [['2026-11-03', 878.4]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
 const FY26 = { sales: 13478, src: 'Q1FY27 deck slide 24 (4-Aug-2026)' };
 const Q3FY26 = { period: 'Dec 2025', sales: 3506, chartDate: '2025-12-31' };
 
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'MARICO.patch.js: Net Profit = Profit for EPS; FY26 and Dec-25 revenue restated (A&P netting). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

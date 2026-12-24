@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const { syncSotp } = require('./TVSMOTOR.sotp');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'TVSMOTOR', 'research');
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TVSMOTOR: model is past the initiation as-of; initiation.json and the SOTP multiples left unchanged (frozen text).'); process.exit(0); }
 const h = key => `i < 6 ? null : g('fin.${key}')[i]`; // statements start at FY21 (index 6 on fin.labels)
 const SRC = { co: 'Company filings, Screener.in (standalone), GAM Research', est: 'Company, Screener.in (standalone); GAM Research estimates (FY27-29E)', calls: 'TVS Motor results releases and earnings calls, GAM Research' };
 

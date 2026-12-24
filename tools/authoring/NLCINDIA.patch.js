@@ -12,9 +12,18 @@
 const fs = require('fs');
 const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'NLCINDIA', 'screener.json');
-const SHARES = 138.6637; // crore (1,38,66,36,609 shares of Rs10; AR FY26)
+const SHARES = 138.6637;
+// Q2FY27 results update: Rs241.47 is the 5-Nov-2026 close from Screener's daily series (api/company/2251/chart, days=365,
+// fetched 22-Dec-2026); inserted so a model as of 5-Nov prices on that day (the weekly series has no 5-Nov point).
+// Points after an as-of are dropped by src/model.js as usual (APOLLOHOSP.patch.js precedent).
+const DAILY = [['2026-11-05', 241.47]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+} // crore (1,38,66,36,609 shares of Rs10; AR FY26)
 
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'NLCINDIA.patch.js: Net Profit = Screener "Profit for EPS" (after non-controlling interests). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

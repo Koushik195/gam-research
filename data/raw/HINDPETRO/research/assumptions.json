@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-23",
  "_note": "GAM Research forecast drivers for Hindustan Petroleum (consolidated, ₹ crore). One segment, as reported: downstream petroleum (refining at Mumbai and Visakh + marketing of own, JV and bought-in product; tiny E&P and biofuel units included). Revenue = market sales volume × realisation; EBITDA = volume × EBITDA per tonne (the build in `dpBuild`, checked against the model in HINDPETRO.ctx.js). No minorities (all subsidiaries 100%). HRRL (74%), HMEL (48.99%) and MRPL (16.96%) are equity-accounted: their profits come through other income and their debt is not consolidated. Investments (₹28,012 cr at Mar-26 book) stay inside treasury (net debt); the SOTP marks MRPL and Oil India to the 30-Sep-2026 close less 20% and adds the ₹8,286 cr subordinated loan to HRRL (held in loans, not investments) in separate lines. Valued on a sum of the parts: EV/EBITDA on Sep-28E EBITDA.",
  "years": [
   "FY27E",
@@ -14,8 +14,8 @@
    "marginLabel": "EBITDA",
    "base": 441771,
    "growth": [
-    18.32,
-    -4.21,
+    23.6,
+    -6.27,
     4.03
    ],
    "revPct": [
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    0.70279,
-    4.64211,
-    4.80993
+    1.43638,
+    4.586,
+    4.75178
    ],
    "hist": {
     "driver": "dpRev",
@@ -34,7 +34,9 @@
     "adjEbitda": "dpEbitda"
    },
    "_why": "Revenue net of excise = market sales incl. exports × realisation (see dpBuild). Volume +2% in FY27E (Q1 13.1 MMT, +1% YoY: petrol +6.9%, diesel +8.7%, LPG −22% on supply curbs), +3% in FY28E and FY29E (FY22-26 +7% a year as Visakh expanded; demand now ~3-5%). Realisation +16% in FY27E: Q1 revenue was +27% YoY with Brent ~US$105/bbl (BOB); we assume crude eases through the year. −7% in FY28E as crude normalises, +1% in FY29E.",
-   "_marginWhy": "EBITDA per tonne sold (consolidated EBITDA ÷ market sales): ₹2,617 (FY22), −1,655 (FY23), 5,324 (FY24), 3,301 (FY25), 5,956 (FY26); average ₹3,109 with FY23, ₹4,300 without it. FY27E ₹700: Q1 EBITDA was −₹16,122 cr (−₹12,300/t) after >₹26,000 cr of marketing under-recoveries; Q2-Q4 need ~₹5,000/t as LPG losses fall (₹680/cylinder in June, ~₹490 in July) and July was 'materially better' (EBITDA ~₹3,700 cr for the year; MOSL ₹3,500 cr, PL −₹2,400 cr, BOB ₹14,078 cr). FY28E ₹4,300 = the FY22-26 average without the FY23 loss year: the Vizag residue upgrade (~US$2.5/bbl on 15 MMT, ~₹450/t of sales at full run) roughly offsets the risk of another policy squeeze. FY29E ₹4,500 as HRRL supply cuts third-party purchases."
+   "_marginWhy": "EBITDA per tonne sold (consolidated EBITDA ÷ market sales): ₹2,617 (FY22), −1,655 (FY23), 5,324 (FY24), 3,301 (FY25), 5,956 (FY26); average ₹3,109 with FY23, ₹4,300 without it. FY27E ₹700: Q1 EBITDA was −₹16,122 cr (−₹12,300/t) after >₹26,000 cr of marketing under-recoveries; Q2-Q4 need ~₹5,000/t as LPG losses fall (₹680/cylinder in June, ~₹490 in July) and July was 'materially better' (EBITDA ~₹3,700 cr for the year; MOSL ₹3,500 cr, PL −₹2,400 cr, BOB ₹14,078 cr). FY28E ₹4,300 = the FY22-26 average without the FY23 loss year: the Vizag residue upgrade (~US$2.5/bbl on 15 MMT, ~₹450/t of sales at full run) roughly offsets the risk of another policy squeeze. FY29E ₹4,500 as HRRL supply cuts third-party purchases.",
+   "_q2Why": "Q2FY27 (23-Oct-2026): market sales 12.73 MMT (+5.5% YoY), H1 25.85 MMT (+2.9%); H1 Screener revenue ₹2,74,991 cr (+30% YoY), so realisation ran ~+26%. FY27E volume +3% (was 2%: H2 +3% on 26.3 MMT); realisation +20% (was 16%: crude stays above US$100/bbl on the West Asia conflict, easing in H2 only). FY28E realisation −9% (was −7%) as crude normalises from the higher FY27 base; FY29E unchanged.",
+   "_q2MarginWhy": "Q2 EBITDA ₹9,048 cr = ₹7,100/t (record GRM US$32.15/bbl, marketing margins still \"suppressed\", LPG buffer +₹1,640 cr in the quarter to ₹18,049 cr). H1 EBITDA −₹7,074 cr. We assume H2 at ₹5,500/t (27.1 MMT → ₹14,900 cr): GRMs ease from the Q2 peak and retail prices stay frozen. FY27E EBITDA ₹7,840 cr = ₹1,480/t (was ₹700). FY28-29E ₹4,300/4,500 unchanged: one record-GRM quarter does not change the mid-cycle."
   }
  ],
  "dpBuild": {
@@ -46,17 +48,17 @@
    "ebitda": 30645
   },
   "volGrowth": [
-   2,
+   3,
    3,
    3
   ],
   "realGrowth": [
-   16,
-   -7,
+   20,
+   -9,
    1
   ],
   "ebitdaPerTonne": [
-   700,
+   1480,
    4300,
    4500
   ],
@@ -65,7 +67,8 @@
    26.5,
    26.8
   ],
-  "_throughputWhy": "Own refineries ran at 106% of 24.5 MMTPA in FY26 (26.04 MMT); Q1FY27 6.5 MMT; PL models ~26 MMT a year. The Vizag RUF changes the yield, not the crude run."
+  "_throughputWhy": "Own refineries ran at 106% of 24.5 MMTPA in FY26 (26.04 MMT); Q1FY27 6.5 MMT; PL models ~26 MMT a year. The Vizag RUF changes the yield, not the crude run.",
+  "_q2Why": "FY27E volume +3% (was 2%), realisation +20% (was 16%), EBITDA ₹1,480/t (was ₹700); FY28E realisation −9% (was −7%). See the segment notes."
  },
  "unallocated": [
   0,
@@ -94,15 +97,15 @@
  ],
  "_treasuryWhy": "HPCL is a net borrower (₹55,964 cr of borrowings and leases at Mar-26, ~₹72,600 cr gross at Jun-26), so interest income sits in the other-income build below.",
  "otherIncome": [
-  2600,
+  3400,
   2750,
   3200
  ],
  "_otherIncomeWhy": "Screener other income (incl. share of JV/associate profit): ₹2,731 cr FY21, 3,897 FY22, 3,942 FY23, 3,725 FY24, 2,072 FY25, 3,736 FY26; Q1FY27 ₹648 cr. FY26 build (AR note 60): interest income ₹1,719 cr (incl. the HRRL subordinated loan, G-secs, LPG and dealer receivables), share of JV/associate profit ₹1,493 cr (HMEL ₹1,717 cr PAT × 48.99%, MRPL ₹1,834 cr × 16.96%, others ₹365 cr), dividends and other ~₹524 cr. FY27E ₹2,600 cr (≈ Q1 × 4): interest ~₹1,500 cr, JV share ~₹500 cr (HRRL losses while it ramps up offset HMEL/MRPL's high cracks; Q1 JV share was only ₹29 cr), dividends and other ~₹600 cr. FY28E ₹2,750 cr, FY29E ₹3,200 cr as HRRL turns profitable.",
  "interest": [
-  3800,
-  3600,
-  3400
+  4400,
+  3900,
+  3500
  ],
  "_interestLabel": "Finance cost",
  "_interestWhy": "Finance cost ₹3,396 cr FY26 (₹3,365 cr FY25); Q1FY27 ₹818 cr while gross debt rose from ₹47,600 cr to ₹72,600 cr. FY27E ₹3,800 cr on higher average debt; falling to ₹3,400 cr as working capital normalises and management cuts leverage.",
@@ -248,5 +251,9 @@
     }
    ]
   }
- }
+ },
+ "_q2InterestWhy": "Q2 finance cost ₹1,259 cr (Q1 ₹818 cr); consolidated debt ₹68,855 cr at Sep-26 (standalone ₹65,458 cr vs ₹72,597 cr at June). H1 ₹2,077 cr + H2 ~₹2,300 cr → FY27E ₹4,400 cr (was 3,800); FY28E ₹3,900 cr (was 3,600), FY29E ₹3,500 cr (was 3,400) as working capital unwinds.",
+ "_q2OtherIncomeWhy": "Q2 other income ₹935 cr incl. ₹473 cr JV/associate share (HMEL, MRPL on high cracks; Q1 ₹29 cr); H1 ₹1,583 cr. FY27E ₹3,400 cr (was 2,600) with H2 ~₹900 cr a quarter; FY28-29E unchanged.",
+ "_q2TaxWhy": "FY27E PBT is still a small loss (H1 −₹11,350 cr; Q2 tax ₹3,195 cr, all deferred, against Q1's ₹5,905 cr credit), so 0% stays; 25.2% from FY28E.",
+ "_q2ValWhy": "23-Oct-2026: method, multiples (3.5x / bull 4x / bear 2x Sep-28E EV/EBITDA) and the listed-stake and HRRL-loan lines unchanged; one quarter later only the estimates change."
 }

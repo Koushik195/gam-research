@@ -1,0 +1,57 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "self": "ICICIGI",
+  "base": ["STARHEALTH", "GICRE", "SBILIFE"],
+  "nonLife": ["STARHEALTH", "GICRE"],
+  "life": ["SBILIFE"],
+  "strict": ["GICRE"],
+  "sens": ["NIACL", "GODIGIT", "NIVABUPA", "HDFCLIFE", "ICICILIFE", "LICI"],
+  "excluded": {
+   "NIACL": "trailing P/E 100-158x from Nov-2022 to Feb-2023, inside our window (FY22 trough EPS Rs1.18): set note",
+   "GODIGIT": "listed 23-May-2024; P/E above 100x into 2025",
+   "NIVABUPA": "listed 14-Nov-2024",
+   "HDFCLIFE": "trailing P/E above 100x for ~50 weeks of our window (to 129x in 2021, 102-105x in Jun/Jul-2023)",
+   "ICICILIFE": "trailing P/E above 100x for ~80 weeks of our window (up to 370x; COVID-claims trough)",
+   "LICI": "listed 17-May-2022; Screener's P/E series only from Feb-2023; state-owned"
+  },
+  "judgements": {
+   "STARHEALTH": "Listed 10-Dec-2021; Screener's P/E series starts 3-Feb-2023, so it covers the last 3.7 of our 5.5 years. The set note calls it 'sensitivity only' as a peer for NIACL/GICRE; we put it in the base because it is the set note's own third member once ICICI Lombard excludes itself (STARHEALTH's base was ICICI Lombard, GIC Re, SBI Life), and the thin-peer rule asks for at least three names. Its move is measured against its median over the part of our window it has.",
+   "SBILIFE": "One weekly print above 100x in our window (102.3x on 14-Jan-2022; 95-99x in the weeks around it) on steady EPS (Rs14.56 FY21, Rs15.05 FY22): a structurally high life-insurer multiple, not a trough. STARHEALTH found it usable from Jul-2022; we keep it and show the strict reading (GIC Re alone) as a sensitivity row."
+  },
+  "note": "Non-life set note at the top of tools/authoring/STARHEALTH.ctx.js. On our five-year window only GIC Re passes the test strictly among non-life names, so we use the note's own three-insurer core with ICICI Lombard swapped for Star Health; every narrower or wider reading is a sensitivity row."
+ },
+ "street": {
+  "brokers": [
+   { "broker": "Motilal Oswal", "rating": "Neutral", "tp": 1700, "method": "P/E", "multiple": "25x", "on": "FY28E EPS", "patFY27E": 2799, "patFY28E": 3448, "thesis": "Company update after the Digital Day: tech-led model; protection gap; risks from motor OD competition, conservative motor reserving and the proposed EoM framework. Cut from 28x / Rs1,960 (15-Jul).", "date": "2026-09-29", "src": "https://insights.dsij.in/markets/reports/report-details/icici-lombard-general-insurance-company-ltd/45609", "postQ1": true, "low": true },
+   { "broker": "Emkay Global", "rating": "Add", "tp": 1900, "method": "Residual earnings (EVA)", "multiple": "implies 29.3x FY28E P/E, 4.5x P/B", "on": "Jun-27E", "epsFY27E": 53.7, "epsFY28E": 64.8, "epsFY29E": 76.3, "thesis": "Worst underwriting quarter since the Delta wave; no TP tariff hike and fire price war; still among the best franchises. COR +1.1-1.8 pts, PAT -9-12%; a TP tariff hike, the NSE IPO and Ind AS could re-rate.", "date": "2026-07-16", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/b7609d7c_ICICIGI%20Q1FY27%20Result%20Update_Others.pdf", "postQ1": true },
+   { "broker": "HDFC Securities (HSIE)", "rating": "Buy", "tp": 2100, "method": null, "multiple": null, "on": null, "epsFY27E": 54.4, "epsFY28E": 70.8, "thesis": "Q1 one-offs; 13% NEP and PAT CAGR FY26-28E; COR 106% FY27E, 104% FY28E. Target cut from Rs2,210.", "date": "2026-07-16", "src": "https://hdfcsky.com/news/hsie-results-daily-16-july-2026-icici-lombard-general-insurance", "postQ1": true, "low": true },
+   { "broker": "Nuvama", "rating": "Reduce", "tp": 1660, "method": "P/E", "multiple": "25x", "on": "FY27E EPS", "thesis": "Downgrade: competitive pricing in commercial fire limits the capacity to absorb premium shocks. Target cut from Rs2,350.", "date": "2026-07-16", "src": "https://www.businesstoday.in/markets/stocks/story/icici-lombard-share-price-why-this-stock-fell-10-today-target-prices-543263-2026-07-16", "postQ1": true, "low": true },
+   { "broker": "Citi", "rating": "Sell", "tp": 1755, "method": null, "multiple": null, "on": null, "thesis": "Weak quarter; a multi-year de-rating cannot be ruled out (press summary). Target from Rs1,735.", "date": "2026-07-16", "src": "https://tradebrains.in/icici-group-stock-crashes-15-after-reporting-a-46-yoy-decline-in-net-profit/", "postQ1": true, "low": true },
+   { "broker": "Morgan Stanley", "rating": "Equal-weight", "tp": 1920, "method": null, "multiple": null, "on": null, "thesis": "Press summary only.", "date": "2026-07-16", "src": "https://tradebrains.in/icici-group-stock-crashes-15-after-reporting-a-46-yoy-decline-in-net-profit/", "postQ1": true, "low": true },
+   { "broker": "Macquarie", "rating": "Outperform", "tp": 2430, "method": null, "multiple": null, "on": null, "thesis": "Press summary only.", "date": "2026-07-16", "src": "https://tradebrains.in/icici-group-stock-crashes-15-after-reporting-a-46-yoy-decline-in-net-profit/", "postQ1": true, "low": true }
+  ],
+  "title": "The street turned cautious after Q1FY27: seven views from Sell to Outperform, median ₹1,900; the brokers that show a method use P/E (MOSL 25x FY28E, Nuvama 25x FY27E) or residual earnings (Emkay, ~29x FY28E)",
+  "consensusNote": "No dated consensus EPS on or before 30-Sep-2026 was found. A third-party page (S&P Global data, 26 analysts, mean target ~Rs2,120) is undated: not used."
+ },
+ "critiques": [
+  "Underwriting has not made money in any year since at least FY20 (underwriting result -Rs105 cr in FY20 to -Rs1,304 cr in FY22; combined ratio 102.8-108.8% every year since FY22); profit is investment income on the float (Rs4,825 cr in FY26 against an underwriting loss of Rs1,108 cr).",
+  "Motor TP is priced by the government, not the insurer: no tariff hike for several years while courts raise compensation (the 11-Jun-2026 ruling cost Rs165 cr of reserves in one quarter).",
+  "Commercial lines are in a price war: fire premium -32% in Q1FY27 as ICICI Lombard walked away from business, and two large fire losses still cost Rs63 cr.",
+  "Capital gains made up 30% of investment income in Q1FY26 and 16% in Q1FY27: profit swings with the equity market even on IGAAP (realised gains).",
+  "The proposed EoM framework could reset distributor payouts; health claims incidence has been elevated for two quarters (MOSL)."
+ ],
+ "gaps": [
+  "NSE's archive (nsearchives.nseindia.com) and the company's website did not answer automated requests; the Q1FY27 and Q4FY26 decks and results came from ICICI Bank's group results page (the same files as the exchange filings). The Q1FY27 and Q4FY26 call transcripts (NSE) could not be read: call commentary comes from MOSL's and Emkay's notes and Quartr's summary.",
+  "Ind AS timing for ICICI Lombard (deferred to FY28) is from Quartr's call summary, not the transcript; the Q1FY27 accounts themselves are IGAAP (auditors' report).",
+  "HSIE, Nuvama, Citi, Morgan Stanley and Macquarie come from press summaries; MOSL's 29-Sep note from a broker-report aggregator page (dsij.in); a JPMorgan 'Add, Rs1,900' in one summary looks like Emkay's call and is not used; Kotak's reported 'fair value Rs2,050' could not be opened (site refused).",
+  "Annual segment GDPI before FY26 was disclosed only as a mix chart that did not extract cleanly; segment loss ratios are FY25-Q1FY27 only.",
+  "The status at 30-Sep-2026 of the Rs1,901 cr GST order (Palghar) after the Bombay High Court's ad-interim stay (communicated 22-Jan-2026) was not found."
+ ],
+ "conflicts": [
+  "Combined ratio: 1/n basis 103.4% FY26 and 107.2% Q1FY27 (what we model) vs 'n' basis 102.4% and 106.1%.",
+  "Premium: GWP Rs30,618 cr (gross written, incl. reinsurance inward) vs GDPI Rs28,712 cr (direct only) in FY26. The engine grows GWP.",
+  "Net worth Mar-2026: company Rs16,847 cr (BVPS Rs337.94; MOSL balance sheet) vs Screener Rs16,633 cr. We start the forecast from the company figure.",
+  "Q1FY27 expense ratio: Emkay/MOSL commission 18.9% + opex 11.9% of NWP; the deck gives only the combined ratio."
+ ]
+}

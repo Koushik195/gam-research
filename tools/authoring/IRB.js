@@ -1,6 +1,9 @@
 // Authoring source for the IRB Infrastructure Developers initiating-coverage report (as of 30-Sep-2026, Q1FY27 basis). Consolidated.
 // Method note (street SOTP -> house P/B with SOTP cross-check; peer set): top of IRB.ctx.js. Part A (this file): reported financials.
 // Part B: IRB.research.js (part2-6). Usage: node tools/authoring/IRB.js
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/IRB.update-Q2FY27.js instead, and initiation.json is left as published.
+if (require.main === module && JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'IRB', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('IRB: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./IRB.ctx');
 const { fs, path, RD, C, SG, A, F, Q, n0, n1, n2, SH, price, mcap, b, cashPbt26 } = X;
 const f26 = C.fy26, f25 = C.fy25, q1 = C.q1fy27, B = C.balance26, SQ = SG.quarterly, SA = SG.annual;

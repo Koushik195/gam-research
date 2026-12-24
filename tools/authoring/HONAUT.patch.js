@@ -5,7 +5,16 @@
 // implied share count (profit / EPS 593.79) is 0.884151 cr; the Excel model rounds shares to four decimals (0.8842), which
 // moved Excel's target by Rs5. 525.03 / 593.79 = 0.8842 cr (88.42 lakh; actual 88.415 lakh), so the report and Excel agree.
 // In memory only (src/model.js applies patchRaw on every build); screener.json itself is never edited.
+// (3) Q2FY27 results update: daily closes from Screener's daily series (api/company/1366/chart, days=365, fetched 22-Dec-2026),
+// inserted so a model as of 28-Oct-2026 prices on that day (the weekly series has 23-Oct then 30-Oct). Points after an as-of
+// are dropped by src/model.js as usual (3MINDIA.patch.js precedent).
+const DAILY = [['2026-10-27', 31520], ['2026-10-28', 30595]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Dropped the 15-month Mar 2015 column from the annual tables.', fetchedAt: S.fetchedAt, droppedPeriods: [] };
   for (const tab of ['profit-loss', 'balance-sheet', 'cash-flow', 'ratios']) {

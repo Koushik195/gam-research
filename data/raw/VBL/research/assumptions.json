@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-02",
  "_note": "GAM Research forecast drivers for Varun Beverages (consolidated, Rs crore). VBL reports January-December, so forecast years are calendar years CY26E-CY28E (the engine labels actual years Dec21...Dec25 = CY21...CY25). Revenue = sales volume (unit cases; 1 case = 5.678 litres) x net revenue per case (all net revenue incl. snacks and other non-beverage sales, divided by beverage volume, as VBL reports it). Volume and revenue per case are the consolidated result of a two-line build (India = standalone; International = consolidated less standalone) in businessLines, checked in VBL.ctx.js. History is attributable to VBL's owners (Net Profit replaced by Profit for EPS; Sep-25 and Jun-26 quarters restored to as-reported, see tools/authoring/VBL.patch.js); the tax line also carries minorities. Valued on P/E, as most brokers that disclose a method do, on Sep-28E EPS = 1/4 CY27E + 3/4 CY28E (PLAYBOOK 7c, non-March year-ends).",
  "years": [
   "CY26E",
@@ -10,16 +10,16 @@
   "base": 1213100000,
   "label": "Sales volume (unit cases)",
   "growth": [
-   17.214,
-   10.333,
-   9.335
+   21.5,
+   11,
+   9.7
   ],
   "_why": "Consolidated volume from businessLines: India 839 mn cases in CY25 (+2.2%, the rain-hit year) growing 13% / 10% / 9%; International 374 mn (+23%) growing 26.7% / 11% / 10%. CY26 is half reported: H1CY26 volume 830 mn (+18%: India 607 mn +14.4%, International 223 mn +30% incl. Twizza from 18-Mar-2026)."
  },
  "revPerUnitGrowth": [
-  1.052,
-  1.461,
-  1.797
+  1.9,
+  1.6,
+  1.8
  ],
  "_revPerUnitWhy": "Net revenue per case from businessLines: India realisation -1.5% in CY26 (H1 -2.0%: 250ml-to-400ml upsizing at Rs20, selective Rs10 packs, Campa competition), +0.5% / +1.0% after; International +5% (H1 +7.9%: currency, snacks, mix), +3% / +3%. The mix shift to International (higher revenue per case, Rs191 vs Rs174 in CY25) adds to the consolidated figure.",
  "businessLines": {
@@ -28,13 +28,13 @@
    "baseVolumeMn": 839,
    "baseRevenue": 14557,
    "volumeGrowth": [
-    13,
+    16.3,
     10,
     9
    ],
    "realisationGrowth": [
-    -1.5,
-    0.5,
+    -1,
+    1,
     1
    ],
    "_why": "CY26 +13%: H1 +14.4% (Q1 +14.4%, Q2 +14.4%: April flat on early rain, March and May-June 20%+, July 20%+ per the 28-Jul call); we assume H2 +11% on a mixed base (Q3CY25 India flat, Q4CY25 +10.5%) and a weaker-than-expected late summer flagged by Kotak (10-Sep-2026). CY27-28 +10% / +9%: management says double digits for 5-10 years; Kotak models 9% / 9%; capacity is not a constraint (50% headroom over CY25 volume)."
@@ -43,9 +43,9 @@
    "baseVolumeMn": 374,
    "baseRevenue": 7128,
    "volumeGrowth": [
-    26.7,
-    11,
-    10
+    33.2,
+    13,
+    11
    ],
    "realisationGrowth": [
     5,
@@ -53,17 +53,18 @@
     3
    ],
    "_why": "CY26: H1 223 mn (+30%); H2 = H2CY25 202.5 mn x 1.12 (organic: mid-20s in Q2, all markets but Zambia growing) + ~24 mn from Twizza (11.8 mn in Q2CY26). CY27 +11% (Twizza's first quarter annualised plus ~9% organic), CY28 +10%. Crickley Dairy (SA, Rs160 cr revenue, approvals pending) and Devyani Food Industries Kenya (Rs300 cr, agreed 6-Jul-2026) are not in our numbers."
-  }
+  },
+  "_q3Why": "Updated with Q3CY26 (see _q3Why.volume). India beverage realisation +0.5% YoY in Q3 (first increase after 6-7 quarters of decline: dairy, Ad Rush, Evervess, calibrated discounting); CY26E India realisation -1% (was -1.5%), +1% in CY27-28 (was +0.5% / +1%)."
  },
  "ebitdaMargin": [
-  23,
-  23.2,
-  23.4
+  22.3,
+  22.4,
+  22.9
  ],
  "_marginWhy": "CY25 23.3% reported (23.4% on Screener's basis); guidance '21% and above' consolidated, India 22-23% (India actually ~26%). CY26: H1 25.8% reported; H2 19.1% vs 19.6% in H2CY25 because Twizza consolidates at lower margins (Q2 consolidated margin -76bp for this reason) and the higher-cost raw-material stock bought during the West Asia crisis flows through in Q3 ('the balance would come in Q3'). CY27-28 +20bp a year: Twizza integration (owned plants, solar, own fleet) and operating leverage on the four CY25 plants, offset by PET/crude-linked costs.",
  "capex": [
   3130,
-  2000,
+  1900,
   2500
  ],
  "_capexWhy": "CY26 Rs3,130 cr = Rs1,131 cr Twizza acquisition (inorganic capex, Q2CY26 presentation) + ~Rs2,000 cr organic: India 'less than Rs500-600 cr', market infrastructure (visi-coolers, glass, pallets, vehicles: ~Rs400 cr in H1 alone), South Africa brownfield and Kenya CSD line (CWIP Rs490 cr at Jun-26), Zimbabwe snacks plant (~Rs100 cr), start of the Carlsberg brewery in Africa. CY27 Rs2,000 cr, CY28 Rs2,500 cr as India capacity additions resume (CY23-25 capex was Rs2,700-3,800 cr a year; payback 3-4 years per management). The Twizza payment is routed through capex because the engine has no acquisition line.",
@@ -76,7 +77,7 @@
  ],
  "_treasuryWhy": "Applied by the engine to opening net cash (cash + investments - borrowings incl. leases) only when positive; at Dec-25 it was -Rs336 cr, so it adds nothing in CY26. 7% = yield on India surplus cash (term deposits and debt mutual funds).",
  "otherIncome": [
-  192,
+  300,
   110,
   115
  ],
@@ -112,14 +113,14 @@
   }
  },
  "interest": [
-  225,
-  230,
-  210
+  250,
+  255,
+  230
  ],
  "_interestLabel": "Finance cost (South African debt, working-capital lines and leases)",
  "_interestWhy": "CY25 Rs169.6 cr reported (Rs196 cr on Screener's basis), down from Rs450 cr after the QIP repaid India debt. H1CY26 Rs105.4 cr (Q2 Rs56.9 cr, +55.8% on Twizza debt; gross debt Rs2,941 cr ex-leases at Jun-26). H2 ~Rs60 cr a quarter: CY26E Rs225 cr; CY27E Rs230 cr (leases grow); CY28E Rs210 cr as South African debt is repaid.",
  "taxRate": [
-  23.8,
+  23,
   24,
   24
  ],
@@ -215,5 +216,15 @@
     }
    ]
   }
+ },
+ "_q3Why": {
+  "volume": "Q3CY26 (30-Oct-2026): volume 354.4 mn cases (+28.7%: India 217.7 mn +22.5%, International 136.7 mn +39.9% incl. 15.3 mn Twizza) vs our implied 318.5 mn. 9M CY26 1,189 mn (India 825, International 364). Q4E: India +15% (growth \"back\" since May, Sting recovering), International +25% (Twizza ~15 mn plus organic, plants sold out into the Nov-Jan southern-African season) gives CY26E India ~976 mn (+16%, was +13%), International ~498 mn (+33%, was +27%), consolidated ~1,474 mn (+21.5%, was +17.2%). CY27E India +10% (unchanged: high CY26 base, distribution push resumes), International +13% (was +11%: Twizza Jan-Mar annualisation, Kenya CSD, capacity adds in Morocco/Zimbabwe/DRC), CY28E +9% / +11%.",
+  "revPerUnit": "Net revenue per case 9M CY26 ~Rs183 (incl. non-beverage sales +72% YoY in Q3: preforms, caps, snacks) vs Rs178.8 in CY25. CY26E +1.9% (was +1.05%): India realisation turned positive, International realisation up (South Africa, currency), mix to International. CY27-28E +1.6% / +1.8% (was +1.46% / +1.80%): price-pack action expected if input costs stay high (Sting already 300ml to 250ml).",
+  "margin": "Q3CY26 EBITDA margin 21.6% (-140bp YoY) vs our implied 23.0%: gross margin -334bp to 53.1% (packaging ~300bp from post-war preform/film/closure/can prices, non-beverage sales ~100bp in India), sugar +16% offset by low/no-sugar mix (88% of India volume). Management: full crude impact now in the P&L, gross margin \"broadly\" troughed, more than half of the 3-4% gross-margin hit already mitigated. CY26E 22.3% (was 23.0%): 9M 24.3% on Screener basis, Q4E 13.8% (-140bp YoY, low season). CY27E 22.4% (was 23.2%): H1CY27 laps a pre-war-cost H1CY26 (no gross-margin impact then), partly offset by cost savings and price-pack; CY28E 22.9% (was 23.4%) as costs normalise. Not assumed: any industry price increase.",
+  "capex": "CY26 unchanged (\"capex is already over\"; Kenya Devyani business bought for US$32 mn under common control, accounted by pooling). CY27E Rs1,900 cr (was Rs2,000 cr): management guides ~Rs1,000 cr India (Suratgarh greenfield, visi-coolers, one PET line) plus US$90-100 mn international (South Africa, Zimbabwe, Morocco, DRC lines). KIVA Spirits (RTD/alcobev) not in our numbers.",
+  "otherIncome": "9M CY26 other income Rs269 cr (Screener; Q3 Rs120 cr, -18.8% YoY on stable currencies) + Q4E ~Rs30 cr = ~Rs300 cr (was Rs192 cr). CY27-28 unchanged (we do not forecast forex gains).",
+  "interest": "Finance cost Rs72 cr in Q3 (+53.5% YoY, Twizza acquisition debt); 9M Rs180 cr + Q4E ~Rs70 cr = Rs250 cr (was Rs225 cr). CY27-28E Rs255 / 230 cr (was 230 / 210).",
+  "tax": "Tax plus minorities 9M CY26 ~22.9% of PBT (Q3 tax rate 21%); CY26E 23.0% (was 23.8%).",
+  "valuation": "Method and multiple unchanged (31x P/E on Sep-28E EPS). The quarter changes the earnings path (more volume, lower margin), not the evidence on the multiple."
  }
 }

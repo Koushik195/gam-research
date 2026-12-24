@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "Gujarat Energy forecast drivers, standalone, Rs crore. Four segments (AR note 57) and unallocated costs; segment revenue = driver, EBITDA = driver x margin. City gas comes from the volume x Rs/scm build in 'cgdBuild' (checked in GUJENERGY.ctx.js). FY27E includes the reported June quarter. Multiples are written by GUJENERGY.val.js.",
  "years": [
   "FY27E",
@@ -13,38 +13,38 @@
    "margin": 6.17
   },
   "vol": [
-   10.06,
-   9.73,
+   9.96,
+   9.03,
    10.46
   ],
   "real": [
-   60.7,
+   66.3368,
    52,
    52
   ],
   "margin": [
+   4.9747,
    5.2,
-   5.6,
-   5.6
+   5.2
   ],
   "parts": {
    "morbi": [
-    3.1,
-    2.2,
+    2.97,
+    1.5,
     2.2
    ],
    "otherInd": [
-    2.1,
-    2.25,
+    2.2,
+    2.3,
     2.5
    ],
    "cng": [
-    3.85,
-    4.25,
+    3.81,
+    4.2,
     4.65
    ],
    "domestic": [
-    0.82,
+    0.8,
     0.85,
     0.92
    ],
@@ -54,7 +54,8 @@
     0.19
    ]
   },
-  "_why": "Volume (mmscmd): Q1FY27 12.34, then ~9.3 a quarter as Morbi falls back from 5.7 to ~2-3 (management: close to 3 in Q2, floor 1.8-2.0). FY28E 9.73: Morbi 2.2, other industry 2.25, CNG 4.25 (+~10%; management 12-13%), homes 0.85, shops 0.18. FY29E 10.46. Net revenue per scm: Q1FY27 Rs66.8 at crisis LNG prices; Rs60.7 for FY27E, Rs52 after (FY26 Rs47.8). EBITDA per scm: Q1FY27 Rs5.18, FY26 Rs6.17; guidance Rs5.5-6.5. We use Rs5.2 for FY27E and Rs5.6 after, near the low end, because we also count ~Rs1,150 cr of trading profit earned largely on the same gas."
+  "_why": "Volume (mmscmd): Q1FY27 12.34, then ~9.3 a quarter as Morbi falls back from 5.7 to ~2-3 (management: close to 3 in Q2, floor 1.8-2.0). FY28E 9.73: Morbi 2.2, other industry 2.25, CNG 4.25 (+~10%; management 12-13%), homes 0.85, shops 0.18. FY29E 10.46. Net revenue per scm: Q1FY27 Rs66.8 at crisis LNG prices; Rs60.7 for FY27E, Rs52 after (FY26 Rs47.8). EBITDA per scm: Q1FY27 Rs5.18, FY26 Rs6.17; guidance Rs5.5-6.5. We use Rs5.2 for FY27E and Rs5.6 after, near the low end, because we also count ~Rs1,150 cr of trading profit earned largely on the same gas.",
+  "_q2Why": "Revised 6-Nov-2026 after Q2FY27 (results 5-Nov-2026). Q2: 10.71 mmscmd (Morbi 3.8, other industry 2.25, CNG 3.67, homes 0.80, shops 0.19), Rs4.70 EBITDA/scm (Q1 5.18), net revenue Rs66.3/scm (Rs6,771 cr less ~Rs236 cr excise). At the 6-Nov call Morbi was ~1 mmscmd, below the 1.8-2.0 floor management gave in August, and city gas EBITDA guidance is now Rs5-6/scm (was Rs5.5-6.5; excluding other income). H2FY27E: Morbi 1.2, other industry 2.25, CNG 3.91 (+11% YoY, as in Q2), homes 0.84, shops 0.19 = 8.39 mmscmd at Rs66/scm (\"everything is elevated\") and Rs5.0/scm (bottom of the new range), so FY27E 9.96 mmscmd at Rs4.97/scm (was 10.06 at 5.2). FY28E: Morbi 1.5 (was 2.2): the Henry Hub LNG meant to win Morbi back (0.8 MTPA at $7-9 DES) arrives only from 2028; CNG 4.2 (+10%); 9.03 mmscmd (was 9.73). FY29E volume unchanged at 10.46 as the 2028 contracts start. EBITDA/scm FY28-29E Rs5.2 (was 5.6): near the low end of the new range, as at initiation (5.6 in a 5.5-6.5 range, because trading profit is earned on the same gas), plus ~Rs0.1 for the smaller share of low-margin Morbi gas."
  },
  "segments": [
   {
@@ -64,9 +65,9 @@
    "marginLabel": "EBITDA",
    "base": 15165.66,
    "growth": [
-    46.9665,
-    -17.1429,
-    7.5026
+    59.0176,
+    -28.9314,
+    15.8361
    ],
    "revPct": [
     100,
@@ -74,16 +75,17 @@
     100
    ],
    "marginPct": [
-    8.5667,
-    10.7692,
-    10.7692
+    7.4991,
+    10,
+    10
    ],
    "hist": {
     "driver": "cgdRev",
     "revenue": "cgdRev",
     "adjEbitda": "cgdEbitda"
    },
-   "_why": "See cgdBuild. EBITDA: Rs1,956 cr in FY26; ~Rs1,910 / 1,990 / 2,140 cr. MOSL FY28E Rs1,871 cr, PL Rs2,080 cr, BOBCAPS Rs2,259 cr (Jun-28E)."
+   "_why": "See cgdBuild. EBITDA: Rs1,956 cr in FY26; ~Rs1,910 / 1,990 / 2,140 cr. MOSL FY28E Rs1,871 cr, PL Rs2,080 cr, BOBCAPS Rs2,259 cr (Jun-28E).",
+   "_q2Why": "City gas EBITDA Rs1,808 / 1,714 / 1,985 cr (was 1,909 / 1,989 / 2,138): H1 Rs1,045 cr plus H2 at Rs5.0/scm; Rs5.2/scm after. See cgdBuild._q2Why."
   },
   {
    "key": "trd",
@@ -92,8 +94,8 @@
    "marginLabel": "EBITDA",
    "base": 8067.26,
    "growth": [
-    -9.1389,
-    7.558,
+    30.1557,
+    -24.9143,
     8.8914
    ],
    "revPct": [
@@ -102,16 +104,17 @@
     100
    ],
    "marginPct": [
-    17.7353,
-    14.5865,
-    13.9779
+    15.0476,
+    15.2207,
+    14.5603
    ],
    "hist": {
     "driver": "trdRev",
     "revenue": "trdRev",
     "adjEbitda": "trdEbitda"
    },
-   "_why": "External sales only; EBITDA covers all gas traded (10.2 mmscmd in FY26, most of it sold to our own city gas arm at a mark-up). FY26 EBITDA Rs1,335 cr. Company EBITDA also had one-offs: Rs216 cr of take-or-pay dues from GSPC LNG (ICICI Securities: shown outside the segments) and ~Rs50 cr of customs refund. Q1FY27 was Rs731 cr on crisis prices; we add ~Rs190 cr a quarter: Rs1,300 cr in FY27E, then Rs1,150 and Rs1,200 cr. Management says Rs1,100-1,200 cr a year on a conservative basis; more long-term LNG arrives from 2028."
+   "_why": "External sales only; EBITDA covers all gas traded (10.2 mmscmd in FY26, most of it sold to our own city gas arm at a mark-up). FY26 EBITDA Rs1,335 cr. Company EBITDA also had one-offs: Rs216 cr of take-or-pay dues from GSPC LNG (ICICI Securities: shown outside the segments) and ~Rs50 cr of customs refund. Q1FY27 was Rs731 cr on crisis prices; we add ~Rs190 cr a quarter: Rs1,300 cr in FY27E, then Rs1,150 and Rs1,200 cr. Management says Rs1,100-1,200 cr a year on a conservative basis; more long-term LNG arrives from 2028.",
+   "_q2Why": "Q2FY27 trading EBITDA Rs330 cr (4.3% of Rs7,615 cr gross trading revenue; Q1 Rs731 cr; H1 Rs1,061 cr) against ~Rs190 cr in our path. Qatar long-term volumes are under force majeure and ~50% of LNG was spot; management sticks to its 5-6% margin guidance (H1 ~7%), citing geopolitical uncertainty (6-Nov call). External sales 4.67 mmscmd, ~Rs3,000 cr (company revenue less segment revenue of city gas, E&P and wind). H2FY27E ~Rs260 cr a quarter (below Q2 and FY26's ~Rs334 cr average; about management's \"conservative\" Rs1,100-1,200 cr a year): FY27E Rs1,580 cr (was 1,300) on ~Rs10,500 cr of external sales (was 7,330). FY28E Rs1,200 cr (was 1,150) and FY29E Rs1,250 cr (was 1,200), the top of management's \"conservative\" Rs1,100-1,200 cr: the arm earned Rs330 cr even in a force-majeure quarter. External revenue FY28-29E unchanged."
   },
   {
    "key": "ep",
@@ -130,7 +133,7 @@
     100
    ],
    "marginPct": [
-    13.6364,
+    31.8182,
     15,
     15
    ],
@@ -139,7 +142,8 @@
     "revenue": "epRev",
     "adjEbitda": "epEbitda"
    },
-   "_why": "Small onshore fields. FY26 EBITDA Rs28 cr, Q1FY27 Rs3 cr; Rs15 cr a year."
+   "_why": "Small onshore fields. FY26 EBITDA Rs28 cr, Q1FY27 Rs3 cr; Rs15 cr a year.",
+   "_q2Why": "H1FY27 EBITDA Rs23 cr (Q2 Rs20 cr, which includes E&P other income per the presentation footnote); FY27E Rs35 cr (was 15); FY28-29E unchanged at Rs15 cr."
   },
   {
    "key": "wind",
@@ -171,9 +175,9 @@
   }
  ],
  "unallocated": [
-  175,
-  185,
-  195
+  160,
+  170,
+  180
  ],
  "_unallocLabel": "Central costs not allocated to a business",
  "_unallocWhy": "Sum of segments less Screener operating profit: Rs178 cr in FY26, Rs173 cr in FY25. (The annual report shows Rs213 cr because it counts Rs27 cr of bank charges and Rs8 cr of losses on asset sales; Screener puts those below EBITDA, in interest and other income.)",
@@ -183,7 +187,7 @@
   0
  ],
  "capex": [
-  1100,
+  1000,
   1100,
   1100
  ],
@@ -201,9 +205,9 @@
  ],
  "_treasuryWhy": "Other income is built below: the engine's 'treasury' includes the unlisted investments at book, which do not earn a yield.",
  "otherIncome": [
-  680,
-  690,
-  770
+  740,
+  790,
+  830
  ],
  "_otherIncomeWhy": "FY26 Rs621 cr before exceptional items: interest Rs428 cr, dividends Rs85 cr (Sabarmati Gas Rs80 cr), other Rs107 cr. FY27E: interest ~Rs470 cr (about 7% on ~Rs6,500 cr), dividends 85, other 125 (Q1FY27 total was Rs187 cr). FY28E 510 + 85 + 95; FY29E 585 + 90 + 95. The Rs900 cr tax refund is not included.",
  "interest": [
@@ -243,7 +247,7 @@
  "scenarios": {
   "bull": {
    "label": "Bull",
-   "narrative": "Propane stays dear, so Morbi keeps about 3 mmscmd on gas; CNG grows 12-13% a year as guided; city gas earns about ₹6.1 per scm and trading ~₹1,400 cr. The trading arm is valued at 7x (BOB Capital Markets) and city gas at its own median with no sector cut.",
+   "narrative": "Propane stays dear and the 2028 Henry Hub LNG wins Morbi back to about 3 mmscmd; CNG grows 12-13% a year as guided; city gas earns about ₹5.7 per scm and trading ~₹1,450 cr. The trading arm is valued at 7x (BOB Capital Markets) and city gas at its own median with no sector cut.",
    "segments": {
     "cgd": {
      "growthDelta": 3,
@@ -256,7 +260,7 @@
   },
   "bear": {
    "label": "Bear",
-   "narrative": "Morbi goes back to propane and new licence holders win CNG outlets; city gas earns ~₹4.9 per scm, trading ~₹900 cr as price gaps close. Multiples fall to the low end of the three-month range, and investments are worth 0.4x book.",
+   "narrative": "Morbi stays on propane and new licence holders win CNG outlets; city gas earns ~₹4.5 per scm, trading ~₹950 cr as price gaps close. Multiples fall to the low end of the three-month range, and investments are worth 0.4x book.",
    "segments": {
     "cgd": {
      "growthDelta": -4,
@@ -266,7 +270,8 @@
      "marginDelta": -3
     }
    }
-  }
+  },
+  "_q2Why": "Narratives restated on the revised base (city gas Rs5.2/scm, trading Rs1,200-1,250 cr); the margin and multiple deltas are unchanged."
  },
  "valuation": {
   "method": "sotp",
@@ -419,5 +424,9 @@
     }
    ]
   }
- }
+ },
+ "_unallocQ2Why": "Segment EBITDA less Screener operating profit: Rs39 cr in Q1FY27 and Rs38 cr in Q2FY27 (Rs77 cr in H1, ~Rs155 cr annualised, against Rs178 cr in FY26). We take Rs160 / 170 / 180 cr (was 175 / 185 / 195), leaving room for year-end items.",
+ "_otherIncomeQ2Why": "H1FY27 Rs409 cr (Q1 187, Q2 222). Q2 usually carries the annual dividends (~Rs85 cr, mostly Sabarmati Gas: Q2FY26 Rs210 cr vs Q1FY26 Rs125 cr), so H2 ~Rs165 cr a quarter: interest on Rs7,000-7,500 cr of cash and deposits (CFO, 6-Nov call) at ~7% plus small items. FY27E Rs740 cr (was 680). FY28E Rs790 cr (was 690) and FY29E Rs830 cr (was 770): the ~Rs900 cr tax refund expected before Mar-27 and retained cash raise average cash to ~Rs8,700 / 9,200 cr (interest ~Rs610 / 645 cr, dividends 85-90, other ~95). No use of the cash is assumed until the investment plan promised with Q3 results.",
+ "_interestQ2Note": "Unchanged at Rs60 / 60 / 62 cr. Quarterly finance cost (Q1 Rs9 cr, Q2 Rs10 cr) leaves out ~Rs27 cr a year of bank charges that the annual Screener figure includes (FY26: quarters ~Rs38 cr, year Rs65 cr).",
+ "_capexQ2Why": "H1FY27 capex Rs308 cr (Q2 Rs181 cr); management reiterated ~Rs1,000 cr for FY27 (was 1,100). CBG entry capped at ~Rs100 cr; FY28-29E unchanged."
 }

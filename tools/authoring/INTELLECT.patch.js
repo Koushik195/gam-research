@@ -8,14 +8,20 @@
 // (2) Cover market value on the shares outstanding at Jun-2026, the latest count published by 30-Sep-2026: 14,01,75,678
 //     (Q1FY27 investor presentation, 31-Jul-2026). ESOP allotments between July and September are not in it (a gap; under 0.2%
 //     a quarter on the FY26 pace of 8.25 lakh shares a year). Screener's Dec-2026 Market Cap is a later fact.
+// (3) Q2FY27 results update: Rs531.05 is the 2-Nov-2026 close from Screener's daily series (api/company/1199533/chart, days=365,
+//     fetched 22-Dec-2026); inserted so a model as of 2-Nov prices on that day (the weekly series has no 2-Nov point). Points dated
+//     after an as-of are dropped by src/model.js as usual (AIAENG.patch.js precedent).
 // Usage: node tools/authoring/INTELLECT.patch.js (prints the check).
 const fs = require('fs');
 const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'INTELLECT', 'screener.json');
 const SHARES_ASOF = 14.0176; // crore, outstanding at 30-Jun-2026
+const DAILY = [['2026-11-02', 531.05]];
 const NP_ATTRIB = { 'Mar 2026': 345.43, 'Mar 2025': 332.77 };
 
 function patchRaw(S) {
+  const P = S.charts?.price?.Price;
+  if (P) for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'INTELLECT.patch.js: FY25-FY26 Net Profit set to profit attributable to shareholders (AR FY26); Market Cap set to 14.0176 cr shares (Jun-2026) x Current Price. Originals below.', fetchedAt: S.fetchedAt, netProfit: {} };
   const top = S.topRatios || {}, num = s => Number(String(s || '').replace(/[^0-9.\-]/g, ''));

@@ -94,6 +94,9 @@ module.exports = { financials, capital, balance, ownershipBase, RD, A, ix, n0 };
 module.exports.statements = require('./NETWEB.partA2').statements;
 
 if (require.main === module) {
+  // The initiation text and multiples are frozen at 30-Sep-2026. Once the model rolls to a results-update date the update is
+  // written by tools/authoring/NETWEB.update-<Q>.js, and initiation.json / the derived multiples are left as published.
+  if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('NETWEB: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
   require('./NETWEB.val').syncMultiples();
   const B = require('./NETWEB.research');
   const report = { symbol: 'NETWEB', listing: 'NSE: NETWEB · BSE: 543945', date: '30 September 2026', rating: B.rating, analysts: 'GAM Research — IT Hardware & AI Infrastructure',

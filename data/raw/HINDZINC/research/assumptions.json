@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-21",
  "_note": "GAM Research forecast drivers for Hindustan Zinc (consolidated, Rs crore). Base year FY26 from Screener (consolidated; no minorities, 422.53 cr shares). Revenue and EBITDA come from the business-line build in `build` (tonnes x LME/LBMA x premium x INR/USD, less royalty and a net cash cost per tonne; tools/authoring/HINDZINC.build.js); HINDZINC.val.js writes the resulting revenue growth and EBITDA margin here, and HINDZINC.ctx.js checks the engine against the build. Valued on EV/EBITDA (Sep-28E), as most of the street does; the multiple is derived in HINDZINC.ctx.js and written here by HINDZINC.val.js.",
  "years": [
   "FY27E",
@@ -7,15 +7,15 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  37.364,
-  -7.354,
-  2.447
+  37.987,
+  -7.327,
+  2.446
  ],
  "_revenueWhy": "From the build: FY27E revenue ~Rs56,000 cr (+37%) on 880 kt zinc at LME US$3,725 (Q1 US$3,466; 30-Sep-2026 cash US$3,954, three-month US$3,842), 670 t silver at US$64/oz (Q1 US$73.2; ~US$61 on 30-Sep) and INR/USD 94.5; FY28E falls with our zinc (US$3,300) and silver (US$60) decks; FY29E grows with volume (Debari smelter from 2QFY29, tailings plant from 4QFY28).",
  "ebitdaMargin": [
-  58.816,
-  56.608,
-  55.416
+  60.721,
+  58.671,
+  57.537
  ],
  "_marginWhy": "From the build: royalty (zinc 14.5%, lead 21%, silver 10.2% of LME value: statutory 10% / 14.5% / 7% of the metal price on mined metal plus DMF and NMET, calibrated on FY26 and Q1FY27) and a net cash cost (all costs except royalty, less by-product revenue) of US$1,100 / 1,120 / 1,140 per tonne of zinc and lead (FY25 US$1,204, FY26 US$1,132, Q1FY27 US$1,083).",
  "capex": [
@@ -39,9 +39,9 @@
  ],
  "_otherIncomeWhy": "Non-treasury other income, built: 7% on the gross-up (gross cash funded by borrowings: Rs8,728 cr at Mar-26, Rs6,655 cr at Sep-26, falling as term loans are repaid) about Rs550 / 450 / 400 cr, plus ~Rs100 cr of other items. With treasury interest FY27E other income is ~Rs1,100 cr vs Rs1,099 cr in FY26 and Rs1,152 cr in the year to Jun-26.",
  "interest": [
-  550,
-  450,
-  450
+  420,
+  350,
+  350
  ],
  "_interestLabel": "Finance cost (term loans, commercial paper, leases)",
  "_interestWhy": "FY26 Rs881 cr; year to Jun-26 Rs602 cr (Screener); borrowings Rs8,728 cr at Mar-26 and Rs6,655 cr at Sep-26.",
@@ -84,12 +84,12 @@
    230
   ],
   "silverT": [
-   670,
+   680,
    690,
    720
   ],
   "zincUsd": [
-   3725,
+   3675,
    3300,
    3150
   ],
@@ -99,14 +99,14 @@
    1950
   ],
   "silverUsd": [
-   64,
+   65,
    60,
    60
   ],
   "fx": [
-   94.5,
-   94.5,
-   94.5
+   95,
+   95,
+   95
   ],
   "prem": {
    "zinc": 6,
@@ -119,16 +119,17 @@
    "silver": 10.2
   },
   "netCostUsd": [
-   1100,
-   1120,
-   1140
+   1000,
+   1020,
+   1040
   ],
   "otherRev": [
    5000,
    4500,
    4700
   ],
-  "_why": "FY27E: guidance 1,100 (±10) kt refined metal and 680 (±10) t silver; Q1 211 kt zinc, 47 kt lead, 149 t silver; Q4 typically 280-290 kt. FY28E: debottlenecking and hot acid leaching (+27 tpa silver). FY29E: Debari 250 ktpa smelter from 2QFY29 (half-year ramp, +55 kt) and the tailings plant (30-35 kt zinc at full rate). Prices: FY27E = Q1 actual, Q2 ~US$3,800 zinc / ~US$62 silver (July average zinc US$3,596; zinc reached US$4,037 on 9-Sep; silver fell ~8% in September to below US$61), H2 at the 30-Sep levels (zinc three-month US$3,842, silver ~US$61). FY28-29E: zinc fades to US$3,300 / 3,150 as mine supply returns (Wood Mackenzie in the company deck: CY27e ~US$3,180, CY28e ~US$3,040; street decks US$3,000-3,050); silver held at ~US$60 (spot; IIFL US$60); lead flat at US$1,950 (US$1,930-1,970 for two years); INR/USD held at 94.5 (Q1FY27 94.58; HINDALCO uses the same). Other revenue (acid, by-products, concentrate, wind): Rs1,518 cr in Q1 (Rs315 cr of old concentrate); acid prices normalise."
+  "_why": "FY27E: guidance 1,100 (±10) kt refined metal and 680 (±10) t silver; Q1 211 kt zinc, 47 kt lead, 149 t silver; Q4 typically 280-290 kt. FY28E: debottlenecking and hot acid leaching (+27 tpa silver). FY29E: Debari 250 ktpa smelter from 2QFY29 (half-year ramp, +55 kt) and the tailings plant (30-35 kt zinc at full rate). Prices: FY27E = Q1 actual, Q2 ~US$3,800 zinc / ~US$62 silver (July average zinc US$3,596; zinc reached US$4,037 on 9-Sep; silver fell ~8% in September to below US$61), H2 at the 30-Sep levels (zinc three-month US$3,842, silver ~US$61). FY28-29E: zinc fades to US$3,300 / 3,150 as mine supply returns (Wood Mackenzie in the company deck: CY27e ~US$3,180, CY28e ~US$3,040; street decks US$3,000-3,050); silver held at ~US$60 (spot; IIFL US$60); lead flat at US$1,950 (US$1,930-1,970 for two years); INR/USD held at 94.5 (Q1FY27 94.58; HINDALCO uses the same). Other revenue (acid, by-products, concentrate, wind): Rs1,518 cr in Q1 (Rs315 cr of old concentrate); acid prices normalise.",
+  "_q2Why": "Q2FY27 update (21-Oct-2026): FY27E zinc US$3,675 = Q1 US$3,466, Q2 ~US$3,800 (implied by zinc revenue Rs8,224 cr on 212 kt refined zinc) and H2 at ~US$3,700 (zinc futures held above US$3,700 on 20-Oct after a two-month low of US$3,665 on 16-Oct); FY28-29E unchanged (Nuvama US$3,200 for FY28E). Silver FY27E US$65 (Q1 US$73.2, Q2 ~US$67 implied by Rs4,111 cr on 173 t, H2 US$60); FY28-29E held at US$60 (Jefferies cut its silver deck). Silver volume 680 t (H1 322 t; guidance 680-700 t). INR/USD 95 (rupee ~95.8 in Q2). Net cash cost cut by US$100/t: FY27 zinc COP guidance lowered to US$825-850/t from US$975-1,000/t; Q2 COP US$703/t ex-royalty (-29% YoY). Refined metal guidance of ~1.1 mt reiterated, so zinc and lead volumes are unchanged."
  },
  "dcf": {
   "rf": 6.5,
@@ -213,5 +214,8 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "Revised in the Q2FY27 update from the build: FY27E revenue ~Rs56,400 cr (was 56,100): higher silver price and volume and a weaker rupee offset a lower zinc deck; FY28-29E +0.5% (rupee).",
+ "_q2MarginWhy": "Revised in the Q2FY27 update: net cash cost US$1,000 / 1,020 / 1,040 per tonne (was 1,100 / 1,120 / 1,140) after the COP guidance cut; EBITDA margin up ~190-210 bp. FY27E EBITDA Rs34,200 cr implies H2 ~Rs8,450 cr a quarter vs Q2 Rs9,248 cr, as silver is assumed at US$60.",
+ "_q2InterestWhy": "Q2FY27 finance cost Rs88 cr (Q1 Rs132 cr) as borrowings fell to Rs6,171 cr; FY27E Rs420 cr (was 550), FY28-29E Rs350 cr."
 }

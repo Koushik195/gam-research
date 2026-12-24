@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "GAM Research forecast drivers for Britannia Industries (consolidated, ₹ crore; FY = April-March). One reported segment ('Foods'), so the engine runs one revenue-growth path and one EBITDA-margin path; the domestic vs international build sits in `businessLines` and BRITANNIA.ctx.js checks it sums to model revenue. EBITDA is on Screener's basis, which deducts the share of the Bel JV's loss (FY26 −₹30 cr; company 'EBITDA' ₹3,544 cr vs Screener ₹3,514 cr). Net profit is attributable profit (BRITANNIA.patch.js). Other income = treasury yield x opening earning treasury + recurring items (built in BRITANNIA.ctx.js, see `_otherIncomeWhy`). Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -7,7 +7,7 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  10,
+  11.7,
   10,
   9.5
  ],
@@ -20,21 +20,22 @@
   },
   "growth": {
    "domestic": [
-    10.4,
+    12,
     10.05,
     9.5
    ],
    "international": [
-    3,
+    7,
     9,
     10
    ]
-  }
+  },
+  "_q2Why": "Q2FY27: international rebounded to mid-teens growth after a flat Q1 (West Asia), so FY27E +7% (was +3%); domestic +12.0% (was +10.4%) so the two sum to the +11.7% total."
  },
  "ebitdaMargin": [
   17.6,
-  18.3,
-  18.6
+  18.1,
+  18.5
  ],
  "_marginWhy": "Screener basis (after the JV loss). FY24 18.9%, FY25 17.7%, FY26 18.3%; Q1FY27 16.8% (gross margin 41.5%, +120bp YoY on palm-oil and wheat covers). FY27E 17.6%: H1FY26 margins (19.6% in Q2, 19.7% in Q3) were flattered by phantom-option write-backs and peak gross margin; palm oil (+20%, ~₹140/kg), sugar (+₹7/kg in Jul-Aug), milk, laminates and LPG/PNG (~1.5x February) are up and only half was recovered in Q1; advertising grows ahead of sales after FY25's cut (₹694 cr FY24, ₹560 cr FY25, ₹777 cr FY26). FY28E 18.3% (back to the FY26 level) and FY29E 18.6%: price catches up with costs (management: inflation 'at some time will definitely correct'), operating leverage, croissant and premium mix at or above company margin; we hold advertising near 4% of revenue. Management aims to keep margins in a healthy band while investing (Q4FY26 and Q1FY27 calls). Street (company basis, ~0.15pp above ours): PL 17.9/18.6%, Emkay 18.5/19.0/19.1%, BOBCAPS 18.2/18.7%, Motilal Oswal 19-19.5%.",
  "capex": [
@@ -62,9 +63,9 @@
  ],
  "_otherIncomeWhy": "The engine applies the yield to NET treasury (₹2,709 cr) but Britannia earns it on GROSS earning treasury (₹3,559 cr at Mar-26) and pays interest on its ₹1,380 cr of debt separately (interest line). Add-back = yield x (borrowings ₹1,380 cr − non-earning items inside investments/cash ₹530.5 cr: JV ₹453.5 cr, equity ₹9.8 cr, earmarked balances ₹67.1 cr) = yield x ₹849.5 cr = ₹53 cr (FY27E) / ₹51 cr; plus recurring other receipts ~₹10 cr (₹7.9 / 9.2 / 10.2 cr in FY24-26). Left out: gains on asset sales (₹1.0 cr) and FX (nil in FY26). FY27E total ~₹233 cr vs ₹224 cr in FY26, ₹227 cr in the twelve months to Jun-26 and ₹61 cr in Q1FY27; net of the ₹95 cr borrowing cost, treasury adds ~₹138 cr. Debt is held flat (no repayment schedule disclosed beyond '~2 years average maturity').",
  "interest": [
-  95,
-  95,
-  95
+  120,
+  110,
+  110
  ],
  "_interestLabel": "Finance cost (bank term loans, working-capital lines, leases)",
  "_interestWhy": "FY26 ₹112.76 cr (interest on borrowings ₹108.91 cr ≈ 8.4% of average debt; leases ₹0.84 cr); Q1FY27 ₹23 cr (₹92 cr annualised) as costlier overseas loans and FY25-26 repayments rolled off. Debt held at ~₹1,380 cr.",
@@ -162,5 +163,8 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 update (6-Nov-2026): FY27E raised from +10.0% to +11.7%. Q2 revenue ₹5,598 cr (+15.6% YoY; net sales ₹5,542 cr +16.6%) on ~13% volume and 3.5% price; H1 ₹10,598 cr (+12.0%). We assume Q3 +12% and Q4 +11% YoY (further price increases 'in the works' are partly grammage cuts, which trim tonnage; the GST-transition base effect is behind us, worth 1.5-2% of Q2 growth per management). FY28E +10% and FY29E +9.5% unchanged: price annualises but volume normalises.",
+ "_q2Why_margin": "Q2FY27 update: FY27E kept at 17.6%. Q2 EBITDA margin 18.2% (Screener basis; company operating margin 17.0%) beat our ~17.9% implied path on operating leverage, but input costs rose again QoQ (flour +9%, palm oil +11%, laminates +7%; YoY palm +17%, milk +16%, laminates +18%, fuel +45%) and management says the 3.5% price increase 'has only covered part of it' and would not call a gross-margin bottom. H1 17.5%; we assume H2 ~17.6%. FY28E cut 20 bp to 18.1% and FY29E 10 bp to 18.5%: inflation 'is there to stay' and recovery through grammage takes 1.5-2 months per round.",
+ "_q2Why_interest": "Q2FY27 finance cost ₹36 cr (Q1 ₹23 cr) as borrowings rose to ₹2,616 cr at Sep-2026 (₹1,380 cr at Mar-2026, Screener half-year balance sheet) around the ₹2,180 cr final dividend paid in Q2. FY27E ₹120 cr (was ₹95 cr), ₹110 cr after as short-term lines roll off. The engine's opening net treasury is unchanged (Mar-2026 balance sheet)."
 }

@@ -33,6 +33,7 @@ td.empty{text-align:center;padding:28px;color:var(--muted);cursor:default}
 <header class="site">
   <a class="brand" href="/"><img src="/assets/guardian-logo.png" alt=""><div><div class="name">GAM <b>Research</b></div><div class="tag">Company Intelligence · BSE-500</div></div></a>
   <a class="btn primary" href="/library" style="margin-left:auto">Coverage library: ratings &amp; changes →</a>
+  <a class="btn primary" href="/financials" style="margin-left:8px">Financials →</a>
   <a class="btn primary" href="/static/quarterly.html" style="margin-left:8px">Quarterly Movement →</a>
 </header>
 <main class="picker">
@@ -130,11 +131,11 @@ function render() {
   $('mix').innerHTML = mix.length ? mix.map(([r, n]) => `<b class="${r}">${n} ${r}</b>`).join(' · ') + ' ·' : '';
   controls();
   $('rows').innerHTML = rows.length ? rows.map((c, i) => `<tr onclick="location.href='/company/${encodeURIComponent(c.symbol)}/initiation'">
-    <td class="r muted">${i + 1}</td><td><b>${esc(c.name)}</b>${c.sector ? `<div class="muted sec">${esc(c.sector)} · ${c.size} cap</div>` : ''}</td><td class="muted">${esc(c.symbol)}</td><td class="r">${fmt(c['Mar Cap Rs.Cr.'])}</td><td class="r">${fmt(c['CMP Rs.'], 2)}</td>
-    <td class="r">${fmt(c['P/E'], 1)}</td><td class="r">${fmt(c['ROCE %'], 1)}</td>
+    <td class="r muted">${i + 1}</td><td><b>${esc(c.name)}</b>${c.sector ? `<div class="muted sec">${esc(c.sector)} · ${c.size} cap</div>` : ''}</td><td class="muted">${esc(c.symbol)}</td><td class="r">${fmt(c['Mar Cap Rs.Cr.'])}</td><td class="r"${c.priceDate ? ` title="${esc(c.priceSource || 'NSE')} close of ${dt(c.priceDate)}"` : ''}>${fmt(c['CMP Rs.'], 2)}</td>
+    <td class="r"${c.peLoss ? ' title="Loss over the last four reported quarters"' : ''}>${c.peLoss ? 'n.m.' : fmt(c['P/E'], 1)}${c['P/B'] != null ? `<div class="muted sec" title="Price ÷ book value per share">P/B ${fmt(c['P/B'], 2)}x</div>` : ''}</td><td class="r">${fmt(c['ROCE %'], 1)}</td>
     <td class="r ${sign(c['Qtr Sales Var %'])}">${fmt(c['Qtr Sales Var %'], 1)}</td><td class="r ${sign(c['Qtr Profit Var %'])}">${fmt(c['Qtr Profit Var %'], 1)}</td>
     <td>${c.rating ? `<span class="rate ${c.rating}">${c.rating}</span>` : c.researched ? '<span class="chip gold">Report ready</span>' : '<span class="chip ghost">Not yet covered</span>'}</td>
-    <td class="r">${fmt(c.tp)}</td>
+    <td class="r"${c.restated ? ` title="₹${fmt(c.restated.publishedTp)} as published, restated for the ${esc(c.restated.why)}"` : ''}>${fmt(c.tp)}${c.restated ? '<div class="muted sec">restated</div>' : ''}</td>
     <td class="r ${sign(c.upside)}"${c.upPrice ? ` title="To the ₹${fmt(c.tp)} target from the ₹${fmt(c.upPrice, 2)} close of ${dt(c.upDate)}"` : ''}>${c.upside == null ? '–' : (c.upside > 0 ? '+' : '') + fmt(c.upside, 1) + '%'}</td></tr>`).join('')
     : `<tr><td colspan="12" class="empty">No companies match these filters. <a href="#" onclick="clearAll();return false">Clear filters</a></td></tr>`;
   saveHash();
@@ -164,11 +165,11 @@ Promise.all([
   const st = Object.fromEntries((cov?.companies || []).filter(c => c.status).map(c => [c.symbol, c.status]));
   all = u.companies.map(c => {
     const t = tags?.tags?.[c.symbol], s = st[c.symbol];
-    return { ...c, sector: t?.sector || null, size: t?.size || null, tp: s?.tp ?? null, upside: s?.upside ?? null, upPrice: s?.price ?? null, upDate: s?.priceDate ?? null };
+    return { ...c, sector: t?.sector || null, size: t?.size || null, tp: s?.tp ?? null, restated: s?.restated ?? null, upside: s?.upside ?? null, upPrice: s?.price ?? null, upDate: s?.priceDate ?? null };
   });
-  const pd = Object.values(st).map(s => s.priceDate).filter(Boolean).sort().at(-1);
+  const pd = u.prices?.date || Object.values(st).map(s => s.priceDate).filter(Boolean).sort().at(-1);
   if (pd) $('upHead').title = `Upside from the close of ${dt(pd)} to our 12-month target`;
-  $('fnote').textContent = [pd && `Upside is to our 12-month target from the close of ${dt(pd)}.`,
+  $('fnote').textContent = [pd && `Prices are exchange closing prices of ${dt(pd)} (NSE; BSE for BSE-only companies). Market cap = price × shares. P/E = price ÷ EPS of the last four reported quarters (n.m. = a loss); lenders also show P/B = price ÷ book value per share. Quarter growth is the latest reported quarter against the same quarter a year earlier. Upside is to our 12-month target, which changes only when we publish (targets are restated per share after a bonus or split).`,
     tags && 'Size is the market-cap rank in the BSE-500 list: 1–100 large, 101–250 mid, 251 on small.',
     'Filters are kept in the page address, so a filtered view can be bookmarked or shared.'].filter(Boolean).join(' ');
   if (!tags) { $('fSector').closest('.grp').style.display = 'none'; $('fSize').closest('.grp').style.display = 'none'; }

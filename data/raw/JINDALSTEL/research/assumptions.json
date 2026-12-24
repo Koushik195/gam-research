@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-26",
  "_note": "GAM Research forecast drivers for Jindal Steel (consolidated, Rs crore). One segment: steel (Angul 12 MTPA and Raigarh 3.6 MTPA crude steel, the Patratu bar and wire-rod mill, plus small coal mining in Mozambique and South Africa). Jindal Power left the group in FY23 (sold to promoter-group Worldone) and the Oman plant in FY23, so the business is steel only. Segment revenue = consolidated steel sales volume x revenue per tonne and EBITDA = volume x EBITDA per tonne (the build in `steelBuild`, checked against the model in JINDALSTEL.ctx.js). Screener's operating profit equals the company's adjusted EBITDA plus one-off FX; we forecast no FX, so `unallocated` is nil. Minorities are negligible in profit (FY26: -Rs6.5 cr), so no patch is needed; the Rs942 cr of minority interests in the balance sheet is deducted at book in the valuation. Valued on a sum of the parts with one operating part: EV/EBITDA on Sep-28E EBITDA, less net debt at Sep-27E and minorities.",
  "years": [
   "FY27E",
@@ -14,9 +14,9 @@
    "marginLabel": "EBITDA",
    "base": 53225,
    "growth": [
-    35.1339,
-    11.7831,
-    7.5249
+    31.5171,
+    11.7143,
+    7.0972
    ],
    "revPct": [
     100,
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    17.5182,
-    18.6567,
-    18.797
+    16.4286,
+    18.0147,
+    18.2836
    ],
    "hist": {
     "driver": "sales",
@@ -34,7 +34,9 @@
     "adjEbitda": "adjEbitda"
    },
    "_why": "Revenue = consolidated steel sales volume x revenue per tonne (see steelBuild). FY27E Rs71,925 cr (+35%): 10.5 MT (bottom of the 10.5-11.0 MT guidance, reaffirmed on 25-Jul-2026) at Rs68,500/t (Q1FY27 Rs69,426/t). FY28E Rs80,400 cr: 12.0 MT at Rs67,000/t. FY29E Rs86,450 cr: 13.0 MT at Rs66,500/t.",
-   "_marginWhy": "EBITDA per tonne (company adjusted basis; Screener basis before FY25): Rs20,365 (FY22 peak), 12,945 (FY23), 13,301 (FY24), 11,712 (FY25), 10,482 (FY26); quarterly Rs6,981 (Q3FY26 low) to Rs15,680 (Q1FY26); Q1FY27 Rs11,937 after a ~Rs2,000/t hit from the BOF relining shutdown. FY27E Rs12,000: Q2-Q4 at ~Rs12,000/t as the shutdown cost does not recur and the slurry pipeline (~Rs700/t) starts, against coking coal +US$12-15/t and weak longs in the monsoon; HRC reached Rs62,000/t ex-Mumbai in September (a four-year high). FY28E and FY29E Rs12,500: the FY23-FY26 average (~Rs12,100) plus part of the company-specific savings (slurry pipeline, ~50% captive coal, captive iron ore to ~40%, the Rs1,000/t cost programme, better use of the new Angul units), with spreads easing as the safeguard duty steps down (11.5% to Apr-2027, 11% to Apr-2028) and new industry capacity arrives. The street (post-Q1 notes) uses ~Rs13,300-16,900/t for FY28E; we give less credit to the savings."
+   "_marginWhy": "EBITDA per tonne (company adjusted basis; Screener basis before FY25): Rs20,365 (FY22 peak), 12,945 (FY23), 13,301 (FY24), 11,712 (FY25), 10,482 (FY26); quarterly Rs6,981 (Q3FY26 low) to Rs15,680 (Q1FY26); Q1FY27 Rs11,937 after a ~Rs2,000/t hit from the BOF relining shutdown. FY27E Rs12,000: Q2-Q4 at ~Rs12,000/t as the shutdown cost does not recur and the slurry pipeline (~Rs700/t) starts, against coking coal +US$12-15/t and weak longs in the monsoon; HRC reached Rs62,000/t ex-Mumbai in September (a four-year high). FY28E and FY29E Rs12,500: the FY23-FY26 average (~Rs12,100) plus part of the company-specific savings (slurry pipeline, ~50% captive coal, captive iron ore to ~40%, the Rs1,000/t cost programme, better use of the new Angul units), with spreads easing as the safeguard duty steps down (11.5% to Apr-2027, 11% to Apr-2028) and new industry capacity arrives. The street (post-Q1 notes) uses ~Rs13,300-16,900/t for FY28E; we give less credit to the savings.",
+   "_q2Why": "Q2FY27 (23-Oct-2026): sales 2.38 MT, revenue Rs16,679 cr (Rs70,080/t), adjusted EBITDA Rs2,504 cr (Rs10,529/t). H1FY27: 4.61 MT, Rs32,161 cr, Rs5,171 cr. Revenue now FY27E Rs70,000 cr (10.0 MT x Rs70,000/t), FY28E Rs78,200 cr (11.5 MT x Rs68,000/t), FY29E Rs83,750 cr (12.5 MT x Rs67,000/t).",
+   "_q2MarginWhy": "EBITDA per tonne FY27E Rs11,500 (was 12,000): H1 Rs11,217; H2 ~Rs11,750 as Q3 HRC/TMT (~Rs60,000/t at the call vs Rs51-52,000 at the start of Q2), the slurry pipeline (Rs700/t) and the end of monsoon costs offset coking coal +US$20-25/t in Q3. FY28E-29E Rs12,250 (was 12,500): coking coal is higher than we assumed; captive coal to 65-70% and the Rs1,000/t programme still help."
   }
  ],
  "steelBuild": {
@@ -46,23 +48,25 @@
    "adjEbitda": 9099
   },
   "volume": [
-   10.5,
-   12,
-   13
+   10,
+   11.5,
+   12.5
   ],
   "nsr": [
-   68500,
-   67000,
-   66500
+   70000,
+   68000,
+   67000
   ],
   "ebitdaPerTonne": [
-   12000,
-   12500,
-   12500
+   11500,
+   12250,
+   12250
   ],
   "_volWhy": "FY27E 10.5 MT = bottom of guidance (sales 10.5-11.0 MT, production 11.0-11.5 MT; Q4FY26 call 2-May-2026, reaffirmed 25-Jul-2026). Q1 sold 2.23 MT after a BOF relining shutdown (~0.3 MT of hot metal lost), so Q2-Q4 need ~2.76 MT a quarter vs 2.62 MT in Q4FY26; Angul BF-2 at ~11,000 t/day of a 13,000 t/day rating, to reach 12,000 by September and 13,000 by December (MD, 25-Jul-2026). FY28E 12.0 MT (+14%): BF-2 at full rating for a year and DRI-2 (2 MTPA) adding metallics; the MD's steps are 11.5 then 12.5-13 MT of crude steel from existing units against 15.6 MTPA of steelmaking capacity (short of metallics). FY29E 13.0 MT: bought-in scrap, DRI and HBI fill more of the steel shops; no new capacity assumed.",
   "_nsrWhy": "Revenue per tonne Rs61,319 in FY26, Rs61,901 in Q4FY26 and Rs69,426 in Q1FY27 (flats +Rs7,000/t and longs +Rs4,500/t QoQ; value-added share 66%). FY27E Rs68,500: HRC at a multi-year high in Aug-Sep 2026 against weaker longs in the monsoon. FY28E Rs67,000 (-2%) as prices ease from the high; FY29E Rs66,500.",
-  "_eptWhy": "See _marginWhy on the segment: Rs12,000 / 12,500 / 12,500 per tonne."
+  "_eptWhy": "See _marginWhy on the segment: Rs12,000 / 12,500 / 12,500 per tonne.",
+  "_q2VolWhy": "FY27E 10.0 MT (was 10.5): H1 sold 4.61 MT; the low end of guidance needs 9-9.5 lakh t a month in H2 (CFO, 23-Oct-2026), +28% on H1. The Angul blast furnace is at 10,500 t/day (Oct), 11,000 (Nov), 12,000 (Dec): about three months behind the 12,000-by-September path the MD gave on 25-Jul-2026. We model H2 5.39 MT (~2.7 MT a quarter, above the Q4FY26 record of 2.62 MT). FY28E 11.5 MT (was 12.0) and FY29E 12.5 MT (was 13.0): the furnace ramp and DRI-2 (June 2027) slip by a quarter.",
+  "_q2NsrWhy": "Revenue per tonne Rs70,080 in Q2 (Q1 Rs69,426) despite value-added share of 57% (66% in Q1): HRC Rs51,000 to 60,000/t and TMT Rs52,000 to 59,000/t through the quarter. FY27E Rs70,000 (was 68,500); FY28E Rs68,000 (was 67,000) and FY29E Rs67,000 (was 66,500) from the higher starting level."
  },
  "unallocated": [
   0,
@@ -77,7 +81,7 @@
   0
  ],
  "capex": [
-  8500,
+  7500,
   8000,
   8000
  ],
@@ -91,13 +95,13 @@
  ],
  "_treasuryWhy": "Jindal Steel is a net borrower (borrowings incl. leases Rs22,610 cr at Mar-26 against Rs4,142 cr of cash and bank balances and Rs3,168 cr of investments), so interest income is in the other-income line, not a yield on net cash.",
  "otherIncome": [
-  150,
+  100,
   150,
   150
  ],
  "_otherIncomeWhy": "Screener other income includes exceptional items (FY26 -Rs603 cr = Rs269 cr of normal other income less Rs872 cr exceptional, mainly the Rs834 cr Australian coal write-down). Normal other income: Rs76 cr FY24, Rs59 cr FY25, Rs269 cr FY26 (incl. ~Rs262 cr of fair-value gains), Rs19 cr in Q1FY27. We assume Rs150 cr a year (interest on ~Rs6,000 cr of liquidity, much of it netted in finance cost) and no exceptional items.",
  "interest": [
-  2200,
+  2250,
   2050,
   1950
  ],
@@ -235,5 +239,8 @@
     }
    ]
   }
- }
+ },
+ "_q2CapexWhy": "FY27E Rs7,500 cr (was 8,500): H1 spend Rs3,187 cr (Q2 Rs1,228 cr); guidance Rs7,500-10,000 cr; Rs8,000-9,000 cr of the Rs47,000 cr programme left.",
+ "_q2InterestWhy": "FY27E Rs2,250 cr (was 2,200): Q1 Rs548 cr, Q2 Rs566 cr. Net debt fell Rs1,141 cr in Q2 to Rs14,786 cr (1.51x), so FY28-29E unchanged.",
+ "_q2OtherIncomeWhy": "FY27E Rs100 cr (was 150): H1 Rs44 cr."
 }

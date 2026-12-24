@@ -14,7 +14,18 @@
 const FY = 'Mar 2024';
 const NEW = { Revenue: 3109, Interest: 950, Expenses: 820 };
 
+// Q2FY27 results update: ₹449.10 is the 12-Oct-2026 close from Screener's daily series (api/company/1951/chart/?q=Price&days=120,
+// fetched 22-Dec-2026); Screener's stored series is weekly. src/model.js drops points after the as-of date, so the 30-Sep-2026
+// initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-10-12', 449.1]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const T = S.tables['profit-loss'], i = T.periods.indexOf(FY);
   if (i < 0) throw new Error('POONAWALLA patch: no Mar 2024 column');

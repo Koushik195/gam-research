@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'PTCIL', 'research');
+// As-of guard (added with the Q2FY27 results update, 16-Nov-2026; TCS.js precedent): past the initiation date this script
+// must not rewrite the 30-Sep-2026 initiation text, nor let PTCIL.val.js overwrite the revised interest line and multiples.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('PTCIL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research' };
 
 const financials = {

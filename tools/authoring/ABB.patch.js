@@ -19,7 +19,18 @@
 const CY25Q = ['Mar 2025', 'Jun 2025', 'Sep 2025', 'Dec 2025'];
 const Q1GAIN = 1442; // Screener quarterly schedule "Exceptional items AT", Mar-2026 (= MOSL Q1CY26 reported less adjusted PAT, Rs14,417 mn)
 
+// Exact close for the Q3CY26 results-update date (Screener's stored series is weekly). Source: Screener daily chart API
+// (api/company/<id>/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops points after the as-of date, so the
+// 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-11-16', 6895]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const pl = S.tables['profit-loss'], q = S.tables.quarters;
   const keep = { note: 'CY25 rebuilt from the four restated quarters (continuing operations, ex-Robotics); Mar-2026 quarter shown before the Robotics sale; Tax %/payout realigned.', fetchedAt: S.fetchedAt, originalCY25: {}, originalQ1CY26: {} };

@@ -12,7 +12,18 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'LUPIN', 'screener.json');
 
 // In-memory version, applied by src/model.js on every build so a fresh Screener fetch cannot undo it.
+// Exact close for the Q2FY27 results-update date (Screener's stored series is weekly). Source: Screener daily chart API
+// (api/company/1924/chart/?q=Price&days=90&consolidated=true), fetched 22-Dec-2026: 5-Nov-2026 close Rs1,988.0.
+// src/model.js drops points after the as-of date, so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-11-05', 1988.0]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners, after minorities). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

@@ -31,7 +31,17 @@ const FILE = path.join(__dirname, '..', '..', 'data', 'raw', 'IPCALAB', 'screene
 const NCI = 1460.25, DTL = 244.86, DTA = 20.54, OFFSET = Math.round((NCI + DTL - DTA) * 100) / 100; // = 1684.57
 const r2 = v => Math.round(v * 100) / 100;
 
+// (3) Q2FY27 results update (6-Nov-2026): Screener's stored price series is weekly (30-Oct, then the 8-Nov muhurat session), so
+//     we add the daily closes around the results from Screener's daily series (api/company/1540/chart, days=365, fetched
+//     22-Dec-2026): 5-Nov Rs1,949.60 (results and call on 5-Nov), 6-Nov Rs1,941.80. Only matters for as-of dates after
+//     30-Sep; the initiation (frozen in public/frozen/IPCALAB.json) is untouched. As ASTRAL.patch.js.
+const DAILY = [['2026-11-05', 1949.6], ['2026-11-06', 1941.8]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!Array.isArray(P)) return;
+  for (const [d, c] of DAILY) if (!P.some(([x]) => x === d)) { const i = P.findIndex(([x]) => x > d); if (i < 0) P.push([d, c]); else P.splice(i, 0, [d, c]); }
+}
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit = Screener "Profit for EPS" (attributable to owners); Mar-26 Investments +NCI+net DTL, CWIP -same (working-capital workaround). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

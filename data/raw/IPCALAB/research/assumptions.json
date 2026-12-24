@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "GAM Research forecast drivers for Ipca Laboratories (consolidated, ₹ crore), as of 30-Sep-2026 on Q1FY27 results. Ipca owns 52.67% of Unichem Laboratories (listed; consolidated since the Sep-2023 open offer) and 58.88% of Trophic Wellness, so consolidated profit carries a non-controlling interest; the engine has no minority line, so the tax line carries tax plus minorities (built in `taxBuild`, as ZYDUSLIFE does) and the model's EPS is EPS to Ipca's shareholders, the basis the street values. Net Profit history is the attributable figure (IPCALAB.patch.js). One reportable segment (pharmaceuticals), so the engine runs on a single revenue-growth path; the business-line build (domestic formulations, export branded / generic / institutional formulations, APIs, subsidiaries net of inter-company sales) sits in `businessLines` and IPCALAB.ctx.js checks it sums to model revenue. Revenue and EBITDA are on Screener's basis (FY26 ₹9,599 cr and ₹1,990 cr; company revenue from operations ₹9,646 cr incl. ~₹47 cr of other operating revenue). Valued on P/E on Sep-28E EPS (the street's majority method: Motilal Oswal, Prabhudas Lilladher, Emkay, Choice, HDFC Securities, Sharekhan); EV/EBITDA (ICICI Direct's method) and a DCF are cross-checks.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  13.9447,
-  11.0489,
-  10.5539
+  14.8481,
+  10.9998,
+  10.5563
  ],
  "_revenueWhy": "Sum of the business-line build below on FY26 revenue of ₹9,599 cr (Screener basis). FY27E ₹10,938 cr (+13.9%): domestic formulations +12.5% (guidance 12-13%, Q1FY27 +12.6%: chronic +17.2%, acute +8.9% with anti-malarials −24%; ~5% volume, 4.5-5% price, ~2% new products), export branded formulations +13% (Q1 +16%; FY26 +14%; guided 12-13%), export generics +20% (Q1 +27%, Europe/UK +70%, US +8%; currency ~5pp of Q1 group growth), institutional anti-malarial tenders +5% to ~₹283 cr (guided ₹260-300 cr; Q1's +107% included ₹40 cr of March shipments), APIs +15% (Q1 +30%, Ratlam near full capacity, new capacity at Dewas and Wardha), subsidiaries net of inter-company sales +14% (Q1 +19%; Unichem guided +10% with its US sales of Ipca's own products growing faster, Q1 +27%). Management raised FY27 consolidated growth guidance to 14-16% on 14-Aug-2026; we sit at the bottom of it because Q1 carried ~5pp of currency and a one-off institutional catch-up. FY28-29E: domestic +11.5% / +11% (market ~10%, Ipca's chronic push), branded exports +12% / +11%, generics +14% / +12% (EU/UK registrations, 7-8 US launches a year across Ipca and Unichem), institutional +3%, APIs +10%, subsidiaries +10%.",
  "businessLines": {
@@ -24,41 +24,42 @@
   },
   "growth": {
    "domForm": [
-    12.5,
-    11.5,
+    14,
+    12,
     11
    ],
    "expBranded": [
-    13,
+    15,
     12,
     11
    ],
    "expGeneric": [
-    20,
+    25,
     14,
     12
    ],
    "expInstitutional": [
-    5,
-    3,
+    22.3,
+    -5,
     3
    ],
    "api": [
-    15,
+    12,
     10,
     10
    ],
    "subsidiaries": [
-    14,
+    12,
     10,
     10
    ]
-  }
+  },
+  "_q2Why": "Q2FY27 (5-Nov-2026 call): domestic formulations +14% (pain +16%, chronic ~20% vs IPM 17%), export formulations +32% (ROW branded +19%, generics ex-tenders +36%, institutional +45%), APIs +6% (export APIs down ~7%), subsidiaries’ aggregate revenue +4.5% (Unichem: freight-hit). Changes: domestic 12.5%→14% (H1 ~13.3%, Q2 +14%) (FY28E 11.5%→12%: management sees the ₹1,500 cr pain franchise growing 14-15% for 3-4 years); branded exports 13%→15% (H1 +22%, guidance 15-16%); generics 20%→25% (Europe +23%, US +31%, Canada +45%, South Africa +46% in Q2); institutional now ~₹330 cr in FY27 (management: ₹325-340 cr) and −5% in FY28E (\"it may come down also next year\"); APIs 15%→12% (Q2 +6%, export APIs down; H1 still double-digit after Q1 +30%; Pisgah to improve from FY28); subsidiaries 14%→12% (Q2 +4.5%, Q1 +19%)."
  },
  "ebitdaMargin": [
-  22.8,
-  23.6,
-  24.2
+  23.1,
+  23.8,
+  24.4
  ],
  "_marginWhy": "Screener basis (revenue less operating costs): FY26 20.7% (company 20.5% on revenue from operations), Q1FY27 24.0% on Screener's basis, 22.9% on the company's, which excludes a ₹31.7 cr foreign-exchange gain booked in other expenses. We do not forecast forex gains. FY27E 22.8% vs management's raised ~23% guidance (from 22%), because freight has risen 2-3x on some lanes and input costs rose from Feb-2026 (solvents +40-50%, packaging); management says sales growth will outrun material costs and the guidance includes logistics. The build: Ipca ex-Unichem ~25.5-26% (standalone 25.2% in FY26, 26.3% in Q1 ex-forex; management sees 30% in the medium term) and Unichem ~12.5% (guided 13% for FY27, 11% in Q1, 8% in FY26). FY28-29E +80bp / +60bp as Unichem moves toward mid-teens (Europe, Brazil, Ipca APIs replacing bought-in ones) and the chronic mix rises; still below management's 25-26% consolidated aspiration for FY29 because biosimilar trials will cost money. Each 1pp of margin is ~₹121 cr of FY28E EBITDA (~₹3.5 of EPS after tax and minorities).",
  "capex": [
@@ -87,16 +88,16 @@
  ],
  "_otherIncomeWhy": "Built from sourced parts (AR FY26 note 24; checked in IPCALAB.ctx.js). (1) Treasury income: FY26 ₹92.6 cr (bank interest ₹21.6 cr, other interest ₹10.1 cr, mutual-fund gains ₹33.5 cr realised and ₹27.4 cr unrealised) on ~₹1,180 cr of average cash, deposits and liquid funds (~7.9%). We apply 7.0% (below FY26's 7.9%, which was lifted by unrealised gains as rates fell) to average gross treasury on our path: ₹1,225 cr at Mar-26 (AR: cash ₹437 cr, bank ₹127 cr, liquid funds ₹633 cr, other investments ₹27 cr; of which Unichem ₹295 cr) (engine net cash plus gross debt and the minorities' cash kept inside Unichem/Trophic, less the ₹184 cr of equity-accounted stakes) = ₹85 / 106 / 175 cr. (2) Recurring miscellaneous income, royalty and asset-sale profits ₹12 cr (FY26 ₹16.5 cr, FY25 ₹11.1 cr). (3) Share of JV and associates (Lyka Labs, Krebs until its merger) −₹5 cr (FY26 −₹7.6 cr, FY25 −₹2.3 cr; Screener counts it in other income). Not forecast: the FY26 one-offs (₹60.0 cr gain on deconsolidating Bayshore, ₹5.3 cr on selling a business), forex gains (booked in other expenses) and exceptional items. Total ₹92 / 113 / 182 cr vs FY26 ₹101 cr on the same basis (₹174.5 cr reported less ₹65.4 cr of one-offs, less ₹7.6 cr of JV losses) and ₹167 cr in the twelve months to Jun-26 on Screener's basis (which includes the Bayshore gain); Q1FY27 ₹25.3 cr.",
  "interest": [
-  47,
+  45,
   41,
   38
  ],
  "_interestLabel": "Interest on borrowings (term loans being repaid), leases and other finance costs",
  "_interestWhy": "Built from the debt schedule (checked in IPCALAB.ctx.js). Consolidated borrowings were ₹704 cr at Mar-26 plus ₹105 cr of leases (AR FY26): Unichem ₹469 cr (mostly short-term working-capital lines; Screener UNICHEMLAB) and Ipca ₹235 cr of term loans, which fell to ~₹193 cr by Jun-26 and should be ~₹70 cr at Mar-27, repaid in FY28 (\"that loan is at much cheaper rate than current market rates\", Q1FY27 call). We hold Unichem's debt flat. Interest: Unichem ~₹30 cr a year (₹7-9 cr a quarter in FY26-Q1FY27); Ipca's term loans at ~6.5% (₹6.4 cr for Q2-Q4 FY27, ₹2.3 cr in FY28); Ipca's leases (₹73.8 cr) at 8.5%; other finance costs ₹1.5-2 cr. FY27E = Q1 actual ₹11.9 cr + nine months = ₹47 cr; FY28E ₹41 cr; FY29E ₹38 cr. FY26 was ₹75.9 cr (company), Q4FY26 ₹20.2 cr.",
  "taxRate": [
+  29.38,
   29.81,
-  30.17,
-  30.48
+  30.16
  ],
  "_taxWhy": "Tax plus minorities (engine workaround: no minority line). Built in `taxBuild`: tax at 26% of PBT (Q1FY27 26.1%; FY26 24.2% consolidated and 26.1% for Ipca standalone; Unichem pays little) plus the minorities' share of profit: 47.33% of Unichem's profit as consolidated and 41.12% of Trophic Wellness's, ₹80 / 103 / 129 cr (FY26 ₹42.7 cr, FY25 ₹47.6 cr, Q1FY27 ~₹21 cr). Engine rate = (26% x PBT + minorities) / PBT = 29.8% / 30.2% / 30.5%, written from the build by IPCALAB.mult.js. The model's profit and EPS are therefore to Ipca's shareholders.",
  "taxBuild": {
@@ -107,14 +108,14 @@
    26
   ],
   "minorities": [
-   80,
-   103,
-   129
+   73,
+   96,
+   122
   ],
   "unichemPat": [
-   130,
-   175,
-   225
+   115,
+   160,
+   210
   ],
   "unichemMinorityPct": 47.33,
   "trophicPat": [
@@ -123,7 +124,8 @@
    55
   ],
   "trophicMinorityPct": 41.12,
-  "_why": "Ipca owns 52.67% of Unichem and 58.88% of Trophic Wellness (AR FY26 BRSR list of subsidiaries and note on investments). Unichem's profit as consolidated by Ipca (after Ipca's fair-value adjustments from the 2023 acquisition, so below Unichem's own reported profit): ₹130 / 175 / 225 cr on revenue +10% a year and EBITDA margin 12.5% / 14% / 15% (guidance 13% for FY27; 11% in Q1FY27; mid-teens over the medium term per management and Emkay); Unichem's own Q1FY27 profit was ₹41 cr. Trophic Wellness (nutraceuticals, ~₹125 cr of sales, 'profit of almost around ₹40 crores plus', Q4FY26 call): ₹45 / 50 / 55 cr. Minorities = 47.33% x Unichem + 41.12% x Trophic = ₹80 / 103 / 129 cr (Q1FY27 run-rate ₹84 cr a year)."
+  "_why": "Ipca owns 52.67% of Unichem and 58.88% of Trophic Wellness (AR FY26 BRSR list of subsidiaries and note on investments). Unichem's profit as consolidated by Ipca (after Ipca's fair-value adjustments from the 2023 acquisition, so below Unichem's own reported profit): ₹130 / 175 / 225 cr on revenue +10% a year and EBITDA margin 12.5% / 14% / 15% (guidance 13% for FY27; 11% in Q1FY27; mid-teens over the medium term per management and Emkay); Unichem's own Q1FY27 profit was ₹41 cr. Trophic Wellness (nutraceuticals, ~₹125 cr of sales, 'profit of almost around ₹40 crores plus', Q4FY26 call): ₹45 / 50 / 55 cr. Minorities = 47.33% x Unichem + 41.12% x Trophic = ₹80 / 103 / 129 cr (Q1FY27 run-rate ₹84 cr a year).",
+  "_q2Why": "Unichem profit cut to ₹115 / 160 / 210 cr (was 130 / 175 / 225): Q2 EBITDA margin 11.3% (freight); management: 11-13% if freight and energy costs stay high. Minorities 73 / 96 / 122 cr."
  },
  "payout": [
   13,
@@ -214,5 +216,9 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "FY27E growth 14.8% (was 13.9%): H1FY27 revenue ₹5,698 cr was +17.1% YoY; our build implies ~+12% in H2 (on the quarterly basis) against tougher bases (institutional catch-up, H2FY26 freight shipments), at the bottom of management’s unchanged 14-16% guidance. FY28-29E 11.0% / 10.6%.",
+ "_q2MarginWhy": "Raised 30 / 20 / 20 bp. Q2FY27 EBITDA margin 23.1% on Screener basis (company 22.97%, +129 bp YoY) despite ~₹30 cr of extra freight at Unichem (air shipments ~25% of volume vs 5-6%); H1 23.6% on Screener basis. Standalone margin 26.6% (+114 bp). Management keeps FY27 consolidated guidance at 22-23% (company basis) and sees +100-125 bp a year for 2-3 years (standalone +150 bp); we stay below that path (+70 / +60 bp) because Unichem may hold at 11-13% while freight and energy stay high.",
+ "_q2InterestWhy": "FY27E ₹47→45 cr: Q2 interest ₹12.6 cr; only ~₹155 cr of rupee term loans left, ~₹70-75 cr by March 2027; management expects the run-rate to decline in H2.",
+ "_q2TaxWhy": "Engine rate re-derived: (26% x PBT + minorities 73 / 96 / 122) / PBT = 29.38 / 29.81 / 30.16%. Q2FY27 reported tax 28.4% of PBT (after a ₹24.3 cr exceptional provision); minorities fall with the Unichem cut."
 }

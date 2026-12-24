@@ -7,6 +7,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'INDUSTOWER', 'research');
+// As-of guard (as in TCS.js): after a results update moves assumptions.asOf, neither re-derive the multiples/payouts nor rewrite the frozen 30-Sep text.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('INDUSTOWER: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const MODEL = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'INDUSTOWER.json'), 'utf8')), MOD = MODEL.annual, FE = MODEL.forecast.F.ebitda;
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8')).annual;

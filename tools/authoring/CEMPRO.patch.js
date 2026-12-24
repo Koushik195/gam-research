@@ -22,10 +22,19 @@
 //    the 17,17,87,584 shares outstanding on 30-Sep-2026 (so the engine gives about Rs20,480 cr) and Book Value on the Mar-2026
 //    balance sheet (Rs2,399.59 cr / 17.18 cr = Rs140). Screener's 'cons' lines about the promoter holding falling last quarter
 //    and the price-to-book multiple, the concall links after Sep-2026 and the current announcements list are removed.
+// 5. QIP (added 23-Dec-2026 for the Q2FY27 results update). 1,26,35,379 shares were allotted at Rs1,108 on 19-Oct-2026
+//    (Rs1,400 cr; exchange filing 19-Oct-2026), taking the count to 18,44,22,963. The engine fixes shares at FY26 profit / EPS and
+//    has no share-issue line (WORK-SPLIT 23-Nov; ADANIENT.patch.js precedent), so for builds whose assumptions.asOf is on or after
+//    19-Oct-2026 FY26 EPS is restated pro forma on the post-QIP count (Rs598 cr / 18.44 cr = Rs32.43; reported Rs34.79) and Market
+//    Cap uses the post-QIP count. Book Value then = 30-Sep-2026 net worth (Rs2,619 cr, results of 5-Nov-2026) plus the QIP, over
+//    18.44 cr shares. Builds at the initiation as-of (30-Sep-2026) are unchanged. The QIP cash enters the forecast through the
+//    finance-cost and other-income drivers in assumptions.json (_q2InterestWhy), not the balance sheet.
 // Usage: node tools/authoring/CEMPRO.patch.js (prints the check).
 const fs = require('fs');
 const path = require('path');
 const FILE = path.join(__dirname, '..', '..', 'data', 'raw', 'CEMPRO', 'screener.json');
+const SH_PRE = 17.1787584, SH_POST = 18.4422963, QIP_DATE = '2026-10-19';
+const asOfNow = () => { try { return JSON.parse(fs.readFileSync(path.join(path.dirname(FILE), 'research', 'assumptions.json'), 'utf8')).asOf || ''; } catch (e) { return ''; } };
 const DROP = /^(Dec 201[0-9]|Mar 2019( 15m)?)$/;
 
 function patchRaw(S) {
@@ -52,7 +61,12 @@ function patchRaw(S) {
     T.periods = per;
   }
   const T0 = S.topRatios || {}, cur = parseFloat(String(T0['Current Price'] || '').replace(/[^0-9.]/g, ''));
-  if (cur > 0) { keep.original.topRatios = { 'Market Cap': T0['Market Cap'], 'Book Value': T0['Book Value'] }; T0['Market Cap'] = '₹ ' + Math.round(cur * 17.1787584).toLocaleString('en-IN') + ' Cr.'; T0['Book Value'] = '₹ 140'; }
+  const postQip = asOfNow() >= QIP_DATE;
+  if (cur > 0) { keep.original.topRatios = { 'Market Cap': T0['Market Cap'], 'Book Value': T0['Book Value'] }; T0['Market Cap'] = '₹ ' + Math.round(cur * (postQip ? SH_POST : SH_PRE)).toLocaleString('en-IN') + ' Cr.'; T0['Book Value'] = postQip ? '₹ ' + Math.round((2619 + 1400) / SH_POST) : '₹ 140'; }
+  if (postQip) { // item 5: FY26 EPS pro forma on the post-QIP share count
+    const j = R0['EPS in Rs'] ? S.tables['profit-loss'].periods.indexOf('Mar 2026') : -1;
+    if (j >= 0 && R0['Net Profit'][j] > 0) { keep.original['EPS in Rs (FY26)'] = R0['EPS in Rs'][j]; R0['EPS in Rs'][j] = Math.round(R0['Net Profit'][j] / SH_POST * 100) / 100; }
+  }
   if (Array.isArray(S.cons)) { keep.original.cons = S.cons.slice(); S.cons = S.cons.filter(c => !/Promoter holding has decreased|times its book value/.test(c)); }
   if (S.documents) {
     if (Array.isArray(S.documents.concalls)) S.documents.concalls = S.documents.concalls.filter(c => !/^(Oct|Nov|Dec) 2026$|20(2[7-9]|[3-9][0-9])$/.test(c.period || ''));

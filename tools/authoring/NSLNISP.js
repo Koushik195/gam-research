@@ -6,7 +6,10 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'NSLNISP', 'research');
-const MOD = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'NSLNISP.json'), 'utf8')).annual;
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/NSLNISP.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('NSLNISP: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
+const MOD =JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'NSLNISP.json'), 'utf8')).annual;
 const SRC = { co: 'Company filings, Screener.in (standalone), GAM Research' };
 const n0 = v => Math.round(v).toLocaleString('en-IN');
 const ix = fy => MOD.labels.indexOf(fy);

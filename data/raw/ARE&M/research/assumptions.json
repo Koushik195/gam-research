@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-03",
  "_note": "Standalone model (Amara Raja Energy & Mobility Ltd = the lead-acid business, lubes and a little lithium trading), the basis the street uses for the core (MOFSL, Nuvama, Anand Rathi, 360 ONE, ICICI Direct and Avendus value standalone FY28E EPS). The lithium-ion subsidiary ARACT and the other subsidiaries (ARCSPL recycling, ARPSL, ARBME) are valued separately in the sum of the parts. FY26 base = Screener standalone (revenue Rs13,549 cr, EBITDA Rs1,551 cr, PAT Rs970 cr incl. Rs259 cr net exceptional income). One segment ('core') so that bull/bear deltas flow through the engine's SOTP scenarios. Core and ARACT values are computed in tools/authoring/ARE&M.ctx.js and written here by ARE&M.val.js, which also writes the built other income and finance cost.",
  "years": [
   "FY27E",
@@ -14,9 +14,9 @@
    "marginLabel": "EBITDA",
    "base": 13549,
    "growth": [
-    14.59,
-    9.24,
-    9.05
+    13.97,
+    9.19,
+    9.01
    ],
    "revPct": [
     100,
@@ -24,9 +24,9 @@
     100
    ],
    "marginPct": [
-    10.8,
-    11.6,
-    12
+    10.3,
+    11.1,
+    11.6
    ],
    "hist": {
     "driver": "coreRev",
@@ -34,7 +34,9 @@
     "adjEbitda": "coreEbitda"
    },
    "_why": "Revenue = sum of three business lines (assumptions.build, checked in ARE&M.ctx.js). FY27E +14.6%: Q1FY27 +20.6% (OEM 4W +24%, 2W +35%, aftermarket ~+15%, home energy +60%), price increases of ~3% in June and 2-3% in August, a normal Q2 base (Q2FY26 +8%), then the post-GST OEM base from Q3; automotive exports (−20% in Q1) and telecom lead-acid stay weak; lithium pack trading moves to ARACT from Q2. FY28-29E ~9%: management's 9-10% medium-term volume growth for lead-acid (Q1FY27 call), replacement demand from the FY26-27 OEM surge, exports recovering, industrial ex-telecom (UPS, data centres) growing. Street FY27E: MOFSL Rs15,526 cr, Nuvama Rs15,628 cr, Anand Rathi Rs15,409 cr, 360 ONE Rs15,975 cr.",
-   "_marginWhy": "EBITDA margin (Screener standalone basis): FY24 14.4%, FY25 13.2%, FY26 11.4%, Q1FY27 10.1% (−140bp YoY: ~0.9pp strategic spending on brand, the Amaron Assist pilot and debottlenecking, plus alloy, sulphuric acid and plastics costs, warranty provisions and freight). FY27E 10.8%: price increases of ~3% (June) and 2-3% (August) catch up with costs, B2B with a lag; strategic spending normalises 'over the next couple of quarters'; traded tubular batteries fall as the own plant meets demand. FY28-29E 11.6-12.0%: operating leverage on ~9% growth and less trading; below management's 13-14% aim, which has no date. Street FY27/28E: MOFSL 10.7/11.8%, Nuvama 11.3/11.5%, Anand Rathi 10.7/12.1%, 360 ONE 11.5/12.9%."
+   "_marginWhy": "EBITDA margin (Screener standalone basis): FY24 14.4%, FY25 13.2%, FY26 11.4%, Q1FY27 10.1% (−140bp YoY: ~0.9pp strategic spending on brand, the Amaron Assist pilot and debottlenecking, plus alloy, sulphuric acid and plastics costs, warranty provisions and freight). FY27E 10.8%: price increases of ~3% (June) and 2-3% (August) catch up with costs, B2B with a lag; strategic spending normalises 'over the next couple of quarters'; traded tubular batteries fall as the own plant meets demand. FY28-29E 11.6-12.0%: operating leverage on ~9% growth and less trading; below management's 13-14% aim, which has no date. Street FY27/28E: MOFSL 10.7/11.8%, Nuvama 11.3/11.5%, Anand Rathi 10.7/12.1%, 360 ONE 11.5/12.9%.",
+   "_q2Why": "FY27E revenue +14.59% -> +13.97%: H1FY27 standalone Rs7,884 cr (+17.0%; Q2 Rs3,843 cr, +13.4%, in line with our path); H2 assumed +11% YoY on Rs6,811 cr (cumulative price increases ~5% in H1, a further hike possible in Q3; exports recovering QoQ; telecom spike not repeated; post-GST OEM base from Q3). FY28-29E +9.19% / +9.01% (was 9.24% / 9.05%): line growth unchanged, the small change is mix (sum of assumptions.build).",
+   "_q2MarginWhy": "EBITDA margin (standalone) Q2FY27 10.1% (flat QoQ; Q2FY26 12.0%) against our 11.1% path: acid (sulphur, Rs10 -> Rs43-44/kg), poly and alloy costs kept rising after the June/August price increases, ~1 pp of strategic spending (Amaron Assist, Factory of the Future, debottlenecking), higher OEM mix and weak exports (a high-margin line, −20% YoY). FY27E 10.8% -> 10.3%: H1 10.1%, H2 10.6% (Q2 price hike of ~2% for a full quarter, possibly another in Q3, some strategic spending moving out). FY28-29E 11.6%/12.0% -> 11.1%/11.6%: management sees ~11% before the strategic spending and \"at least\" 1.5-2% more over time, but only if input costs ease and exports return, neither of which has started. We do not credit the transfer of Amaron Assist to a new subsidiary (management: standalone gain \"lesser than\" 1%): its cost moves to a subsidiary we hold at book, so it stays in our core margin."
   }
  ],
  "unallocated": [
@@ -48,7 +50,7 @@
   0
  ],
  "capex": [
-  400,
+  550,
   450,
   500
  ],
@@ -63,14 +65,14 @@
  "_treasuryWhy": "Set to zero: the engine's 'treasury' includes the investments in subsidiaries at cost (ARACT, ARCSPL, ARPSL: Rs2,234 cr at Mar-26), which earn no interest. Interest on liquid funds and on borrowings is built in ARE&M.ctx.js and written into otherIncome and interest.",
  "otherIncome": [
   73,
-  86,
-  133.8
+  74,
+  99.1
  ],
  "_otherIncomeWhy": "Built (ARE&M.ctx.js checks it): foreign-exchange gains Rs30 cr (FY26 Rs42.8 cr, FY25 Rs38.2 cr; exports ~12% of revenue, not forecast at the FY26 level) + scrap sales Rs12 cr (FY26 Rs12.5 cr) + interest on the Rs120 cr loans to ARPSL and other deposits Rs9 cr (FY26 Rs4.0 cr, loans given during FY26) + other items Rs22 cr (FY26 Rs28.6 cr incl. write-backs) + 7% on positive net liquid funds after ARACT infusions. FY26 normal other income Rs91.9 cr (AR FY26 note 23, before Rs259 cr exceptional income that Screener adds to other income); TTM to Jun-2026 Rs88 cr (Screener 'other income normal'); FY27E is lower because mutual-fund gains (Rs8 cr) go with the cash and FX gains are not assumed to repeat in full.",
  "interest": [
-  51.8,
-  47,
-  29
+  70.7,
+  74.6,
+  37.8
  ],
  "_interestLabel": "Finance cost (warranty unwinding, leases, working-capital debt)",
  "_interestWhy": "Built: unwinding of discount on warranty provisions Rs17 cr + lease interest Rs10 cr (FY26 Rs16.8 + 10.0 cr, AR FY26 note 26) + 7.5% on average net borrowings (FY26 'others' Rs13.9 cr on average borrowings of ~Rs210 cr). The parent had net debt of Rs156 cr at Mar-26 (borrowings Rs271 cr, cash Rs115 cr) and borrows to fund ARACT in FY27.",
@@ -94,12 +96,12 @@
   },
   "growth": {
    "automotive": [
-    18,
+    16.3,
     10.5,
     10
    ],
    "industrial": [
-    3,
+    6,
     4,
     5
    ],
@@ -142,35 +144,39 @@
    "bookMar26": 1431.18,
    "investedAug26": 1900,
    "infusion": [
-    1000,
+    1300,
     0,
     0
    ],
    "_infusionWhy": "FY27E: brings the investment in ARACT from Rs1,500 cr (Mar-26) to the ~Rs2,500 cr 'initial risk capital' management says completes the five facilities (Q1FY27 call); Rs400 cr was already in by Aug-2026. FY28-29E: none in the core cash path; further cell capacity is not approved and is excluded (a risk, see the report).",
    "loss": {
     "base": [
-     80,
+     130,
      170,
      100,
      0
     ],
     "bull": [
-     60,
+     100,
      100,
      30,
      0
     ],
     "bear": [
-     110,
+     170,
      250,
      200,
      100
     ]
    },
    "_lossWhy": "GAM estimates (no company guidance; brokers publish only NPVs). FY26 ARACT loss Rs73 cr (Rs98 cr before tax; AOC-1) on Rs787 cr of pack revenue; consolidated less standalone profit −Rs12 cr in Q1FY27. FY27E: cell R&D of Rs100-150 cr (Q1FY27 call), BESS start-up from Q3FY27 (5-8% operating margin guided). FY28E: the 2 GWh cell line starts (Q2-CY2027) with depreciation and low utilisation. FY29E: BESS at ~5 GWh and better cell utilisation narrow the loss; breakeven FY30E. Bull: BESS ramps fast, breakeven FY30E with smaller losses. Bear: cell approvals lag, breakeven only after FY30E.",
-   "pvRate": 12.5
+   "pvRate": 12.5,
+   "investedNov26": 2100,
+   "_q2InfusionWhy": "FY27E infusion Rs1,000 cr -> Rs1,300 cr: Rs2,100 cr was in ARACT by 2-Nov-2026 (Rs600 cr since Mar-26; Q2FY27 presentation) and ARACT capex is guided at ~Rs1,600 cr for FY27 (Rs500 cr spent in H1), part of it the first payments on the board-approved Rs2,320 cr programme (5 GWh LFP prismatic cells, packs 4 -> 9 GWh, 30 months). FY28-29E: the rest of that programme is valued at cost (no NPV either way) and kept out of both the core cash path and ARACT's book, as at initiation; funding it from the parent would lower standalone EPS and raise ARACT's book by a similar amount.",
+   "_q2LossWhy": "FY27E ARACT loss Rs80 cr -> Rs130 cr (bull 60 -> 100, bear 110 -> 170): consolidated PAT was Rs36 cr below standalone in Q2 (Q1: Rs12 cr), consolidated EBITDA margin 1.3 pp below standalone on New Energy product development and Giga-1/BESS fixed costs; the E+Ve lab started depreciating in October and BESS trial runs start in December (commercial production Jan-Feb 2027). FY28-30E unchanged: BESS 50-60% utilised in FY28 and full by FY29 at a 6-7% operating margin (management) offsets cell R&D and the 2 GWh line start-up."
   },
-  "otherSubsBook": 695.24
+  "otherSubsBook": 695.24,
+  "_q2Why": "Q2FY27 (3-Nov-2026 call; consolidated lines): lead-acid revenue +17.6% YoY, OEM volumes 4W ~+17% and 2W 30%+, domestic aftermarket only ~6% (4W and 2W), home energy 50%+, exports −18% YoY in value (−20% volume, Middle East) though +28% QoQ; industrial helped by a one-off 30%+ spike in lead-acid telecom volumes (lithium pack price talks delayed) and UPS +8%. FY27E automotive 18% -> 16.3% (H1 standalone +17.0% with exports weak; H2 against the post-GST OEM base), industrial 3% -> 6% (telecom spike, UPS); FY28-29E line growth unchanged (management: lead-acid \"not less than 10%\" in the medium term, aftermarket 6-8%; we stay at ~9%)."
  },
  "dcf": {
   "rf": 6.5,
@@ -219,22 +225,22 @@
    {
     "name": "Lead-acid core: P/E on Sep-28E standalone EPS",
     "adj": {
-     "base": 16125,
-     "bull": 19599,
-     "bear": 10631
+     "base": 14616,
+     "bull": 17932,
+     "bear": 9449
     },
-    "metricLabel": "Sep-28E standalone EPS Rs63.0 x 14x (bull 15x on Rs71.4, bear 11.5x on Rs50.5) x 18.29 cr shares",
+    "metricLabel": "Sep-28E standalone EPS Rs57.1 x 14x (bull 15x on Rs65.3, bear 11.5x on Rs44.9) x 18.29 cr shares",
     "note": "Core P/E = Amara Raja's own forward P/E net of its subsidiaries and before exceptional items (median 15.2x, Apr-2021 to Sep-2026) x the auto-component sector move (−7.8%), nearest half-turn."
    },
    {
     "name": "ARACT (lithium-ion): book less PV of losses to breakeven",
     "adj": {
-     "base": 2096,
-     "bull": 2246,
-     "bear": 721
+     "base": 2346,
+     "bull": 2506,
+     "bear": 841
     },
-    "metricLabel": "Book equity at Sep-27E Rs2,266 cr (Mar-26 Rs1,431 cr + Rs1,000 cr FY27 infusion − losses) x 1 less PV of losses to breakeven Rs171 cr (bear: 0.5x book)",
-    "note": "GAM loss path FY27-30E Rs80/170/100/0 cr (bull 60/100/30/0, bear 110/250/200/100), discounted at 12.5% (PLAYBOOK §7c: present value of losses to breakeven)."
+    "metricLabel": "Book equity at Sep-27E Rs2,516 cr (Mar-26 Rs1,431 cr + Rs1,300 cr FY27 infusion − losses) x 1 less PV of losses to breakeven Rs171 cr (bear: 0.5x book)",
+    "note": "GAM loss path FY27-30E Rs130/170/100/0 cr (bull 100/100/30/0, bear 170/250/200/100), discounted at 12.5% (PLAYBOOK §7c: present value of losses to breakeven)."
    },
    {
     "name": "Other subsidiaries at book (ARCSPL recycling, ARPSL, ARBME)",
@@ -284,5 +290,6 @@
     }
    ]
   }
- }
+ },
+ "_q2CapexWhy": "FY27E standalone capex Rs400 cr -> Rs550 cr: group capex guided at ~Rs2,200 cr for FY27, of which New Energy (ARACT) ~Rs1,600 cr, leaving ~Rs600 cr for lead-acid and the other subsidiaries; Rs300 cr of non-New-Energy capex was spent in H1 (3-Nov-2026 call), mostly throughput and capacity in the existing automotive plants. FY28-29E unchanged."
 }

@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'INDGN', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update is written by
+// tools/authoring/INDGN.update-Q2FY27.js instead, and initiation.json (and the multiples) are left as published.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('INDGN: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen).'); process.exit(0); }
 const RAWS = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8'));
 const SCR = RAWS.tables.ratios, keep = SCR.periods.map(p => /^Mar 202[1-6]$/.test(p));
 const RL = SCR.periods.filter((_, i) => keep[i]).map(p => 'FY' + p.slice(-2)), RR = k => SCR.rows[k].filter((_, i) => keep[i]);

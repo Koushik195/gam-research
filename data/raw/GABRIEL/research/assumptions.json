@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-02",
  "_note": "GAM Research forecast drivers for Gabriel India, consolidated, Rs crore, on the post-scheme basis: FY26 is the company's restated year (pooling, Q1FY27 results) and the Mar-26 balance sheet is pro forma for the scheme and Project Jupiter (GABRIEL.patch.js); all per-share figures use the 19.16 cr shares in issue on 30-Sep-2026. Revenue growth and EBITDA margin come from the two-part entity build below (standalone; subsidiaries), synced by GABRIEL.ctx.js. Other income = recurring other income + the share of profit of the equity-accounted JVs and associates (Dana Anand 25.1%, Henkel Anand 49%, SK Enmove Gabriel 49%, HL Mando Anand 28.99% from 11-Sep-2026, HL Klemove India ~30% from Sep-2026), built in jvBuild. That share is already after tax, so the tax line carries operating tax on profit before the JV share plus minorities (no minority line in the engine): taxRate is the resulting effective rate, synced by the ctx file. The JV stakes sit in Investments, so the engine's 'treasury' is net cash plus the stakes at book.",
  "years": [
   "FY27E",
@@ -7,15 +7,15 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  15.491,
-  11.617,
-  10.513
+  16.87,
+  11.602,
+  10.501
  ],
  "_revenueWhy": "From the entity build (build._why).",
  "ebitdaMargin": [
-  9.257,
-  9.752,
-  10.009
+  8.957,
+  9.526,
+  9.881
  ],
  "_marginWhy": "From the entity build. Restated FY26 9.6%, Q1FY27 8.7% (commodity inflation, lagged recoveries, sunroof disruption).",
  "capex": [
@@ -33,13 +33,13 @@
  ],
  "_treasuryWhy": "Zero: \"treasury\" in this model is net cash plus ~Rs3,700 cr of JV/associate stakes and ~Rs313 cr of the scheme's operating net assets (engine workaround in GABRIEL.patch.js). The stakes' income is the share of profit in jvBuild; interest on the small cash balance is in recurringOI.",
  "otherIncome": [
-  264.449,
-  366.947,
-  415.044
+  265.666,
+  363.885,
+  411.676
  ],
  "_otherIncomeWhy": "Built, not plugged (synced from jvBuild by GABRIEL.ctx.js): recurring other income + share of JV/associate profit. Restated FY26 Rs186.3 cr = other income Rs28.6 cr + JV share Rs157.6 cr; Q1FY27 Rs47.4 cr (Rs4.6 + Rs42.7 cr).",
  "recurringOI": [
-  18,
+  22,
   14,
   16
  ],
@@ -70,7 +70,7 @@
     "stake": 49,
     "basePat": 142,
     "growth": [
-     8,
+     4,
      10,
      10
     ],
@@ -79,7 +79,8 @@
      12,
      12
     ],
-    "_why": "Body-in-white and NVH adhesives; PAT 40 / 121 / 161 / 142 (FY26 down on commodity costs, recoveries due); 96% OEM."
+    "_why": "Body-in-white and NVH adhesives; PAT 40 / 121 / 161 / 142 (FY26 down on commodity costs, recoveries due); 96% OEM.",
+    "_q2Why": "Q2FY27: management says Henkel Anand's PAT margin is squeezed by commodity and logistics costs not yet recovered from OEMs (call, 2-Nov-2026): FY27E PAT growth 4% (was 8%)."
    },
    {
     "key": "sk",
@@ -140,9 +141,9 @@
   ]
  },
  "interest": [
-  72,
-  104,
-  98
+  80,
+  112,
+  104
  ],
  "_interestLabel": "Interest (8.15% NCDs from Sep-2026, Anchemco and subsidiary debt, leases)",
  "_interestWhy": "Restated FY26 Rs26.4 cr; Q1FY27 Rs6.0 cr. Rs1,000 cr NCDs at 8.15% from 10-Sep-2026 (Rs81.5 cr a year; ~Rs46 cr in FY27) plus ~Rs24 cr on other debt and leases: Rs72 cr FY27E, Rs104 cr FY28E, Rs98 cr FY29E as cash pays down short-term debt. The Rs237 cr deferred HL Klemove payment carries no interest.",
@@ -157,9 +158,9 @@
   8
  ],
  "taxRate": [
-  15.873,
-  14.4,
-  14.753
+  15.696,
+  14.229,
+  14.719
  ],
  "_taxWhy": "Effective rate on PBT incl. the (already taxed) JV share, synced by the ctx file: operating tax 25.2% on PBT before the JV share (restated FY26: Rs91.0 cr on Rs365.6 cr = 24.9%) plus minorities (ACYM 24%, Jinhap 49%: Rs1.6 cr in FY26, Rs0.8 cr in Q1FY27; Rs4 / 6 / 8 cr). Restated FY26 effective 17.4%.",
  "payout": [
@@ -176,26 +177,27 @@
    "sub": 667.9
   },
   "saGrowth": [
-   16,
+   17.8,
    11,
    10
   ],
   "subGrowth": [
-   12,
+   10.5,
    16,
    14
   ],
   "saMargin": [
-   8.8,
-   9.2,
-   9.4
+   8.5,
+   9,
+   9.3
   ],
   "subMargin": [
-   12.5,
-   13.5,
-   14
+   12.3,
+   13.2,
+   13.8
   ],
-  "_why": "Standalone: Q1FY27 +18.9% on 2W +23%, PV +17%, CV +15% production and aftermarket +54%; FY27E +16% as the base hardens after the Sep-2025 GST cut and PV share slipped (model mix); FY28-29E +11% / +10% (industry 7-9% plus content: EV 2W, UV share of business 65%, railways, exports to 10%, solar dampers). Margin 8.9% in FY26, 8.4% in Q1 (commodities, lagged recoveries): 8.8% / 9.2% / 9.4%. Subsidiaries: sunroofs lost 15-20k units in Q1 (Creta), to be recovered; second 2 lakh line from FY26; fasteners ramp; +12% / 16% / 14%; margin 11.2% in Q1, 13.9% in FY26: 12.5% / 13.5% / 14%."
+  "_why": "Standalone: Q1FY27 +18.9% on 2W +23%, PV +17%, CV +15% production and aftermarket +54%; FY27E +16% as the base hardens after the Sep-2025 GST cut and PV share slipped (model mix); FY28-29E +11% / +10% (industry 7-9% plus content: EV 2W, UV share of business 65%, railways, exports to 10%, solar dampers). Margin 8.9% in FY26, 8.4% in Q1 (commodities, lagged recoveries): 8.8% / 9.2% / 9.4%. Subsidiaries: sunroofs lost 15-20k units in Q1 (Creta), to be recovered; second 2 lakh line from FY26; fasteners ramp; +12% / 16% / 14%; margin 11.2% in Q1, 13.9% in FY26: 12.5% / 13.5% / 14%.",
+  "_q2Why": "Q2FY27 (2-Nov-2026): standalone revenue Rs1,399.2 cr (+22.7% YoY), H1 Rs2,673.4 cr (+20.9%) on 2W +16.5%, PV +25%, CV +34% production; adjusted EBITDA 8.2% (H1 8.3%) as commodity (steel, urea) costs rose again in Q2 and recoveries lag. Subsidiaries (consolidated less standalone) Rs208.8 cr, EBITDA Rs26.0 cr (12.5%); H1 Rs360.3 cr (+9% YoY), 11.9%. We assume H2 revenue +15% YoY on the restated H2FY26 base (standalone Rs2,365.3 cr, subsidiaries Rs337.2 cr, +12%): standalone FY27E +17.8% (was 16%), subsidiaries +10.5% (was 12%); FY28-29E unchanged. Margins: standalone 8.5% / 9.0% / 9.3% (was 8.8 / 9.2 / 9.4: H2 needs ~8.7%, not 9.3%); subsidiaries 12.3% / 13.2% / 13.8% (was 12.5 / 13.5 / 14; sunroof margins 'depressed' in H1)."
  },
  "dcf": {
   "rf": 6.5,
@@ -285,5 +287,9 @@
   0,
   0,
   0
- ]
+ ],
+ "_recurringQ2Why": "Q2FY27 other income Rs55 cr less the ~Rs48 cr JV/associate share (call) leaves ~Rs7 cr recurring (Q1 Rs4.6 cr), helped by the NCD proceeds parked before deployment: FY27E Rs22 cr (was 18).",
+ "_interestQ2Why": "Q2FY27 finance cost Rs15 cr (Q1 Rs6 cr), with only ~20 days of the Rs1,000 cr 8.15% NCDs: other debt and leases now run at ~Rs9-10 cr a quarter, not ~Rs6 cr. H2 = Rs40.8 cr NCD + ~Rs19 cr other: FY27E Rs80 cr (was 72), FY28E Rs112 cr (was 104), FY29E Rs104 cr (was 98).",
+ "_capexQ2Why": "Unchanged at Rs260 / 260 / 270 cr. Standalone capex was Rs66.7 cr in H1FY27 (deck). The CEO's 'INR1,000 to INR1,500 crores on a consolidation basis' (call, 2-Nov-2026) cannot be Gabriel's own consolidated capex on ~Rs6,000 cr of revenue; we read it as the group/JV level and keep our numbers (flagged).",
+ "_valuationQ2Why": "Q2FY27: method and multiples unchanged (35x P/E, 25x EV/EBITDA on Sep-28E). Re-running the initiation derivation at the 2-Nov price would lift them (36.5x) only because the stock rose; the quarter gives no new evidence on the multiple."
 }

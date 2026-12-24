@@ -13,7 +13,18 @@
 const fs = require('fs');
 const path = require('path');
 
+// Q2FY27 results update: Rs1,512.00 is the 2-Nov-2026 close from Screener's daily series (api/company/1275268/chart/
+// ?q=Price&days=90, fetched 22-Dec-2026); the stored series is weekly (30-Oct then 8-Nov). src/model.js drops points after
+// the as-of date, so the 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-11-02', 1512.0]];
+function addCloses(S) {
+  const P = S.charts && S.charts.price && S.charts.price.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners, after minorities). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

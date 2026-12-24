@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-04",
  "_note": "GAM Research forecast drivers for GlaxoSmithKline Pharmaceuticals (consolidated: the company plus its 100% subsidiary Biddle Sawyer; FY = April-March since the 15-month period to Mar-2015; ₹ crore). One reported segment, so the engine runs one revenue-growth path and one EBITDA-margin path; the business-line build (base business = general medicines + established vaccines vs the innovation portfolio) sits in `businessLines` and GLAXO.ctx.js checks that it sums to model revenue. Other income = treasury yield x opening net cash on the company's basis (cash, bank deposits and liquid mutual funds less leases: ₹2,722 cr at Mar-26) + recurring non-treasury income. Valued on P/E, as the street does. GLAXO.patch.js takes ₹718.87 cr of tax balances and long-dated provisions out of working capital (otherTreasury.base).",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  13.4581,
-  10.3838,
-  10.0785
+  15.6073,
+  10.4083,
+  10.0994
  ],
  "_revenueWhy": "Built by business line (see businessLines; GLAXO.ctx.js checks the sum). FY27E +13.5%: base business +10.5% (management: base business 8-10% a year, general medicines 6-8%, vaccines double digit; FY26 lost more than ₹100 cr of general-medicine sales to the fire at a contract manufacturer (CMO), which returns in FY27, ~2.8pp; Q1FY27 standalone +15% incl. a 4-5pp soft-base effect and ~4pp from innovation) and innovation +70% (7% of Q1FY27 sales vs 4% a year earlier; Shingrix +65%; Jemperli/Zejula ramping; Blenrep launch due in Q2/Q3FY27; Arexvy approved). FY28E +10.4%: base +8%, innovation +40%. FY29E +10.1%: base +8%, innovation +30%. Below management's 12-13% a year ambition (₹8,000 cr in four to five years) and below Motilal Oswal (+14.3% FY27E, +13.3% FY28E): GSK India's revenue grew 5.5% a year in FY21-26.",
  "businessLines": {
@@ -20,21 +20,21 @@
   },
   "growth": {
    "base": [
-    10.5,
+    12.5,
     8,
     8
    ],
    "innovation": [
-    70,
+    75,
     40,
     30
    ]
   }
  },
  "ebitdaMargin": [
-  34,
-  34.5,
-  35
+  33.7,
+  34.2,
+  34.6
  ],
  "_marginWhy": "EBITDA before other income: 26.3% (FY24), 31.2% (FY25), 34.3% (FY26) as gross margin rose (mix away from price-controlled products, pricing, sourcing) and selling costs fell (field-force productivity, AI tools). Q1FY27 31.5% (consolidated) with promotion deliberately front-loaded (other expenses +250bp of sales). Management (3-Aug-2026): EBITDA margin 'roughly what we were at last year in 34% kind of range' for FY27; it intends to hold margins and reinvest in launches. FY27E 34.0% (guided). FY28E 34.5% and FY29E 35.0%: operating leverage on double-digit growth, largely reinvested in oncology, haematology and liver field forces and adult-vaccine promotion; imported innovative products carry lower gross margins than locally made general medicines. Motilal Oswal models 34.6% / 37.0%.",
  "capex": [
@@ -56,7 +56,7 @@
  ],
  "_treasuryWhy": "FY26 treasury income ₹135.77 cr (bank-deposit interest ₹56.14 cr + gains on liquid funds ₹79.63 cr; AR FY26 note 27) on a time-weighted ~₹2,500 cr (Mar-25 ₹2,498 cr, less the ₹714 cr dividend paid in Aug-2025, plus cash generated) = ~5.4%; on average year-end balances 6.5% (FY24), 6.4% (FY25), 5.2% (FY26) as the repo rate fell from 6.5% to 5.25% (held on 5-Aug-2026). The book is short (liquid funds, deposits under a year), so it reprices fast: ~5.0% on average balances for FY27-29E. The engine applies the yield to opening net cash and deducts each year's dividend in that year; in FY27 the opening ₹2,722 cr still holds the ₹966 cr FY26 dividend paid in Aug-2026, so FY27E uses 4.8% on opening (≈5.0% on the time-weighted balance); from FY28E opening cash is already net of the dividend, so 5.0%.",
  "otherIncome": [
-  7,
+  49,
   7,
   7
  ],
@@ -162,5 +162,8 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 (4-Nov-2026 update): revenue +21% YoY (consolidated ₹1,184 cr), of which ~6-7pp was tailwind (low Q2FY26 base from the CMO fire and GST 2.0; CFO: underlying growth 12-13%); innovation 7% of sales (3% a year earlier), Shingrix sales doubled, Blenrep launch in Q3FY27. H1FY27 ₹2,122 cr (+18.9%). FY27E base business raised from +10.5% to +12.5% (H1 tailwinds banked; H2 base at high single digit, with Q3FY26 a normal base) and innovation from +70% to +75% (Blenrep from Q3); FY27E revenue ₹4,418 cr (+15.6%), implying H2 +13% YoY. FY28-29E growth rates unchanged (base +8%, innovation +40% / +30%), on the higher FY27 base.",
+ "_q2Why_margin": "Q2FY27 EBITDA margin 34.0% (consolidated) but gross margin fell ~120bp on rupee depreciation and oil-linked input costs, offset by a ~1pp lower spend ratio; management expects the input-cost pressure for a few quarters and now talks only of maintaining the current margin profile as innovation (imported, lower gross margin) rises from 7% towards 15%+ of sales. H1FY27 margin 32.9%; FY27E cut 30bp to 33.7% (H2 ~34.4%), FY28E 34.2% (was 34.5%) and FY29E 34.6% (was 35.0%).",
+ "_q2Why_otherIncome": "FY27E adds the one-off ₹42 cr interest on an income-tax refund booked in Q2FY27 other income (CFO, 4-Nov-2026 call); recurring ₹7 cr a year unchanged. Excluded from FY28-29E and so from the Sep-28E EPS we value."
 }

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-28",
  "_note": "GAM Research forecast drivers for Piramal Pharma Ltd (consolidated, Rs crore). Net Profit on Screener equals profit attributable to owners (minority share nil to Jun-2026); tools/authoring/PPLPHARMA.patch.js only restates FY26 EPS on the 132.92 cr shares in issue (Screener's rounded EPS of -2.45 implies 133.06 cr). Revenue is revenue from operations; EBITDA is Screener's basis, i.e. BEFORE other income (Piramal's own EBITDA includes other income: FY26 Rs1,135 cr vs Rs922 cr here) and before the share of associates. The business-line build (businessLines: CDMO, Complex Hospital Generics, Consumer Healthcare, eliminations) is checked against model revenue and EBITDA in PPLPHARMA.ctx.js. Other income here = the company's other income plus the share of associates (AbbVie Therapeutics India JV 49%, Yapan Bio 33.33%), built from sourced parts (otherIncomeBuild). Valuation: sum of the parts (operating businesses on a derived EV/EBITDA, the AbbVie JV on 10x its share of profit, less net debt) carried by PPLPHARMA.sotp.js as an implied EV/EBITDA on Sep-28E EBITDA.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  15.3211,
-  11.9292,
-  10.664
+  19.13,
+  8.1553,
+  10.839
  ],
  "_revenueWhy": "From the business-line build (businessLines; the ctx script checks it within 0.3%). FY27E +15.3%: management guides to 'early-to-mid-teens' growth in rupees for FY27 across each business (Q4FY26 call, 29-Apr-2026), reaffirmed after Q1 (Q1FY27 call, 30-Jul-2026); Q1FY27 revenue grew 17% (CDMO +19%, CHG +17%, PCH +15%) of which the rupee contributed 'about 9% to 10%' (CFO). The guidance excludes any sales of the destocked on-patent product. We assume ~7 points of FY27 growth from the rupee (FY26 average ~88.5/$, ~95 for FY27 on the Q1 average of ~94.7 and 95.81 at 30-Sep-2026) on the ~77% of revenue that is exported (CARE, 17-Jul-2026). FY28E +11.9% and FY29E +10.7% at a flat rupee. ICICI Direct (30-Jul-2026) has Rs10,264 cr / Rs11,617 cr for FY27E / FY28E; Choice (30-Jul-2026) a 13% FY26-29E CAGR. We are in line with ICICI Direct for FY27E and 1.5% below for FY28E.",
  "businessLines": {
@@ -23,19 +23,19 @@
   },
   "growth": {
    "cdmo": [
-    15,
+    22.1225,
     13,
     12
    ],
    "chg": [
-    16,
+    20.9752,
     9,
     7
    ],
    "pch": [
-    15,
-    14,
-    13
+    3.4819,
+    -16,
+    16
    ]
   },
   "elim": [
@@ -46,32 +46,34 @@
   "margin": {
    "_why": "Piramal discloses no segment EBITDA, so the split is a GAM estimate anchored on what has been said, and it must add to the consolidated EBITDA before other income (Screener basis). FY26 (Rs922 cr, 10.4%): CDMO 'high single-digit EBITDA margin owing to losses at its underutilised international facilities' (JM Financial, 16-Apr-2026) -> ~7% (Rs344 cr); PCH 'profitability margins ... in the low single digits' (CARE, 17-Jul-2026) -> ~3% (Rs38 cr); CHG the remainder, ~20% (Rs540 cr), 'stable and will remain stable' (CFO, Q1 call). FY25 (Rs1,445 cr, 15.8%) fits CDMO ~16%, CHG ~21%, PCH ~2%: the destocked high-margin on-patent product explains most of the CDMO swing. Forecasts: CDMO 11% / 15% / 17.5% (operating leverage on fixed-cost overseas sites as utilisation rises; JM expects high-teens CDMO margins by FY28; management's FY30 goal is ~25%); CHG 20.5% / 21% / 21% (Kenalog 'in line with CHG'); PCH 4.5% / 6% / 7.5% (premiumisation, e-commerce profitability).",
    "cdmo": [
-    11,
-    15,
-    17.5
+    13,
+    16.5,
+    18.5
    ],
    "chg": [
-    20.5,
+    21,
     21,
     21
    ],
    "pch": [
-    4.5,
-    6,
-    7.5
-   ]
+    5,
+    8,
+    9.5
+   ],
+   "_q2Why": "Q2FY27 EBITDA before other income was Rs349 cr (13.3%; company basis incl. other income Rs385 cr, 14.7%), +370 bp YoY on utilisation and operating leverage; H1 11.1%. Management now expects 'meaningfully higher profitability' in FY27. CDMO 13% / 16.5% / 18.5% (was 11 / 15 / 17.5): the operating leverage we expected for FY28 is arriving a year early. CHG 21% (was 20.5-21%) with Kenalog. PCH 5% / 8% / 9.5% (was 4.5 / 6 / 7.5): the Bayer distribution business is low-margin and its exit adds ~50 bp to the consolidated margin (presentation)."
   },
   "fx": {
    "fy26Avg": 88.5,
    "q1fy27Avg": 94.7,
    "spot": 95.81,
    "_why": "FY26 average ~88.5 and Q1FY27 ~94.7 Rs/$ as used in the house SUNPHARMA and BIOCON models; 95.81 at 30-Sep-2026 (PTI). Piramal does not disclose its average rates; the CFO put the Q1FY27 currency benefit at 'about 9% to 10%'."
-  }
+  },
+  "_q2Why": "Q2FY27 update (28-Oct-2026). FY27E = H1 actual (CDMO Rs2,611 cr, CHG Rs1,592 cr, PCH Rs706 cr; Q2FY27 presentation, 27-Oct-2026) plus H2: CDMO and CHG +18% on H2FY26 (Rs2,874 cr / Rs1,422 cr; strong order inflows, Kenalog), PCH +12% less ~Rs119 cr for the Bayer distribution revenue lost in Q4 (agreement expires Dec-2026; Rs475 cr of FY26 revenue, '<2%' of FY27 revenue per the presentation). Total +19.1%, the low end of the raised 19-20% guidance. FY28E PCH -16%: the full-year loss of the Bayer revenue (~Rs375 cr in FY27E) offsets ~17% growth in own brands (power brands +21% in H1). CDMO +13% / +12% and CHG +9% / +7% unchanged."
  },
  "ebitdaMargin": [
-  13.0081,
-  15.5136,
-  17.0606
+  14.5085,
+  17.1188,
+  18.3823
  ],
  "_marginWhy": "Consolidated EBITDA before other income = sum of the business builds (businessLines.margin): FY27E Rs1,331 cr (13.0%), FY28E Rs1,776 cr (15.5%), FY29E Rs2,161 cr (17.1%), vs 10.4% in FY26 and 15.8% in FY25. Q1 is always the weakest quarter (Q1FY25 10.5% vs FY25 15.8%; Q1FY26 5.5% vs FY26 10.4%), so Q1FY27's 8.6% (Rs195 cr) is consistent with ~13% for the year. Choice (30-Jul-2026) also has 13% for FY27E; ICICI Direct has 16.4% / 17.9% (Rs1,685 cr / Rs2,080 cr). We stay below the bulls because H2 depends on converting RFPs into orders, the Middle East disruption has raised input, freight and utility costs (Q4FY26 call), and every 1pp of margin is ~Rs115 cr of FY28E EBITDA, about a third of FY28E PAT.",
  "capex": [
@@ -89,7 +91,7 @@
  ],
  "_treasuryWhy": "Not used: the engine applies the yield only to positive net cash and Piramal has net debt (Rs4,140 cr at Mar-26, company basis). Interest on gross cash is inside otherIncome (otherIncomeBuild).",
  "otherIncome": [
-  271,
+  250,
   224,
   228
  ],
@@ -141,9 +143,9 @@
  "_interestLabel": "Finance costs (term loans and working-capital debt at Piramal and its US/UK subsidiaries, NCDs, leases)",
  "_interestWhy": "FY26 Rs340.8 cr (AR FY26 note 32) on average gross debt incl. leases of ~Rs5,265 cr (Rs4,856 cr to Rs5,675 cr) = 6.5%; Q1FY27 Rs88 cr (Rs352 cr annualised). Gross debt rises in FY27 as capex (~Rs1,250 cr) and the Kenalog payment are funded partly with debt: management expects net debt/EBITDA to stay 'range bound ... at about 3.6' through FY27 (CFO, Q4FY26 call), CARE expects debt to stay broadly stable. Rs380 / 410 / 400 cr = ~6.1-6.2% on our gross-debt path (Q1FY27 annualised ~6.0% on ~Rs5,900 cr; FY26 6.5%) (the model's net debt plus cash held at ~Rs1,250 cr). PPLPHARMA.ctx.js rebuilds it and checks it within 8%.",
  "taxRate": [
-  80,
-  48,
-  35
+  65,
+  42,
+  33
  ],
  "_taxWhy": "Piramal pays tax in profitable jurisdictions (India, where standalone profit before tax and exceptional items was Rs969 cr in FY26) while losses at under-used overseas sites get little or no tax credit: FY26 tax Rs150 cr on consolidated PBT (after associates, before exceptional items) of Rs20 cr; FY25 Rs324 cr on Rs415 cr; Q1FY27 Rs62 cr on a pre-tax loss of Rs7 cr (incl. a disallowed R&D credit). Management: the tax rate 'will remain elevated in this financial year', normalising to 24-25% only at scale (Q1FY27 call). We model the tax bill in rupees (~Rs245 / 290 / 330 cr, i.e. FY27E ~Q1 x4) and express it as 80% / 48% / 35% of the engine's PBT. ICICI Direct models Rs345 / 353 cr. The engine books no tax credit on losses.",
  "payout": [
@@ -292,5 +294,9 @@
     }
    ]
   }
- }
+ },
+ "_q2RevenueWhy": "Q2FY27: revenue Rs2,617 cr (+28% YoY), 12% above our implied path; guidance raised from 'early-to-mid-teens' to 19-20% for FY27. From the business-line build (businessLines._q2Why): FY27E +19.1% (was +15.3%), FY28E +8.1% (was +11.9%, the Bayer distribution exit), FY29E +10.8%.",
+ "_q2MarginWhy": "EBITDA margin (before other income) 14.5% / 17.1% / 18.4% (was 13.0% / 15.5% / 17.1%) from the business build; H2 is seasonally stronger (H2FY26 13.4% vs H1 6.7%), and H2FY27E at ~17.5% follows H1's +440 bp YoY expansion.",
+ "_q2OtherIncomeWhy": "FY27E Rs250 cr (was Rs271 cr): Q2 other income plus associates was Rs54 cr (company other income Rs36 cr, associates Rs18 cr) vs Rs109 cr in Q1; H1 Rs163 cr. FY28-29E unchanged.",
+ "_q2TaxWhy": "Q2 tax Rs77 cr on PBT Rs82 cr; with H2 profit concentrated in India and the overseas CDMO sites nearer break-even, the FY27E effective rate falls to 65% (was 80%), FY28E 42% (48%), FY29E 33% (35%)."
 }

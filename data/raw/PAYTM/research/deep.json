@@ -1,0 +1,615 @@
+{
+ "symbol": "PAYTM",
+ "asOf": "2026-09-30",
+ "units": "₹ crore unless stated",
+ "peers": {
+  "_note": "House peer set for the EV/EBITDA and P/E moves (PLAYBOOK §4/§7c, thin-peer rule), identical to the set used by the published PINELABS and POLICYBZR reports: the internet-platform names NAUKRI and INDIAMART, widened with the fee-based capital-market platforms CDSL, CAMS, KFINTECH. Moves are measured over the same window as our own (1-Apr-2026 to 30-Sep-2026, turnaround rule) against each name's Screener weekly series. Distortion test as settled in the 21-Dec notes: loss years, or P/E above 100x, inside the window.",
+  "set": [
+   "NAUKRI",
+   "INDIAMART",
+   "CDSL",
+   "CAMS",
+   "KFINTECH",
+   "PINELABS",
+   "POLICYBZR",
+   "ETERNAL",
+   "NYKAA",
+   "SWIGGY",
+   "BSE",
+   "MCX"
+  ],
+  "used": [
+   "NAUKRI",
+   "INDIAMART",
+   "CDSL",
+   "CAMS",
+   "KFINTECH"
+  ],
+  "usedPe": [
+   "NAUKRI",
+   "INDIAMART",
+   "CDSL",
+   "CAMS",
+   "KFINTECH"
+  ],
+  "platforms": [
+   "NAUKRI",
+   "INDIAMART"
+  ],
+  "capmkt": [
+   "CDSL",
+   "CAMS",
+   "KFINTECH"
+  ],
+  "sensitivity": [
+   "PINELABS",
+   "POLICYBZR",
+   "BSE",
+   "MCX"
+  ],
+  "excluded": {
+   "PINELABS": "the closest payments business (published SELL ₹160), but its trailing P/E ran ~145-180x in the window (profit only from FY26): fails the >100x test, the same test that kept Paytm out of the Pine Labs report; a \"with Pine Labs\" row is shown",
+   "POLICYBZR": "P/E up to ~136x in the window (fails the >100x test) and a stock-specific shock: IRDAI's 23-Sep-2026 draft on distribution commissions cut its multiple by ~40% against its window median",
+   "ETERNAL": "EV/EBITDA ~100x and P/E above 600x in the window; distorted",
+   "NYKAA": "EV/EBITDA above 100x and P/E above 340x in the window; distorted",
+   "SWIGGY": "loss-making (negative EBITDA); no multiple history",
+   "BSE": "an exchange, outside the published platform set (POLICYBZR, CAMS, MCX notes); passes the test in this window, so shown as a sensitivity row",
+   "MCX": "as BSE"
+  },
+  "pineNote": "PINELABS (Pine Labs) is the listed business closest to Paytm's payments side; Pine Labs' own report treated Paytm as a sensitivity row for the same reason. Paytm's other side, loan distribution, has no clean listed comparator (PB Fintech is the closest, and fails the test)."
+ },
+ "street": {
+  "methodSummary": "Eighteen brokers had a view standing on 30-Sep-2026 (press and aggregator reports of their notes; the PDFs were not public). Only four disclose a method in what we found: two use P/E (Macquarie 45x FY28E EPS of ₹45 on 30-Sep; Motilal Oswal 20x FY32E profit discounted back to FY28E, Jul-2026), one EV/EBITDA (JM Financial 40x FY28E, Jul-2026) and one a DCF (Emkay, DCF plus the present value of UPI MDR revenue, Sep-2026). P/E is the most common disclosed method, so it is our primary method, on Sep-28E EPS; EV/EBITDA and the DCF are cross-checks.",
+  "consensus": "Fourteen Buy/Outperform/Accumulate, one Neutral (Motilal Oswal), one Hold (CLSA) and two without a reported rating (Morgan Stanley, JPMorgan) among the latest views; median target ₹1,530 (₹1,580 without the two pre-Q1 views, Geojit and YES Securities). Most targets were set before NPCI's 15-Sep-2026 MDR notification; five brokers raised targets after it (Jefferies, Emkay, CLSA, JM Financial, Macquarie). No dated FY27E/FY28E consensus was found; Macquarie's FY28E/FY29E profit (₹2,870 / 3,560 cr) is 20.6% / 19.1% above Visible Alpha consensus, which implies consensus of ~₹2,380 / 2,990 cr (our arithmetic); Bernstein cites FY29E consensus EPS of ₹46.",
+  "brokers": [
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-01-31",
+    "rating": "Neutral",
+    "tp": 1275,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Thesis not reported in the source we found",
+    "src": "Trendlyne https://trendlyne.com/research-reports/stock/712312/PAYTM/one97-communications-ltd",
+    "latest": false
+   },
+   {
+    "broker": "Haitong Intl",
+    "date": "2026-04-14",
+    "rating": "Outperform",
+    "tp": 1410,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Retail payments leadership, SME merchant digitisation, merchant lending",
+    "src": "Business Today https://www.businesstoday.in/amp/markets/stocks/story/paytm-shares-best-digital-what-haitong-said-price-targets-q4-results-preview-525497-2026-04-14",
+    "latest": false
+   },
+   {
+    "broker": "YES Securities",
+    "date": "2026-04-14",
+    "rating": "Buy",
+    "tp": 1300,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Q4 preview: margin expansion ~266bps QoQ",
+    "src": "Business Today https://www.businesstoday.in/amp/markets/stocks/story/paytm-shares-best-digital-what-haitong-said-price-targets-q4-results-preview-525497-2026-04-14",
+    "latest": true
+   },
+   {
+    "broker": "Emkay Global",
+    "date": "2026-04-14",
+    "rating": "Buy",
+    "tp": 1500,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Thesis not reported in the source we found",
+    "src": "Business Today https://www.businesstoday.in/amp/markets/stocks/story/paytm-shares-best-digital-what-haitong-said-price-targets-q4-results-preview-525497-2026-04-14",
+    "latest": false
+   },
+   {
+    "broker": "JM Financial",
+    "date": "2026-04-14",
+    "rating": "Buy",
+    "tp": 1250,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Payments high-single-digit QoQ; DLG loans declining",
+    "src": "Business Today https://www.businesstoday.in/amp/markets/stocks/story/paytm-shares-best-digital-what-haitong-said-price-targets-q4-results-preview-525497-2026-04-14",
+    "latest": false
+   },
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-04-14",
+    "rating": "Neutral",
+    "tp": 1150,
+    "prev": 1275,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Q4 preview: revenue ~flat QoQ",
+    "src": "Business Today https://www.businesstoday.in/amp/markets/stocks/story/paytm-shares-best-digital-what-haitong-said-price-targets-q4-results-preview-525497-2026-04-14",
+    "latest": false
+   },
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-05-07",
+    "rating": "Neutral",
+    "tp": 1300,
+    "prev": 1150,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Thesis not reported in the source we found",
+    "src": "Trendlyne https://trendlyne.com/research-reports/stock/712312/PAYTM/one97-communications-ltd",
+    "latest": false
+   },
+   {
+    "broker": "Goldman Sachs",
+    "date": "2026-05-07",
+    "rating": "Buy",
+    "tp": 1400,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Revenue beat; payments share gains",
+    "src": "Business Today https://www.businesstoday.in/markets/stocks/story/paytm-shares-rally-6-as-fintech-returns-to-black-in-q4-check-fresh-target-prices-530230-2026-05-07",
+    "latest": false
+   },
+   {
+    "broker": "Bernstein",
+    "date": "2026-05-07",
+    "rating": "Outperform",
+    "tp": 1500,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "EBITDA in line; cost discipline; payment margin compression a negative",
+    "src": "Business Today https://www.businesstoday.in/markets/stocks/story/paytm-shares-rally-6-as-fintech-returns-to-black-in-q4-check-fresh-target-prices-530230-2026-05-07",
+    "latest": false
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2026-05-07",
+    "rating": "Buy",
+    "tp": 1350,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Strong quarter even ex-UPI incentives/PIDF",
+    "src": "Business Today https://www.businesstoday.in/markets/stocks/story/paytm-shares-rally-6-as-fintech-returns-to-black-in-q4-check-fresh-target-prices-530230-2026-05-07",
+    "latest": false
+   },
+   {
+    "broker": "Geojit",
+    "date": "2026-05-20",
+    "rating": "Accumulate",
+    "tp": 1302,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Thesis not reported in the source we found",
+    "src": "Trendlyne https://trendlyne.com/research-reports/stock/712312/PAYTM/one97-communications-ltd",
+    "latest": true
+   },
+   {
+    "broker": "Goldman Sachs",
+    "date": "2026-07-21",
+    "rating": "Buy",
+    "tp": 1500,
+    "prev": 1430,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "EBITDA 20% beat; payments share gains, merchant loans, postpaid scale-up",
+    "src": "Business Today; IIFL https://www.businesstoday.in/markets/stocks/story/paytm-q1-reviews-net-profit-jumps-heres-what-brokerages-say-544086-2026-07-21",
+    "latest": false
+   },
+   {
+    "broker": "Citi",
+    "date": "2026-07-21",
+    "rating": "Buy",
+    "tp": 1560,
+    "prev": 1425,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "EBITDA ₹200 cr, 16% beat; lower cloud costs, merchant-loan distribution; MDR optionality",
+    "src": "Business Today; IIFL https://www.businesstoday.in/markets/stocks/story/paytm-q1-reviews-net-profit-jumps-heres-what-brokerages-say-544086-2026-07-21",
+    "latest": true
+   },
+   {
+    "broker": "CLSA",
+    "date": "2026-07-21",
+    "rating": "Underperform",
+    "tp": 1050,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Take rates under pressure, growth sustainability unproven, MDR optimism priced in",
+    "src": "Business Today; IIFL https://www.businesstoday.in/markets/stocks/story/paytm-q1-reviews-net-profit-jumps-heres-what-brokerages-say-544086-2026-07-21",
+    "latest": false
+   },
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-07-21",
+    "rating": "Neutral",
+    "tp": 1475,
+    "prev": 1300,
+    "method": "P/E",
+    "multiple": "20x FY32E PAT, discounted",
+    "on": "FY32E→FY28E",
+    "thesis": "Strong GMV/profit, but cashback and processing costs weigh; net payment margin 8bps; valuation-driven Neutral. Est FY27E/FY28E rev ₹10,770/13,670 cr, EBITDA ₹1,010/2,080 cr, PAT ₹1,020/1,920 cr",
+    "src": "DSIJ; Trendlyne https://insights.dsij.in/markets/reports/report-details/one97-communications-ltd/44599",
+    "latest": true
+   },
+   {
+    "broker": "ICICI Securities",
+    "date": "2026-07-22",
+    "rating": "Buy",
+    "tp": 1498,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Thesis not reported in the source we found",
+    "src": "Trendlyne https://trendlyne.com/research-reports/stock/712312/PAYTM/one97-communications-ltd",
+    "latest": true
+   },
+   {
+    "broker": "Bernstein",
+    "date": "2026-07-22",
+    "rating": "Outperform",
+    "tp": 1500,
+    "prev": 1500,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Non-linear profit growth; FS distribution revenue +45% to ₹814 cr",
+    "src": "Free Press Journal https://www.freepressjournal.in/tech/paytm-q1-fy27-results-see-bernstein-retain-outperform-rating-as-financial-services-revenue-surges-45",
+    "latest": false
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2026-07-22",
+    "rating": "Buy",
+    "tp": 1600,
+    "prev": 1450,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Thesis not reported in the source we found",
+    "src": "Free Press Journal https://www.freepressjournal.in/tech/paytm-q1-fy27-results-see-bernstein-retain-outperform-rating-as-financial-services-revenue-surges-45",
+    "latest": false
+   },
+   {
+    "broker": "Emkay Global",
+    "date": "2026-07-22",
+    "rating": "Buy",
+    "tp": 1700,
+    "prev": 1500,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Thesis not reported in the source we found",
+    "src": "Free Press Journal https://www.freepressjournal.in/tech/paytm-q1-fy27-results-see-bernstein-retain-outperform-rating-as-financial-services-revenue-surges-45",
+    "latest": false
+   },
+   {
+    "broker": "Morgan Stanley",
+    "date": "2026-07-24",
+    "rating": "n.d.",
+    "tp": 1450,
+    "prev": 1175,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Executing well in large profit pool; ~19% EBITDA margin by FY29, ~25% revenue CAGR FY26-29; run-up prices in much of execution",
+    "src": "NewKerala / WebIndia123 (ANI) https://news.webindia123.com/news/Articles/Business/20260724/4478579.html",
+    "latest": true
+   },
+   {
+    "broker": "JPMorgan",
+    "date": "2026-07-24",
+    "rating": "n.d.",
+    "tp": 1300,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Beat across the board; indirect cost control; GMV acceleration on Soundbox adds; MTU 80m",
+    "src": "NewKerala / WebIndia123 (ANI) https://news.webindia123.com/news/Articles/Business/20260724/4478579.html",
+    "latest": true
+   },
+   {
+    "broker": "Investec",
+    "date": "2026-07-24",
+    "rating": "Buy",
+    "tp": 1720,
+    "prev": 1470,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Non-linear EBITDA expansion; core EBITDA ~10% above estimate",
+    "src": "WebIndia123 (ANI) https://news.webindia123.com/news/Articles/Business/20260724/4478579.html",
+    "latest": true
+   },
+   {
+    "broker": "Axis Capital",
+    "date": "2026-07-24",
+    "rating": "Buy",
+    "tp": 1490,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Adj. EBITDA +60% QoQ; payments growth, high-margin financial services, AI-led operating leverage",
+    "src": "WebIndia123 (ANI) https://news.webindia123.com/news/Articles/Business/20260724/4478579.html",
+    "latest": true
+   },
+   {
+    "broker": "Haitong Intl",
+    "date": "2026-07-24",
+    "rating": "Outperform",
+    "tp": 1460,
+    "prev": 1410,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Financial services beat; merchant GMV +32% on share gains; broad-based growth",
+    "src": "WebIndia123 (ANI) https://news.webindia123.com/news/Articles/Business/20260724/4478579.html",
+    "latest": true
+   },
+   {
+    "broker": "JM Financial",
+    "date": "2026-07-24",
+    "rating": "Buy",
+    "tp": 1500,
+    "prev": 1490,
+    "method": "EV/EBITDA",
+    "multiple": null,
+    "on": null,
+    "thesis": "AI-led automation drives structural cost efficiency; FS distribution fastest flywheel; 15-20% margin target earlier",
+    "src": "IANS Live https://ianslive.in/jm-financial-says-ai-led-automation-is-driving-paytms-structural-cost-efficiency-faster-profitability--20260724110103",
+    "latest": false
+   },
+   {
+    "broker": "Bernstein",
+    "date": "2026-08-10",
+    "rating": "Outperform",
+    "tp": 2200,
+    "prev": 1500,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "UPI MDR moved into base case from FY28E; +₹2,200 cr EBITDA by FY30E",
+    "src": "Business Today https://businesstoday.in/markets/stocks/story/paytm-shares-rally-9-today-to-hit-52-week-high-heres-why-bernstein-target-price-548280-2026-08-10",
+    "latest": false
+   },
+   {
+    "broker": "BofA",
+    "date": "2026-08-13",
+    "rating": "Buy",
+    "tp": 1775,
+    "prev": 1560,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Key MDR beneficiary: 18-24% upside to FY28-30 EPS at 25bps MDR; Soundbox, lending, UPI share gains",
+    "src": "Asianet Newsable (ANI); Business Today 2026-08-14 https://newsable.asianetnews.com/business/global-brokerages-raise-paytm-price-targets-on-potential-upi-mdr-articleshow-sb3tkii",
+    "latest": true
+   },
+   {
+    "broker": "JM Financial",
+    "date": "2026-08-13",
+    "rating": "Buy",
+    "tp": 1950,
+    "prev": 1500,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "UPI monetisation opens new earnings stream; MDR revenue ₹200 cr FY27 / ₹440 cr FY28",
+    "src": "Asianet Newsable (ANI) https://newsable.asianetnews.com/business/global-brokerages-raise-paytm-price-targets-on-potential-upi-mdr-articleshow-sb3tkii",
+    "latest": false
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2026-09-11",
+    "rating": "Buy",
+    "tp": 2100,
+    "prev": 1600,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "FY28-29 EPS +20-25% assuming 25bps UPI MDR",
+    "src": "Business Today https://www.businesstoday.in/markets/stocks/story/paytm-shares-hit-52-week-high-brokerage-expects-stock-to-cross-ipo-price-554904-2026-09-11",
+    "latest": false
+   },
+   {
+    "broker": "Bernstein",
+    "date": "2026-09-11",
+    "rating": "Outperform",
+    "tp": 2200,
+    "prev": 2200,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Merchant lending runway, operating leverage, UPI MDR",
+    "src": "Business Today https://www.businesstoday.in/markets/stocks/story/paytm-shares-hit-52-week-high-brokerage-expects-stock-to-cross-ipo-price-554904-2026-09-11",
+    "latest": true
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2026-09-16",
+    "rating": "Buy",
+    "tp": 2150,
+    "prev": 2100,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Factors 40bps MDR revenue pool; FY28-29 EPS +10-12%, FY27 PAT +18%",
+    "src": "GoodReturns; 5paisa (2026-09-17) https://www.goodreturns.in/news/why-paytm-shares-hit-new-52-week-high-after-new-upi-mdr-rules-jefferies-goldman-sachs-emkay-says-buy-1535037.html",
+    "latest": true
+   },
+   {
+    "broker": "Emkay Global",
+    "date": "2026-09-16",
+    "rating": "Buy",
+    "tp": 2400,
+    "prev": 1700,
+    "method": "DCF",
+    "multiple": "DCF + PV of UPI MDR",
+    "on": null,
+    "thesis": "UPI acquiring becomes contractual, recurring revenue; payments structurally self-sustaining",
+    "src": "GoodReturns; Business Today; Asianet Newsable https://www.goodreturns.in/news/why-paytm-shares-hit-new-52-week-high-after-new-upi-mdr-rules-jefferies-goldman-sachs-emkay-says-buy-1535037.html",
+    "latest": true
+   },
+   {
+    "broker": "Goldman Sachs",
+    "date": "2026-09-16",
+    "rating": "Buy",
+    "tp": 1500,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "40bps P2M MDR above 20-30bps expected; 40-70% upside risk to FY28E EBITDA (~₹1,400 cr high case); target not yet revised",
+    "src": "GoodReturns; NewKerala https://www.goodreturns.in/news/why-paytm-shares-hit-new-52-week-high-after-new-upi-mdr-rules-jefferies-goldman-sachs-emkay-says-buy-1535037.html",
+    "latest": true
+   },
+   {
+    "broker": "CLSA",
+    "date": "2026-09-16",
+    "rating": "Hold",
+    "tp": 1600,
+    "prev": 1050,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Upgrade after UPI MDR framework; rationale not reported",
+    "src": "Business Today https://www.businesstoday.in/markets/stocks/story/paytm-pine-labs-share-price-targets-as-mdr-charges-on-upi-above-rs-2000-introduced-555760-2026-09-16",
+    "latest": true
+   },
+   {
+    "broker": "JM Financial",
+    "date": "2026-09-17",
+    "rating": "Buy",
+    "tp": 2150,
+    "prev": 1950,
+    "method": "EV/EBITDA",
+    "multiple": "40x",
+    "on": "FY28E (Jun-28E in Aug)",
+    "thesis": "MDR adds ₹210 cr FY27 / ₹470 cr FY28 revenue and ₹440 cr FY28 adj. EBITDA",
+    "src": "5paisa https://www.5paisa.com/blog/paytm-pine-labs-draw-brokerage-attention-after-new-upi-mdr-framework",
+    "latest": true
+   },
+   {
+    "broker": "Macquarie",
+    "date": "2026-09-30",
+    "rating": "Outperform",
+    "tp": 2025,
+    "prev": 1235,
+    "method": "P/E",
+    "multiple": "45x",
+    "on": "FY28E",
+    "thesis": "MDR notification adds ~₹1,000 cr revenue at high EBITDA conversion; top fintech pick; FY27-29 PAT CAGR ~62%",
+    "src": "NewKerala (IANS/ANI) https://www.newkerala.com/news/a/macquarie-raises-paytm-target-price-64-2025-names-679.htm",
+    "latest": true
+   }
+  ]
+ },
+ "industry": {
+  "structure": "UPI dominates Indian retail payments by volume and carries no merchant fee (MDR) by government policy since Jan-2020; the government paid banks and apps an incentive instead, and a separate Payments Infrastructure Development Fund (PIDF) subsidised devices in smaller towns until Dec-2025. Paytm earns on payments through device rent (Soundbox, card machines), MDR on cards, EMI and credit on UPI, and a processing margin that it says is now \"comfortably above 4bps\" of GMV.",
+  "mdr": "On 15-Sep-2026 NPCI announced a 0.4% MDR on merchant UPI payments above ₹2,000 (capped), from 15-Oct-2026; small merchants are exempt and the split between banks, apps and acquirers was to be settled. Brokers put the FY28E revenue effect for Paytm at ₹470 cr (JM Financial) to ~₹1,000-1,120 cr (Macquarie, Emkay); Goldman saw 40-70% upside risk to its FY28E EBITDA.",
+  "competition": "Merchant payments: PhonePe (largest UPI app; DRHP filed 2026), Google Pay, BharatPe, Pine Labs (enterprise POS; Paytm's 1.57 crore devices vs Pine Labs' 21.7 lakh digital checkout points), Razorpay, bank acquirers. Loan distribution: lenders' own apps and other fintech distributors (PB Fintech in insurance and credit).",
+  "src": "NPCI announcement as reported by Business Today / GoodReturns / 5paisa (15-17 Sep-2026); Paytm Q1FY27 release (20-Jul-2026); Pine Labs Q1FY27 presentation (28-Jul-2026)",
+  "published": "2026-09-17"
+ },
+ "ownership": {
+  "categories": {
+   "fii": 48.09,
+   "dii": 24.87,
+   "mf": 17.9,
+   "public": 27.04
+  },
+  "categoriesMar26": {
+   "fii": 49.4,
+   "dii": 23.08,
+   "public": 27.51
+  },
+  "trend": "Paytm has no promoter. Foreign holders fell from 63.7% (Dec-2023) to 48.1% (Jun-2026) as Berkshire, SoftBank and Antfin (9.85% at Mar-25, nil at Mar-26) sold; domestic institutions rose from 6.1% to 24.9% over the same period, and the company became \"Indian owned and controlled\" (domestic investors 50.3% at Mar-26). The founder holds 19.25% (9.04% directly and 10.21% through Resilient Asset Management, Mar-26).",
+  "src": "BSE shareholding patterns via Screener.in; PTI 16-Jul-2026; AR FY26 note 10(a) and secretarial audit",
+  "published": "2026-08-21"
+ },
+ "stockEvents": [
+  {
+   "date": "2021-11-18",
+   "event": "Listed at an issue price of ₹2,150; first weekly close ₹1,561"
+  },
+  {
+   "date": "2024-01-31",
+   "event": "RBI action against Paytm Payments Bank; the stock fell from ₹763 (weekly close, 25-Jan) to ₹341 (16-Feb and 24-May-2024 weekly closes)"
+  },
+  {
+   "date": "2026-04-02",
+   "event": "₹1,006 at the start of our valuation window (1-Apr-2026)"
+  },
+  {
+   "date": "2026-08-10",
+   "event": "Rallied on Bernstein's note that UPI MDR could come into the base case"
+  },
+  {
+   "date": "2026-09-18",
+   "event": "₹1,850, the high of the window, after NPCI's 15-Sep MDR announcement"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Closed at ₹1,678 (NSE)"
+  }
+ ],
+ "moat": "Paytm's edge is reach: 1.57 crore paying device merchants, 5 crore registered merchants and 8 crore monthly users give it the largest merchant-payments footprint in India and the data to distribute loans to those merchants. The device rent and the merchant relationship are sticky; the payment itself (UPI) is free and contested by PhonePe and Google Pay. The loan-distribution engine depends on partner lenders' appetite and on RBI rules for digital lending and default guarantees.",
+ "critiques": [
+  "Profit is one year old and FY26 still leaned on ₹854 cr of interest income: EBITDA (₹502 cr) was smaller than other income.",
+  "The UPI MDR is announced but not monetised: the sharing formula between banks, apps and acquirers was not set by 30-Sep, and merchants can avoid it by splitting payments or switching modes (our assumption, as for Pine Labs).",
+  "Loan distribution (31% of revenue) depends on partner lenders; unsecured small-ticket credit is cyclical and the RBI has tightened digital-lending and default-guarantee rules before.",
+  "Regulatory history: the RBI shut the associate Payments Bank (licence cancelled 24-Apr-2026, liquidation ordered 8-Jul-2026); an ED show-cause notice under FEMA (Feb-2025) is partly compounded and partly open.",
+  "Stock pay: ESOP cost ₹250-300 cr guided for FY27; fully diluted shares 67.9 cr vs 64.0 cr basic (Q1FY27 release)."
+ ],
+ "gaps": [
+  "Broker notes read only as press and aggregator reports; methods are disclosed for four of eighteen brokers.",
+  "No dated FY27E/FY28E consensus revenue, EBITDA or EPS on or before 30-Sep-2026 (only Macquarie's implied Visible Alpha figures and Bernstein's FY29E EPS).",
+  "Named holders at Jun-2026 not retrieved (BSE pattern page not readable); Mar-2026 annual-report holders used.",
+  "Q2FY26 revenue split not read; ESOP cost for Q4FY26 and Q1FY27 not disclosed separately; loans-distributed value no longer disclosed after Q4FY25.",
+  "FY26 UPI incentive amount not finalised by May-2026; SEBI settlement amount (May-2025) not disclosed; ₹850 cr FY23 buyback size not restated in AR FY26 (share count only).",
+  "PA licence dates for PPSL (Aug/Nov/Dec-2025) from press reports, not the exchange filings.",
+  "UBS: no 2026 note dated on or before 30-Sep found.",
+  "Morgan Stanley and JPMorgan ratings are not stated in the Jul-24 sources.",
+  "Citi: no Aug/Sep 2026 note with a new TP found; the Jul-21 Rs 1,560 is the latest.",
+  "Nomura, HSBC, Dolat, Kotak: no 2026 Paytm note found on or before 30-Sep.",
+  "Valuation method is not disclosed in public sources for most brokers (GS, Citi, Bernstein, Jefferies, MS, JPM, CLSA, BofA, Investec, Axis, Haitong, I-Sec, Geojit, YES).",
+  "Jefferies Apr-27 Business Standard note (TP 1,350) could not be fetched (HTTP 403).",
+  "Geojit (May-20) and YES Securities (Apr-14 preview) are stale pre-Q1FY27 views; no later notes found."
+ ],
+ "conflicts": [
+  "CLSA rating scale: 2026-07-21 reported as Underperform (TP 1050); 2026-09-16 Business Today says 'upgraded to Hold from Reduce'. Treated as the same bearish rating, described differently.",
+  "Goldman Sachs 2026-09-16: GoodReturns gives a Buy / TP 1,500 with 40-70% FY28E EBITDA upside, below the then-CMP of 1,755. The TP was evidently not yet revised.",
+  "Goldman prev TP 1,430 and Citi prev TP 1,425 (Jul-21) come from search-result snippets of the Business Today article; the fetched article text confirmed only the new TPs.",
+  "JM Financial prev TP in Aug-13 note: ANI says 1,500, Business Today 2026-08-14 does not state it; consistent with the Jul-24 TP of 1,500.",
+  "JM Financial Sep note (5paisa 2026-09-17) does not restate its rating or method; Buy and 40x FY28E EV/EBITDA are carried from earlier notes.",
+  "Bernstein Sep-11 shown as 'top pick' with no rating; Outperform carried from Aug-10."
+ ]
+}

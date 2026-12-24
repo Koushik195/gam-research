@@ -6,6 +6,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'AEGISLOG', 'research');
+// As-of guard (TCS pattern): after a results update moves assumptions.asOf, this script must not rewrite the 30-Sep-2026
+// initiation text or re-derive the multiples (tools/publish.js runs it on every publish).
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('AEGISLOG: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 const M = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', 'AEGISLOG.json'), 'utf8'));
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keepR = SCR.periods.map(p => /^Mar 20(1[89]|2\d)$/.test(p) && `${p.slice(-4)}-05-30` <= '2026-09-30');

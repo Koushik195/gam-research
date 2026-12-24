@@ -1,0 +1,231 @@
+{
+ "asOf": "2026-11-13",
+ "_note": "GAM Research forecast drivers for Reliance Power (consolidated, ₹ crore). One segment: power generation (Sasan 3,960 MW, Rosa 1,200 MW, 140 MW of solar/CSP and 5 MW wind). Revenue = units generated (MU) × revenue per unit (the build in `powerBuild`, checked against the model in RPOWER.ctx.js); EBITDA = revenue × margin. No contribution is modelled from the SECI/SJVN solar-plus-storage awards before FY30 (no financial closure, no commissioning date announced by 30-Sep-2026, ~₹10,000 cr+ of capex unfunded), so their capex is also left out. Forecasts carry no exceptional items. No minorities (none in the accounts since FY24). Valued on EV/EBITDA (GAM's power method; no current broker coverage) on Sep-28E EBITDA.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "power",
+   "name": "Power generation (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 7620,
+   "growth": [
+    -1.71,
+    1.4558,
+    1.4254
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    28.5,
+    29,
+    29
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "ebitdaScr"
+   },
+   "_why": "Revenue = MU × ₹/kWh (see powerBuild). Generation held at FY26's 37,100 MU (Sasan 30,092 MU at ~87% PLF, Rosa 6,952 MU, solar/CSP ~60 MU): Sasan already runs well above the ~60% national thermal average and has no spare capacity; Rosa's dispatch depends on UP's merit order. Revenue per unit ₹2.054 in FY26 (incl. Rosa's finance-lease income); Q1FY27 revenue +3.75% YoY on higher fuel pass-through. We use ₹2.075 / 2.105 / 2.135: Sasan's bid tariff is mostly fixed (escalable components small), Rosa passes through coal costs.",
+   "_marginWhy": "EBITDA margin (Screener operating profit) 28% (FY25), 31.0% (FY26), 28.7% (Q1FY27, fuel cost +10.3% YoY). FY23-FY24 were depressed by provisions inside expenses (Q3FY24 operating loss of ₹364 cr). We use 29.5% / 30% / 30%: no new capacity, fuel inflation partly passed through; FY26 included ~₹99 cr of written-off balances that we do not repeat but we also assume Q1's fuel squeeze persists.",
+   "_q2Why": "Q2FY27 (13-Nov-2026): revenue ₹1,830 cr (−7.3% YoY, −6.5% QoQ) while fuel cost rose 1.4% YoY; H1 ₹3,786 cr (−1.9% YoY). The company does not disclose generation or tariff in the results, so we cannot split volume from price. We cut FY27E revenue to ₹7,490 cr (H2 at H2FY26 less ~1.5%) and keep the FY28-29E growth rates on the lower base (−2.7% vs initiation). UPPCL deducted ₹157.6 cr from Rosa's bills in Q2; Rosa disputes it and carries it as a receivable, so revenue is not reduced by it (we flag it as a risk).",
+   "_q2MarginWhy": "Q2FY27 EBITDA margin 28.0% (Q1 28.7%, H1 28.3%; FY26 31.0%): fuel cost 54.7% of revenue vs 50.0% a year ago, partly offset by lower generation/admin expenses. FY27E cut to 28.5% (H2 ~28.7%) and FY28-29E to 29.0% (from 30%): two quarters now show the fuel squeeze is not passing through."
+  }
+ ],
+ "powerBuild": {
+  "_note": "Units generated × revenue per unit = segment revenue. Checked against the model in RPOWER.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "mu": 37103.43,
+   "revenue": 7620,
+   "revPerKwh": 2.054
+  },
+  "mu": [
+   37100,
+   37100,
+   37100
+  ],
+  "revPerKwh": [
+   2.0189,
+   2.0483,
+   2.0775
+  ],
+  "_q2Why": "Revenue per unit lowered to match the revised revenue at unchanged generation (37,100 MU): generation for Q2 is not disclosed, so the cut is carried in ₹/kWh."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated items (none: segment EBITDA = consolidated operating EBITDA)",
+ "_unallocWhy": "One segment covers the whole company.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "ESOS 2024 cost ₹6 cr in FY26 (inside employee cost); not material.",
+ "capex": [
+  250,
+  250,
+  250
+ ],
+ "_capexWhy": "Maintenance only: purchase of fixed assets was ~₹116 cr in FY26 (Screener: CFO ₹2,824 cr, FCF ₹2,708 cr). We allow ₹250 cr a year for Sasan's mine and plant upkeep. The 930 MW solar + 465 MW BESS SECI project (company: >1,700 MWp of panels) and the two SJVN projects would need well over ₹10,000 cr; none had announced financing by 30-Sep-2026, so we leave both the capex and the EBITDA out and treat them as an option (see valuation).",
+ "depRateOnGrossBlock": 1.55,
+ "_depWhy": "Depreciation ₹829 cr in FY26 on a gross block of ₹53,715 cr (1.54%); Q1FY27 ₹207 cr. Most of Sasan's mining amortisation (₹912 cr in FY26) sits in fuel cost, i.e. inside EBITDA, not in depreciation. 1.55% gives ~₹835-845 cr a year.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Reliance Power is a net borrower (borrowings ₹14,812 cr vs cash ₹1,705 cr at Mar-26), so interest on deposits is built into other income below.",
+ "otherIncome": [
+  330,
+  270,
+  270
+ ],
+ "_otherIncomeWhy": "Built from the FY26 note (₹368.8 cr): fixed-deposit interest ₹110 cr, late-payment surcharge from discoms ₹106 cr, government grant amortisation ₹53 cr, insurance claims ₹30 cr, ICD interest ₹17 cr, write-backs and other ₹53 cr. Q1FY27 was ₹147 cr (high). FY27E ₹360 cr (Q1 + ~₹70 cr a quarter); FY28-29E ₹300 cr: grant ₹53 cr and deposit interest ~₹110 cr continue, late-payment surcharge and insurance fade.",
+ "interest": [
+  1515,
+  1390,
+  1290
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Finance cost ₹1,666 cr in FY26 (rupee term loans ₹1,001 cr, foreign-currency loans ₹409 cr, other ₹256 cr) and ₹386.6 cr in Q1FY27 (−9.2% YoY). Sasan (₹7,022 cr) and Rosa (₹2,106 cr) amortise monthly at 11-15%; the defaulted SMPL (US$185 mn) and RSTEPL (₹1,815 cr) loans keep accruing interest. FY27E ₹1,540 cr (Q1 × 4 less amortisation), then −₹90 cr a year.",
+ "taxRate": [
+  5,
+  40,
+  38
+ ],
+ "_taxWhy": "Consolidated tax is high because profitable Sasan and Rosa pay tax while losses at RSTEPL (CSP) and SMPL (Samalkot) cannot be set off: FY26 tax ₹192 cr on ₹237 cr of PBT before exceptional items (81%); Q1FY27 44%. We use 45% / 40% / 38% as Sasan's and Rosa's profits rise relative to the loss-makers' interest.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend since FY17; lenders' cash sweeps and the going-concern uncertainty rule it out.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.72,
+  "terminalGrowth": 2,
+  "years": 10,
+  "fadeGrowthTo": 2,
+  "fadeMarginTo": 30,
+  "fadeCapexPctTo": 3.5,
+  "depPctOfSales": 11,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta × ERP. Debt is ~60% of capital at the 30-Sep-2026 market value (net debt ~₹13,100 cr vs market value ₹8,140 cr), so we set beta so the rate equals our WACC: cost of equity ~15.5% (beta 1.5: ADAG governance, going-concern uncertainty), post-tax cost of debt ~8.6% (~11.5% × 0.75) → WACC ~10.8% (beta 0.72).",
+  "_tgWhy": "2%: Rosa's PPA runs 25 years (AR FY26 note 11), Sasan's are long-term, and the plants are coal; we assume the cash flows roughly continue at Sasan's low cost of power, not that they grow with demand.",
+  "_fadeGrowthWhy": "No new capacity in the forecast; growth fades to 2%.",
+  "_fadeMarginWhy": "Margin held at 30%.",
+  "_fadeCapexWhy": "Maintenance capex rises from ~3% to 3.5% of revenue as Sasan's mine deepens."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Fuel costs ease, Rosa runs harder and Sasan's PLF stays near 90%: margin back to FY26's 31-32%; a funded SECI project and settlement of the Samalkot and CSP debts lift sentiment, and the stock trades at its upper-quartile multiple.",
+   "fadeMarginTo": 32,
+   "segments": {
+    "power": {
+     "growthDelta": 1,
+     "marginDelta": 2
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Fuel costs keep rising faster than tariffs, Rosa is backed down and enforcement actions (ED attachments, the US Exim IBC case, SEBI's forensic audit) start to bite on funding: margin falls to ~26-27% and the stock trades at its lower-quartile multiple.",
+   "fadeMarginTo": 27,
+   "segments": {
+    "power": {
+     "growthDelta": -2,
+     "marginDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Power generation (consolidated)",
+    "seg": "power",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 13.5,
+     "bull": 16,
+     "bear": 12.5
+    },
+    "note": "Own one-year-forward EV/EBITDA since 1-Apr-2021 (EV = market value on the shares outstanding at each date + borrowings + minorities − cash − investments at the latest published March balance sheet, VIPL's debt removed once its EBITDA leaves the forward year; forward reported operating EBITDA; every weekly close; trough year FY24 excluded): median 13.8x (234 weekly closes), × the ten Power names' EV/EBITDA move against their five-year medians (−0.75%; Reliance Power is outside the settled set) = 13.7x → 13.5x (bull 16x = 75th percentile 16.3x × move; bear 12.5x = 25th percentile 12.5x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings less cash and investments (incl. the defaulted Samalkot and CSP loans)",
+    "note": "Model forecast"
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA",
+     "method": "sotp",
+     "role": "primary",
+     "why": "GAM's method for private power producers (ADANIPOWER, NAVA): no broker has a current note on Reliance Power. Sep-28E operating EBITDA × 13.5x, less net debt at Sep-27E (including the defaulted Samalkot and CSP loans). Own one-year-forward EV/EBITDA since 1-Apr-2021 (EV = market value on the shares outstanding at each date + borrowings + minorities − cash − investments at the latest published March balance sheet, VIPL's debt removed once its EBITDA leaves the forward year; forward reported operating EBITDA; every weekly close; trough year FY24 excluded): median 13.8x (234 weekly closes), × the ten Power names' EV/EBITDA move against their five-year medians (−0.75%; Reliance Power is outside the settled set) = 13.7x → 13.5x (bull 16x = 75th percentile 16.3x × move; bear 12.5x = 25th percentile 12.5x × move)."
+    },
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.55,
+      "bull": 0.8,
+      "bear": 0.45
+     },
+     "why": "Own P/B on forward book since 1-Apr-2021: median 0.57x, × the ten Power names' P/B move against their five-year medians (−2.85%; Screener's P/B series is rounded to 0.1x, cross-check only) = 0.55x Sep-28E book (bull 0.8x, bear 0.45x at the 75th/25th percentiles)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at a 10.8% WACC, terminal growth 2%, margin 30%, maintenance capex only; less net debt."
+    }
+   ]
+  }
+ },
+ "_q2OtherIncomeWhy": "Other income fell to ₹59.8 cr in Q2 (Q1 ₹147.4 cr; Q2FY26 ₹93.1 cr); H1 ₹207 cr. Cash and bank balances fell to ₹1,594 cr (Mar-26 ₹1,705 cr) as Rosa prepaid debt. FY27E ₹330 cr (H2 ~₹60 cr a quarter), FY28-29E ₹270 cr (was ₹300 cr).",
+ "_q2InterestWhy": "Finance cost ₹388 cr in Q2 (Q1 ₹387 cr); borrowings fell to ₹13,802 cr at Sep-26 from ₹14,812 cr at Mar-26 (Rosa prepaid a loan and paid ₹25.3 cr of prepayment charges, shown as an exceptional item). FY27E ₹1,515 cr, then ₹1,390 / 1,290 cr on the faster amortisation.",
+ "_q2TaxWhy": "H1FY27 tax was a net credit of ₹10.1 cr (Q2 deferred-tax credit ₹95.9 cr). On our numbers H2 profit before tax is close to nil, so FY27E tax is ~5% of PBT; FY28-29E unchanged at 40% / 38% (Sasan and Rosa pay tax, loss-makers' losses cannot be set off).",
+ "_q2Note": "Results update 13-Nov-2026 (Q2FY27 reported 12-Nov-2026). Valuation method and multiples unchanged (13.5x Sep-28E EV/EBITDA; P/B and DCF cross-checks): the quarter changes earnings, not the evidence behind the multiple. Forecasts still exclude exceptional items (Q2: ₹25.3 cr loan prepayment charge)."
+}

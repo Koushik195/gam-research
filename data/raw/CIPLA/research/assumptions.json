@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-28",
  "_note": "GAM Research forecast drivers for Cipla (consolidated, ₹ crore; profit attributable to shareholders, see tools/authoring/CIPLA.patch.js). Cipla reports one operating segment (pharmaceuticals) and revenue by customer location (India, USA, One Africa, Rest of world: AR FY26 note 53), so the engine runs on one revenue-growth path and one EBITDA-margin path; the business-line build (US revenue built in US dollars x an assumed rupee rate) sits in `businessLines` and the authoring script checks that it sums to model revenue. Other income = treasury yield x opening net cash on the company's basis (Screener cash and investments + bank deposits in other financial assets - non-current strategic investments - borrowings incl. leases: Rs10,526 cr at Mar-26) + recurring non-treasury income. Valued on P/E, as the street does.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  8.92,
-  11.45,
-  7.98
+  7.55,
+  11.7,
+  8.31
  ],
  "_revenueWhy": "Built by business (see businessLines; the script checks the sum). FY27E +8.9%: One India +11% (Q1 +12.4%, ~8% organic per Elara; management guides double-digit, market-beating growth for FY27-28; Yurpeak ~Rs80 cr in Q1); North America $775mn (FY26 $780mn; Q1 $162mn; we assume $180 / 205 / 228mn in Q2-Q4 as gVentolin ramps, gAdvair (approved 27-Jul-2026) launches in Q2 and one or two of gSymbicort, the third respiratory asset and the peptide (gGattex per Nomura and Elara) arrive in H2: below management's $1bn exit run-rate, which needs ~$250mn in Q4); rupee at Rs94.5/$ (Q1: Rs1,532 cr / $162mn = Rs94.6). One Africa +5.4% in rupees (flat in dollars: the lost South African tender weighs on the next three quarters and marketing spend is now netted from revenue). Rest of world +10% (EMEU +5% in dollars in Q1, API +57%, weaker rupee). Reported growth carries a ~2pp drag from the new revenue presentation (Q1 +2.3% reported, ~4% like-for-like). FY28E +11.4%: full year of the FY27 launches, possible gDovato first-to-file exclusivity (Elara) and partial return of lanreotide; US $900mn at Rs96.5. FY29E +8.0%: US $920mn (price erosion on FY27 launches as competitors enter) at Rs98.5; India +10%.",
  "businessLines": {
@@ -21,9 +21,9 @@
    "row": 4325.38
   },
   "usdMn": [
-   775,
-   900,
-   920
+   750,
+   880,
+   910
   ],
   "fx": [
    94.5,
@@ -32,17 +32,17 @@
   ],
   "growth": {
    "india": [
-    11,
+    12,
     10,
     10
    ],
    "africa": [
-    5.4,
+    3,
     8,
     8
    ],
    "row": [
-    10,
+    6,
     8,
     8
    ]
@@ -50,7 +50,7 @@
  },
  "ebitdaMargin": [
   18.5,
-  21,
+  20.5,
   21
  ],
  "_marginWhy": "Company-defined EBITDA margin (excluding other income): 25.9% (FY25), 21.0% (FY26), 16.7% in Q1FY27 (25.6% a year earlier) after gRevlimid ended (last shipments in the Dec-2025 quarter), lanreotide stopped (partner Pharmathen's Greek plant under a USFDA import alert since Apr-2026), war-related costs of 1-2% of revenue and launch costs already in the base. Guidance: 18.5-20% for FY27, H2-weighted and 'predicated on the launches' (CFO, 23-Jul-2026); '20 plus' should be sustained after that (CFO, 13-May-2026). FY27E 18.5%: the bottom of the range, because Q1 was 16.7% and our US build is below management's. FY28E 21.0%: full year of high-margin in-house respiratory launches (gAdvair, gVentolin, gSymbicort), India chronic mix, R&D held at ~7% of sales. FY29E 21.0%: US price erosion offset by India operating leverage. Each 1pp of margin is ~Rs340 cr of EBITDA (~5% of FY28E EPS).",
@@ -86,9 +86,9 @@
  "_interestLabel": "Interest cost (mostly lease liabilities)",
  "_interestWhy": "FY26 Rs54 cr; Q1FY27 Rs17 cr (Rs68 cr annualised). Debt is Rs600 cr including leases (Jun-26).",
  "taxRate": [
-  26,
-  26,
-  26
+  27.25,
+  27,
+  27
  ],
  "_taxWhy": "Effective tax rate 25.9% in FY26 and 27.3% in Q1FY27 (22.4% in FY25 after deferred-tax credits). 26%: India at the 25.2% concessional rate, the US and South Africa higher, plus a small share of associate losses.",
  "payout": [
@@ -179,5 +179,9 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 (27-Oct-2026): revenue Rs7,404 cr (+4% QoQ, -2.4% YoY); One India Rs3,516 cr (+12% YoY, highest ever; H1 ~+12%), North America $172mn (our path $180mn; gAdvair approved but launch slipped to Q3 as the first DPI from the new US plant; gVentolin supply-constrained), One Africa $123mn (-8% YoY in dollars, +19% QoQ) (South African tender lost, favourable court ruling days before the results), EMEU $101mn. Changes: India FY27E +12% (was +11%); US $750mn in FY27E (was $775mn: H1 $334mn, H2 $416mn = Q3 ~$195mn, Q4 ~$221mn, still below management's $1bn exit run-rate, which needs Q4 ~$250mn), $880mn in FY28E (was $900mn) and $910mn in FY29E (was $920mn) as launches arrive a quarter later; lanreotide is excluded from FY27 by management. One Africa +3% in FY27E (was +5.4%: primary sales are declining on the tender loss and the netting of marketing spend). Rest of world (EMEU + API) +6% in FY27E (was +10%): EMEU $101mn in Q2 (-8% YoY in dollars, H1 about -2%) amid geopolitical headwinds.",
+ "_q2Why_margin": "Q2 EBITDA margin 18.7% (+200 bp QoQ, as guided; gross margin 64.4%); H1 17.8%. Management kept FY27 guidance of 18.5-20% with sequential gains in Q3 and Q4 (CFO and CEO, 27-Oct-2026 call), so FY27E stays at 18.5%, the bottom of the range: H2 needs ~19.1%. FY28E cut 50 bp to 20.5% (was 21%): the high-margin US respiratory launches arrive later and smaller than we had assumed, while launch and manufacturing-readiness costs are already in the base (other expenses Rs1,908 cr, +4% QoQ). FY29E unchanged at 21%.",
+ "_q2Why_tax": "ETR 27.2% in Q2 and ~27.2% in H1; the CFO guides 27-27.5% for FY27 (27-Oct-2026 call). We use 27.25% for FY27E and 27% for FY28-29E (was 26%): two quarters above our 26% and no sign of the deferred-tax credits that lowered FY25.",
+ "_q2Why_valuation": "Method and multiple unchanged (26.5x P/E on Sep-28E EPS; EV/EBITDA and DCF cross-checks): the quarter moves the timing of US launches, not the evidence behind the multiple."
 }

@@ -1,6 +1,9 @@
 // Authoring source for the Brigade Enterprises initiating-coverage report (as of 30-Sep-2026, Q1FY27 basis).
 // Basis: consolidated. Part A (this file): chapters on reported financials. Part B: BRIGADE.research.js, merging part2-6.
 // Usage: node tools/authoring/BRIGADE.js
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/BRIGADE.update-Q2FY27.js instead, and initiation.json is left as published.
+if (require.main === module && JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'BRIGADE', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('BRIGADE: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./BRIGADE.ctx');
 const { fs, path, RD, C, SG, A, F, Q, n0, n1, n2, pc1, price, b } = X;
 const f26 = C.fy26, q1 = C.q1fy27, CF = C.mgmtCashFlow, SA = SG.annual, L = q1.launched;

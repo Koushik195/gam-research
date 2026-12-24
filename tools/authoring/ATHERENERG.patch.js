@@ -23,7 +23,17 @@
 const SHARES_FD = 40.40556; // crore, fully diluted at 30-Sep-2026
 const RAISE = 2500; // ₹ crore: QIP 1,300 + IJF 200 + warrants 1,000 (incl. 750 due on conversion)
 
+// 6) Q2FY27 results update: Rs1,674 is the 27-Oct-2026 close (the trading day after the 26-Oct results) from Screener's
+//    daily series (api/company/1285444/chart, days=365, fetched 22-Dec-2026); the weekly series jumps from 23-Oct to
+//    30-Oct. Points after an as-of are dropped by src/model.js as usual (3MINDIA.patch.js precedent).
+const DAILY = [['2026-10-26', 1575], ['2026-10-27', 1674]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'ATHERENERG.patch.js: Q3FY26 inserted; cash-flow rows realigned; FY26 gross block; Mar-26 pro forma for the Jul/Aug-2026 equity raise.', fetchedAt: S.fetchedAt };
   // 1) Q3FY26

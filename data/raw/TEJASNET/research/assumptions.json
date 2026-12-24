@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-19",
  "_note": "GAM Research forecast drivers for Tejas Networks (consolidated, Rs crore). Single-segment model: revenue growth + EBITDA margin, built from three revenue lines in `build` (non-BSNL business; BSNL 4G add-on supplies against the TCS LoI of 27-Aug-2026; BSNL AMC) and a contribution-margin / fixed-cost build, both checked against model revenue and EBITDA in tools/authoring/TEJASNET.ctx.js. Working capital: the engine would hold it at FY26's 410% of revenue (a year of BSNL receivables and add-on inventory on a revenue trough); we hold it at Tejas's pre-BSNL norm and treat the excess as cash-like (otherTreasury, below). Valued on EV/Sales on Sep-28E revenue; multiples derived in TEJASNET.ctx.js and written here by TEJASNET.val.js.",
  "years": [
   "FY27E",
@@ -12,17 +12,17 @@
   0.5
  ],
  "revenueGrowth": [
-  134.814,
-  18.803,
-  -4.127
+  117.588,
+  20.292,
+  -6.131
  ],
- "_revenueWhy": "FY26 revenue Rs1,103 cr (almost all non-BSNL: TCS revenue Rs28 cr). Build (Rs cr): non-BSNL 1,790 / 2,240 / 2,800 (Q1FY27 Rs402 cr, +99% YoY, half international; order book Rs1,529 cr; NEC 5G radios, South-America 5G, BharatNet III routers (~43,000 of ~60,000 still to ship), optical/DCI; +66% / +25% / +25%); BSNL add-on supplies 800 / 737 / 0 (TCS LoI Rs1,537 cr for 18,685 sites, PO awaited at 30-Sep-2026; inventory already bought, so deliveries can start in H2FY27; the APO had already slipped a year); BSNL AMC 0 / 100 / 150 (management: starts 'in the next few quarters', 8 years, size undisclosed: our assumption). Total 2,590 / 3,077 / 2,950. No new BSNL supply phase, no ITI-route supply and no D2M in the base.",
+ "_revenueWhy": "FY26 revenue Rs1,103 cr (almost all non-BSNL: TCS revenue Rs28 cr). Build (Rs cr): non-BSNL 1,790 / 2,240 / 2,800 (Q1FY27 Rs402 cr, +99% YoY, half international; order book Rs1,529 cr; NEC 5G radios, South-America 5G, BharatNet III routers (~43,000 of ~60,000 still to ship), optical/DCI; +66% / +25% / +25%); BSNL add-on supplies 800 / 737 / 0 (TCS LoI Rs1,537 cr for 18,685 sites, PO awaited at 30-Sep-2026; inventory already bought, so deliveries can start in H2FY27; the APO had already slipped a year); BSNL AMC 0 / 100 / 150 (management: starts 'in the next few quarters', 8 years, size undisclosed: our assumption). Total 2,590 / 3,077 / 2,950. No new BSNL supply phase, no ITI-route supply and no D2M in the base. [Q2FY27 update, 19-Oct-2026: non-BSNL cut to 1,600 / 2,050 / 2,560; total 2400 / 2887 / 2710. See _q2Why.]",
  "build": {
   "_note": "Revenue (Rs cr) and contribution margins (%) by line, and fixed costs (Rs cr). EBITDA = sum of line revenue x contribution margin - fixed costs. Checked in TEJASNET.ctx.js.",
   "nonBsnl": [
-   1790,
-   2240,
-   2800
+   1600,
+   2050,
+   2560
   ],
   "bsnl": [
    800,
@@ -56,9 +56,9 @@
   ]
  },
  "ebitdaMargin": [
-  -4.795,
-  2.183,
-  3.864
+  -8.5,
+  -0.438,
+  0.399
  ],
  "_marginWhy": "EBITDA before other income (Screener basis): -61.8% in FY26 (incl. Rs170 cr inventory and Rs108 cr warranty provisions), -24.9% in Q1FY27. Contribution margin (revenue less materials, freight and variable service cost): ~42-43% on the non-BSNL mix (wireline-heavy; FY24 gross margin 28.4% was BSNL-heavy, FY25 22.1%); 28% on BSNL radios ('same economics' as the original order); 60% on AMC. Fixed costs ~Rs1,100 cr in FY27E (R&D net of capitalisation ~Rs280 cr, S&M ~Rs170 cr, G&A ~Rs135 cr, manufacturing and service overheads ~Rs375 cr, warranty and credit-loss provisions ~Rs140 cr; employee costs 'flat'), rising ~3.5% a year. Result -4.8% / +2.2% / +3.9%: EBITDA turns positive in FY28E, in line with management's '12 to 18 months' for positive EBITDA, but EBIT and PAT stay negative to FY29E. Breakeven at EBIT needs ~Rs3,500 cr+ of revenue.",
  "capex": [
@@ -187,5 +187,7 @@
     }
    ]
   }
- }
+ },
+ "_q2Why": "Q2FY27 (16-Oct-2026): revenue Rs406 cr, flat QoQ, even with initial BSNL add-on shipments and the first South-America 5G RAN shipments in it; our path had non-BSNL alone at ~Rs431 cr. Non-BSNL revenue cut to Rs1,600 / 2,050 / 2,560 cr (was 1,790 / 2,240 / 2,800): H2FY27 needs ~Rs800 cr+ of non-BSNL on a Rs2,315 cr order book, still mostly BSNL. BSNL add-on kept at Rs800 cr in FY27E (deliveries started in Q2; most POs expected by Dec-26) and Rs737 cr in FY28E; AMC, contribution margins and fixed costs unchanged (Q2 EBITDA -Rs107 cr fits ~42% contribution and ~Rs275 cr a quarter of fixed costs). Valuation method and 4.5x EV/Sales multiple unchanged: the quarter changes revenue, not the evidence behind the multiple.",
+ "_q2MarginWhy": "Q2FY27 update: with less non-BSNL revenue on the same fixed costs, EBITDA margin is now -8.5% / -0.4% / +0.4% (was -4.8% / +2.2% / +3.9%). EBITDA breakeven moves from FY28E to FY29E, later than management's \"12 to 18 months\" (Q1 call) and its Q2 aim of quarterly positive EBITDA."
 }

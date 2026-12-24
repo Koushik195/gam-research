@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'CASTROLIND', 'research');
+// As-of guard (as in TCS.js): the initiation text is frozen at 30-Sep-2026. Once a results update moves assumptions.asOf,
+// the update is written by tools/authoring/CASTROLIND.update-Q3CY26.js; neither re-derive the multiples nor rewrite initiation.json.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('CASTROLIND: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Castrol India annual reports; Screener.in (standalone); GAM Research', est: 'Company, GAM Research estimates' };
 const C = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));

@@ -15,7 +15,17 @@ const path = require('path');
 const F = path.join(__dirname, '..', '..', 'data', 'raw', 'MPHASIS', 'screener.json');
 const SHARES_ASOF = 19.088; // crore
 
+// 3. Daily close for the Q2FY27 results update (6-Nov-2026; Screener's stored series is weekly): Rs2,520.00 from
+//    Screener's daily price chart (api/company/2138/chart, fetched 22-Dec-2026). Dates after the as-of are cut by the engine.
+const EXTRA_CLOSES = [['2026-11-06', 2520]];
+function addCloses(S) {
+  const P = S.charts && S.charts.price && S.charts.price.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'MPHASIS.patch.js: Market Cap set to 19.088 cr shares (paid-up capital Rs1,908.80 m at 30-Jun-2026, Q1FY27 results) x Current Price; off-cycle shareholding columns dropped. Originals below.', fetchedAt: S.fetchedAt };
   for (const tb of ['quarterly', 'yearly']) {

@@ -6,6 +6,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ITCHOTELS', 'research');
+// Guard (as TCS.js): after the 30-Sep-2026 initiation the as-of moves with each results update; the initiation text stays frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ITCHOTELS: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Company filings (AR FY26, quarterly decks), Screener.in (consolidated; FY25-26 on the audited split), GAM Research' };
 
 const financials = {

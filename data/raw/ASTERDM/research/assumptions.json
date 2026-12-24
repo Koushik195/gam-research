@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-09",
  "_note": "GAM Research forecast drivers for Aster DM Quality Care Ltd (formerly Aster DM Healthcare), consolidated, Rs crore. Basis: the MERGED company (Aster + Quality Care India, QCIL), which is what the share price represents on 30-Sep-2026 (merger effective 1-Jul-2026; 87.17 cr shares after the 13-Jul-2026 allotment). The base year FY26 is pro-forma combined (ASTERDM.patch.js; Rs9,273 cr revenue, Rs1,967 cr post-Ind AS EBITDA), so FY27E-FY29E are full combined years. Reported FY27 will include QCIL only from 1-Jul-2026 (memo in the report). EBITDA is post-Ind AS 116 (rent excluded); lease liabilities sit in net debt (pro-forma Rs2,549 cr incl. Rs1,785 cr of leases at Mar-26, built as Aster's borrowings less cash plus a treasury plug for QCIL; see ASTERDM.patch.js), so the model's net cash is net of leases. Minorities: the tax line carries minorities' share of profit and associates' losses (no minority line in the engine); in the valuation the EV/EBITDA multiple is applied to EBITDA after minorities (see valuation.minorityShareOfEbitdaPct), and book minorities are not in net debt (Aster's sit in other liabilities, QCIL's are netted in the CWIP balancing line), so they are not deducted twice. One reportable segment (healthcare services); the bed build sits in businessLines and the authoring script checks it sums to model revenue.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  16.136,
-  15.3803,
-  15.7497
+  17.8583,
+  15.2713,
+  15.6295
  ],
  "_revenueWhy": "From the bed build in businessLines (operational beds x 365 x occupancy x revenue per occupied bed-day, plus labs/pharmacy/other). FY27E +16%: pro-forma Q1FY27 revenue +20% (Aster +22%, QCIL +19%) with occupancy up 510bp to 64%; growth slows as the occupancy gain laps and new beds (Trivandrum from ~Jan-2027) start empty. FY28E +15%, FY29E +16%: price/mix +7.5% a year (management: ARPP growth 7-8%, volume 5-6%), existing-network occupancy +1.5-2pp a year, and the bed plan (634 / 1,190 / 1,555 capacity beds in FY27 / FY28 / FY29, Q1FY27 deck p.17) opening at 35-45% occupancy. Management calls low-to-mid-teen growth sustainable (Q1FY27 call). Street FY28E revenue: ICICI Securities Rs12,495 cr, PL Rs13,142 cr, Motilal Oswal Rs13,247 cr; we are at the low end because we assume slower ramps of the new beds.",
  "businessLines": {
@@ -21,9 +21,9 @@
     10559
    ],
    "occupancyPct": [
-    65,
-    67,
-    68.5
+    66,
+    68,
+    69.5
    ],
    "arpob": [
     41500,
@@ -52,21 +52,22 @@
    267,
    307,
    353
-  ]
+  ],
+  "_q2Why": "Q2FY27 (9-Nov-2026): existing-network occupancy raised 1pp a year to 66.0 / 68.0 / 69.5%. Q2FY27 occupancy was 68% (+335 bp YoY; census beds) and H1FY27 66% (+427 bp), with occupied beds +8% on +4% operational beds and patient volumes +12%; Q3-Q4 are seasonally softer (CFO), so FY27E is set at the H1 level. Implied ARPOB, new-bed plan and other income unchanged (Trivandrum 454 beds now opening Feb-2027, company 8-Dec-2026 is after our date; deck: FY27 pipeline 454 beds)."
  },
  "ebitdaMargin": [
-  22.3,
-  23.2,
-  23.6
+  22.4,
+  23.6,
+  24
  ],
  "_marginWhy": "Post-Ind AS EBITDA margin. Pro-forma FY26 21.2% (Aster 19.4% post-Ind AS after ESOP and variable O&M fees; QCIL 23.0% operating); Q1FY27 ~21.7% post-Ind AS (Aster 20.2% + QCIL 23.2%). Management targets a 24-25% operating EBITDA margin 'somewhere between 2028 and 2029' (Group CFO, 5-Aug-2026) from Rs150-200 cr of merger synergies (10-15% of FY24 pro-forma EBITDA), new units breaking even and operating leverage. We model 22.3 / 23.2 / 23.6%: synergies mostly from FY28, offset by start-up losses at Trivandrum (FY27), Hyderabad and Sarjapur (FY28) and the FY29 openings. 23.6% post-Ind AS is ~24% on the company's operating basis (ESOP and variable O&M fees add ~0.5pp): the low end of guidance. Each 1pp of margin is ~Rs125 cr of FY28E EBITDA (~6% of EPS).",
  "capex": [
-  1550,
-  1900,
+  1300,
+  2150,
   2000
  ],
  "_capexWhy": "Aster: ~2,500 beds over four years for Rs2,700 cr, Rs350 cr spent by Mar-26 (Q4FY26 call), i.e. ~Rs600-700 cr a year of project capex; QCIL: ~Rs2,000 cr for ~1,700 beds over 3-4 years (Rs1-1.1 cr a bed; greenfield Rs1.5 cr, brownfield Rs0.8-1.0 cr) plus maintenance at ~5% of revenue (3% refresh, 2% new programmes); Aster's FY26 capex was Rs549 cr. Total cash capex ~Rs1,450 / 1,800 / 1,900 cr, plus ~Rs100 cr a year of new leases (right-of-use additions) because the model's net debt includes lease liabilities. Motilal Oswal models Rs1,646 cr (FY27E, nine months of QCIL) and Rs2,686 cr (FY28E).",
- "depRateOnGrossBlock": 9,
+ "depRateOnGrossBlock": 9.3,
  "_depWhy": "Pro-forma FY26 depreciation Rs564 cr (Aster 264 reported + QCIL ~300 estimated). Engine/Excel workaround: the Excel model reads Aster's gross block from Screener, so QCIL's depreciable assets cannot be added to it; QCIL's net operating assets sit in the CWIP balancing line, which the engine does not depreciate. We therefore charge a higher rate on Aster's gross block plus new capex: 9.0% gives Rs577 / 732 / 907 cr in FY27-29E (Aster ~290 + QCIL ~320 in FY27E plus the expansion). Because new capex is depreciated at the same high rate, D&A rises faster than a like-for-like path (~Rs100 cr above it by FY29E), which makes our EPS conservative. Street FY28E D&A: ICICI Securities Rs804 cr, Motilal Oswal Rs895 cr.",
  "treasuryYield": [
   0,
@@ -75,9 +76,9 @@
  ],
  "_treasuryWhy": "Zero because the engine would apply it to net cash after leases, which is negative (Rs2,549 cr of net debt including Rs1,785 cr of leases at Mar-26 pro-forma). Treasury income is built on gross cash in otherIncome instead.",
  "otherIncome": [
-  120,
-  115,
-  115
+  130,
+  125,
+  125
  ],
  "_otherIncomeWhy": "Built from sourced parts (AR FY26 note 21). Aster FY26 Rs125.6 cr = bank-deposit interest Rs84.2 cr (on ~Rs1,300-1,400 cr of cash; ~6.3%) + lease-deposit interest Rs1.9 cr + other non-operating Rs39.5 cr (incl. one-offs: finance-lease derecognition Rs9.4 cr, interest on tax refunds Rs5.0 cr; recurring grants Rs8.6 cr, brand fees, rents). QCIL: small (standalone H1FY26 Rs1 cr); GAM ~Rs20 cr. Forecast: treasury ~6.3% on ~Rs1,100-1,200 cr of gross cash (Aster's Rs1,325 cr less merger costs of Rs114 cr and debt repayment; capex absorbs free cash) = ~Rs70-75 cr, + recurring non-treasury ~Rs25 cr (Aster) + QCIL ~Rs20 cr = Rs120 / 115 / 115 cr. Reconciliation: FY26 pro-forma Rs146 cr and the twelve months to Jun-26 Rs129 cr before exceptional items (Aster alone, Screener) plus ~Rs20 cr for QCIL = ~Rs150 cr; FY27E is ~Rs30 cr lower because ~Rs15 cr of FY26 one-offs do not recur and the cash pile is smaller after merger costs.",
  "otherTreasury": {
@@ -85,16 +86,16 @@
   "_why": "None. Net debt is set through the FY26 treasury plug in ASTERDM.patch.js (investments = -Rs1,280 cr: QCIL net debt and leases less the CCPS reserve Screener counts as debt), which the engine and the Excel both read; Aster's cash, bank deposits and current investments (Rs1,327 cr) are all in Screener's cash line."
  },
  "interest": [
-  330,
-  340,
-  350
+  450,
+  450,
+  460
  ],
  "_interestLabel": "Finance cost (bank debt and lease interest)",
  "_interestWhy": "Pro-forma FY26 Rs323 cr: Aster Rs123 cr (AR FY26) + QCIL ~Rs200 cr (GAM estimate: QCIL's standalone finance cost alone was Rs50.6 cr in H1FY26; group net debt rose to Rs1,388 cr by Mar-26 after paying ~Rs672 cr of deferred consideration for Evercare, plus ~Rs270 cr of leases). Combined net debt Rs1,162 cr excluding leases at Jun-26 (company). We hold debt roughly flat (capex funded from operating cash) and add lease interest on new leases: Rs330 / 340 / 350 cr. Street FY28E: Motilal Oswal Rs248 cr, ICICI Securities Rs276 cr; ours is more conservative.",
  "taxRate": [
-  35,
-  34.5,
-  34.3
+  38,
+  37.5,
+  37.3
  ],
  "_taxWhy": "Tax plus minorities plus associates (engine workaround: no minority or associate line). Tax ~25% (Aster's FY26 effective rate 22.4%, Q1FY27 24.3%; QCIL assumed 25%). Minorities ~8% of PBT: KIMSHEALTH's founder keeps 15-20%, and several Aster (MIMS, Ramesh) and CARE hospitals have partners; brokers put minorities at 10-13% of EBITDA (Motilal Oswal 10%, PL 12.7%), which is ~8% of PBT. Associates (Alfaone retail pharmacies, loss-making, ~49% owned) ~Rs30 cr a year, 1.3-1.9% of PBT. Pro-forma FY26 leakage was 36.5% (Rs290 cr tax + Rs120 cr minorities + Rs37 cr associates on Rs1,226 cr PBT).",
  "payout": [
@@ -138,7 +139,7 @@
   }
  },
  "valuation": {
-  "minorityShareOfEbitdaPct": 11,
+  "minorityShareOfEbitdaPct": 13,
   "_minorityWhy": "Share of consolidated EBITDA that belongs to minority shareholders of subsidiaries (KIMSHEALTH founder 15-20%; partners in MIMS, Ramesh, CARE and Evercare units). Not disclosed; Motilal Oswal uses 10% (Rs27.7 bn of Rs30.7 bn), PL ~12.5% (FY27-28E). We take 11%. The engine multiple below is the consolidated-equivalent: multiple on EBITDA after minorities x 0.89.",
   "blend": {
    "round": 10,
@@ -155,11 +156,12 @@
       0.5
      ],
      "multiple": {
-      "base": 20.5,
-      "bull": 24.1,
-      "bear": 18.3
+      "base": 20,
+      "bull": 23.6,
+      "bear": 17.9
      },
-     "why": "How the street values the merged company: EV/EBITDA on FY28E / 12-month-forward EBITDA (Motilal Oswal 27x after minorities, ICICI Securities 28x, HDFC Securities 28x Q1FY29E, PL 32x pre-Ind AS after minorities). We apply the multiple to Sep-28E post-Ind AS EBITDA AFTER minorities (11% of EBITDA), with leases in net debt; 20.5x on consolidated EBITDA = 23.0x after minorities. 23.0x = the stock's 25.9x median look-through forward EV/EBITDA since the merger was announced (29-Nov-2024 to 30-Sep-2026: price x 87.17 cr post-merger shares + pro-forma net debt incl. leases, over the next full year's pro-forma EBITDA after minorities; no trough years) cut by the 11.5% median de-rating of seven listed hospital peers versus their five-year median EV/EBITDA on 30-Sep-2026 (Apollo, Max, Fortis, Narayana, Medanta, Jupiter, Rainbow; Aster excluded as the subject and because Screener divides the merged market value by Aster-only EBITDA; KIMS excluded because new-hospital losses inflate its trailing multiple, +49% vs its median) = 22.9x. Older history is not used: before FY25 the stock included the Gulf business, and Apr-Nov 2024 was Aster alone (forward ~27x). Bull 27.1x (the 75th percentile since the deal, no de-rating) = 24.1x consolidated; bear 20.6x (the lowest since the deal, Mar-2025) = 18.3x consolidated."
+     "why": "How the street values the merged company: EV/EBITDA on FY28E / 12-month-forward EBITDA (Motilal Oswal 27x after minorities, ICICI Securities 28x, HDFC Securities 28x Q1FY29E, PL 32x pre-Ind AS after minorities). We apply the multiple to Sep-28E post-Ind AS EBITDA AFTER minorities (11% of EBITDA), with leases in net debt; 20.5x on consolidated EBITDA = 23.0x after minorities. 23.0x = the stock's 25.9x median look-through forward EV/EBITDA since the merger was announced (29-Nov-2024 to 30-Sep-2026: price x 87.17 cr post-merger shares + pro-forma net debt incl. leases, over the next full year's pro-forma EBITDA after minorities; no trough years) cut by the 11.5% median de-rating of seven listed hospital peers versus their five-year median EV/EBITDA on 30-Sep-2026 (Apollo, Max, Fortis, Narayana, Medanta, Jupiter, Rainbow; Aster excluded as the subject and because Screener divides the merged market value by Aster-only EBITDA; KIMS excluded because new-hospital losses inflate its trailing multiple, +49% vs its median) = 22.9x. Older history is not used: before FY25 the stock included the Gulf business, and Apr-Nov 2024 was Aster alone (forward ~27x). Bull 27.1x (the 75th percentile since the deal, no de-rating) = 24.1x consolidated; bear 20.6x (the lowest since the deal, Mar-2025) = 18.3x consolidated.",
+     "_q2Why": "Raised to 13% (was 11%): Q2FY27 minorities took ~19% of profit after tax (Rs60 cr of Rs322 cr, Screener), more than the 10-13% of EBITDA brokers used; minority-held units (KIMSHEALTH, CARE) run above-average margins, so the EBITDA share is lower than the profit share; we take 13%. The multiple after minorities is unchanged at 23.0x (method, peer de-rating and history as at initiation); the consolidated-equivalent multiple is therefore 23.0 x 0.87 = 20.0x (was 20.5x = 23.0 x 0.89). Bull 27.1 x 0.87 = 23.6x; bear 20.6 x 0.87 = 17.9x."
     },
     {
      "key": "pe",
@@ -187,7 +189,8 @@
      "why": "Tests whether cash flows support the price: 15-year FCFF (capex incl. new leases), cost of capital 11.6%, terminal growth 6%, less net debt including leases at Mar-27."
     }
    ]
-  }
+  },
+  "_q2MinorityWhy": "Raised to 13% (was 11%): Q2FY27 minorities took ~19% of profit after tax (Rs60 cr of Rs322 cr, Screener), more than the 10-13% of EBITDA brokers used; minority-held units (KIMSHEALTH, CARE) run above-average margins, so the EBITDA share is lower than the profit share; we take 13%. The multiple after minorities is unchanged at 23.0x (method, peer de-rating and history as at initiation); the consolidated-equivalent multiple is therefore 23.0 x 0.87 = 20.0x (was 20.5x = 23.0 x 0.89). Bull 27.1 x 0.87 = 23.6x; bear 20.6 x 0.87 = 17.9x."
  },
  "standalone": {
   "_why": "Scenario only (the merger is done): legacy Aster valued on its own at the same multiple after minorities. Revenue +17% / +16% / +16% (Aster alone grew 22% in Q1FY27, 12% in FY26; Trivandrum, Hyderabad, Sarjapur add beds) and post-Ind AS margin 20.5 / 21.3 / 21.8% (FY26 19.4%, Q1FY27 20.2%); Aster minorities ~9% (Rs39 cr of Rs427 cr FY26 profit before minorities); net debt incl. leases ~Rs1,500 cr by Sep-28 (Rs892 cr at Mar-26 plus ~Rs2,350 cr of remaining project capex less operating cash), on the pre-merger 51.81 cr shares. GAM estimates.",
@@ -203,5 +206,12 @@
   ],
   "minorityPct": 9,
   "netDebtSep28": 1500
- }
+ },
+ "_q2RevenueWhy": "Revenue FY27E +17.9% (was +16.1%): H1FY27 revenue Rs5,429 cr (+20% YoY pro-forma), H2 assumed ~+16% as the occupancy gain laps. FY28E / FY29E growth +15.3% / +15.6% on the higher base (bed build above).",
+ "_q2MarginWhy": "Post-Ind AS EBITDA margin 22.4 / 23.6 / 24.0% (was 22.3 / 23.2 / 23.6%). Q2FY27 post-Ind AS 23.4% (operating 24.0%), H1 22.5%; the CFO warned Q3-Q4 are festive quarters with lower margins, so H2FY27E ~22.3%. Synergies are front-loaded: Rs16.6 cr in Q2, Rs65 cr annualised run-rate, full Rs200 cr run-rate within four quarters and fully in the P&L in six to seven quarters (Q2FY27 call), i.e. mostly in FY28 rather than spread over FY28-29; greenfield start-up losses described as negligible (Whitefield broke even in three months, Nagercoil four, Kasaragod nine). FY29E 24.0% post-Ind AS is ~24.6% on the company basis, mid-range of the 24-25% target, which management now reiterates for \"two to three years post-merger\".",
+ "_q2CapexWhy": "FY27E cut to Rs1,300 cr (was 1,550) and Rs250 cr moved into FY28E: combined H1FY27 capex was only \"over Rs400 cr\" (CFO); Trivandrum (Rs555 cr) and the brownfield blocks fall mainly in H2FY27-FY28.",
+ "_q2DepWhy": "9.3% (was 9.0%): Q2FY27 depreciation Rs150 cr (Screener), ~Rs600 cr annualised for the combined company vs our FY27E Rs577 cr.",
+ "_q2OtherIncomeWhy": "Q2FY27 other income Rs33 cr (Screener) on Rs2,240 cr of cash, bank and current investments at Sep-26 (deck): ~Rs130 cr annualised.",
+ "_q2InterestWhy": "Finance cost raised to Rs450 / 450 / 460 cr (was 330 / 340 / 350). Q2FY27 reported Rs119 cr (Screener), ~Rs475 cr annualised, on gross debt of Rs3,959 cr incl. Rs1,981 cr of leases at Sep-26 (deck). Our initiation estimate of QCIL finance cost (~Rs200 cr a year) was too low. We assume a ~Rs110 cr quarterly run-rate (no split of bank vs lease interest or one-offs disclosed) with debt broadly flat.",
+ "_q2TaxWhy": "Tax + minorities + associates raised ~3pp to 38.0 / 37.5 / 37.3%. Q2FY27: minorities Rs60 cr (Screener; EPS Rs3.01 = Rs262 cr attributable of Rs322 cr), ~14% of PBT vs our ~8%, tax 23%; deck normalised PAT Rs281 cr on PBT before exceptionals Rs446 cr = 37% leakage before associates (~1%). KIMSHEALTH and CARE units carry larger outside stakes than we assumed."
 }

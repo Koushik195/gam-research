@@ -5,6 +5,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'KIMS', 'research');
+// As-of guard (TCS.js precedent): after a results update moves assumptions.asOf, the initiation text stays frozen.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('KIMS: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const RAW = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')); // unpatched: reported balance sheet
 const SCR = RAW.tables.ratios, RL = SCR.periods.map(p => 'FY' + p.slice(-2));
 const SRC = { co: 'Company filings, Screener.in (consolidated, post-Ind AS 116; profit attributable to owners), GAM Research' };

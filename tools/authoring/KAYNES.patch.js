@@ -28,7 +28,25 @@ const QSCHED = { 'Sep 2025': { 'Minority share': 0, 'Exceptional items AT': 0, '
   'Jun 2026': { 'Minority share': 0, 'Exceptional items AT': 0, 'Profit excl Excep': 56, 'Profit for PE': 56, 'Profit for EPS': 56 } };
 const MARGINS = { '2025-09-30': { 'Quarter Sales': 906.2, OPM: 16.33, NPM: 13.4 }, '2026-06-30': { 'Quarter Sales': 946.0, OPM: 15.6, NPM: 5.96 } };
 
+// Exact close for the Q2FY27 results-update date (Screener's stored series is weekly). Source: Screener daily chart API
+// (api/company/1275358/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops points after the as-of date, so the
+// 30-Sep-2026 initiation build is unaffected.
+const EXTRA_CLOSES = [['2026-11-16', 2980]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
+// Team A, 23-Dec-2026: the restated quarters were filed with the Q2FY27 results (board 14-Nov-2026), so a build dated on or
+// after that (the results update) keeps Screener's restated figures; only earlier builds (the 30-Sep initiation) put back
+// the numbers as reported.
+const RESTATED_FROM = '2026-11-14';
+function buildAsOf() { try { return JSON.parse(fs.readFileSync(path.join(path.dirname(F), 'research', 'assumptions.json'), 'utf8')).asOf || ''; } catch { return ''; } }
+
 function patchRaw(S) {
+  addCloses(S);
+  if (buildAsOf() >= RESTATED_FROM) return S;
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Quarters Sep-2025 and Jun-2026 as reported by 30-Sep-2026 (Screener shows the restated figures from the Q2FY27 filing). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   const q = S.tables.quarters;

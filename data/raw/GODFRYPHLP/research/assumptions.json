@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "GAM Research forecast drivers for Godfrey Phillips India (consolidated, ₹ crore; FY = April-March). One reportable segment in practice (cigarettes, tobacco and related products: 99% of revenue; 'Others' = confectionery and Ferrero distribution), so the engine runs one revenue-growth path and one EBITDA-margin path. Revenue is net of excise duty and NCCD (Screener 'Sales' = revenue from operations less excise). The business-line build (domestic cigarettes = volume x net realisation per stick; leaf tobacco and exports; confectionery and others) sits in `businessLines`, and GODFRYPHLP.ctx.js checks it sums to model revenue. Net profit is attributable profit and includes the 24.80% share of Philip Morris India Trading (an associate, post-tax) inside other income; the tax line is set so that tax falls only on profit before the associates' share. No patch is needed: Screener's Net Profit equals profit for EPS (owners) and every per-share figure is already on the post-bonus basis (2:1 bonus, record date 16-Sep-2025; 15.598 cr shares). Valued on P/E.",
  "years": [
   "FY27E",
@@ -7,9 +7,9 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  -10.68,
-  9.712,
-  9.044
+  -15.342,
+  9.753,
+  9.072
  ],
  "_revenueWhy": "Built by business line (businessLines; GODFRYPHLP.ctx.js checks the sum against model revenue): domestic cigarettes = volume x net realisation per stick; leaf tobacco and exports; confectionery, Ferrero distribution and other operating revenue. FY27E −10.7%: domestic cigarettes −7.1% (volume −4.5%, realisation −2.7%), leaf −20%, others +20%. FY28E +9.7%, FY29E +9.0%. No broker estimates were standing on 30-Sep-2026 to compare.",
  "businessLines": {
@@ -19,18 +19,18 @@
    "other": 148.9
   },
   "volumeGrowth": [
-   -4.5,
+   -5.2,
    3,
    4
   ],
   "realisationGrowth": [
-   -2.7,
+   -5.3,
    7,
    5
   ],
   "growth": {
    "leaf": [
-    -20,
+    -28,
     8,
     8
    ],
@@ -47,9 +47,9 @@
   "_otherWhy": "Confectionery ₹67 cr → ₹106 cr in FY26 (volume +26%); Ferrero distribution ₹22 cr → ₹51 cr gross; consolidated \"others\" segment revenue Q1FY27 ₹39.75 cr vs ₹31.90 cr (+25%). +20% FY27E, +15% after."
  },
  "ebitdaMargin": [
-  18.6,
-  22.5,
-  23.5
+  16.7,
+  20.5,
+  22
  ],
  "capex": [
   250,
@@ -67,9 +67,9 @@
   6.5
  ],
  "otherIncome": [
-  151.3,
-  203.1,
-  233.1
+  126.3,
+  178.1,
+  213.1
  ],
  "interest": [
   12,
@@ -77,9 +77,9 @@
   12
  ],
  "taxRate": [
-  21.5,
-  21.65,
-  21.69
+  21.46,
+  21.52,
+  21.49
  ],
  "payout": [
   55,
@@ -170,9 +170,9 @@
   }
  },
  "associates": [
-  185,
-  235,
-  265
+  160,
+  210,
+  245
  ],
  "_otherIncomeWhy": "Built, not plugged (GODFRYPHLP.ctx.js). (1) Treasury income = yield x opening gross earning treasury (mutual funds ₹2,292 cr + bonds and deposits ₹75 cr + cash ₹33 cr = ₹2,401 cr at Mar-26; CRISIL: ~₹2,383 cr of cash and liquid investments), then engine net cash + ₹697 cr: ₹2,401 / 2,967 / 3,332 cr. (2) Recurring receipts ₹13.4 cr (rent ₹3.5 cr + miscellaneous ₹9.9 cr in FY26). (3) Share of Philip Morris India Trading (24.80%, post-tax): ₹185 / 235 / 265 cr (assumptions 'associates'). Because the engine applies the yield to net cash, which also holds ₹931 cr of non-earning investments (KKMIFS ₹759 cr, associates ₹117 cr, equity ₹56 cr) less ₹234 cr of debt and leases, the add-back = treasury income + ₹13.4 cr + associates − yield x max(engine net cash, 0) = ₹151.3 / 203.1 / 233.1 cr. Total ₹360 / 441 / 495 cr; excluding associates ₹175 / 206 / 230 cr vs ₹205 cr in FY26 (incl. ₹23 cr FX gains we leave out) and ₹206 cr in the twelve months to Jun-26.",
  "_taxWhy": "Tax falls on profit before the associates' share (which is booked after its own tax): 25.168% (the rate Godfrey uses in its tax reconciliation, AR FY26 note 11) x (PBT − associates) ÷ PBT = 21.50 / 21.65 / 21.69%. FY26 actual: ₹414.5 cr on PBT of ₹1,939.9 cr incl. associates = 21.37%; Q1FY27 ₹52.7 cr on ₹251.1 cr = 21.0%.",
@@ -183,5 +183,9 @@
  "_associatesWhy": "Godfrey's 24.80% share of Philip Morris India Trading (post-tax): −₹0.04 cr FY22, ₹83.61 cr FY23, ₹160.68 cr FY24, ₹208.97 cr FY25, ₹283.12 cr FY26 (associate profit ₹1,141.56 cr, AOC-1); Q1FY26 ₹64.70 cr, Q4FY26 ₹104.95 cr, Q1FY27 ₹28.27 cr (−56%). FY27E ₹185 cr = Q1 ₹28 cr + ~₹45 / 55 / 60 cr as Marlboro prices rise; FY28E ₹235 cr, FY29E ₹265 cr, still below FY26. Dividends received ₹176 / 193 / 258 cr in FY24-26.",
  "_interestLabel": "Finance cost (mostly lease interest; small working-capital borrowings)",
  "_interestWhy": "FY26 ₹11.74 cr; Q1FY27 ₹2.59 cr (₹10 cr annualised). Borrowings ₹94.72 cr and leases ₹138.96 cr held flat: ₹12 cr a year.",
- "_payoutWhy": "Dividend ÷ consolidated EPS: 33% FY24 (₹18.67 post-bonus), 46% FY25 (₹31.67), 51% FY26 (₹50 = ₹17 interim + ₹33 final). The dividend policy sets no ratio. With EPS down ~35% in FY27E we assume 55% (DPS ~₹35), i.e. a lower dividend per share; 55% after."
+ "_payoutWhy": "Dividend ÷ consolidated EPS: 33% FY24 (₹18.67 post-bonus), 46% FY25 (₹31.67), 51% FY26 (₹50 = ₹17 interim + ₹33 final). The dividend policy sets no ratio. With EPS down ~35% in FY27E we assume 55% (DPS ~₹35), i.e. a lower dividend per share; 55% after.",
+ "_q2Why_revenue": "Q2FY27 (5-Nov-2026 results, H1FY27 deck): net revenue ₹1,342 cr (+4.1% YoY, +11.3% QoQ), ~7% below our implied ₹1,442 cr. Domestic volume 1,902 mn sticks a month (−4.2% YoY, +1.9% QoQ) was in line; realisation (~₹1.61 a stick, our derivation) and international (H1 net sales ₹627 cr, i.e. ~₹363 cr in Q2; unmanufactured tobacco exports ₹591 cr in H1) were below. FY27E: volume −5.2% (was −4.5%: Q3 faces the 2,190 pre-tax-rise base), realisation −5.3% (was −2.7%: calibrated pricing, ~₹1.66/1.70 in Q3/Q4), leaf and exports −28% (was −20%: H1 ₹667 cr incl. ~₹40 cr domestic leaf, ~₹420 cr a quarter in H2 on the new crop). FY28-29E line growth unchanged on the lower base.",
+ "_q2Why_margin": "Q2 EBITDA margin 15.9% (Q1 15.1%; our path ~17%); gross margin 36.7%, flat QoQ (36.8%) and 980 bp below Q2FY26: price increases are recovering the tax much more slowly than we assumed (management: \"calibrated pricing strategy in order to contain the impact on volumes\"). FY27E 16.7% (was 18.6%: H2 ~17.8%); FY28E 20.5% (was 22.5%), FY29E 22.0% (was 23.5%): we now assume about half of the lost per-stick profit is back by FY28, not most of it.",
+ "_q2Why_otherIncome": "Reported other income (incl. the share of Philip Morris India Trading) ₹74 cr in Q2 (Q2FY26 ₹101 cr) and ₹181 cr in H1 (H1FY26 ₹242 cr). Our sources do not split the associate share for Q2; with Marlboro volumes and per-stick profit also under pressure we cut the associate share by ₹25 cr a year (₹160 / 210 / 245 cr) and the add-back by the same amount. FY27E other income ~₹335 cr incl. associates (H2 ~₹77 cr a quarter, near the Q2 run-rate).",
+ "_q2Why_tax": "Same rule as at initiation (25.168% on profit before the associates' share), recomputed for the lower associate share and PBT: 21.46 / 21.52 / 21.49%. Q2 actual ~22%."
 }

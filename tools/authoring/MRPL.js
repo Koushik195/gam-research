@@ -112,7 +112,9 @@ const statementNotes = {};
 
 module.exports = { financials, capital, balance, ownershipBase, statements, statementNotes, RD };
 
-if (require.main === module) {
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') {
+  console.log('MRPL: model is past the initiation as-of; initiation.json and valuation multiples left unchanged (frozen text).');
+} else if (require.main === module) {
   require('./MRPL.val').syncVal();
   const B = fs.existsSync(path.join(__dirname, 'MRPL.research.js')) ? require('./MRPL.research') : null;
   const report = {

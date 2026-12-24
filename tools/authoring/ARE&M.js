@@ -8,6 +8,9 @@ const fs = require('fs');
 const path = require('path');
 const SYM = 'ARE&M';
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', SYM, 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ARE&M.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ARE&M: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const MOD = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'models', `${SYM}.json`), 'utf8'));
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keepR = SCR.periods.map(p => /^Mar 20(1[6-9]|2\d)$/.test(p) && `${p.slice(-4)}-05-30` <= '2026-09-30');

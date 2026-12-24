@@ -4,6 +4,8 @@
 // Usage: node tools/authoring/UBL.js
 const fs = require('fs');
 const path = require('path');
+// Guard (as TCS.js): after the initiation as-of, never rewrite the published 30-Sep-2026 text (tools/publish.js runs this file).
+if (JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', 'UBL', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('UBL: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = require('./UBL.ctx');
 const { C, F, A, n0, n1, pc, SA, SQ, FY26, FY25, Q1, pre, cagr, ix } = X;
 const RD = X.RD;

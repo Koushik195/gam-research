@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'ONESOURCE', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update
+// is written by tools/authoring/ONESOURCE.update-Q2FY27.js instead, and initiation.json is left as published.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('ONESOURCE: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const X = fs.existsSync(path.join(__dirname, 'ONESOURCE.ctx.js')) ? require('./ONESOURCE.ctx') : null;
 const n0 = v => Math.round(v).toLocaleString('en-IN');
 

@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'AUROPHARMA', 'research');
 const MD = path.join(__dirname, '..', '..', 'data', 'models', 'AUROPHARMA.json');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update is written by
+// tools/authoring/AUROPHARMA.update-<Q>.js instead; initiation.json and the derived assumptions are left as they are.
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('AUROPHARMA: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research', est: 'Company, GAM Research estimates' };
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
 const A = JSON.parse(fs.readFileSync(MD, 'utf8')).annual;

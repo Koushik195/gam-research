@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-27",
  "_note": "GAM Research forecast drivers for Sona BLW Precision Forgings (Sona Comstar), consolidated, Rs crore, Screener basis (company revenue/EBITDA also include a small forex gain that Screener books in other income). FY26 includes the railway business from 1-Jun-2025 (10 months). The DENSO transactions of 22-Jul-2026 (49% of the 2W/3W EV business to DENSO for ~Rs857.5 cr of cash into the group; JV2) were not complete on 30-Sep-2026 (completion by 31-Mar-2027) and are NOT in the model: the cash yield and the 49% minority share roughly offset at EPS level (see SONACOMS.ctx.js, denso check).",
  "years": [
   "FY27E",
@@ -7,15 +7,15 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  21.405,
-  15.18,
-  14.402
+  34.487,
+  15.26,
+  14.461
  ],
  "_revenueWhy": "From the build below (Screener basis). FY27E: automotive and other non-rail +21% (Q1FY27 ex-railway ~Rs1,031 cr, +35% on a weak Q1FY26 when BEV fell; Q2-Q4 +22%, +15%, +12% as the base normalises; BEV +107% in Q1, 69 EV programmes, Rs24,000 cr order book = 5.4x revenue) plus a full year of railway (12 months vs 10: +23%). FY28E-29E: automotive +16% / +15% (order book conversion, hybrid differential wins, traction/suspension motor ramp-ups; Sona's five-year revenue CAGR is 23% incl. acquisitions), railway +12% a year (management: 'healthy growth over the next 5 years' from capacity, white spaces and new products; Indian Railways capex).",
  "ebitdaMargin": [
-  22.862,
-  23.142,
-  23.495
+  22.526,
+  22.715,
+  22.978
  ],
  "_marginWhy": "Blended from the build: automotive 23.6% / 23.8% / 24.1% (FY26 ~25.4% on our railway estimate; Q1FY27 ~23.2% after commodity inflation, labour costs and the shift to low-margin traction motors; management: June better as pass-through caught up) and railway 20.0% / 20.5% / 21.0% (lower-margin, higher-return business; the guided band moved from 24-26% to 23-25% when it was added). Screener basis runs ~0.3-0.5 pt below the company's (FY26 24.3% vs 24.7%), so our 22.9-23.4% equals ~23.3-23.9% on the company basis: the lower half of the 23-25% band. Q1FY27 22.5% (company 23.1%).",
  "capex": [
@@ -69,7 +69,7 @@
    "rail": 900
   },
   "autoGrowth": [
-   21,
+   37.4,
    16,
    15
   ],
@@ -79,16 +79,17 @@
    12
   ],
   "autoMargin": [
-   23.6,
-   23.8,
-   24.1
+   23.1,
+   23.2,
+   23.4
   ],
   "railMargin": [
    20,
    20.5,
    21
   ],
-  "_why": "Automotive FY26 Rs3,549 cr = flat on FY25 (Rs3,546 cr) on our railway estimate: BEV -6%, US EV slump, one European customer's terms change; Q1FY27 ~+35%. Railway: 12 months in FY27 vs 10 in FY26 (+20%) plus ~3% growth on the run-rate in a year of capacity work; then +12%."
+  "_why": "Automotive FY26 Rs3,549 cr = flat on FY25 (Rs3,546 cr) on our railway estimate: BEV -6%, US EV slump, one European customer's terms change; Q1FY27 ~+35%. Railway: 12 months in FY27 vs 10 in FY26 (+20%) plus ~3% growth on the run-rate in a year of capacity work; then +12%.",
+  "_q2Why": "Q2FY27: automotive (ex railway ~Rs277 cr a quarter) ~Rs1,259 cr in Q2, H1 ~Rs2,290 cr; FY27E automotive +37.4% (was +21%). Margin cut for traction-motor mix and input inflation."
  },
  "dcf": {
   "rf": 6.5,
@@ -105,7 +106,8 @@
   "_tgWhy": "House range 5-6%: 6% (electrification and diversification keep growth above vehicle production).",
   "_fadeGrowthWhy": "Revenue growth fades from ~14% to 9% over 15 years: order-book conversion and new verticals, then maturity.",
   "_fadeMarginWhy": "EBITDA margin held at ~23.5% (guided band 23-25%, company basis).",
-  "_fadeCapexWhy": "Capex ~6% of revenue in steady state (FY22-26: 10-12% incl. land; motors are lighter); depreciation ~5.5%."
+  "_fadeCapexWhy": "Capex ~6% of revenue in steady state (FY22-26: 10-12% incl. land; motors are lighter); depreciation ~5.5%.",
+  "_q2FadeMarginWhy": "Fade margin kept at 23.5%: management holds the 23-25% band; the mix shift to motors is the reason we do not raise it."
  },
  "scenarios": {
   "bull": {
@@ -143,7 +145,8 @@
       "bull": 53.5,
       "bear": 39
      },
-     "why": "How the street values Sona: P/E on one-year-forward EPS (Jefferies 55x FY28E, 28-Sep-2026). Multiple derived in SONACOMS.ctx.js and written by SONACOMS.val.js."
+     "why": "How the street values Sona: P/E on one-year-forward EPS (Jefferies 55x FY28E, 28-Sep-2026). Multiple derived in SONACOMS.ctx.js and written by SONACOMS.val.js.",
+     "_q2Why": "Method and multiple unchanged (48.5x Sep-28E P/E): one quarter of faster growth at a lower margin does not change the evidence behind the multiple."
     },
     {
      "key": "ev",
@@ -177,5 +180,8 @@
   0,
   0,
   0
- ]
+ ],
+ "_q2Note": "Q2FY27 results update (27-Oct-2026): drivers revised after the 26-Oct-2026 results; initiation values in versions/2026-09-30-initiation.json.",
+ "_q2RevenueWhy": "Q2FY27 revenue Rs1,536 cr (Screener; +35% YoY, +18% QoQ) was ~15% above our implied Rs1,336 cr: traction motors +~50% QoQ (2W/3W EV demand, wallet-share gains), EV differential assemblies recovered at all three large customers, suspension motors ~7% of revenue. H1 Rs2,837 cr. We assume Q3/Q4 of ~Rs1,560/1,600 cr (no further step-up), giving FY27E +34.5% (was +21.4%): automotive +37% (was +21%), railway unchanged. FY28E-29E automotive +16% / +15% unchanged on the higher base; order book Rs25,100 cr (5.6x FY26 revenue), Q2 additions Rs3,600 cr.",
+ "_q2MarginWhy": "Q2 EBITDA margin 22.5% Screener (company 23.0%), H1 22.5%: below our 22.9% path because the low-margin traction motor business outgrew the rest and steel, copper and freight costs rose (pass-through with a lag, and the pass-through itself dilutes the percentage). CFO: \"if the world is operating in a normal fashion then we should probably around 23%\" (company basis). We cut automotive margin to 23.1/23.2/23.4% (was 23.6/23.8/24.1%); blended 22.5/22.7/23.0% Screener basis (was 22.9/23.1/23.5%), i.e. ~23% company basis."
 }

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-06",
  "_note": "GAM Research forecast drivers for Uno Minda Ltd (consolidated, Rs crore). FY26 is the last reported year (revenue Rs19,658 cr incl. Rs69 cr of prior-period income). One reported segment, so revenue is a single growth path computed from the six-division build in `build` and checked in tools/authoring/UNOMINDA.ctx.js. Net profit is on the owners' basis (UNOMINDA.patch.js); the engine has no line for the share of JV profit (post-tax) or minorities, so both enter `otherIncome` grossed up for tax (see _otherIncomeWhy). Valued on P/E, as the street does; the multiple is derived in UNOMINDA.ctx.js and written here by UNOMINDA.val.js.",
  "years": [
   "FY27E",
@@ -7,21 +7,21 @@
   "FY29E"
  ],
  "revenueGrowth": [
-  19.2,
-  17.89,
-  16.94
+  29.7,
+  16,
+  16
  ],
  "_revenueWhy": "From the division build. FY27E +19.2% on reported FY26 (+19.6% on the Rs19,589 cr ex prior-period income): Q1FY27 grew 26% (normalised) with industry production +22%; from Q3 the base includes the GST 2.0 boost (Sep-2025), so we assume growth slows through the year. Switches +15%, Lighting +12%, Castings +22% (Kharkhoda 4W wheels, Bawal 2W wheels, aluminium pass-through), Green Mobility +60% (Q1 +78%: EV systems, 4W EDU supplies, CNG), Seating +20%, Others +17% (sensors/ADAS, sunroof from end-FY27). FY28E +17.9% and FY29E +16.9%: production +5-7% plus content, new plants (CSN wheels and EV powertrain Q2FY28, 4W seating Q4FY28) and orders already won (2W lamps Rs450 cr peak, seating exports Rs390 cr, sunroof >Rs500 cr). Street FY27E/FY28E revenue: Rs23,438-23,922 cr / Rs27,253-28,344 cr.",
  "ebitdaMargin": [
-  11.1,
+  11,
   11.4,
   11.5
  ],
  "_marginWhy": "Guidance 11% +/-50bp for FY27 'with a bias towards the higher end' (4-Aug-2026). Q1FY27 10.3% (commodity and wage inflation, ~40bp dilution from at-cost pass-through); FY26 11.1% normalised (11.5% reported incl. the prior-period income); 10.7-12.3% since FY17. FY27E 11.1% assumes ~11.3% for Q2-Q4 as price resets catch up; FY28E 11.4% and FY29E 11.5% as new plants pass their start-up year, partly offset by lower-margin EV and electronics. Street: ICICI Direct 11.1%/11.5%, Emkay 10.8%/11.5%/11.6%.",
  "capex": [
   1750,
-  1600,
-  1500
+  1850,
+  1700
  ],
  "_capexWhy": "FY27E Rs1,750 cr guided (~Rs650 cr sustaining, ~Rs1,100 cr growth, balance land; reiterated 4-Aug-2026). Announced projects Rs3,788 cr, Rs1,406 cr spent by Jun-2026, ~Rs2,000 cr more over 18-24 months. FY26 cash capex Rs1,572 cr. FY28E Rs1,600 cr, FY29E Rs1,500 cr (sustaining ~Rs700 cr plus the tail of announced projects).",
  "depRateOnGrossBlock": 7.8,
@@ -33,9 +33,9 @@
  ],
  "_treasuryWhy": "Net debt company: Rs2,179 cr at Mar-2026 (borrowings Rs2,537 cr less cash and bank Rs358 cr; leases Rs203 cr more). Interest income is tiny (deposits Rs8 cr in FY26) and is in the recurring other income below.",
  "otherIncome": [
-  257.1,
-  294.9,
-  331.3
+  214.1,
+  275,
+  320.1
  ],
  "_otherIncomeWhy": "Built, not plugged: (1) recurring other income Rs28 / 30 / 32 cr (FY26 Rs34 cr incl. Rs5 cr tax-refund interest and Rs6 cr write-backs; Q1FY27 Rs6 cr); (2) share of JV and associate profit, post-tax, Rs270 / 310 / 350 cr (FY26 Rs249 cr, +38%; Q1FY27 Rs48 cr, flat, hit by commodity costs that the company expects to recover from Q2; Toyoda Gosei airbag plant from Q1FY27; Denso Ten IVI order Rs600 cr peak from Q3FY29) less (3) minorities Rs97 / 110 / 124 cr (FY26 Rs87 cr, Q1FY27 Rs20 cr; mostly Tokai Rika's 49% of Uno Mindarika). (2) and (3) are after tax, so they are divided by (1 - 24.5%) because the engine taxes all other income: 28 + (270 - 97) / 0.755 = Rs257 cr. Net profit then equals owners' PAT. FY26 on Screener's basis: other income Rs34 cr + JV Rs249 cr - exceptional Rs28 cr = Rs256 cr; TTM to Jun-26 Rs250 cr.",
  "interest": [
@@ -101,21 +101,22 @@
    ]
   },
   "jv": [
-   270,
-   310,
-   350
+   240,
+   300,
+   345
   ],
   "minorities": [
-   97,
-   110,
-   124
+   95,
+   112,
+   126
   ],
   "recurringOI": [
-   28,
-   30,
-   32
+   22,
+   26,
+   30
   ],
-  "_why": "Switches: Q1 +20% (4W +24%), Farrukhnagar capacity from Q3FY27, 2W exports. Lighting: Q1 +14%, 4W in consolidation; 2W lamp order (Rs450 cr peak, H2FY28) and new global 4W OEM lift FY28-29. Castings: Q1 +32% (incl. aluminium); 4W wheel capacity to ~7 mn and 2W to ~9.5 mn wheels; CSN Phase 1 Q2FY28. Green Mobility: Q1 +78% to Rs542 cr; Khed EV powertrain H2FY27, CSN Q2FY28 (Rs2,500-3,000 cr peak potential for ~Rs1,200 cr of capex). Seating: Q1 +28%; exports from end-FY28, PV seating Q4FY28. Others: Q1 +21%; sunroof from end-FY27, 2W display Q4FY27."
+  "_why": "Switches: Q1 +20% (4W +24%), Farrukhnagar capacity from Q3FY27, 2W exports. Lighting: Q1 +14%, 4W in consolidation; 2W lamp order (Rs450 cr peak, H2FY28) and new global 4W OEM lift FY28-29. Castings: Q1 +32% (incl. aluminium); 4W wheel capacity to ~7 mn and 2W to ~9.5 mn wheels; CSN Phase 1 Q2FY28. Green Mobility: Q1 +78% to Rs542 cr; Khed EV powertrain H2FY27, CSN Q2FY28 (Rs2,500-3,000 cr peak potential for ~Rs1,200 cr of capex). Seating: Q1 +28%; exports from end-FY28, PV seating Q4FY28. Others: Q1 +21%; sunroof from end-FY27, 2W display Q4FY27.",
+  "_q2Note": "Division growth rates in growth{} are the initiation build (30-Sep-2026); after Q2FY27 the engine revenue path is revenueGrowth above (Q2 division revenue: switches 1,609, lighting 1,381, castings 1,441, Green Mobility 649, seating 476, others 1,099)."
  },
  "dcf": {
   "rf": 6.5,
@@ -200,5 +201,9 @@
     }
    ]
   }
- }
+ },
+ "_q2Why_revenue": "Q2FY27 (5-Nov-2026): revenue Rs6,655 cr, +38% YoY, +20% QoQ, 17% above our implied Rs5,672 cr; H1 Rs12,212 cr (+32%). About Rs260-270 cr of the quarter is aluminium price pass-through (CFO, call 5-Nov-2026); castings +57%, Green Mobility +102%, switches +37%, seating +34%. We now assume Q3 Rs6,550 cr (+31% YoY on Rs5,018 cr) and Q4 Rs6,740 cr (+28% on Rs5,267 cr ex prior-period income): FY27E Rs25,500 cr, +29.7% (was +19.2%). FY28E/FY29E +16% each (was +17.9%/+16.9%): a higher base that includes commodity pass-through and the GST 2.0 step, offset by new capacity (alloy wheels to ~9 mn 4W and 11.8 mn 2W wheels, sunroof, Khed EV powertrain, CSN). Street after results: Axis Securities raised FY27E/FY28E revenue by 9.7%/10.9% (6-Nov-2026).",
+ "_q2Why_margin": "Q2FY27 EBITDA margin 11.0% (Q1 10.3%, Q2FY26 11.5%), 30 bp below our 11.3% path: raw material at 67.6% of sales (aluminium and other commodities passed through at cost) offset by operating leverage (employee cost 11.3% of sales, the lowest in years). Guidance of 11% +/-50 bp held (call 5-Nov-2026). FY27E 11.0% (was 11.1%: H1 10.7%, H2 ~11.2%); FY28E 11.4% and FY29E 11.5% unchanged.",
+ "_q2Why_capex": "FY27E Rs1,750 cr unchanged (H1: sustaining Rs307 cr, growth Rs500 cr). FY28E/FY29E raised by Rs250/200 cr for the projects approved in Aug-Nov 2026 in the consolidated entity: Hosur die-casting Rs510 cr, Kharkhoda 2W wheels Rs155 cr, Bangalore moulding Rs80 cr, Bawal sunroof Rs85 cr (TGSIN Rs670 cr is a JV, outside our capex). Project pipeline Rs5,287 cr, Rs1,628 cr spent by Sep-2026.",
+ "_q2Why_otherIncome": "JV share H1 Rs107 cr (-3% YoY; Q2 Rs60 cr, hurt by start-up costs of the TG JV Harohalli plant): FY27E JV Rs240 cr (was 270), FY28E 300 (310), FY29E 345 (350). Minorities H1 Rs41 cr: Rs95/112/126 cr (was 97/110/124) as the switch business grows faster. Recurring other income H1 Rs11 cr: Rs22/26/30 cr (was 28/30/32). Same gross-up as before: 22 + (240-95)/0.755 = Rs214 cr."
 }

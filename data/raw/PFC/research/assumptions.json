@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-05",
  "type": "lender",
  "years": [
   "FY27E",
@@ -39,8 +39,8 @@
  },
  "_baseWhy": "330,01,01,760 shares (paid-up ₹3,300.10 cr, AR FY26), unchanged since the Sep-2024 1:4 bonus. Screener's EPS history is restated for the bonus (FY26 ₹60.76 = ₹20,051 cr ÷ 330.01 cr) and its price chart is bonus-adjusted, so price, EPS and book are on one basis.",
  "aumGrowth": [
-  6,
-  8,
+  3,
+  7,
   8
  ],
  "_aumGrowthWhy": "Management guided ~10% for FY27 in May, after 6.8% in FY26 (₹1.28 lakh cr of repayments as banks refinanced commissioned projects and DISCOMs repaid short-term loans). Q1FY27 went the wrong way: the book fell 1.7% QoQ to ₹5,70,045 cr (+3.7% YoY) and disbursements halved (₹20,176 cr vs ₹36,152 cr). 6% for FY27E needs +8.2% in the last nine months, i.e. the 2HFY27 pick-up management promised (sanctions pipeline ₹2.5-3 lakh cr undisbursed). 8% in FY28-29E = power-sector capex plus the infra/nuclear/storage push, less continued refinancing. Street: Motilal Oswal ~7% CAGR FY26-28E, Morgan Stanley ~6% FY26-29E, ICICI Direct ~9-10%.",
@@ -80,9 +80,9 @@
   "_why": "Inputs behind feeIncomePct; not read by the engine. PFC.ctx.js checks the sum against the model."
  },
  "costOfFunds": [
+  6.9,
   6.8,
-  6.7,
-  6.7
+  6.75
  ],
  "_costOfFundsWhy": "Interest expense ÷ average borrowings (Screener basis, incl. accrued interest): 6.82% FY26 and ~6.9% annualised in Q1FY27. The company's cost of funds (7.50% FY26 → 7.07% Q1FY27) also counts FX translation costs, which on our basis sit in operating costs. 65% of borrowings are fixed-rate with a 5-6 year average tenor, so older bonds reprice down slowly as they mature; bank term loans (19%) have already reset. We take 10bp off in FY27E and FY28E. Spread on our basis: ~2.65% FY27E (company basis guided 2.40-2.50%).",
  "opexPct": [
@@ -120,7 +120,7 @@
   "_why": "Inputs behind opexPct; not read by the engine."
  },
  "creditCost": [
-  0.03,
+  -0.15,
   0.12,
   0.15
  ],
@@ -138,7 +138,7 @@
  ],
  "_payoutWhy": "FY26 DPS ₹18.55 = 30.5% of EPS; FY25 ₹15.80 = 30.0%. DIPAM's rule for PSU lenders: at least 30% of PAT or 4% of net worth, whichever is higher (30% binds). Q1FY27 interim ₹3.90.",
  "otherIncome": [
-  30,
+  210,
   30,
   30
  ],
@@ -181,9 +181,9 @@
       0.5
      ],
      "multiple": {
-      "base": 0.8719,
-      "bull": 1.0482,
-      "bear": 0.5687
+      "base": 0.8699,
+      "bull": 1.0463,
+      "bear": 0.5667
      },
      "why": "The street's method: standalone PFC on price to book plus the REC stake at market less a holding discount. Our SOTP (PFC.ctx.js): core PFC at its own one-year-forward P/B median since Apr-2021 (ex-REC basis) × the ten-lender sector factor, on Sep-28E standalone book less the cost of subsidiaries; plus 138.60 cr REC shares at ₹299 less 20%; plus PFC Consulting and PFC Infra Finance IFSC at book. The total is carried into the engine as an implied multiple of standalone Sep-28E book (PFC.sotp.js writes it here)."
     },
@@ -221,9 +221,10 @@
   },
   "rec": {
    "shares": 138.5993662,
-   "price": 299,
+   "price": 295.75,
    "discount": 20,
-   "_why": "30-Sep-2026 NSE close (data/market/closes); house rule for listed stakes: market less 20%."
+   "_why": "30-Sep-2026 NSE close (data/market/closes); house rule for listed stakes: market less 20%.",
+   "_q2Why": "Marked to the 5-Nov-2026 close (Screener daily series; was the 30-Sep close of ₹299), house rule for listed stakes: market less 20%. REC Q2FY27 consolidated PAT ₹3,478 cr vs ₹4,415 cr a year earlier."
   },
   "subs": {
    "pfccl": 316.49,
@@ -251,5 +252,9 @@
    "sustainableRoe": 13,
    "narrative": "Refinancing keeps the book flat-ish (3/5/5%), spreads fall another ~20bp and a DISCOM or private-project slip lifts credit cost to ~0.4%; core multiple at its 25th percentile (0.35x), where it traded in 2021-22."
   }
- }
+ },
+ "_q2AumGrowthWhy": "Q2FY27 (5-Nov-2026): the standalone loan book is ₹5,72,524 cr at Sep-26, +0.4% QoQ, +2.0% YoY and −1.3% since Mar-26; disbursements were ₹34,131 cr (Q2FY26 ₹49,841 cr) and ₹54,307 cr in H1 (H1FY26 ₹85,994 cr). The ~10% FY27 guide from May was not repeated in the results material public by 5-Nov. 6% would now need +7.4% in H2; we cut FY27E to 3% (+4.4% in H2, i.e. disbursements back to the FY26 run-rate with repayments still high) and FY28E to 7% (merger distraction, bank refinancing), FY29E unchanged at 8%. Was 6 / 8 / 8.",
+ "_q2CostOfFundsWhy": "Q2FY27: interest expense ₹8,536 cr (+0.4% QoQ) while borrowings fell to ₹4,82,337 cr (Mar-26 ₹4,97,778 cr): H1 interest ÷ average borrowings ≈ 6.95% annualised on our basis, against 6.8% assumed for FY27E (company basis: cost of funds 7.17% H1 vs 7.07% in Q1). Repricing is slower than we thought because the book is shrinking and maturing fixed-rate bonds are not being replaced. FY27E 6.9%, FY28E 6.8%, FY29E 6.75% (was 6.8 / 6.7 / 6.7). Yield (9.56% annualised in Q2 on our basis, 9.55% in Q1) is unchanged at 9.45 / 9.35 / 9.35%.",
+ "_q2CreditCostWhy": "Q2FY27: Stage 3 fell to ₹5,199 cr (0.91% gross, 0.15% net, 83% cover) from ~₹6,330 cr (1.11%) at Jun-26 as private-sector cases were resolved. Screener's expense line (running costs + impairment + FX) was −₹430 cr in Q1 and ₹274 cr in Q2, i.e. −₹156 cr in H1 against ~₹980 cr of running costs and FX on our build: the H1 net write-back is therefore ~₹1,100 cr (the results material public by 5-Nov does not split impairment from FX, so this is a derivation). FY27E −0.15% (≈ −₹870 cr: H1 write-back less ~₹250 cr of H2 standard provisions); FY28-29E unchanged at 0.12 / 0.15%. Was 0.03 / 0.12 / 0.15%.",
+ "_q2OtherIncomeWhy": "Q2FY27 other income ₹180 cr (Q1 ₹2 cr) includes interest on a ₹416 cr income-tax refund for FY2016-17 received in the quarter (company filing): FY27E ₹210 cr (was ₹30 cr), one-off; FY28-29E unchanged."
 }

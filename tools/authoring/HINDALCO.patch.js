@@ -21,6 +21,12 @@ function patchRaw(S) {
     keep.original[tab] = { eps: eps.slice() };
     T.rows['EPS in Rs'] = eps.map(v => (typeof v === 'number' ? Math.round(v * K * 1e4) / 1e4 : v));
   }
+  // Q2FY27 update (9-Nov-2026): Screener's stored series is weekly (8-Nov muhurat session, then 13-Nov), so add the
+  // NSE close on the update date from Screener's daily series (₹960.00; fetched 22-Dec-2026). Dates after a build's
+  // as-of are filtered out by the engine, so the 30-Sep initiation build is unaffected.
+  const PX = [['2026-11-09', 960]];
+  const P = S.charts && S.charts.price && S.charts.price.Price;
+  if (Array.isArray(P)) for (const [d, v] of PX) if (!P.some(x => x[0] === d)) { P.push([d, v]); P.sort((x, y) => (x[0] < y[0] ? -1 : x[0] > y[0] ? 1 : 0)); }
   S._gamPatch = keep;
   return S;
 }

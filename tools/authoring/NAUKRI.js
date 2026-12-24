@@ -6,6 +6,8 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'NAUKRI', 'research');
+// As-of guard (as in TCS.js): after the 30-Sep-2026 initiation the text is frozen; results updates live in updates/<Q>.json.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('NAUKRI: model is past the initiation as-of; initiation.json and the SOTP parts left unchanged (frozen text).'); process.exit(0); }
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
 const CO = JSON.parse(fs.readFileSync(path.join(RD, 'company.json'), 'utf8'));
 const S5 = CO.standalone, FYS = S5.years, n0 = v => Math.round(v).toLocaleString('en-IN');

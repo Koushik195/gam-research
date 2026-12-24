@@ -5,6 +5,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'GLENMARK', 'research');
+// The initiation text is frozen at 30-Sep-2026. Once the model rolls to a results-update date, the update is written by
+// tools/authoring/GLENMARK.update-<Q>.js instead, and initiation.json is left as published (as in tools/authoring/TCS.js).
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('GLENMARK: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Company filings, Screener.in (consolidated), GAM Research', est: 'Company, GAM Research estimates (FY27-29E core, excl. ISB 2001 income)' };
 const SG = JSON.parse(fs.readFileSync(path.join(RD, 'segments.json'), 'utf8'));
 const SA = SG.annual, SQ = SG.quarterly;

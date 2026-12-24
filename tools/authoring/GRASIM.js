@@ -3,6 +3,7 @@
 // in research/screener-consolidated.json). Part B (GRASIM.research.js + part2-6, shared GRASIM.ctx.js) adds the research
 // chapters. GRASIM.val.js first derives the segment multiple, marks the listed stakes and writes the SOTP parts.
 // Usage: node tools/authoring/GRASIM.js
+if (require.main === module && JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'data', 'raw', 'GRASIM', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('GRASIM: model is past the initiation as-of; initiation.json and the 30-Sep SOTP left unchanged (frozen).'); process.exit(0); }
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'GRASIM', 'research');

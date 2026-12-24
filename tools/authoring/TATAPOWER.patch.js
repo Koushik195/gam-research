@@ -15,7 +15,18 @@
 const SHARES_ASOF = 319.53; // crore
 const CAPEX = { 'Mar 2025': 17273, 'Mar 2026': 13695 };
 
+// Exact closes for later report dates (Screener's stored series is weekly). Source: Screener daily chart API
+// (api/company/3371/chart/?q=Price&days=90), fetched 22-Dec-2026. src/model.js drops points after the as-of date, so
+// the 30-Sep-2026 initiation build is unaffected. 12-Nov-2026 = the Q2FY27 update date.
+const EXTRA_CLOSES = [['2026-11-11', 360.0], ['2026-11-12', 357.0]];
+function addCloses(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of EXTRA_CLOSES) if (!P.some(p => p[0] === d)) P.push([d, v]);
+  P.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+}
+
 function patchRaw(S) {
+  addCloses(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit = Screener "Profit for EPS" (owners). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

@@ -1,0 +1,50 @@
+// Five-Star Business Finance report, part 6: valuation (street table, multiple derivation, own forward P/B chart,
+// cross-checks, regime-break sensitivity, scenarios, sensitivities, peers). Risks, glossary, notes in part6b.
+const X = require('./FIVESTAR.ctx');
+const { streetBlocks } = require('./valuation-blend');
+const { F, V, AS, n0, n1, n2, pc, pc1, ASOF_TXT, price, mv, pbMult, bvSep28, peMult, epsSep28, PBW, PBL, PBB, PB12, PB23, PB24, PB26, PEW, fmPbW, fwdPb, fwdPbNow, trailPb,
+  PEERS, P, DR_SYMS, WIDE, secPbW, secPb5, secPbB, secPb12, secPeW, secPbWide, shortName, SENS, rating, ST, shortDate, onSep28, mosl } = X;
+
+const drTxt = (s, k) => `${shortName(s)} ${pc(P[s][k])}`;
+const jpbV = mv('jpb').value, riV = mv('ri').value, peV = mv('pe').value;
+const MU = AS.valuation.blend.methods[0].multiple;
+const histChart = { type: 'line', title: `One-year-forward P/B: our ${pbMult.toFixed(1)}x vs history`, unit: 'Price ÷ next full-year book value per share (x)', x: fwdPb.map(x => x[0]), series: [{ name: 'Forward multiple', values: fwdPb.map(x => x[1]), fmt: 'x', thin: true }], labels: 'last', yearTicks: true, yearStep: 1, min: 0, lines: [{ v: PBW.med, text: `Since Mar-23: ${n2(PBW.med)}x` }, { v: PB12.med, text: `Last 12 months: ${n2(PB12.med)}x`, color: '#7a7a7a' }, { v: pbMult, text: `Our target: ${pbMult.toFixed(1)}x`, color: '#cf8f1f' }], source: 'Screener.in weekly prices and the NSE close on 30-Sep-2026; book value per share; GAM estimates FY27-28E' };
+const withHist = blocks => blocks.map(bk => (bk.exhibit && bk.exhibit.type === 'hbar' && /cross-checks vs the share price/.test(bk.exhibit.title) ? { pair: [histChart, bk.exhibit] } : bk));
+
+const valuation = {
+  id: 'valuation', nav: 'Valuation', kicker: 'Valuation', title: `Valuation: ${pbMult.toFixed(1)}x Sep-28E book gives {{dcf.tp|inr}}; post-break windows give ₹510-580`,
+  blocks: [
+    ...withHist(streetBlocks('FIVESTAR', {
+      rating, noOurEps: true,
+      streetIntro: 'The broker whose method we could read, Motilal Oswal, values Five-Star on **price to book value (P/B) on Mar-28E book**: 1.8x in Jun-2026, 2.0x after Q1FY27. P/B suits a lender whose book compounds steadily. We use the same method on Sep-28E book (half FY28E, half FY29E), the book the market will look at in September 2027; it is ~8% larger than Mar-28E book, so our multiple reads lower than the street\'s for the same price. Targets are as they stood on 30-Sep-2026.',
+      street: ST.map(s => [`${s.broker.replace(' (retail, Pick of the Week)', ' (retail)')} (${shortDate(s.date)})`, s.rating, s.tp, s.method || 'n.d.', s.multiple || '–', s.on || '–', s.thesis]),
+      ourThesis: 'An 8%-ROA niche lender after a stress year, at ~1.5x forward book',
+      streetSource: 'Motilal Oswal (Trendlyne and DSIJ summaries, Jun-Sep 2026; full notes behind a login); HDFC Securities retail (HDFC Sky, 18-Jun-2026). n.d. = method not disclosed in the sources we saw',
+      derivationIntro: `Five-Star listed on 21-Nov-2022, so it has less than four years of history (recently-listed rule). We leave out the listing and the first three months (the IPO was an offer for sale by private-equity holders) and use 1-Mar-2023 to ${ASOF_TXT}: ${PBW.n} weekly closes, every one of them (the house forward series keeps every fifth and gives ${fmPbW.median}x). We pair it with the small-ticket lenders' move against their own medians over the same window, so nothing is counted twice. **Regime break, flagged:** the window holds the 2023-24 boom (${n2(PB23.med)}x and ${n2(PB24.med)}x medians) and the 2026 stress (${n2(PB26.med)}x). We publish on the rule as written; the post-break windows are sensitivity rows below and the 12-month rule is our bear multiple.`,
+      derivation: [
+        ['1. Its own history', `Forward P/B: median **${n2(PBW.med)}x since 1-Mar-2023** (25th-75th percentile ${n2(PBW.p25)}-${n2(PBW.p75)}x, range ${n2(PBW.min)}-${n2(PBW.max)}x); ${n2(PBL.med)}x since listing; ${n2(PBB.med)}x since Apr-2025; ${n2(PB12.med)}x over the last 12 months; ${n2(fwdPbNow)}x on ${ASOF_TXT} on our FY28E book`, `Starting point: ${n2(PBW.med)}x`],
+        ['2. Sector move', `Small-ticket lenders' trailing P/B on ${ASOF_TXT} vs their own medians since 1-Mar-2023: ${DR_SYMS.map(s => drTxt(s, 'pbVsW')).join(', ')} (median ${pc1(secPbW)}). Five-Star itself ${pc(P.FIVESTAR.pbVsW)}`, `${n2(PBW.med)}x × ${(1 + secPbW / 100).toFixed(3)} ≈ **${pbMult.toFixed(1)}x Sep-28E book**`],
+        ['3. Growth', `EPS growth ~${n0((F.eps[2] / F.eps[0]) ** 0.5 * 100 - 100)}% a year in FY28-29E (book ~16% a year) on 19% AUM growth; the 2023-24 multiples came with 36-39% AUM growth`, 'Supports a multiple well below the 2023-24 level'],
+        ['4. Peers', `Trailing P/B: Aptus ${n1(P.APTUS.pb)}x (ROE ${n0(P.APTUS.roe)}%), Home First ${n1(P.HOMEFIRST.pb)}x (${n0(P.HOMEFIRST.roe)}%), CreditAccess ${n1(P.CREDITACC.pb)}x (${n0(P.CREDITACC.roe)}%), Aavas ${n1(P.AAVAS.pb)}x (${n0(P.AAVAS.roe)}%), Capri ${n1(P.CGCL.pb)}x (${n0(P.CGCL.roe)}%); Five-Star ${n1(trailPb)}x (${n0(P.FIVESTAR.roe)}%)`, `${pbMult.toFixed(1)}x Sep-28E = ${n1(V.tp / F.bvps[0])}x Mar-27E book at the target date: in line with Aptus, the closest ROA peer`],
+        ['5. Returns', `ROE ${n1(F.roe[0])}-${n1(F.roe[2])}% vs a ${n1(V.ke)}% cost of equity. Justified P/B = (16 − 10) ÷ (${n1(V.ke)} − 10) = ${n2(V.justifiedPb)}x Sep-27E book (₹${n0(jpbV)})`, 'Fundamentals support ~1.9x trailing book: consistent'],
+        ['6. Street', `Motilal Oswal 2.0x Mar-28E (= ${n2(onSep28(2.0))}x our Sep-28E book); its ₹${mosl.tp} = ${n2(mosl.tp / bvSep28)}x our Sep-28E book`, `Our ${pbMult.toFixed(1)}x is close to the street on the same book`],
+      ],
+      derivationSource: `Screener.in (prices; peers' P/B and P/E history to ${ASOF_TXT}, scaled to the NSE close; the P/B chart is rounded to 0.1x), broker summaries, GAM Research. Peer set: small-business and small-ticket lenders (eighth-batch guide); Five-Star excluded.`,
+      crossNote: `**What the cross-checks tell us.** P/E, derived the same way (${n1(PEW.med)}x median forward P/E since Mar-2023 × the set's P/E move ${pc1(secPeW)} = ${peMult}x Sep-28E EPS of ₹${n2(epsSep28)}), gives ₹${n0(peV)}, ${pc((peV / V.tp - 1) * 100)} vs the target. Justified P/B gives ₹${n0(jpbV)} and residual income ₹${n0(riV)}, at a ${n1(V.ke)}% cost of equity and a 16% long-run ROE. At ₹${n0(price)} the market prices a long-run ROE of ~{{dcf.impliedRoe|pct}} (residual income): about Five-Star's FY20-26 median, so the price assumes the FY26 damage is permanent but no worse. All four methods sit above the price; residual income is the lowest, ~${n0((riV / price - 1) * 100)}% above it.`,
+    })),
+    { exhibit: { type: 'table', title: 'Regime break and window sensitivity (all on Sep-28E book of ₹' + n0(bvSep28) + ')', head: ['Variant', 'Derivation', 'P/B (x)', 'Target (₹)', 'vs CMP'], wide: [1], rows: SENS.map((s, i) => (i === 0 ? { hl: true, cells: [`**${s.k}**`, s.d, s.x.toFixed(1), n0(s.tp), pc(s.up)] } : [s.k, s.d, s.x.toFixed(1), n0(s.tp), pc(s.up)])), source: `GAM Research. Set = ${DR_SYMS.map(shortName).join(', ')}; widened set adds Cholamandalam and Poonawalla. "No sector move" breaks PLAYBOOK §7c and is shown only for scale.` } },
+    { p: `**Which value we would underwrite.** The rule as written gives ${pbMult.toFixed(1)}x and {{dcf.tp|inr}}. It leans on 2023-24, when Five-Star grew 36-39% a year with sub-1% losses. Since the break (Apr-2025) the same method gives ${SENS[4].x.toFixed(1)}x (₹${n0(SENS[4].tp)}, a HOLD) and over the last 12 months ${SENS[5].x.toFixed(1)}x (₹${n0(SENS[5].tp)}). We publish the rule, as the house method requires, and treat it as the value if Q2-Q3FY27 confirm the recovery; until slippages and GNPA fall, ~₹${n0(SENS[4].tp)} is the value we would underwrite with confidence.` },
+    { exhibit: { type: 'table', title: 'Scenarios', head: ['Scenario', 'Target', 'vs CMP', 'What has to happen'], wide: [3], rows: [
+      ['**Bull**', '{{scen.bull.tp|inr}}', '{{scen.bull.upside|chg}}', '{{as.scenarios.bull.narrative}}'],
+      { hl: true, cells: ['**Base (GAM)**', '{{dcf.tp|inr}}', '{{dcf.upside|chg}}', `AUM +${F.aumGrowth.map(v => n0(v)).join('% / +')}%; NIM {{F.nim.0|pct}} → {{F.nim.2|pct}}; credit cost {{F.creditCost.0|n2}}-{{F.creditCost.2|n2}}%; ROE ~{{F.roe.1|pct}}; ${pbMult.toFixed(1)}x Sep-28E book.`] },
+      ['**Bear**', '{{scen.bear.tp|inr}}', '{{scen.bear.upside|chg}}', '{{as.scenarios.bear.narrative}}'],
+    ], source: `GAM Research. Multiples: bull ${MU.bull}x, base ${MU.base}x, bear ${MU.bear}x Sep-28E book.` } },
+    { pair: [
+      { type: 'table', title: 'Target sensitivity: P/B multiple × Sep-28E book (₹)', grid: 'dcf.sensPrimary.grid', rowsRef: 'dcf.sensPrimary.mults', colsRef: 'dcf.sensPrimary.metrics', rowFmt: 'x', colFmt: 'inr1', corner: 'P/B \\ book (bear, base, bull)', source: 'GAM Research' },
+      { type: 'table', title: 'Justified P/B value (₹): cost of equity × sustainable ROE', grid: 'dcf.sens.grid', rowsRef: 'dcf.sens.waccs', colsRef: 'dcf.sens.gs', corner: 'Ke \\ ROE', source: 'GAM Research; g = 10%, book at Sep-27E' },
+    ] },
+    { exhibit: { type: 'table', title: `Small-ticket and wider lenders at the ${ASOF_TXT} close: P/B and P/E vs their own history`, head: ['Company', 'P/B (x)', 'vs 5-yr median', 'vs median since Mar-23', 'vs since Apr-25', 'vs 12-month', 'P/E (x)', 'P/E vs since Mar-23', 'ROE FY26', 'ROA FY26'], rows: PEERS.map(p => [p.symbol === 'FIVESTAR' ? '**Five-Star**' : shortName(p.symbol), n2(p.pb), p.pbVs5 != null ? pc(p.pbVs5) : 'n.m.', pc(p.pbVsW), pc(p.pbVsB), pc(p.pbVs12), n1(p.pe), pc(p.peVsW), `${n1(p.roe)}%`, `${n1(p.roa)}%`]), source: `Screener.in; trailing multiples scaled to the NSE close on ${ASOF_TXT}. Medians of the five small-ticket lenders (Five-Star excluded): P/B vs since Mar-23 ${pc1(secPbW)}, vs five-year ${pc1(secPb5)}, vs since Apr-25 ${pc1(secPbB)}, vs 12 months ${pc1(secPb12)}; seven-lender set vs since Mar-23 ${pc1(secPbWide)}. n.m. = under five years listed.` } },
+  ],
+};
+
+module.exports = { valuation, ...require('./FIVESTAR.part6b') };

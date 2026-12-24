@@ -1,0 +1,151 @@
+{
+ "asOf": "2026-10-16",
+ "_note": "GAM Research drivers for HDFC Life, consolidated, Rs crore. We do not build an insurer model: the P&L of a life insurer (premiums and investment income in, benefits and reserve changes out) says little about its value. These forecasts feed only the statements. The target is P/EV on embedded value (EV): the house multiple (own median P/EV since Apr-2021 x the life set's P/EV move, HDFCLIFE.ctx.js) applied to Jun-27E EV, the EV the market will know at our 12-month target date.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "evGrowth": 14,
+ "_evGrowthWhy": "Operating return on EV was 15.0% in FY26 and 14.7% on a rolling 12-month basis at Jun-26 (Q1FY27 deck p.4 and p.12); dividends took about 0.7% of EV (Rs454 cr paid in FY26 against Rs62,139 cr of EV at Mar-26). We assume no economic variance and no new capital: 14.7% - 0.7% = 14%. EV grew 18% a year FY21-26 (deck p.12) but op RoEV has fallen from 19.7% (FY23) to 15.0%. Brokers: PL FY28E EV 16.1% above FY27E; Emkay EVPS +14.4%.",
+ "segments": [
+  {
+   "key": "life",
+   "name": "Consolidated revenue (net premium plus investment income)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Operating margin",
+   "base": 99432,
+   "growth": [
+    14,
+    13,
+    13
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "hist": {
+    "driver": "revenue",
+    "revenue": "revenue",
+    "adjEbitda": "opProfit"
+   },
+   "_why": "FY26 revenue Rs99,432 cr (+3%: investment income fell with markets); Q1FY27 Rs33,759 cr (+15%; total premium +15%, APE +9%). We use +12% in FY27E (investment income swings with markets) and +13% after, close to the 12-14% APE growth PL expects and below the 15-17% industry growth management cites.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Operating profit is what is left after benefits and the change in policy reserves: 1.1% of revenue in FY25, 1.8% in FY26, 1.5% in Q1FY27. We use 1.75%, which with other income gives FY27E profit about 12% above FY26, the Q1FY27 growth rate.",
+   "_q2Why": "FY27E revenue growth raised to 14% from 12%: H1FY27 consolidated revenue Rs58,196 cr, +16% YoY (Screener), with total premium +18% and renewal premium +14% (press release 15-Oct-2026). H2 at +12% YoY keeps room for weaker investment income. FY28-29E unchanged."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated costs",
+ "_unallocWhy": "All costs are inside consolidated expenses.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  300,
+  300,
+  300
+ ],
+ "_capexWhy": "Branch and IT spend: fixed assets (Screener) rose from Rs2,143 cr to Rs2,716 cr in FY26 with depreciation of Rs161 cr; growth in branches slowed in FY27 (Q1FY27 call: expansion only in selective cohorts). Rs300 cr a year.",
+ "depRateOnGrossBlock": 6,
+ "_depWhy": "Depreciation Rs161 cr in FY26 on Rs2,716 cr of fixed assets (Screener); the rate keeps it near that level.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Investment income on policyholders' and shareholders' funds is inside revenue and other income; the engine's treasury line here is net assets after policy liabilities, which earn no separate yield.",
+ "otherIncome": [
+  600,
+  650,
+  700
+ ],
+ "_otherIncomeWhy": "Other income Rs465 cr in FY26 and Rs366 cr in FY25 (Screener; FY23 Rs1,437 cr on investment gains); Q1FY27 Rs171 cr. Rs500 / 550 / 600 cr, growing with the shareholders' fund.",
+ "interest": [
+  0,
+  0,
+  0
+ ],
+ "_interestWhy": "Screener shows no interest line: the coupon on the Rs3,099 cr of subordinated debt sits inside expenses. Kept at zero for consistency with history.",
+ "taxRate": [
+  9,
+  9,
+  9
+ ],
+ "_taxWhy": "7% of profit before tax in FY26; FY24-FY25 had large tax credits (Screener). Life insurers pay 14.56% on taxable surplus; dividends and exempt income lower the effective rate. Emkay forecasts 4%.",
+ "payout": [
+  25,
+  25,
+  25
+ ],
+ "_payoutWhy": "Dividend payout 24-27% in FY22-FY26 (Screener, re-aligned in HDFCLIFE.patch.js); Rs454 cr paid in FY26.",
+ "otherTreasury": {
+  "base": -357336,
+  "_why": "Moves policyholders' funds and other liabilities (Rs3,69,654 cr at Mar-26) less other assets excluding cash (Rs14,308 cr - Rs1,990 cr) out of working capital (MFSL / BAJAJHLDNG precedent): the policy liabilities are matched by the Rs3,73,340 cr of investments, so the engine's treasury becomes net assets (about Rs14,900 cr) and forecast cash flow is not driven by revenue growth times a -360% working-capital ratio."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The life set recovers half its de-rating: 2.60x (own median 3.14x x half the peers' -34.2% move) on Jun-27E EV grown 16% a year from Sep-26 (op RoEV back near FY24-25's 16.7-17.5% as HDFC Bank volumes return).",
+   "segments": {
+    "life": {
+     "growthDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "No recovery: 1.70x, about the initiation-date P/EV, on Jun-27E EV grown 11% a year from Sep-26 (distribution-pay rules, persistency or a higher tax rate cut VNB; a 25% tax rate alone would take 4.7% off EV).",
+   "segments": {
+    "life": {
+     "growthDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "HDFC Life: Jun-27E EV at the house P/EV",
+    "adj": {
+     "base": 150314,
+     "bull": 193145.1,
+     "bear": 122182.2
+    },
+    "metricLabel": "EV Rs73,324 cr (Sep-26 Rs66,461 cr + 14% a year for nine months) x 2.05x (own median P/EV since Apr-2021 3.14x x life set's move -34.2%, unchanged from initiation); bull 2.60x on +16%, bear 1.70x on +11%",
+    "note": "House P/EV: own median at 22 quarter-end points Jun-2021..Sep-2026 times the median move of SBI Life and ICICI Pru Life against their own medians, rounded to 0.05x.",
+    "_q2Why": "Base moved from Jun-26 EV + 12 months to the reported Sep-26 EV + 9 months (same Jun-27E date). Multiple unchanged: 16 days on, the quarter did not change the P/EV evidence."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "P/EV on embedded value",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Every broker that discloses a method values HDFC Life on embedded value: 1.8-2.0x FY28E P/EV, directly or through an appraisal value."
+    }
+   ]
+  }
+ },
+ "_q2Why": "Q2FY27 update (16-Oct-2026): Sep-26 EV Rs66,461 cr (deck p.3) replaces Jun-26 Rs65,860 cr as the base for the target; EV grew only 0.9% in the quarter on a negative investment variance (equities +3-3.5% against 5% assumed, short-end yields +25-30 bp, wider spreads: call 15-Oct-2026). evGrowth 14% kept: rolling op RoEV 14.9% (Q1 14.7%).",
+ "_evGrowthQ2Why": "Unchanged at 14%: rolling 12-month op RoEV 14.9% at Sep-26 (Q1: 14.7%) less ~0.7% dividend; H1 VNB +12% ahead of APE +11%.",
+ "_otherIncomeQ2Why": "Raised by Rs100 cr a year: H1FY27 other income Rs418 cr (Q1 171, Q2 247; Screener) against Rs500 cr assumed for the full year.",
+ "_taxQ2Why": "Raised to 9% from 6%: the effective rate was 10% in both Q1 and Q2FY27 (Screener)."
+}

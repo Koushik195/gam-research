@@ -6,6 +6,9 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'WAAREEENER', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'WAAREEENER.json');
+// As-of guard (TCS precedent): after a results update moves assumptions.asOf, initiation.json stays frozen as published
+// and the multiples are not re-derived (they change only with the update's stated reasons).
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('WAAREEENER: model is past the initiation as-of; initiation.json and multiples left unchanged (frozen text).'); process.exit(0); }
 if (require.main === module && require('./WAAREEENER.val').syncMultiples().changed) { console.log('Multiples changed: run node src/model.js WAAREEENER, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));

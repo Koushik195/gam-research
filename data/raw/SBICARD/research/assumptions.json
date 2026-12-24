@@ -1,12 +1,12 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-26",
  "type": "lender",
  "years": [
   "FY27E",
   "FY28E",
   "FY29E"
  ],
- "_note": "SBI Cards and Payment Services (standalone; no subsidiaries) lender model, as of 30-Sep-2026 on a Q1FY27 basis. 'AUM' = gross credit-card receivables. Sources: Q1FY27 presentation (24-Jul-2026) and call; Q4FY26 presentation and call (27-Apr-2026); annual reports FY20-FY26 for history; Screener.in for the statements. Fees are built from card spends (feeBuild) and other income from recoveries of written-off loans (otherBuild); both are converted into the engine's % of average receivables / ₹ cr inputs below and re-checked in tools/authoring/SBICARD.ctx.js.",
+ "_note": "SBI Cards and Payment Services (standalone; no subsidiaries) lender model, as of 30-Sep-2026 on a Q1FY27 basis. 'AUM' = gross credit-card receivables. Sources: Q1FY27 presentation (24-Jul-2026) and call; Q4FY26 presentation and call (27-Apr-2026); annual reports FY20-FY26 for history; Screener.in for the statements. Fees are built from card spends (feeBuild) and other income from recoveries of written-off loans (otherBuild); both are converted into the engine's % of average receivables / ₹ cr inputs below and re-checked in tools/authoring/SBICARD.ctx.js. Revised 26-Oct-2026 for Q2FY27 (results and call 23-Oct-2026): see the _q2Why notes. feeBuild and otherBuild keep the initiation inputs for reference; the engine reads feeIncomePct and otherIncome.",
  "history": {
   "_why": "aum = gross credit-card receivables at March (annual reports). provisions = impairment on financial instruments (gross credit cost: write-offs + change in ECL) plus the small net loss on derecognition of loans (₹61 cr FY21, ₹2 cr FY22); Screener 'Expenses' = fees & commission expense + employee + other opex + impairment, so opex incl. depreciation ties to the company's 'operating cost'. feeIncome = Screener revenue − reported interest income (interchange, fees, membership, business-development incentives, sale of services); it differs from reported non-interest operating revenue by ₹2-18 cr, a Screener reclassification from other income. Recoveries of written-off loans sit in Screener 'Other Income'.",
   "aum": {
@@ -47,21 +47,21 @@
   }
  },
  "aumGrowth": [
-  8,
-  12,
+  6,
+  11,
   13
  ],
  "_aumGrowthWhy": "Receivables grew 9.8% in FY25, 1.9% in FY26 and 2.9% YoY in Q1FY27 (₹58,269 cr, +2.4% QoQ). Management gives no number but expects growth to pick up from H2FY27 on higher acquisition (new accounts 10.2 lakh in Q1, +17%) and the festive quarter (call, 24-Jul-2026). 8% needs ~5.5% more over Q2-Q4 (Q2FY26 alone added 5.7%). FY28-29E 12-13%: cards in force grow ~7% and spends 15%+, EMI share rising; still well below the 22% CAGR of FY19-24. Street: Emkay 7.9% / 12% / 15%.",
  "yieldOnAum": [
-  16.8,
-  16.7,
-  16.7
+  17,
+  16.9,
+  16.8
  ],
  "_yieldOnAumWhy": "Total interest income (incl. ~₹400 cr on investments) ÷ average year-end receivables: 17.6% FY26, 16.8% annualised in Q1FY27 (16.7% in Q4FY26). Company yield (cardholder interest, monthly averages) 16.5% FY26, 16.0% Q1FY27. Revolvers 22% of receivables with a 'slight downward bias'; EMI (lower yield) rising; transactors 45%. We hold the Q1 run-rate, edging down 10bp.",
  "feeIncomePct": [
-  18.36,
-  18.51,
-  18.36
+  18.33,
+  18.54,
+  18.57
  ],
  "_feeIncomePctWhy": "Built from spends (feeBuild): interchange = spends × take rate (1.19% FY26 → 1.15% / 1.13% / 1.11% as corporate and UPI-RuPay spends with thinner rates grow) + late and other fees (flat FY27: late fees fall with delinquency, base effect from H2) + membership (with cards in force) + network incentives + other. Gives ₹10,871 / 12,063 / 13,465 cr = 18.36% / 18.51% / 18.36% of average receivables (17.7% FY26; 18.2% annualised in Q1FY27).",
  "feeBuild": {
@@ -110,27 +110,27 @@
   }
  },
  "costOfFunds": [
-  6.7,
-  6.8,
-  6.8
+  6.9,
+  7.2,
+  7.1
  ],
  "_costOfFundsWhy": "Finance cost ÷ average year-end Screener borrowings: 7.5% FY25, 6.9% FY26, 6.5% annualised in Q1FY27 (company: 7.4%, 6.7%, 6.5%; daily average 6.6%). Management: cost of funds to 'trend higher in line with the market rates' (opening remarks), 'similar range' (Q&A). We add ~20bp in FY27 and 10bp more in FY28.",
  "opexPct": [
-  18.15,
-  17.76,
-  17.54
+  18.4,
+  17.9,
+  17.6
  ],
  "_opexPctWhy": "Operating cost incl. fees & commission expense and depreciation ÷ average receivables: 15.0% FY25, 17.3% FY26 (corporate spends carry pass-back costs), 18.2% annualised in Q1FY27. Guidance: cost-to-income 56-58% for FY27, festive quarter higher; Q1 58.7%. Our values give a company-basis cost-to-income (other income in the denominator) of ~58% in FY27E, the top of guidance, easing to ~57% / ~56.5% as receivables outgrow spends-linked costs.",
  "creditCost": [
-  6.6,
-  6.4,
-  6.5
+  6,
+  6.1,
+  6.3
  ],
  "_creditCostWhy": "Gross credit cost (impairment) ÷ average year-end receivables: 9.1% FY25, 8.8% FY26, 6.6% annualised in Q1FY27 (incl. a ₹65 cr ECL release; gross write-offs alone 7.0%). Management: credit cost 'will see some more moderation', gross credit cost 'within the current range'; Stage 2 3.57% and GNPA 2.04% are post-COVID lows. Through-cycle FY19-FY26 6.0-9.1%. We take the Q1 run-rate for FY27 (no further overlay releases, festive growth), 6.4% in FY28 and 6.5% in FY29 as new vintages season. Street: Motilal Oswal 6.4% / 6.1%, Emkay 7.3% / 7.1% / 6.8%.",
  "otherIncome": [
-  671,
-  737,
-  827
+  665,
+  720,
+  805
  ],
  "_otherIncomeWhy": "Screener 'other income' is mainly recoveries of written-off loans (₹686 cr FY26 = 1.22% of average receivables; ₹157 cr in Q1FY27 = 1.09% annualised) plus ₹10-20 cr of sundry items; FY26 also had a ₹109 cr provision write-back. We take recoveries at 1.10% of average receivables + ₹20 cr (otherBuild).",
  "otherBuild": {
@@ -243,5 +243,12 @@
    "sustainableRoe": 14,
    "narrative": "Growth stays slow (+4/8/9%) as personal loans and UPI eat into revolve; credit cost back at 7.6/7.4/7.5% (Emkay plus a mild cycle); yield −30bp, funding +30bp, opex +30bp; long-run ROE 14%."
   }
- }
+ },
+ "_q2WhyAumGrowth": "Q2FY27: receivables ₹58,376 cr, flat QoQ and (2.5%) YoY; H1 +2.5% on March. Corporate spends fell 37% QoQ and retail spends grew only 6% YoY (festive season moved into October). Management still expects growth from Q3 but will not guide on receivables (\"45% of the portfolio is transactor\"). FY27E cut to 6% (needs +3.4% in H2, Q3 festive); FY28E 11% (was 12%) on a lower spend base; FY29E unchanged.",
+ "_q2WhyYield": "Q2FY27: interest income ₹2,511 cr = 17.2% annualised on average receivables (Q1 16.8%); company yield 16.1% (+16bp QoQ); revolvers stable at 22%, EMI 33%. Management has started raising EMI rates and prices new EMI business higher to offset funding costs. We raise yield 20bp in FY27-28E and keep FY29E at 16.8% (pass-through, then mix normalises).",
+ "_q2WhyCof": "Q2FY27: daily weighted average cost of funds 6.8%, +18bp QoQ; company COF 6.6% (Q1 6.5%). Repo has been raised, T-bills are up 50-55bp in six weeks and management expects \"at least around 50 basis point\" more (call, 23-Oct-2026). We raise COF 20bp in FY27E and 40bp in FY28E (full-year repricing), 30bp in FY29E.",
+ "_q2WhyOpex": "Q2FY27: operating cost ₹2,649 cr (+7% YoY) = 18.2% of average receivables annualised; cost-to-income 58.7% (H1 58.7%). Guidance now 57-59% for FY27 (was 56-58%), Q3 higher on festive spends. With slower receivable growth the ratio stays higher: +25bp FY27E, +15bp FY28E, +5bp FY29E.",
+ "_q2WhyFee": "Q2FY27: fees and other revenue ₹2,630 cr (+6% YoY); H1 ₹5,249 cr. Retail spends +6% YoY (our feeBuild assumed +14% for FY27), corporate spends (12%). H2 at last year's H2/H1 ratio (1.06) gives ~₹10,750 cr for FY27E (was ₹10,870 cr); FY28-29E fees cut ~2% for the lower spend base (₹11,800 / 13,250 cr). Management: interchange grows with spends, instance fees with cards.",
+ "_q2WhyCredit": "Q2FY27: gross credit cost 5.6% (Q1 6.5%, Q2FY26 9.0%), H1 6.05%, incl. a ₹30 cr addition to the management overlay (now ₹100 cr) for West Asia/energy-price risk; GNPA 1.90%, NNPA 0.77%. Guidance: ~6% for FY27, \"5.5% to 6%\" comfortable, not much scope to fall further. We cut FY27E to 6.0% (was 6.6%) and FY28-29E to 6.1% / 6.3% (was 6.4% / 6.5%) as new vintages season and rates rise.",
+ "_q2WhyOther": "Q2FY27 recoveries ₹159 cr (1.09% annualised). Same rule (1.10% of average receivables + ₹20 cr) on the lower receivables path."
 }

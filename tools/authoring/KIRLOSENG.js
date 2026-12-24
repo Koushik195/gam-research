@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'KIRLOSENG', 'research');
 const MP = path.join(__dirname, '..', '..', 'data', 'models', 'KIRLOSENG.json');
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('KIRLOSENG: model is past the initiation as-of; initiation.json and the SOTP multiples left unchanged (frozen text; the update script sets the multiples).'); process.exit(0); }
 if (require.main === module && require('./KIRLOSENG.sotp').syncSotp().changed) { console.log('Multiples changed: run node src/model.js KIRLOSENG, then this script again.'); process.exit(0); }
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const RL = SCR.periods.map(p => 'FY' + p.slice(-2));
