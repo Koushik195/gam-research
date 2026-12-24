@@ -46,6 +46,10 @@ The library links to it from the coverage table ("Update") and the event log.
    `node tools/publish.js SYM --asof <date> --type results-update --basis <Q> --update updates/<Q>.json --note "<Q>: ..."`.
    `--basis` records the quarter (otherwise a frozen model reports the previous quarter and the library keeps
    flagging "update due"); `--update` look-ahead-checks the update file and snapshots it with the version.
+   publish.js runs `tools/authoring/SYM.js` first, so that script MUST carry the as-of guard (exit without writing once
+   the initiation is frozen). Since 24-Dec-2026 publish.js also refuses an update whose model target, bull or bear
+   differs from the note's `tp`/`bull`/`bear`: on 22-Dec nine events were published with re-derived multiples
+   (TMPV, TDPOWERSYS, JYOTICNC, MARICO, MSUMI, ASTRAL, CLEAN, DRREDDY, AMBER) and had to be corrected.
    Then rebuild the update file once more (`node tools/authoring/SYM.update-<Q>.js && node src/model.js SYM`) only if
    the publish changed anything the page reads; the page reads the history marker from `history.json` live.
 

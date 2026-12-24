@@ -8,9 +8,9 @@ Code: `src/live-market.js`. Run `node src/live-market.js` to fetch the latest cl
 
 | Input | Source | Refreshed |
 |---|---|---|
-| CMP (₹) | Latest official closing price: NSE bhavcopy; BSE bhavcopy for BSE-only companies (numeric symbols, e.g. 544467 NSDL) | Every trading evening. The app looks for the file at start-up and then every hour, after 17:30 IST. The library's "Refresh prices" button looks straight away. |
+| CMP (₹) | Latest official closing price: NSE bhavcopy (equity series, plus REIT and InvIT units); BSE bhavcopy for BSE-only companies (numeric symbols, e.g. 544467 NSDL) | Every trading evening. The app looks for the file at start-up and then every hour, after 17:30 IST. The library's "Refresh prices" button looks straight away. |
 | Shares (crore) | Screener market cap ÷ Screener price, both on the day of the last Screener fetch | With each Screener fetch |
-| TTM EPS (₹) | EPS of the last four reported quarters added together (Screener quarterly results) | With each Screener fetch, so after each results season |
+| TTM EPS (₹) | EPS of the last four reported quarters added together (Screener quarterly results); bridged from the last fiscal year when a quarter is missing | With each Screener fetch, so after each results season |
 | Book value per share (₹) | Screener "Book Value" (latest balance sheet) | With each Screener fetch |
 | ROCE, quarter growth | Screener: ROCE; latest quarter's sales and net profit against the same quarter a year earlier | With each Screener fetch |
 
@@ -19,7 +19,7 @@ Stored in `data/market/latest-close.json` (closes) and `data/market/fundamentals
 ## Formulas
 
 - **Market cap (₹ crore)** = CMP × shares (crore)
-- **P/E** = CMP ÷ TTM EPS. Shown as **n.m.** when TTM EPS is zero or negative (a loss). Left blank when the last four quarters are not back to back or the EPS data are faulty (VAML, ATHERENERG, HDBFS at 23-Dec-2026).
+- **P/E** = CMP ÷ TTM EPS. Shown as **n.m.** when TTM EPS is zero or negative (a loss). When a quarter is missing from Screener's chain (common for recent listings), TTM EPS is bridged from the last fiscal year: FY EPS + this year's reported quarters − the same quarters a year earlier, all reported EPS (added 24-Dec-2026: NSE, SBIFUNDS, MANIPALHOS; ATHERENERG shows n.m.). Left blank only when the EPS data are faulty (VAML: pre-listing quarters on a tiny share count).
 - **P/B** (lenders: banks, NBFCs, housing finance) = CMP ÷ book value per share
 - **Upside (%)** = (target ÷ CMP − 1) × 100
 - **Rating at today's price** (shown as "rule: X" when it differs from the published rating): BUY if upside ≥ +15%, HOLD from −5% to +15%, SELL below −5%. The published rating and target change only when we publish.
