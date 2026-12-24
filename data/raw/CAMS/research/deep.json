@@ -1,0 +1,57 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "base": ["CDSL", "NAM-INDIA", "UTIAMC", "ABSLAMC"],
+  "capMkt": ["CDSL", "BSE", "MCX", "KFINTECH"],
+  "amc": ["NAM-INDIA", "UTIAMC", "ABSLAMC"],
+  "note": "Lead's capital-market set (544467.ctx.js) minus CAMS itself. BSE and MCX fail the distortion test (P/E above 100x for 4 and 14 weeks since 30-Sep-2021) and KFin listed in Dec-2022, so only CDSL is usable; under the thin-set rule we widen to the listed AMCs that pay CAMS's fees (HDFCAMC.ctx.js set). HDFC AMC is left out of the base because its Screener P/E series is blank from Oct-2021 to Apr-2023. Reasons at the top of CAMS.ctx.js."
+ },
+ "street": {
+  "title": "Street view: all five standing notes say Buy; the median target is ₹910, on 34-36x FY28E earnings",
+  "text": "Five brokers had a dated target standing on 30-Sep-2026, all Buy: MOSL ₹940 and Emkay ₹900 after the Q1FY27 results (4-5 Aug-2026, stock at about ₹700), Geojit ₹910 (12-Jun), Nuvama ₹910 (6-May, raised from ₹850 after Q4) and Axis Capital ₹850 (17-Apr initiation). The targets sit in a narrow ₹850-940 band; the stock closed at ₹671 on 30-Sep-2026, 26% below the median.",
+  "methodText": "The three brokers whose method we could read all value CAMS on **FY28E earnings at 34-36x**: MOSL 36x FY28E P/E, Nuvama 35x FY28E EV/NOPLAT, and Emkay a DCF (cost of equity 12%, terminal growth 5%) that it says implies about 34x FY28E. Geojit and Axis Capital are known to us only from listings and press summaries that give the target but not the method. Nobody on the street uses EV/EBITDA; we keep it as the second leg because CAMS carries almost no debt and ~₹970 cr of cash and treasury.",
+  "streetMultTxt": "34-36x FY28E earnings (MOSL 36x P/E, Nuvama 35x EV/NOPLAT, Emkay DCF ~34x)",
+  "brokers": [
+   {"broker": "MOSL", "rating": "Buy", "tp": 940, "date": "2026-08-04", "method": "P/E", "multiple": "36x", "on": "FY28E",
+    "thesis": "Q1 beat on margins; non-MF growth and cost control; yield decline to persist with telescopic pricing",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/a9f34cbe_CAMS-20260804-MOSL-RU-PG010.pdf", "published": "2026-08-04"},
+   {"broker": "Emkay", "rating": "Buy", "tp": 900, "date": "2026-08-05", "method": "DCF", "multiple": "~34x implied", "on": "FY28E",
+    "thesis": "Jun-27 TP; DCF at 12% cost of equity and 5% terminal growth; operating leverage from the re-architecture",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/e8be1d0d_CAMS%20Q1FY27%20Result%20Update_Others.pdf", "published": "2026-08-05"},
+   {"broker": "Geojit BNP Paribas", "rating": "Buy", "tp": 910, "date": "2026-06-12", "method": "n.d.",
+    "thesis": "After Q4FY26 (pre-Q1 note)", "src": "https://trendlyne.com/posts/5691721", "published": "2026-06-15", "low": true},
+   {"broker": "Nuvama", "rating": "Buy", "tp": 910, "date": "2026-05-06", "method": "EV/NOPLAT", "multiple": "35x", "on": "FY28E",
+    "thesis": "Raised from ₹850 after a strong Q4FY26 and dividend",
+    "src": "https://www.businesstoday.in/markets/stocks/story/cams-shares-up-20-in-a-month-buy-call-after-strong-q4-show-dividend-target-price-530033-2026-05-06", "published": "2026-05-06", "low": true},
+   {"broker": "Axis Capital", "rating": "Buy", "tp": 850, "date": "2026-04-17", "method": "n.d.",
+    "thesis": "Initiation on capital-market infrastructure (KFin Buy ₹1,200, CDSL Add ₹1,425, NSDL Add ₹1,000)",
+    "src": "https://www.businesstoday.in/markets/stocks/story/nsdl-cdsl-shares-get-add-kfin-tech-cams-rated-buy-as-axis-capital-initiates-coverage-here-are-the-target-prices-526111-2026-04-17", "published": "2026-04-17", "low": true}
+  ],
+  "estimates": [
+   {"broker": "MOSL (4-Aug-2026)", "FY27E": {"rev": 1656.8, "ebitda": 762.4, "pat": 531.1, "eps": 21.4}, "FY28E": {"rev": 1858.1, "ebitda": 885.7, "pat": 636.0, "eps": 25.6},
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/a9f34cbe_CAMS-20260804-MOSL-RU-PG010.pdf", "published": "2026-08-04"},
+   {"broker": "Emkay (5-Aug-2026)", "FY27E": {"rev": 1710.6, "ebitda": 797.9, "pat": 563.4, "eps": 22.6}, "FY28E": {"rev": 1928.3, "ebitda": 919.3, "pat": 650.6, "eps": 26.1},
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/e8be1d0d_CAMS%20Q1FY27%20Result%20Update_Others.pdf", "published": "2026-08-05"}
+  ]
+ },
+ "critiques": [
+  "The fee yield only goes down: total revenue per rupee of AUM fell from 3.85 bps in FY20 to 2.88 bps in FY26 (MOSL), and management guides to 2.5-3% telescoping a year with renewals 'very muted'. A large AMC re-pricing at renewal can take more than that in one step.",
+  "Market share can only slip: CAMS held 67.2% of mutual-fund AAUM in Q1FY27, and KFin wins most new AMC mandates; every client that moves is a step down in revenue with no offset.",
+  "Earnings are a geared bet on equity markets: about 74% of FY26 revenue is asset-based, and equity AUM (the higher-yield part) is over half of AAUM.",
+  "The non-MF businesses (KRA, insurance repository, payments, alternatives, account aggregator) are growing ~20% but earned only a 13% margin in Q1FY27, and KRA revenue fell after a ~29% industry price cut from 1-Apr-2026: diversification has so far diluted margins.",
+  "The ₹500 cr re-architecture programme (₹290 cr capex) lifts depreciation for several years; the benefits on cost are promised, not yet seen."
+ ],
+ "gaps": [
+  "Named shareholders at Jun-2026: the BSE shareholding page refused automated access; we show categories only (FII, DII, public).",
+  "Geojit and Axis Capital methods: not in the summaries we could read; Nuvama's note itself was not found, only a press summary (marked * in the table).",
+  "KFin's mutual-fund market share at Jun-2026 is not in CAMS's documents; we quote CAMS's own 67.2% only.",
+  "Client concentration (revenue from the top five AMCs) is not disclosed in the FY26 annual report or the Q1FY27 deck we read.",
+  "Revenue split (asset-based, non-asset MF, non-MF) for FY20-FY24 is not in the documents we read; the split starts in FY25.",
+  "ICICI Direct and other broker notes did not download (HTML returned, not PDF); not used."
+ ],
+ "conflicts": [
+  "Q1FY27 revenue: ₹395.0 cr consolidated in the deck; Emkay's split sums to ₹395.1 cr (rounding). We use the deck.",
+  "Profit: Screener's net profit includes the minority share (FY26 ₹472.0 cr total vs ₹476.0 cr to owners); we use profit to owners and basic EPS (CAMS.patch.js).",
+  "Cash: Screener's cash line (₹409 cr) already includes ₹397 cr of bank deposits; with ₹446 cr of fund units it matches the ₹854 cr cash and treasury the company reports. We do not add the deposits again."
+ ]
+}

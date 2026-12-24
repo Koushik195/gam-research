@@ -1,0 +1,181 @@
+{
+ "asOf": "2026-11-04",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "State Bank of India STANDALONE (the bank only) on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis. The subsidiaries (SBI Life, SBI Card, SBI Funds Management and others) are valued separately in the sum of the parts (sotp block; tools/authoring/SBIN.ctx.js) and carried into the engine as the primary method's implied multiple of standalone Sep-28E book (ABCAPITAL.sotp.js precedent; the engine has no SOTP for lenders). Bank-row mapping as in the note at the top of tools/authoring/FEDERALBNK.ctx.js: 'AUM' = standalone net advances; Screener Revenue = interest earned (loans + investments + inter-bank), so 'yield on AUM' = interest earned ÷ average advances; funding = deposits + borrowings (balancing item); Screener Other Income (fees, treasury, forex, recoveries, dividends from subsidiaries) is forecast in otherIncome. Screener's standalone fetch is data/raw/SBIN/screener.json; the consolidated copy is research/screener-consolidated.json. Sources: SBI results press releases and broker result notes quoting company data (FY22-FY26, Q1FY27), listed in company.json.",
+ "history": {
+  "_why": "aum = standalone net advances at March; provisions = provisions and contingencies excluding tax (operating profit − PBT before the FY24 exceptional item). FY22-FY23 BOBCAPS Q4FY23 review (19-May-2023, annual table); FY24 BOBCAPS Q4FY24 review (10-May-2024); FY25 PL Capital Q4FY26 note (9-May-2026) and BOBCAPS Q4FY26 review (10-May-2026); FY26 PL Capital (9-May-2026), BOBCAPS (10-May-2026). FY24 opex in Screener includes the ₹7,100 cr one-time pension/wage charge (exceptional item in the press release). Each year ties to Screener PBT (operating profit − provisions = PBT; FY24 after the ₹7,100 cr item).",
+  "aum": {
+   "FY22": 2733967,
+   "FY23": 3199269,
+   "FY24": 3703971,
+   "FY25": 4163312,
+   "FY26": 4877895
+  },
+  "provisions": {
+   "FY22": 24452,
+   "FY23": 16507,
+   "FY24": 4914,
+   "FY25": 15308,
+   "FY26": 17538
+  },
+  "feeIncome": {
+   "FY16": 0,
+   "FY17": 0,
+   "FY18": 0,
+   "FY19": 0,
+   "FY20": 0,
+   "FY21": 0,
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 0,
+   "FY25": 0,
+   "FY26": 0
+  },
+  "_feeIncomeWhy": "Zero by design: a bank's fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned."
+ },
+ "aumGrowth": [
+  16,
+  14,
+  13
+ ],
+ "_aumGrowthWhy": "Management raised FY27 credit-growth guidance to 14-15% (from 13-15%) on the Q1FY27 call (7-Aug-2026; MOSL 8-Aug, ICICI Direct 12-Aug-2026; PL reports 14-16%). Q1FY27 net advances +19% YoY, +2.3% QoQ (PL); FY26 net advances +17.2%. Deposits grow only 10-11% (guidance), so the loan-deposit ratio (83.1% at Jun-2026) caps growth: we take 15% / 14% / 13%.",
+ "yieldOnAum": [
+  10.3,
+  10.2,
+  10.15
+ ],
+ "_yieldOnAumWhy": "Interest earned (incl. ₹18 lakh crore of investments) ÷ average net advances: 10.68% FY26; 10.37% annualised in Q1FY27 (₹1,27,896 cr). Falls as advances outgrow the investment book and the 2025 repo cuts finish repricing; yield on advances 8.2% in Q1FY27 (MOSL/PL).",
+ "costOfFunds": [
+  4.72,
+  4.68,
+  4.7
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 4.90% FY26; ~4.8% annualised in Q1FY27 (₹80,904 cr). Cost of deposits 4.9% in Q1FY27 (MOSL); FCNR(B) mobilisation (~USD 6bn by Aug-2026, target USD 10bn) is cheap. We take 4.72% / 4.68% / 4.70%.",
+ "opexPct": [
+  2.52,
+  2.43,
+  2.36
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average advances: 2.73% FY26 (₹1,23,549 cr = NII + other income − operating profit ₹1,23,015 cr); Q1FY27 opex ₹29,386 cr (+5.4% YoY), cost-to-income 46.7% (PL). Opex grows ~7-9% a year (wage settlement and pension provisions spread through the year, ~₹3,000 cr annual PLI provision now booked evenly, ICICI Direct) against advances +13-15%.",
+ "creditCost": [
+  0.32,
+  0.45,
+  0.46
+ ],
+ "_creditCostWhy": "Provisions (excl. tax) ÷ average advances: 0.39% FY26, 0.37% FY25, 0.14% FY24 (write-backs), 0.41% annualised in Q1FY27 (₹5,047 cr incl. ₹850 cr PLI, MOSL). Slippage ratio 0.57% and PCR 74% (Q1FY27). No numeric guidance; management expects no material uptick including from the ECL transition (MOSL). We let it drift up to 0.45-0.46% as the cycle normalises.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxRateWhy": "Statutory 25.17%; FY26 effective 24.1% (Screener), Q1FY27 25.8% (PL: tax ₹7,361 cr on PBT ₹28,482 cr).",
+ "payout": [
+  20,
+  20,
+  20
+ ],
+ "_payoutWhy": "Dividend payout ~20% of standalone profit FY22-FY26 (Screener).",
+ "otherIncome": [
+  70000,
+  71000,
+  78500
+ ],
+ "_otherIncomeWhy": "Screener Other Income = fees, commissions, forex, treasury gains, recoveries and dividends: ₹62,308 cr FY25, ₹73,444 cr FY26 (fee income ₹35,710 cr, +15%); Q1FY27 ₹15,923 cr (−8% YoY: treasury ₹4,319 cr, −32%; fees ₹9,973 cr, PL). FY27E = ₹73,500 cr core (fees +12%, treasury lower after the 2025 bond rally) + ~₹7,000 cr gain on the SBI Funds Management OFS in Q2FY27 (SBI sold ~6.3% for ₹7,356 cr in Jul-2026: OFS ₹5,701 cr + pre-IPO placement ₹1,655 cr; carrying cost not disclosed in our sources: our estimate, flagged). FY28E/FY29E: fees +12%, treasury and recoveries flat to up.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "No equity raise planned: CET1 12.9% at Jun-2026 after the ₹25,000 cr QIP of Jul-2025 (MOSL) and the SBI MF stake sale; management expects no material ECL hit.",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.1,
+  "erp": 6,
+  "g": 10,
+  "sustainableRoe": 15.5,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.1 × 6% = 13.1% (house rf and ERP; beta 1.1 for a state-owned bank with directed-lending and recapitalisation risk). sustainableRoe 15.5% = standalone ROE through a cycle: reported 18.6% FY26 and 17.9% Q1FY27 (company), our FY27-29E ~15-16%; brokers' normalised ~15% (Emkay, Anand Rathi). g = 10% long-run book growth. Residual income fades ROE to 15.5% over 8 years, payout rising to 30%, 6% terminal growth. Justified P/B and residual income value the STANDALONE bank only (subsidiaries excluded); compare them with the bank part of the SOTP.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "SOTP (bank P/B + subsidiaries)",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.215,
+      "bull": 1.4078,
+      "bear": 1.1454
+     },
+     "why": "Sum of the parts expressed as a multiple of standalone Sep-28E book (the engine has no SOTP for lenders; set by tools/authoring/SBIN.sotp.js). Parts: standalone bank on the house P/B multiple (own core forward P/B median since Apr-2021 × the PSU-bank set's move) + SBI Life (₹1,540, our published target), SBI Card (₹810, published target), SBI Funds Management (30-Sep market price) less a 20% holding discount; see the valuation chapter."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B (bank only)",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (15.5 − 10) ÷ (13.1 − 10) on standalone book at the 12-month target date; excludes the subsidiaries."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income (bank only)",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Standalone book plus the present value of profit above the 13.1% cost of equity, ROE fading to 15.5%, rolled forward 6 months; excludes the subsidiaries."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 1,
+   "yieldDelta": 0.05,
+   "opexDelta": -0.04,
+   "creditCostDelta": -0.1,
+   "sustainableRoe": 17,
+   "narrative": "Loan growth at the top of guidance (16/15/14%), domestic NIM holds above 3%, cost-to-income keeps falling, credit cost stays near FY26's 0.39%; long-run ROE 17%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -3,
+   "yieldDelta": -0.15,
+   "cofDelta": 0.1,
+   "creditCostDelta": 0.3,
+   "sustainableRoe": 13.5,
+   "narrative": "Deposit growth of ~10% forces slower lending (12/11/10%) and costlier funding; rate cuts squeeze yields; ECL and an SME/agri cycle lift credit cost to ~0.75%; long-run ROE 13.5%."
+  }
+ },
+ "_q2Why_aumGrowth": "Q2FY27 (3-Nov-2026): net advances ₹51.54 lakh cr, +18.2% YoY and +3.3% QoQ (gross +17.8%; SME +22%, agri +22.6%, corporate +16.1%, retail personal +14.5%); H1 +5.7% from March. Guidance kept at 14-15% but the corporate pipeline is ₹7.8 lakh cr (MD Tewari) and deposits grew 12.3% (FCNR(B) US$10.9 bn). FY27E raised to 16% (from 15%); FY28-29E unchanged at 14% / 13%.",
+ "_q2Why_yieldOnAum": "Interest earned ₹1,32,019 cr in Q2FY27 = ~10.4% annualised on average net advances (Q1 10.37%); domestic NIM rose 11 bp QoQ to 3.11% (whole bank 2.94%) and the chairman says RBI rate hikes add 4-5 bp to margin (about half the book is linked to external benchmarks, Citi). NII ₹49,143 cr was 1.4% above our path and 1.2% above consensus. Yield raised 5 bp a year.",
+ "_q2Why_otherIncome": "Core other income collapsed: ₹11,777 cr in Q2FY27 (−24% YoY) after treasury and forex losses of ~₹1,300 cr as bond yields hardened; H1 core ₹27,700 cr against the ₹73,500 cr full-year core we had. FY27E = H1 core + H2 ₹35,000 cr (Q3/Q4FY26 run-rate less weaker treasury) + the ₹7,288 cr SBI Funds Management OFS gain (booked as an exceptional item in Q2; we had assumed ~₹7,000 cr) ≈ ₹70,000 cr (was ₹80,500 cr). FY28-29E rebased: fees +12%, treasury flat (₹71,000 cr / ₹78,500 cr, were ₹81,000 / 89,500 cr). The NSE and ARCIL stake gains (~₹2,800 cr) went to capital reserve, not the P&L, and are not modelled.",
+ "_q2Why_creditCost": "Credit cost 0.22% in Q2FY27 and 0.25% in H1 (provisions ₹4,217 cr, ₹9,264 cr H1); slippage ratio 0.41% (Q1 0.57%), GNPA 1.39%, NNPA 0.36%, PCR 74.4%. FY27E cut to 0.32% (H2 at ~0.38%). FY28-29E kept at 0.45-0.46%: ECL takes effect from FY28 and management estimates a ~₹19,500 cr one-time transition requirement (Citi; we assume it goes largely through reserves over the glide path, flagged).",
+ "_q2Note": "Q2FY27 results update, 4-Nov-2026 (results 3-Nov-2026). Changed: aumGrowth FY27, yieldOnAum, otherIncome, creditCost FY27. Unchanged: costOfFunds, opexPct (opex ₹33,983 cr, in line with our path), tax, payout, valuation method and inputs (SOTP: bank on the house P/B multiple + SBI Life, SBI Card, SBI Funds Management less 20%). tools/authoring/SBIN.sotp.js (run by tools/publish.js) re-expressed the SOTP on the revised Sep-28E book: implied multiple 1.215x (was 1.2127x), bull 1.4078x, bear 1.1454x. The quarter changes earnings, not the evidence behind the multiple."
+}

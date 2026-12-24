@@ -258,7 +258,7 @@ function combinedSeries(A, F) {
     const [a, f] = Array.isArray(src) ? src : [src, src];
     out[k] = [...(A[a] || A.labels.map(() => null)), ...(F[f] || F.years.map(() => null))];
   }
-  out.ebitMargin = out.labels.map((_, i) => (isNum(out.ebitda[i]) && isNum(out.dep[i]) ? (out.ebitda[i] - out.dep[i]) / out.sales[i] * 100 : null));
+  out.ebitMargin = out.labels.map((_, i) => (isNum(out.ebitda[i]) && isNum(out.dep[i]) && out.sales[i] ? (out.ebitda[i] - out.dep[i]) / out.sales[i] * 100 : null));
   out.npm = out.labels.map((_, i) => pct(out.pat[i], out.sales[i]));
   out.capexToSales = out.labels.map((_, i) => pct(out.capex[i], out.sales[i]));
   out.otherIncomeShare = out.labels.map((_, i) => pct(out.otherIncome[i], out.pbt[i]));

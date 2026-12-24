@@ -1,0 +1,219 @@
+{
+ "asOf": "2026-11-06",
+ "_note": "GAM Research forecast drivers for Ircon International (CONSOLIDATED, Rs crore; the basis of data/raw/IRCON/screener.json, which other railway-PSU reports read as a peer). Single-segment model: revenue growth and one company-level EBITDA margin (Screener basis: before other income and before the share of joint ventures). The revenue build by type is in businessLines and is checked against model revenue by IRCON.ctx.js. PL Capital, the one broker with a disclosed method, forecasts the STANDALONE company and adds subsidiaries and joint ventures at book; we forecast the group because the subsidiaries' debt (Rs5,664 cr of Rs5,767 cr group borrowings incl. leases at Mar-26) and their losses belong to the shareholder. Clients' money and project funds inside cash (Rs3,202 cr) are taken out of treasury through a negative otherTreasury (NBCC precedent). Valued on P/E; the multiple is derived in tools/authoring/IRCON.ctx.js and written here by IRCON.val.js.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "businessLines": {
+  "_why": "Consolidated revenue by type (Rs crore), from AR FY26 consolidated note 26: contract revenue (the construction business, 93.5% of FY26 revenue), toll (the two build-operate-transfer roads), power (the 500 MW solar plant of Ircon Renewable Power, 400 MW connected by the annual report date), interest income on the hybrid-annuity roads' financial asset, and other (project-management fees, leasing of multi-functional complexes, machinery hire, other operating revenue). Forecast: contract revenue +3% in FY27E (management guided FY27 revenue 'similar to FY26' on 25-May-2026; Q1FY27 standalone +8.2%; PL Capital +3.1%), then +8% and +7% (order book Rs23,366 cr at Jun-26 = 2.7x standalone revenue; management wins 6-10% by value of what it bids; PL assumes +14.7% in FY28E on Rs14,000 cr of inflow). Toll +5% a year. Power: FY26 Rs108 cr with the plant part-commissioned; Rs190 cr in FY27E and Rs215-218 cr once all 500 MW runs (our estimate; the tariff is not in the documents read). Annuity interest Rs150-165 cr as the remaining hybrid-annuity roads reach completion and the older ones amortise. Sum = model revenue (checked by the authoring script).",
+  "_lines": [
+   "contract",
+   "toll",
+   "power",
+   "annuity",
+   "other"
+  ],
+  "_labels": {
+   "contract": "Construction contracts (EPC and cost-plus)",
+   "toll": "Toll roads",
+   "power": "Solar power",
+   "annuity": "Interest on hybrid-annuity road assets",
+   "other": "PMC, leasing and other"
+  },
+  "FY25": {
+   "contract": 10237,
+   "toll": 206,
+   "power": 19,
+   "annuity": 166,
+   "other": 132
+  },
+  "FY26": {
+   "contract": 8484,
+   "toll": 201,
+   "power": 108,
+   "annuity": 146,
+   "other": 132
+  },
+  "FY27E": {
+   "contract": 9100,
+   "toll": 211,
+   "power": 190,
+   "annuity": 150,
+   "other": 135
+  },
+  "FY28E": {
+   "contract": 9400,
+   "toll": 221,
+   "power": 215,
+   "annuity": 165,
+   "other": 139
+  },
+  "FY29E": {
+   "contract": 9950,
+   "toll": 232,
+   "power": 218,
+   "annuity": 160,
+   "other": 143
+  },
+  "_q2Why": "Q2FY27 update (6-Nov-2026): standalone revenue (= contract revenue, Rs8,479 cr in FY26 against Rs8,484 cr of contract revenue) was Rs2,090 cr in Q2 (+12.9% YoY) and Rs3,891 cr in H1 (+10.7%), led by the Sivok-Rangpo tunnels and the bullet-train T2 track package (Rs2,000-2,500 cr and Rs3,000-3,500 cr still to execute). Management now guides FY27 standalone operating revenue of Rs9,000-9,500 cr, \"about 5%-6%\" growth (Director Finance, 5-Nov-2026 call; was \"similar to FY26\"). Contract revenue FY27E Rs9,100 cr (+7.3%; H2 +5% on H2FY26), the low half of the guidance because H1 inflow was only about Rs200 cr. FY28E Rs9,400 cr (+3.3%: management hopes to \"increase revenue marginally\"; the order book fell to Rs21,296 cr, 2.3x FY27E) and FY29E Rs9,950 cr (+5.9%, was Rs10,100 cr) as faster execution now uses up the book sooner. Other lines unchanged: H1 consolidated less standalone revenue Rs337 cr, on track for the Rs686 cr in FY27E."
+ },
+ "revenueGrowth": [
+  7.882,
+  3.617,
+  5.552
+ ],
+ "_revenueWhy": "FY26 -15.7% (Rs9,071 cr) after -14.0% in FY25; Q1FY27 +9.5% consolidated (+8.2% standalone). Management (25-May-2026): FY27 revenue 'similar levels as FY26'; the order book was Rs24,984 cr at Mar-26 and Rs23,366 cr at Jun-26. We take +3.9% (Rs9426 cr), then +8.0% and +6.6% from the business-line build; PL Capital's standalone revenue: +3.1% and +14.7%.",
+ "ebitdaMargin": [
+  9.3,
+  9.1,
+  8.9
+ ],
+ "_marginWhy": "Screener basis (before other income and the joint-venture share): 8.9% FY24, 7.9% FY25, 8.5% FY26; Q1FY27 10.5% on the presentation's revenue less expenses (9.8% on Screener, which nets the joint-venture loss). Two parts. (1) Standalone core EBITDA: 4.7% FY25, 4.2% FY26, 5.3% in Q1FY27; management guides 4.0-4.5% and says bids 'are going much below the estimate'. We take 4.3% / 4.4% / 4.5% of contract revenue = Rs376 / 415 / 455 cr (PL: 4.3% and 4.6%). (2) Subsidiaries after eliminations: Rs366 cr FY25, Rs413 cr FY26, Rs110 cr in Q1FY27 (toll, annuity interest and operations pay, solar power); Rs450 / 480 / 490 cr as the solar plant runs a full year. Total Rs826 / 895 / 945 cr.",
+ "capex": [
+  250,
+  90,
+  90
+ ],
+ "_capexWhy": "Cash purchase of property, plant and equipment Rs532 cr in FY26 and Rs1,048 cr in FY25, nearly all the solar plant (capital work in progress still Rs595 cr at Mar-26; project cost Rs2,801 cr). FY27E Rs250 cr to finish the last 100 MW plus routine capex; then Rs90 cr (management: routine capex and machinery Rs50-60 cr a year). Equity and loans put into road and coal-railway SPVs (Rs400-600 cr planned for FY27) and the build-up of hybrid-annuity receivables are not capex and are outside the model.",
+ "depRateOnGrossBlock": 4.05,
+ "_depWhy": "FY26 depreciation and amortisation Rs163 cr (Rs118 cr in FY25); Q1FY27 Rs44.9 cr as solar capacity was capitalised. The rate is set so that FY27E is about Rs184 cr (four quarters near Q1's level), rising with the last 100 MW.",
+ "otherTreasury": {
+  "base": -3202,
+  "_why": "Cash and bank balances of Rs4,809 cr at Mar-26 include clients' funds of Rs1,165.23 cr (interest on them is passed to the clients) and project funds held against trade payables of Rs2,036.54 cr (AR FY26 consolidated notes 14.3-14.4, footnote i). They are not the shareholders' cash: taken out here. What is left, Rs1,607 cr, is close to management's Rs950 cr of own cash in the standalone company (25-May-2026 call) plus about Rs640 cr held in subsidiaries. Model net treasury at Mar-26 = cash Rs4,809 cr - Rs3,202 cr + investments Rs1,432 cr (joint ventures at equity value Rs1,065 cr, mutual funds Rs367 cr) - borrowings Rs5,726 cr (Screener; includes leases) = about -Rs2,687 cr, i.e. net debt."
+ },
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Model net treasury is negative (net debt), so the engine earns nothing on it; interest income is built line by line in otherIncome.",
+ "otherIncomeParts": {
+  "proper": [
+   345,
+   310,
+   300
+  ],
+  "jvShare": [
+   -45,
+   -20,
+   0
+  ],
+  "_why": "The two parts of otherIncome below (other income proper; share of joint ventures)."
+ },
+ "otherIncome": [
+  300,
+  290,
+  300
+ ],
+ "_otherIncomeWhy": "Screener basis: other income plus the share of joint ventures. (1) Other income proper: Rs431 cr in FY26, of which Rs116 cr was exchange gain (Rs88.37 cr) and a reclassified exchange gain (Rs27.31 cr); without them Rs315 cr: bank interest net of the part passed to clients Rs200 cr (Rs229 cr in FY25), mutual-fund gains Rs52 cr, other interest Rs35 cr, miscellaneous Rs14 cr and bond interest. Q1FY27 Rs86.9 cr. We take Rs330 / 310 / 310 cr, with no exchange gains, falling as about Rs700-800 cr of own cash goes into SPV equity. (2) Share of joint ventures: +Rs82.7 cr in FY26, of which Ircon-Soma Tollway gave +Rs111.3 cr (its concession ended on 14-May-2026) and Chhattisgarh East Railway -Rs30.6 cr. In Q1FY27 the share was about -Rs13 cr (our arithmetic: revenue less expenses Rs205.1 cr against reported core EBITDA of Rs191.8 cr). Management said on 25-May-2026 it expects Rs70-80 cr a year; Q1 does not support that. We take -Rs40 / -15 / +10 cr as the coal railways' losses narrow. FY27E total Rs290 cr against Rs513 cr in FY26 and Rs476 cr in the twelve months to Jun-26.",
+ "interest": [
+  455,
+  465,
+  445
+ ],
+ "_interestLabel": "Finance costs (project loans of the road, solar and other subsidiaries)",
+ "_interestWhy": "FY26 Rs350 cr (Rs219 cr in FY25): borrowings rose from Rs2,567 cr (Apr-24) to Rs5,664 cr (Mar-26) to fund the hybrid-annuity roads and the solar plant. Q1FY27 Rs107 cr, i.e. Rs428 cr a year before the last drawdowns. Rs435 cr in FY27E, Rs445 cr in FY28E as the last roads and solar capacity stop capitalising interest, Rs425 cr in FY29E as annuities repay road loans. The standalone company's finance cost is Rs6 cr.",
+ "taxRate": [
+  29,
+  26,
+  26
+ ],
+ "_taxWhy": "FY26 22.8% and FY25 22.5% of profit before tax, which then included an after-tax joint-venture profit of Rs83 cr and Rs60 cr. Q1FY27 27.4% (Rs34.8 cr on Rs126.8 cr) with a joint-venture loss inside. 25.17% on the companies' own profits plus the non-deductible joint-venture loss.",
+ "payout": [
+  40,
+  38,
+  35
+ ],
+ "_payoutWhy": "FY26 Rs1.90 a share (Rs178.7 cr; 30% of consolidated EPS, 28.89% of standalone profit, 2.70% of net worth); FY25 Rs2.65 (34%). The government's rule for its companies is the higher of 30% of profit or 4% of net worth; Ircon paid less than the net-worth leg (Rs265 cr) in FY26. We assume Rs1.5-1.8 a share, a higher share of a lower profit.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5.5,
+  "years": 15,
+  "fadeGrowthTo": 6.5,
+  "fadeMarginTo": 8.5,
+  "fadeCapexPctTo": 1,
+  "depPctOfSales": 1.9,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A government-owned contractor with a sovereign main customer, but with Rs5,700 cr of project debt in subsidiaries, thin contracting margins and a volatile stock: 1.0 (Ke 12.5%). The engine discounts at the cost of equity; with net debt of about a quarter of the market value a WACC would be about 11%, shown in the sensitivity grid.",
+  "_tgWhy": "Public infrastructure spending grows with nominal GDP: 5.5%.",
+  "_fadeGrowthWhy": "Revenue growth fades from about 7% to 6.5%.",
+  "_fadeMarginWhy": "Group EBITDA margin drifts from 8.7% to 8.5% as concession assets become a smaller share of a growing contracting business.",
+  "_fadeCapexWhy": "Capex about 1% of revenue once the solar plant is complete; depreciation 1.9% of revenue (FY27E level)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Railway sanctions turn into orders: contract revenue grows about 7% in FY27E and 11-12% after, the standalone margin holds above 5% (Q1FY27: 5.3%), the solar plant and the new roads earn as planned and the coal railways stop losing money. Group EBITDA margin 9.6-9.7%.",
+   "revenueGrowthDelta": 3.5,
+   "marginDelta": 0.9,
+   "fadeMarginTo": 9.2
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The order book keeps shrinking and bids are won below estimate: revenue is flat in FY27E and grows 3-4% after; the standalone margin falls towards 3.5%; group EBITDA margin 7.9-8.0% while interest and depreciation stay where they are.",
+   "revenueGrowthDelta": -3.5,
+   "marginDelta": -0.8,
+   "fadeMarginTo": 7.8
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 9.5,
+      "bull": 11,
+      "bear": 4.5
+     },
+     "why": "How the one broker that discloses a method values Ircon: a P/E on forward earnings for the contracting business (PL Capital: 30x FY28E standalone EPS before other income, plus subsidiaries and joint ventures at book and own cash). We apply a P/E to consolidated EPS, which already carries the subsidiaries and joint ventures. Multiple = own one-year-forward P/E median since Apr-2021, trough years left out, x the railway-PSU sector move (RITES, Container Corp, RVNL, RailTel); derived in IRCON.ctx.js and written by IRCON.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 13.5,
+      "bull": 16,
+      "bear": 5.5
+     },
+     "why": "Values the group on operating profit before the subsidiaries' interest and depreciation, then takes off net debt (project loans less own cash, mutual funds and the joint ventures at book). Own forward EV/EBITDA history computed in IRCON.ctx.js."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF, Ke 12.5%, terminal growth 5.5%, less net debt."
+    }
+   ]
+  }
+ },
+ "_q2RevenueWhy": "Q2FY27 update (6-Nov-2026): consolidated revenue Rs2,272 cr (+14.9% YoY, +16.2% QoQ), 12% above our implied Rs2,027 cr; H1 Rs4,228 cr (+12.3%). From the business-line build: FY27E Rs9786 cr (+7.9%, was +3.9%), FY28E Rs10140 cr (+3.6%), FY29E Rs10703 cr (+5.6%). See businessLines._q2Why.",
+ "_q2MarginWhy": "Q2FY27 update (6-Nov-2026): EBITDA on our basis (revenue less expenses, before other income and the joint-venture share) Rs238.6 cr, 10.5% (Q1 10.5%, Q2FY26 7.1%; our implied 8.4%); H1 10.5%. Two parts, as at initiation. (1) Standalone core EBITDA 4.9% in Q2 and 5.1% in H1 (4.7% in H1FY26, 3.8% in H2FY26) on older orders; management keeps its standalone PAT margin guidance of 6-7%. We take 4.7% for FY27E (H2 4.4%) and 4.5% for FY28-29E (was 4.3%/4.4%/4.5%): new work is still won on thin bids. (2) Subsidiaries after eliminations (consolidated EBITDA less standalone core) Rs110 cr in Q1 and Rs137 cr in Q2 as the solar plant runs: Rs480 / 500 / 510 cr (was 450 / 480 / 490). Sum Rs908 / 923 / 958 cr, taken as 9.3% / 9.1% / 8.9% of revenue (Rs910 / 923 / 953 cr; was 8.8% / 8.8% / 8.7%). Management guides consolidated core EBITDA (after the joint-venture share) of 8-9%; ours is 8.8% in FY27E on that definition.",
+ "_q2OtherIncomeWhy": "Q2FY27 update (6-Nov-2026): other income proper Rs92.1 cr (Q1 Rs86.9 cr; Q2FY26 Rs135.4 cr), H1 Rs179 cr; management blames the end of Ircon-Soma dividends, cash moving into SPV equity and lower exchange gains (Director Finance, 5-Nov-2026); own funds Rs800-900 cr, with Rs800-900 cr still to invest in SPVs. Proper Rs345 / 310 / 300 cr (was 330 / 310 / 310). Joint-venture share about -Rs11 cr in Q2 (our arithmetic: revenue less expenses Rs238.6 cr against core EBITDA Rs227.4 cr; PBT before it Rs170.8 cr) and -Rs24.5 cr in H1; management says coal-connectivity losses fall next year and break even \"the year after\". JV share -Rs45 / -20 / 0 cr (was -40 / -15 / +10). Total Rs300 / 290 / 300 cr (was 290 / 295 / 320).",
+ "_q2InterestWhy": "Q2FY27 update (6-Nov-2026): finance costs Rs114.1 cr (Q1 Rs107.0 cr, Q2FY26 Rs84.5 cr), H1 Rs221 cr. H2 at the Q2 run-rate gives Rs455 cr in FY27E (was 435); FY28E Rs465 cr (was 445) as the last hybrid-annuity roads finish and stop capitalising interest; FY29E Rs445 cr (was 425) as annuities start repaying road loans.",
+ "_q2TaxWhy": "Q2FY27 update (6-Nov-2026): consolidated tax 37% in Q2 (Rs59.3 cr on Rs159.6 cr) and 32.8% in H1, including a one-off past tax liability of Rs12-13 cr on the completed Sri Lanka project (Director Finance, 5-Nov-2026). Management guides 23-24% for the year (standalone); the group also carries non-deductible joint-venture losses. FY27E 29% (was 27%); FY28-29E 26% unchanged.",
+ "_q2ValuationWhy": "Q2FY27 update (6-Nov-2026): method and multiples kept as at initiation (P/E 9.5x Sep-28E primary; EV/EBITDA 13.5x and DCF cross-checks; bull 11x, bear 4.5x). The guard in tools/authoring/IRCON.js stops IRCON.val.js from re-deriving them once the as-of date moves."
+}

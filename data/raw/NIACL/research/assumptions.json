@@ -1,0 +1,162 @@
+{
+ "asOf": "2026-11-02",
+ "_note": "GAM Research forecast drivers for The New India Assurance Company (standalone, Indian GAAP, Rs crore). Base year FY26A from the FY26 investor presentation and audited balance sheet. Non-life insurer engine (src/forecast.js projectInsurer): GWP -> NWP (retention) -> NEP (earned ratio) -> underwriting result (loss and expense ratios) + investment income on the investment book -> PBT.",
+ "type": "insurer",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "base": {
+  "gwp": 47174,
+  "aum": 96225,
+  "netWorth": 23619.3,
+  "pat": 1384,
+  "shares": 164.8,
+  "_why": "FY26: GWP, PAT from the FY26 deck (slide 7); net worth = share capital Rs824 cr + reserves and surplus Rs22,795 cr (audited, AR FY26 p.129; excludes the Rs13,878 cr fair value change account). Investment book = investments Rs77,054 cr + cash and bank Rs19,171 cr at carrying value (AR FY26 p.129), the base on which investment income is earned."
+ },
+ "gwpGrowth": [
+  5,
+  8,
+  8
+ ],
+ "_gwpWhy": "FY27: management guided 'double digit' growth for the industry and New India in May-2026, but Q1FY27 GWP grew only 2.9% (property premiums fell, motor TP has had no price rise since 2022) against industry growth of 10.9%; three weak-pricing quarters remain, so we take 6%. FY28-29: 9%, a little below industry growth of 10-11%, as the company keeps motor growth to single digits and loses share in health to private and standalone insurers.",
+ "retention": [
+  81.5,
+  82,
+  82
+ ],
+ "_retentionWhy": "NWP/GWP was 81.9% in FY24, 83.3% in FY25 and 83.4% in FY26 (81.8% in Q1FY27). 83%.",
+ "earnedRatio": [
+  97,
+  97,
+  97
+ ],
+ "_earnedWhy": "NEP/NWP 98.9% (FY24), 97.4% (FY25), 97.8% (FY26): with premium growing, a little less is earned in the year.",
+ "lossRatio": [
+  109,
+  100,
+  99
+ ],
+ "expenseRatio": [
+  20,
+  19,
+  19
+ ],
+ "_ratioWhy": "Loss ratio (net incurred claims / NEP): 97.4% FY24, 96.6% FY25, 98.65% FY26, 103.4% in Q1FY27 (motor TP 122%, motor OD 119%, health 108%). FY27E 101%: Q1's level eases as the property-heavy quarter passes, but motor TP has no tariff rise and health stays near 100%. Then 99% and 98% as the motor mix is corrected. Expense ratio ((commission + operating expenses) / NWP): 22.5% FY24, 20.2% FY25, 23.9% FY26 (18.0% without the Rs2,314 cr wage-arrear charge), 18.1% in Q1FY27; we hold 19% (wage revision raises the run-rate; commissions rise as retail grows). Combined ratio 120% / 118% / 117% against 116.8% FY25, 116.7% FY26 underlying, 121.4% Q1FY27.",
+ "floatToNwp": 1.846,
+ "_floatWhy": "Investment book (Rs96,225 cr at Mar-26) = 1.846 x NWP (Rs39,331 cr) + net worth (Rs23,619 cr). The float (claim reserves, unearned premium, policyholders' FVCA) grows with premium.",
+ "investmentYield": [
+  10.6,
+  8.7,
+  8.6
+ ],
+ "_yieldWhy": "Investment income / average investment book: interest, dividend and rent 5.4% (FY25), 5.8% (FY26), 5.4% annualised in Q1FY27; realised capital gains 2.9% (FY25), 5.7% (FY26, when the company sold equities to fund wage arrears), 3.5% annualised in Q1FY27 (Rs850 cr). FY27E 8.9% = Q1's annualised Rs8,584 cr. Then 8.8% and 8.7%: gains fade a little, because the fair value change account that feeds them fell from Rs23,416 cr (Jun-25) to Rs16,054 cr (Jun-26).",
+ "otherCosts": [
+  100,
+  100,
+  100
+ ],
+ "_otherWhy": "Other income less other expenses outside the revenue account: -Rs875 cr FY25 (incl. a one-time Rs802 cr provision for legacy reinsurance balances), -Rs968 cr FY26 (incl. Rs1,211 cr of retirees' wage arrears), +Rs18 cr in Q1FY27. Underlying about zero; we deduct Rs100 cr a year for provisions on old balances, which the auditors say are not yet reconciled.",
+ "taxRate": [
+  0,
+  10,
+  10
+ ],
+ "_taxWhy": "Effective tax 21% (FY22), -3% (FY23), 15% (FY24), 4% (FY25), -10% (FY26): dividends, exempt income and tax refunds keep it low. 10%.",
+ "payout": [
+  0,
+  20,
+  20
+ ],
+ "_payoutWhy": "FY26 dividend Rs1.50 a share = 18% of profit (FY25 Rs1.80, 30%; FY24 Rs2.06). The government needs the dividend; 20%.",
+ "valuation": {
+  "method": "residual-income",
+  "basis": "IGAAP",
+  "rf": 6.5,
+  "beta": 0.9,
+  "erp": 6,
+  "bookUpliftPerShare": 0,
+  "sustainableRoe": 7,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "peYear": "FY28E",
+  "_why": "Cost of equity 11.9% (6.5% G-sec + 0.9 x 6%). Reported ROE on net worth (excluding the FVCA): 8.8% FY21, 0.9% FY22, 5.4% FY23, 5.4% FY24, 4.6% FY25, 6.1% FY26 (on average net worth). We assume a sustainable 7%, below the cost of equity: underwriting losses absorb most of the investment income.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.85,
+      "bull": 1,
+      "bear": 0.7
+     },
+     "why": "The market's yardstick for a loss-underwriting PSU insurer: price to reported book value. House rule: own one-year-forward P/B median since Apr-2021 x the non-life/insurance set's P/B move (NIACL.mult.js); bull and bear = own 75th/25th percentiles x the same move."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of returns above (here below) the cost of equity; sustainable ROE 7% vs cost of equity 11.9%."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 18.5,
+      "bull": 22.5,
+      "bear": 14.5
+     },
+     "why": "Cross-check only. Own forward P/E median since Apr-2021 (22.9x; FY27E points left out by the trough rule) x the non-life P/E move (ICICIGI, GICRE: -20.0%). The life insurers are left out on P/E (P/E above 100x inside the window: HDFCLIFE, SBILIFE, ICICILIFE), as in STARHEALTH's note."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "gwpGrowthDelta": 3,
+   "combinedRatioDelta": -2,
+   "yieldDelta": 0.3,
+   "sustainableRoe": 9,
+   "narrative": "Motor TP premiums finally rise (MoRTH notification), the motor and health mix correction works, and the NSE stake sale brings a one-off gain; combined ratio about 2 points better, multiple at the own 75th percentile."
+  },
+  "bear": {
+   "label": "Bear",
+   "gwpGrowthDelta": -3,
+   "combinedRatioDelta": 2,
+   "yieldDelta": -0.5,
+   "sustainableRoe": 5,
+   "narrative": "No TP price rise, health and property price wars continue, equity markets fall so realised gains dry up; combined ratio 2 points worse, multiple at the own 25th percentile."
+  }
+ },
+ "_q2Why_gwp": "Q2FY27 (2-Nov-2026): GWP +5.1% YoY in Q2 and +3.9% in H1 (Rs24,804 cr), held back by the steep fall in property rates (fire net premium Rs481 cr vs Rs788 cr). We cut FY27E to 5% (H2 +6%, property rates now 'show some signs of stability', CMD) and FY28-29E to 8% (was 9%): no motor TP tariff rise yet and continued share loss in fire.",
+ "_q2Why_retention": "Net retention 79.9% in Q2 and 81.0% in H1 (83.4% in FY26): we take 81.5% for FY27E and 82% thereafter (was 83%).",
+ "_q2Why_earned": "H1 NEP/NWP 96.2%; FY27E 97% (was 97.5%).",
+ "_q2Why_ratio": "Q2 incurred claims ratio 133.7% (Q1 103.4%, Q2FY26 108.7%): multiple large property losses and floods in Gujarat, North and North-East India, adverse aviation, motor and health, and a Rs715 cr initial reserve for the Supreme Court homemaker-compensation ruling (motor TP). H1 loss ratio 118.5%; with H2 at ~100% (H2FY26 ~93%) FY27E is 109% (was 101%). The ruling raises the motor TP claims cost for good and there is still no TP tariff rise, so FY28-29E go to 100% / 99% (were 99% / 98%). Expense ratio 20% in FY27E (H1 20.0% of NWP on the engine definition: Rs4,018 cr / Rs20,080 cr), 19% thereafter. Combined ratio 129% / 119% / 118% (was 120% / 118% / 117%).",
+ "_q2Why_yield": "H1 investment income ~Rs6,180 cr (policyholders Rs4,460 cr + shareholders ~Rs1,720 cr; Screener revenue less NEP), including ~Rs1,800 cr of gains from the partial sale of the NSE stake in Q2. H2 at Q1 run-rate (~Rs2,150 cr a quarter) gives ~Rs10,500 cr for FY27E = 10.6% on the engine book (was 8.9%). FY28-29E trimmed 0.1 pt to 8.7% / 8.6%: part of the NSE gain is now used up, though the fair value change account recovered to Rs18,708 cr at Sep-26 (Jun-26 Rs16,054 cr).",
+ "_q2Why_tax": "FY27E: a loss year; H1 still booked a tax charge (Rs61 cr DTA write-down on moving to the 25.17% new regime) offset by refunds, so we take no tax on the FY27E loss. FY28-29E 10% kept: Rs2,264 cr of carried-forward losses and Rs2,721 cr of MAT credit (note 8) keep cash tax low.",
+ "_q2Why_payout": "FY27E: no dividend assumed on a loss year (the engine would otherwise book a negative dividend); 20% thereafter."
+}

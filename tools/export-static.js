@@ -43,8 +43,9 @@ function rewrite(src, name) {
     rep(`"/api/${kind}/\${c.symbol}"`, `"${B}api/${kind}/\${c.symbol}.${ext}"`);
     rep(`\`/api/${kind}/\${SYM}\``, `\`${B}api/${kind}/\${SYM}.${ext}\``);
   }
-  // The Financials tracker needs the app server (live /api/financials), so the website leaves it out: drop its buttons.
-  s = s.replace(/<a [^>]*href="\/financials"[^>]*>[^<]*<\/a>\s*/g, '');
+  // Financials tracker: a snapshot of /api/financials (exported companies only), served as a static page.
+  rep('href="/financials"', `href="${B}financials/"`);
+  rep("fetch('/api/financials')", `fetch('${B}api/financials.json'${NC})`);
   s = s.replace(/(["'`])\/company\/(\$\{[^}]+\})(\/initiation)?/g, (_, q, sym) => `${q}${B}company/${sym}/initiation/`);
   rep("location.pathname.split('/')[2]", `location.pathname.slice(${B.length - 1}).split('/')[2]`);
   // Nothing may still point at the live server.
@@ -76,6 +77,8 @@ function rewrite(src, name) {
   const syms = rows.map(r => r.symbol);
   if (Array.isArray(cov)) write('api/coverage.json', JSON.stringify(rows));
   else write('api/coverage.json', JSON.stringify({ ...cov, [cov.rows ? 'rows' : 'companies']: rows }));
+  const fin = JSON.parse(await get('/api/financials'));
+  write('api/financials.json', JSON.stringify({ ...fin, companies: fin.companies.filter(c => syms.includes(c.symbol)) }));
   const uni = JSON.parse(await get('/api/universe'));
   write('api/universe.json', JSON.stringify({ ...uni, companies: uni.companies.filter(c => syms.includes(c.symbol)) }));
 
@@ -92,14 +95,14 @@ function rewrite(src, name) {
   if (NEWPUB.length) console.log(`Uncommitted page files, left off the website: ${NEWPUB.join(', ')}`);
   if (EDITED.length) console.log(`Pages with uncommitted edits, exported as last committed: ${EDITED.join(', ')}`);
   const GENERATED = /^(quarterly-movement|universe-tags)\./;           // local build of the Quarterly Movement data; rebuilt below
-  const SERVER_ONLY = /^financials\./;                                 // the Financials tracker reads the live /api/financials
   for (const f of fs.readdirSync(PUB)) {
     if (fs.statSync(path.join(PUB, f)).isDirectory()) continue;        // public/frozen is exported per company below
-    if (NEWPUB.includes(f) || GENERATED.test(f) || SERVER_ONLY.test(f)) continue;
+    if (NEWPUB.includes(f) || GENERATED.test(f)) continue;
     const txt = EDITED.includes(f) ? cp.execSync(`git show HEAD:public/${f}`, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }) : fs.readFileSync(path.join(PUB, f), 'utf8');
     const out = /\.(js|html)$/.test(f) ? rewrite(txt, f) : txt;
     if (f === 'index.html') write('index.html', out);
     else if (f === 'library.html') write('library/index.html', out);
+    else if (f === 'financials.html') write('financials/index.html', out);
     else if (f === 'initiation.html') { for (const s of syms) write(`company/${s}/initiation/index.html`, out); }
     write(`static/${f}`, out);
   }

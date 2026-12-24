@@ -365,7 +365,7 @@ function buildOperatingModel(wb, M) {
   L('inventories', 'Inventories', '₹ cr', H.inventories, i => `{sales}*${aL('invDays', i)}/365`, { indent: 1, outline: true });
   L('receivables', 'Trade receivables', '₹ cr', H.receivables, i => `{sales}*${aL('recDays', i)}/365`, { indent: 1, outline: true });
   L('oca', 'Loans, advances & other current assets', '₹ cr', H.oca, i => `{sales}*${aL('ocaPct', i)}/100`, { indent: 1, outline: true });
-  if (OT) L('odep', OT.label, '₹ cr', H.odep, i => `{odep@p}`, { indent: 1, outline: true });
+  if (OT) L('odep', OT.label || (OT.base < 0 ? 'Other-asset adjustment counted in net debt (see Assumptions)' : 'Treasury held in other assets (see Assumptions)'), '₹ cr', H.odep, i => `{odep@p}`, { indent: 1, outline: true });
   L('cash', 'Cash & bank', '₹ cr', A.cash, i => `{cash@p}+{netcf}`, { indent: 1, outline: true });
   const caF = `{inventories}+{receivables}+{oca}+{cash}${OT ? '+{odep}' : ''}`;
   L('ca', 'Total current assets', '₹ cr', i => caF, i => caF, { total: true });

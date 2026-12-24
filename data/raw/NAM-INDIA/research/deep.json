@@ -1,0 +1,54 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "amc": ["HDFCAMC", "UTIAMC", "ABSLAMC"],
+  "capMkt": ["CDSL", "BSE", "MCX", "CAMS", "KFINTECH"],
+  "listedRecent": ["ICICIAMC", "CRAMC"],
+  "note": "Base = the AMC set at the top of HDFCAMC.ctx.js without NAM-INDIA (HDFCAMC, UTIAMC, ABSLAMC). Screener's HDFCAMC P/E series is blank from Oct-2021 to Apr-2023 (82 of 261 weeks; the bonus restatement): we rebuild those weeks as price / trailing EPS (bonus-adjusted annual EPS, interpolated by quarters reported) and show Screener's gappy median as a sensitivity. The median move is UTIAMC's either way. Capital-market set (544467.ctx.js) and the set without HDFCAMC are sensitivity rows. ICICIAMC (Dec-2025) and CRAMC (Oct-2025) listed too recently. Reasons at the top of NAM-INDIA.ctx.js."
+ },
+ "street": {
+  "title": "Street view: all seven brokers with a target say Buy or Accumulate; median ₹1,275, on 38-47x FY28E / Sep-28E earnings",
+  "text": "Seven brokers had a dated target standing on 30-Sep-2026; five were set after the Q1FY27 results (22-Jul-2026) or the 31-Aug-2026 analyst day, when the stock traded at ₹1,105-1,195. All seven say Buy or Accumulate. After the analyst day Prabhudas Lilladher raised its target to ₹1,250 (multiple 38x from 36x) and BOB Capital Markets set ₹1,395; Axis Securities' 5-Sep Pick of the Week (6-9 month horizon) has ₹1,275, below its ₹1,325 of 1-Sep. Two targets (Emkay ₹1,150, Geojit ₹1,216) pre-date Q1.",
+  "methodText": "Every broker whose method we could read uses **P/E on FY28E or Sep-28E earnings**. Two use **core EPS** (profit before treasury income): MOSL 47x FY28E core EPS (22-Jul-2026) and Prabhudas Lilladher 38x Sep-28E core EPS (2-Sep-2026). ICICI Direct uses ~41x FY28E reported EPS (23-Jul-2026). Axis Securities does not state a multiple (its ₹1,275 is ~37.6x its FY28E EPS of ₹33.9). BOB Capital Markets, Geojit and Emkay are known to us only from Trendlyne's listing. Following the AMC set's published practice (HDFC AMC) and the house forward median, which is built on reported EPS, we value on reported EPS and show core P/E as a sensitivity row; the street is split two to one in favour of core EPS among those that disclose, so the reviewer may prefer the core form (it gives a similar answer here, see the sensitivity table).",
+  "streetMultTxt": "47x FY28E core EPS (MOSL), 38x Sep-28E core EPS (PL) and ~41x FY28E reported EPS (ICICI Direct)",
+  "brokers": [
+   { "broker": "MOSL", "rating": "Buy", "tp": 1380, "date": "2026-07-22", "method": "Core P/E", "multiple": "47x", "on": "FY28E core", "thesis": "Market-share gains across categories; PAT beat on other income; estimates raised 4-7%", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/0ed93c84_NAM-20260722-MOFSL-RU-PG012.pdf", "published": "2026-07-22" },
+   { "broker": "ICICI Direct", "rating": "Buy", "tp": 1300, "date": "2026-07-23", "method": "P/E", "multiple": "~41x", "on": "FY28E", "thesis": "Fastest-growing AMC, ETF scale; target raised from ₹1,190", "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_nam_q1fy27.pdf", "published": "2026-07-23" },
+   { "broker": "Prabhudas Lilladher", "rating": "Buy", "tp": 1250, "date": "2026-09-02", "method": "Core P/E", "multiple": "38x", "on": "Sep-28E core", "thesis": "Analyst meet: profitable growth, sticky flows, B100/B200; multiple 38x from 36x, TP from ₹1,225", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/185a5123_NAM-2-9-26-PL.pdf", "published": "2026-09-02" },
+   { "broker": "BOB Capital Markets", "rating": "Buy", "tp": 1395, "date": "2026-09-02", "method": "n.d.", "thesis": "\"Execution discipline\" (report title; PDF did not download)", "src": "https://trendlyne.com/research-reports/stock/64356/NAM-INDIA/nippon-life-india-asset-management-ltd", "published": "2026-09-02", "low": true },
+   { "broker": "Axis Securities", "rating": "Buy", "tp": 1275, "date": "2026-09-05", "method": "n.d.", "multiple": "~37.6x implied", "on": "FY28E", "thesis": "Pick of the Week (6-9 months): B100/B200, diversified distribution, SIPs; ₹1,325 in its 1-Sep analyst-meet note", "src": "https://simplehai.axisdirect.in/images/ResearchPDF/2023/POW-Nippon-05092026.pdf", "published": "2026-09-05" },
+   { "broker": "Geojit BNP Paribas", "rating": "Accumulate", "tp": 1216, "date": "2026-06-10", "method": "n.d.", "thesis": "Pre-Q1 note (Trendlyne listing)", "src": "https://trendlyne.com/research-reports/stock/64356/NAM-INDIA/nippon-life-india-asset-management-ltd", "published": "2026-06-10", "low": true },
+   { "broker": "Emkay", "rating": "Buy", "tp": 1150, "date": "2026-04-28", "method": "n.d.", "thesis": "\"Healthy performance; market-share gain continues\" (after Q4FY26; no later Emkay note found)", "src": "https://trendlyne.com/research-reports/stock/64356/NAM-INDIA/nippon-life-india-asset-management-ltd", "published": "2026-04-28", "low": true }
+  ],
+  "estimates": [
+   { "broker": "MOSL (22-Jul-2026)", "FY27E": { "rev": 3248, "ebitda": 2177, "pat": 1883, "eps": 29.9, "core": 25.2 }, "FY28E": { "rev": 3781, "ebitda": 2543, "pat": 2160, "eps": 34.3, "core": 29.5 }, "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/0ed93c84_NAM-20260722-MOFSL-RU-PG012.pdf", "published": "2026-07-22" },
+   { "broker": "ICICI Direct (23-Jul-2026)", "FY27E": { "rev": 3170, "pat": 1723, "eps": 27.0 }, "FY28E": { "rev": 3695, "pat": 2028, "eps": 31.8 }, "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_nam_q1fy27.pdf", "published": "2026-07-23" },
+   { "broker": "Prabhudas Lilladher (2-Sep-2026)", "FY27E": { "rev": 3122, "pat": 1768, "core": 24.0 }, "FY28E": { "rev": 3643, "pat": 2077, "core": 28.5 }, "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/185a5123_NAM-2-9-26-PL.pdf", "published": "2026-09-02" },
+   { "broker": "Axis Securities (5-Sep-2026)", "FY27E": { "rev": 3260, "pat": 1874, "eps": 29.4 }, "FY28E": { "rev": 3780, "pat": 2158, "eps": 33.9 }, "src": "https://simplehai.axisdirect.in/images/ResearchPDF/2023/POW-Nippon-05092026.pdf", "published": "2026-09-05" }
+  ]
+ },
+ "critiques": [
+  "The growth is real but lower-yielding: ETFs went from 28% to 32% of MF QAAUM in a year and earn ~25 bps against ~54 bps for active equity; the blended yield fell from 57.7 bps (FY20) to 40.2 bps (FY26), and management guides another 1-2 bps a year.",
+  "A good part of recent flows is bullion: gold and silver ETFs are ~12% of MF AUM and ~32% of ETF AUM after the 2025-26 precious-metals rally; NAM itself restricted large inflows. A reversal in gold would hit both AUM and the share gains.",
+  "Costs are guided to rise 18-20% a year (ex-ESOP) for six to eight quarters on technology, brand and digital; with revenue growing ~12-16%, margins stop expanding.",
+  "Treasury income is volatile and partly in small- and mid-cap seed capital: other income was −₹33.5 cr in Q4FY26 and ₹170.2 cr in Q1FY27; MOSL's Q1 'beat' was entirely other income.",
+  "A regulatory overhang the street rarely mentions: the 2024 SEBI show cause notice over schemes' investments (reported in April 2026 to concern Yes Bank AT-1 bonds, with a ~₹96.5 cr settlement the company has not confirmed) carries an auditor's emphasis of matter."
+ ],
+ "gaps": [
+  "BOB Capital Markets' 2-Sep-2026 and 23-Jul-2026 notes did not download (connection reset twice): target from Trendlyne's listing only, method not known.",
+  "Trendlyne's PDFs need a login: Geojit (10-Jun-2026) and Emkay (28-Apr-2026) targets are from the listing only; no Emkay note after Q1FY27 was found.",
+  "The company's 24-Apr-2026 reply to NSE on the settlement reports (nsearchives) did not download; its wording is taken from a press summary (Whalesbook, 24-Apr-2026).",
+  "Exact dates of the 2019 change of control from Reliance Capital to Nippon Life: not in the documents we read; we describe the shareholding change only.",
+  "Quarterly market shares for Q2-Q3 FY26 are not in the decks we read (only Jun-25, Mar-26, Jun-26).",
+  "Channel mix (direct vs distributors) and investor-segment shares on the deck's charts could not be read reliably from the extracted text; we quote only figures stated in words.",
+  "Named non-promoter holders above 1% at Jun-2026: not found in the documents we read; we show categories.",
+  "Fund-by-fund performance: management says 90-95% of AUM is in the first two quartiles (call); we have not verified it."
+ ],
+ "conflicts": [
+  "Q1FY27 PAT: ₹503.7 cr in the deck (₹5,037 m), ₹503.1 cr and ₹504 cr in press reports; we use ₹503.7 cr (consolidated).",
+  "Screener's annual revenue lumps treasury income into sales (FY26 ₹2,924 cr) while the accounts show ₹2,708.7 cr; we restore the reported split (NAM-INDIA.patch.js).",
+  "Q1FY27 yield: 40.8 bps (MOSL, revenue / QAAUM) vs 38 bps 'overall yield' and 43 bps 'blended yield' quoted on the call and in MOSL's notes; we use revenue / QAAUM throughout.",
+  "FY25 dividend: ₹18 a share on the deck's payout (₹11.41 bn) vs ₹19 in MOSL's table; we use the deck.",
+  "Investment book: ₹4,052 cr at Mar-2026 on the deck (incl. FDs and other assets) vs ₹3,767 cr of investments plus ₹302 cr of cash on Screener's balance sheet; the model uses Screener's cash plus investments (₹4,069 cr)."
+ ]
+}

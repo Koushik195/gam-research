@@ -1,0 +1,173 @@
+{
+ "asOf": "2026-10-30",
+ "_note": "Indian Energy Exchange, consolidated (Rs crore). Screener basis: revenue = revenue from operations (transaction fees on electricity and certificates, annual subscription and admission fees); other income = treasury income plus the 47.28% share of Indian Gas Exchange's profit (an associate since 17-Jan-2022, equity-accounted). Volume model: electricity traded (units) x revenue per unit traded (all operating revenue, incl. certificates and subscriptions, divided by electricity units: 4.37 paise in FY26). Clients' money (settlement obligations, margins and settlement-guarantee deposits, net of settlement receivables) and the book value of IGX are taken out of treasury through otherTreasury. EPS on 89.15 cr shares (FY26 profit / EPS; 89.17 cr issued, 89.09 cr net of the ESOP trust).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueBuild": {
+  "_what": "Revenue = electricity traded (BU) x operating revenue per unit traded (paise; all operating revenue incl. certificates and subscriptions, divided by electricity units). IEX.ctx.js checks that this build equals the model revenue.",
+  "baseFy26": {
+   "volumeBu": 141.1,
+   "revenueCr": 616,
+   "paise": 4.366
+  },
+  "volumeGrowthPct": [
+   14,
+   12,
+   6
+  ],
+  "_volumeWhy": "Electricity traded on IEX: 141.1 BU in FY26 (+17%; AR FY26 p.44). FY27E +16%: Q1FY27 37.5 BU (+16%), August 13.94 BU (+20.2%, filing of 3-Sep-2026), a hot summer and RTM still growing 25-30% a year (management, analyst meet 24-Jul-2026). FY28E +12%: underlying market growth (short-term market ~13% of generation, RTM, green) with no coupling yet. FY29E +6%: our base assumes Day-Ahead Market coupling starts in FY29 (PL: FY28-29 base case; JM: not before Dec-2027) and IEX loses about a fifth of its DAM volume (DAM ~44% of FY26 volume), offset by ~13% underlying growth.",
+  "paiseGrowthPct": [
+   -4,
+   -1,
+   -4
+  ],
+  "_paiseWhy": "Operating revenue per unit of electricity traded: 4.44 paise in FY25 (537/121 BU), 4.37 paise in FY26 (616/141.1 BU), 4.21 paise in Q1FY27 (158/37.5 BU) against 4.38 paise in Q1FY26: REC certificate volumes fell 81% in Q1 and 86.6% in August, so FY27E -4%. FY28E -1% (mix: RTM and TAM grow faster). FY29E -4%: fee competition once DAM is coupled (the fee is the main thing left to compete on). The CERC fee cap (2 paise a side) is unchanged; a cut is a sensitivity, not the base.",
+  "_q2VolumeWhy": "Electricity traded on IEX: Q2FY27 39.7 BU (+12.7% YoY), H1FY27 77.2 BU (+14.2%) (earnings call and press release, 29/30-Oct-2026). Our path was +16% a quarter (Q2 ~40.9 BU). The weak monsoon pushed discoms into bilateral and term contracts from July: DAM 14.9 BU (+2%), TAM 5.5 BU (+82%; IEX share of TAM ~35%), RTM 16.5 BU (+10.5%), green ~2.9 BU (PL Capital Q2FY27 note, 30-Oct-2026, from company data). CMD (call, 30-Oct-2026): prices back to ~Rs4 a unit by end-October, DAM and RTM volumes recovering, \"this year we should achieve a growth rate of 15%\". We take H2 at ~+14% YoY (between Q2's +12.7% and the guidance): FY27E +14% to ~160.9 BU (was +16%, ~163.7 BU). FY28E +12% and FY29E +6% kept: the CMD's own estimate for coupling is \"another 1.5 to 2 years\" after regulations that are still not notified, consistent with our FY29 start.",
+  "_q2PaiseWhy": "Kept at -4% for FY27E (4.19 paise): Q2FY27 4.21 paise (Rs167.1 cr / 39.7 BU), H1 4.21 paise (Rs325.0 cr / 77.2 BU) vs 4.38 paise in H1FY26 (-3.9%). RECs traded 15.3 lakh in Q2 vs 44 lakh a year earlier; management: RECs are \"no more a significant revenue creator\". H2FY26 carried REC volumes similar to H1FY26 (~92 vs ~95 lakh), so H2FY27 should fall by about as much as H1 did."
+ },
+ "revenueGrowth": [
+  9.44,
+  10.88,
+  1.76
+ ],
+ "_revenueWhy": "Volume growth x revenue-per-unit growth (revenueBuild): FY27E +16% x -4%, FY28E +12% x -1%, FY29E +6% x -4% (DAM coupling assumed from FY29).",
+ "ebitdaMargin": [
+  84,
+  84.5,
+  82.5
+ ],
+ "_marginWhy": "EBITDA (before other income) / revenue: 84.4% in FY26, 84.5% in FY25, 84% in FY22-24 (Screener); 83% in Q1FY27 (Rs131 cr on Rs158 cr) with higher legal costs. FY27E 84%, FY28E 84.5% (operating leverage on volume), FY29E 82.5% (lower revenue growth on a fixed cost base, plus market-coupling costs and fees to the coupling operator, unquantified by CERC).",
+ "capex": [
+  25,
+  25,
+  25
+ ],
+ "_capexWhy": "Net block Rs97 cr at Mar-26 (Screener); cash capex ~Rs15-30 cr a year (technology, software, office). Rs25 cr a year, our assumption.",
+ "depRateOnGrossBlock": 10.5,
+ "_depWhy": "Depreciation Rs23 cr in FY26 (Screener), Rs6 cr in Q1FY27; set so FY27E depreciation is ~Rs24-25 cr on the engine's gross block.",
+ "otherTreasury": {
+  "base": -909,
+  "_why": "Takes out of treasury what is not the company's own: clients' money Rs819 cr at Mar-26 (AR FY26 consolidated note 23: settlement obligation payable Rs753.1 cr, trading margin deposits Rs171.3 cr, settlement-guarantee deposits Rs23.4 cr, deposit from clearing bankers Rs18.0 cr; less settlement obligation receivables Rs146.4 cr in note 14) and the equity-accounted value of IGX Rs90 cr (Screener counts it as an investment; its profit share is modelled in otherIncome). Own treasury at Mar-26 = Screener cash and investments less these, less lease liabilities."
+ },
+ "treasuryYield": [
+  7,
+  7,
+  7
+ ],
+ "_treasuryWhy": "On the company's own treasury (~Rs1,190 cr at Mar-26). FY26 treasury income was Rs131.3 cr consolidated (AR FY26 p.60) on average investments of ~Rs1,595 cr (standalone, incl. part of the clients' float the exchange invests), i.e. ~8.2% incl. mark-to-market gains. We split it: 7% on the own book (~Rs85-100 cr) plus the float income in otherIncome.",
+ "otherIncome": [
+  94,
+  75,
+  70
+ ],
+ "_otherIncomeWhy": "Two items the engine cannot put on the own treasury: income on clients' float invested by the exchange (~Rs800 cr x ~6.5% = ~Rs50 cr; inferred: FY26 treasury income less 7% on the own book) and the share of IGX's profit (Rs19.8 cr in FY26, ~Rs7.7 cr in Q1FY27 on IGX PAT Rs16.3 cr x 47.28%; grows with IGX). FY29E slightly lower: IEX must cut its IGX stake to 25% (PNGRB rule, deadline extended to Dec-2026; IPO with a 22.3% offer for sale filed 14-Jul-2026), which we do not model as cash, so the profit share falls. Total other income FY27E ~Rs160 cr vs Rs151 cr in FY26 and Rs168 cr TTM to Jun-2026 (Screener).",
+ "interest": [
+  3,
+  3,
+  3
+ ],
+ "_interestLabel": "Finance cost (lease interest)",
+ "_interestWhy": "No borrowings; lease interest Rs2.3 cr in FY26 (AR FY26 p.60), ~Rs1 cr a quarter on Screener.",
+ "taxRate": [
+  24,
+  24.5,
+  24.5
+ ],
+ "_taxWhy": "Effective tax 24.2% standalone in FY26, 24.6% in FY25 (AR FY26 p.61); 24% in Q1FY27 (Screener).",
+ "payout": [
+  65,
+  65,
+  65
+ ],
+ "_payoutWhy": "FY26 dividend Rs3.5 a share (interim Rs1.5, final Rs2) = 63% of consolidated EPS; FY25 Rs3.0. The policy pays out ~60-65% (CFO, analyst meet 24-Jul-2026).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 78,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 3,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free fee business, but its two revenue drivers (market share and the fee) both sit with one regulator: beta 1.0 (Ke 12.5%), a notch above HDFC AMC's 0.9.",
+  "_tgWhy": "Power demand grows ~5-6% a year; exchange share of it rises but fees and market share fall after coupling: 5%.",
+  "_fadeGrowthWhy": "Revenue growth fades from FY29E's ~2% recovery to 6% a year: short-term market keeps growing, coupling caps share.",
+  "_fadeMarginWhy": "Margin eases from 82.5% to 78%: competition on fees after coupling.",
+  "_fadeCapexWhy": "Capex and depreciation ~3% of revenue (FY26: ~4%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Coupling is delayed beyond FY29 or IEX keeps most DAM volume (European incumbents kept most of theirs for years); RTM and new products (green RTM, 11-month TAM, coal exchange) add volume: revenue growth 6 points a year above our base (volume +4 points, revenue per unit +2 points), on the bull multiple.",
+   "revenueGrowthDelta": 6,
+   "marginDelta": 0.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Final coupling regulations notified in FY27 and DAM coupled in FY28, IEX's share of exchange volume falls toward 50-60% (JM's bear case) and fees are cut: revenue growth 12 points a year below our base (volume -8 points, revenue per unit -4 points), margin 3 points lower, on the bear multiple.",
+   "revenueGrowthDelta": -12,
+   "marginDelta": -3,
+   "fadeMarginTo": 72
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 30,
+      "bull": 32,
+      "bear": 16.5
+     },
+     "why": "House rule: IEX's own one-year-forward P/E median over five years from 1-Apr-2021 (32.0x) x the settled power set's five-year P/E move (-5.9%) = 30x on Sep-28E EPS. Bull = own median, no sector move (32x); bear = own 25th percentile since the CERC coupling order (24-Jul-2025) x the power set's move over that window (16.5x). Derived in IEX.ctx2.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 28.5,
+      "bull": 28.5,
+      "bear": 14
+     },
+     "why": "Cross-check: own forward EV/EBITDA five-year median (28.7x) x the power set's EV/EBITDA move (-0.8%) = 28.5x on Sep-28E EBITDA, plus own treasury (clients' money excluded). Bull = own median; bear = post-order 25th percentile x the power move over that window."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at Ke 12.5% (beta 1.0), 15 years, terminal growth 5%; own treasury enters as net cash; a cross-check, not blended."
+    }
+   ]
+  }
+ },
+ "_q2Note": "Q2FY27 update (30-Oct-2026): Q2FY27 (reported after market on 29-Oct-2026) is now the last reported quarter. Changed drivers carry a _q2...Why note: electricity volume growth FY27E, other income FY27E, depreciation rate and FY27E tax. Kept: revenue per unit (-4% / -1% / -4%), FY28-29E volume growth (12% / 6%, DAM coupling still assumed from FY29), EBITDA margins, capex, treasury yield, FY28-29E other income, payout, scenarios and the 30x Sep-28E P/E.",
+ "_q2RevenueWhy": "Volume growth x revenue-per-unit growth (revenueBuild): FY27E +14% x -4% = +9.4% (was +11.4%), FY28E +12% x -1%, FY29E +6% x -4% unchanged. H1FY27 revenue Rs325.0 cr (+9.8% YoY; Q2 Rs167.1 cr, +8.5%).",
+ "_q2OtherIncomeWhy": "H1FY27 other income Rs99.5 cr on Screener's basis (treasury and other Rs80.8 cr, share of IGX profit Rs18.8 cr) vs Rs157 cr for the whole of FY27E in the initiation. Q2: treasury Rs35.9 cr, IGX share Rs11.05 cr (IGX PAT Rs23.4 cr, +144%, x 47.28%). CFO (call, 30-Oct-2026): treasury income \"presently ... in the range of 15% to 18%\" (of total income; Q2 17.7%, Q1 22.2%) and should stay there: ~Rs34 cr a quarter in H2. IGX: 40-50% volume growth guided for FY27; IEX must cut its stake to 25% by end-December 2026 (IPO on track), so Q4 carries 25%. FY27E other income ~Rs177 cr (was Rs157 cr): non-treasury line Rs94 cr (was Rs75 cr). The gain on the IGX offer for sale is not modelled until it happens. FY28-29E kept (Rs75 / 70 cr: float income plus a 25% IGX share of a larger IGX).",
+ "_q2DepWhy": "Depreciation Rs6.0 cr in Q1FY27 and Rs6.1 cr in Q2 (Sovrenn / Screener consolidated): ~Rs24-25 cr for FY27E, as the initiation intended; 9% on the engine's gross block gave only Rs20.9 cr. 10.5% gives ~Rs24 cr in FY27E and ~Rs27-30 cr in FY28-29E as capex of Rs25 cr a year continues.",
+ "_q2TaxWhy": "Consolidated effective tax 23.2% in Q2FY27 (Rs42.2 cr on PBT Rs181.4 cr incl. the Rs11.05 cr IGX share, which is after tax) and ~23.6% in H1; standalone 23.9% (PL Capital, 30-Oct-2026). FY27E 24.0% (was 24.5%); FY28-29E kept at 24.5% as the IGX share falls to 25% of IGX."
+}

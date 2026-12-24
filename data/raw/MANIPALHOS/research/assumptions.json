@@ -1,0 +1,244 @@
+{
+ "asOf": "2026-11-16",
+ "_note": "GAM Research forecast drivers for Manipal Health Enterprises (consolidated, ₹ crore). One reportable segment; the engine runs it as a single segment ('hosp': driver = revenue, margin = post-Ind AS 116 EBITDA after ESOP, Screener basis) so that the valuation can carry a minorities line (ULTRACEMCO precedent). Rent is not in EBITDA; lease interest sits in interest and right-of-use depreciation in depreciation; lease liabilities sit in borrowings, so the model's net cash is net of leases. Base year = FY26 restated (Sahyadri from 3-Oct-2025) with the Mar-26 balance sheet made pro forma for the Aug-2026 IPO (MANIPALHOS.patch.js: +₹8,000 cr equity, −₹5,553 cr NCDs, +₹2,447 cr cash; 131.54 cr shares). Profit is attributable to owners; the tax line carries minorities. Valued on EV/EBITDA, as the street does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "hosp",
+   "name": "Hospitals (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 10336,
+   "growth": [
+    29.12,
+    14.11,
+    12.38
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    25,
+    25.6,
+    26
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "ebitda"
+   },
+   "_why": "Revenue = the bed build in businessLines (operational beds × 365 × occupancy × ARPOB + HealthMap and other), checked against the model in MANIPALHOS.ctx.js.",
+   "_marginWhy": "Post-Ind AS EBITDA after ESOP (Screener basis): FY24 27.3%, FY25 25.8%, FY26 25.3% (Sahyadri at ~13-17% from Oct-2025), Q1FY27 23.8% (deck 24.2% before ESOP; ex-Sahyadri 25.0% vs 26.5% a year earlier: 0.6pp one-off in the base, ~0.5pp greenfield doctor cost, slow scheme collections). FY27E 24.4%: Sahyadri (~11% of revenue) at ~17.5-19%, greenfields (13% margin in Q1) ramping, Electronic City and Raipur opening. FY28E 25.2% and FY29E 25.8%: Sahyadri toward ~21% as integration completes (16-18 months from Oct-2025), greenfields toward network margins, operating leverage. Management guides no number; several hospitals run at 30-32%. Each 1pp of margin is ~₹150 cr of FY28E EBITDA (~₹25 a share at our multiple).",
+   "_q2Why": "Q2FY27 (16-Nov-2026): revenue ₹3,399 cr vs our ~₹3,227 cr path, on occupancy 70.1% (our 65.5%) across 7,331 average operational beds; H1 ₹6,490 cr. H2: ~440-500 beds added (management), Q3 ~₹3,440 cr (7,550 beds, 68%, ₹71,500) and Q4 ~₹3,420 cr (7,800 beds, 66%, ₹72,500): FY27E ₹13,346 cr (+29.1%, was +24.6%). FY28E +14.1% (8,050 beds, 67.5%, ARPOB ₹75,500; major additions only from FY29 per management) and FY29E +12.4% (8,600 beds, ₹79,500).",
+   "_q2MarginWhy": "Q2 margin 25.7% on the Screener basis (company 26.0%; ex-Sahyadri 26.8%; Sahyadri 19.5% on ₹375 cr revenue, above our 17.5-19%); new Bengaluru units at 24-25% (Kanakapura, Yelahanka). H1 24.8%; H2 ~25.2% as Electronic City dilutes: FY27E 25.0% (was 24.4%). FY28E 25.6% (25.2%) and FY29E 26.0% (25.8%): Sahyadri toward the 23-24% target (4-5 years from acquisition, management) and greenfields maturing faster than we had assumed."
+  }
+ ],
+ "businessLines": {
+  "_why": "FY26 check: 6,227 operational beds × 64.47% × 365 × ₹68,938 = ₹10,101 cr + HealthMap/other ₹235 cr = ₹10,336 cr (RHP KPIs). Q1FY27: 7,164 beds × 65.0% × 91 days × ₹71,500 = ₹3,030 cr + HealthMap ₹59 cr = ₹3,089 cr vs ₹3,091 cr reported. Beds: Q1FY27 7,164 operational; Electronic City (50th hospital, ~300 licensed, Jul-2026), Nashik +103 (Q1), Kinder Whitefield 100 (₹130 cr, after conditions precedent), Raipur (Q4FY27), Ahilya Nagar ~80 (FY28), Wakad and brownfields (RHP: ~483 brownfield + 1,943 greenfield licensed beds by 2030; management: ~3,000 beds in 3-4 years). Operational beds lag licensed beds; we take year averages of 7,350 / 8,000 / 8,600. Occupancy 65% in Q1FY27 (+290 bps), 64.5% in FY26 with new beds: we hold 65-66% as new beds dilute. ARPOB: ₹68,938 in FY26; ₹71,500 in Q1FY27 including Sahyadri at ₹44,800 (ex-Sahyadri ₹77,200, +8.7%). FY27E ₹72,500 (+5.2%: underlying +7-8% from CONGO-R mix and price, less ~2.5pp from a full year of lower-ARPOB Sahyadri), then +5.5% and +5.2% (Sahyadri's ARPOB rising, mix). HealthMap (diagnostics in government hospitals) and other ₹240 / 255 / 270 cr (₹59 cr a quarter).",
+  "network": {
+   "opBeds": [
+    7460,
+    8050,
+    8600
+   ],
+   "occupancyPct": [
+    67.3,
+    67.5,
+    67.5
+   ],
+   "arpob": [
+    71500,
+    75500,
+    79500
+   ]
+  },
+  "other": [
+   240,
+   255,
+   270
+  ],
+  "_q2Why": "Q2FY27: 7,331 beds × 70.1% × 92 × ₹70,600 = ₹3,338 cr + HealthMap/other ~₹60 cr = ₹3,398 cr vs ₹3,399 cr reported. Consolidated ARPOB flat YoY at ₹70,600 (ex-Sahyadri ₹76,600, +8.5%; Sahyadri ₹44,100): we lower FY27E ARPOB to ₹71,500 and lift occupancy to 67.3% (Q2 is seasonally strong)."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "ESOP cost (₹33 cr FY26, ₹12 cr Q1FY27) is inside the EBITDA margin (Screener basis), so no separate line.",
+ "capex": [
+  2130,
+  1500,
+  1400
+ ],
+ "_capexWhy": "FY27E: management guides ~₹2,000 cr (₹900 cr spent in Q1, front-loaded greenfields and brownfields) plus the Kinder Whitefield purchase (₹130 cr). Beyond FY27: ~₹4,000 cr over 3-4 years for ~3,000 beds; we read this as including FY27 and add maintenance (~₹350-450 cr a year at ~2.5% of revenue): FY28E ₹1,500 cr, FY29E ₹1,400 cr (Juhu, Wakad, brownfields). New leases (right-of-use) are not modelled separately (FY26 additions came mostly with Sahyadri). FY26 capex was ₹1,311 cr (Screener: CFO ₹2,078 cr less FCF ₹767 cr); the Sahyadri purchase sits in acquisitions. No new acquisitions assumed.",
+ "depRateOnGrossBlock": 3.2,
+ "_depWhy": "Screener's gross block (₹23,537 cr at Mar-26) includes ₹8,121 cr of goodwill and ₹2,406 cr of other intangibles from the acquisitions, which barely depreciate, so the rate on the total is low. FY26 depreciation ₹680 cr (Sahyadri for half a year); Q1FY27 ₹187 cr (₹749 cr annualised). 3.2% gives FY27E ₹787 cr, FY28E ~₹845 cr and FY29E ~₹890 cr as new hospitals open.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero because the engine applies the yield to net cash after borrowings and lease liabilities, which is negative. Treasury income is built on gross funds in otherIncome.",
+ "otherIncome": [
+  220,
+  200,
+  190
+ ],
+ "_otherIncomeWhy": "Built on gross funds. FY26 other income ₹184.8 cr (deck; Screener ₹111 cr nets ₹74 cr of exceptional items) on ~₹2,000-3,000 cr of cash and mutual funds (₹2,998 cr at Mar-26: RHP); Q1FY27 ₹74.6 cr. From August the residual IPO money (₹2,447 cr after the NCD repayment, incl. ₹574 cr earmarked for the Sahyadri minority) adds ~₹13 cr a month at ~6.5%, while capex (₹1,230 cr left for FY27 after Q1) draws funds down: FY27E ₹270 cr. FY28-29E ₹200 / 190 cr: funds settle near ₹2,500-3,000 cr as capex absorbs free cash, plus ~₹30-40 cr of non-treasury items. No exceptional items forecast (FY26 −₹74 cr, Q1FY27 −₹15.5 cr: acquisition and integration costs).",
+ "interest": [
+  943,
+  690,
+  710
+ ],
+ "_interestLabel": "Finance cost incl. interest on lease liabilities",
+ "_interestWhy": "FY26 ₹864 cr (Sahyadri NCDs from Oct-2025). Q1FY27 ₹293 cr, of which ~₹119 cr pre-tax on the Sahyadri NCDs (₹89 cr after tax, deck) and ~₹174 cr on bank debt and ~₹2,310 cr of lease liabilities. The NCDs are repaid from IPO proceeds in Q2FY27 (management, 21-Aug-2026); we assume half a quarter of NCD interest in Q2: FY27E 293 + ~234 + ~174 + ~174 = ₹875 cr. FY28E ₹690 cr and FY29E ₹710 cr: the ~₹174 cr quarterly run-rate, lease interest rising with new hospitals, bank debt roughly flat (management comfortable at 1.5-2x net debt/EBITDA; we assume no new borrowing).",
+ "taxRate": [
+  25,
+  26,
+  25.5
+ ],
+ "_taxWhy": "Tax plus minorities (no minority line in the engine). Q1FY27: PBT ₹315.2 cr, tax ₹71.8 cr (22.8%) and minorities ₹11.4 cr (attributable ₹232 cr): 26.4% leakage. FY26: tax 22.2% plus minorities ₹24 cr = 24.3%, helped by deferred-tax items. Group companies pay ~25.2% (new regime). Minorities fall as the planned purchase of the remaining ~10% of Sahyadri (₹574 cr, an object of the IPO) completes; we assume FY28E onward.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend has been paid (Screener payout 0% FY21-26) and no dividend policy figure was given by 30-Sep-2026; capex and expansion absorb cash.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.85,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 27,
+  "fadeCapexPctTo": 8.5,
+  "depPctOfSales": 6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "After the IPO net debt is ~0.9x EBITDA excluding leases (~1.6x including), small against a ~₹93,000 cr market value, so WACC ≈ the 11.6% cost of equity the engine uses. Defensive demand; acquisition and integration risk.",
+  "_tgWhy": "6% nominal, the house hospital range (RAINBOW, MEDANTA): low bed density and rising insurance cover support long growth.",
+  "_fadeGrowthWhy": "Growth fades from ~14% to 9% by year 15 as bed additions slow and occupancy caps out.",
+  "_fadeMarginWhy": "27%: above FY26's 25.3% as Sahyadri and greenfields mature (Columbia Asia went from 30.5% to 33.8% in two years), but below the 30-32% of the best hospitals because 14% government payors and non-metro hospitals stay in the mix.",
+  "_fadeCapexWhy": "Capex falls from ~8-9% of revenue in FY28-29E (after ~16% in FY27E) to 8.5%: replacement (depreciation ~6% of revenue excl. goodwill) plus beds for 6-9% growth."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Sahyadri reaches network margins within 18 months, the greenfields and Electronic City fill fast, ARPOB keeps rising 7-8% a year and the margin reaches ~27% by FY29E.",
+   "segments": {
+    "hosp": {
+     "growthDelta": 2.5,
+     "marginDelta": 1
+    }
+   },
+   "fadeMarginTo": 28.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Sahyadri integration stalls near 17%, Bengaluru competition and scheme-payor delays cap ARPOB and occupancy, and new beds dilute margins toward 24%.",
+   "segments": {
+    "hosp": {
+     "growthDelta": -3,
+     "marginDelta": -1.5
+    }
+   },
+   "fadeMarginTo": 25
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Hospitals: Sep-28E EBITDA × EV/EBITDA",
+    "seg": "hosp",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E, post-Ind AS) × EV/EBITDA",
+    "multiple": {
+     "base": 22,
+     "bull": 24.5,
+     "bear": 17.5
+    },
+    "note": "Listed 5-Aug-2026, so no own history (thin-history rule, GUIDES 22-Dec-2026): the median one-year-forward EV/EBITDA of the settled hospital set at the 30-Sep-2026 close, on our published forecasts and the same basis (EV = market value + borrowings incl. leases − cash and investments at Mar-26; FY28E EBITDA): see MANIPALHOS.ctx.js."
+   },
+   {
+    "name": "Add: net cash at Sep-28E (negative = net debt incl. leases)",
+    "netCash": true,
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-28E + ½ Mar-29E: cash and investments less borrowings and lease liabilities (model)",
+    "note": "Model forecast from the IPO pro forma Mar-26 balance sheet"
+   },
+   {
+    "name": "Less: minorities",
+    "adj": {
+     "base": -727,
+     "bull": -727,
+     "bear": -727
+    },
+    "metricLabel": "₹574 cr earmarked in the IPO objects to buy the ~10% of Sahyadri not owned + ₹153 cr of other non-controlling interests at book (Mar-25 level, before Sahyadri)",
+    "note": "Consolidated EBITDA includes 100% of Sahyadri and other partly owned units; deducted once (PLAYBOOK §7c). Mar-26 NCI ₹373 cr at book."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "How the street values Indian hospitals and Manipal (UBS: 28x one-year-forward EV/EBITDA; JPMorgan in line with Apollo; every published hospital report in this library). Multiple = the hospital set's median forward EV/EBITDA at 30-Sep-2026 (thin own history)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 39.5,
+      "bull": 44,
+      "bear": 37
+     },
+     "why": "The same set's median forward P/E on FY28E at 30-Sep-2026 (39.6x → 39.5x); bull/bear = 75th/25th percentile."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "15-year FCFF at an 11.6% cost of capital, terminal growth 6%, from the IPO pro forma balance sheet."
+    }
+   ]
+  }
+ },
+ "_q2InterestWhy": "Q2 finance cost ₹300 cr (our ~₹234 cr): the Sahyadri NCDs were repaid on 15-Sep-2026, not mid-August, so Q2 carried almost a full quarter of NCD interest (₹75 cr after tax, company). H2 at the ~₹175 cr quarterly run-rate: FY27E 293 + 300 + 175 + 175 = ₹943 cr. FY28-29E unchanged.",
+ "_q2OtherIncomeWhy": "Reported basis (Screener nets exceptional items into other income): Q1 ₹59 cr and Q2 ₹5 cr after ₹111 cr of H1 exceptional items (Q2 ₹95.2 cr, of which ₹80 cr NCD prepayment fees). Underlying Q2 other income ~₹100 cr on the IPO cash. H2 ~₹155 cr as capex and the ₹574 cr Sahyadri minority purchase draw funds down: FY27E ₹220 cr (was ₹270 cr before exceptional items). FY28-29E unchanged.",
+ "_q2TaxWhy": "H1 tax plus minorities 23.1% of PBT (Q2 23.4%; the exceptional items are deductible). H2 at ~26%: FY27E 25.0% (was 26.5%). FY28-29E unchanged."
+}

@@ -6,6 +6,9 @@
 const fs = require('fs');
 const path = require('path');
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'TMPV', 'research');
+// As-of guard (TCS.js precedent): after a results update moves assumptions.asOf, tools/publish.js still runs this
+// script; it must not rewrite the 30-Sep-2026 initiation text or let TMPV.sotp.js re-derive the multiples.
+if (JSON.parse(fs.readFileSync(path.join(RD, 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('TMPV: model is past the initiation as-of; initiation.json left unchanged (frozen text).'); process.exit(0); }
 const SRC = { co: 'Company filings, Screener.in (consolidated; FY15-FY24 = old Tata Motors incl. commercial vehicles), GAM Research', seg: 'Company presentations (segment tables, Ind AS); GAM estimates FY27-29E' };
 
 const financials = {

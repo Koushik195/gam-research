@@ -1,0 +1,64 @@
+{
+ "symbol": "IEX",
+ "asOf": "2026-09-30",
+ "industry": {
+  "shortTermMarketBu": 302, "shortTermMarketPrevBu": 238, "shortTermShareOfGen": 13, "generationBu": 1848, "exchangeShareOfShortTerm": 60, "bilateralShare": 26, "dsmShare": 13,
+  "consumptionBu": 1707, "consumptionGrowth": 1.1,
+  "src": "AR FY26 p.43 (CERC short-term market data; CEA consumption)"
+ },
+ "street": {
+  "title": "Street view: four standing targets, median ₹137.5; nobody says Buy, everyone talks about coupling",
+  "text": "Coverage is thin and cautious. Of the four brokers with a dated target standing on 30-Sep-2026, two say Hold/Neutral (PL ₹135 after Q1; MOSL ₹140 after Q4), one Add (JM ₹160, January) and one Reduce (Nuvama ₹118, before Q1). All four put market coupling at the centre; they differ on when it comes (JM: not before Dec-2027; PL: FY28-29 'now looks like the base case') and how much share IEX keeps (JM's base: ~75% in FY28E tapering to ~60% by FY30E). Nobody publishes a fee-cut base case.",
+  "methodText": "Three of the four brokers whose method we could see value IEX on P/E: PL 20x FY28E EPS (25-Jul-2026), JM 35x FY30E EPS discounted back three years (6-Jan-2026; ~25x on FY28E), MOSL 28x FY27E EPS in its Aug-2025 note (its Apr-2026 method was not visible). Nuvama's earlier notes used a DCF. So P/E is the street's method and ours; EV/EBITDA and DCF are cross-checks.",
+  "streetMultTxt": "values IEX at 20x FY28E (PL) to ~25x FY28E-equivalent (JM)",
+  "brokers": [
+   { "broker": "Prabhudas Lilladher", "rating": "Hold", "tp": 135, "date": "2026-07-25", "method": "P/E", "multiple": "20x", "on": "FY28E (standalone EPS ₹6.7)", "thesis": "Volume-led Q1 beat; coupling timeline longer (FY28-29 base case); IGX listing and coal exchange optionality", "src": "https://plindia.com/ResReport/IEX-25-7-26-PL.pdf" },
+   { "broker": "Nuvama", "rating": "Reduce", "tp": 118, "date": "2026-07-08", "method": "DCF (earlier notes)", "multiple": "–", "on": "–", "thesis": "Q1 preview: electricity +15.8%, RECs down, PAT +7-8%; coupling a structural risk to FY27-28 growth", "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-tata-power-iex-acme-solar-inox-wind-cesc-ntpc-share-price-targets-q1-preview-541614-2026-07-08", "low": true },
+   { "broker": "Motilal Oswal", "rating": "Neutral", "tp": 140, "date": "2026-04-26", "method": "P/E (Aug-2025 note: 28x FY27E)", "multiple": "n.d.", "on": "–", "thesis": "In-line Q4; volume growth guidance robust (headline); note itself not read", "src": "https://trendlyne.com/posts/5616784/in-line-4q-volume-growth-guidance-robust", "low": true },
+   { "broker": "JM Financial", "rating": "Add", "tp": 160, "date": "2026-01-06", "method": "P/E", "multiple": "35x, discounted 3 years", "on": "FY30E", "thesis": "Coupling not before Dec-2027; share ~75% FY28E to ~60% FY30E; bear ₹113 (share 50%, fee -25%), bull ₹223", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-01/17677755220.63669600.pdf" }
+  ],
+  "notCounted": [
+   "Bernstein and Jefferies 'Sell' calls (₹99, ₹105) listed by TipRanks without dates we could confirm inside the 12 months to 30-Sep-2026.",
+   "Earlier notes superseded by the same broker: PL Hold ₹135 (26-Apr-2026), MOSL Neutral ₹137 (7-Apr-2026), ₹142 (31-Jan-2026), ₹150 (31-Oct-2025); Nuvama Reduce ₹131 (Nov-2025)."
+  ],
+  "estimates": [
+   { "broker": "PL (standalone)", "date": "2026-07-25", "FY27E": { "rev": 699, "ebitda": 597.6, "pat": 537.7, "eps": 6.0 }, "FY28E": { "rev": 764.7, "ebitda": 654.0, "pat": 600.0, "eps": 6.7 } },
+   { "broker": "JM (consolidated)", "date": "2026-01-06", "FY27E": { "rev": 672, "ebitda": 565.5, "pat": 525.1, "eps": 5.9 }, "FY28E": { "rev": 571.6, "ebitda": 481.5, "pat": 466.5, "eps": 5.2 } }
+  ]
+ },
+ "peers": {
+  "_decision": "Base sector set = the settled power set (PLAYBOOK 7c: NTPC, POWERGRID, TATAPOWER, JSWENERGY, NHPC, TORNTPOWER, NLCINDIA, SJVN, CESC, NAVA; IEX is outside it, so all ten). Reason: brokers place IEX with power and utilities: JM files it under 'Utilities'; Nuvama's IEX call came in its power-sector Q1 preview alongside NTPC, Tata Power and CESC (Business Today, 8-Jul-2026); its revenue is a toll on electricity volumes. The capital-market set at the top of 544467.ctx.js (CDSL, BSE, MCX, CAMS, KFINTECH; NSE and Screener classify IEX as a capital-market / exchange business) is the first sensitivity row; BSE (P/E up to 106x) and MCX (up to 192x) fail the pharma distortion test over five years, so the clean capital-market sub-set is CDSL, CAMS, KFINTECH (same median). MCX is being built at the same time on the capital-market set; the difference is the broker placement, and the report shows both.",
+  "power": ["NTPC", "POWERGRID", "TATAPOWER", "JSWENERGY", "NHPC", "TORNTPOWER", "NLCINDIA", "SJVN", "CESC", "NAVA"],
+  "capMkt": ["CDSL", "BSE", "MCX", "CAMS", "KFINTECH"],
+  "capMktClean": ["CDSL", "CAMS", "KFINTECH"],
+  "direct": "No listed direct peer: PXIL (owned by NSE, NCDEX and others) and Hindustan Power Exchange (PTC, BSE, ICICI Bank) are unlisted."
+ },
+ "ownership": {
+  "jun26": { "fii": 12.63, "dii": 31.47, "mf": 24.21, "public": 55.63, "others": 0.27 },
+  "named": "Mar-2026 holders above 5% (AR FY26 note 16c): Parag Parikh MF 9.06%, DPVL Ventures LLP 7.02%. Jun-2026 named holders not read (gap)."
+ },
+ "moat": "Liquidity network effect: ~98-99% of DAM and 80-85% of all exchange electricity volume; survives as long as each exchange runs its own auction.",
+ "critiques": [
+  "Bear: the moat is a rule. Once DAM bids are pooled and cleared by Grid India, a bid on PXIL or HPX clears at the same price as one on IEX; the reason to concentrate on IEX goes, and the fee becomes the thing to compete on (JM's bear: share 50%, fee -25%, ₹113).",
+  "Bull: Europe's coupled markets kept their incumbents; IEX keeps bidding, clearing, settlement and 9,100+ members, and coupling is 'only price discovery'. Even Grid India's comments raise practical objections (single point of failure, settlement rules), and the procedure takes six months after notification.",
+  "Bear: both revenue levers sit with CERC: market share (coupling) and price (the fee cap of 2 paise a side). IEX is litigating against its own regulator, which may not help product approvals (the 11-month TAM has waited over two years).",
+  "Bull: the market itself keeps growing: short-term power 302 BU in FY26 (+27%), RTM +41%, August-2026 volume +20%; IEX traded only ~8% of India's consumption.",
+  "Bear (ours): the forward P/E fell from ~60x in 2021 to ~18x; the house rule's five-year median remembers the monopoly years, so a rule-based multiple overstates what the market will pay while coupling is pending."
+ ],
+ "gaps": [
+  "Primer (GAM Research's NSE-750 primer, refreshed 20-Jul-2026) used for orientation only; no number in this report comes from it.",
+  "No final CERC notification of the Power Market (Second Amendment) Regulations, 2026 found in sources dated on or before 30-Sep-2026; the Supreme Court hearing of 27-Jul-2026 is known only from a secondary report (Sahi, 3-Aug-2026).",
+  "MOSL's Apr-2026 and Nuvama's Jul-2026 notes were not read; their targets come from Trendlyne and Business Today. No full broker note after Q1 other than PL's was found.",
+  "Named shareholders at Jun-2026 were not read (Mar-2026 list from the annual report used).",
+  "Segment volumes are available only for FY25-FY26 (AR FY26) and for Q1FY27 totals; earlier years' segment split was not sourced, so the volume x revenue-per-unit history runs from FY25.",
+  "The split of treasury income between the company's own book and clients' float is our inference (FY26 treasury income Rs131.3 cr on average investments of Rs1,595 cr, standalone).",
+  "IGX's own financial statements and DRHP were not read (IGX profit from the analyst meet and PL).",
+  "Employees count not sourced."
+ ],
+ "conflicts": [
+  "Q1FY27 consolidated PAT: Rs134.8 cr (management, analyst meet), Rs135 cr (Screener), Rs133.78 cr (Free Press Journal), PL Rs126.7 cr (standalone). We use Screener's consolidated figures.",
+  "FY26 EPS: Rs5.53 (Screener consolidated) vs Rs5.54 (AR consolidated basic) vs Rs5.33 (standalone, quoted by management). We use Rs5.53, Screener's, throughout.",
+  "Q1FY27 revenue: Rs158 cr consolidated (Screener) vs Rs156 cr operating revenue in the meet deck (standalone) vs Rs202.8 cr 'consolidated revenue' quoted by the CMD (total income incl. treasury).",
+  "DAM share of FY26 volume: ~44% (AR FY26 p.44, DAM incl. HP-DAM) vs 39% (deck product mix, which counts certificates in the total)."
+ ]
+}

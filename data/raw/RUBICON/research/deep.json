@@ -1,0 +1,71 @@
+{
+ "_meta": { "asOf": "2026-09-30", "note": "Industry, peers, street, ownership and judgement inputs for the Rubicon Research initiation. Only sources published on or before 30-Sep-2026." },
+ "industry": {
+  "usGenericsUsdBn2025": 91, "usGenericsUsdBn2030": 160, "usGenericsCagr25_30": 11.9, "usGenericsCagr20_24": 2.6,
+  "usPharmaUsdBn2024": 761, "usPharmaUsdBn2030": 1200, "usShareGlobalPct2024": 46.9,
+  "usCnsUsdBn2020": 76.0, "usCnsUsdBn2030": 98.3,
+  "lossOfExclusivityUsdBn2025_29": 94.8, "specialtyShareOfAndaApprovals19_24": 11.6, "nasalVsOsdApprovers19_24": "28 companies won nasal-spray approvals vs 176 for oral solids",
+  "priceChangeFY22_25": { "rubiconPortfolio": 8.0, "industry": -5.2, "cardiovascular": -11.2, "nervousSystem": -0.1 },
+  "src": "AR FY26 MD&A (IQVIA, Frost & Sullivan; PDF pp.40-41) https://rubicon.co.in/pdf/financials/Annual%20Report-2025-2026.pdf (published 2026-08-03); price erosion: Q1FY27 deck (Frost & Sullivan), published 2026-08-14"
+ },
+ "peers": {
+  "set": ["SUNPHARMA", "DIVISLAB", "TORNTPHARM", "ZYDUSLIFE", "CIPLA", "AUROPHARMA", "ALKEM", "IPCALAB", "ABBOTINDIA"],
+  "excluded": { "LUPIN": "Loss years inside the five-year window (PLAYBOOK §7c).", "GLENMARK": "Loss years inside the window (PLAYBOOK §7c).", "BIOCON": "One-off and boom-bust EPS; P/E above 100x inside the window (PLAYBOOK §7c).", "LAURUSLABS": "Boom-bust EPS; P/E above 100x inside the window (PLAYBOOK §7c).", "DRREDDY": "gRevlimid windfall FY23-26, then the cliff (PLAYBOOK §7c).", "MANKIND": "Listed May-2023: no five-year median (PLAYBOOK §7c)." },
+  "usGenerics": ["SUNPHARMA", "LUPIN", "ZYDUSLIFE", "DRREDDY", "AUROPHARMA", "CIPLA", "GLENMARK", "GRANULES", "MARKSANS", "CAPLIPOINT"],
+  "notes": "Pharma peer set settled on 23-Nov-2026 (PLAYBOOK §7c), as used by the published ERIS, JUBLPHARMA, ANTHEM and EMCURE reports. Rubicon listed on 16-Oct-2025, so it has no five-year history and is not in the set; like ANTHEM and LGEINDIA it uses the nine peers' move over its own window (1-Jan-2026 to 30-Sep-2026). The US-generics names are context only (multiples at the 30-Sep close)."
+ },
+ "street": {
+  "note": "Only one broker had a published target standing on 30-Sep-2026: Motilal Oswal (MOFSL), which hosts Rubicon's calls. IPO-time notes (ICICI Direct, Hem, Ventura, SBI Securities, Oct-2025) carried no targets. S&P Global's consensus on aggregator pages (two analysts, average Rs1,395, range Rs1,190-1,600, last updated 30-May-2026) does not name the second broker; it is shown as context only.",
+  "brokers": [
+   { "broker": "Motilal Oswal (MOFSL)", "date": "2026-08-15", "rating": "Buy", "tp": 1915, "prevTp": 1160, "method": "P/E", "multiple": "70x", "on": "12M forward", "thesis": "Fourth straight beat since the IPO (revenue/EBITDA/PAT ~4%/13%/16% ahead); FY27 margin guidance raised; Pithampur filing approved after the 483; NJ plant bought for USD2.9 mn; FY27/28E EPS raised 7.6%/5%; 33% FY26-28E PAT CAGR", "src": "https://trendlyne.com/research-reports/stock/3283430/RUBICON/rubicon-research-ltd ; https://investmentguruindia.com/newsdetail/buy-rubicon-research-ltd-for-the-target-rs-1-915-by-motilal-oswal-financial-services-ltd232872 (reprint, 24-Aug-2026)", "standing": true },
+   { "broker": "Motilal Oswal (MOFSL), earlier notes", "date": "2026-05-30", "rating": "Buy", "tp": 1160, "method": "P/E", "multiple": "45x (from 37x)", "on": "12M forward", "thesis": "Q4FY26: revenue +43%, PAT doubled; target multiple raised as earnings visibility improved", "src": "https://trendlyne.com/research-reports/stock/3283430/RUBICON/rubicon-research-ltd ; https://www.whalesbook.com/news/English/brokerage-reports/Rubicon-Research-Surges-12percent-as-Q4-Profits-Double/6a1d41d6cc8b4288bbd07023", "standing": false },
+   { "broker": "Motilal Oswal (MOFSL), initiation", "date": "2025-10-31", "rating": "Buy", "tp": 740, "method": "P/E", "multiple": "35x (30% premium to the sector's 27x)", "on": "12M forward", "thesis": "Specialty and drug-device US portfolio; bull case Rs930", "src": "https://www.business-standard.com/amp/markets/news/motilal-oswal-initiates-coverage-with-buy-on-rubicon-research-check-target-125103100370_1.html", "standing": false }
+  ],
+  "targetPath": [ ["2025-10-31", 740, 609.8], ["2025-11-13", 780, 654.35], ["2026-04-15", 955, 821.3], ["2026-05-30", 1160, 1005.6], ["2026-08-15", 1915, 1619.1] ],
+  "targetPathNote": "MOFSL's target, and the price on the day of each note (Trendlyne). The target rose 2.6x in ten months, mostly through the multiple: 35x -> 37x -> 45x -> 70x.",
+  "consensus": { "analysts": 2, "avgTp": 1395, "low": 1190, "high": 1600, "asOf": "2026-05-30", "src": "https://stockanalysis.com/quote/nse/RUBICON/forecast/ (S&P Global); https://in.investing.com/equities/rubicon-research-consensus-estimates" }
+ },
+ "ownership": {
+  "date": "Jun-2026", "promoters": 59.76, "fiis": 7.52, "diis": 9.43, "public": 23.29, "shareholders": 43254,
+  "named": [
+   { "holder": "General Atlantic Singapore RR Pte Ltd (promoter)", "pct": 35.83, "asOf": "Jun-2026 (PTI on the 26-Aug-2026 block deals); 27.45% after them" },
+   { "holder": "Surabhi Sancheti (promoter)", "pct": 7.93, "asOf": "Mar-2026" },
+   { "holder": "Sumant Pilgaonkar (promoter)", "pct": 7.91, "asOf": "Mar-2026" },
+   { "holder": "Sudhir Pilgaonkar (promoter)", "pct": 3.90, "asOf": "Mar-2026" },
+   { "holder": "Pratibha Pilgaonkar (promoter, MD)", "pct": 3.90, "asOf": "Mar-2026" }
+  ],
+  "afterBlock": "26-Aug-2026: GA sold 8.38% at ~Rs1,660; promoter group 51.38%; buyers included five domestic fund houses, Premji Invest, Nomura and Temasek",
+  "lockIn": "Under SEBI ICDR, the minimum promoter contribution (20% of post-issue capital) is locked in for 18 months from allotment (to around Apr-2027); GA's remaining shares above that were free after six months (Apr-2026), as the Aug-2026 sale shows. Our reading of the rules, not a company statement.",
+  "src": "Screener.in shareholding (BSE pattern, Jun-2026); AR FY26 note 14d; https://www.outlookbusiness.com/corporate/promoter-general-atlantic-sells-84-stake-in-rubicon-research-for-2299-cr (2026-08-27)"
+ },
+ "stock": { "ipoPrice": 485, "listingClose": 628.2, "listed": "2025-10-16", "low": 577.25, "lowDate": "2025-10-24", "asofClose": 1619.4, "high52": null, "note": "Price history from Screener (daily closes). The stock rose ~2.6x from its first close to 30-Sep-2026 while trailing EPS rose ~2.3x (Rs8.7 FY25 to Rs19.7 TTM)." },
+ "moat": [
+  { "source": "Formulation science in hard dosage forms (modified release, liquids, nasal sprays, 505(b)(2))", "evidence": "Specialty (0-1 competitor for a year) 27% of FY26 gross profit vs 13% in FY23; 21 specialty products; only 28 companies won nasal approvals in 2019-24", "verdict": "Real but narrow: each product is a two-to-four year head start, not a permanent wall" },
+  { "source": "Portfolio selection and market execution", "evidence": "Portfolio prices +8% FY22-25 vs industry -5.2%; #1 share in six late-entry products; 88% of approved products commercialised", "verdict": "The strongest evidence of an edge, but self-reported (IQVIA data chosen by the company)" },
+  { "source": "Compliance record", "evidence": "Eight USFDA inspections at Ambernath since 2013, none worse than VAI; one of 9 sites in FDA's QMM pilot", "verdict": "Valuable in US generics, where import alerts end franchises; not a moat by itself" },
+  { "source": "Scale and cost", "evidence": "Revenue USD210 mn: a fraction of Sun, Zydus or Lupin's US books; outsources part of its manufacturing", "verdict": "No scale advantage" },
+  { "source": "Customers", "evidence": "Five US buyers 72% of FY26 revenue", "verdict": "A weakness: the channel has the bargaining power" }
+ ],
+ "critiques": [
+  "Rubicon's 'R&D productivity' multiple is its own metric: it credits all revenue growth (including price, channel fill and acquisitions such as Validus) to past R&D.",
+  "Specialty products are defined by the company as 0-1 competitor for a year; the exclusivity lasts only until rivals file.",
+  "Cash conversion is weak: FY26 CFO Rs205 cr vs PAT Rs247 cr; inventory ~550 days of material cost.",
+  "A US company in all but address: 99% of revenue from the US, five customers 72%; management did not answer a direct question on tariffs on the Q1 call.",
+  "General Atlantic is a promoter with a finite holding period: its stake fell from 57.7% (Mar-2025) to 35.9% (Mar-2026) with the IPO (Rs877.5 cr offer for sale) and to 27.45% after it sold 8.4% in Aug-2026."
+ ],
+ "gaps": [
+  "Q2FY26 USD revenue and specialty share of gross profit in Q1-Q3FY26 not disclosed in the documents we hold.",
+  "Arinna's annual revenue and profit before acquisition not disclosed (only Q1FY27 revenue Rs12.8 cr for two months); we annualise ~Rs6 cr a month.",
+  "Jun-2026 shareholding PDF is a scanned image we could not read; named holdings use the AR (Mar-2026) and the PTI block-deal report.",
+  "Only one broker (MOFSL) has a target standing on 30-Sep-2026; its full note (EPS by year) was not accessible; Trendlyne and a reprint give the target, multiple and estimate changes.",
+  "The second analyst in the S&P consensus (May-2026) is not named.",
+  "NSE archive copy of the Q1 deck timed out; the company's own copy (rubicon.co.in) was used.",
+  "No product-level revenue, pipeline split (ANDA / 505(b)(2) / nasal) or specialty product names: the company declines to disclose them."
+ ],
+ "conflicts": [
+  "Gross margin: the deck's 67.7% (Q1FY27) and 66.3% (Q4FY26) exceed gross profit / revenue from operations (66.3%, 64.8%); the deck excludes other operating revenue from the base. We chart the rupee ratio.",
+  "Screener's annual 'Tax %' and 'Dividend Payout %' rows arrive one column late (Mar 2026 shows FY25's 31%; FY26's 23% sits under TTM); RUBICON.patch.js realigns them.",
+  "GA stake before the Aug-2026 sale: 35.83% (PTI) vs 35.89% at Mar-2026 (AR): ESOP allotments diluted it.",
+  "IPO subscription quoted as ~104x by the press; the AR gives no figure."
+ ]
+}

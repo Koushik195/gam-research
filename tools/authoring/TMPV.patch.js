@@ -9,7 +9,17 @@
 // while FY25 profit still includes the demerged CV business as discontinued operations; FY26 profit includes
 // the CV business to Sep-2025 and the Rs82,616 cr non-cash demerger gain. Applied in memory by src/model.js on
 // every build (patchRaw); idempotent; screener.json itself is never edited.
+// Q2FY27 results update: Rs262.40 is the 16-Nov-2026 close from Screener's daily series (api/company/3370/chart,
+// days=90, fetched 22-Dec-2026); inserted so a model as of 16-Nov prices on that day (the weekly series has no
+// 16-Nov point). Points after an as-of are dropped by src/model.js as usual (APOLLOHOSP.patch.js precedent).
+const DAILY = [['2026-11-16', 262.4]];
+function addDaily(S) {
+  const P = S.charts?.price?.Price; if (!P) return;
+  for (const [d, v] of DAILY) if (!P.some(p => p[0] === d)) { P.push([d, v]); P.sort((a, b) => (a[0] < b[0] ? -1 : 1)); }
+}
+
 function patchRaw(S) {
+  addDaily(S);
   if (S._gamPatch && S._gamPatch.fetchedAt === S.fetchedAt) return S;
   const keep = { note: 'Net Profit rows replaced by Screener "Profit for EPS" (attributable to owners). Originals below.', fetchedAt: S.fetchedAt, original: {} };
   for (const tab of ['profit-loss', 'quarters']) {

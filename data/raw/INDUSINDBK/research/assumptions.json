@@ -1,0 +1,196 @@
+{
+ "asOf": "2026-10-26",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "IndusInd Bank (consolidated: the bank plus Bharat Financial Inclusion Ltd, its wholly owned micro-loan business correspondent) on the lender engine with Screener's bank rows, as set out in the bank-set note at the top of tools/authoring/FEDERALBNK.ctx.js: AUM = closing net advances; interest income = Screener Revenue (interest earned on loans AND investments); funding = deposits + borrowings (balancing item); Screener Other Income (fees, distribution, treasury, recoveries) forecast as the engine's otherIncome in ₹ cr. Not modelled: CASA, CRR/SLR, risk-weighted assets, CET1/CRAR, GNPA/NNPA (cited as KPIs), and the one-time ECL transition hit on 1-Apr-2027 (sensitivity in the report). Sources: Q1FY27 presentation and call (22-Jul-2026); Q4FY26 presentation and call (24-Apr-2026); Q4FY22/FY24/FY25 presentations; Annual Report FY26; Screener.in consolidated statements.",
+ "history": {
+  "_why": "aum = closing net advances (consolidated balance sheet); provisions = P&L 'Provisions & Contingencies' (excl. tax), both from the Q4 presentations. Tie-out: Screener Expenses FY26 ₹23,437 cr = opex ₹16,032 cr − depreciation ₹564 cr + provisions ₹7,969 cr.",
+  "aum": {
+   "FY21": 212596,
+   "FY22": 239052,
+   "FY23": 289924,
+   "FY24": 343298,
+   "FY25": 345019,
+   "FY26": 315871
+  },
+  "provisions": {
+   "FY21": 7943,
+   "FY22": 6665,
+   "FY23": 4487,
+   "FY24": 3885,
+   "FY25": 7136,
+   "FY26": 7969
+  },
+  "src": {
+   "FY25-FY26": "Q4FY26 presentation p6-7 (24-Apr-2026)",
+   "FY23-FY24": "Q4FY24 presentation p6-7 (25-Apr-2024)",
+   "FY21-FY22": "Q4FY22 presentation p4, p6 (29-Apr-2022)"
+  }
+ },
+ "aumGrowth": [
+  18,
+  14,
+  14
+ ],
+ "_aumGrowthWhy": "Guidance: grow 'in line with market' in FY27 (Q1FY27 call). Net advances fell 8.4% in FY26 (to ₹3,15,871 cr) as the bank shrank micro loans, personal loans/cards and bulk-funded wholesale; Q1FY27 +3.3% QoQ (−2.2% YoY), all of it wholesale (+11% QoQ). JM Financial (22-Jul-2026) forecasts 14.6%/15.3% for FY27E/FY28E. We take 12% for FY27 (the low base and wholesale restart, retail picking up from Q2) and 14% thereafter as micro, vehicle and SME growth resume; below JM because vehicle-finance disbursements fell 4% YoY in Q1 and micro loans are still shrinking.",
+ "yieldOnAum": [
+  13.65,
+  13.65,
+  13.7
+ ],
+ "_yieldOnAumWhy": "Interest earned (loans + investments) ÷ average net advances: 14.32% FY25, 14.00% FY26, 14.09% annualised in Q1FY27 (₹11,310 cr) and 13.74% excluding the ₹284 cr one-off interest on an income-tax refund. It overstates the loan yield because ~₹1.15 lakh cr of investments earn interest too (company yield on advances 10.96% in Q1FY27). Management expects NIM pressure in Q2 (wholesale mix, repo cuts), then a recovery in H2 as retail, SME and rural grow faster; flat to slightly up from FY28.",
+ "feeIncomePct": 0,
+ "_feeIncomePctWhy": "Bank layout: fees sit in Screener Other Income, forecast in otherIncome below (FEDERALBNK bank-set note §3).",
+ "costOfFunds": [
+  5.85,
+  5.75,
+  5.7
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 6.38% FY25, 6.23% FY26, 5.88% annualised in Q1FY27 (₹6,625 cr). Company cost of funds fell from 5.69% (Q1FY26) to 5.05% (Q1FY27) and cost of deposits from 6.44% to 5.95%; cost of savings 4.72%. Management sees more room (gap to the closest peer ~150bp) as retail deposits (49.5% of deposits on the LCR definition) grow and bid-out bulk deposits are used less; but faster loan growth needs some wholesale money (~50bp dearer). Small decline from the Q1 run-rate.",
+ "opexPct": [
+  4.55,
+  4.35,
+  4.2
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average net advances: 4.65% FY25, 4.85% FY26 (₹16,032 cr on a shrinking book), 4.61% annualised in Q1FY27 (₹3,698 cr, −13% YoY on lower statutory costs and deferred disbursal-linked costs). CFO: operating leverage is 'a big focus area'; disbursal-linked costs rise from Q2. We hold FY27 near the Q1 rate and let costs grow ~9-10% a year against 13-14% balance-sheet growth.",
+ "creditCost": [
+  1.5,
+  1.4,
+  1.3
+ ],
+ "_creditCostWhy": "Provisions ÷ average net advances: 2.07% FY25, 2.41% FY26 (₹7,969 cr), 1.72% annualised in Q1FY27 (₹1,384 cr; company 1.74%). Net slippages 1.50% annualised in Q1 vs 2.43% a year earlier; micro-loan gross slippages ₹191 cr vs ₹884 cr; 74% of micro loans under the CGFMU guarantee; 40% of the ROA bridge to 1% is lower credit cost. Vehicle slippages are seasonally higher in Q1. We take 1.6% for FY27 and a gradual decline; the pre-crisis FY23-FY24 level was 1.2-1.7%.",
+ "taxRate": [
+  25.3,
+  25.2,
+  25.2
+ ],
+ "_taxRateWhy": "Statutory 25.17%; effective 26.9% FY25, 26.5% FY26, 25.3% in Q1FY27 (₹352 cr on ₹1,389 cr).",
+ "payout": [
+  15,
+  15,
+  20
+ ],
+ "_payoutWhy": "No dividend for FY25; ₹1.50 a share for FY26 (13% of EPS ₹11.41; AR FY26 AGM notice). Before the crisis the bank paid 14-15% (₹16.50 on FY24 EPS ₹115). We assume 15% for FY27-FY28 and 20% for FY29 as profits normalise; capital (CET1 16.1%) allows more, but ECL and growth come first.",
+ "otherIncome": [
+  8300,
+  9000,
+  9950
+ ],
+ "_otherIncomeWhy": "Screener Other Income (core fees, distribution, FX, treasury, recoveries): ₹9,396 cr FY24, ₹7,690 cr FY25 (after the ₹1,960 cr one-off derivative charge), ₹7,229 cr FY26, ₹1,787 cr in Q1FY27 (+4% QoQ; −17% YoY because Q1FY26 had treasury gains). Core fee to average assets 1.14-1.23% over the last five quarters. FY27E ₹7,500 cr = Q1 run-rate plus H2 growth in loan-linked and wholesale fees; then +11% a year with the balance sheet. Risk: bancassurance commission cuts (Jefferies, 29-Sep-2026: a 30% fall would cut profit ~5%).",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "AGM enabling resolution for up to ₹10,000 cr of equity is 'just an enabling resolution' (Q1FY27 call); CET1 16.1% at Jun-26. Not modelled.",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.15,
+  "erp": 6,
+  "g": 8,
+  "sustainableRoe": 12,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.15 × 6% = 13.4% (house rf and ERP; beta 1.15 for a mid-size private bank whose earnings and governance broke in FY25, a little above Federal's). sustainableRoe 12% = ~1.3% ROA on ~9x assets to equity; IndusInd earned 15% ROE in FY24 at a 1.8-1.9% ROA, but the new management is moving to a lower-yield, lower-risk book ('a more balanced portfolio, which is more predictable'). g = 8% long-run book growth. Residual income fades ROE to 12% over 8 years, payout to 30%, 6% terminal growth.",
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.9,
+      "bull": 2.2,
+      "bear": 1.1
+     },
+     "why": "House rule (PLAYBOOK §4/§7b; FEDERALBNK bank-set note; LENDER-NOTES: no trough years for P/B): own one-year-forward P/B median since Apr-2021 from forwardMedianPb, all dates, 1.4x × the mid-size bank set's P/B move vs its own medians, +37.1% (FEDERALBNK, AUBANK, CUB, KARURVYSYA; IndusInd is outside the set as distorted) = 1.92x → 1.9x on Sep-28E book. No turnaround window: FY25 and FY26 were profitable years (loss quarters only) and the earnings break was downward. Bull 2.2x = own 75th percentile since Apr-2021 (1.6x) × 1.371; bear 1.1x = post-break window (since the 10-Mar-2025 derivatives disclosure) 0.95x × the set's same-window move +13.9%. The rule ignores IndusInd's own de-rating (−35% vs its median): flagged; the bear value (₹1,090) is the value we would underwrite (cover and valuation chapter)."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (12 − 8) ÷ (13.4 − 8) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 13.4% cost of equity, ROE fading to 12%, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 14,
+      "bull": 16,
+      "bear": 11
+     },
+     "why": "Cross-check only: the street's implied multiple. JM Financial's 1.2x FY28E book (₹1,130) ÷ its FY28E EPS ₹80.1 = 14.1x; ICICI Securities' ₹1,050 ÷ FY28E EPS ~₹75 = 14.0x. Own forward P/E history is unusable (FY25-FY26 EPS collapsed to ₹33 and ₹11)."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.15,
+   "cofDelta": -0.1,
+   "opexDelta": -0.1,
+   "creditCostDelta": -0.2,
+   "sustainableRoe": 14,
+   "narrative": "The rebuild works faster: advances +14/16/16%, retail and micro growth restore yield (+15bp), the deposit-cost gap narrows (−10bp), credit cost ~1.1-1.4%; ROA passes 1.1% in FY28 and long-run ROE reaches 14%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -4,
+   "yieldDelta": -0.2,
+   "cofDelta": 0.1,
+   "opexDelta": 0.15,
+   "creditCostDelta": 0.5,
+   "sustainableRoe": 9,
+   "narrative": "Growth stays at 8-10%, NIM stays under pressure, a vehicle or micro-loan stress round lifts credit cost to 1.8-2.1%, and new legacy findings or regulatory action hurt deposits; ROA stays near 0.6% and long-run ROE 9%."
+  }
+ },
+ "_q2Why_aumGrowth": "Q2FY27 (23-Oct-2026): net advances ₹3,63,104 cr, +11% YoY and +11.3% QoQ (₹3,26,274 cr at Jun-26); ex-FCNR(B)-funded loans +6.2% QoQ (PL Capital, 24-Oct-2026). H1 is already +15% on Mar-26. FY27E raised to 18% (was 12%): H2 adds only ~2.6% as some FCNR(B)-funded loans run down and management guides to growth \"in line with the market\". FY28-29E unchanged at 14%.",
+ "_q2Why_yieldOnAum": "Q2 interest earned ₹11,796 cr = 13.7% annualised on average net advances (Q1 14.1% incl. the ₹284 cr tax-refund interest). Low-yield FCNR(B)-funded corporate loans and repo pass-through cut NIM to 3.23% (Q1 3.57%, normalised 3.35%). FY27E 13.65% (was 13.8%; H1 13.9% incl. the one-off, H2 ~13.4% as NIM recovers only partly); FY28-29E 10bp lower than at initiation as the mix shifts back to retail only gradually.",
+ "_q2Why_otherIncome": "Q2 other income ₹2,248 cr (+26% QoQ, +36% YoY; wholesale fees ₹446 cr); H1 ₹4,035 cr. FY27E ₹8,300 cr (was ₹7,500 cr) assumes H2 ~₹4,265 cr, close to the Q2 rate (management expects fee growth from insurance distribution, lockers and trade). FY28-29E +8-11% (was +11%): the IRDAI draft on bancassurance commissions (cited by Jefferies and PL Capital) caps growth.",
+ "_q2Why_creditCost": "Q2 provisions ₹1,223 cr (−12% QoQ, −54% YoY) = 1.42% annualised on average net advances; gross slippage 1.8% (Q1 2.1%), micro-loan net slippage 2.2% (3.4%); GNPA 2.73%, NNPA 0.83%. H1 is ~1.5% on our average-book basis. FY27E 1.5% (was 1.6%); FY28-29E unchanged.",
+ "_q2Why": "Results update dated 26-Oct-2026 (Q2FY27 results and call 23-Oct-2026). Unchanged: cost of funds, opex ratio, tax, payout, valuation method and multiples (P/B 1.9x Sep-28E: the quarter does not change the evidence behind the house-rule multiple)."
+}

@@ -1,0 +1,194 @@
+{
+ "asOf": "2026-10-19",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "HDFC Bank STANDALONE on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis; subsidiaries are valued separately (SOTP) and enter the target through the P/B multiple (see valuation). No bank layout in the engine: 'AUM' = standalone net advances; Screener 'Revenue' = interest earned (loans + investments + inter-bank), so 'yield on AUM' = interest earned ÷ average advances; funding = deposits + borrowings (balancing item); Screener 'Other Income' (fees, treasury, recoveries, subsidiary dividends) is forecast in otherIncome. Mapping as in the FEDERALBNK note (top of tools/authoring/FEDERALBNK.ctx.js). Sources: AR FY26 10-year highlights, Q4FY26 and Q1FY27 results, decks and call transcripts, broker notes of 19-Jul-2026.",
+ "_q2Note": "Q2FY27 results update, as of 19-Oct-2026 (results and call 17-Oct-2026, a Saturday). Changed: aumGrowth FY27E, yieldOnAum FY28-29E, costOfFunds, opexPct, otherIncome; each has a _q2Why below. Valuation method and multiples unchanged. Pre-update file: versions/2026-09-30-initiation.json.",
+ "history": {
+  "_why": "aum = standalone net advances at March; provisions = 'Provisions and contingencies' (excl. tax), both from AR FY26 '10 Year Financial Highlights' (p.238-239). Each year ties to Screener standalone PBT (Revenue − Interest − Expenses + Other Income − Depreciation): e.g. FY26 Expenses ₹92,392 cr = opex ₹72,660 cr − depreciation ₹3,658 cr + provisions ₹23,390 cr.",
+  "aum": {
+   "FY21": 1132837,
+   "FY22": 1368821,
+   "FY23": 1600586,
+   "FY24": 2484862,
+   "FY25": 2619609,
+   "FY26": 2937166
+  },
+  "provisions": {
+   "FY21": 15703,
+   "FY22": 15062,
+   "FY23": 11920,
+   "FY24": 23492,
+   "FY25": 11649,
+   "FY26": 23390
+  },
+  "src": {
+   "FY21-FY26": "Annual report FY26, 10 Year Financial Highlights (p.238-239)"
+  },
+  "feeIncome": {
+   "FY16": 0,
+   "FY17": 0,
+   "FY18": 0,
+   "FY19": 0,
+   "FY20": 0,
+   "FY21": 0,
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 0,
+   "FY25": 0,
+   "FY26": 0
+  },
+  "_feeIncomeWhy": "Zero by design: a bank's fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned."
+ },
+ "aumGrowth": [
+  15.5,
+  14,
+  14
+ ],
+ "_aumGrowthWhy": "Net advances +15.6% YoY at Jun-2026 (₹30.37 lakh cr), +12.1% in FY26; management wants to 'grow higher than the system' (Q1FY27 call; system ~11-12% in FY26 per the Q4 call). ICICI Direct models ~13% CAGR FY27-28E. We take 13.5% for FY27E and 14% after, as the loan-to-deposit ratio (95.8%) eases with deposits growing ~15%.",
+ "_aumGrowthQ2Why": "Q2FY27: FY27E 13.5% -> 15.5%. Net advances ₹31.96 lakh cr at Sep-2026, +16.4% YoY, +5.2% QoQ and +8.8% in H1 (Mar-26 ₹29.37 lakh cr); 1.9 pt of AUM growth is FCNR(B) leverage loans (₹548 bn) and business banking +28% YoY was helped by ECLGS 5.0 (₹41,000 cr disbursed). 15.5% needs only +6.2% in H2; the average LCR of 113% (bank band 110-120%) caps faster growth. FY28-29E kept at 14%.",
+ "yieldOnAum": [
+  10.6,
+  10.55,
+  10.55
+ ],
+ "_yieldOnAumWhy": "Interest earned (incl. investments) ÷ average net advances: 11.07% FY26, 10.63% annualised in Q1FY27 (₹79,363 cr). The 125bp of repo cuts (Feb-Dec 2025) have mostly passed through to the floating book; corporate and SME are growing faster than retail (retail mix 52%, PL: 53%→49% of loans YoY), which keeps yields soft. We hold ~10.5-10.6%.",
+ "_yieldOnAumQ2Why": "Q2FY27: FY27E unchanged at 10.6% (H1 10.67%: Q1 10.63%, Q2 10.71% annualised interest earned ÷ average net advances); FY28-29E 10.5% -> 10.55%: the 25bp repo increase of October 2026 reprices the ~70% floating book by December (CFO, Q2 call), while the retail/SME mix is rising again.",
+ "costOfFunds": [
+  5.05,
+  4.95,
+  4.88
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 5.22% FY26, 5.07% annualised in Q1FY27. ₹40-50k cr of borrowings above 7% mature over the next two years and are replaced by deposits (100-125bp pickup, ICICI Direct call summary); deposit repricing continues. We take 5.0% / 4.9% / 4.85%.",
+ "_costOfFundsQ2Why": "Q2FY27: 5.0/4.9/4.85% -> 5.05/4.95/4.88%. Cost of funds was flat QoQ at ~4.4% (company definition) instead of falling: ₹1.30 lakh cr of the ₹1.57 lakh cr deposit growth was time deposits, much of it the special FCNR(B) window, and CASA fell to 32%; the repo increase also lifts term-deposit costs with a lag. On our definition Q2 interest expended ÷ average deposits+borrowings was ~5.2% annualised.",
+ "opexPct": [
+  2.42,
+  2.4,
+  2.38
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average advances: 2.62% FY26 (₹72,660 cr), 2.44% annualised in Q1FY27; core cost-to-income 39.2% and cost-to-assets 1.8% (Q1FY27 deck); management expects operating leverage from branch maturity and technology over 2-3 years.",
+ "_opexPctQ2Why": "Q2FY27: 2.45/2.42/2.40% -> 2.42/2.40/2.38%. Opex ₹18,970 cr = 2.43% of average advances annualised (H1 2.44%); core cost-to-income 39.1%, cost-to-assets 1.7%, flat headcount (management: technology spend now being harvested). The larger loan book carries proportionally less cost.",
+ "creditCost": [
+  0.45,
+  0.48,
+  0.5
+ ],
+ "_creditCostWhy": "Provisions ÷ average advances: 0.84% FY26 reported, ~0.46% excluding the ₹9,000 cr floating and ₹1,700 cr contingent provisions of Q1FY26; Q1FY27 ~40bp gross (29bp net of recoveries). ECL from 1-Apr-2027: management expects no material P&L impact given contingent buffers; we let credit cost drift up to 50bp.",
+ "taxRate": [
+  24.8,
+  24.8,
+  24.8
+ ],
+ "_taxRateWhy": "Statutory 25.17%; Q1FY27 effective 24.1%; FY26 21.5% after a ₹1,144 cr write-back of tax provisions (one-off).",
+ "payout": [
+  26,
+  26,
+  26
+ ],
+ "_payoutWhy": "Ordinary payout 24-25% FY23-FY25 (AR FY26); FY26 31.9% included a ₹2.50 special interim dividend. We take 26%.",
+ "otherIncome": [
+  55500,
+  62000,
+  69500
+ ],
+ "_otherIncomeWhy": "Screener 'Other Income' = fees and commissions, FX/derivatives, net trading and MTM, dividends from subsidiaries and recoveries: ₹45,632 cr FY25, ₹62,533 cr FY26 incl. the ₹9,179 cr HDB IPO gain (₹53,354 cr without), ₹12,822 cr in Q1FY27 (fees ₹9.2k cr per the deck, trading gains small). We grow the core base ~8% in FY27E (Q1 run-rate ₹51k cr plus seasonally stronger later quarters) and ~12% after, with fees growing with loans and third-party distribution.",
+ "_otherIncomeQ2Why": "Q2FY27: ₹57,500/64,500/72,000 cr -> ₹55,500/62,000/69,500 cr. H1 other income ₹26,653 cr (Q2 ₹13,831 cr, -3.6% YoY): treasury trading gains ~₹0.8k cr vs ~₹2.4k cr a year ago; fees ₹9.7k cr (+10% YoY). The draft IRDAI commission rules (comments due November) would cut third-party insurance commissions, ~15-17% of fees: management called the impact in its current form pretty high. FY27E now needs H2 +8% over H1.",
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1,
+  "erp": 6,
+  "g": 9,
+  "sustainableRoe": 15,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.0 × 6% = 12.5% (house rf and ERP; beta 1.0). sustainableRoe 15% = between the post-merger 14.3-16.1% (FY24-FY26) and the 16-17% earned before the merger; brokers model 13.5-14.7% for FY28E. g = 9% long-run book growth. The justified P/B and residual income are on the STANDALONE bank only (subsidiaries excluded), so they are compared with the core-bank value, not the SOTP target.",
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B (SOTP)",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 2.0623,
+      "bull": 2.407,
+      "bear": 1.8131
+     },
+     "why": "The street's method: SOTP = standalone bank on P/ABV of FY28E/Mar-28E book (Motilal Oswal and PL 2.1x, ICICI Direct 2.0x) + subsidiaries less a holding discount (MOSL, ICICI Direct 20%; PL 10%). House rule for the bank: core-bank forward P/B median since Apr-2021 (2.16x; price less subsidiaries at 80% of market, merger-neutral) × the large-four set's P/B move (−16.0%: ICICI Bank, Kotak, Axis, SBI vs own medians) = 1.80x on Sep-28E standalone book. Subsidiaries at our targets (HDFC Life ₹710, HDFC AMC ₹3,440, HDB Financial ₹680) plus the brokers' median for ERGO (₹10) and HSL (₹17) = ₹154.9 per share, less 20% = ₹123.9. The engine takes one P/B multiple, so 2.0623x = 1.80 + 123.9 ÷ Sep-28E book (₹472.5). Bull 2.407x = core at the own median 2.15x (de-rating unwinds) + subsidiaries; bear 1.8131x = core 1.60x (post-merger lower quartile 1.91x × the set move) + subsidiaries at 80% of market (₹97.8), each on its scenario book. Derivation in tools/authoring/HDFCBANK.mult.js."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B (bank only)",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (15 − 9) ÷ (12.5 − 9) on standalone book at the 12-month target date; excludes subsidiaries."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income (bank only)",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Standalone book plus the present value of profit above the 12.5% cost of equity, ROE fading to 15%, rolled forward 6 months; excludes subsidiaries."
+    },
+    {
+     "key": "pe",
+     "name": "P/E (SOTP)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 15.4704,
+      "bull": 18.2975,
+      "bear": 13.7929
+     },
+     "why": "Cross-check: core-bank forward P/E median since Apr-2021 (16.3x) × the same set move = 13.5x on Sep-28E EPS, plus subsidiaries per share (₹123.9) ÷ EPS; bull 16.5x core, bear 11.5x core (post-merger lower quartile × move) + subsidiaries at market."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.1,
+   "cofDelta": -0.1,
+   "creditCostDelta": -0.05,
+   "sustainableRoe": 16.5,
+   "narrative": "Deposits keep growing ~15% and the >7% borrowings roll off, so NIM recovers towards 3.5% and loans grow 16%; credit cost stays near 40bp through the ECL transition; leadership is settled. ROE heads back to 16%+ and the core multiple returns to its own 2.15x median."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -3,
+   "yieldDelta": -0.15,
+   "cofDelta": 0.05,
+   "creditCostDelta": 0.2,
+   "sustainableRoe": 13.5,
+   "narrative": "Corporate and SME growth keeps pushing yields down while deposit costs stay sticky; loan growth slips to ~11%; unsecured and SME stress lifts credit cost to ~65-70bp under ECL; governance questions linger. ROE stalls near 13% and the core multiple stays at the post-merger lows (1.60x), with subsidiaries only at market."
+  }
+ }
+}

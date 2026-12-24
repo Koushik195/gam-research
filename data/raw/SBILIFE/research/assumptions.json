@@ -1,0 +1,166 @@
+{
+ "asOf": "2026-10-28",
+ "_note": "GAM Research drivers for SBI Life Insurance, standalone, Rs crore. We do not build an insurer model: a life insurer's P&L (premiums and investment income in, benefits and reserve changes out) says little about its value. These forecasts feed only the statements. The target is embedded value (EV) rolled forward to Jun-2027 times our derived P/EV (SBILIFE.ctx.js): own median P/EV since Jun-2021 x the life set's move (HDFCLIFE.ctx.js life-set note).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "evGrowth": 17,
+ "_evGrowthWhy": "EV growth over the 12 months to Jun-2027. Operating return on EV (RoEV) was 19.7% in FY26 and 20.2-22.9% in FY22-FY25; brokers expect about 18% for FY27-28E (Motilal Oswal 18.1%/18.2%, PL 18.0%/17.7%; ICICI Direct total RoEV 16.8%/16.5%). Their FY27E EV is 17.4-18.2% above Mar-26. Dividends take about 0.3% of EV a year, and FY26 had -Rs3,140 cr of non-operating items (economic variance and GST/labour code). We use 17%: Jun-26 EV Rs85,290 cr to Rs99,789 cr at Jun-27. Q2FY27 update: unchanged at 17%, now applied to Sep-26 EV for 0.75 year (see _q2Why).",
+ "evGrowthBull": 19,
+ "evGrowthBear": 12,
+ "multBull": 2,
+ "multBear": 1.5,
+ "segments": [
+  {
+   "key": "life",
+   "name": "Revenue (net premium plus policyholders' investment income)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Operating margin",
+   "base": 112315,
+   "growth": [
+    15,
+    14,
+    14
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    1,
+    1,
+    1
+   ],
+   "hist": {
+    "driver": "revenue",
+    "revenue": "revenue",
+    "adjEbitda": "opProfit"
+   },
+   "_why": "FY26 revenue Rs1,12,315 cr (-4%: investment income fell to Rs12,340 cr as markets fell; net premium +19%). Q1FY27 Rs46,337 cr (+19%; GWP +20%). Brokers expect net premium +15-16% in FY27E and +14-15% in FY28E (MOSL, PL) plus a normal investment-income year; we use +18% for FY27E and +14% after.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Operating profit is the residual after benefits and reserve changes: 0.8% of revenue in FY26, 1.2% in FY25, 1.6% in FY24 and in Q1FY27. We hold 1.0%.",
+   "_q2Why": "FY27E revenue growth cut to 15% (was 18%): H1FY27 revenue Rs70,957 cr (Screener; Q1 Rs46,337 cr, Q2 Rs24,620 cr) is +14% YoY and Q2 net premium income grew only 8.2% (Rs26,877 cr) as individual APE growth slowed to ~7% in Q2; management keeps 14-15% individual rated premium growth for FY27 on a seasonally strong Q3. FY28-29E unchanged at 14%. Margin held at 1.0% (H1 op profit 1.9% of revenue; Q4 carries the shareholders' account catch-up)."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated",
+ "_unallocWhy": "None: one business.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  180,
+  200,
+  220
+ ],
+ "_capexWhy": "Fixed assets rose from Rs580 cr (Mar-25) to Rs647 cr (Mar-26) with Rs115 cr of depreciation, so capex was about Rs180 cr; it grows with the branch network.",
+ "depRateOnGrossBlock": 9,
+ "_depWhy": "Depreciation Rs115 cr in FY26 (Rs84 cr in FY25) on about Rs1,200-1,300 cr of gross block; 9% keeps it near Rs120-140 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Investment income on policyholders' and shareholders' funds is inside revenue and other income; the engine's treasury here is net assets after policy liabilities, which earn no separate yield.",
+ "otherIncome": [
+  2000,
+  2200,
+  2400
+ ],
+ "_otherIncomeWhy": "Other income on Screener is mostly the shareholders' account (income on Rs16,710 cr of shareholders' investments at Mar-26 plus items Screener maps here): Rs1,357 cr in FY25, Rs1,948 cr in FY26. Shareholders' investments grow with net worth (~+13%); we use Rs2,000 / 2,200 / 2,400 cr.",
+ "interest": [
+  0,
+  0,
+  0
+ ],
+ "_interestWhy": "No borrowings (zero-debt company, Q1FY27 deck).",
+ "taxRate": [
+  8,
+  8,
+  8
+ ],
+ "_taxWhy": "8.4% of profit before tax in FY26, 10.4% in FY25, 8.9% in FY24 (life insurers pay 14.56% on the shareholders' surplus; part of investment income is tax-free).",
+ "payout": [
+  10,
+  10,
+  10
+ ],
+ "_payoutWhy": "Dividend about 11% of EPS in FY25 and FY26 (about Rs2.7 a share; Screener, re-aligned in SBILIFE.patch.js).",
+ "otherTreasury": {
+  "base": -471177,
+  "_why": "Moves policyholders' funds and other liabilities (Rs4,80,960 cr at Mar-26) less other assets excluding cash (Rs9,783 cr) out of working capital (MFSL/BAJAJHLDNG precedent): policy liabilities are matched by the Rs4,86,367 cr of investments, so the engine's treasury becomes net assets (about Rs18,400 cr, close to the Rs19,086 cr net worth less fixed assets) and forecast cash flow is not driven by revenue growth times a -420% working-capital ratio."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The market keeps paying SBI Life's 30-Sep-2026 P/EV (1.99x, rounded to 2.0x): its own P/EV has fallen only 27% against its median, against 41-46% for HDFC Life and ICICI Pru Life, and the bull case says that gap is earned (low costs, SBI distribution, operating RoEV near 20%). EV grows 19% a year (FY26 operating RoEV) from Sep-26 to Jun-2027.",
+   "segments": {
+    "life": {
+     "growthDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "SBI Life de-rates as far as HDFC Life has (-45.5% against its own median: 1.50x) and EV grows only 12% a year from Sep-26 to Jun-2027 as expense-of-management caps or a curb on bank-led selling squeeze new-business value.",
+   "segments": {
+    "life": {
+     "growthDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Embedded value at 30-Sep-2026 (₹87,349 cr) at 1.55x",
+    "adj": {
+     "base": 135391,
+     "bull": 174698,
+     "bear": 131023.5
+    },
+    "metricLabel": "EV Rs87,349 cr x 1.55x (base; bull 2.0x, bear 1.5x)",
+    "note": "Latest EV published by 28-Oct-2026 (H1FY27 release, 27/28-Oct-2026)."
+   },
+   {
+    "name": "EV growth to 30-Jun-2027 at 1.55x",
+    "adj": {
+     "base": 16919.3,
+     "bull": 24345.6,
+     "bear": 11623.5
+    },
+    "metricLabel": "17% a year for 0.75 year from Sep-26 (bull 19%, bear 12%) x the same multiple",
+    "note": "The EV the market will know at our 12-month target date (HDFCLIFE life-set note; MFSL precedent)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "P/EV on Jun-27E embedded value",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Every broker that discloses a method values SBI Life on embedded value (P/EV, or appraisal value that works out to 1.9-2.0x FY28E EV); our multiple is derived by the house rule."
+    }
+   ]
+  }
+ },
+ "_q2Why": "Q2FY27 update (28-Oct-2026): the Sep-26 embedded value (Rs87,349 cr, H1FY27 release of 27/28-Oct-2026) replaces Jun-26 (Rs85,290 cr) as the base. EV rose only 2.4% in the quarter (our 17%-a-year path implied ~4.0%): operating RoEV was 18.8% (H1, annualised) but bond and equity moves took the rest. We keep 17% EV growth (operating RoEV ~18-19% less dividends and a normal market allowance) and roll it for the 0.75 year from Sep-26 to Jun-27: Jun-27E EV Rs98,265 cr (was Rs99,789 cr). Method (P/EV on Jun-27E EV) and the 1.55x multiple are unchanged: the quarter does not change the P/EV history or the peers' de-rating the multiple is derived from."
+}

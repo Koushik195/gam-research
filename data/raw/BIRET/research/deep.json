@@ -1,0 +1,35 @@
+{
+  "asOf": "2026-09-30",
+  "street": {
+    "coverage": "Fifteen houses are listed as covering BIRET in the company's Q1FY27 presentation (page 31), but we could verify only two calls standing on 30-Sep-2026: BOBCAPS (BUY, Rs402, 12-Aug-2026, full note read) and Jefferies (Buy, Rs392, 13-Aug-2026, seen only on an aggregator's list of analyst actions). Older calls (Geojit Rs337, Aug-2025; ICICI Securities Rs279, May-2023) are more than a year old and not counted.",
+    "method": "BOBCAPS values REITs on a multiple of DPU (price / distribution per unit), set from the link between DPU growth and the multiple: 15.4x on forward DPU (Rs402 / 15.4 = Rs26.1, between its FY28E Rs25.07 and FY29E Rs27.17, i.e. about Sep-28E), a 6.5% distribution yield. Jefferies' method is not known to us. A DPU multiple (or its inverse, a distribution yield) is the street's way of pricing Indian office REITs, and the GAM Research REIT rule uses the same yardstick.",
+    "rows": [
+      ["BOBCAPS", "BUY", 402, "Price / DPU", "15.4x", "Sep-28E (fwd DPU)", "Q1 DPU Rs5.60 missed its estimate by 3.3% (occupancy, in-place rents); 33% more leasable area, lease-up and the BKC deal drive ~8.3% DPU CAGR FY27-29E (FY27E Rs23.17, FY28E Rs25.07, FY29E Rs27.17)", "2026-08-12", "https://www.barodaetrade.com/Reports/BIRET-Q1FY27ResultReview12Aug26-Research.pdf"],
+      ["Jefferies", "Buy", 392, null, null, null, "Rating maintained after Q1FY27; method and forecasts not seen", "2026-08-13", "https://stockanalysis.com/quote/nse/BIRET/forecast/"]
+    ],
+    "older": [
+      ["BOBCAPS", "BUY", 382, "Price / DPU", "15.5x", "FY28E", "2026-05-12", "https://www.barodaetrade.com/Reports/BIRET-Q4FY26ResultReview12May26-Research.pdf"],
+      ["BOBCAPS", "BUY", 416, "Price / DPU", "16.5x", "5-8 quarters forward", "2026-01-30", "https://barodaetrade.com/Reports/BIRET-Q3FY26ResultReview30Jan26-Research.pdf"],
+      ["Geojit BNP Paribas", "Accumulate", 337, null, null, null, "2025-08-21", "https://trendlyne.com/research-reports/stock/414152/BIRET/brookfield-india-real-estate-trust"],
+      ["ICICI Securities", "Accumulate", 279, null, null, null, "2023-05-22", "https://trendlyne.com/research-reports/stock/414152/BIRET/brookfield-india-real-estate-trust"]
+    ],
+    "median": 397, "low": 392, "high": 402, "n": 2,
+    "consensusDpu": { "FY26": 21.1, "FY27E": 23.5, "FY28E": 25.4, "src": "Bloomberg consensus quoted in the BOBCAPS note of 12-Aug-2026", "published": "2026-08-12" },
+    "consensusTp": { "value": 368.2, "low": 312, "high": 403, "asOf": "2026-07-31", "src": "StockAnalysis (S&P Global) forecast page, as captured in a search-engine snippet; the live page now shows later data, so treat as indicative only" }
+  },
+  "peers": "see BIRET.mult.js and research/reitset.json (built from the peer DPU file)",
+  "gaps": [
+    "Exact listing day and IPO price: not in the documents we could reach (NSE archives and BSE refuse our requests); the trust listed in FY21 (company: 'five years since listing' at the 12-May-2026 call).",
+    "NSE close on 30-Sep-2026: REIT units trade in NSE's RR series, which our NSE close file does not hold; we use the BSE close (Rs336.38).",
+    "Jun-2026 unitholding pattern: BSE and NSE refuse our requests; only the presentation's post-QIP split of the Brookfield group (19.4%) is used.",
+    "Jefferies' method, multiple and DPU forecasts (note not seen). Morgan Stanley was Equal-weight (Rs340) before a downgrade reported after our as-of date; the date of its Rs340 call is unknown, so it is not in the table.",
+    "Kotak, JM Financial, MOFSL and YES Securities calls appear only on an undated blog with inconsistent prices; not used.",
+    "No DPU or NDCF guidance for FY27 from management.",
+    "The tax-regime change for SPVs (no MAT, lower rate): the bill passed the Lok Sabha on 6-Aug-2026 (results note 19); we could not verify whether it was enacted by 30-Sep-2026. Not in our forecasts.",
+    "BKC acquisition (50% of Rs17,000 mn) not in our forecasts: unitholder approval and closing were pending on 30-Sep-2026."
+  ],
+  "conflicts": [
+    "BOBCAPS' Q1FY27 note says its target rose 'from Rs347' and the multiple 'from 15.2x', but its May-2026 note had Rs382 and 15.5x. We use the August note's Rs402 and 15.4x, which are stated consistently in it.",
+    "BOBCAPS' DPU history (FY25 Rs19.3) rounds the company's Rs19.25; we use the company's figure."
+  ]
+}

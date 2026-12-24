@@ -34,6 +34,14 @@ if (asOf) {
   // Month-name dates after the as-of month are listed for review (forward guidance is allowed).
   if (monthHits.length) console.warn(`${SYM}: ${monthHits.length} later month-dates to review with: node tools/lookahead.js ${SYM} ${asOf}`);
 }
+// The update note is the record: the model being published must give the note's own target, bull and bear.
+// (Added 24-Dec-2026: author scripts without an as-of check re-ran valuation helpers inside this tool and
+// published targets that differed from the notes, e.g. TMPV 315 vs 310, TDPOWERSYS 370 vs 380.)
+if (arg('update') && !rest.includes('--allow-note-mismatch')) {
+  const note = JSON.parse(fs.readFileSync(path.join(path.dirname(af), arg('update')), 'utf8')), d = M.forecast?.dcf || {};
+  const off = ['tp', 'bull', 'bear'].filter(k => note[k] != null && d[k] !== note[k]);
+  if (off.length) { console.error(`${SYM}: the model gives ${off.map(k => `${k} ${d[k]}`).join(', ')} but ${arg('update')} says ${off.map(k => `${k} ${note[k]}`).join(', ')}. Not published: check what the author script changed.`); process.exit(1); }
+}
 const ev = publish(M, { type: arg('type'), date: asOf, rating: arg('rating'), reason: arg('reason'), note: arg('note'), updateFile: arg('update'), basisQuarter: arg('basis') });
 const M2 = writeModel(SYM); // rebuild so the model carries the new history and published rating
 console.log(`${SYM} ${ev.type} ${ev.date}: ${ev.rating} (rule ${ev.ruleRating}), target ₹${ev.tp} vs ₹${ev.price} on ${ev.priceDate} = ${ev.upside}% upside; basis ${ev.basisQuarter}; change: ${ev.change.rating}${ev.change.from ? ` from ${ev.change.from} ₹${ev.change.tpFrom}` : ''}`);

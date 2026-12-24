@@ -1,0 +1,160 @@
+{
+  "asOf": "2026-09-30",
+  "street": {
+    "coverage": "Thin. Only three brokerages had a standing rating in LSEG's data on 8-Sep-2026, two of them 'hold', with a median target of ₹165.5 (Reuters, 08-Sep-2026). The one dated call we could identify is J.P. Morgan's downgrade on 13-May-2026, to neutral from overweight, target cut to ₹175 from ₹250 (Reuters). We found no full broker note on New India Assurance published between April and September 2026 that discloses its valuation method.",
+    "method": "Data vendors and the exchanges quote New India on price to reported book (P/B about 1.0x, Reuters/LSEG) and forward P/E (15.1x on LSEG's 12-month-forward estimate, 08-Sep-2026). Older broker practice for PSU insurers (P/B including unrealised gains on equities) could not be verified from a dated source; we show that form as a sensitivity.",
+    "brokers": [
+      {
+        "broker": "J.P. Morgan",
+        "rating": "Neutral (from Overweight)",
+        "target": 175,
+        "prevTarget": 250,
+        "date": "2026-05-13",
+        "method": "n.d.",
+        "thesis": "Downgrade after FY26 results; stock fell 2.1% to Rs156.29 that day",
+        "src": "https://zerodha.com/markets/stocks/NSE/NIACL/ (Reuters item 13-May-2026)",
+        "published": "2026-05-13",
+        "sourceType": "press summary"
+      }
+    ],
+    "consensus": {
+      "brokers": 3,
+      "holds": 2,
+      "medianTarget": 165.5,
+      "forwardPe": 15.13,
+      "industryMedianPe": 26.8,
+      "date": "2026-09-08",
+      "src": "https://zerodha.com/markets/stocks/NSE/NIACL/ (Reuters item 08-Sep-2026, citing LSEG data)",
+      "published": "2026-09-08"
+    },
+    "median": 165.5,
+    "stale": [
+      {
+        "broker": "Haitong",
+        "rating": "Underperform",
+        "target": 156,
+        "date": "2023-12-07",
+        "note": "Raised from Rs110; 'valuations unjustified' (Reuters). Not counted: no later update found."
+      }
+    ]
+  },
+  "peers": {
+    "note": "Non-life set as written by STARHEALTH (top of tools/authoring/STARHEALTH.ctx.js): ICICIGI, STARHEALTH, NIACL, GICRE, GODIGIT, NIVABUPA; each report excludes itself. On P/B over NIACL's window (1-Apr-2021 to 30-Sep-2026) only ICICIGI and GICRE have a full history; STARHEALTH (listed Dec-2021), GODIGIT (May-2024) and NIVABUPA (Nov-2024) are too recent. Thin-peer rule: widened to the listed life insurers on P/B (HDFCLIFE, SBILIFE, ICICILIFE), as the note prescribes; LICI (listed May-2022) is a sensitivity row. P/E cross-check: ICICIGI and GICRE only (the life insurers had P/E above 100x inside the window).",
+    "pbSet": [
+      "ICICIGI",
+      "GICRE",
+      "HDFCLIFE",
+      "SBILIFE",
+      "ICICILIFE"
+    ],
+    "peSet": [
+      "ICICIGI",
+      "GICRE"
+    ],
+    "tableSet": [
+      "ICICIGI",
+      "GICRE",
+      "STARHEALTH",
+      "GODIGIT",
+      "NIVABUPA"
+    ],
+    "difference": "STARHEALTH's note says NIACL/GICRE brokers add unrealised gains to book. We found no dated broker note that shows this, and data vendors quote P/B on reported book, so our primary uses reported book (net worth excluding the fair value change account) and the adjusted-book form is a sensitivity row (it gives a similar value, Rs125 vs Rs130)."
+  },
+  "ownership": {
+    "jun26": {
+      "promoters": 85.44,
+      "fii": 1.02,
+      "dii": 11.17,
+      "public": 2.36,
+      "holders": 166768
+    },
+    "src": "Shareholding pattern at 30-Jun-2026 via Screener.in",
+    "trend": "Government 85.44% unchanged since listing (Nov-2017 IPO); FIIs about 1%; DIIs about 11% (LIC is the largest, per filings)."
+  },
+  "industry": {
+    "fy26": {
+      "industryGdpi": 336123,
+      "growth": 9.3,
+      "src": "FY26 deck slide 13; call 14-May-2026",
+      "published": "2026-05-19"
+    },
+    "fy25": {
+      "industryGdpi": 307659,
+      "growth": 6.21,
+      "src": "FY25 deck slide 12",
+      "published": "2025-05-14"
+    },
+    "q1fy27": {
+      "growth": 10.9,
+      "propertyPremium": -27.8,
+      "src": "Q1FY27 deck slides 4, 12",
+      "published": "2026-07-24"
+    },
+    "fy26Share": {
+      "Fire": [
+        27524,
+        4834
+      ],
+      "Marine": [
+        5820,
+        1034
+      ],
+      "Motor": [
+        108216,
+        10728
+      ],
+      "Health & PA": [
+        148748,
+        22201
+      ],
+      "Crop": [
+        19216,
+        0
+      ],
+      "Others": [
+        26599,
+        4025
+      ]
+    },
+    "q1Share": {
+      "Fire": [
+        8110,
+        1408
+      ],
+      "Marine": [
+        2321,
+        399
+      ],
+      "Motor": [
+        26426,
+        2724
+      ],
+      "Health & PA": [
+        43496,
+        6927
+      ],
+      "Crop": [
+        106.5,
+        0
+      ],
+      "Others": [
+        7459,
+        1244
+      ]
+    }
+  },
+  "conflicts": [
+    "FY26 deck slide 9 labels FY25 net worth 21,406 and FVCA 21,884; the audited FY26 balance sheet gives net worth 21,884 and FVCA 21,406 (labels swapped). We use the balance sheet.",
+    "FY25 deck slide 9 shows net worth 21,538 (FY25) and 20,827 (FY24); audited balance sheets give 21,884 and 21,135. We use the balance sheets.",
+    "Screener's standalone 'Reserves' include the shareholders' FVCA (FY26: 26,694 = 22,795 + 3,899); its book value (and P/B) is therefore higher than the company's net worth. Patched (NIACL.patch.js).",
+    "Primer and some sites describe the investment book as ~Rs71,000 cr; the company's AUM at market value is Rs96,652 cr (FY26) and Rs99,980 cr (Jun-26). We use company figures."
+  ],
+  "gaps": [
+    "No full broker note (Apr-Sep 2026) found: Kotak, ICICI Securities, HDFC Securities (asked questions on the May-2026 call), Motilal Oswal, Nuvama and J.P. Morgan reports not available; method of the three LSEG-counted brokers unknown.",
+    "No Q1FY27 earnings-call transcript was filed with the presentation (Screener lists only the deck for Jul-2026).",
+    "NSE stake: carrying cost not found; IPO price not set by 30-Sep-2026; value shown only as a range from press reports of NSE's targeted valuation.",
+    "Exact MPS compliance deadline applicable to New India (Business Standard article of 25-Jun-2025 is paywalled); no OFS announced by 30-Sep-2026.",
+    "Segment-level combined ratios (expense allocation by line) are not disclosed; only GWP and incurred claims ratios by line.",
+    "Shareholders' FVCA for FY15-FY19 not sourced; those years are dropped from the model."
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-09-30",
+ "asOf": "2026-11-16",
  "_note": "GAM Research forecast drivers for Tata Motors Passenger Vehicles (consolidated, Rs crore). Three segments on the company's own EBITDA definition (includes grant income such as PLI and JLR R&D credits): JLR (revenue built in GBP x INR/GBP in `jlrBuild`), Tata Passenger Vehicles (India PV + EV; volume x realisation in `pvBuild`) and Others (Tata Technologies + unallocated). `unallocated` removes grant income from EBITDA so that model EBITDA is on Screener's basis (grants sit in Screener's other income, and are added back in `otherIncome`). Base year FY26 is distorted (JLR cyber attack; Rs82,616 cr demerger gain in profit), so growth rates off FY26 are not meaningful. Net profit is on the owners' basis (TMPV.patch.js). Valued on a sum of the parts as the street does: JLR and India PV on EV/EBITDA (Sep-28E), Tata Technologies at market, less net debt at Sep-27E and minority claims; multiples written by tools/authoring/TMPV.sotp.js.",
  "years": [
   "FY27E",
@@ -14,9 +14,9 @@
    "marginLabel": "EBITDA (company definition)",
    "base": 273303,
    "growth": [
-    19.82,
-    7.06,
-    5.49
+    17.47,
+    6.4,
+    5.64
    ],
    "revPct": [
     100,
@@ -24,16 +24,17 @@
     100
    ],
    "marginPct": [
-    8.8,
-    11,
-    11.8
+    7.8,
+    10.5,
+    11.5
    ],
    "hist": {
     "driver": "jlrRev",
     "revenue": "jlrRev",
     "adjEbitda": "jlrEbitda"
    },
-   "_why": "Revenue = GBP revenue x INR/GBP (jlrBuild). EBITDA margin (Ind AS segment): 14.3% FY25, 6.7% FY26 (cyber), 8.1% Q1FY27 (EBIT 2.8%). Guidance c.4% EBIT for FY27; we assume 3.5% (Q1 2.8%, China 'may get worse before it stabilises', VME 7.1%), i.e. ~8.8% EBITDA with D&A ~5.3% of revenue. FY28E 11.0% (EBIT ~5.7%): four launches (Range Rover Electric and Sport Electric, Range Rover GT, Jaguar Type 01) and the GBP1.7bn cost programme; FY29E 11.8%. Street: Emkay EBIT 4.0%/5.7% FY27/28E."
+   "_why": "Revenue = GBP revenue x INR/GBP (jlrBuild). EBITDA margin (Ind AS segment): 14.3% FY25, 6.7% FY26 (cyber), 8.1% Q1FY27 (EBIT 2.8%). Guidance c.4% EBIT for FY27; we assume 3.5% (Q1 2.8%, China 'may get worse before it stabilises', VME 7.1%), i.e. ~8.8% EBITDA with D&A ~5.3% of revenue. FY28E 11.0% (EBIT ~5.7%): four launches (Range Rover Electric and Sport Electric, Range Rover GT, Jaguar Type 01) and the GBP1.7bn cost programme; FY29E 11.8%. Street: Emkay EBIT 4.0%/5.7% FY27/28E.",
+   "_q2Why": "Q2FY27 (16-Nov-2026): JLR EBIT 1.1% (EBITDA 6.6%), H1 2.0%; FY27 EBIT guidance cut from c.4% to 2-3% and FCF from breakeven to c.-GBP1.25bn (China weaker, VME 8.2%, adverse mix). Revenue GBP5.89bn in Q2, H1 GBP11.87bn: FY27E GBP25.5bn -> 25.0bn (H2 +10% on H1 as Range Rover Electric/Sport Electric and Type 01 deliveries start early 2027). EBITDA margin FY27E 8.8% -> 7.8% (EBIT ~2.5%, mid-guidance), FY28E 11.0% -> 10.5% (management: double-digit EBITDA in FY28; ~GBP400m/yr from ~4,000 redundancies offsets a later EV ramp), FY29E 11.8% -> 11.5%. GBP revenue FY28E 26.6bn (+6.4%), FY29E 28.1bn. INR/GBP kept at 128.4 (Q2 implied ~127.7)."
   },
   {
    "key": "pv",
@@ -42,7 +43,7 @@
    "marginLabel": "EBITDA incl. PLI",
    "base": 58465,
    "growth": [
-    27.2,
+    30.8,
     15.36,
     14.33
    ],
@@ -52,16 +53,17 @@
     100
    ],
    "marginPct": [
-    5.8,
-    7,
-    6
+    4.8,
+    6.5,
+    5.8
    ],
    "hist": {
     "driver": "pvRev",
     "revenue": "pvRev",
     "adjEbitda": "pvEbitda"
    },
-   "_why": "Revenue = wholesales x realisation (pvBuild). EBITDA incl. PLI: 6.9% FY25 and FY26 (5.0% ex PLI in FY26), 4.3% Q1FY27 after a 4.5% commodity hit, Q2 guided flat. FY27E 5.8% (H2 step-up from PLI on new models, price rises, cost cuts), FY28E 7.0%, FY29E 6.0% because PLI (~2.3% of revenue) ends after FY28 and cost cuts only partly replace it. Management: 8% EBITDA by FY29, 10% by FY31; JM Financial FY27E 6.8%."
+   "_why": "Revenue = wholesales x realisation (pvBuild). EBITDA incl. PLI: 6.9% FY25 and FY26 (5.0% ex PLI in FY26), 4.3% Q1FY27 after a 4.5% commodity hit, Q2 guided flat. FY27E 5.8% (H2 step-up from PLI on new models, price rises, cost cuts), FY28E 7.0%, FY29E 6.0% because PLI (~2.3% of revenue) ends after FY28 and cost cuts only partly replace it. Management: 8% EBITDA by FY29, 10% by FY31; JM Financial FY27E 6.8%.",
+   "_q2Why": "Q2FY27: wholesales 201,723 (+40%; EV 47,150, +90%, 23% mix), revenue Rs20,423 cr (+51%), EBITDA 4.0% incl. PLI (Q1 4.3%): commodity costs (steel, rubber, copper) elevated into Q3, plateau in Q4; price rises have recovered ~40% so far; PLI ~Rs550 cr a quarter from Q2. Units kept at +20% (H1 384k). Realisation +6% -> +9% (H1 ~Rs10.0 lakh a unit on EV mix and Sierra, vs FY26 9.11). EBITDA margin FY27E 5.8% -> 4.8% (H2 ~5.5%), FY28E 7.0% -> 6.5%, FY29E 6.0% -> 5.8% (PLI ends)."
   },
   {
    "key": "oth",
@@ -100,16 +102,17 @@
    "fx": 119.29
   },
   "revGbp": [
-   25500,
-   27300,
-   28800
+   25000,
+   26600,
+   28100
   ],
   "fx": [
    128.42,
    128.42,
    128.42
   ],
-  "_why": "GBP revenue FY27E GBP25.5bn vs guidance ~GBP26bn (Q1 GBP5.97bn, -9.6%; new EVs add little before H2), FY28E +7% (launches), FY29E +5.5%. INR/GBP held at the Q1FY27 segment rate (Rs76,705 cr / GBP5,973m = 128.4; FY26 average 119.3), so ~7.6 points of FY27E INR growth is currency."
+  "_why": "GBP revenue FY27E GBP25.5bn vs guidance ~GBP26bn (Q1 GBP5.97bn, -9.6%; new EVs add little before H2), FY28E +7% (launches), FY29E +5.5%. INR/GBP held at the Q1FY27 segment rate (Rs76,705 cr / GBP5,973m = 128.4; FY26 average 119.3), so ~7.6 points of FY27E INR growth is currency.",
+  "_q2Why": "GBP revenue cut to 25.0 / 26.6 / 28.1bn (was 25.5 / 27.3 / 28.8bn): see the JLR segment note."
  },
  "pvBuild": {
   "base": {
@@ -123,7 +126,7 @@
    11
   ],
   "realisationGrowth": [
-   6,
+   9,
    3,
    3
   ],
@@ -143,7 +146,7 @@
  ],
  "_esopWhy": "Share-based pay is inside employee costs in the segment EBITDA; not separated (zero here).",
  "capex": [
-  42000,
+  39000,
   41500,
   41000
  ],
@@ -273,12 +276,13 @@
    {
     "name": "Tata Technologies (53.35% at market)",
     "adj": {
-     "base": 15328,
-     "bull": 15328,
-     "bear": 15328
+     "base": 14399,
+     "bull": 14399,
+     "bear": 14399
     },
-    "metricLabel": "53.35% x 40.61 cr shares x Rs707.5 (30-Sep-2026 close)",
-    "note": "Listed subsidiary at the as-of market price; no holding discount (street uses 20%: sensitivity)."
+    "metricLabel": "53.35% x 40.61 cr shares x Rs664.6 (16-Nov-2026 close)",
+    "note": "Listed subsidiary at the as-of market price; no holding discount (street uses 20%: sensitivity).",
+    "_q2Why": "Marked to the 16-Nov-2026 close (was Rs707.5 on 30-Sep-2026)."
    },
    {
     "name": "Less: minority claims outside Tata Technologies",
@@ -300,6 +304,16 @@
     ],
     "metricLabel": "Borrowings incl. leases less cash, liquid funds and investments at book (China JV, associates), half Mar-27E + half Mar-28E",
     "note": "Engine treasury (Screener basis): includes Rs7.7K cr of equity-accounted and other investments at book, as the street's '1x book' line."
+   },
+   {
+    "name": "Less: FY27 cash outflow not in the model (working capital, restructuring)",
+    "adj": {
+     "base": -15000,
+     "bull": -15000,
+     "bear": -15000
+    },
+    "metricLabel": "Management FY27-end net debt ~Rs47K cr less the model path (~Rs32K cr on the company basis)",
+    "note": "New at Q2FY27. The engine holds working capital at -21.5% of sales, so FY27E revenue growth releases ~Rs14K cr of cash; in fact H1FY27 had a JLR working-capital and accruals outflow of GBP724m, redundancy cash (GBP295m charge) and consolidated FCF of c.-Rs19K cr. Management guides net debt ~Rs51K cr at Sep-26 falling to ~Rs47K cr at Mar-27 (Q2 call, 13-Nov-2026). We deduct the ~Rs15K cr gap rather than change the structural working-capital ratio (negative working capital still grows with sales from FY28)."
    }
   ],
   "blend": {
@@ -339,5 +353,7 @@
     }
    ]
   }
- }
+ },
+ "_capexQ2Why": "FY27E Rs42,000 -> 39,000 cr: JLR cut FY27 investment to ~GBP3.4bn from GBP3.7bn (Q2 presentation), ~GBP0.3bn x 128 less the expensed share.",
+ "_q2Note": "Q2FY27 results update (16-Nov-2026): JLR and India PV margins cut, JLR revenue cut, India realisation raised, capex trimmed, Tata Technologies marked to market. Method (SOTP) and multiples (JLR 2x, India PV 12x Sep-28E EV/EBITDA) unchanged: the quarter cuts earnings, not the evidence behind the multiples. Estimates exclude exceptional items (Q2: Rs6,738 cr restructuring and impairment)."
 }

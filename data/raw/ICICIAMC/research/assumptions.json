@@ -1,0 +1,164 @@
+{
+ "asOf": "2026-10-13",
+ "_note": "ICICI Prudential AMC, standalone (no subsidiaries; AR FY26). Screener basis after ICICIAMC.patch.js: revenue = revenue from operations (management fees from ICICI Prudential Mutual Fund, PMS/AIF fees and offshore advisory fees); other income = treasury income on the company's own investments plus small items; EBITDA = revenue less fees and commission, employee and other expenses (before depreciation and lease finance cost). EPS on 49.43 cr shares (after the 2025 split and 1.8-for-1 bonus; earlier years restated by the patch). FY26 is as published in the AR (the Q1FY27 deck restates it for the ICICI Venture AIF rights, revenue +1.5%, PAT +0.4%). Q1FY27 is the last reported quarter. Forecasts carry no exceptional items.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueBuild": {
+  "_note": "Revenue = mutual-fund average AUM (AAAUM, Rs bn) x revenue yield (revenue from operations incl. PMS/AIF and advisory fees / MF AAAUM, bps). ICICIAMC.ctx1.js checks AAAUM x yield against the model revenue (revenueGrowth below, applied to FY26 revenue of Rs5,764.6 cr) within 0.5%.",
+  "baseFy26": {
+   "aaumBn": 10348,
+   "yieldBps": 55.7
+  },
+  "aaumGrowthPct": [
+   12.83,
+   15,
+   14
+  ],
+  "yieldBps": [
+   56.9,
+   56.1,
+   55.4
+  ],
+  "_why": "AAAUM: FY26 Rs10,348 bn (+23.9%; MOSL 13-Jul-2026 p.7). Q1FY27 MF QAAUM Rs11,172 bn, +18.3% YoY and +1.1% QoQ (deck p.12): equity +19.8%, equity hybrid +24.8%, passives +36.5%, debt +2.0% (institutional redemptions), against the industry's +15.4% (Rs83.28 trn). Market share 13.4% (13.54% Mar-26, 12.33% Jun-23; AMFI via Nippon's analyst-day deck p.5): ICICI is still gaining share in active equity. FY27E +13% (Rs11,693 bn): Q1 at Rs11,172 bn, then ~2.5-3% a quarter; MOSL has the same Rs11,693 bn. FY28E +15% and FY29E +14%: with the industry (~15%), as equity share gains offset slower debt and low-fee passive growth; MOSL has +17.3% in FY28E. Yield: FY26 55.7 bps (Rs5,764.6 cr on Rs10,348 bn); Q1FY27 56.0 bps (our arithmetic on QAAUM); gross yields equity 66, debt 32, liquid and passive 12 bps (call). We take 55.5 bps in FY27E and -0.7 bp a year after (telescopic TER as funds grow, more passives); PL builds in a 2 bp fall in equity yields over FY26-28E.",
+  "_q2Why": "Q2FY27 (13-Oct-2026): MF QAAUM Rs11,610 bn (+14.4% YoY, +3.9% QoQ; market share 13.3%); revenue Rs1,674 cr = 57.7 bps on QAAUM (Q1 56.0), equity yield 67 bps for H1 (call: 66 at Q1) and alternates net yield ~96 bps. H2 AAUM +2% a quarter (equity markets fell in September-October, redemptions \"slightly higher\", call) gives FY27E AAAUM Rs11,676 bn (+12.8%, was +13%); FY28-29E unchanged at +15% / +14%. Yield raised 1.3-1.4 bps (FY27E 56.9: H1 actual 56.9, H2 ~57; then -0.8 / -0.7 bp a year as before)."
+ },
+ "revenueGrowth": [
+  15.25,
+  13.38,
+  12.58
+ ],
+ "_revenueWhy": "From the AUM x yield build above: Rs6,490 / 7,369 / 8,293 cr. Street FY27E: MOSL Rs6,492 cr, PL Rs6,192 cr (net of fees), Emkay Rs6,794 cr (restated base); FY28E MOSL Rs7,542 cr, Emkay Rs7,821 cr. Ours is close to MOSL in FY27E and ~2% below it in FY28E (AUM +15% vs +17%).",
+ "ebitdaMargin": [
+  72.6,
+  73,
+  73.2
+ ],
+ "_marginWhy": "Screener basis (revenue less fees and commission, employee and other expenses). FY26 74.5%, FY25 71.3%, Q1FY27 72.4% (Q4FY26 75.7% had a one-off reversal of employee provisions). Guidance (Q1FY27 call): employee cost ~Rs200 cr a quarter incl. ESOP (Rs64-68 cr in FY27) is the base. FY27E opex ~Rs1,762 cr: employees Rs812 cr (Q1 Rs204 cr x4), other expenses Rs440 cr (+6%; Q1 Rs104 cr), fees and commission Rs510 cr (paid to PMS/AIF distributors, growing with alternates; Q1 Rs124 cr). FY28-29E: employees +10%, other +9%, fees +18% a year: 73.2% / 73.4%. MOSL 72.3% / 72.5%; Emkay 73.5% / 73.7%.",
+ "capex": [
+  170,
+  180,
+  190
+ ],
+ "_capexWhy": "FY26 Rs149 cr, FY25 Rs478 cr (office premises), FY24 Rs115 cr (MOSL cash flow p.8); MOSL FY27E Rs172 cr. Rs170-190 cr a year (technology, offices).",
+ "depRateOnGrossBlock": 11,
+ "_depWhy": "Depreciation Rs105.5 cr in FY26 (AR note 25: PP&E Rs35.3 cr, intangibles Rs31.7 cr, right-of-use Rs38.5 cr); Q1FY27 Rs28.1 cr (+10.8% YoY). The rate gives ~Rs116 cr in FY27E (MOSL Rs123 cr), rising with capex.",
+ "treasuryYield": [
+  8.65,
+  7.5,
+  7.5
+ ],
+ "_treasuryWhy": "Treasury = cash + investments (Screener investments Rs3,857 cr plus cash ~Rs148 cr at Mar-2026, ~Rs4,004 cr, MOSL p.7; deck investments Rs4,225 cr at Jun-2026: 72.9% mutual funds, 23.5% AIF/equity/REIT, 3.6% bonds; ~50% seed capital). Income is fair-value gains and interest (AR note 22: interest Rs53.3 cr, realised gains Rs83.9 cr, unrealised Rs96.3 cr in FY26). Other income / average book: FY23 6.8%, FY24 14.7%, FY25 9.6%, FY26 6.5% (Q4FY26 -Rs89.9 cr). FY27E: Q1 actual Rs180.8 cr plus ~Rs75 cr a quarter (~7.5% a year) = ~Rs405 cr, ~10% of the opening book. FY28-29E 7.5%. MOSL has Rs481 / 537 cr.",
+ "otherIncome": [
+  2,
+  2,
+  2
+ ],
+ "_otherIncomeWhy": "Non-treasury items in AR FY26 note 22: miscellaneous income Rs1.8 cr. Rs2 cr a year.",
+ "interest": [
+  19,
+  20,
+  21
+ ],
+ "_interestLabel": "Finance cost (lease interest)",
+ "_interestWhy": "Lease interest only (AR note 23: Rs17.8 cr in FY26). Q1FY27 Rs4.7 cr.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "FY26 25.2%, FY25 25.0%, Q1FY27 24.7%; 25% as MOSL and Emkay.",
+ "payout": [
+  80,
+  80,
+  80
+ ],
+ "_payoutWhy": "FY26 81.0% (Rs54.0 a share incl. the Rs12.4 final; AR p.30), FY25 81.2%, FY24 76.0%, FY23 84.4%. 80% as MOSL; no buyback.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 70,
+  "fadeCapexPctTo": 2.5,
+  "depPctOfSales": 1.8,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A debt-free fee business whose revenue moves with equity markets: 0.9 (Ke 11.9%), as HDFCAMC, NAM-INDIA and ABSLAMC.",
+  "_tgWhy": "Long-run nominal growth of financial savings (~10%) less fee compression: 6%, as the other AMC reports.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~12.5% (FY29E) to 8% over 15 years as yields keep falling.",
+  "_fadeMarginWhy": "EBITDA margin eases from 73.4% to 70%: more low-fee passives and alternates (whose distributor fees run through the P&L), and regulators' steady cuts to expense ratios.",
+  "_fadeCapexWhy": "Capex ~2.5% and depreciation ~1.8% of revenue (FY26 2.6% and 1.8%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Equity markets and SIPs stay strong and ICICI keeps gaining active-equity share; alternates (PMS, AIFs, ICICI Venture) scale and yields hold: revenue growth 4 points a year above our base and margin 1 point higher, on the bull multiple.",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 1
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Equity markets fall, SIP stoppages rise and SEBI cuts expense ratios again; hybrid and equity flows slow and costs keep rising: revenue growth 6 points a year below our base and margin 3 points lower, on the bear multiple.",
+   "revenueGrowthDelta": -6,
+   "marginDelta": -3,
+   "fadeMarginTo": 66
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 34,
+      "bull": 35,
+      "bear": 33.5
+     },
+     "why": "Street method (P/E on FY28E / Sep-28E). Multiple derived by ICICIAMC.ctx2.js and synced by ICICIAMC.val.js: listed 19-Dec-2025, so under the recently-listed rule the window starts 19-Jun-2026 (six months after listing) and is only ~3.5 months (72 daily closes). Own one-year-forward P/E median over it (every daily close; FY28E EPS throughout) 36.98x x the AMC set's trailing P/E move over the same window (-8.2%: median of HDFC AMC -11.2%, Nippon -10.1%, UTI -2.3%, ABSL -6.3%) = 33.95x, nearest half-turn 34x. Bull / bear: own 75th / 25th percentile x the same move (35x / 33.5x; narrow because the window is short). Reported EPS incl. treasury income; core P/E is a sensitivity row."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 26,
+      "bull": 26.5,
+      "bear": 25.5
+     },
+     "why": "Cross-check: own forward EV/EBITDA median since 19-Jun-2026 (28.0x) x the AMC set's EV/EBITDA move over the same window (-8.1%) = 25.8x, nearest half-turn 26x; plus investments and cash."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at Ke 11.9% (beta 0.9), 15 years, terminal growth 6%; treasury enters as net cash; a cross-check, not blended."
+    }
+   ]
+  }
+ },
+ "_revenueQ2Why": "From the revised AUM x yield build: Rs6,643 / 7,533 / 8,480 cr (was 6,490 / 7,369 / 8,293): +2.4% / +2.2% / +2.3%, almost all yield.",
+ "_marginQ2Why": "Q2FY27 margin 72.6% (H1 72.5%): fees and commission +30% YoY to Rs133 cr as alternates grow (pass-through distributor fees), employees Rs213 cr (ESOP guidance Rs64-68 cr unchanged). We trim 20 bp a year: the extra yield is partly alternates, whose fees run through the P&L.",
+ "_treasuryQ2Why": "Q2FY27 other income only Rs16.9 cr (mark-to-market loss, call), H1 Rs197.7 cr. FY27E = H1 plus ~Rs75 cr a quarter = ~Rs348 cr (was ~Rs402 cr): 8.65% of the opening book. FY28-29E unchanged at 7.5%."
+}

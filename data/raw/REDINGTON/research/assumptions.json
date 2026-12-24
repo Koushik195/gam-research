@@ -1,0 +1,180 @@
+{
+ "asOf": "2026-11-05",
+ "_note": "GAM Research forecast drivers for Redington, Rs crore, consolidated. FY26 (Mar-2026) is the last reported year; Q1FY27 (Jun-2026, reported 30-Jul-2026) is the last quarter known on 30-Sep-2026. Net profit and EPS are attributable to Redington's shareholders (REDINGTON.patch.js puts Screener's Net Profit on its 'Profit for EPS' basis; outside holders own 50.6% of Arena, Turkey). The engine runs on revenueGrowth and ebitdaMargin; REDINGTON.ctx.js checks that the geography build below reproduces model revenue growth. EBITDA is Screener's (revenue less operating costs; company EBITDA adds some other items: FY26 Rs2,414 cr vs Screener Rs2,348 cr). Forecasts carry no exceptional items (FY25 Paynet sale gain +Rs625.8 cr pre-tax; FY26 Arena trade-name impairment -Rs152.3 cr). 78.18 cr shares.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "_note": "Revenue by market as the company reports it (total income basis, Rs cr): SISA (Singapore, India, South Asia), ROW excluding Arena (Middle East, Africa) and Arena (Turkey). FY26: 65,060 / 47,462 / 6,825 (Arena = global 1,19,347 less the other two; Q4FY26 presentation slide 23). Model revenue growth = the build's total growth applied to Screener's revenue from operations (Rs1,19,162 cr; the gap is other income of Rs185 cr).",
+  "base": {
+   "fy": "FY26",
+   "sisa": 65060,
+   "row": 47462,
+   "arena": 6825
+  },
+  "growth": {
+   "sisa": [
+    44,
+    15,
+    14
+   ],
+   "row": [
+    26,
+    11,
+    10
+   ],
+   "arena": [
+    -38,
+    0,
+    5
+   ]
+  },
+  "_sisaWhy": "FY26 +30%; Q1FY27 +63% (MSG +88% on premium phones and direct-to-retail, ESG +49% with component-shortage price rises, TSG +57% with ~Rs700 cr of India data-centre deals, SSG +42%). FY27E +36%: the Q1 pace fades as FY26's stronger H2 base comes in (SISA grew 24% y/y in Q3FY26 and 48% in Q4FY26; Q3/Q4FY26 presentations); Q2-Q4FY27 at roughly +40% / +35% / +15% gives ~Rs88,200 cr and management warns that ESG unit volumes are flat and premium-phone demand may slow after another quarter of price rises (Q1FY27 call). FY28E +16%, FY29E +14%: price-led ESG growth normalises; SSG (cloud) and TSG (data centres) keep growing faster than the core.",
+  "_rowWhy": "FY26 +17%; Q1FY27 +16% (GCC/Levant +95%, Africa +39%, UAE -3%, Saudi -7% during the West Asia crisis). FY27E +12%, FY28E +11%, FY29E +10%: Middle East recovery 'depends on geopolitical normalisation' (MNCL 31-Jul-2026); SSG in ROW grew 61% in Q1.",
+  "_arenaWhy": "Arena revenue fell from Rs9,097 cr (FY25) to Rs6,825 cr (FY26) and Rs1,172 cr in Q1FY27 (-43% y/y) after the exit from Lira mobility and Paynet. FY27E -40% (the exits annualise), then flat and +5%. Management expects losses to continue this year and is weighing 'strategic choices' (Q1FY27 call).",
+  "_q2Why": "Q2FY27 (4-Nov-2026): company revenue Rs43,002 cr (+48%). ROW ex-Arena +38% and Arena -37% (Q2FY27 call); applied to Q2FY26 bases derived from FY26 (ROW ex-Arena Rs11,629 cr = FY26 less Q1/Q3/Q4; Arena ~Rs2,007 cr) gives ROW ex-Arena ~Rs16,050 cr and Arena ~Rs1,265 cr, so SISA ~Rs25,690 cr (+66%, matching India +67%). H1FY27: SISA Rs46,830 cr, ROW ex-Arena Rs28,700 cr, Arena Rs2,435 cr. H2 assumptions: SISA +45% in Q3 and +15% in Q4 (Q4FY26 grew 48%), ROW ex-Arena +25%, Arena -35%. FY27E SISA +44% (was +36%), ROW +26% (was +12%), Arena -38% (was -40%). FY28E SISA +15% (was +16%: a higher, price-inflated base); ROW and Arena unchanged thereafter."
+ },
+ "revenueGrowth": [
+  32.15,
+  13.08,
+  12.3
+ ],
+ "_revenueWhy": "From the geography build (checked in REDINGTON.ctx.js): FY27E +22.1%, FY28E +13.7%, FY29E +12.3%. MNCL (31-Jul-2026): +24.2% / +17.3% / +15.2%; ICICI Direct (Sep-2026): +25.7% / +19.4%. FY21-26 revenue grew 15.9% a year. We are below the street from FY28 because much of FY27's growth is price (memory and component shortages) that need not repeat.",
+ "ebitdaMargin": [
+  1.97,
+  2,
+  2.05
+ ],
+ "_marginWhy": "Screener basis. FY24 2.25%, FY25 2.17%, FY26 1.97% (large low-margin deals, receivable provisions of Rs219 cr, Arena's EBITDA loss of ~Rs90 cr on company figures); Q1FY27 2.03% (company EBITDA margin 2.15% vs 1.73%; Arena loss narrowed to Rs21 cr; ME freight and provisions lower). FY27E 2.0%: mix shifts to SSG/TSG (higher gross margin) but large data-centre deals and price-led ESG growth dilute the percentage; management: 'the margin compromise will be there, most likely' as long as ROCE holds (Q1FY27 call). FY28E 2.05%, FY29E 2.1% as Arena's losses shrink and SSG grows. MNCL 2.0 / 2.1 / 2.2% (company basis).",
+ "capex": [
+  120,
+  130,
+  140
+ ],
+ "_capexWhy": "FY26 Rs106 cr, FY25 Rs155 cr (company free-cash-flow statement); Q1FY27 Rs36 cr. Warehouses are mostly leased; capex is IT systems, ProConnect equipment and offices.",
+ "depRateOnGrossBlock": 14.5,
+ "_depWhy": "Calibrated so FY27E depreciation is ~Rs215 cr (Q1FY27 Rs51 cr; FY26 Rs206 cr, FY25 Rs218 cr), including right-of-use assets.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Redington runs net debt (Mar-26 borrowings Rs2,842 cr vs cash Rs1,121 cr), so no yield on the engine's treasury line; other income is built explicitly below.",
+ "otherIncome": [
+  195,
+  200,
+  210
+ ],
+ "_otherIncomeWhy": "AR FY26 note 30 (Rs185.1 cr): interest on loans and deposits Rs68.5 cr, interest from dealers (late payments) Rs31.8 cr, interest on tax refunds Rs21.1 cr, short-term investments Rs3.3 cr, other non-operating income Rs60.4 cr (FY25 Rs228.1 cr). Screener's 'normal' other income FY24-26 Rs258 / 220 / 182 cr. Q1FY27 Rs43 cr included interest on a Rs147 cr tax refund. Forecast Rs190 / 195 / 205 cr: deposits of float cash and dealer interest grow with the business; tax-refund interest does not recur (CFO: net it against interest cost, Q1FY27 call).",
+ "interest": [
+  470,
+  520,
+  560
+ ],
+ "_interestLabel": "Finance cost (bank loans, commercial paper, leases; factoring cost sits in other expenses)",
+ "_interestWhy": "FY26 Rs359 cr (company; Screener Rs477 cr includes items it reclassifies), FY25 Rs330 cr; Q1FY27 Rs89 cr, which the CFO called the steady-state quarterly run-rate (Q1FY27 call), with inventory days rising across the industry and market rates firming. FY27E Rs380 cr; FY28-29E rise with working capital (the engine holds working capital at FY26's ~9.3% of revenue, so net debt grows with sales).",
+ "taxRate": [
+  19.5,
+  21.5,
+  23
+ ],
+ "_taxWhy": "This line is tax PLUS minorities as % of PBT (engine workaround, UPL / TATACHEM precedent): net profit is attributable profit. Tax alone: FY26 24.3%, FY25 22.0%, Q1FY27 25.9% (India 25.17%, UAE 9% corporate tax, Arena's losses get little credit). Minorities are negative: outside holders take 50.6% of Arena's losses (Q1FY27: Arena lost Rs64 cr, Redington's share Rs31 cr), so Q1 attributable profit Rs486 cr was 79.5% of PBT (tax + minorities 20.5%). FY27E 23.5%, rising to 24.5% by FY29E as Arena's losses shrink.",
+ "payout": [
+  32,
+  32,
+  32
+ ],
+ "_payoutWhy": "Dividend Rs6.00 a share for FY26 (31% of EPS; Rs6.80 for FY25, 33%; Rs6.20 for FY24, 40%) (AR FY26). The dividend policy targets up to 40%; ICICI Direct models 30%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5.5,
+  "years": 10,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 2.15,
+  "fadeCapexPctTo": 0.1,
+  "depPctOfSales": 0.17,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A thin-margin, working-capital-heavy distributor exposed to the Middle East and Turkey, with modest net debt (D/E 0.39x at Jun-2026): beta 1.0 gives a 12.5% discount rate, which we use as the cost of capital (no separate WACC in the engine).",
+  "_tgWhy": "Technology spending in India, the Middle East and Africa grows faster than GDP, but distribution is mature and vendors can go direct: 5.5% nominal (house range 5-6%).",
+  "_fadeGrowthWhy": "Revenue growth fades from 12.4% (FY29E) to 7% by year 10.",
+  "_fadeMarginWhy": "EBITDA margin drifts to 2.15% (FY21-26 range 1.97-2.9%) as SSG and TSG grow.",
+  "_fadeCapexWhy": "Capex ~0.1% of revenue (FY26 0.09%); depreciation 0.17% (FY26 0.17%). The working-capital build (~9% of each extra rupee of revenue) is what consumes cash."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The AI data-centre build-out in India and cloud (SSG) keep SISA growing 20%+ beyond FY27, the Middle East recovers after the crisis, Arena is sold or restructured and margins edge up with the mix.",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 0.1,
+   "fadeMarginTo": 2.3,
+   "volumeGrowthDelta": 0
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "FY27's price-led boom reverses (channel inventory of 2-3 months unwinds, premium-phone demand slows), the West Asia crisis drags on, receivable provisions rise again and Arena keeps losing money.",
+   "revenueGrowthDelta": -6,
+   "marginDelta": -0.15,
+   "fadeMarginTo": 1.9,
+   "volumeGrowthDelta": 0
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7,
+      "bull": 7.5,
+      "bear": 6
+     },
+     "why": "Primary, as the street values Redington (MNCL 12x Q1FY29E; ICICI Direct 16x FY28E): own one-year-forward P/E median since Apr-2021 (EPS before exceptional items) times the IT set's five-year move (REDINGTON.ctx.js), nearest half-turn."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 4.5,
+      "bull": 5,
+      "bear": 3
+     },
+     "why": "Cross-check: own one-year-forward EV/EBITDA median since Apr-2021 times the same set's EV/EBITDA move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows after the working-capital build support the price: FCFF at a 12.5% cost of capital, terminal growth 5.5%."
+    }
+   ]
+  }
+ },
+ "_revenueQ2Why": "Raised to +32.15% / +13.08% / +12.3% (was +22.1% / +13.7% / +12.4%) from the geography build. H1FY27 revenue grew 41%; Q2 was 20% above the path in our initiation (~Rs35,900 cr) on data-centre large deals (>Rs3,800 cr, ~9% of revenue), price-led PC/phone growth and a 38% rebound in ROW ex-Arena despite the West Asia crisis. Management: H2 positive on year-end budgets, but forward buying may mute seasonality and 'we're going to hit a wall somewhere' (Q2FY27 call, 4-Nov-2026).",
+ "_marginQ2Why": "Cut 3 / 5 / 5 bp (was 2.0 / 2.05 / 2.1%). Q2FY27 Screener EBITDA margin 1.95% (Q1 2.03%; company EBITDA Rs894 cr, 2.08%): large data-centre deals carry thin margins, receivable provisions were Rs213 cr (Rs135 cr in Arena) and Arena's quarterly loss rose to ~Rs70 cr. Opex grew 40% vs revenue 48% (operating leverage), which keeps FY28-29E rising.",
+ "_interestQ2Why": "Raised from Rs380 / 420 / 455 cr. Finance cost was Rs128 cr in Q2FY27 (Q1 Rs89 cr) as working capital funded the growth: Q2 free cash flow -Rs1,871 cr, working capital 35 days (guidance 35-40), leverage 0.5-0.6x (Q2FY27 call). FY27E = H1 Rs217 cr + ~Rs125-130 cr a quarter.",
+ "_taxQ2Why": "Tax plus minorities as % of PBT, cut from 23.5 / 24 / 24.5%. Q2FY27 before the exceptional item: attributable PAT Rs581 cr on PBT ~Rs704 cr = 17.5% (Q1 20.5%), because Arena's larger losses (~Rs70 cr a quarter) are half borne by its outside holders (50.6%). This is a lower charge, not better quality: we assume Arena's losses narrow, so the line climbs back to 23% by FY29E.",
+ "_otherIncomeQ2Why": "Raised Rs5 cr a year: H1FY27 other income before the exceptional item Rs97 cr (Q2 Rs54 cr: Screener -Rs26 cr includes the Rs80 cr Arena impairment)."
+}

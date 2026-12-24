@@ -1,0 +1,168 @@
+{
+ "asOf": "2026-11-09",
+ "_note": "GAM Research forecast drivers for General Insurance Corporation of India (GIC Re), standalone, Indian GAAP, Rs crore. Non-life insurer engine (src/forecast.js projectInsurer): GWP -> NWP (retention) -> NEP (earned ratio) -> underwriting result (loss and expense ratios) + investment income on the investment book -> PBT. Book value is the company's 'net worth including fair value change' (unrealised gains on equities in both the shareholders' and policyholders' fair value change accounts), the basis HSIE values the stock on (GICRE.patch.js).",
+ "type": "insurer",
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "base": {
+  "gwp": 44007,
+  "aum": 168719.6,
+  "netWorth": 84029.6,
+  "pat": 8392,
+  "shares": 175.44,
+  "_why": "FY26: GWP and PAT from the Q1FY27 deck annexure (p.29). Net worth including FVC Rs84,030 cr = net worth excluding FVC Rs51,301 cr + shareholders' FVCA Rs11,165 cr + policyholders' FVCA Rs21,564 cr (AR FY26 balance sheet). Investment book = investments (shareholders Rs48,684 cr + policyholders Rs92,245 cr, listed equities at market) + cash and bank Rs27,791 cr = Rs1,68,720 cr: the base on which investment income is earned."
+ },
+ "gwpGrowth": [
+  9,
+  8,
+  8
+ ],
+ "_gwpWhy": "FY27: the CUO said growth 'could be single-digit' in a soft market (1-Jun-2026); in August he spoke of a ~10% target to be reviewed mid-year. Q1FY27 GWP +8.8% (domestic +12.3% on health and life; foreign -6% from pruning). Domestic fire pricing is very soft (IRDAI advisories July-August 2026). We take 6% (HSIE 5% NEP CAGR; Angel One ~7%). FY28-29: 8%, below the 8-10% management spoke of in March (BOBCAPS), as the obligatory cession could be trimmed.",
+ "retention": 93,
+ "_retentionWhy": "NWP/GWP 91.3% (FY24), 92.0% (FY25), 92.2% (FY26), 94.0% (Q1FY27, a seasonal high). 92.5%.",
+ "earnedRatio": [
+  97,
+  97,
+  97
+ ],
+ "_earnedWhy": "NEP/NWP 98.9% (FY24), 95.5% (FY25), 97.1% (FY26): with premium growing a little less is earned in the year. 97%.",
+ "lossRatio": [
+  86,
+  85.3,
+  84.8
+ ],
+ "expenseRatio": [
+  20.8,
+  20.7,
+  20.6
+ ],
+ "_ratioWhy": "Incurred claims / NEP: 92.4% (FY21), 93.2% (FY22), 91.4% (FY23), 92.3% (FY24), 88.4% (FY25), 85.4% (FY26), 85.04% in Q1FY27 including a Rs440 cr provision for the Gujarat floods. Expense ratio ((commission + expenses of management) / NWP): 17.9-20.6% FY21-FY26, 19.8% in Q1FY27. Management aims to cut the combined ratio 1-2 points a year (103% domestic, 95% foreign); soft domestic fire pricing and motor deterioration (domestic 107.5% in Q1) argue against banking all of it. Combined ratio 105.5% / 104.9% / 104.3% against 106.0% (FY26) and 104.88% (Q1FY27); Angel One assumes 103% by FY28E, HSIE 104.9% / 104.6% (its definition).",
+ "floatToNwp": 2.087,
+ "_floatWhy": "Investment book Rs1,68,720 cr at Mar-26 = 2.087 x NWP (Rs40,571 cr) + net worth including FVC (Rs84,030 cr). The float (claim reserves, unearned premium) grows with premium.",
+ "investmentYield": [
+  8.1,
+  7.5,
+  7.4
+ ],
+ "_yieldWhy": "Investment income (interest, dividends, rent and realised gains) / average investment book (carrying value, equities at market): FY26 Rs13,089 cr on Rs1,65,715 cr = 7.9%. Q1FY27 Rs3,266 cr (-1.4% YoY) annualises to Rs13,062 cr, about 7.6% on the larger June book. Then lower as bond yields fall and the realised-gain share fades (the company's own yield on book-value investments fell from 12.95% in FY22 to 10.62% in FY26).",
+ "otherCosts": [
+  350,
+  400,
+  450
+ ],
+ "_otherWhy": "Items between the underwriting result in our engine (NEP - claims - commission - EoM) and PBT: + exchange gains (Rs909 cr FY26, Rs144 cr FY25, Rs77 cr Q1FY27), + other income less outgo (Rs206 cr FY26, Rs109 cr Q1), - premium-deficiency and other items, - the transfer to the catastrophe reserve, which is charged before PBT (Rs598 cr FY25, Rs739 cr FY26, ~Rs160 cr Q1FY27). Net +Rs319 cr in FY26 thanks to the large exchange gain; we assume a cat-reserve transfer of ~Rs800 cr growing with premium, exchange gains near their FY21-FY26 average (~Rs300 cr) and ~Rs150 cr of other income: a net charge of Rs350 / 400 / 450 cr.",
+ "taxRate": [
+  22.5,
+  22.5,
+  22.5
+ ],
+ "_taxWhy": "Tax / PBT: 17.5% (FY24), 23.5% (FY25), 22.2% (FY26), 22.8% (Q1FY27). 22.5%.",
+ "payout": [
+  28,
+  28,
+  28
+ ],
+ "_payoutWhy": "Dividend Rs13.25 for FY26 (27.7% of EPS Rs47.84), Rs10 for FY25 (26%), Rs10 for FY24 (27%). 28%.",
+ "capitalRaise": [
+  7008,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "Not new equity: the rise in the fair value change accounts from Mar-26 (Rs32,728 cr) to Jun-26 (Rs37,665 cr = net worth including FVC Rs90,790 cr less excluding FVC Rs53,125 cr, Q1FY27 deck p.20), the latest disclosed before the as-of date. Booked in FY27 so that forecast book carries the June FVCA; held flat after (no market view), as NIACL.mult.js does for its adjusted-book row.",
+ "valuation": {
+  "method": "residual-income",
+  "basis": "IGAAP, book including FVCA",
+  "rf": 6.5,
+  "beta": 0.9,
+  "erp": 6,
+  "bookUpliftPerShare": 0,
+  "sustainableRoe": 10,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "peYear": "FY28E",
+  "_why": "Cost of equity 11.9% (6.5% G-sec + 0.9 x 6%), as NIACL. ROE on book including FVC: 4.6% (FY21, on Rs49,643 cr), 3.8% (FY22), 10.6% (FY23), 8.9% (FY24), 8.2% (FY25), 10.0% (FY26). Sustainable 10%: underwriting losses still absorb part of investment income, and the unrealised gains in book earn only dividends until sold.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.45,
+      "bull": 0.55,
+      "bear": 0.3
+     },
+     "why": "The street's yardstick for GIC Re (HSIE: 0.8x Mar-28 adjusted book, i.e. book including unrealised gains). House rule (GICRE.mult.js): own one-year-forward P/B on book including FVC, median since Apr-2021 (0.60x, 58 points) x the insurance set's P/B move (ICICIGI, NIACL, HDFCLIFE, SBILIFE, ICICILIFE: -25.8%) = 0.447x, rounded to 0.45x; bull and bear = own 75th/25th percentiles (0.72x/0.38x) x the same move."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book (including FVC) plus the present value of returns above (here below) the cost of equity; sustainable ROE 10% vs cost of equity 11.9%."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 6,
+      "bull": 7,
+      "bear": 3.5
+     },
+     "why": "Cross-check only. Own forward P/E on standalone EPS, median since Apr-2021 (6.96x; no trough years: forward EPS FY23-FY28E all above half the prior three-year high) x the P/E move of ICICIGI and SBILIFE (-15.1%, STARHEALTH's usable P/E set without GIC Re) = 5.9x, rounded to 6x."
+    }
+   ]
+  },
+  "_q2Why": "Method and multiple unchanged (0.45x Sep-28E book including FVC, residual income and P/E cross-checks): the quarter changes earnings and book, not the evidence behind the multiple."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "gwpGrowthDelta": 2,
+   "combinedRatioDelta": -1.5,
+   "yieldDelta": 0.2,
+   "sustainableRoe": 12,
+   "narrative": "IRDAI's advisories firm domestic fire pricing, the foreign book keeps its Q1 profitability, the obligatory cession stays at 4%; combined ratio 1.5 points better, multiple at the own 75th percentile."
+  },
+  "bear": {
+   "label": "Bear",
+   "gwpGrowthDelta": -3,
+   "combinedRatioDelta": 2,
+   "yieldDelta": -0.4,
+   "sustainableRoe": 8,
+   "narrative": "A heavy catastrophe year (Indian floods or a global event), softer pricing, and a cut in the obligatory cession; equities fall so realised gains dry up; combined ratio 2 points worse, multiple at the own 25th percentile."
+  }
+ },
+ "_q2Why_gwp": "Q2FY27 (results 30-Oct-2026, call 6-Nov-2026): GWP Rs11,228 cr (+16.9% YoY); H1 Rs24,704 cr (+12.3%), domestic +15.9% (big-ticket health quota shares, standalone health insurers, Life Re), foreign flat at ~Rs4,900 cr. The CUO said the health and life contracts already written 'will get booked in Q3, Q4' with 'the same kind of growth'. H2FY26 GWP was Rs22,017 cr; +6% on it gives FY27E ~Rs48,000 cr, +9% (was 6%). FY28-29E unchanged at 8% (foreign growth depends on the 1-Jan renewals; new reinsurers in India).",
+ "_q2Why_retention": "NWP/GWP 94.0% in H1FY27 (94.1% in Q2) vs 92.2% in FY26: the health and life quota shares are retained. 93% (was 92.5%).",
+ "_q2Why_ratios": "Q2 incurred claims ratio 87.4% (Q2FY26 81.5%), combined ratio 110.2% (109.2%); H1 86.2% / 107.4% (107.4%). Q2 carries Rs440-500 cr for the Gujarat floods (not all market losses yet reported), crop-year IBNR for drought, health reserve strengthening and run-off reserves in foreign motor/cargo; foreign H1 combined ratio improved to 108.2% (119.9%). H1 commission 20.2% of NWP (Q2 21.8%) as quota-share health and life carry higher commission. Q3 is exposed to the eastern-India cyclones (GIC Re ~25-30% of industry losses). The CMD 'would like to believe' 105% is achievable for FY27 but did not commit. We now model 106.8% / 106.0% / 105.4% (was 105.5% / 104.9% / 104.3%): loss ratio 86 / 85.3 / 84.8%, expense ratio 20.8 / 20.7 / 20.6%.",
+ "_q2Why_yield": "H1FY27 investment income Rs7,504 cr (+5.6% YoY) including Rs1,082 cr realised on the NSE offer for sale in Q2 (Q2 Rs4,238 cr). H2 at the Q1 run-rate (Rs3,266 cr a quarter) gives ~Rs14,000 cr for FY27, ~8.1% on the average book (was 7.6%). The NSE gain is one-off, so FY28-29E stay at 7.5% / 7.4%.",
+ "_q2Why_capitalRaise": "Not new equity: fair value change accounts rose from Rs32,728 cr (Mar-26) to Rs39,736 cr at Sep-26 (net worth including FVC Rs93,139 cr less excluding FVC Rs53,402 cr, Q2FY27 deck p.20 and call), including the mark-to-market of the remaining NSE stake after its listing (moved from cost to market value). Booked in FY27 (was the Jun-26 rise, Rs4,937 cr); held flat after."
+}

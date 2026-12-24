@@ -1,0 +1,69 @@
+{
+ "symbol": "HDFCBANK",
+ "asOf": "2026-09-30",
+ "_note": "HDFC Bank fact base as of 30-Sep-2026 (Q1FY27 basis). The engine model is STANDALONE (Screener standalone; the consolidated copy is in research/screener-consolidated.json) because the street values the standalone bank plus subsidiaries (SOTP). Every figure carries src + published. Per-share figures are adjusted for the 1:1 bonus of Aug-2025.",
+ "sources": {
+  "ar26": { "src": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7d621500-082a-4342-b98d-ba677d3890c5.pdf", "published": "2026-07-15", "what": "Integrated Annual Report FY2025-26 (AGM on 5-Aug-2026; publication date = latest possible under the 21-day notice, our inference)" },
+  "q1res": { "src": "https://pdf.dfcfw.com/pdf/H2_AN202607201827125249_1.pdf", "published": "2026-07-18", "what": "Unaudited standalone and consolidated results for the quarter ended 30-Jun-2026, approved by the Board on 18-Jul-2026 (copy of the exchange filing; the NSE iXBRL filing INTEGRATED_FILING_BANKING_175753_18072026 is the original)" },
+  "q1ppt": { "src": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/q1fy27-earnings-presentation.pdf", "published": "2026-07-18", "what": "Q1FY27 earnings presentation" },
+  "q1call": { "src": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/509cc499-6cb1-4d9f-8de9-9c7de6c70eef.pdf", "published": "2026-07-18", "what": "Q1FY27 earnings call transcript (call on 18-Jul-2026)" },
+  "q4ppt": { "src": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-4/q4fy26-earnings-presentation.pdf", "published": "2026-04-18", "what": "Q4FY26 earnings presentation" },
+  "q4call": { "src": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a77abbbb-954a-4221-8240-67bf0da6ba1c.pdf", "published": "2026-04-24", "what": "Q4FY26 earnings call transcript (filed 24-Apr-2026)" }
+ },
+ "annualKpisNote": "Standalone, company basis: AR FY26 '10 Year Financial Highlights' (p.238-239). Loans = net advances; BVPS and EPS bonus-adjusted. FY24 jumps with the merger of HDFC Ltd (effective 1-Jul-2023).",
+ "annualKpis": [
+  { "fy": "FY21", "advancesSa": 1132837, "deposits": 1335060, "equity": 203721, "nii": 64880, "otherIncomeCo": 25205, "opex": 32723, "provisions": 15703, "patSa": 31117, "epsSa": 28.29, "bvpsSa": 184.77, "roe": 16.6, "tier1": 17.56, "crar": 18.79, "dps": 3.25 },
+  { "fy": "FY22", "advancesSa": 1368821, "deposits": 1559217, "equity": 240093, "nii": 72010, "otherIncomeCo": 29510, "opex": 37442, "provisions": 15062, "patSa": 36961, "epsSa": 33.40, "bvpsSa": 216.47, "roe": 16.9, "tier1": 17.87, "crar": 18.9, "dps": 7.75 },
+  { "fy": "FY23", "advancesSa": 1600586, "deposits": 1883395, "equity": 280199, "nii": 86842, "otherIncomeCo": 31215, "opex": 47652, "provisions": 11920, "patSa": 44109, "epsSa": 39.63, "bvpsSa": 251.09, "roe": 17.39, "tier1": 17.13, "crar": 19.26, "dps": 9.5 },
+  { "fy": "FY24", "advancesSa": 2484862, "deposits": 2379786, "equity": 440246, "nii": 108532, "otherIncomeCo": 49241, "opex": 63386, "provisions": 23492, "patSa": 60812, "epsSa": 42.92, "bvpsSa": 289.76, "roe": 16.09, "tier1": 16.79, "crar": 18.8, "dps": 9.75 },
+  { "fy": "FY25", "advancesSa": 2619609, "deposits": 2714715, "equity": 501425, "nii": 122670, "otherIncomeCo": 45632, "opex": 68175, "provisions": 11649, "patSa": 67347, "epsSa": 44.15, "bvpsSa": 327.64, "roe": 14.56, "tier1": 17.69, "crar": 19.55, "dps": 11.0 },
+  { "fy": "FY26", "advancesSa": 2937166, "deposits": 3105250, "equity": 562901, "nii": 128686, "otherIncomeCo": 62533, "opex": 72660, "provisions": 23390, "patSa": 74671, "epsSa": 48.62, "bvpsSa": 365.68, "roe": 14.29, "tier1": 17.73, "crar": 19.71, "dps": 15.5, "gnpa": 1.15, "nnpa": 0.38, "casaRatio": 34, "nim": 3.38, "src": "ar26 p.238-239; q4ppt p.2-3, 14 (GNPA, NNPA, CASA, Q4 NIM)" }
+ ],
+ "quarterlyKpisNote": "Standalone; Q1FY27 results (q1res p.1-3) and deck (q1ppt p.2-21), Q4FY26 deck. ₹ crore.",
+ "quarterlyKpis": [
+  { "q": "Q1FY26", "nii": 31438, "otherIncome": 21730, "opex": 17434, "provisions": 14442, "pat": 18155, "gnpa": 1.40, "nnpa": 0.47, "casa": 34, "crar": 19.88, "note": "other income incl. ₹9,128 cr gain on the HDB Financial IPO (OFS); provisions incl. ₹9,000 cr floating and ₹1,700 cr contingent" },
+  { "q": "Q4FY26", "nii": 33082, "otherIncome": 13199, "opex": 18478, "provisions": 2610, "pat": 19221, "gnpa": 1.15, "nnpa": 0.38, "casa": 34, "crar": 19.71, "nim": 3.38, "roa": 1.96, "roe": 14.1 },
+  { "q": "Q1FY27", "nii": 33534, "otherIncome": 12822, "opex": 18187, "provisions": 3060, "pat": 19060, "gnpa": 1.17, "nnpa": 0.41, "casa": 32, "crar": 19.57, "cet1": 17.4, "nim": 3.26, "roa": 1.85, "roe": 13.8, "costToIncomeCore": 39.2, "creditCostBps": 40 }
+ ],
+ "q1fy27": { "src": "q1res; q1ppt", "published": "2026-07-18", "netAdvances": 3037303, "deposits": 3170830, "borrowings": 461813, "netWorthReported": 566201, "capitalPlusReserves": 578199, "investments": 919413, "cashAndBanks": 223564, "totalAssets": 4397461,
+  "grossAdvYoY": 15.4, "depYoY": 14.7, "avgDepYoY": 13.3, "corporateYoY": 18, "msmeBbYoY": 22.3, "mortgageDisbYoY": 14, "retailMix": 52, "ldr": 95.8, "lcr": "~115-120%", "shares": 1540.13,
+  "borrowingsAbove7pct": "₹40,000-50,000 cr maturing over the next couple of years at >7% (100-125bp pickup if replaced by retail deposits; ICICI Direct call summary)",
+  "patAdjYoY": 9.8, "patYoY": 5.0 },
+ "fy26": { "src": "ar26 p.238-239; q1res note 12", "published": "2026-07-15", "hdbOfsGain": 9179.4, "floatingProvision": 9000, "contingentProvisionQ1FY26": 1700, "specialDividend": 2.5, "dividend": 13.0, "payout": 31.94, "taxWriteBack": 1144.46 },
+ "bonus": { "ratio": "1:1", "allotted": "2025-08-28", "shares": 767.7039761, "src": "q1res note 6", "published": "2026-07-18" },
+ "merger": { "what": "Amalgamation of HDFC Ltd (and HDFC Investments, HDFC Holdings) into HDFC Bank", "effective": "2023-07-01", "equityMar23": 280199, "equityMar24": 440246, "sharesMar23Cr": 558, "sharesMar24Cr": 760, "src": "ar26 p.238-239 (equity); Screener standalone equity capital (₹1 face value)", "published": "2026-07-15" },
+ "subsidiaries": {
+  "src": "q1ppt p.21-26", "published": "2026-07-18", "asAt": "2026-06-30",
+  "rows": [
+   { "name": "HDB Financial Services", "sym": "HDBFS", "sharesMn": 830.4, "stake": 74.12, "patQ": 790, "bvps": 256.7 },
+   { "name": "HDFC Life Insurance", "sym": "HDFCLIFE", "sharesMn": 2172.5, "stake": 50.54, "patQ": 610, "bvps": 89.8, "ev": 65900 },
+   { "name": "HDFC AMC", "sym": "HDFCAMC", "sharesMn": 428.7, "stake": 52.34, "patQ": 840, "bvps": 182.0 },
+   { "name": "HDFC ERGO General Insurance", "sym": null, "sharesMn": 727.1, "stake": 50.24, "patQ": 220, "bvps": 79.0 },
+   { "name": "HDFC Securities", "sym": null, "sharesMn": 17.9, "stake": 93.99, "patQ": 300, "bvps": 2083.0 }
+  ],
+  "hdfcLifePreferential": { "shares": 14523906, "cr": 1000, "date": "2026-06-16", "src": "q1res note 13" },
+  "hdbIpo": { "listed": "2025-07-02", "ofsShares": 135135135, "price": 740, "ofsCr": 10000, "freshCr": 2500, "src": "q1res note 12; ar26 Chairman's message" }
+ },
+ "guidance": [
+  { "item": "Loan growth", "wording": "we'll want to grow higher than the system", "src": "q1call p.~12", "published": "2026-07-18" },
+  { "item": "System credit growth FY26", "wording": "estimated the system credit growth to be around 10.5% to 11.5%. We did 12%", "src": "q4call", "published": "2026-04-24" },
+  { "item": "Retail mix", "wording": "Today we are at a 52% retail mix ... that's where we want to be [~60%]", "src": "q1call", "published": "2026-07-18" },
+  { "item": "LDR", "wording": "now LDR is not in focus, but obviously, we would want to manage LCR", "src": "q4call", "published": "2026-04-24" },
+  { "item": "ECL transition 1-Apr-2027", "wording": "no material P&L impact given existing contingent provisions (call summary)", "src": "ICICI Direct 19-Jul-2026", "published": "2026-07-19" }
+ ],
+ "management": [
+  { "name": "Sashidhar Jagdishan", "role": "MD & CEO; reappointment 'work in progress' with the NRC and Board at the Q1FY27 call", "src": "q1call", "published": "2026-07-18" },
+  { "name": "Kaizad Bharucha", "role": "Deputy MD", "src": "q1call", "published": "2026-07-18" },
+  { "name": "Rajiv Kumar", "role": "Part-time Chairman (welcomed as the new Chairman on the Q1FY27 call)", "src": "q1call", "published": "2026-07-18" },
+  { "name": "Keki Mistry", "role": "Interim part-time Chairman from 19-Mar-2026 (with RBI approval) until Rajiv Kumar's appointment", "src": "ar26 p.14", "published": "2026-07-15" }
+ ],
+ "governance": [
+  { "item": "Chairman's resignation (18-Mar-2026)", "wording": "Mr. Atanu Chakraborty, Part-time Chairman and Independent Director of the Bank, [resigned] on March 18, 2026 ... The statement mentioned in Mr. Chakraborty's resignation letter led to questions about governance standards at the Bank.", "src": "ar26 p.14 (MD's/Directors' message)", "published": "2026-07-15" },
+  { "item": "External legal review", "wording": "The Bank on June 26, 2026, shared the findings of the external law firms which, in essence was that Mr. Chakraborty's statement in his resignation letter and its implications were not substantiated by the record reviewed and witness interviews.", "src": "ar26 p.14", "published": "2026-07-15" },
+  { "item": "Regulators' statements", "wording": "The Government of India, the Reserve Bank of India and SEBI came out with statements in favor of the bank.", "src": "q4call (CEO)", "published": "2026-04-24" },
+  { "item": "DFSA action on the DIFC (Dubai) branch", "wording": "The DFSA has prohibited the Dubai International Financial Centre ('DIFC') branch of the Bank Limited from soliciting or conducting any business with new clients ... This prohibition does not apply to the onboarding of and subsequent conduct of business with the non DIFC customers.", "src": "ar26 (Directors' report, Decision Notice shared 26-Sep-2025)", "published": "2026-07-15" },
+  { "item": "RBI penalty", "wording": "RBI vide its letter dated November 28, 2025, levied a penalty of ₹91,00,000/- ... on the Bank", "src": "ar26 (Directors' report)", "published": "2026-07-15" },
+  { "item": "NCDRC order on the Dubai-branch complaints", "wording": "the complainants are not retail in nature or are not uninformed investors, and they had a clear intent to pursue high-yield, high-risk investment products (CEO's summary of the 23-Mar order)", "src": "q4call", "published": "2026-04-24" },
+  { "item": "No promoter", "wording": "Promoter holding nil after the merger (HDFC Ltd ceased to exist)", "src": "Screener shareholding (BSE filings)", "published": "2026-07-21" }
+ ]
+}

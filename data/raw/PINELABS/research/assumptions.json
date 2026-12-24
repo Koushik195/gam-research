@@ -1,0 +1,177 @@
+{
+ "asOf": "2026-10-30",
+ "_note": "GAM Research forecast drivers for Pine Labs (consolidated, ₹ crore). Single-segment engine model: revenue grows at the rate of the business-line build (DITP + IAP, checked to model revenue in PINELABS.ctx.js); EBITDA margin is REPORTED (after the ESOP charge, before other income), the basis Screener and our own multiple history use; adjBridge converts it to the company's adjusted EBITDA (the street basis). Treasury = own cash after taking out the earmarked (prepaid-card and merchant-settlement) bank balances, less borrowings and lease liabilities. Valued on EV/EBITDA on Sep-28E EBITDA with a rule-derived multiple; P/E and DCF cross-checks.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "base": {
+   "ditp": 1837,
+   "iap": 874
+  },
+  "_baseWhy": "FY26 segment revenue: Digital Infrastructure & Transaction Platform (DITP) ₹1,837 cr, Issuing & Acquiring Platform (IAP) ₹874 cr (Q1FY27 investor presentation p.20, 28-Jul-2026; AR FY26 segment note).",
+  "names": {
+   "ditp": "Digital Infrastructure & Transaction Platform (DITP)",
+   "iap": "Issuing & Acquiring Platform (IAP)"
+  },
+  "growth": {
+   "ditp": [
+    19,
+    18,
+    16
+   ],
+   "iap": [
+    31,
+    25,
+    22
+   ]
+  },
+  "_growthWhy": "DITP grew 15% in FY26 and 15% in Q1FY27; flow/affordability GTV +54% and the oil-marketing-company terminal contracts (60-70% captured by Q1, the rest in Q2-Q3, per the 29-Jul call) add flow revenue. UPI MDR: NPCI announced on 15-Sep-2026 a 0.4% MDR on merchant UPI payments above ₹2,000 from 15-Oct-2026; brokers estimate ₹155-160 cr of revenue for Pine Labs by FY28E (Emkay, Jefferies, 16-Sep-2026). We take about ₹35 cr in H2FY27 and ~₹100 cr in FY28E (merchants may steer high-value payments to cards; the split with banks is not settled), +2 / +3 points of DITP growth. IAP: +30% in FY26 and +31% in Q1FY27 (international +47%); we fade it to 24% / 22% as distribution (low-margin) dominates. Total FY27E +21.2%, at the low end of the 21-23.5% guidance, as Q1 (+20%) suggested."
+ },
+ "revenueGrowth": [
+  22.9,
+  20.4,
+  18.1
+ ],
+ "_revenueWhy": "Sum of the business-line build (checked in PINELABS.ctx.js to within 0.3%).",
+ "ebitdaMargin": [
+  16.75,
+  20,
+  22.7
+ ],
+ "_marginWhy": "Reported EBITDA (Screener operating profit: after the ESOP charge, before other income) was 13.2% in FY26 and 12.9% in Q1FY27. Company adjusted EBITDA margin: 20.6% in FY26, 17.1% in Q1FY27 (19.6% a year earlier) as distribution mix and ~500 extra salespeople weighed; the CEO said FY27 would not be below FY26 (29-Jul call). We assume adjusted 21% / 24% / 26% (the UPI MDR stream is high-margin; street FY28E 27-30%: MOSL 28.7%, Citi 30%), less the ESOP charge (₹110 / 120 / 130 cr; ₹26 cr in Q1FY27) and ~₹25 cr a year of other add-backs.",
+ "adjBridge": {
+  "esop": [
+   100,
+   115,
+   130
+  ],
+  "other": [
+   25,
+   25,
+   25
+  ],
+  "_why": "Adjusted EBITDA (company) = reported EBITDA + ESOP charge + impairment, FX, deal costs and other items less write-backs. FY26: ₹559 cr adjusted vs ₹358 cr reported (ESOP ₹152 cr); Q1FY27: ₹126 cr vs ₹95 cr (ESOP ₹26 cr)."
+ },
+ "capex": [
+  350,
+  350,
+  360
+ ],
+ "_capexWhy": "Purchase of PPE and intangibles ₹238 cr in FY26 (₹150 cr FY25; AR FY26 cash flow): devices (digital checkout points +18% y/y to 21.7 lakh) and capitalised software. Rises with the device base and the OMC rollout.",
+ "treasuryYield": [
+  5.1,
+  5.25,
+  5.25
+ ],
+ "_treasuryWhy": "Own net treasury at Mar-26 ₹2,243 cr (cash ₹1,393 cr + other bank balances ₹6,833 cr + investments ₹28 cr − earmarked balances ₹5,570 cr − borrowings ₹283 cr − leases ₹158 cr; AR FY26 notes 15, 16, 19, 5). Company-reported net cash ₹2,123 cr at 30-Jun-2026. Other income was ₹133 cr in FY26 (Screener; includes ~₹19 cr of liabilities written back) and ₹29 cr in Q1FY27; 5.1% on the opening net treasury gives ~₹114 cr in FY27E.",
+ "otherTreasury": {
+  "base": -5569.74,
+  "_why": "Earmarked balances with banks at Mar-26 (money collected against prepaid cards and merchant settlement nodal/escrow accounts; \"cannot be used for general purposes\", AR FY26 note 16). Screener counts them as cash; we take them out of treasury so they net against the prepaid-card and merchant liabilities inside working capital."
+ },
+ "interest": [
+  52,
+  50,
+  50
+ ],
+ "_interestWhy": "Finance cost ₹84 cr in FY26 fell to ₹13 cr in Q1FY27 after IPO money repaid borrowings (₹187 cr left at 30-Jun-2026); leases and working-capital lines remain.",
+ "taxRate": [
+  33,
+  27,
+  25.5
+ ],
+ "_taxWhy": "Management guides an FY27 effective rate of 28-30% (foreign subsidiaries still loss-making; Q1FY27 48%) and ~25-26% from FY28 (Q1FY27 presentation p.19).",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend has been paid or recommended (AR FY26).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 10,
+  "fadeMarginTo": 30,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free but a recently profitable, regulation-exposed payments business: 1.1 gives a 13.1% cost of equity (Emkay uses 14% WACC, beta 1.25).",
+  "_tgWhy": "Digital payments and merchant software grow faster than nominal GDP: 6% after 15 years.",
+  "_fadeWhy": "Growth fades from FY29E ~18% to 10% by year 15; reported EBITDA margin rises to 30% (adjusted ~33%; processing carries near-100% contribution); capex 5% of revenue (devices); depreciation 5%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Revenue at the top of guidance and above (UPI MDR monetises as brokers assume, OMC and international scale), adjusted margin near the street's 27-29% by FY28E; revenue ~3 points a year above base, margin +2.5 points.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 2.5,
+   "fadeMarginTo": 33
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Contribution margin keeps falling with the distribution mix, gift-card and prepaid rules tighten, UPI MDR is shared away; revenue ~4 points a year below base, margin −3 points.",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -3,
+   "fadeMarginTo": 26
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 17.5,
+      "bull": 19.5,
+      "bear": 16.5
+     },
+     "why": "How the street values Pine Labs: an enterprise multiple on FY28E/Sep-28E (MOSL 25x FY28E EV/EBITDA, Morgan Stanley 28x FY28E EV/EBITDA, Jefferies 24x Sep-28E EV/EBIT; Emkay and ICICI Securities use a DCF). House rule (PLAYBOOK §4/§7c, recently-listed rule): own one-year-forward EV/EBITDA (reported EBITDA, after the ESOP charge) on every daily close from 14-May-2026 (six months after listing) to 30-Sep-2026 has a median of 19.6x (25th percentile 18.7x, 97 daily closes; 19 weekly closes would give 19.3x); the peers (Info Edge, IndiaMART, CDSL, CAMS, KFin Technologies) trade −10.6% against their own medians over the same window, so the base multiple is 19.6x × 0.89 = 17.5x to the nearest half-turn (bull 19.5x with no sector move; bear 16.5x = 25th percentile × move). Applied to Sep-28E EBITDA of ₹930 cr plus net cash at the target date."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 39.5,
+      "bull": 44.5,
+      "bear": 38
+     },
+     "why": "Cross-check: own forward P/E median over the same window 44.3x × the P/E move of Info Edge, IndiaMART, CDSL, CAMS, KFin Technologies (−10.4%; Paytm excluded, P/E above 100x) = 39.5x Sep-28E EPS of ₹4.25."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "The method two of the brokers who disclose one use (Emkay, ICICI Securities): 15-year FCFF, cost of equity 13.1%, terminal growth 6%, plus own net cash (earmarked balances excluded)."
+    }
+   ]
+  }
+ },
+ "_q2Why_growth": "Q2FY27 (results 29-Oct-2026): revenue ₹806 cr, +24% YoY (DITP ₹532 cr +21%, IAP ₹275 cr +31%; investor presentation p.12); H1 revenue ₹1,543 cr, +22% (DITP +18%, IAP +31%), with no UPI MDR in the numbers. On the 29-Oct call the CEO said FY27 growth will come in 'higher than the 23%, 23.5%' talked about at the start of the year. The 0.4% UPI MDR due from 15-Oct-2026 was deferred pending regulatory clarity (presentation p.11) and the CEO will not count it until it is implemented (29-Oct call), so we remove the ~₹35 cr we had in H2FY27 and cut FY28E to ~₹60 cr (was ~₹100 cr). DITP FY27E 19% (was 17% incl. MDR; H2 +20% organic on mid-market DCPs +49%, OMC terminals and flow revenue), FY28E 18% unchanged (organic ~15% as before, on a higher base, with less MDR); IAP FY27E 31% (was 30%: India IAP +40%+ YoY outweighs a large Singapore retailer's exit from low-margin gift-card distribution, already in Q2), FY28E 25% (was 24%). FY27E total +22.9% (H2 +24%), below management's 23.5%+, which needs H2 +25%.",
+ "_q2Why_margin": "Adjusted EBITDA ₹155 cr, 19.2% in Q2 (Q1 17.1%; H1 18.2%). On the 29-Oct call the CEO said H2 EBITDA will be 'at a much higher position' than H1 as the H1 sales hires become productive (typically over nine months), and that he expects FY27 to 'come in at 21 at least'. 21% needs ~23.4% in H2 (H2FY26: 21.9%) while brand, sales and soundbox spending continues: we take 20.5% for FY27E (was 21%, which included ~₹35 cr of high-margin UPI MDR; ~20.1% without it), 23.5% for FY28E (was 24%: less MDR) and 26% for FY29E (unchanged). Reported margin = adjusted less ESOP ₹100 / 115 / 130 cr (was 110 / 120 / 130; H1 ₹49 cr, Q2 -20% YoY) and ~₹25 cr of other add-backs: 16.75% / 20.0% / 22.7%.",
+ "_q2Why_capex": "H1FY27 capex was ~₹240 cr, including ~₹35 cr that slipped from Q4FY26 (chip-related delays) and ₹20-25 cr of advances for devices still to be delivered; otherwise the CFO expects 'more or less steady state numbers' plus a normal increase for mid-market growth (+39-40%) and soundboxes, which the CEO called immaterial for capex (~₹500-600 each, ~10 lakh over the medium term) (29-Oct call). FY27E ₹350 cr = FY26 ₹238 cr + the ₹35 cr slip + ~₹25 cr of advances + ~₹50 cr for growth and soundboxes (was ₹280 cr); FY28E ₹350 cr (was 320); FY29E ₹360 cr unchanged.",
+ "_q2Why_tax": "Effective tax rate 48% in Q1 and 37% in Q2 (H1 ~41%). Management now expects it to taper to ~30% by the exit of FY27 (presentation p.9), against 28-30% for the full year and ~25-26% from FY28 at Q1 (Q1FY27 presentation p.19): newer and overseas entities stay loss-making for longer. FY27E 33% (was 29%), FY28E 27% (was 25.5%), FY29E 25.5% unchanged."
+}

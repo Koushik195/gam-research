@@ -1,0 +1,71 @@
+{
+ "symbol": "JMFINANCIL",
+ "asOf": "2026-09-30",
+ "_note": "Street, peers, ownership, events, critiques, gaps and conflicts for JM Financial, as of 30-Sep-2026. JM Financial Institutional Securities (a subsidiary) publishes research but never on its own parent: not used.",
+ "street": {
+  "_method": "Coverage is thin. The only target standing on 30-Sep-2026 that we could find is a BUY at Rs160 (10-Apr-2026) reported by The Hindu BusinessLine's 'Broker's Call' column and summarised by Whalesbook and Pulse; the summaries say it is a sum-of-the-parts valuation (fee businesses plus private markets) with ROE rising from 9.4% (FY25) to 12-13% by FY28E; the broker's name and the part multiples are not in the summaries (BusinessLine blocks automated access). Trendlyne's consensus page shows one analyst, target Rs160, FY27. Earlier coverage (ICICI Securities to Jun-2023, ICICI Direct Jun-2023) is stale. Method followed: sum of the parts.",
+  "brokers": [
+   { "broker": "Unnamed broker (BusinessLine Broker's Call)", "date": "2026-04-10", "rating": "Buy", "tp": 160, "method": "SOTP", "multiple": "n.d.", "on": "FY28E", "thesis": "Pivot from capital-heavy wholesale/real-estate and distressed credit to fee businesses (CACM, wealth, asset management, private-markets syndication); ROE 9.4% FY25 to 12-13% by FY28E; high dividend payout; wealth, AMC and private markets undervalued", "src": "https://www.whalesbook.com/news/English/brokerage-reports/JM-Financial-Rated-Buy-on-Pivot-From-Legacy-Risks-indian-rupee160-Target/69d8f761e0ea10058db703af", "published": "2026-04-10", "priceAtNote": 135.5, "summaryOnly": true },
+   { "broker": "ICICI Securities", "date": "2023-05-11", "rating": "Buy", "tp": 109, "method": "n.d.", "multiple": "–", "on": "–", "thesis": "Stale (no update found after Jun-2023); shown for history only", "src": "https://trendlyne.com/research-reports/stock/689/JMFINANCIL/jm-financial-ltd/", "published": "2023-05-11", "stale": true },
+   { "broker": "ICICI Direct", "date": "2023-06-14", "rating": "Buy", "tp": 95, "method": "n.d.", "multiple": "–", "on": "–", "thesis": "Stale; target met in 2024", "src": "https://trendlyne.com/research-reports/stock/689/JMFINANCIL/jm-financial-ltd/", "published": "2023-06-14", "stale": true }
+  ],
+  "consensus": { "tp": 160, "analysts": 1, "src": "https://trendlyne.com/equity/consensus-estimates/689/JMFINANCIL/jm-financial-ltd/", "note": "page read on 22-Dec-2026; shows the same single Rs160 target; no estimate after 30-Sep is used" }
+ },
+ "peers": {
+  "_set": "Fee businesses: the broking-and-wealth set at the top of tools/authoring/ANGELONE.ctx.js, with ANGELONE included as the lead asked later agents to do (NUVAMA, 360ONE, ANANDRATHI, IIFLCAPS, ANGELONE). JM is not in the set, so nothing to exclude for self. MOTILALOFS (MTM-distorted EPS), CHOICEIN (P/E above 100x), 5PAISA (trough), GROWW (listed Nov-2025) excluded as in ANGELONE's note. Lending sensitivity: affordable housing finance (AAVAS, HOMEFIRST, APTUS) for the home-loan arm; diversified lenders IIFL, PIRAMALFIN, POONAWALLA for context. No listed ARC or pure investment bank.",
+  "fee": ["ANGELONE", "NUVAMA", "360ONE", "ANANDRATHI", "IIFLCAPS"],
+  "hfc": ["AAVAS", "HOMEFIRST", "APTUS"],
+  "diversified": ["IIFL", "PIRAMALFIN", "POONAWALLA"],
+  "excluded": [
+   { "sym": "MOTILALOFS", "why": "Reported EPS swings with mark-to-market gains on its treasury book (ANGELONE.ctx.js note); sensitivity row only" },
+   { "sym": "CHOICEIN", "why": "P/E above 100x inside the window" },
+   { "sym": "5PAISA", "why": "Trough-distorted FY26 EPS" },
+   { "sym": "GROWW", "why": "Listed Nov-2025, no five-year history" },
+   { "sym": "EDELWEISS", "why": "Closest business (ARC, credit, wealth heritage) but restructuring, demerger of Nuvama (2023) and insurance losses make its P/E/P/B history unusable; no screener.json fetched" }
+  ]
+ },
+ "ownership": {
+  "asOf": "Jun-2026", "promoter": 57.03, "fii": 16.95, "dii": 5.5, "public": 20.54, "shareholders": 175511,
+  "named": [
+   { "holder": "J. M. Financial & Investment Consultancy Services (promoter)", "pct": 24.79, "at": "Mar-2026", "src": "AR FY26 p.131" },
+   { "holder": "Nimesh Kampani (promoter, incl. HUF)", "pct": 13.24, "at": "Mar-2026", "src": "AR FY26 p.131" },
+   { "holder": "J. M. Assets Management (promoter)", "pct": 11.37, "at": "Mar-2026", "src": "AR FY26 p.131" },
+   { "holder": "TIMF Holdings", "pct": 2.36, "at": "Mar-2026", "src": "AR FY26 p.78" },
+   { "holder": "Baron Emerging Markets Fund", "pct": 2.23, "at": "Mar-2026", "src": "AR FY26 p.78" },
+   { "holder": "Quant Small Cap Fund", "pct": 1.75, "at": "Mar-2026", "src": "AR FY26 p.78" },
+   { "holder": "Vikram Pandit", "pct": 1.22, "at": "Mar-2026", "src": "AR FY26 p.78" }
+  ],
+  "pledge": "No promoter pledge disclosed in the shareholding data we used (Screener shows none); not separately verified in a BSE pledge filing (gap).",
+  "src": "Screener.in shareholding (BSE filings), AR FY26"
+ },
+ "events": [
+  { "date": "2024-03-05", "what": "RBI business restriction on JM Financial Products (financing against shares and debentures)", "px": "stock fell sharply in the following days (see price chart)" },
+  { "date": "2024-03-07", "what": "SEBI interim order: no new lead-manager mandates in public debt issues" },
+  { "date": "2024-07-06", "what": "Board approves restructuring: buy-out of JMFCSL minorities, ARC moved under JMFCSL" },
+  { "date": "2024-10-18", "what": "RBI lifts the JMFPL restrictions" },
+  { "date": "2025-07-01", "what": "JMFCSL becomes wholly owned" },
+  { "date": "2025-09-19", "what": "SEBI settlement order (~Rs3.92 cr) closes the NCD matter" },
+  { "date": "2026-05-29", "what": "FY26 results: record Rs1,202 cr PAT, helped by Rs237 cr write-backs and Rs113 cr tax-refund interest" },
+  { "date": "2026-08-03", "what": "Q1FY27: PAT Rs292 cr (-36% YoY) as CACM and wealth slowed; ARC resolutions strong" }
+ ],
+ "critiques": [
+  "Record FY26 profit is flattered: Rs237 cr of impairment write-backs and Rs113 cr of interest on a tax refund; operating PAT was Rs1,133 cr (ROE ~11%).",
+  "Private Markets ties up ~60% of capital at a single-digit ROE in most years (1.7% FY25, 8.3% FY26); its Q1FY27 17% is one lumpy ARC quarter.",
+  "Wealth Management grew headcount 30% in FY26 but profit per RM fell; Q1FY27 PAT Rs19 cr.",
+  "The 2024 regulatory actions went to lending discipline and conduct at the group's NBFC and its broking arm, not just a one-off; settled without admission.",
+  "Coverage is thin (one live target), so the stock lacks the broker support peers have."
+ ],
+ "gaps": [
+  "Name of the broker behind the Rs160 target and its SOTP multiples (BusinessLine blocks automated access; only third-party summaries read).",
+  "Segment history before FY24 on the current segmentation (company re-cut segments from Apr-2025; FY24 figures are management estimates).",
+  "Consolidated gross/net stage-3 for the whole group at Jun-2026 (only Private Markets net NPA Rs130 cr and home-loan GNPA 0.75% are disclosed in the deck).",
+  "Seller and price of the JMFCSL stake steps between Oct-2024 and Mar-2025 (89.67% to 95.64% to 97.02%).",
+  "Exact SEBI settlement order text (we rely on the PTI report of 23-Sep-2025 and SEBI's order listing).",
+  "Promoter pledge status from the BSE pledge disclosure (not checked)."
+ ],
+ "conflicts": [
+  "Primer (GAM orientation only) says the founder had died; the FY26 accounts (29-May-2026) are signed by Nimesh Kampani as Chairman. We follow the filing.",
+  "Whalesbook's summary of the Rs160 note gives CMP ~Rs135.5 but a market value of ~Rs22,500 cr, which is inconsistent with 95.6 cr shares (~Rs13,000 cr); we use the target only.",
+  "Q1FY27 PAT: some press reports say -19% YoY (pre-NCI Rs369 cr vs Rs459 cr), others -36% (after NCI Rs292 cr vs Rs454 cr); we use after-NCI figures."
+ ]
+}

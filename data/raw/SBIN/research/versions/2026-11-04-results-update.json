@@ -1,0 +1,5404 @@
+{
+ "symbol": "SBIN",
+ "event": {
+  "date": "2026-11-04",
+  "type": "results-update",
+  "basisQuarter": "Q2FY27",
+  "rating": "HOLD",
+  "ruleRating": "HOLD",
+  "tp": 965,
+  "bull": 1145,
+  "bear": 840,
+  "price": 979,
+  "priceDate": "2026-11-04",
+  "upside": -1.4,
+  "method": "SOTP (bank P/B + subsidiaries) on Sep-28E (1.215x)",
+  "rule": {
+   "buy": 15,
+   "sell": -5
+  },
+  "estimates": {
+   "years": [
+    "FY27E",
+    "FY28E",
+    "FY29E"
+   ],
+   "sales": [
+    542617,
+    617553,
+    697286
+   ],
+   "ebitda": [
+    55349,
+    57645,
+    63554
+   ],
+   "pat": [
+    90329,
+    92423,
+    102065
+   ],
+   "eps": [
+    97.9,
+    100.1,
+    110.6
+   ]
+  },
+  "change": {
+   "rating": "maintained",
+   "from": "HOLD",
+   "tpFrom": 970,
+   "tpChangePct": -0.5
+  },
+  "note": "Q2FY27: NII and asset quality beat, treasury loss cuts core PPOP; other income rebased, EPS -2% to -5%, TP 970->965, HOLD"
+ },
+ "initiation": {
+  "symbol": "SBIN",
+  "listing": "NSE: SBIN · BSE: 500112",
+  "date": "30 September 2026",
+  "rating": "HOLD",
+  "analysts": "GAM Research — Financials (Banks)",
+  "cover": {
+   "headline": "India's biggest bank, in its best shape in two decades, and priced about right: HOLD",
+   "lead": "State Bank of India holds about a quarter of India's deposits and loans: ₹60 lakh crore of deposits and ₹50 lakh crore of advances at Jun-2026, with gross NPA at a two-decade low of 1.47% and CET1 capital of 12.9%. It also owns 55% of SBI Life, 69% of SBI Card and 55% of the newly listed SBI Funds Management. The street values it as a sum of the parts, the bank at **1.4-1.5x adjusted book** plus subsidiaries, with targets of ₹1,200-1,370 (median ₹1,300, all set in August when the stock was ~₹1,050-1,100). We follow the same method but derive the bank multiple from SBI's own history: after taking out its listed subsidiaries, the core bank has traded at a median **0.97x forward book** since Apr-2021, and the PSU-bank set sits +3.8% against its medians, so we apply **1.00x to Sep-28E standalone book** (₹801) and add the three listed subsidiaries less 20%: **{{dcf.tp|inr}} ({{dcf.upside|chg}}), HOLD.** Bull {{scen.bull.tp|inr}}; bear {{scen.bear.tp|inr}}.",
+   "arguments": [
+    {
+     "h": "The balance sheet is the cleanest in a generation",
+     "p": "Gross NPA fell from 3.97% (FY22) to 1.47% (Q1FY27), net NPA to 0.38%, provision cover 74% (92% with written-off loans). Slippage ran at 0.57% of loans in Q1FY27; CET1 rose to 12.9% after the ₹25,000 cr QIP (Jul-2025) and the SBI MF stake sale. Little is left to clean up, and nothing needs fixing."
+    },
+    {
+     "h": "But the earnings tailwinds are spent",
+     "p": "Domestic NIM is ~3.0% (3.58% in FY23); deposits grow 10-11% against loans 14-15%, so the loan-deposit ratio (83%) rises and funding gets dearer; treasury gains fell 32% in Q1FY27. We forecast EPS of ₹{{F.eps.0|n0}} / {{F.eps.1|n0}} / {{F.eps.2|n0}} (FY27E includes ~₹7,000 cr pre-tax from the SBI MF sale) and ROE drifting from ~16% to ~15%."
+    },
+    {
+     "h": "The subsidiaries are real value, about a fifth of the price",
+     "p": "At 30-Sep prices SBI's share of SBI Life, SBI Card and SBI MF was worth ₹206 a share (21% of the price) before any holding discount. At our targets for SBI Life (₹1,540) and SBI Card (₹810) and SBI MF at market, less 20%, they add ₹170 a share to the bank's ₹801."
+    },
+    {
+     "h": "The street underwrites a re-rating; we do not",
+     "p": "Brokers put the core bank at 1.4-1.5x book. SBI's core bank traded above 1.3x forward book in only 4 of 287 weeks since Apr-2021 (Feb-Mar 2026, peak 1.50x); the median is 0.97x. The stock is now 1.05x on the same basis, 1.63x FY26 (Mar-2026) standalone book. Without a re-rating, the upside is the book growth itself."
+    }
+   ],
+   "keyRows": [
+    [
+     "Advances (₹ cr)",
+     "aum",
+     "num"
+    ],
+    [
+     "Advances growth",
+     "aumGrowth",
+     "chg"
+    ],
+    [
+     "NII (₹ cr)",
+     "nii",
+     "num"
+    ],
+    [
+     "Other income (₹ cr)",
+     "otherIncome",
+     "num"
+    ],
+    [
+     "Credit cost",
+     "creditCost",
+     "pct"
+    ],
+    [
+     "PAT (₹ cr)",
+     "pat",
+     "num"
+    ],
+    [
+     "EPS (₹)",
+     "eps",
+     "n2"
+    ],
+    [
+     "BVPS (₹)",
+     "bvps",
+     "n1"
+    ],
+    [
+     "ROA",
+     "roa",
+     "pct"
+    ],
+    [
+     "ROE",
+     "roe",
+     "pct"
+    ]
+   ],
+   "flags": [
+    {
+     "k": "Accounting",
+     "v": "GREEN"
+    },
+    {
+     "k": "Governance",
+     "v": "AMBER"
+    },
+    {
+     "k": "Predictability",
+     "v": "AMBER"
+    },
+    {
+     "k": "Earnings momentum",
+     "v": "AMBER"
+    },
+    {
+     "k": "Competitive position",
+     "v": "GREEN"
+    },
+    {
+     "k": "Valuation",
+     "v": "AMBER"
+    }
+   ],
+   "catalysts": [
+    "Q2FY27 results (due by mid-November 2026): the SBI MF sale gain, domestic NIM vs the ~3% guide, deposit growth vs loans, and the first ECL guidance.",
+    "Expected-credit-loss (ECL) provisioning: management expects no material hit; the number is not yet public.",
+    "SBI General Insurance listing: management calls it the next candidate after SBI MF, with no timeline (MOSL, ICICI Direct, Aug-2026).",
+    "Rate cuts or a slower deposit market: each squeezes a bank with 39% CASA and a large floating-rate loan book.",
+    "Government decisions: dividends, directed lending, or any further dilution (the stake is 55.5%)."
+   ]
+  },
+  "sections": [
+   {
+    "id": "narrative",
+    "nav": "The story in charts",
+    "kicker": "The story in 8 exhibits",
+    "title": "The story in charts",
+    "blocks": [
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Advances +78% in four years; we model 13-15% a year",
+        "unit": "Standalone net advances at March (₹ lakh crore)",
+        "x": "fin.labels",
+        "from": "FY22",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Advances",
+          "ref": "fin.aum",
+          "scale": 0.00001,
+          "fmt": "n1"
+         }
+        ],
+        "labels": "all",
+        "source": "SBI results via BOBCAPS / PL Capital; GAM estimates FY27-29E"
+       },
+       {
+        "type": "column",
+        "title": "Gross NPA: 3.97% to 1.49% in four years",
+        "unit": "Gross and net NPA at March, standalone (%)",
+        "x": [
+         "FY22",
+         "FY23",
+         "FY24",
+         "FY25",
+         "FY26"
+        ],
+        "series": [
+         {
+          "name": "Gross NPA",
+          "values": [
+           3.97,
+           2.78,
+           2.24,
+           1.82,
+           1.49
+          ],
+          "fmt": "n2"
+         },
+         {
+          "name": "Net NPA",
+          "values": [
+           1.02,
+           0.67,
+           0.57,
+           0.47,
+           0.39
+          ],
+          "fmt": "n2"
+         }
+        ],
+        "labels": "all",
+        "source": "SBI results via BOBCAPS, PL Capital, JM Financial"
+       }
+      ]
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "Domestic NIM: down from 3.58% (FY23) to ~3%",
+        "unit": "Domestic net interest margin, company (%)",
+        "x": [
+         "FY23",
+         "FY24",
+         "FY25",
+         "FY26"
+        ],
+        "series": [
+         {
+          "name": "Domestic NIM",
+          "values": [
+           3.58,
+           3.43,
+           3.21,
+           3.03
+          ],
+          "fmt": "n2"
+         }
+        ],
+        "labels": "all",
+        "min": 2.5,
+        "max": 3.8,
+        "source": "SBI results via PL Capital, press reports"
+       },
+       {
+        "type": "line",
+        "title": "Loans outgrow deposits: the loan-deposit gap is the constraint",
+        "unit": "Standalone, ₹ lakh crore (MOSL quarterly table)",
+        "x": [
+         "Q1FY26",
+         "Q2FY26",
+         "Q3FY26",
+         "Q4FY26",
+         "Q1FY27"
+        ],
+        "series": [
+         {
+          "name": "Deposits",
+          "values": [
+           54.7,
+           55.9,
+           57,
+           59.8,
+           60.1
+          ],
+          "fmt": "n1"
+         },
+         {
+          "name": "Loans",
+          "values": [
+           42,
+           43.6,
+           46.3,
+           48.8,
+           49.9
+          ],
+          "fmt": "n1"
+         }
+        ],
+        "labels": "ends",
+        "min": 35,
+        "max": 65,
+        "source": "Motilal Oswal Q1FY27 result update (8-Aug-2026)"
+       }
+      ]
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "ROE ~16-17% on our basis; ROA ~1.1%",
+        "unit": "ROE and ROA, standalone (%); FY27-29E GAM",
+        "x": "fin.labels",
+        "from": "FY19",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "ROE",
+          "ref": "fin.roe",
+          "fmt": "pct"
+         },
+         {
+          "name": "ROA",
+          "ref": "fin.roa",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "ends",
+        "min": 0,
+        "max": 20,
+        "lines": [
+         {
+          "v": 13.100000000000001,
+          "text": "Cost of equity 13.1%",
+          "color": "#b4232a"
+         }
+        ],
+        "source": "Screener.in; GAM estimates"
+       },
+       {
+        "type": "hbar",
+        "title": "PSU banks sit near their 2021-26 P/B medians; large private banks below",
+        "unit": "Trailing P/B on 30-Sep-2026 vs own median since Apr-2021 (%)",
+        "x": [
+         "SBI",
+         "Bank of Baroda",
+         "Punjab National",
+         "Canara Bank",
+         "Union Bank",
+         "Indian Bank",
+         "Bank of India",
+         "Indian Overseas",
+         "Bank of Maharashtra",
+         "IDBI Bank",
+         "J&K Bank",
+         "HDFC Bank",
+         "ICICI Bank",
+         "Axis Bank",
+         "Kotak Mahindra"
+        ],
+        "series": [
+         {
+          "name": "Move",
+          "values": [
+           -4.3,
+           -17.5,
+           2.9,
+           4.8,
+           14.2,
+           27.7,
+           2.3,
+           -29.9,
+           21.8,
+           -6.2,
+           18.1,
+           -36.7,
+           -17.1,
+           -14.8,
+           -23.1
+          ],
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "highlight": "SBI",
+        "source": "Screener.in book value and prices; NSE close 30-Sep-2026; GAM Research (SBIN.psuset.js)"
+       }
+      ]
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "Core-bank forward P/B: median 0.97x since 2021; now 1.05x",
+        "unit": "(Price − 80% of listed subsidiaries) ÷ next-but-one March book (x); orange = our 1.00x",
+        "x": [
+         "2021-04-01",
+         "2021-04-09",
+         "2021-04-16",
+         "2021-04-23",
+         "2021-04-30",
+         "2021-05-07",
+         "2021-05-14",
+         "2021-05-21",
+         "2021-05-28",
+         "2021-06-04",
+         "2021-06-11",
+         "2021-06-18",
+         "2021-06-25",
+         "2021-07-02",
+         "2021-07-09",
+         "2021-07-16",
+         "2021-07-23",
+         "2021-07-30",
+         "2021-08-06",
+         "2021-08-13",
+         "2021-08-20",
+         "2021-08-27",
+         "2021-09-03",
+         "2021-09-09",
+         "2021-09-17",
+         "2021-09-24",
+         "2021-10-01",
+         "2021-10-08",
+         "2021-10-14",
+         "2021-10-22",
+         "2021-10-29",
+         "2021-11-04",
+         "2021-11-12",
+         "2021-11-18",
+         "2021-11-26",
+         "2021-12-03",
+         "2021-12-10",
+         "2021-12-17",
+         "2021-12-24",
+         "2021-12-31",
+         "2022-01-07",
+         "2022-01-14",
+         "2022-01-21",
+         "2022-01-28",
+         "2022-02-04",
+         "2022-02-11",
+         "2022-02-18",
+         "2022-02-25",
+         "2022-03-04",
+         "2022-03-11",
+         "2022-03-17",
+         "2022-03-25",
+         "2022-04-01",
+         "2022-04-08",
+         "2022-04-13",
+         "2022-04-22",
+         "2022-04-29",
+         "2022-05-06",
+         "2022-05-13",
+         "2022-05-20",
+         "2022-05-27",
+         "2022-06-03",
+         "2022-06-10",
+         "2022-06-17",
+         "2022-06-24",
+         "2022-07-01",
+         "2022-07-08",
+         "2022-07-15",
+         "2022-07-22",
+         "2022-07-29",
+         "2022-08-05",
+         "2022-08-12",
+         "2022-08-19",
+         "2022-08-26",
+         "2022-09-02",
+         "2022-09-09",
+         "2022-09-16",
+         "2022-09-23",
+         "2022-09-30",
+         "2022-10-07",
+         "2022-10-14",
+         "2022-10-21",
+         "2022-10-28",
+         "2022-11-04",
+         "2022-11-11",
+         "2022-11-18",
+         "2022-11-25",
+         "2022-12-02",
+         "2022-12-09",
+         "2022-12-16",
+         "2022-12-23",
+         "2022-12-30",
+         "2023-01-06",
+         "2023-01-13",
+         "2023-01-20",
+         "2023-01-27",
+         "2023-02-03",
+         "2023-02-10",
+         "2023-02-17",
+         "2023-02-24",
+         "2023-03-03",
+         "2023-03-10",
+         "2023-03-17",
+         "2023-03-24",
+         "2023-03-31",
+         "2023-04-06",
+         "2023-04-13",
+         "2023-04-21",
+         "2023-04-28",
+         "2023-05-05",
+         "2023-05-12",
+         "2023-05-19",
+         "2023-05-26",
+         "2023-06-02",
+         "2023-06-09",
+         "2023-06-16",
+         "2023-06-23",
+         "2023-06-30",
+         "2023-07-07",
+         "2023-07-14",
+         "2023-07-21",
+         "2023-07-28",
+         "2023-08-04",
+         "2023-08-11",
+         "2023-08-18",
+         "2023-08-25",
+         "2023-09-01",
+         "2023-09-08",
+         "2023-09-15",
+         "2023-09-22",
+         "2023-09-29",
+         "2023-10-06",
+         "2023-10-13",
+         "2023-10-20",
+         "2023-10-27",
+         "2023-11-03",
+         "2023-11-12",
+         "2023-11-17",
+         "2023-11-24",
+         "2023-12-01",
+         "2023-12-08",
+         "2023-12-15",
+         "2023-12-22",
+         "2023-12-29",
+         "2024-01-05",
+         "2024-01-12",
+         "2024-01-20",
+         "2024-01-25",
+         "2024-02-02",
+         "2024-02-09",
+         "2024-02-16",
+         "2024-02-23",
+         "2024-03-02",
+         "2024-03-07",
+         "2024-03-15",
+         "2024-03-22",
+         "2024-03-28",
+         "2024-04-05",
+         "2024-04-12",
+         "2024-04-19",
+         "2024-04-26",
+         "2024-05-03",
+         "2024-05-10",
+         "2024-05-18",
+         "2024-05-24",
+         "2024-05-31",
+         "2024-06-07",
+         "2024-06-14",
+         "2024-06-21",
+         "2024-06-28",
+         "2024-07-05",
+         "2024-07-12",
+         "2024-07-19",
+         "2024-07-26",
+         "2024-08-02",
+         "2024-08-09",
+         "2024-08-16",
+         "2024-08-23",
+         "2024-08-30",
+         "2024-09-06",
+         "2024-09-13",
+         "2024-09-20",
+         "2024-09-27",
+         "2024-10-04",
+         "2024-10-11",
+         "2024-10-18",
+         "2024-10-25",
+         "2024-11-01",
+         "2024-11-08",
+         "2024-11-14",
+         "2024-11-22",
+         "2024-11-29",
+         "2024-12-06",
+         "2024-12-13",
+         "2024-12-20",
+         "2024-12-27",
+         "2025-01-03",
+         "2025-01-10",
+         "2025-01-17",
+         "2025-01-24",
+         "2025-02-01",
+         "2025-02-07",
+         "2025-02-14",
+         "2025-02-21",
+         "2025-02-28",
+         "2025-03-07",
+         "2025-03-13",
+         "2025-03-21",
+         "2025-03-28",
+         "2025-04-04",
+         "2025-04-11",
+         "2025-04-17",
+         "2025-04-25",
+         "2025-05-02",
+         "2025-05-09",
+         "2025-05-16",
+         "2025-05-23",
+         "2025-05-30",
+         "2025-06-06",
+         "2025-06-13",
+         "2025-06-20",
+         "2025-06-27",
+         "2025-07-04",
+         "2025-07-11",
+         "2025-07-18",
+         "2025-07-25",
+         "2025-08-01",
+         "2025-08-08",
+         "2025-08-14",
+         "2025-08-22",
+         "2025-08-29",
+         "2025-09-05",
+         "2025-09-12",
+         "2025-09-19",
+         "2025-09-26",
+         "2025-10-03",
+         "2025-10-10",
+         "2025-10-17",
+         "2025-10-24",
+         "2025-10-31",
+         "2025-11-07",
+         "2025-11-14",
+         "2025-11-21",
+         "2025-11-28",
+         "2025-12-05",
+         "2025-12-12",
+         "2025-12-19",
+         "2025-12-26",
+         "2026-01-02",
+         "2026-01-09",
+         "2026-01-16",
+         "2026-01-23",
+         "2026-02-01",
+         "2026-02-06",
+         "2026-02-13",
+         "2026-02-20",
+         "2026-02-27",
+         "2026-03-06",
+         "2026-03-13",
+         "2026-03-20",
+         "2026-03-27",
+         "2026-04-02",
+         "2026-04-10",
+         "2026-04-17",
+         "2026-04-24",
+         "2026-04-30",
+         "2026-05-08",
+         "2026-05-15",
+         "2026-05-22",
+         "2026-05-29",
+         "2026-06-05",
+         "2026-06-12",
+         "2026-06-19",
+         "2026-06-25",
+         "2026-07-03",
+         "2026-07-10",
+         "2026-07-17",
+         "2026-07-24",
+         "2026-07-31",
+         "2026-08-07",
+         "2026-08-14",
+         "2026-08-21",
+         "2026-08-28",
+         "2026-09-04",
+         "2026-09-11",
+         "2026-09-18",
+         "2026-09-25"
+        ],
+        "series": [
+         {
+          "name": "Core forward P/B",
+          "values": [
+           0.66,
+           0.61,
+           0.58,
+           0.58,
+           0.61,
+           0.62,
+           0.63,
+           0.72,
+           0.76,
+           0.79,
+           0.77,
+           0.75,
+           0.79,
+           0.78,
+           0.78,
+           0.78,
+           0.79,
+           0.78,
+           0.78,
+           0.77,
+           0.72,
+           0.71,
+           0.74,
+           0.75,
+           0.8,
+           0.78,
+           0.81,
+           0.82,
+           0.9,
+           0.94,
+           0.96,
+           1.01,
+           0.97,
+           0.96,
+           0.9,
+           0.89,
+           0.96,
+           0.9,
+           0.87,
+           0.87,
+           0.94,
+           0.99,
+           0.98,
+           1.04,
+           1.06,
+           1.07,
+           1.04,
+           0.98,
+           0.93,
+           0.94,
+           1,
+           0.98,
+           0.89,
+           0.9,
+           0.91,
+           0.88,
+           0.88,
+           0.87,
+           0.79,
+           0.83,
+           0.83,
+           0.81,
+           0.81,
+           0.78,
+           0.8,
+           0.82,
+           0.85,
+           0.84,
+           0.91,
+           0.91,
+           0.92,
+           0.92,
+           0.89,
+           0.9,
+           0.93,
+           0.97,
+           0.99,
+           0.97,
+           0.93,
+           0.93,
+           0.94,
+           1,
+           1.03,
+           1.08,
+           1.09,
+           1.1,
+           1.11,
+           1.1,
+           1.12,
+           1.1,
+           1.04,
+           1.12,
+           1.09,
+           1.09,
+           1.08,
+           0.98,
+           0.99,
+           1.01,
+           0.96,
+           0.95,
+           1.03,
+           1.01,
+           0.98,
+           0.92,
+           0.96,
+           0.83,
+           0.84,
+           0.86,
+           0.92,
+           0.91,
+           0.91,
+           0.9,
+           0.92,
+           0.91,
+           0.89,
+           0.88,
+           0.85,
+           0.87,
+           0.92,
+           0.89,
+           0.95,
+           0.95,
+           0.87,
+           0.87,
+           0.87,
+           0.87,
+           0.86,
+           0.89,
+           0.91,
+           0.92,
+           0.92,
+           0.91,
+           0.87,
+           0.84,
+           0.85,
+           0.88,
+           0.88,
+           0.84,
+           0.84,
+           0.86,
+           0.93,
+           1,
+           0.97,
+           0.98,
+           0.98,
+           0.96,
+           0.96,
+           0.93,
+           0.99,
+           1.14,
+           1.18,
+           1.19,
+           1.21,
+           1.25,
+           1.14,
+           1.17,
+           1.18,
+           1.03,
+           1.03,
+           1.01,
+           1.09,
+           1.14,
+           1.12,
+           1.13,
+           1.14,
+           1.15,
+           1.14,
+           1.15,
+           1.15,
+           1.16,
+           1.17,
+           1.17,
+           1.22,
+           1.16,
+           1.14,
+           1.1,
+           1.08,
+           1.08,
+           1.07,
+           1,
+           1.02,
+           1.01,
+           1.04,
+           1.05,
+           1.05,
+           1.08,
+           1.04,
+           1.1,
+           1.14,
+           1.08,
+           1.11,
+           1.15,
+           1.18,
+           1.18,
+           1.11,
+           1.09,
+           1.07,
+           0.99,
+           1.02,
+           0.99,
+           1.02,
+           0.97,
+           0.95,
+           0.95,
+           0.9,
+           0.97,
+           0.97,
+           0.99,
+           1.02,
+           0.9,
+           0.87,
+           0.92,
+           0.92,
+           0.91,
+           0.89,
+           0.89,
+           0.89,
+           0.92,
+           0.91,
+           0.88,
+           0.89,
+           0.89,
+           0.91,
+           0.9,
+           0.92,
+           0.9,
+           0.89,
+           0.9,
+           0.93,
+           0.91,
+           0.9,
+           0.91,
+           0.92,
+           0.97,
+           0.97,
+           0.99,
+           1.01,
+           1.01,
+           1.04,
+           1.09,
+           1.11,
+           1.13,
+           1.13,
+           1.15,
+           1.14,
+           1.12,
+           1.15,
+           1.13,
+           1.17,
+           1.18,
+           1.24,
+           1.24,
+           1.23,
+           1.28,
+           1.48,
+           1.5,
+           1.48,
+           1.41,
+           1.28,
+           1.3,
+           1.25,
+           1.11,
+           1.15,
+           1.16,
+           1.21,
+           1.16,
+           1.09,
+           1.02,
+           1,
+           1.03,
+           1.06,
+           1.11,
+           1.12,
+           1.14,
+           1.13,
+           1.13,
+           1.14,
+           1.11,
+           1.12,
+           1.21,
+           1.18,
+           1.15,
+           1.15,
+           1.11,
+           1.09,
+           1.09,
+           1.08
+          ],
+          "fmt": "x",
+          "thin": true
+         }
+        ],
+        "labels": "last",
+        "yearTicks": true,
+        "yearStep": 1,
+        "lines": [
+         {
+          "v": 1,
+          "text": "",
+          "color": "#cf8f1f"
+         }
+        ],
+        "source": "Screener.in prices; SBI Life, SBI Card, HDFC AMC (SBI MF proxy) prices; book FY22-FY26, GAM estimates FY27-29E"
+       },
+       {
+        "type": "hbar",
+        "title": "Our {{dcf.tp|inr}} vs the street (Aug-2026 notes)",
+        "unit": "₹ per share; CMP ₹959.5",
+        "x": [
+         "Motilal Oswal",
+         "Anand Rathi",
+         "ICICI Securities",
+         "PL Capital",
+         "Systematix",
+         "Emkay Global",
+         "CLSA",
+         "HSBC",
+         "Bernstein",
+         "JM Financial",
+         "DRChoksey",
+         "GAM (base)"
+        ],
+        "series": [
+         {
+          "name": "Target",
+          "values": [
+           1370,
+           1337,
+           1300,
+           1200,
+           1300,
+           1350,
+           1325,
+           1310,
+           1300,
+           1275,
+           1272,
+           970
+          ],
+          "fmt": "inr"
+         }
+        ],
+        "labels": "all",
+        "highlight": "GAM (base)",
+        "lines": [
+         {
+          "v": 959.5,
+          "axis": "x",
+          "text": "CMP",
+          "color": "#b4232a"
+         }
+        ],
+        "source": "Broker notes as cited in the street table, GAM Research"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "business",
+    "nav": "What the bank does",
+    "kicker": "The business",
+    "title": "India's largest bank: a quarter of the system's deposits and loans, with an insurance, cards and fund-management group attached",
+    "blocks": [
+     {
+      "p": "State Bank of India (founded as the Bank of Calcutta in 1806; constituted under the SBI Act in 1955; Government of India 55.5%) is by far India's largest bank. At Mar-2026 it had ₹59.8 lakh crore of deposits and ₹49.3 lakh crore of gross advances, about 25% and 24% of the banking system's ₹241 and ₹202 lakh crore (system figures as cited in Federal Bank's FY26 annual report from RBI data; shares our arithmetic). By Jun-2026 deposits were ₹60.1 lakh crore (+9.73%) and gross advances ₹50.5 lakh crore (+18.63%)."
+     },
+     {
+      "p": "The loan book is diversified: retail about 35% (home loans 19%, \"Xpress Credit\" salary loans 7%, auto 3%), corporate 28%, SME 13%, agriculture 9% and international 15% (Motilal Oswal, Q1FY27). Deposits are granular and cheap: savings and current accounts were ~39% of domestic deposits. Fees (government business, cross-selling insurance and mutual funds, processing fees) were ₹35,710 cr in FY26, about half of other income."
+     },
+     {
+      "pair": [
+       {
+        "type": "hbar",
+        "title": "Loan mix, Jun-2026: retail and corporate dominate",
+        "unit": "% of gross advances, Q1FY27",
+        "x": [
+         "Home loans",
+         "Xpress credit (personal)",
+         "Auto",
+         "Other retail",
+         "Agriculture",
+         "SME",
+         "Corporate",
+         "International"
+        ],
+        "series": [
+         {
+          "name": "Share",
+          "values": [
+           19,
+           7.4,
+           2.7,
+           6,
+           8.7,
+           12.8,
+           28.1,
+           15.3
+          ],
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "source": "Motilal Oswal, SBIN Q1FY27 result update, 8-Aug-2026, https://investmentguruindia.com/editorial/uploads/news-pdf/4bbcfc40_SBIN-20260807-MOFSL-RU-PG14.pdf"
+       },
+       {
+        "type": "hbar",
+        "title": "Where the growth is: Q1FY27 year-on-year",
+        "unit": "Growth in advances by segment (%)",
+        "x": [
+         "Agriculture",
+         "SME",
+         "Corporate",
+         "Retail personal",
+         "Foreign offices"
+        ],
+        "series": [
+         {
+          "name": "Growth",
+          "values": [
+           25.43,
+           22.33,
+           18.05,
+           15.15,
+           21.38
+          ],
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "source": "Ventura (10-Aug-2026), Upstox (7-Aug-2026), quoting SBI"
+       }
+      ]
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Group structure: what the standalone bank owns",
+       "head": [
+        "Entity",
+        "SBI stake",
+        "What it does",
+        "How we value it"
+       ],
+       "wide": [
+        2,
+        3
+       ],
+       "rows": [
+        [
+         "State Bank of India (standalone)",
+         "Parent",
+         "Universal bank",
+         "P/B on Sep-28E book (house rule)"
+        ],
+        [
+         "SBI Life Insurance",
+         "55.32%",
+         "Listed life insurer",
+         "Our published target ₹1,540"
+        ],
+        [
+         "SBI Cards and Payment Services",
+         "68.58%",
+         "Listed credit-card issuer",
+         "Published target ₹810"
+        ],
+        [
+         "SBI Funds Management (SBI MF)",
+         "55.46%",
+         "India's largest mutual fund; listed 21-Jul-2026",
+         "30-Sep close ₹516.1"
+        ],
+        [
+         "SBI General Insurance",
+         "69.1%",
+         "General insurer (unlisted)",
+         "Inside the bank multiple (see valuation)"
+        ],
+        [
+         "SBI Capital Markets",
+         "100%",
+         "Investment bank (unlisted)",
+         "Inside the bank multiple"
+        ],
+        [
+         "Yes Bank (associate)",
+         "10.78%",
+         "Associate; 13.18% sold to SMBC in Sep-2025",
+         "Inside the bank multiple"
+        ],
+        [
+         "UTI AMC",
+         "10%",
+         "Listed asset manager (investment)",
+         "Inside the bank multiple"
+        ]
+       ],
+       "source": "Screener / BSE shareholding Jun-2026; Chittorgarh (SBI MF IPO); Business Standard (17-Sep-2025); MOSL and PL (8-Aug-2026)"
+      }
+     },
+     {
+      "callout": "**So what:** SBI is a proxy for the Indian banking system with a balance-sheet size no rival can match, a government-backed deposit franchise and a group of fee businesses that are now mostly listed. The stock's question is not survival or quality; it is whether a state-owned bank growing with the system deserves more than the ~1x core book the market has paid for it."
+     }
+    ]
+   },
+   {
+    "id": "history",
+    "nav": "History & corporate actions",
+    "kicker": "History",
+    "title": "History: from the FY18 loss to record profits, one QIP and three subsidiary sales",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Corporate actions and what they did to the numbers",
+       "head": [
+        "When",
+        "Event",
+        "Effect on the numbers"
+       ],
+       "wide": [
+        1,
+        2
+       ],
+       "rows": [
+        [
+         "FY18",
+         "Net loss of ₹6,547 cr (standalone) as the RBI asset-quality review forced bad-loan recognition",
+         "Equity capital ₹797 cr → ₹892 cr (Screener): share count up 12% in FY18"
+        ],
+        [
+         "FY22-FY25",
+         "Bad-loan clean-up: gross NPA 3.97% → 1.82%; provisions ₹24,452 cr → ₹15,308 cr",
+         "Profit ₹31,676 cr → ₹70,901 cr"
+        ],
+        [
+         "FY24",
+         "₹7,100 cr one-time pension/wage charge (exceptional item in the press release; in opex on Screener)",
+         "FY24 profit and cost-to-income depressed"
+        ],
+        [
+         "Sep-2025",
+         "Sale of 13.18% of Yes Bank to SMBC at ₹21.50 (₹8,889 cr); SBI keeps 10.78%",
+         "One-time gain in Q2FY26"
+        ],
+        [
+         "Jul-2025",
+         "QIP of ₹25,000 cr at ₹817 (30.6 cr shares); Government 56.92% → 55.03%",
+         "Shares 892.5 cr → 923.1 cr (+3.4%); CET1 11.5% after the issue (Business Standard, 21-Jul-2025)"
+        ],
+        [
+         "Jul-2026",
+         "SBI Funds Management IPO: SBI sold ~6.4% (₹7,356 cr incl. a pre-IPO placement); keeps 55.46%",
+         "Gain in Q2FY27 other income (our ~₹7,000 cr estimate); capital for the ECL transition"
+        ]
+       ],
+       "source": "Screener.in; SBI results via BOBCAPS / PL; Business Standard (17-Sep-2025); The Week / PTI (21-Jul-2025); Chittorgarh, Free Press Journal (Jul-2026)"
+      }
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "Book value per share compounding at ~17% a year since FY22",
+        "unit": "Book value per share, standalone (₹)",
+        "x": "fin.labels",
+        "from": "FY17",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "BVPS",
+          "ref": "fin.bvps",
+          "fmt": "n1"
+         }
+        ],
+        "labels": "ends",
+        "source": "Screener.in; GAM estimates"
+       },
+       {
+        "type": "column",
+        "title": "Shares outstanding: steps in FY18 and FY26 (QIP)",
+        "unit": "Shares (crore)",
+        "x": "fin.labels",
+        "from": "FY17",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Shares",
+          "ref": "fin.sharesOut",
+          "fmt": "num"
+         }
+        ],
+        "labels": "all",
+        "min": 700,
+        "source": "Screener.in; GAM estimates"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "industry",
+    "nav": "Industry",
+    "kicker": "Industry",
+    "title": "Indian banking in FY26: credit +13%, deposits +10%, margins squeezed to ~3%",
+    "blocks": [
+     {
+      "p": "In FY26 the system's advances grew 13% to ₹202 lakh crore and deposits 10% to ₹241 lakh crore, so loans outgrew deposits again (credit-deposit ratio ~84%); CASA grew only 8.8% and the industry CASA ratio fell to 35.9%; sector NIM moderated to ~3.0% and GNPA improved to 1.9% (as cited in Federal Bank's FY26 annual report, p.154, from RBI and BCG data)."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "SBI vs the system, FY26",
+       "head": [
+        "Metric",
+        "System",
+        "SBI (standalone)",
+        "Read-across"
+       ],
+       "wide": [
+        3
+       ],
+       "rows": [
+        [
+         "Advances growth",
+         "13%",
+         "+17% (net)",
+         "Faster than the system"
+        ],
+        [
+         "Deposit growth",
+         "10%",
+         "+11%",
+         "In line"
+        ],
+        [
+         "CASA ratio",
+         "35.9%",
+         "39.46% (domestic)",
+         "Better: cheaper funding"
+        ],
+        [
+         "NIM",
+         "~3.0%",
+         "3.03% (domestic)",
+         "In line"
+        ],
+        [
+         "Gross NPA",
+         "1.9%",
+         "1.49%",
+         "Better"
+        ],
+        [
+         "ROA",
+         "1.3%",
+         "1.12%",
+         "Below: big bank, thin margins, high leverage"
+        ]
+       ],
+       "source": "Federal Bank AR FY26 p.58-59, 150, 154 (system); SBI results (FY26) via PL, JM Financial"
+      }
+     },
+     {
+      "callout": "**So what:** SBI grows a little faster than the system on loans and in line on deposits. Its edge is the cost and stickiness of its deposits and its reach; its weakness is a ROA that, at ~1.1%, is below the system's and well below the best private banks, offset by higher leverage."
+     }
+    ]
+   },
+   {
+    "id": "tailwind",
+    "nav": "Tailwind test",
+    "kicker": "Tailwind test",
+    "title": "Does the sector tailwind reach SBI? Credit growth yes; margins and deposits no",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Tailwind test",
+       "head": [
+        "Tailwind",
+        "Reaches SBI?",
+        "Evidence"
+       ],
+       "wide": [
+        2
+       ],
+       "rows": [
+        [
+         "Credit growth of 12-15% a year",
+         "Yes",
+         "Net advances +19% YoY in Q1FY27; guidance raised to 14-15%"
+        ],
+        [
+         "Corporate capex cycle",
+         "Yes, more than peers",
+         "Corporate loans +18% YoY; pipeline ~₹9 lakh crore (Q1FY27 call)"
+        ],
+        [
+         "Benign credit cycle",
+         "Yes",
+         "Slippage ratio 0.57%; GNPA 1.47%, a two-decade low"
+        ],
+        [
+         "Falling deposit costs after the 2025 rate cuts",
+         "Partly",
+         "Cost of deposits ~4.9% (MOSL); but loans reprice faster than deposits"
+        ],
+        [
+         "Financialisation of savings (insurance, mutual funds)",
+         "Yes, through subsidiaries",
+         "SBI Life, SBI MF (India's largest fund house), SBI Card"
+        ],
+        [
+         "Government capex and directed lending",
+         "Mixed",
+         "Volume, but at thin spreads and with policy risk"
+        ]
+       ],
+       "source": "MOSL, ICICI Direct, Ventura, Upstox (Aug-2026); GAM Research"
+      }
+     }
+    ]
+   },
+   {
+    "id": "franchise",
+    "nav": "Deposit franchise",
+    "kicker": "Funding",
+    "title": "The deposit franchise: ₹60 lakh crore at ~4.9%, but CASA is slipping and deposits grow only 10%",
+    "blocks": [
+     {
+      "p": "SBI's real asset is its liability side. Deposits were ₹60.1 lakh crore at Jun-2026, savings and current accounts 39.24% of domestic deposits, and the cost of deposits ~4.9% (MOSL). But the domestic CASA ratio has slipped every year, from 43.8% (FY22, broker basis) to 39.46% (FY26), as savers moved money into term deposits and mutual funds, and deposits grew only 9.73% YoY in Q1FY27 against loans at 19%. The loan-deposit ratio rose to 83.1% (Jun-2026) from 81.6% at Mar-2026. Management guides 10-11% deposit growth and is raising cheap foreign-currency deposits (FCNR(B): ~USD 6bn by Aug-2026, target ~USD 10bn)."
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Domestic CASA ratio: down ~4 points in four years",
+        "unit": "CASA ÷ domestic deposits (%), company; FY22-23 broker basis",
+        "x": [
+         "FY22",
+         "FY23",
+         "FY24",
+         "FY25",
+         "FY26"
+        ],
+        "series": [
+         {
+          "name": "CASA ratio",
+          "values": [
+           43.8,
+           42.1,
+           41.11,
+           39.97,
+           39.46
+          ],
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "min": 30,
+        "max": 46,
+        "source": "SBI results via PL Capital, BOBCAPS, press"
+       },
+       {
+        "type": "column",
+        "title": "CASA deposits flat for three quarters",
+        "unit": "CASA deposits, standalone (₹ lakh crore)",
+        "x": [
+         "Q1FY26",
+         "Q2FY26",
+         "Q3FY26",
+         "Q4FY26",
+         "Q1FY27"
+        ],
+        "series": [
+         {
+          "name": "CASA",
+          "values": [
+           20.7,
+           21.2,
+           21.4,
+           22.6,
+           22.6
+          ],
+          "fmt": "n1"
+         }
+        ],
+        "labels": "all",
+        "min": 15,
+        "source": "Motilal Oswal, SBIN Q1FY27 result update, 8-Aug-2026, https://investmentguruindia.com/editorial/uploads/news-pdf/4bbcfc40_SBIN-20260807-MOFSL-RU-PG14.pdf"
+       }
+      ]
+     },
+     {
+      "callout": "**So what:** cheap, sticky deposits are why SBI can lend at thin spreads and still earn ~1.1% on assets. The franchise is intact, but deposits are no longer growing as fast as loans: either margins give (dearer term and wholesale money) or growth slows. Our model assumes a little of both."
+     }
+    ]
+   },
+   {
+    "id": "loans",
+    "nav": "Loan book",
+    "kicker": "Lending",
+    "title": "The loan book: growing 15-19% across every segment, led by agriculture and SME",
+    "blocks": [
+     {
+      "p": "Gross advances reached ₹50.5 lakh crore at Jun-2026 (+18.63% YoY). Every segment grew double digits: agriculture +25%, SME +22%, foreign offices +21%, corporate +18%, retail personal +15% (Ventura, Upstox). Retail's share fell about a point in a year to 35% as Xpress Credit (unsecured salary loans) slowed by design. The corporate pipeline is ~₹9 lakh crore. We model net advances +{{F.aumGrowth.0|pct0}} / +{{F.aumGrowth.1|pct0}} / +{{F.aumGrowth.2|pct0}} for FY27-29E, inside the 14-15% guidance and slowing as deposits constrain."
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Advances growth: re-accelerated to 17% in FY26",
+        "unit": "Growth in standalone net advances (%)",
+        "x": "fin.labels",
+        "from": "FY23",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Growth",
+          "ref": "fin.aumGrowth",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "min": 0,
+        "source": "SBI results; GAM estimates"
+       },
+       {
+        "type": "column",
+        "title": "Loan mix a year apart",
+        "unit": "% of gross advances",
+        "x": [
+         "Home loans",
+         "Xpress credit (personal)",
+         "Auto",
+         "Other retail",
+         "Agriculture",
+         "SME",
+         "Corporate",
+         "International"
+        ],
+        "series": [
+         {
+          "name": "Q1FY26",
+          "values": [
+           20,
+           8.2,
+           3,
+           5,
+           8.2,
+           12.4,
+           28.3,
+           14.9
+          ],
+          "fmt": "n1"
+         },
+         {
+          "name": "Q1FY27",
+          "values": [
+           19,
+           7.4,
+           2.7,
+           6,
+           8.7,
+           12.8,
+           28.1,
+           15.3
+          ],
+          "fmt": "n1"
+         }
+        ],
+        "labels": "none",
+        "source": "Motilal Oswal, SBIN Q1FY27 result update, 8-Aug-2026, https://investmentguruindia.com/editorial/uploads/news-pdf/4bbcfc40_SBIN-20260807-MOFSL-RU-PG14.pdf"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "spread",
+    "nav": "Spread & NIM",
+    "kicker": "Margins",
+    "title": "Margins: domestic NIM back to ~3.0%, but the FY23 peak (3.58%) is not coming back",
+    "blocks": [
+     {
+      "p": "Domestic NIM was 3.58% in FY23, 3.43% in FY24, 3.21% in FY25 and 3.03% in FY26; it dipped to 2.93% in Q4FY26 and recovered to 3% in Q1FY27 (whole bank 2.86%). Management guides ~3% (MOSL: \"to remain above 3%\"). The 2025 repo cuts repriced loans first; deposit costs follow with a lag, which helped Q1. Against that, deposits grow slower than loans, and treasury yields have fallen."
+     },
+     {
+      "p": "Our engine measures margin per rupee of advances (interest earned on loans AND investments ÷ average advances), so its NIM (~3.8% in FY26) is higher than SBI's 3.0% on earning assets; the trend is what matters. We model NIM on this basis of {{F.nim.0|pct}} / {{F.nim.1|pct}} / {{F.nim.2|pct}}: yield {{F.yieldOnAum.0|pct}} → {{F.yieldOnAum.2|pct}}, cost of funds {{F.costOfFunds.0|pct}} → {{F.costOfFunds.2|pct}}."
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "Engine NIM (on advances): steadily lower",
+        "unit": "NII ÷ average advances (%)",
+        "x": "fin.labels",
+        "from": "FY23",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "NIM (engine)",
+          "ref": "fin.nim",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "min": 3,
+        "max": 5,
+        "source": "Screener.in; GAM estimates"
+       },
+       {
+        "type": "line",
+        "title": "Yield and funding cost converge",
+        "unit": "% (engine basis)",
+        "x": "fin.labels",
+        "from": "FY23",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Interest earned ÷ avg advances",
+          "ref": "fin.yieldOnAum",
+          "fmt": "pct"
+         },
+         {
+          "name": "Interest expended ÷ avg funding",
+          "ref": "fin.costOfFunds",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "ends",
+        "min": 0,
+        "source": "Screener.in; GAM estimates"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "quality",
+    "nav": "Asset quality",
+    "kicker": "Asset quality",
+    "title": "Asset quality: the cleanest in two decades; credit cost can only go up from here",
+    "blocks": [
+     {
+      "p": "Gross NPA was 1.47% (₹74,272 cr) and net NPA 0.38% (₹19,159 cr) at Jun-2026, with 74.2% provision cover (91.8% counting written-off loans). Gross slippages were ₹7,360 cr in Q1FY27 (0.57% annualised; agriculture ~₹2,600 cr, SME ~₹2,300 cr, personal ~₹2,100 cr per PL/MOSL), against recoveries and upgrades of ₹3,570 cr. Provisions excluding tax were ₹5,047 cr, of which ~₹850 cr for the performance-linked incentive (MOSL), i.e. ~0.4% of loans annualised in total; loan-loss provisions alone were 0.27% (company)."
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Slippages vs provisions, quarterly",
+        "unit": "₹ billion, standalone",
+        "x": [
+         "Q1FY26",
+         "Q2FY26",
+         "Q3FY26",
+         "Q4FY26",
+         "Q1FY27"
+        ],
+        "series": [
+         {
+          "name": "Gross slippages",
+          "values": [
+           84,
+           50,
+           48.6,
+           55.5,
+           73.6
+          ],
+          "fmt": "num"
+         },
+         {
+          "name": "Provisions (excl. tax)",
+          "values": [
+           47.6,
+           54,
+           45.1,
+           28.7,
+           50.5
+          ],
+          "fmt": "num"
+         }
+        ],
+        "labels": "all",
+        "source": "Motilal Oswal, SBIN Q1FY27 result update, 8-Aug-2026, https://investmentguruindia.com/editorial/uploads/news-pdf/4bbcfc40_SBIN-20260807-MOFSL-RU-PG14.pdf"
+       },
+       {
+        "type": "line",
+        "title": "Our credit cost: 0.42-0.46%, above FY25-26",
+        "unit": "Provisions ÷ average advances (%)",
+        "x": "fin.labels",
+        "from": "FY23",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Credit cost",
+          "ref": "fin.creditCost",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "min": 0,
+        "max": 0.8,
+        "source": "SBI results; GAM estimates"
+       }
+      ]
+     },
+     {
+      "callout": "**So what:** with GNPA at 1.5% and 92% total cover, the downside from today's book is small; the risk is the next cycle. Agriculture and SME, the fastest-growing books, produced two-thirds of Q1 slippages. The move to expected-credit-loss (ECL) provisioning is the known unknown: management expects no material impact, helped by the SBI MF sale proceeds."
+     }
+    ]
+   },
+   {
+    "id": "capital",
+    "nav": "Capital & leverage",
+    "kicker": "Capital",
+    "title": "Capital: CET1 12.9% after the QIP and the SBI MF sale; growth is self-funded",
+    "blocks": [
+     {
+      "p": "CET1 was 10.36% in FY24 and 10.81% in FY25, rose to 12.29% in FY26 after the ₹25,000 cr QIP (Jul-2025, at ₹817, ~1.6x the then book per share), and reached 12.9% at Jun-2026 (CRAR 15.67%, Tier 1 13.9%; MOSL, SBI press release). The SBI MF sale (₹7,356 cr of proceeds, Jul-2026) adds to capital in Q2FY27. With profit retention of ~80%, book grows ~12-14% a year in our model, enough to fund 13-15% loan growth: we assume no new equity."
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "CRAR, FY22-FY26 and Q1FY27",
+        "unit": "Capital adequacy ratio, standalone (%)",
+        "x": [
+         "FY22",
+         "FY23",
+         "FY24",
+         "FY25",
+         "FY26",
+         "Q1FY27"
+        ],
+        "series": [
+         {
+          "name": "CRAR",
+          "values": [
+           13.8,
+           14.7,
+           14.28,
+           14.25,
+           15.4,
+           15.67
+          ],
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "min": 10,
+        "max": 17,
+        "source": "SBI results via BOBCAPS, JM Financial; SBI press release (7-Aug-2026)"
+       },
+       {
+        "type": "line",
+        "title": "Leverage drifts down from ~18x to ~14x assets to equity",
+        "unit": "Total assets ÷ net worth (x), standalone",
+        "x": "fin.labels",
+        "from": "FY19",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Assets ÷ equity",
+          "ref": "fin.assetsToEquity",
+          "fmt": "n1"
+         }
+        ],
+        "labels": "all",
+        "min": 8,
+        "max": 20,
+        "source": "Screener.in; GAM estimates"
+       }
+      ]
+     },
+     {
+      "callout": "**Engine limit:** the lender engine proxies capital by equity ÷ advances; it has no risk-weighted assets, CET1 or CRAR forecast. SBI reports them quarterly; we cite them rather than forecast them."
+     }
+    ]
+   },
+   {
+    "id": "roatree",
+    "nav": "ROA → ROE",
+    "kicker": "Returns",
+    "title": "ROA → ROE: a ~1.1% ROA on ~14x leverage gives a mid-teens ROE",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Return tree, standalone (% of average advances unless stated)",
+       "head": [
+        "Year",
+        "NII",
+        "Other income",
+        "Opex",
+        "Provisions",
+        "Tax rate",
+        "Profit ÷ advances",
+        "ROA (assets)",
+        "Assets ÷ equity (x)",
+        "ROE"
+       ],
+       "rows": [
+        [
+         "FY23",
+         "4.88",
+         "1.23",
+         "-3.29",
+         "-0.56",
+         "25.3",
+         "1.69",
+         "0.96",
+         "16.8",
+         "16.5"
+        ],
+        [
+         "FY24",
+         "4.63",
+         "1.50",
+         "-3.62",
+         "-0.14",
+         "25.3",
+         "1.77",
+         "1.04",
+         "16.4",
+         "17.3"
+        ],
+        [
+         "FY25",
+         "4.23",
+         "1.58",
+         "-3.00",
+         "-0.39",
+         "25.6",
+         "1.80",
+         "1.10",
+         "15.1",
+         "17.3"
+        ],
+        [
+         "FY26",
+         "3.83",
+         "1.62",
+         "-2.73",
+         "-0.39",
+         "24.1",
+         "1.77",
+         "1.12",
+         "14.0",
+         "16.2"
+        ],
+        [
+         "FY27E",
+         "3.76",
+         "1.54",
+         "-2.52",
+         "-0.42",
+         "25.2",
+         "1.76",
+         "1.13",
+         "14.2",
+         "15.9"
+        ],
+        [
+         "FY28E",
+         "3.71",
+         "1.35",
+         "-2.43",
+         "-0.45",
+         "25.2",
+         "1.63",
+         "1.04",
+         "14.4",
+         "14.9"
+        ],
+        [
+         "FY29E",
+         "3.62",
+         "1.31",
+         "-2.36",
+         "-0.46",
+         "25.2",
+         "1.58",
+         "1.01",
+         "14.4",
+         "14.6"
+        ]
+       ],
+       "source": "Screener.in (standalone), SBI results; GAM estimates FY27-29E. FY24 opex includes the ₹7,100 cr pension charge."
+      }
+     },
+     {
+      "p": "FY26's ROE of {{fin.roe.11|pct}} (our basis: profit ÷ average total equity; SBI reports 18.6% on its own definition) came from ~3.8% NII on advances plus ~1.6% other income, less 2.7% operating cost and 0.4% provisions. In our forecast margins slip and credit cost edges up, cost efficiency improves, and ROE settles around {{F.roe.2|pct}}. That is still above our {{dcf.ke|pct}} cost of equity: SBI earns its cost of capital, which is why the bank should trade above book."
+     }
+    ]
+   },
+   {
+    "id": "trajectory",
+    "nav": "Financial trajectory",
+    "kicker": "Financials",
+    "title": "Profit up 2.5x since FY22 as bad loans were cleaned up; from here growth slows to high single digits",
+    "blocks": [
+     {
+      "p": "Standalone profit rose from ₹31,676 cr in FY22 to ₹80,032 cr in FY26. Two things did it: net interest income grew 43% (₹1.21 lakh crore to ₹1.73 lakh crore) as advances rose 78%, and the cost of the old bad-loan cycle faded (gross NPA 3.97% → 1.49%). Provisions were ₹24,452 cr in FY22, fell to ₹4,914 cr in FY24 on write-backs, and settled at ₹17,538 cr (0.39% of advances) in FY26. The tailwinds are now spent: margins have come down from the FY23 peak (domestic NIM 3.58% → 3.03%), and credit cost has normalised. Q1FY27 profit grew 10% to ₹21,121 cr."
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Profit: the clean-up years are behind it",
+        "unit": "Standalone net profit (₹ crore)",
+        "x": "fin.labels",
+        "from": "FY17",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Net profit",
+          "ref": "fin.pat",
+          "fmt": "num"
+         }
+        ],
+        "labels": "all",
+        "source": "Company, GAM Research estimates (FY27-29E), standalone"
+       },
+       {
+        "type": "line",
+        "title": "ROE peaked at ~17% (our basis) and drifts to ~15%",
+        "unit": "Return on average equity, standalone (%)",
+        "x": "fin.labels",
+        "from": "FY17",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "ROE",
+          "ref": "fin.roe",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "min": -5,
+        "max": 20,
+        "source": "Company, GAM Research estimates (FY27-29E), standalone"
+       }
+      ]
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Net interest income is the engine; other income adds ~40% on top",
+        "unit": "₹ crore",
+        "x": "fin.labels",
+        "from": "FY19",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Net interest income",
+          "ref": "fin.nii",
+          "fmt": "num"
+         },
+         {
+          "name": "Other income (fees, treasury)",
+          "ref": "fin.otherIncome",
+          "fmt": "num"
+         }
+        ],
+        "labels": "none",
+        "source": "Company, GAM Research estimates (FY27-29E), standalone"
+       },
+       {
+        "type": "line",
+        "title": "Credit cost: FY24 was the unusual year",
+        "unit": "Provisions ÷ average advances (%)",
+        "x": "fin.labels",
+        "from": "FY23",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Credit cost",
+          "ref": "fin.creditCost",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "min": 0,
+        "max": 0.8,
+        "source": "Company, GAM Research estimates (FY27-29E), standalone"
+       }
+      ]
+     },
+     {
+      "callout": "**Our view:** we forecast EPS of ₹{{F.eps.0|n2}} / {{F.eps.1|n2}} / {{F.eps.2|n2}} for FY27-29E and ROE of {{F.roe.0|pct}} / {{F.roe.1|pct}} / {{F.roe.2|pct}} (average total equity incl. revaluation reserves; SBI reports ~18% on its own basis). FY27E includes a ~₹7,000 cr pre-tax gain on the SBI Funds Management stake sale; without it FY27E profit would be ~₹5,200 cr lower. Underneath, growth slows to high single digits as margins edge down and credit cost drifts up from its low."
+     }
+    ]
+   },
+   {
+    "id": "subsidiaries",
+    "nav": "Subsidiaries",
+    "kicker": "Group",
+    "title": "The subsidiaries: ₹206 a share at market, ₹170 in our SOTP after a 20% holding discount",
+    "blocks": [
+     {
+      "p": "Three of SBI's subsidiaries are listed: SBI Life (55.32%), SBI Card (68.58%) and, since 21-Jul-2026, SBI Funds Management (55.46%). At the 30-Sep-2026 closes SBI's shares in them were worth ₹1,90,133 cr, ₹206 per SBI share, 21% of SBI's price. Unlisted SBI General (69.1%) and SBI Caps (100%), plus SBI's 10.78% of Yes Bank and 10% of UTI AMC, are worth roughly ₹63 a share at brokers' values and market prices: we leave them inside the bank multiple, as they were throughout its history (see valuation)."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Listed subsidiaries in our sum of the parts",
+       "head": [
+        "Company",
+        "SBI stake",
+        "30-Sep close (₹)",
+        "Value we use (₹/share)",
+        "SBI's share (₹ cr)",
+        "Per SBI share (₹)"
+       ],
+       "rows": [
+        [
+         "SBI Life Insurance",
+         "55.32%",
+         "1696.4",
+         "1,540 (GAM target)",
+         "85,435",
+         "92.6"
+        ],
+        [
+         "SBI Cards and Payment Services",
+         "68.58%",
+         "578.1",
+         "810 (GAM target)",
+         "52,866",
+         "57.3"
+        ],
+        [
+         "SBI Funds Management (SBI MF)",
+         "55.46%",
+         "516.1",
+         "516.1 (market; not covered)",
+         "58,294",
+         "63.2"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Gross**",
+          "",
+          "",
+          "",
+          "**1,96,596**",
+          "**213.0**"
+         ]
+        },
+        [
+         "Less 20% holding discount",
+         "",
+         "",
+         "",
+         "−39,319",
+         "−42.6"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Net, in our target**",
+          "",
+          "",
+          "",
+          "**1,57,276**",
+          "**170.4**"
+         ]
+        }
+       ],
+       "source": "NSE closes 30-Sep-2026; GAM published targets (SBI Life ₹1,540; SBI Card ₹810); shares from our models; SBI MF shares from the IPO (Chittorgarh); GAM Research"
+      }
+     },
+     {
+      "callout": "**So what:** the subsidiaries are worth ~₹170 a share after discount, ~18% of our target. They are good businesses, but much of their value is already visible in market prices; SBI General's listing is the next step and has no date."
+     }
+    ]
+   },
+   {
+    "id": "moat",
+    "nav": "Competitive advantage",
+    "kicker": "Moat",
+    "title": "Competitive advantage: a scale and trust moat on deposits; no pricing power in lending",
+    "blocks": [
+     {
+      "verdicts": [
+       [
+        "Deposit franchise",
+        "Advantage",
+        "₹60 lakh crore of deposits, ~25% of the system; domestic CASA 39.46%; sovereign backing.",
+        "Durable: trust and reach are hard to copy; CASA share eroding slowly."
+       ],
+       [
+        "Scale and cost",
+        "Advantage",
+        "Cost-to-income 46.7% in Q1FY27 (PL) despite a large legacy workforce; cost ÷ assets ~1.6% in FY26 (MOSL).",
+        "Improving as wage and pension one-offs pass."
+       ],
+       [
+        "Underwriting",
+        "Parity",
+        "GNPA 1.47%, slippage 0.57%; the FY16-FY18 corporate cycle shows the risk when growth is pushed.",
+        "Proven in a benign cycle; untested in the next one."
+       ],
+       [
+        "Loan pricing",
+        "Disadvantage",
+        "Large corporate and government-linked book at thin spreads; ROA ~1.1% vs ~1.3% for the system.",
+        "Structural for a state-owned lender."
+       ],
+       [
+        "Group cross-sell",
+        "Advantage",
+        "Bancassurance (SBI Life), mutual funds (SBI MF), cards (SBI Card) sold through the branch network.",
+        "Durable; value sits partly outside the bank."
+       ],
+       [
+        "Government ownership",
+        "Two-edged",
+        "Cheap trusted deposits and capital support; policy-directed lending and dividend decisions.",
+        "The reason for the persistent discount to private peers."
+       ]
+      ],
+      "head": [
+       "Source of advantage",
+       "Verdict",
+       "Evidence",
+       "Durability"
+      ],
+      "title": "Moat scorecard",
+      "source": "SBI results; MOSL, PL (Aug-2026); GAM Research"
+     },
+     {
+      "callout": "**Verdict:** SBI has a real, wide moat on the funding side and in distribution. It earns ROE above its cost of equity because of leverage and cheap deposits, not because it can price loans richly. That justifies a premium to book, but the market has consistently capped it near 1x core book because of state ownership."
+     }
+    ]
+   },
+   {
+    "id": "guidance",
+    "nav": "Q1FY27 & guidance",
+    "kicker": "Latest quarter",
+    "title": "Q1FY27: profit +10%, NII +15%, domestic NIM 3.0%; loan guidance raised",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Q1FY27 vs Q4FY26 (standalone, ₹ crore)",
+       "head": [
+        "",
+        "Q4FY26",
+        "Q1FY27",
+        "Q1 YoY"
+       ],
+       "rows": [
+        [
+         "Net interest income",
+         "44,379",
+         "46,992",
+         "+14.88%"
+        ],
+        [
+         "Other income",
+         "17,314",
+         "15,923",
+         "−8%"
+        ],
+        [
+         "Operating expenses",
+         "–",
+         "29,386",
+         "+5.4%"
+        ],
+        [
+         "Operating profit",
+         "–",
+         "33,529",
+         "+9.8%"
+        ],
+        [
+         "Provisions (excl. tax)",
+         "2,872",
+         "5,047",
+         "+6%"
+        ],
+        [
+         "Net profit",
+         "19,684",
+         "21,121",
+         "+10.23%"
+        ],
+        [
+         "Domestic NIM / whole-bank NIM (%)",
+         "2.93 / 2.81",
+         "3 / 2.86",
+         ""
+        ],
+        [
+         "GNPA / NNPA (%)",
+         "1.49 / 0.39",
+         "1.47 / 0.38",
+         ""
+        ]
+       ],
+       "source": "PL Capital, ICICI Direct, Ventura, Business Today (7-12 Aug-2026); Screener (Q4FY26 profit)"
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "What management guided (known by 30-Sep-2026)",
+       "head": [
+        "Item",
+        "Guidance",
+        "Our model"
+       ],
+       "wide": [
+        1,
+        2
+       ],
+       "rows": [
+        [
+         "Loan growth",
+         "14-15% (raised from 13-15%; PL reports 14-16%)",
+         "Advances +{{F.aumGrowth.0|pct0}} / +{{F.aumGrowth.1|pct0}} / +{{F.aumGrowth.2|pct0}}"
+        ],
+        [
+         "Deposit growth",
+         "10-11%",
+         "Funding is the balancing item"
+        ],
+        [
+         "NIM",
+         "domestic NIM ~3% (MOSL: to stay above 3%)",
+         "Engine NIM (on advances) {{F.nim.0|pct}} → {{F.nim.2|pct}}"
+        ],
+        [
+         "Credit cost",
+         "no numeric guide; no material uptick expected, including from ECL",
+         "{{F.creditCost.0|pct}} / {{F.creditCost.1|pct}} / {{F.creditCost.2|pct}}"
+        ],
+        [
+         "Cost-to-income",
+         "Not guided",
+         "47.6% / 48.1% / 47.8% (company-style)"
+        ]
+       ],
+       "source": "Q1FY27 call (7-Aug-2026) via MOSL, ICICI Direct, PL, Ventura"
+      }
+     }
+    ]
+   },
+   {
+    "id": "earningsquality",
+    "nav": "Earnings quality",
+    "kicker": "Accounting",
+    "title": "Earnings quality: clean, but other income carries one-offs both ways",
+    "blocks": [
+     {
+      "p": "We could not fetch SBI's FY26 annual report to quote the auditors' opinion (gap); we know of no qualification in the sources we read. The swing items are in other income and opex: FY24 carried a ₹7,100 cr pension/wage charge; Q2FY26 a gain on the Yes Bank sale; Q4FY26 ~₹1,000 cr of interest on an income-tax refund (MOSL); and Q2FY27 will carry the SBI MF sale gain. Treasury income fell 32% YoY in Q1FY27 to ₹4,319 cr as bond yields stopped falling. We include the SBI MF gain in FY27E (~₹7,000 cr pre-tax, our estimate) and flag it wherever we show growth."
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Other income: fees steady, treasury lumpy",
+        "unit": "Other income, standalone (₹ crore)",
+        "x": "fin.labels",
+        "from": "FY20",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Other income",
+          "ref": "fin.otherIncome",
+          "fmt": "num"
+         }
+        ],
+        "labels": "all",
+        "source": "Screener.in; GAM estimates (FY27E incl. the SBI MF gain)"
+       },
+       {
+        "type": "column",
+        "title": "Tax rate normal at ~25%",
+        "unit": "Tax ÷ PBT, standalone (%)",
+        "x": "fin.labels",
+        "from": "FY21",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Tax rate",
+          "ref": "fin.taxRate",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "all",
+        "min": 0,
+        "max": 30,
+        "source": "Screener.in; GAM estimates"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "balance",
+    "nav": "Balance sheet",
+    "kicker": "Balance sheet",
+    "title": "A ₹76 lakh crore balance sheet: ₹60 lakh crore of deposits, ~14x assets to equity",
+    "blocks": [
+     {
+      "p": "At Mar-2026 SBI (standalone) had ₹76.2 lakh crore of assets: ₹48.8 lakh crore of net advances, ₹18.0 lakh crore of investments (mostly government securities held for the statutory liquidity ratio) and the rest in cash, balances with the RBI and other assets. It was funded by ₹59.8 lakh crore of deposits, ₹7.3 lakh crore of borrowings, ₹3.7 lakh crore of other liabilities and ₹5.4 lakh crore of shareholders' equity (Screener, standalone). In the engine, deposits and borrowings are one funding line that balances the sheet."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Balance sheet snapshot, standalone (₹ crore)",
+       "head": [
+        "",
+        "Mar-22",
+        "Mar-24",
+        "Mar-25",
+        "Mar-26"
+       ],
+       "rows": [
+        [
+         "Net advances",
+         "{{fin.aum.7|num}}",
+         "{{fin.aum.9|num}}",
+         "{{fin.aum.10|num}}",
+         "{{fin.aum.11|num}}"
+        ],
+        [
+         "Deposits",
+         "{{A.deposits.7|num}}",
+         "{{A.deposits.9|num}}",
+         "{{A.deposits.10|num}}",
+         "{{A.deposits.11|num}}"
+        ],
+        [
+         "Borrowings",
+         "{{A.borrowings.7|num}}",
+         "{{A.borrowings.9|num}}",
+         "{{A.borrowings.10|num}}",
+         "{{A.borrowings.11|num}}"
+        ],
+        [
+         "Investments + cash (liquidity)",
+         "{{fin.liquidity.7|num}}",
+         "{{fin.liquidity.9|num}}",
+         "{{fin.liquidity.10|num}}",
+         "{{fin.liquidity.11|num}}"
+        ],
+        [
+         "Net worth",
+         "{{A.netWorth.7|num}}",
+         "{{A.netWorth.9|num}}",
+         "{{A.netWorth.10|num}}",
+         "{{A.netWorth.11|num}}"
+        ],
+        [
+         "Total assets",
+         "{{A.totalAssets.7|num}}",
+         "{{A.totalAssets.9|num}}",
+         "{{A.totalAssets.10|num}}",
+         "{{A.totalAssets.11|num}}"
+        ],
+        [
+         "Assets ÷ equity (x)",
+         "{{fin.assetsToEquity.7|n1}}",
+         "{{fin.assetsToEquity.9|n1}}",
+         "{{fin.assetsToEquity.10|n1}}",
+         "{{fin.assetsToEquity.11|n1}}"
+        ]
+       ],
+       "source": "SBI results (FY22-FY26) via broker notes and press releases; Screener.in (standalone), GAM Research"
+      }
+     },
+     {
+      "pair": [
+       {
+        "type": "stacked",
+        "title": "Funding grows with the book; equity jumps with the Jul-2025 QIP",
+        "unit": "Lakh crore at March",
+        "x": "fin.labels",
+        "from": "FY19",
+        "to": "FY29E",
+        "series": [
+         {
+          "name": "Deposits + borrowings",
+          "ref": "fin.borrowings",
+          "scale": 0.00001,
+          "fmt": "n1"
+         },
+         {
+          "name": "Net worth",
+          "ref": "fin.netWorth",
+          "scale": 0.00001,
+          "fmt": "n1"
+         }
+        ],
+        "minLabel": 2,
+        "source": "Company, GAM Research estimates (FY27-29E), standalone"
+       },
+       {
+        "type": "line",
+        "title": "Operating cash flow swings with deposits and loans: not a guide for a bank",
+        "unit": "Cash from operations (₹ crore)",
+        "x": "A.labels",
+        "from": "FY17",
+        "series": [
+         {
+          "name": "Cash from operations",
+          "ref": "A.cfo",
+          "fmt": "num"
+         }
+        ],
+        "labels": "last",
+        "source": "Screener.in cash flow (standalone)"
+       }
+      ]
+     },
+     {
+      "callout": "**Read this right:** for a bank, deposits taken and loans made both run through operating cash flow, so its sign says nothing about quality. What matters is capital: CET1 rose from 10.81% (Mar-2025) to 12.29% (Mar-2026) with the ₹25,000 cr QIP and retained profit, and to 12.9% at Jun-2026 (MOSL); CRAR 15.67% (SBI press release, 7-Aug-2026). Leverage at ~14x assets to equity is higher than private peers (~8-10x), which is why SBI earns ~1.1% on assets but ~16-18% on equity."
+     }
+    ]
+   },
+   {
+    "id": "ownership",
+    "nav": "Who owns it",
+    "kicker": "Ownership",
+    "title": "Ownership: the Government holds 55.5%; domestic institutions own a quarter",
+    "blocks": [
+     {
+      "p": "The Government of India owned 55.47% of SBI at Jun-2026 (Screener / BSE), down from 57.42% a year earlier after the Jul-2025 QIP (₹25,000 cr at ₹817). Domestic institutions held 26.52% (LIC alone 9.49% after it bought ₹5,000 cr of the QIP, PTI), foreign investors 10.81%, and individuals and others 7.06%. At 55.5% the Government keeps control, and SBI's public float (~44.5%) already exceeds the 25% minimum public shareholding, so there is no forced dilution; any further sale is a policy choice."
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "Domestic institutions up, foreign funds flat at ~11%",
+        "unit": "% of shares",
+        "x": "SH.periods",
+        "series": [
+         {
+          "name": "FIIs",
+          "ref": "SH.rows.FIIs",
+          "fmt": "pct"
+         },
+         {
+          "name": "DIIs",
+          "ref": "SH.rows.DIIs",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "last",
+        "source": "BSE shareholding pattern, Screener.in"
+       },
+       {
+        "type": "line",
+        "title": "Government stake: 57.5% to 55.5% after the QIP",
+        "unit": "Promoter (Government of India) holding (%)",
+        "x": "SH.periods",
+        "series": [
+         {
+          "name": "Promoter",
+          "ref": "SH.rows.Promoters",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "ends",
+        "min": 50,
+        "max": 60,
+        "source": "BSE shareholding pattern, Screener.in"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "governance",
+    "nav": "Management & governance",
+    "kicker": "Governance",
+    "title": "Management and governance: professional bankers, a government owner",
+    "blocks": [
+     {
+      "p": "SBI is constituted under the State Bank of India Act, 1955. The Government appoints the chairman and managing directors (on the recommendation of the Financial Services Institutions Bureau), names directors to the board, and as majority owner decides on dividends, capital and, through policy, on parts of lending (priority sector, government schemes). Management is drawn from SBI's own career bankers; C. S. Setty was chairman at the SBI MF listing (Jul-2026). We found no regulatory action against SBI material to the investment case in the sources we read; SBI's annual report (where such penalties are disclosed) could not be fetched (gap)."
+     },
+     {
+      "verdicts": [
+       [
+        "Ownership structure",
+        "Moderate",
+        "Government 55.5%; institutions ~37%.",
+        "Stability and implicit support; minority holders cannot change policy."
+       ],
+       [
+        "Management quality",
+        "Strong",
+        "Delivered the FY18-FY26 clean-up: GNPA 3.97% (FY22) → 1.47%, ROA ~1.1%.",
+        "Career management, short CEO tenures by convention."
+       ],
+       [
+        "Board and appointments",
+        "Moderate",
+        "Chairman and MDs appointed by the Government under the SBI Act.",
+        "Less independent than a private bank board."
+       ],
+       [
+        "Disclosure",
+        "Strong",
+        "Quarterly NPA composition, slippage by segment, CASA, NIM, capital ratios; analyst presentations.",
+        "Among the best for a PSU."
+       ],
+       [
+        "Policy risk",
+        "Moderate",
+        "Directed lending, government schemes, wage settlements set industry-wide.",
+        "The core of the PSU discount."
+       ],
+       [
+        "Capital allocation",
+        "Moderate",
+        "Equity raised twice since FY17 (FY18; Jul-2025 QIP at ₹817, ~1.6x book: accretive); payout ~20%; subsidiary stakes monetised (Yes Bank, SBI MF).",
+        "Sensible; the Government's dividend needs come first."
+       ]
+      ],
+      "head": [
+       "Area",
+       "Verdict",
+       "Evidence",
+       "So what"
+      ],
+      "title": "Governance scorecard",
+      "source": "State Bank of India Act, 1955; Screener / BSE shareholding; Business Standard, PTI; GAM Research"
+     },
+     {
+      "callout": "**Our view (AMBER):** we see no accounting or integrity issue. The AMBER is structural: a majority owner whose aims (credit to the economy, dividends, policy) are not always a minority shareholder's. It is the reason SBI's core bank trades near 1x book while earning a mid-teens ROE."
+     }
+    ]
+   },
+   {
+    "id": "forecasts",
+    "nav": "Our forecasts vs the street",
+    "kicker": "Forecasts",
+    "title": "Our forecasts: profit +15% in FY27E with the SBI MF gain, then +6% and +10%",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Key forecasts (standalone)",
+       "x": "fin.labels",
+       "from": "FY24",
+       "to": "FY29E",
+       "rowsRef": [
+        {
+         "name": "Net advances (₹ cr)",
+         "ref": "fin.aum",
+         "fmt": "num"
+        },
+        {
+         "name": "Advances growth (%)",
+         "ref": "fin.aumGrowth",
+         "fmt": "pct"
+        },
+        {
+         "name": "Net interest income (₹ cr)",
+         "ref": "fin.nii",
+         "fmt": "num"
+        },
+        {
+         "name": "Other income (₹ cr)",
+         "ref": "fin.otherIncome",
+         "fmt": "num"
+        },
+        {
+         "name": "Operating expenses (₹ cr)",
+         "ref": "fin.opex",
+         "fmt": "num"
+        },
+        {
+         "name": "Provisions (₹ cr)",
+         "ref": "fin.provisions",
+         "fmt": "num"
+        },
+        {
+         "name": "Credit cost (% avg advances)",
+         "ref": "fin.creditCost",
+         "fmt": "pct"
+        },
+        {
+         "name": "Net profit (₹ cr)",
+         "ref": "fin.pat",
+         "fmt": "num",
+         "hl": true
+        },
+        {
+         "name": "EPS (₹)",
+         "ref": "fin.eps",
+         "fmt": "n2",
+         "hl": true
+        },
+        {
+         "name": "EPS growth (%)",
+         "ref": "fin.epsGrowth",
+         "fmt": "pct"
+        },
+        {
+         "name": "Book value per share (₹)",
+         "ref": "fin.bvps",
+         "fmt": "n1"
+        },
+        {
+         "name": "ROA (%)",
+         "ref": "fin.roa",
+         "fmt": "pct"
+        },
+        {
+         "name": "ROE (%)",
+         "ref": "fin.roe",
+         "fmt": "pct",
+         "hl": true
+        }
+       ],
+       "source": "Company, Screener.in; GAM estimates. FY27E includes ~₹7,000 cr pre-tax gain on the SBI MF stake sale."
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Our estimates vs the street (standing on 30-Sep-2026)",
+       "head": [
+        "Metric",
+        "GAM (standalone)",
+        "Street",
+        "Source"
+       ],
+       "wide": [
+        3
+       ],
+       "rows": [
+        [
+         "FY27E profit (₹ cr)",
+         "{{F.pat.0|num}}",
+         "83,200-85,180",
+         "ICICI Securities, Anand Rathi, Motilal Oswal (8-9 Aug-2026)"
+        ],
+        [
+         "FY28E profit (₹ cr)",
+         "{{F.pat.1|num}}",
+         "92,000-96,400",
+         "Same"
+        ],
+        [
+         "FY28E EPS (₹)",
+         "{{F.eps.1|n2}}",
+         "102.5",
+         "PL Capital (8-Aug-2026)"
+        ],
+        [
+         "FY27E ROE (%)",
+         "{{F.roe.0|pct}}",
+         "15.9",
+         "Motilal Oswal (company-style basis)"
+        ]
+       ],
+       "source": "Broker notes as cited; no consensus standing on 30-Sep-2026 was available to us (gap)."
+      }
+     },
+     {
+      "callout": "**Where we differ:** our FY27E profit is above the street mainly because we include the SBI MF sale gain (~₹5,200 cr after tax), which most August notes did not yet model; without it we are within ~2% of Motilal Oswal. For FY28E we are in the middle of the range."
+     }
+    ]
+   },
+   {
+    "id": "street",
+    "nav": "Street view",
+    "kicker": "Street",
+    "title": "The street: almost all Buys; targets ₹1,200-1,370, median ₹1,300",
+    "blocks": [
+     {
+      "p": "After the Q1FY27 beat (7-Aug-2026) nearly every broker reiterated Buy: Motilal Oswal ₹1,370 (1.5x Mar-28E ABV + ₹352 of subsidiaries), Anand Rathi ₹1,337, ICICI Securities ₹1,300, PL ₹1,200 (1.4x core ABV + ₹257). Bernstein (Market Perform) and Nomura (Neutral) were the cautious voices, both pointing to deposit growth lagging loans; UBS called the stock fairly valued at 1.1x FY28E book. The stock then fell from ~₹1,096 (7-Aug) to ₹959.5 (30-Sep), so by the as-of date the street's targets implied +35% upside at the median."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Critiques we take seriously",
+       "head": [
+        "Argument",
+        "Who",
+        "Our view"
+       ],
+       "wide": [
+        0,
+        2
+       ],
+       "rows": [
+        [
+         "Deposit growth (~10%) lags loans; the loan-deposit ratio rises",
+         "Bernstein, Nomura",
+         "Agree: it caps growth and NIM; in our model."
+        ],
+        [
+         "The stock at ~1.1x FY28E book is fair",
+         "UBS",
+         "Close to our view on the whole stock."
+        ],
+        [
+         "ROA >1% and ROE ~15% are sustainable",
+         "Anand Rathi, Emkay",
+         "Agree on returns; but the market has not paid 1.5x core book for them."
+        ],
+        [
+         "Valuation looks full relative to sustainable returns",
+         "Morgan Stanley",
+         "Partly: at ~1x core book it is not expensive, just not cheap."
+        ]
+       ],
+       "source": "Broker notes and press summaries, 8-12 Aug-2026; GAM Research"
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Brokers' targets (dated on or before 30-Sep-2026)",
+       "head": [
+        "Broker (date)",
+        "Rating",
+        "Target (₹)",
+        "Method"
+       ],
+       "rows": [
+        [
+         "Motilal Oswal (8-Aug-26)",
+         "Buy",
+         "1,370",
+         "SOTP 1.5x Mar-28E ABV (₹685)"
+        ],
+        [
+         "Anand Rathi (9-Aug-26)",
+         "Buy",
+         "1,337",
+         "SOTP 1.5x FY28E ABV"
+        ],
+        [
+         "ICICI Securities (8-Aug-26)",
+         "Buy",
+         "1,300",
+         "SOTP ~1.4x FY28E standalone book"
+        ],
+        [
+         "PL Capital (8-Aug-26)",
+         "Buy",
+         "1,200",
+         "SOTP 1.4x Mar-28E core ABV"
+        ],
+        [
+         "Systematix (10-Aug-26)",
+         "Buy",
+         "1,300",
+         "P/ABV 1.5x FY28E ABV"
+        ],
+        [
+         "Emkay Global (10-Aug-26)",
+         "Buy",
+         "1,350",
+         "not disclosed"
+        ],
+        [
+         "CLSA (10-Aug-26)",
+         "Outperform",
+         "1,325",
+         "not disclosed"
+        ],
+        [
+         "HSBC (10-Aug-26)",
+         "Buy",
+         "1,310",
+         "not disclosed"
+        ],
+        [
+         "Bernstein (10-Aug-26)",
+         "Market Perform",
+         "1,300",
+         "not disclosed"
+        ],
+        [
+         "JM Financial (10-Aug-26)",
+         "Buy",
+         "1,275",
+         "not disclosed"
+        ],
+        [
+         "DRChoksey (11-Aug-26)",
+         "Buy",
+         "1,272",
+         "not disclosed"
+        ]
+       ],
+       "source": "As cited in deep.json; press summaries (Outlook Business, Equentis, Upstox) for brokers whose notes we could not read"
+      }
+     }
+    ]
+   },
+   {
+    "id": "valuation",
+    "nav": "Valuation",
+    "kicker": "Valuation",
+    "title": "Valuation: the bank at 1.00x Sep-28E book plus the listed subsidiaries gives {{dcf.tp|inr}}",
+    "blocks": [
+     {
+      "h": "How the street values State Bank of India"
+     },
+     {
+      "p": "Every broker that discloses a method values SBI as a **sum of the parts**: the standalone bank on **price to adjusted book (P/ABV), 1.4-1.5x FY28E / Mar-28E**, plus the subsidiaries at market or broker multiples, less a holding discount (Motilal Oswal 20%, PL ~15%). Net NPA is ₹18,830 cr, ~₹20 a share, so P/B and P/ABV differ by ~3%; we use P/B on standalone book."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "How the street values the stock",
+       "head": [
+        "Broker",
+        "Rating",
+        "Target (₹)",
+        "Method",
+        "Multiple",
+        "On",
+        "Thesis"
+       ],
+       "wide": [
+        6
+       ],
+       "rows": [
+        [
+         "Motilal Oswal (8-Aug-26)",
+         "Buy",
+         "1,370",
+         "SOTP",
+         "1.5x",
+         "Mar-28E ABV (₹685)",
+         "PAT 15% beat; domestic NIM back at 3%; FY27E ROA/ROE 1.05%/15.9%; subs ₹440/share gross less 20%"
+        ],
+        [
+         "Anand Rathi (9-Aug-26)",
+         "Buy",
+         "1,337",
+         "SOTP",
+         "1.5x",
+         "FY28E ABV",
+         "ROA >1% and ROE ~15% sustainable; growth 50-100bp above the system; best-in-class slippage"
+        ],
+        [
+         "ICICI Securities (8-Aug-26)",
+         "Buy",
+         "1,300",
+         "SOTP",
+         "~1.4x",
+         "FY28E standalone book",
+         "Healthy operations; ROA >1% sustained; FCNR(B) inflows ease liquidity"
+        ],
+        [
+         "PL Capital (8-Aug-26)",
+         "Buy",
+         "1,200",
+         "SOTP",
+         "1.4x",
+         "Mar-28E core ABV",
+         "Better NII and NIM, lower net slippage; LCR 126%; ECL absorbed by capital from the SBI MF sale"
+        ],
+        [
+         "Systematix (10-Aug-26)",
+         "Buy",
+         "1,300",
+         "P/ABV",
+         "1.5x",
+         "FY28E ABV",
+         "Healthy loan growth, stable margins, controlled credit cost"
+        ],
+        [
+         "Emkay Global (10-Aug-26)",
+         "Buy",
+         "1,350",
+         "n.d.",
+         "–",
+         "–",
+         "Broad-based growth; normalised ROA ~1%, ROE ~15%"
+        ],
+        [
+         "CLSA (10-Aug-26)",
+         "Outperform",
+         "1,325",
+         "n.d.",
+         "–",
+         "–",
+         "Domestic NIM +7bp QoQ; core PPOP beat 12%; lowest Q1 slippage in years"
+        ],
+        [
+         "HSBC (10-Aug-26)",
+         "Buy",
+         "1,310",
+         "n.d.",
+         "–",
+         "–",
+         "Beat on margins, fees, opex; FY27-29 EPS raised 9-14%"
+        ],
+        [
+         "Bernstein (10-Aug-26)",
+         "Market Perform",
+         "1,300",
+         "n.d.",
+         "–",
+         "–",
+         "Deposit growth ~10% lags loans, pushing the loan-deposit ratio up"
+        ],
+        [
+         "JM Financial (10-Aug-26)",
+         "Buy",
+         "1,275",
+         "n.d.",
+         "–",
+         "–",
+         "Stable-to-improving margins, healthy growth, muted credit cost"
+        ],
+        [
+         "DRChoksey (11-Aug-26)",
+         "Buy",
+         "1,272",
+         "n.d.",
+         "–",
+         "–",
+         "Q1FY27 result update"
+        ],
+        [
+         "UBS (10-Aug-26)",
+         "n/a",
+         "–",
+         "P/B",
+         "1.1x FY28E (stock)",
+         "–",
+         "Called the stock fairly valued at 1.1x FY28E P/B"
+        ],
+        [
+         "Nomura (10-Aug-26)",
+         "Neutral",
+         "–",
+         "n.d.",
+         "–",
+         "–",
+         "Margin surprise; deposit growth lagged"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**GAM Research**",
+          "**HOLD**",
+          "**{{dcf.tp|num}}**",
+          "**SOTP (bank P/B + subsidiaries)**",
+          "**1.2127x**",
+          "**Sep-28E**",
+          "Best-ever balance sheet; fair price on its own history"
+         ]
+        }
+       ],
+       "source": "Motilal Oswal (investmentguruindia, 8-Aug-2026); PL (8-Aug-2026); Anand Rathi (Business Standard, 9-Aug-2026); ICICI Securities (12-Aug-2026); CLSA, HSBC, Bernstein via Outlook Business (10-Aug-2026); Emkay, JM, Systematix via Equentis (10-Aug-2026); DRChoksey via Trendlyne (11-Aug-2026); UBS, Nomura via Upstox (10-Aug-2026). n.d. = not disclosed in the source we found."
+      }
+     },
+     {
+      "h": "Our bank multiple: 1.00x core book, and why"
+     },
+     {
+      "p": "SBI's share price contains its listed subsidiaries, so its own P/B history overstates what the market pays for the bank. We therefore build a **core-bank forward P/B**: price less SBI's share of SBI Life, SBI Card and SBI MF at each week's market price after the same 20% holding discount we use in the target, divided by standalone book at the next-but-one March (realised FY22-FY26, our FY27E-FY28E). SBI MF had no price before 21-Jul-2026, so its past value moves with HDFC AMC's share price (our proxy). The Jul-2025 QIP (₹817, ~1.6x book) is neutralised per the house rule (proceeds added to price and to pre-issue book); it barely matters (0.973x as written, 0.974x adjusted). Unlisted SBI General and SBI Caps and the Yes Bank and UTI stakes stay inside the core multiple, as they did throughout the history."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Deriving the target multiple",
+       "head": [
+        "Yardstick",
+        "Evidence",
+        "What it implies"
+       ],
+       "wide": [
+        1,
+        2
+       ],
+       "rows": [
+        [
+         "1. Its own history (core bank)",
+         "Core forward P/B median 0.97x since Apr-2021 (25th-75th percentile 0.89-1.10x; range 0.58-1.50x; 287 weekly points); 1.05x on 30-Sep-2026 on our FY28E book. Whole stock (no subsidiary deduction) 1.29x median, 1.27x now; house tool on the whole stock (rounded series) 1.3x",
+         "0.97x"
+        ],
+        [
+         "2. The PSU-bank set's move",
+         "Trailing P/B vs own median since Apr-2021: Bank of Baroda 0.71x vs 0.86x (−17.5%); Punjab National 0.83x vs 0.81x (+2.9%); Canara Bank 0.91x vs 0.87x (+4.8%); Union Bank 0.93x vs 0.82x (+14.2%); Indian Bank 1.29x vs 1.01x (+27.7%); Bank of India 0.65x vs 0.64x (+2.3%); Indian Overseas 1.53x vs 2.18x (−29.9%); Bank of Maharashtra 1.71x vs 1.40x (+21.8%); IDBI Bank 1.29x vs 1.37x (−6.2%); J&K Bank 0.90x vs 0.76x (+18.1%). Median +3.8%. Excluded as distorted: Central Bank, UCO Bank (loss year or P/E above 100x inside the window); SBI itself −4.3%",
+         "0.97x × 1.04 = 1.01x → 1.00x"
+        ],
+        [
+         "3. Growth and returns",
+         "ROE 15.9-14.6% FY27-29E vs Ke 13.1%; justified P/B (15.5 − 10) ÷ (13.1 − 10) = 1.77x",
+         "The bank earns its cost of equity; the market has never paid the full justified multiple"
+        ],
+        [
+         "4. Large private banks",
+         "The large four de-rated: HDFC Bank 1.89x vs 2.98x (−36.7%); ICICI Bank 2.70x vs 3.26x (−17.1%); Axis Bank 1.80x vs 2.11x (−14.8%); Kotak Mahindra 2.29x vs 2.97x (−23.1%) (median −20.1%)",
+         "Sensitivity only: a different peer group"
+        ],
+        [
+         "5. Street",
+         "Core bank 1.4-1.5x FY28E / Mar-28E ABV (Motilal Oswal, Anand Rathi, Systematix 1.5x; PL, ICICI Securities 1.4x)",
+         "Our 1.00x is below all of them"
+        ]
+       ],
+       "source": "Screener.in prices to 30-Sep-2026; standalone book FY22-FY26, GAM estimates FY27-29E; SBI Life, SBI Card, HDFC AMC prices (Screener); peers: Screener book-value series and NSE closes on 30-Sep-2026; GAM Research"
+      }
+     },
+     {
+      "exhibit": {
+       "type": "hbar",
+       "title": "Target and cross-checks vs the share price",
+       "unit": "₹ per share (base case)",
+       "x": [
+        "SOTP (bank P/B + subsidiaries) (target)",
+        "Justified P/B (bank only)",
+        "Residual income (bank only)",
+        "Share price today"
+       ],
+       "series": [
+        {
+         "name": "Value",
+         "values": [
+          972,
+          1263,
+          1137,
+          959.5
+         ],
+         "fmt": "inr"
+        }
+       ],
+       "labels": "all",
+       "highlight": "SOTP (bank P/B + subsidiaries) (target)",
+       "source": "GAM Research"
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Target price and cross-checks",
+       "head": [
+        "Method",
+        "Role",
+        "Basis",
+        "Multiple",
+        "Value / share (₹)",
+        "vs target",
+        "Bull (₹)",
+        "Bear (₹)"
+       ],
+       "rows": [
+        [
+         "**SOTP (bank P/B + subsidiaries)**",
+         "**Target**",
+         "Book value / share Sep-28E ₹801.1",
+         "1.2127x (bull 1.4051x, bear 1.1429x)",
+         "**{{dcf.blend.methods.0.value|num}}**",
+         "–",
+         "{{scen.bull.blend.methods.0.value|num}}",
+         "{{scen.bear.blend.methods.0.value|num}}"
+        ],
+        [
+         "Justified P/B (bank only)",
+         "Cross-check",
+         "Book value / share (justified P/B) Sep-27E ₹712.1",
+         "1.77x (justified)",
+         "{{dcf.blend.methods.1.value|num}}",
+         "+30%",
+         "{{scen.bull.blend.methods.1.value|num}}",
+         "{{scen.bear.blend.methods.1.value|num}}"
+        ],
+        [
+         "Residual income (bank only)",
+         "Cross-check",
+         "Residual income on book",
+         "–",
+         "{{dcf.blend.methods.2.value|num}}",
+         "+17%",
+         "{{scen.bull.blend.methods.2.value|num}}",
+         "{{scen.bear.blend.methods.2.value|num}}"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**12-month target (rounded)**",
+          "",
+          "",
+          "",
+          "**{{dcf.tp|inr}}**",
+          "{{dcf.upside|chg}} vs CMP",
+          "{{scen.bull.tp|inr}}",
+          "{{scen.bear.tp|inr}}"
+         ]
+        }
+       ],
+       "source": "GAM Research"
+      }
+     },
+     {
+      "callout": "**What the cross-checks tell us.** On the bank alone, justified P/B (1.77x Sep-27E book) gives ₹1,263 and residual income (ROE fading to 15.5%) ₹1,137, against ₹801 for the bank in our SOTP. Intrinsic value is well above what the market has paid for SBI's core bank in five years: the gap is the price of state ownership. Adding the subsidiaries (₹170) to the residual-income value would give ~₹1,307, close to the street; we do not use it because the market has not, in any sustained way since 2021, priced the bank there."
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "Core-bank forward P/B: our 1.00x vs history",
+        "unit": "(Price − 80% of listed subsidiaries) ÷ next-but-one March standalone book (x)",
+        "x": [
+         "2020-04-03",
+         "2020-04-09",
+         "2020-04-17",
+         "2020-04-24",
+         "2020-04-30",
+         "2020-05-08",
+         "2020-05-15",
+         "2020-05-22",
+         "2020-05-29",
+         "2020-06-05",
+         "2020-06-12",
+         "2020-06-19",
+         "2020-06-26",
+         "2020-07-03",
+         "2020-07-10",
+         "2020-07-17",
+         "2020-07-24",
+         "2020-07-31",
+         "2020-08-07",
+         "2020-08-14",
+         "2020-08-21",
+         "2020-08-28",
+         "2020-09-04",
+         "2020-09-11",
+         "2020-09-18",
+         "2020-09-25",
+         "2020-10-01",
+         "2020-10-09",
+         "2020-10-16",
+         "2020-10-23",
+         "2020-10-30",
+         "2020-11-06",
+         "2020-11-14",
+         "2020-11-20",
+         "2020-11-27",
+         "2020-12-04",
+         "2020-12-11",
+         "2020-12-18",
+         "2020-12-24",
+         "2021-01-01",
+         "2021-01-08",
+         "2021-01-15",
+         "2021-01-22",
+         "2021-01-29",
+         "2021-02-05",
+         "2021-02-12",
+         "2021-02-19",
+         "2021-02-26",
+         "2021-03-05",
+         "2021-03-12",
+         "2021-03-19",
+         "2021-03-26",
+         "2021-04-01",
+         "2021-04-09",
+         "2021-04-16",
+         "2021-04-23",
+         "2021-04-30",
+         "2021-05-07",
+         "2021-05-14",
+         "2021-05-21",
+         "2021-05-28",
+         "2021-06-04",
+         "2021-06-11",
+         "2021-06-18",
+         "2021-06-25",
+         "2021-07-02",
+         "2021-07-09",
+         "2021-07-16",
+         "2021-07-23",
+         "2021-07-30",
+         "2021-08-06",
+         "2021-08-13",
+         "2021-08-20",
+         "2021-08-27",
+         "2021-09-03",
+         "2021-09-09",
+         "2021-09-17",
+         "2021-09-24",
+         "2021-10-01",
+         "2021-10-08",
+         "2021-10-14",
+         "2021-10-22",
+         "2021-10-29",
+         "2021-11-04",
+         "2021-11-12",
+         "2021-11-18",
+         "2021-11-26",
+         "2021-12-03",
+         "2021-12-10",
+         "2021-12-17",
+         "2021-12-24",
+         "2021-12-31",
+         "2022-01-07",
+         "2022-01-14",
+         "2022-01-21",
+         "2022-01-28",
+         "2022-02-04",
+         "2022-02-11",
+         "2022-02-18",
+         "2022-02-25",
+         "2022-03-04",
+         "2022-03-11",
+         "2022-03-17",
+         "2022-03-25",
+         "2022-04-01",
+         "2022-04-08",
+         "2022-04-13",
+         "2022-04-22",
+         "2022-04-29",
+         "2022-05-06",
+         "2022-05-13",
+         "2022-05-20",
+         "2022-05-27",
+         "2022-06-03",
+         "2022-06-10",
+         "2022-06-17",
+         "2022-06-24",
+         "2022-07-01",
+         "2022-07-08",
+         "2022-07-15",
+         "2022-07-22",
+         "2022-07-29",
+         "2022-08-05",
+         "2022-08-12",
+         "2022-08-19",
+         "2022-08-26",
+         "2022-09-02",
+         "2022-09-09",
+         "2022-09-16",
+         "2022-09-23",
+         "2022-09-30",
+         "2022-10-07",
+         "2022-10-14",
+         "2022-10-21",
+         "2022-10-28",
+         "2022-11-04",
+         "2022-11-11",
+         "2022-11-18",
+         "2022-11-25",
+         "2022-12-02",
+         "2022-12-09",
+         "2022-12-16",
+         "2022-12-23",
+         "2022-12-30",
+         "2023-01-06",
+         "2023-01-13",
+         "2023-01-20",
+         "2023-01-27",
+         "2023-02-03",
+         "2023-02-10",
+         "2023-02-17",
+         "2023-02-24",
+         "2023-03-03",
+         "2023-03-10",
+         "2023-03-17",
+         "2023-03-24",
+         "2023-03-31",
+         "2023-04-06",
+         "2023-04-13",
+         "2023-04-21",
+         "2023-04-28",
+         "2023-05-05",
+         "2023-05-12",
+         "2023-05-19",
+         "2023-05-26",
+         "2023-06-02",
+         "2023-06-09",
+         "2023-06-16",
+         "2023-06-23",
+         "2023-06-30",
+         "2023-07-07",
+         "2023-07-14",
+         "2023-07-21",
+         "2023-07-28",
+         "2023-08-04",
+         "2023-08-11",
+         "2023-08-18",
+         "2023-08-25",
+         "2023-09-01",
+         "2023-09-08",
+         "2023-09-15",
+         "2023-09-22",
+         "2023-09-29",
+         "2023-10-06",
+         "2023-10-13",
+         "2023-10-20",
+         "2023-10-27",
+         "2023-11-03",
+         "2023-11-12",
+         "2023-11-17",
+         "2023-11-24",
+         "2023-12-01",
+         "2023-12-08",
+         "2023-12-15",
+         "2023-12-22",
+         "2023-12-29",
+         "2024-01-05",
+         "2024-01-12",
+         "2024-01-20",
+         "2024-01-25",
+         "2024-02-02",
+         "2024-02-09",
+         "2024-02-16",
+         "2024-02-23",
+         "2024-03-02",
+         "2024-03-07",
+         "2024-03-15",
+         "2024-03-22",
+         "2024-03-28",
+         "2024-04-05",
+         "2024-04-12",
+         "2024-04-19",
+         "2024-04-26",
+         "2024-05-03",
+         "2024-05-10",
+         "2024-05-18",
+         "2024-05-24",
+         "2024-05-31",
+         "2024-06-07",
+         "2024-06-14",
+         "2024-06-21",
+         "2024-06-28",
+         "2024-07-05",
+         "2024-07-12",
+         "2024-07-19",
+         "2024-07-26",
+         "2024-08-02",
+         "2024-08-09",
+         "2024-08-16",
+         "2024-08-23",
+         "2024-08-30",
+         "2024-09-06",
+         "2024-09-13",
+         "2024-09-20",
+         "2024-09-27",
+         "2024-10-04",
+         "2024-10-11",
+         "2024-10-18",
+         "2024-10-25",
+         "2024-11-01",
+         "2024-11-08",
+         "2024-11-14",
+         "2024-11-22",
+         "2024-11-29",
+         "2024-12-06",
+         "2024-12-13",
+         "2024-12-20",
+         "2024-12-27",
+         "2025-01-03",
+         "2025-01-10",
+         "2025-01-17",
+         "2025-01-24",
+         "2025-02-01",
+         "2025-02-07",
+         "2025-02-14",
+         "2025-02-21",
+         "2025-02-28",
+         "2025-03-07",
+         "2025-03-13",
+         "2025-03-21",
+         "2025-03-28",
+         "2025-04-04",
+         "2025-04-11",
+         "2025-04-17",
+         "2025-04-25",
+         "2025-05-02",
+         "2025-05-09",
+         "2025-05-16",
+         "2025-05-23",
+         "2025-05-30",
+         "2025-06-06",
+         "2025-06-13",
+         "2025-06-20",
+         "2025-06-27",
+         "2025-07-04",
+         "2025-07-11",
+         "2025-07-18",
+         "2025-07-25",
+         "2025-08-01",
+         "2025-08-08",
+         "2025-08-14",
+         "2025-08-22",
+         "2025-08-29",
+         "2025-09-05",
+         "2025-09-12",
+         "2025-09-19",
+         "2025-09-26",
+         "2025-10-03",
+         "2025-10-10",
+         "2025-10-17",
+         "2025-10-24",
+         "2025-10-31",
+         "2025-11-07",
+         "2025-11-14",
+         "2025-11-21",
+         "2025-11-28",
+         "2025-12-05",
+         "2025-12-12",
+         "2025-12-19",
+         "2025-12-26",
+         "2026-01-02",
+         "2026-01-09",
+         "2026-01-16",
+         "2026-01-23",
+         "2026-02-01",
+         "2026-02-06",
+         "2026-02-13",
+         "2026-02-20",
+         "2026-02-27",
+         "2026-03-06",
+         "2026-03-13",
+         "2026-03-20",
+         "2026-03-27",
+         "2026-04-02",
+         "2026-04-10",
+         "2026-04-17",
+         "2026-04-24",
+         "2026-04-30",
+         "2026-05-08",
+         "2026-05-15",
+         "2026-05-22",
+         "2026-05-29",
+         "2026-06-05",
+         "2026-06-12",
+         "2026-06-19",
+         "2026-06-25",
+         "2026-07-03",
+         "2026-07-10",
+         "2026-07-17",
+         "2026-07-24",
+         "2026-07-31",
+         "2026-08-07",
+         "2026-08-14",
+         "2026-08-21",
+         "2026-08-28",
+         "2026-09-04",
+         "2026-09-11",
+         "2026-09-18",
+         "2026-09-25"
+        ],
+        "series": [
+         {
+          "name": "Core forward P/B",
+          "values": [
+           0.32,
+           0.33,
+           0.35,
+           0.32,
+           0.34,
+           0.26,
+           0.27,
+           0.24,
+           0.26,
+           0.31,
+           0.3,
+           0.31,
+           0.3,
+           0.29,
+           0.32,
+           0.28,
+           0.3,
+           0.29,
+           0.3,
+           0.31,
+           0.31,
+           0.38,
+           0.33,
+           0.32,
+           0.29,
+           0.28,
+           0.29,
+           0.31,
+           0.3,
+           0.34,
+           0.3,
+           0.37,
+           0.4,
+           0.44,
+           0.44,
+           0.48,
+           0.51,
+           0.5,
+           0.48,
+           0.51,
+           0.5,
+           0.55,
+           0.49,
+           0.51,
+           0.83,
+           0.81,
+           0.84,
+           0.8,
+           0.77,
+           0.78,
+           0.76,
+           0.73,
+           0.66,
+           0.61,
+           0.58,
+           0.58,
+           0.61,
+           0.62,
+           0.63,
+           0.72,
+           0.76,
+           0.79,
+           0.77,
+           0.75,
+           0.79,
+           0.78,
+           0.78,
+           0.78,
+           0.79,
+           0.78,
+           0.78,
+           0.77,
+           0.72,
+           0.71,
+           0.74,
+           0.75,
+           0.8,
+           0.78,
+           0.81,
+           0.82,
+           0.9,
+           0.94,
+           0.96,
+           1.01,
+           0.97,
+           0.96,
+           0.9,
+           0.89,
+           0.96,
+           0.9,
+           0.87,
+           0.87,
+           0.94,
+           0.99,
+           0.98,
+           1.04,
+           1.06,
+           1.07,
+           1.04,
+           0.98,
+           0.93,
+           0.94,
+           1,
+           0.98,
+           0.89,
+           0.9,
+           0.91,
+           0.88,
+           0.88,
+           0.87,
+           0.79,
+           0.83,
+           0.83,
+           0.81,
+           0.81,
+           0.78,
+           0.8,
+           0.82,
+           0.85,
+           0.84,
+           0.91,
+           0.91,
+           0.92,
+           0.92,
+           0.89,
+           0.9,
+           0.93,
+           0.97,
+           0.99,
+           0.97,
+           0.93,
+           0.93,
+           0.94,
+           1,
+           1.03,
+           1.08,
+           1.09,
+           1.1,
+           1.11,
+           1.1,
+           1.12,
+           1.1,
+           1.04,
+           1.12,
+           1.09,
+           1.09,
+           1.08,
+           0.98,
+           0.99,
+           1.01,
+           0.96,
+           0.95,
+           1.03,
+           1.01,
+           0.98,
+           0.92,
+           0.96,
+           0.83,
+           0.84,
+           0.86,
+           0.92,
+           0.91,
+           0.91,
+           0.9,
+           0.92,
+           0.91,
+           0.89,
+           0.88,
+           0.85,
+           0.87,
+           0.92,
+           0.89,
+           0.95,
+           0.95,
+           0.87,
+           0.87,
+           0.87,
+           0.87,
+           0.86,
+           0.89,
+           0.91,
+           0.92,
+           0.92,
+           0.91,
+           0.87,
+           0.84,
+           0.85,
+           0.88,
+           0.88,
+           0.84,
+           0.84,
+           0.86,
+           0.93,
+           1,
+           0.97,
+           0.98,
+           0.98,
+           0.96,
+           0.96,
+           0.93,
+           0.99,
+           1.14,
+           1.18,
+           1.19,
+           1.21,
+           1.25,
+           1.14,
+           1.17,
+           1.18,
+           1.03,
+           1.03,
+           1.01,
+           1.09,
+           1.14,
+           1.12,
+           1.13,
+           1.14,
+           1.15,
+           1.14,
+           1.15,
+           1.15,
+           1.16,
+           1.17,
+           1.17,
+           1.22,
+           1.16,
+           1.14,
+           1.1,
+           1.08,
+           1.08,
+           1.07,
+           1,
+           1.02,
+           1.01,
+           1.04,
+           1.05,
+           1.05,
+           1.08,
+           1.04,
+           1.1,
+           1.14,
+           1.08,
+           1.11,
+           1.15,
+           1.18,
+           1.18,
+           1.11,
+           1.09,
+           1.07,
+           0.99,
+           1.02,
+           0.99,
+           1.02,
+           0.97,
+           0.95,
+           0.95,
+           0.9,
+           0.97,
+           0.97,
+           0.99,
+           1.02,
+           0.9,
+           0.87,
+           0.92,
+           0.92,
+           0.91,
+           0.89,
+           0.89,
+           0.89,
+           0.92,
+           0.91,
+           0.88,
+           0.89,
+           0.89,
+           0.91,
+           0.9,
+           0.92,
+           0.9,
+           0.89,
+           0.9,
+           0.93,
+           0.91,
+           0.9,
+           0.91,
+           0.92,
+           0.97,
+           0.97,
+           0.99,
+           1.01,
+           1.01,
+           1.04,
+           1.09,
+           1.11,
+           1.13,
+           1.13,
+           1.15,
+           1.14,
+           1.12,
+           1.15,
+           1.13,
+           1.17,
+           1.18,
+           1.24,
+           1.24,
+           1.23,
+           1.28,
+           1.48,
+           1.5,
+           1.48,
+           1.41,
+           1.28,
+           1.3,
+           1.25,
+           1.11,
+           1.15,
+           1.16,
+           1.21,
+           1.16,
+           1.09,
+           1.02,
+           1,
+           1.03,
+           1.06,
+           1.11,
+           1.12,
+           1.14,
+           1.13,
+           1.13,
+           1.14,
+           1.11,
+           1.12,
+           1.21,
+           1.18,
+           1.15,
+           1.15,
+           1.11,
+           1.09,
+           1.09,
+           1.08
+          ],
+          "fmt": "x",
+          "thin": true
+         }
+        ],
+        "labels": "last",
+        "yearTicks": true,
+        "yearStep": 1,
+        "min": 0,
+        "lines": [
+         {
+          "v": 0.97,
+          "text": "Median since 2021: 0.97x"
+         },
+         {
+          "v": 1,
+          "text": "Our multiple: 1.00x",
+          "color": "#cf8f1f"
+         }
+        ],
+        "source": "Screener.in prices; SBI Life, SBI Card, HDFC AMC prices; book FY20-FY26, GAM estimates FY27-28E; GAM Research"
+       },
+       {
+        "type": "hbar",
+        "title": "Sum of the parts: the bank is ~four-fifths of the value",
+        "unit": "₹ per SBI share (base case; subsidiaries after the holding discount)",
+        "x": [
+         "SBI standalone bank",
+         "SBI Life",
+         "SBI Card",
+         "SBI Funds Management"
+        ],
+        "series": [
+         {
+          "name": "Value",
+          "values": [
+           801,
+           74,
+           46,
+           51
+          ],
+          "fmt": "num"
+         }
+        ],
+        "labels": "all",
+        "source": "GAM Research"
+       }
+      ]
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Sum of the parts (₹ per SBI share)",
+       "head": [
+        "Part",
+        "Method",
+        "Bear",
+        "Base",
+        "Bull"
+       ],
+       "rows": [
+        [
+         "SBI standalone bank",
+         "P/B 0.95 / 1.00 / 1.15x Sep-28E book (₹744 / 801 / 820)",
+         "707.1",
+         "801.1",
+         "943.5"
+        ],
+        [
+         "SBI Life (55.32%)",
+         "GAM bear / target / bull (SBI Life)",
+         "85.9",
+         "92.6",
+         "121.4"
+        ],
+        [
+         "SBI Card (68.58%)",
+         "GAM bear / target / bull (SBI Card)",
+         "30.4",
+         "57.3",
+         "77.1"
+        ],
+        [
+         "SBI Funds Management (55.46%)",
+         "Market, ₹516.1 (30-Sep)",
+         "63.2",
+         "63.2",
+         "63.2"
+        ],
+        [
+         "Less 20% holding discount on subsidiaries",
+         "",
+         "−35.9",
+         "−42.6",
+         "−52.3"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Value per share**",
+          "",
+          "**850.7**",
+          "**971.5**",
+          "**1152.8**"
+         ]
+        },
+        [
+         "Implied multiple of standalone Sep-28E book (carried into the engine)",
+         "",
+         "1.14x",
+         "1.21x",
+         "1.41x"
+        ]
+       ],
+       "source": "GAM Research; SBIN.ctx.js / SBIN.sotp.js. Target rounded to ₹5."
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Sensitivity to the method choices",
+       "head": [
+        "Variant",
+        "Bank P/B (x)",
+        "Value (₹/share)",
+        "vs CMP"
+       ],
+       "rows": [
+        {
+         "hl": true,
+         "cells": [
+          "**Base: core median × PSU set move; subsidiaries less 20%**",
+          "**1.00**",
+          "**{{dcf.tp|num}}**",
+          "**{{dcf.upside|chg}}**"
+         ]
+        },
+        [
+         "Rule as written (no QIP adjustment)",
+         "1.01",
+         "980",
+         "+2.1%"
+        ],
+        [
+         "Five-year window (since 30-Sep-2021)",
+         "1.00",
+         "970",
+         "+1.1%"
+        ],
+        [
+         "Large four private banks as the set",
+         "0.78",
+         "794",
+         "−17.3%"
+        ],
+        [
+         "All twelve other PSU banks (no exclusions)",
+         "1.00",
+         "971",
+         "+1.2%"
+        ],
+        [
+         "No sector factor",
+         "0.97",
+         "950",
+         "−0.9%"
+        ],
+        [
+         "Holding discount 15% (PL)",
+         "1.00",
+         "982",
+         "+2.4%"
+        ],
+        [
+         "No holding discount",
+         "1.00",
+         "1,014",
+         "+5.7%"
+        ],
+        [
+         "Holding discount 30%",
+         "1.00",
+         "950",
+         "−1.0%"
+        ],
+        [
+         "Add SBI General, Caps, Yes Bank, UTI at street value",
+         "1.00",
+         "1,034",
+         "+7.8%"
+        ],
+        [
+         "Street core multiple (1.45x) with our subsidiaries",
+         "1.45",
+         "1,332",
+         "+38.8%"
+        ]
+       ],
+       "source": "GAM Research; SBIN.psuset.js. Unrounded multiples in the variant rows."
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Scenarios",
+       "head": [
+        "Scenario",
+        "Target",
+        "vs CMP",
+        "What has to happen"
+       ],
+       "wide": [
+        3
+       ],
+       "rows": [
+        [
+         "**Bull**",
+         "{{scen.bull.tp|inr}}",
+         "{{scen.bull.upside|chg}}",
+         "{{as.scenarios.bull.narrative}} Bank at 1.15x (own upper quartile × set move); SBI Life and SBI Card at our bull values."
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Base (GAM)**",
+          "{{dcf.tp|inr}}",
+          "{{dcf.upside|chg}}",
+          "Advances +{{F.aumGrowth.0|pct0}}/+{{F.aumGrowth.1|pct0}}/+{{F.aumGrowth.2|pct0}}; credit cost {{F.creditCost.0|pct}}-{{F.creditCost.2|pct}}; ROE ~15%; bank 1.00x Sep-28E book."
+         ]
+        },
+        [
+         "**Bear**",
+         "{{scen.bear.tp|inr}}",
+         "{{scen.bear.upside|chg}}",
+         "{{as.scenarios.bear.narrative}} Bank at 0.95x (own median, no set move); SBI Life and SBI Card at our bear values."
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     },
+     {
+      "pair": [
+       {
+        "type": "table",
+        "title": "Target sensitivity: implied SOTP multiple × Sep-28E book (₹)",
+        "grid": "dcf.sensPrimary.grid",
+        "rowsRef": "dcf.sensPrimary.mults",
+        "colsRef": "dcf.sensPrimary.metrics",
+        "rowFmt": "x",
+        "colFmt": "inr1",
+        "corner": "Multiple \\ book (bear, base, bull)",
+        "source": "GAM Research"
+       },
+       {
+        "type": "table",
+        "title": "Justified P/B value of the bank (₹): cost of equity × sustainable ROE",
+        "grid": "dcf.sens.grid",
+        "rowsRef": "dcf.sens.waccs",
+        "colsRef": "dcf.sens.gs",
+        "corner": "Ke \\ ROE",
+        "source": "GAM Research; g = 10%, standalone book at Sep-27E; excludes the subsidiaries"
+       }
+      ]
+     },
+     {
+      "p": "**What the price implies.** At ₹959.5 SBI trades at 1.63x FY26 standalone book and 1.27x our FY28E book. Strip out the listed subsidiaries at market less 20% (₹165 a share) and the core bank is priced at ₹795, 1.05x FY28E book, a little above its 0.97x median. Our target is {{dcf.impliedPb|n2}}x Sep-28E standalone book and {{dcf.impliedPe|n1}}x FY28E EPS for the whole group."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "PSU-bank set at the 30-Sep-2026 close (trailing P/B on last published book)",
+       "head": [
+        "Bank",
+        "In the set?",
+        "P/B (x)",
+        "Median since Apr-2021 (x)",
+        "Move",
+        "Five-year move"
+       ],
+       "rows": [
+        [
+         "**SBI (standalone)**",
+         "Self (excluded)",
+         "1.56",
+         "1.63",
+         "−4.3%",
+         "−5.0%"
+        ],
+        [
+         "Bank of Baroda",
+         "Yes",
+         "0.71",
+         "0.86",
+         "−17.5%",
+         "−18.9%"
+        ],
+        [
+         "Punjab National",
+         "Yes",
+         "0.83",
+         "0.81",
+         "+2.9%",
+         "+0.6%"
+        ],
+        [
+         "Canara Bank",
+         "Yes",
+         "0.91",
+         "0.87",
+         "+4.8%",
+         "+0.7%"
+        ],
+        [
+         "Union Bank",
+         "Yes",
+         "0.93",
+         "0.82",
+         "+14.2%",
+         "+9.9%"
+        ],
+        [
+         "Indian Bank",
+         "Yes",
+         "1.29",
+         "1.01",
+         "+27.7%",
+         "+21.3%"
+        ],
+        [
+         "Bank of India",
+         "Yes",
+         "0.65",
+         "0.64",
+         "+2.3%",
+         "+0.3%"
+        ],
+        [
+         "Indian Overseas",
+         "Yes",
+         "1.53",
+         "2.18",
+         "−29.9%",
+         "−29.9%"
+        ],
+        [
+         "Bank of Maharashtra",
+         "Yes",
+         "1.71",
+         "1.40",
+         "+21.8%",
+         "+18.2%"
+        ],
+        [
+         "IDBI Bank",
+         "Yes",
+         "1.29",
+         "1.37",
+         "−6.2%",
+         "−9.3%"
+        ],
+        [
+         "J&K Bank",
+         "Yes",
+         "0.90",
+         "0.76",
+         "+18.1%",
+         "+14.7%"
+        ],
+        [
+         "Central Bank",
+         "Excluded: distorted",
+         "0.67",
+         "0.85",
+         "−20.9%",
+         "−23.3%"
+        ],
+        [
+         "UCO Bank",
+         "Excluded: distorted",
+         "0.86",
+         "1.19",
+         "−27.7%",
+         "−29.9%"
+        ],
+        [
+         "HDFC Bank",
+         "Large four (sensitivity)",
+         "1.89",
+         "2.98",
+         "−36.7%",
+         "−36.2%"
+        ],
+        [
+         "ICICI Bank",
+         "Large four (sensitivity)",
+         "2.70",
+         "3.26",
+         "−17.1%",
+         "−17.6%"
+        ],
+        [
+         "Axis Bank",
+         "Large four (sensitivity)",
+         "1.80",
+         "2.11",
+         "−14.8%",
+         "−14.0%"
+        ],
+        [
+         "Kotak Mahindra",
+         "Large four (sensitivity)",
+         "2.29",
+         "2.97",
+         "−23.1%",
+         "−20.5%"
+        ]
+       ],
+       "source": "Screener.in book-value series; NSE closes 30-Sep-2026; GAM Research (SBIN.psuset.js; note at the top of SBIN.ctx.js). SBI here is on the Jun-2026 book published with Q1FY27 (7-Aug-2026), hence 1.56x, vs 1.63x on FY26 book elsewhere in the report"
+      }
+     }
+    ]
+   },
+   {
+    "id": "risks",
+    "nav": "Risks & honest summary",
+    "kicker": "Summary",
+    "title": "Our honest summary: a bank in its best shape, at about the price it deserves",
+    "blocks": [
+     {
+      "callout": "**What you are buying:** India's largest bank, with a quarter of the system's deposits, gross NPA at a two-decade low (1.47%), CET1 12.9%, a mid-teens ROE, and majority stakes in SBI Life, SBI Card and SBI MF worth ~₹170 a share after a 20% discount. Profit should grow ~15% in FY27E (with the SBI MF gain) and ~6-10% a year after."
+     },
+     {
+      "callout": "**What you are paying:** 1.63x trailing standalone book; 1.05x our FY28E book for the core bank after taking out the subsidiaries, against a 0.97x median since 2021. Our target ({{dcf.tp|inr}}) is −25% below the street median of ₹1,300: the difference is almost entirely the core-bank multiple (ours 1.00x, the street's 1.4-1.5x)."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "What would make us more positive",
+       "head": [
+        "Trigger",
+        "Likelihood",
+        "What we watch"
+       ],
+       "wide": [
+        2
+       ],
+       "rows": [
+        [
+         "Deposit growth catches up with loans without a margin squeeze",
+         "Medium",
+         "Q2FY27 results (due by mid-November 2026): deposit growth, domestic NIM above 3%"
+        ],
+        [
+         "A sustained re-rating of PSU banks (the set factor rising)",
+         "Low-Medium",
+         "PSU set P/B vs medians; government policy on dividends and stakes"
+        ],
+        [
+         "SBI General listing or further monetisation at good prices",
+         "Medium",
+         "Board announcements; no timeline yet"
+        ],
+        [
+         "A price fall toward ~₹845",
+         "–",
+         "At that level our rule gives a BUY"
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "What could make it worse",
+       "head": [
+        "Risk",
+        "Likelihood",
+        "Impact"
+       ],
+       "wide": [
+        2
+       ],
+       "rows": [
+        [
+         "Agri / SME slippages rise as those books grow 20%+",
+         "Medium",
+         "Each 10bp of credit cost is ~4.6% of FY28E profit; bear case {{scen.bear.tp|inr}}"
+        ],
+        [
+         "ECL transition costs more than management expects",
+         "Low-Medium",
+         "One-time hit to book; not in our numbers"
+        ],
+        [
+         "Rate cuts and deposit competition compress NIM below 2.9%",
+         "Medium",
+         "Each 10bp of NIM on advances ≈ ₹6,002 cr of FY28E pre-tax profit (our arithmetic)"
+        ],
+        [
+         "Policy: directed lending, wage settlements, dividend demands",
+         "Medium",
+         "Returns and capital; hard to forecast"
+        ],
+        [
+         "Subsidiary prices fall (SBI Life, SBI Card, SBI MF)",
+         "Medium",
+         "They are ~18% of our target; a 20% fall costs ~₹34 a share"
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     },
+     {
+      "h": "How we would act"
+     },
+     {
+      "bullets": [
+       "**Rating: HOLD, target {{dcf.tp|inr}} ({{dcf.upside|chg}}).** Our ratings follow the upside to our 12−month target: BUY at +15% or more, HOLD between −5% and +15%, SELL below −5%.",
+       "**The rule and the street disagree.** The street's 1.4-1.5x core multiple implies the market will pay for SBI's bank what it paid only briefly (Feb-Mar 2026). On the rule SBI is fairly priced; on the five-year window the same rule gives ~₹970. The value we would underwrite is our target: we see no stock-specific reason to depart from the rule here.",
+       "**Biggest swing factors:** the bank multiple (0.1x ≈ ₹80 a share), the subsidiaries' prices, and credit cost (10bp ≈ 4.6% of FY28E profit).",
+       "**Portfolio fit:** a core holding for investors who want the Indian banking system at a low multiple and a clean balance sheet; below ~₹845 it becomes a BUY on our rule; above ~₹1,020 a SELL."
+      ]
+     },
+     {
+      "exhibit": {
+       "type": "tiles",
+       "title": "The case in five numbers",
+       "tiles": [
+        {
+         "k": "Gross NPA, Q1FY27",
+         "v": "1.47%",
+         "d": "3.97% at Mar-2022"
+        },
+        {
+         "k": "CET1, Jun-2026",
+         "v": "12.9%",
+         "d": "10.81% at Mar-2025"
+        },
+        {
+         "k": "ROE, FY28E",
+         "v": "{{F.roe.1|pct}}",
+         "d": "cost of equity 13.1%"
+        },
+        {
+         "k": "Core bank ÷ FY28E book",
+         "v": "1.05x",
+         "d": "median since 2021 0.97x"
+        },
+        {
+         "k": "Target",
+         "v": "{{dcf.tp|inr}}",
+         "d": "bull {{scen.bull.tp|inr}} · bear {{scen.bear.tp|inr}}"
+        }
+       ],
+       "source": "GAM Research"
+      }
+     }
+    ]
+   },
+   {
+    "id": "statements",
+    "nav": "Annotated financials",
+    "kicker": "Appendix",
+    "title": "Annotated financials (standalone bank rows in the lender format)",
+    "blocks": [
+     {
+      "p": "Screener's standalone bank layout, rebuilt into a lender income statement. \"Interest income\" is all interest earned (loans, investments, inter-bank), so yield and NIM here are per rupee of advances and run higher than SBI's own figures (domestic NIM 3.03% in FY26 on earning assets vs ~3.8% here). Other income (fees, forex, treasury, recoveries, dividends from subsidiaries) is shown below pre-provision profit as the engine does; add the two for the bank's operating profit. Provisions exclude tax. FY24 opex includes the ₹7,100 cr one-time pension/wage charge."
+     },
+     {
+      "statement": {
+       "title": "Lender P&L and balance sheet, FY15-FY29E",
+       "rows": [
+        {
+         "key": "aum",
+         "name": "Net advances (year-end, standalone)",
+         "flag": {
+          "type": "pct",
+          "th": 20
+         },
+         "hl": true
+        },
+        {
+         "key": "sales",
+         "name": "Interest earned"
+        },
+        {
+         "key": "interest",
+         "name": "Interest expended"
+        },
+        {
+         "key": "nii",
+         "name": "Net interest income",
+         "flag": {
+          "type": "pct",
+          "th": 20
+         },
+         "hl": true
+        },
+        {
+         "key": "opex",
+         "name": "Operating expenses (incl. depreciation)"
+        },
+        {
+         "key": "ppop",
+         "name": "NII less operating expenses"
+        },
+        {
+         "key": "otherIncome",
+         "name": "Other income (fees, treasury, recoveries)",
+         "flag": {
+          "type": "pct",
+          "th": 25
+         }
+        },
+        {
+         "key": "provisions",
+         "name": "Provisions and contingencies (excl. tax)",
+         "flag": {
+          "type": "pct",
+          "th": 50
+         },
+         "inverse": true
+        },
+        {
+         "key": "pbt",
+         "name": "Profit before tax"
+        },
+        {
+         "key": "pat",
+         "name": "Net profit",
+         "hl": true,
+         "flag": {
+          "type": "pct",
+          "th": 25
+         }
+        },
+        {
+         "key": "eps",
+         "name": "EPS (₹)",
+         "fmt": "n2"
+        },
+        {
+         "key": "bvps",
+         "name": "Book value per share (₹)",
+         "fmt": "n1"
+        },
+        {
+         "key": "netWorth",
+         "name": "Net worth"
+        },
+        {
+         "key": "borrowings",
+         "name": "Deposits + borrowings"
+        },
+        {
+         "key": "nim",
+         "name": "NII ÷ average advances (%)",
+         "fmt": "pct",
+         "flag": {
+          "type": "bps",
+          "th": 40
+         }
+        },
+        {
+         "key": "creditCost",
+         "name": "Credit cost (% of average advances)",
+         "fmt": "pct",
+         "flag": {
+          "type": "bps",
+          "th": 40
+         },
+         "inverse": true
+        },
+        {
+         "key": "roe",
+         "name": "ROE %",
+         "fmt": "pct",
+         "flag": {
+          "type": "bps",
+          "th": 250
+         }
+        }
+       ]
+      }
+     },
+     {
+      "statement": {
+       "quarterly": true,
+       "title": "Quarterly P&L (Screener bank layout, standalone)",
+       "rows": [
+        {
+         "key": "sales",
+         "name": "Interest earned",
+         "yoy": true,
+         "flag": {
+          "type": "pct",
+          "th": 20
+         },
+         "hl": true
+        },
+        {
+         "key": "interest",
+         "name": "Interest expended"
+        },
+        {
+         "key": "expenses",
+         "name": "Opex + provisions",
+         "yoy": true,
+         "flag": {
+          "type": "pct",
+          "th": 25
+         },
+         "inverse": true
+        },
+        {
+         "key": "pbt",
+         "name": "Profit before tax"
+        },
+        {
+         "key": "pat",
+         "name": "Net profit",
+         "hl": true,
+         "yoy": true,
+         "flag": {
+          "type": "pct",
+          "th": 25
+         }
+        },
+        {
+         "key": "eps",
+         "name": "EPS (₹)",
+         "fmt": "n2"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "glossary",
+    "nav": "Glossary",
+    "kicker": "Appendix",
+    "title": "Glossary",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Terms used in this report",
+       "head": [
+        "Term",
+        "What it means"
+       ],
+       "wide": [
+        1
+       ],
+       "rows": [
+        [
+         "Advances",
+         "Loans made by the bank, net of provisions. Our model calls this \"AUM\"."
+        ],
+        [
+         "CASA",
+         "Current and savings account deposits: the cheapest deposits a bank has. CASA ratio = CASA ÷ deposits."
+        ],
+        [
+         "FCNR(B)",
+         "Foreign-currency deposits from non-residents."
+        ],
+        [
+         "NII, NIM",
+         "Net interest income = interest earned − interest expended. Net interest margin = NII ÷ average interest-earning assets (company) or ÷ average advances (our model)."
+        ],
+        [
+         "Other income",
+         "Fees, commissions, forex income, treasury (investment) gains, recoveries from written-off loans, dividends from subsidiaries."
+        ],
+        [
+         "Cost-to-income",
+         "Operating expenses ÷ (NII + other income)."
+        ],
+        [
+         "Credit cost",
+         "Provisions ÷ average advances."
+        ],
+        [
+         "GNPA / NNPA, PCR",
+         "Gross / net non-performing assets as % of advances; provision coverage = provisions ÷ gross NPA (\"incl. AUCA\" also counts loans already written off)."
+        ],
+        [
+         "Slippage",
+         "Loans that became NPA during the period."
+        ],
+        [
+         "ECL",
+         "Expected credit loss: provisioning on expected losses rather than after a loan defaults; Indian banks are moving to it."
+        ],
+        [
+         "CRAR, CET1, Tier 1",
+         "Capital ÷ risk-weighted assets; CET1 is common equity, the core of Tier 1."
+        ],
+        [
+         "LDR, LCR, SLR",
+         "Loan-deposit ratio; liquidity coverage ratio; statutory liquidity ratio (government securities a bank must hold)."
+        ],
+        [
+         "QIP",
+         "Qualified institutional placement: a share sale to institutions."
+        ],
+        [
+         "P/B, P/ABV",
+         "Price ÷ book value per share; adjusted book (ABV) deducts net NPA."
+        ],
+        [
+         "Core-bank P/B",
+         "Our measure: (SBI price − SBI's share of its listed subsidiaries after a 20% holding discount) ÷ standalone book."
+        ],
+        [
+         "SOTP, holding discount",
+         "Sum of the parts: the bank plus the subsidiaries valued separately; the holding discount reflects that SBI shareholders do not own the subsidiaries directly."
+        ],
+        [
+         "Justified P/B",
+         "(ROE − g) ÷ (cost of equity − g): the P/B a bank deserves at a steady ROE and book growth g."
+        ],
+        [
+         "Residual income",
+         "Book value plus the present value of future profit above the cost of equity."
+        ],
+        [
+         "ROA, ROE",
+         "Profit ÷ average total assets; profit ÷ average shareholders' equity."
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     }
+    ]
+   }
+  ],
+  "statementNotes": {
+   "pat@FY18": "Loss of ₹6,547 cr: bad-loan recognition after the RBI asset-quality review.",
+   "provisions@FY22": "Provisions ₹24,452 cr: the tail of the bad-loan cycle (GNPA 3.97%).",
+   "opex@FY24": "Includes the ₹7,100 cr one-time pension/wage charge (exceptional item in SBI's press release).",
+   "provisions@FY24": "Provisions only ₹4,914 cr: write-backs and recoveries; an unusually low year.",
+   "interest@FY24": "Interest expended +36%: deposit costs reset upward after the 2022-23 rate hikes.",
+   "netWorth@FY26": "Includes the ₹25,000 cr QIP of Jul-2025 (30.6 cr shares at ₹817).",
+   "otherIncome@FY27E": "Includes ~₹7,000 cr pre-tax gain on the sale of ~6.4% of SBI Funds Management (Jul-2026; our estimate).",
+   "aum@FY26": "Net advances +17%: corporate, agri and SME all grew double digits."
+  }
+ },
+ "assumptions": {
+  "asOf": "2026-11-04",
+  "type": "lender",
+  "years": [
+   "FY27E",
+   "FY28E",
+   "FY29E"
+  ],
+  "_note": "State Bank of India STANDALONE (the bank only) on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis. The subsidiaries (SBI Life, SBI Card, SBI Funds Management and others) are valued separately in the sum of the parts (sotp block; tools/authoring/SBIN.ctx.js) and carried into the engine as the primary method's implied multiple of standalone Sep-28E book (ABCAPITAL.sotp.js precedent; the engine has no SOTP for lenders). Bank-row mapping as in the note at the top of tools/authoring/FEDERALBNK.ctx.js: 'AUM' = standalone net advances; Screener Revenue = interest earned (loans + investments + inter-bank), so 'yield on AUM' = interest earned ÷ average advances; funding = deposits + borrowings (balancing item); Screener Other Income (fees, treasury, forex, recoveries, dividends from subsidiaries) is forecast in otherIncome. Screener's standalone fetch is data/raw/SBIN/screener.json; the consolidated copy is research/screener-consolidated.json. Sources: SBI results press releases and broker result notes quoting company data (FY22-FY26, Q1FY27), listed in company.json.",
+  "history": {
+   "_why": "aum = standalone net advances at March; provisions = provisions and contingencies excluding tax (operating profit − PBT before the FY24 exceptional item). FY22-FY23 BOBCAPS Q4FY23 review (19-May-2023, annual table); FY24 BOBCAPS Q4FY24 review (10-May-2024); FY25 PL Capital Q4FY26 note (9-May-2026) and BOBCAPS Q4FY26 review (10-May-2026); FY26 PL Capital (9-May-2026), BOBCAPS (10-May-2026). FY24 opex in Screener includes the ₹7,100 cr one-time pension/wage charge (exceptional item in the press release). Each year ties to Screener PBT (operating profit − provisions = PBT; FY24 after the ₹7,100 cr item).",
+   "aum": {
+    "FY22": 2733967,
+    "FY23": 3199269,
+    "FY24": 3703971,
+    "FY25": 4163312,
+    "FY26": 4877895
+   },
+   "provisions": {
+    "FY22": 24452,
+    "FY23": 16507,
+    "FY24": 4914,
+    "FY25": 15308,
+    "FY26": 17538
+   },
+   "feeIncome": {
+    "FY16": 0,
+    "FY17": 0,
+    "FY18": 0,
+    "FY19": 0,
+    "FY20": 0,
+    "FY21": 0,
+    "FY22": 0,
+    "FY23": 0,
+    "FY24": 0,
+    "FY25": 0,
+    "FY26": 0
+   },
+   "_feeIncomeWhy": "Zero by design: a bank's fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned."
+  },
+  "aumGrowth": [
+   16,
+   14,
+   13
+  ],
+  "_aumGrowthWhy": "Management raised FY27 credit-growth guidance to 14-15% (from 13-15%) on the Q1FY27 call (7-Aug-2026; MOSL 8-Aug, ICICI Direct 12-Aug-2026; PL reports 14-16%). Q1FY27 net advances +19% YoY, +2.3% QoQ (PL); FY26 net advances +17.2%. Deposits grow only 10-11% (guidance), so the loan-deposit ratio (83.1% at Jun-2026) caps growth: we take 15% / 14% / 13%.",
+  "yieldOnAum": [
+   10.3,
+   10.2,
+   10.15
+  ],
+  "_yieldOnAumWhy": "Interest earned (incl. ₹18 lakh crore of investments) ÷ average net advances: 10.68% FY26; 10.37% annualised in Q1FY27 (₹1,27,896 cr). Falls as advances outgrow the investment book and the 2025 repo cuts finish repricing; yield on advances 8.2% in Q1FY27 (MOSL/PL).",
+  "costOfFunds": [
+   4.72,
+   4.68,
+   4.7
+  ],
+  "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 4.90% FY26; ~4.8% annualised in Q1FY27 (₹80,904 cr). Cost of deposits 4.9% in Q1FY27 (MOSL); FCNR(B) mobilisation (~USD 6bn by Aug-2026, target USD 10bn) is cheap. We take 4.72% / 4.68% / 4.70%.",
+  "opexPct": [
+   2.52,
+   2.43,
+   2.36
+  ],
+  "_opexPctWhy": "Operating expenses incl. depreciation ÷ average advances: 2.73% FY26 (₹1,23,549 cr = NII + other income − operating profit ₹1,23,015 cr); Q1FY27 opex ₹29,386 cr (+5.4% YoY), cost-to-income 46.7% (PL). Opex grows ~7-9% a year (wage settlement and pension provisions spread through the year, ~₹3,000 cr annual PLI provision now booked evenly, ICICI Direct) against advances +13-15%.",
+  "creditCost": [
+   0.32,
+   0.45,
+   0.46
+  ],
+  "_creditCostWhy": "Provisions (excl. tax) ÷ average advances: 0.39% FY26, 0.37% FY25, 0.14% FY24 (write-backs), 0.41% annualised in Q1FY27 (₹5,047 cr incl. ₹850 cr PLI, MOSL). Slippage ratio 0.57% and PCR 74% (Q1FY27). No numeric guidance; management expects no material uptick including from the ECL transition (MOSL). We let it drift up to 0.45-0.46% as the cycle normalises.",
+  "taxRate": [
+   25.2,
+   25.2,
+   25.2
+  ],
+  "_taxRateWhy": "Statutory 25.17%; FY26 effective 24.1% (Screener), Q1FY27 25.8% (PL: tax ₹7,361 cr on PBT ₹28,482 cr).",
+  "payout": [
+   20,
+   20,
+   20
+  ],
+  "_payoutWhy": "Dividend payout ~20% of standalone profit FY22-FY26 (Screener).",
+  "otherIncome": [
+   70000,
+   71000,
+   78500
+  ],
+  "_otherIncomeWhy": "Screener Other Income = fees, commissions, forex, treasury gains, recoveries and dividends: ₹62,308 cr FY25, ₹73,444 cr FY26 (fee income ₹35,710 cr, +15%); Q1FY27 ₹15,923 cr (−8% YoY: treasury ₹4,319 cr, −32%; fees ₹9,973 cr, PL). FY27E = ₹73,500 cr core (fees +12%, treasury lower after the 2025 bond rally) + ~₹7,000 cr gain on the SBI Funds Management OFS in Q2FY27 (SBI sold ~6.3% for ₹7,356 cr in Jul-2026: OFS ₹5,701 cr + pre-IPO placement ₹1,655 cr; carrying cost not disclosed in our sources: our estimate, flagged). FY28E/FY29E: fees +12%, treasury and recoveries flat to up.",
+  "capitalRaise": [
+   0,
+   0,
+   0
+  ],
+  "_capitalRaiseWhy": "No equity raise planned: CET1 12.9% at Jun-2026 after the ₹25,000 cr QIP of Jul-2025 (MOSL) and the SBI MF stake sale; management expects no material ECL hit.",
+  "newShares": [
+   0,
+   0,
+   0
+  ],
+  "valuation": {
+   "rf": 6.5,
+   "beta": 1.1,
+   "erp": 6,
+   "g": 10,
+   "sustainableRoe": 15.5,
+   "terminalGrowth": 6,
+   "years": 15,
+   "fadeYears": 8,
+   "payoutTo": 30,
+   "rollForwardMonths": 6,
+   "_why": "Ke = 6.5% + 1.1 × 6% = 13.1% (house rf and ERP; beta 1.1 for a state-owned bank with directed-lending and recapitalisation risk). sustainableRoe 15.5% = standalone ROE through a cycle: reported 18.6% FY26 and 17.9% Q1FY27 (company), our FY27-29E ~15-16%; brokers' normalised ~15% (Emkay, Anand Rathi). g = 10% long-run book growth. Residual income fades ROE to 15.5% over 8 years, payout rising to 30%, 6% terminal growth. Justified P/B and residual income value the STANDALONE bank only (subsidiaries excluded); compare them with the bank part of the SOTP.",
+   "blend": {
+    "round": 5,
+    "methods": [
+     {
+      "key": "pb",
+      "name": "SOTP (bank P/B + subsidiaries)",
+      "method": "pb",
+      "role": "primary",
+      "year": "Sep-28E",
+      "roll": [
+       "FY28E",
+       "FY29E",
+       0.5
+      ],
+      "multiple": {
+       "base": 1.215,
+       "bull": 1.4078,
+       "bear": 1.1454
+      },
+      "why": "Sum of the parts expressed as a multiple of standalone Sep-28E book (the engine has no SOTP for lenders; set by tools/authoring/SBIN.sotp.js). Parts: standalone bank on the house P/B multiple (own core forward P/B median since Apr-2021 × the PSU-bank set's move) + SBI Life (₹1,540, our published target), SBI Card (₹810, published target), SBI Funds Management (30-Sep market price) less a 20% holding discount; see the valuation chapter."
+     },
+     {
+      "key": "jpb",
+      "name": "Justified P/B (bank only)",
+      "method": "jpb",
+      "role": "cross-check",
+      "year": "Sep-27E",
+      "roll": [
+       "FY27E",
+       "FY28E",
+       0.5
+      ],
+      "why": "(ROE − g) ÷ (Ke − g) = (15.5 − 10) ÷ (13.1 − 10) on standalone book at the 12-month target date; excludes the subsidiaries."
+     },
+     {
+      "key": "ri",
+      "name": "Residual income (bank only)",
+      "method": "ri",
+      "role": "cross-check",
+      "why": "Standalone book plus the present value of profit above the 13.1% cost of equity, ROE fading to 15.5%, rolled forward 6 months; excludes the subsidiaries."
+     }
+    ]
+   }
+  },
+  "scenarios": {
+   "bull": {
+    "label": "Bull",
+    "aumGrowthDelta": 1,
+    "yieldDelta": 0.05,
+    "opexDelta": -0.04,
+    "creditCostDelta": -0.1,
+    "sustainableRoe": 17,
+    "narrative": "Loan growth at the top of guidance (16/15/14%), domestic NIM holds above 3%, cost-to-income keeps falling, credit cost stays near FY26's 0.39%; long-run ROE 17%."
+   },
+   "bear": {
+    "label": "Bear",
+    "aumGrowthDelta": -3,
+    "yieldDelta": -0.15,
+    "cofDelta": 0.1,
+    "creditCostDelta": 0.3,
+    "sustainableRoe": 13.5,
+    "narrative": "Deposit growth of ~10% forces slower lending (12/11/10%) and costlier funding; rate cuts squeeze yields; ECL and an SME/agri cycle lift credit cost to ~0.75%; long-run ROE 13.5%."
+   }
+  },
+  "_q2Why_aumGrowth": "Q2FY27 (3-Nov-2026): net advances ₹51.54 lakh cr, +18.2% YoY and +3.3% QoQ (gross +17.8%; SME +22%, agri +22.6%, corporate +16.1%, retail personal +14.5%); H1 +5.7% from March. Guidance kept at 14-15% but the corporate pipeline is ₹7.8 lakh cr (MD Tewari) and deposits grew 12.3% (FCNR(B) US$10.9 bn). FY27E raised to 16% (from 15%); FY28-29E unchanged at 14% / 13%.",
+  "_q2Why_yieldOnAum": "Interest earned ₹1,32,019 cr in Q2FY27 = ~10.4% annualised on average net advances (Q1 10.37%); domestic NIM rose 11 bp QoQ to 3.11% (whole bank 2.94%) and the chairman says RBI rate hikes add 4-5 bp to margin (about half the book is linked to external benchmarks, Citi). NII ₹49,143 cr was 1.4% above our path and 1.2% above consensus. Yield raised 5 bp a year.",
+  "_q2Why_otherIncome": "Core other income collapsed: ₹11,777 cr in Q2FY27 (−24% YoY) after treasury and forex losses of ~₹1,300 cr as bond yields hardened; H1 core ₹27,700 cr against the ₹73,500 cr full-year core we had. FY27E = H1 core + H2 ₹35,000 cr (Q3/Q4FY26 run-rate less weaker treasury) + the ₹7,288 cr SBI Funds Management OFS gain (booked as an exceptional item in Q2; we had assumed ~₹7,000 cr) ≈ ₹70,000 cr (was ₹80,500 cr). FY28-29E rebased: fees +12%, treasury flat (₹71,000 cr / ₹78,500 cr, were ₹81,000 / 89,500 cr). The NSE and ARCIL stake gains (~₹2,800 cr) went to capital reserve, not the P&L, and are not modelled.",
+  "_q2Why_creditCost": "Credit cost 0.22% in Q2FY27 and 0.25% in H1 (provisions ₹4,217 cr, ₹9,264 cr H1); slippage ratio 0.41% (Q1 0.57%), GNPA 1.39%, NNPA 0.36%, PCR 74.4%. FY27E cut to 0.32% (H2 at ~0.38%). FY28-29E kept at 0.45-0.46%: ECL takes effect from FY28 and management estimates a ~₹19,500 cr one-time transition requirement (Citi; we assume it goes largely through reserves over the glide path, flagged).",
+  "_q2Note": "Q2FY27 results update, 4-Nov-2026 (results 3-Nov-2026). Changed: aumGrowth FY27, yieldOnAum, otherIncome, creditCost FY27. Unchanged: costOfFunds, opexPct (opex ₹33,983 cr, in line with our path), tax, payout, valuation method and inputs (SOTP: bank on the house P/B multiple + SBI Life, SBI Card, SBI Funds Management less 20%). tools/authoring/SBIN.sotp.js (run by tools/publish.js) re-expressed the SOTP on the revised Sep-28E book: implied multiple 1.215x (was 1.2127x), bull 1.4078x, bear 1.1454x. The quarter changes earnings, not the evidence behind the multiple."
+ },
+ "update": {
+  "symbol": "SBIN",
+  "quarter": "Q2FY27",
+  "date": "2026-11-04",
+  "resultDate": "2026-11-03",
+  "price": 979,
+  "priceDate": "2026-11-04",
+  "rating": "HOLD",
+  "tp": 965,
+  "upside": -1.4,
+  "bull": 1145,
+  "bear": 840,
+  "prev": {
+   "rating": "HOLD",
+   "tp": 970,
+   "date": "2026-09-30",
+   "price": 959.5,
+   "bull": 1155,
+   "bear": 850
+  },
+  "title": "Margins and asset quality surprise; a treasury hole and the end of the one-offs cap earnings. HOLD",
+  "verdict": "Core NII and asset quality beat; core PPOP missed our path by 19% on a treasury loss, and PAT of ₹23,038 cr (incl. the ₹7,288 cr SBI MF gain) was 11% below us but 2% above consensus. We cut FY27-29E EPS by 2-5% and the target to ₹965 (was ₹970); at ₹979 the stock is 1.4% above it: HOLD.",
+  "takeaways": [
+   "NII ₹49,143 cr (+14.7% YoY, +4.6% QoQ), 1.4% above our path and 1.2% above consensus: domestic NIM rose 11 bp QoQ to 3.11% as rates turned up. Net advances +18.2% YoY (SME +22%, agri +23%, corporate +16%); deposits +12.3%.",
+   "The miss is non-interest income: core other income fell to ₹11,777 cr (−24% YoY) on a ~₹1,300 cr treasury and forex loss as bond yields hardened. Core PPOP ₹26,937 cr fell 1.4% YoY and was 19% below our path; opex (₹33,983 cr) was in line.",
+   "Asset quality is the best in years: credit cost 0.22% (our path ~0.45%), slippage 0.41%, GNPA 1.39%, NNPA 0.36%, PCR 74%. CET1 13.34% after the SBI MF OFS. The ECL transition needs ~₹19,500 cr (Citi), which we assume goes largely through reserves.",
+   "What changed: we cut other income by ₹10,500-11,000 cr a year (rebased on H1), raise FY27E loan growth to 16% and yields by 5 bp, and cut FY27E credit cost to 0.32%. FY27E EPS -2.1%, FY28-29E -5.3% / -5.4%. SOTP method and inputs unchanged."
+  ],
+  "results": {
+   "head": [
+    "",
+    "Q2FY27A",
+    "GAM est.",
+    "Var. vs GAM",
+    "Consensus",
+    "Var. vs cons.",
+    "Q2FY26",
+    "YoY",
+    "Q1FY27",
+    "QoQ"
+   ],
+   "rows": [
+    {
+     "k": "Net interest income (₹ cr)",
+     "a": 49143,
+     "e": 48464.4984497532,
+     "c": 48570,
+     "y": 42847,
+     "q": 46992,
+     "f": "n0"
+    },
+    {
+     "k": "Core other income (₹ cr)",
+     "a": 11777,
+     "e": 19192.333333333332,
+     "c": null,
+     "y": 15463,
+     "q": 15923,
+     "f": "n0",
+     "note": "Before the SBI Funds Management gain"
+    },
+    {
+     "k": "Operating expenses (₹ cr)",
+     "a": 33983,
+     "e": 34252,
+     "c": null,
+     "y": 30999,
+     "q": 29386,
+     "f": "n0"
+    },
+    {
+     "k": "Core PPOP (₹ cr)",
+     "a": 26937,
+     "e": 33404.83178308653,
+     "c": null,
+     "y": 27311,
+     "q": 33529,
+     "f": "n0"
+    },
+    {
+     "k": "Provisions (₹ cr)",
+     "a": 4217,
+     "e": 5659,
+     "c": 5559,
+     "y": 5400,
+     "q": 5047,
+     "f": "n0"
+    },
+    {
+     "k": "PAT (₹ cr)",
+     "a": 23038,
+     "e": 25989.882173748723,
+     "c": 22621,
+     "y": 20160,
+     "q": 21121,
+     "f": "n0"
+    },
+    {
+     "k": "EPS (₹)",
+     "a": 24.96,
+     "e": 28.15527269672149,
+     "c": null,
+     "y": 21.84,
+     "q": 22.88,
+     "f": "n2"
+    },
+    {
+     "k": "Domestic NIM (%)",
+     "a": 3.11,
+     "e": 3,
+     "c": null,
+     "y": 3.08,
+     "q": 3,
+     "f": "n2",
+     "bp": true,
+     "note": "GAM est. = management guidance (~3%)"
+    },
+    {
+     "k": "Gross NPA (%)",
+     "a": 1.39,
+     "e": null,
+     "c": 1.45,
+     "y": 1.73,
+     "q": 1.47,
+     "f": "n2",
+     "bp": true
+    },
+    {
+     "k": "Credit cost, annualised (%)",
+     "a": 0.22,
+     "e": 0.44629337539432173,
+     "c": null,
+     "y": 0.39,
+     "q": 0.27,
+     "f": "n2",
+     "bp": true
+    }
+   ],
+   "note": "GAM est. = the quarterly path implied by the initiation: FY27E less Q1 actual over Q2-Q4 (NII +3.1% QoQ; core other income, opex and provisions one-third each), tax 25.2%. PAT and EPS include the ₹7,288 cr pre-tax SBI Funds Management OFS gain (our path: ~₹7,000 cr); core rows exclude it and Q2FY26's Yes Bank stake gain. On the bank's reported basis, operating profit incl. the gain was ₹34,226 cr (+7.3% YoY). Consensus = Bloomberg (26 analysts). Variance tags are favourable for income and profit; for opex, provisions, GNPA and credit cost a negative variance is good.",
+   "src": [
+    {
+     "t": "SBI Q2FY27 standalone results (Reg. 33 filing, 3-Nov-2026), as reported by Indian Masterminds, 3-Nov-2026",
+     "url": "https://indianmasterminds.com/news/sbi-q2-fy27-results-net-profit-rises-14-percent-net-interest-income-247849/"
+    },
+    {
+     "t": "SBI Q2FY27 analyst presentation data (NIM, credit cost, slippage, PCR, segment growth), as reported by FinTech BizNews, 3-Nov-2026",
+     "url": "https://fintechbiznews.com/lenders-banks/sbi-pta-up-14-rs230-bn"
+    },
+    {
+     "t": "Business Today, 3-Nov-2026 13:01 IST (Bloomberg consensus of 26 analysts)",
+     "url": "https://www.businesstoday.in/markets/stocks/story/sbi-shares-gain-ahead-of-q2-results-key-expectations-earnings-preview-565351-2026-11-03"
+    },
+    {
+     "t": "Screener.in quarterly results (standalone) and daily closing price",
+     "url": "https://www.screener.in/company/SBIN/"
+    }
+   ]
+  },
+  "ops": {
+   "verticals": [
+    [
+     "Retail personal advances",
+     null,
+     14.5
+    ],
+    [
+     "  of which home loans",
+     null,
+     11.9
+    ],
+    [
+     "SME advances",
+     null,
+     22
+    ],
+    [
+     "Agriculture advances",
+     null,
+     22.6
+    ],
+    [
+     "Corporate advances",
+     1.3,
+     16.1
+    ],
+    [
+     "Foreign offices (₹; US$ +13.8%)",
+     null,
+     22.9
+    ],
+    [
+     "Gross advances, whole bank",
+     3.2,
+     17.8
+    ]
+   ],
+   "geos": [
+    [
+     "Total deposits",
+     4.5,
+     12.3
+    ],
+    [
+     "Domestic CASA",
+     null,
+     8.1
+    ],
+    [
+     "Domestic term deposits",
+     null,
+     14.3
+    ],
+    [
+     "Retail term deposits",
+     null,
+     16.7
+    ],
+    [
+     "Net advances",
+     3.3,
+     18.2
+    ]
+   ],
+   "kpis": [
+    [
+     "NIM: whole bank / domestic (%)",
+     "2.94 / 3.11",
+     "2.86 / 3.00",
+     "Domestic +11 bp QoQ, +3 bp YoY; H1 3.06%"
+    ],
+    [
+     "CASA ratio (%)",
+     "38.32",
+     "39.24",
+     "−131 bp YoY: term deposits outgrow CASA"
+    ],
+    [
+     "Credit cost (%)",
+     "0.22",
+     "0.27",
+     "H1 0.25%; Q2FY26 0.39%"
+    ],
+    [
+     "Slippage ratio (%)",
+     "0.41",
+     "0.57",
+     "Fresh slippages ₹5,227 cr"
+    ],
+    [
+     "GNPA / NNPA (%)",
+     "1.39 / 0.36",
+     "1.47 / 0.38",
+     "GNPA ₹72,529 cr"
+    ],
+    [
+     "PCR (%)",
+     "74.4",
+     "74",
+     "91.8% including written-off (AUCA) accounts"
+    ],
+    [
+     "CRAR / CET1 (%)",
+     "16.09 / 13.34",
+     "15.67 / 12.89",
+     "CET1 up on the OFS gain and H1 profit"
+    ],
+    [
+     "RoA / RoE, H1 (%)",
+     "1.14 / 18.68",
+     "–",
+     "Guidance FY27: RoA ~1%, RoE >15%"
+    ],
+    [
+     "Treasury and forex",
+     "~₹(1,300) cr loss",
+     "₹4,319 cr",
+     "Bond yields hardened in the quarter"
+    ],
+    [
+     "Corporate loan pipeline (₹ lakh cr)",
+     "7.8",
+     "~7",
+     "Diverse industries (MD Tewari)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "SBI Q2FY27 analyst presentation data (NIM, credit cost, slippage, PCR, segment growth), as reported by FinTech BizNews, 3-Nov-2026",
+     "url": "https://fintechbiznews.com/lenders-banks/sbi-pta-up-14-rs230-bn"
+    },
+    {
+     "t": "SBI Q2FY27 standalone results (Reg. 33 filing, 3-Nov-2026), as reported by Indian Masterminds, 3-Nov-2026",
+     "url": "https://indianmasterminds.com/news/sbi-q2-fy27-results-net-profit-rises-14-percent-net-interest-income-247849/"
+    },
+    {
+     "t": "IndiaIPO / Mint, 4-Nov-2026 (guidance, CASA, treasury loss, JM Financial)",
+     "url": "https://www.indiaipo.in/news/detail/sbis-conservative-fy27-guidance-leaves-investor-wanting-more"
+    },
+    {
+     "t": "SBI Q2FY27 press conference and analyst meet, 3-Nov-2026, as reported by PSU Watch (3-Nov-2026, 15:04 IST)",
+     "url": "https://psuwatch.com/newsupdates/sbi-q2-profit-jumps-20-boosted-by-stake-sale-in-mf-arm-nse"
+    }
+   ]
+  },
+  "quotes": [
+   {
+    "who": "C S Setty, Chairman (reported speech)",
+    "text": "FY27 credit growth guidance of 14-15% and deposit growth of 10-11% retained; domestic NIM to be held above 3%.",
+    "src": "SBI Q2FY27 press conference and analyst meet, 3-Nov-2026, as reported by PSU Watch (3-Nov-2026, 15:04 IST)"
+   },
+   {
+    "who": "C S Setty, Chairman (reported speech)",
+    "text": "RBI rate hikes add 4-5 basis points to the margin; asset quality is not affected by the drought reports.",
+    "src": "SBI Q2FY27 press conference and analyst meet, 3-Nov-2026, as reported by PSU Watch (3-Nov-2026, 15:04 IST)"
+   },
+   {
+    "who": "C S Setty, Chairman (reported speech)",
+    "text": "The ECL regulation may yet be tweaked; banks are in talks with the RBI. SBI estimates ~₹19,500 crore to be set aside for the transition.",
+    "src": "SBI Q2FY27 press conference and analyst meet, 3-Nov-2026, as reported by PSU Watch (3-Nov-2026, 15:04 IST)"
+   },
+   {
+    "who": "Ashwini Kumar Tewari, MD (reported speech)",
+    "text": "The corporate loan pipeline is ₹7.8 lakh crore, spread across diverse industries.",
+    "src": "SBI Q2FY27 press conference and analyst meet, 3-Nov-2026, as reported by PSU Watch (3-Nov-2026, 15:04 IST)"
+   },
+   {
+    "who": "Citi (post-results)",
+    "text": "NIMs surprise, growth steady, asset quality clean.",
+    "src": "Business Today, 4-Nov-2026 12:56 IST (HSBC, Jefferies, UBS, Citi, Macquarie post-results views)"
+   },
+   {
+    "who": "UBS (post-results, Neutral)",
+    "text": "Pre-provision profit missed by 3% due to higher costs ... reported profit boosted by a one-time gain, partly offset by treasury losses.",
+    "src": "Business Today, 4-Nov-2026 12:56 IST (HSBC, Jefferies, UBS, Citi, Macquarie post-results views)"
+   },
+   {
+    "who": "JM Financial Institutional Securities",
+    "text": "SBI's core fundamentals remain stable and support an RoA of around 1% on average over FY27-29E.",
+    "src": "IndiaIPO / Mint, 4-Nov-2026 (guidance, CASA, treasury loss, JM Financial)"
+   }
+  ],
+  "view": [
+   "The initiation called SBI a fairly valued, well-run bank whose FY27 earnings lean on the SBI Funds Management gain and benign credit cost. Q2 confirms the strengths (domestic NIM back above 3%, 18% loan growth, the cleanest book in a decade) and exposes the weakness we underrated: non-interest income. Core other income in H1 was ₹27,700 cr against the ₹73,500 cr full-year core we had assumed; treasury turned to a loss as yields rose, and fees alone cannot fill the gap.",
+   "Rising rates cut both ways. About half the loan book reprices on external benchmarks, so NIM gains (we add 5 bp to yields a year), but bond losses hit treasury and the CASA ratio slipped 131 bp YoY as savers move to term deposits. Net, rebasing other income costs more than the margin gain: FY27E PAT ₹90,329 cr (was ₹92,246 cr), helped by a lower FY27E credit cost (0.32%, from 0.42%); FY28E ₹92,423 cr (was ₹97,643 cr).",
+   "ROE falls to 14.1% / 14% in FY28-29E (was 14.9% / 14.6%), at the low end of management's \">15%\" guidance; we keep FY28-29E credit cost at 0.45-0.46% because ECL and an agri/SME book growing 22% will not keep credit cost at 0.2% for long. The NSE and ARCIL stake gains (~₹2,800 cr) went to capital reserve and are not modelled."
+  ],
+  "valuation": {
+   "rows": [
+    [
+     "SOTP (primary)",
+     "1.215x Sep-28E standalone BVPS ₹792.4 (was ₹801.1): bank on P/B + SBI Life, SBI Card, SBI Funds Mgmt less 20%",
+     963
+    ],
+    [
+     "Justified P/B (cross-check)",
+     "(ROE 15.5 − g 10) ÷ (Ke 13.1 − g), Sep-27E book, bank only",
+     1256
+    ],
+    [
+     "Residual income (cross-check)",
+     "Ke 13.1%, ROE fading to 15.5%, bank only",
+     1100
+    ]
+   ],
+   "text": "Method and inputs unchanged: the bank on the house P/B multiple plus SBI Life, SBI Card (our published targets) and SBI Funds Management (at market), less a 20% holding discount. Expressed on the lower Sep-28E standalone book, the SOTP is 1.215x (was 1.2127x). Five weeks on, only the book path moves (lower other income). Target ₹965 (was ₹970), 1.4% below the 4-Nov-2026 close of ₹979 (+1% on the day, from ₹970 on 3-Nov). The street is more positive: post-results targets ₹1,100 (UBS, Neutral) to ₹1,320 (Jefferies, Buy); our target is below all of them because we value the bank at its own forward P/B history and do not capitalise H1's sub-0.3% credit cost.",
+   "scen": [
+    [
+     "Bear",
+     840,
+     "12/11/10% loan growth, costlier funding, credit cost ~0.75% with ECL; ROE 13.5%"
+    ],
+    [
+     "Base",
+     965,
+     "1.215x Sep-28E book (SOTP)"
+    ],
+    [
+     "Bull",
+     1145,
+     "Loan growth 17/15/14%, NIM holds above 3%, credit cost near 0.35%; ROE 17%"
+    ]
+   ]
+  },
+  "risks": [
+   "Upside: treasury recovers if bond yields ease, and credit cost stays near H1's 0.25% for longer.",
+   "Rates: further hardening deepens treasury losses; a quick reversal of RBI hikes compresses the externally benchmarked half of the book.",
+   "Deposits: loans (+18%) outgrow deposits (+12%) and CASA share falls; funding cost could rise faster than we model.",
+   "ECL transition (~₹19,500 cr): if routed through the P&L rather than reserves, FY28E PAT is materially lower.",
+   "Agri and SME books growing 22%+ (drought reports); state-directed lending and wage/pension revisions."
+  ],
+  "estimates": {
+   "years": [
+    "FY27E",
+    "FY28E",
+    "FY29E"
+   ],
+   "rows": [
+    {
+     "k": "Net interest income (₹ cr)",
+     "old": [
+      196989,
+      222404,
+      246778
+     ],
+     "neu": [
+      200376,
+      226928,
+      251679
+     ],
+     "f": "n0"
+    },
+    {
+     "k": "Other income (₹ cr)",
+     "old": [
+      80500,
+      81000,
+      89500
+     ],
+     "neu": [
+      70000,
+      71000,
+      78500
+     ],
+     "f": "n0"
+    },
+    {
+     "k": "PPOP (₹ cr)",
+     "old": [
+      145347,
+      157549,
+      175548
+     ],
+     "neu": [
+      137619,
+      150805,
+      168052
+     ],
+     "f": "n0"
+    },
+    {
+     "k": "PAT (₹ cr)",
+     "old": [
+      92246,
+      97643,
+      107876
+     ],
+     "neu": [
+      90329,
+      92423,
+      102065
+     ],
+     "f": "n0"
+    },
+    {
+     "k": "EPS (₹)",
+     "old": [
+      99.93162984806078,
+      105.77828993402639,
+      116.86386945221912
+     ],
+     "neu": [
+      97.85491178528589,
+      100.1233768992403,
+      110.56871626349461
+     ],
+     "f": "n1"
+    },
+    {
+     "k": "BVPS (₹)",
+     "old": [
+      669.75,
+      754.37,
+      847.86
+     ],
+     "neu": [
+      668.09,
+      748.19,
+      836.64
+     ],
+     "f": "n1"
+    },
+    {
+     "k": "ROE (%)",
+     "old": [
+      15.87,
+      14.86,
+      14.59
+     ],
+     "neu": [
+      15.56,
+      14.14,
+      13.95
+     ],
+     "f": "pct",
+     "bp": true
+    }
+   ],
+   "drivers": [
+    [
+     "Net advances growth (%)",
+     [
+      15,
+      14,
+      13
+     ],
+     [
+      16,
+      14,
+      13
+     ]
+    ],
+    [
+     "Interest earned / avg advances (bp)",
+     [
+      1025,
+      1015,
+      1010
+     ],
+     [
+      1030,
+      1019.9999999999999,
+      1015
+     ]
+    ],
+    [
+     "Credit cost (bp)",
+     [
+      42,
+      45,
+      46
+     ],
+     [
+      32,
+      45,
+      46
+     ]
+    ],
+    [
+     "Cost of funds (%, unchanged)",
+     [
+      4.72,
+      4.68,
+      4.7
+     ],
+     [
+      4.72,
+      4.68,
+      4.7
+     ]
+    ]
+   ]
+  },
+  "asOfNote": "Written with information public by the close on 4-Nov-2026: the 3-Nov-2026 results, analyst presentation data and press conference as reported that day, the Bloomberg consensus (3-Nov), post-results broker views (4-Nov), and the 4-Nov NSE closing price (Screener.in daily series). Management remarks are as reported on 3-Nov (the analyst-meet transcript was not used).",
+  "sources": [
+   {
+    "t": "SBI Q2FY27 standalone results (Reg. 33 filing, 3-Nov-2026), as reported by Indian Masterminds, 3-Nov-2026",
+    "url": "https://indianmasterminds.com/news/sbi-q2-fy27-results-net-profit-rises-14-percent-net-interest-income-247849/"
+   },
+   {
+    "t": "SBI Q2FY27 analyst presentation data (NIM, credit cost, slippage, PCR, segment growth), as reported by FinTech BizNews, 3-Nov-2026",
+    "url": "https://fintechbiznews.com/lenders-banks/sbi-pta-up-14-rs230-bn"
+   },
+   {
+    "t": "SBI Q2FY27 press conference and analyst meet, 3-Nov-2026, as reported by PSU Watch (3-Nov-2026, 15:04 IST)",
+    "url": "https://psuwatch.com/newsupdates/sbi-q2-profit-jumps-20-boosted-by-stake-sale-in-mf-arm-nse"
+   },
+   {
+    "t": "Business Today, 3-Nov-2026 13:01 IST (Bloomberg consensus of 26 analysts)",
+    "url": "https://www.businesstoday.in/markets/stocks/story/sbi-shares-gain-ahead-of-q2-results-key-expectations-earnings-preview-565351-2026-11-03"
+   },
+   {
+    "t": "Business Today, 4-Nov-2026 12:56 IST (HSBC, Jefferies, UBS, Citi, Macquarie post-results views)",
+    "url": "https://www.businesstoday.in/markets/stocks/story/sbi-shares-rise-2-after-q2-results-hsbc-ubs-jefferies-share-target-prices-565615-2026-11-04"
+   },
+   {
+    "t": "IndiaIPO / Mint, 4-Nov-2026 (guidance, CASA, treasury loss, JM Financial)",
+    "url": "https://www.indiaipo.in/news/detail/sbis-conservative-fy27-guidance-leaves-investor-wanting-more"
+   },
+   {
+    "t": "Screener.in quarterly results (standalone) and daily closing price",
+    "url": "https://www.screener.in/company/SBIN/"
+   }
+  ]
+ }
+}

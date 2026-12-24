@@ -1,0 +1,58 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "peers": {
+  "base": ["ANGELONE", "NUVAMA", "360ONE", "ANANDRATHI", "IIFLCAPS"],
+  "note": "Broking and wealth set written at the top of tools/authoring/ANGELONE.ctx.js (21-Dec-2026), matched as in NUVAMA.ctx.js: ANGELONE, NUVAMA, 360ONE, ANANDRATHI, IIFLCAPS (Groww excluded as itself). Excluded: CHOICEIN (P/E above 100x), 5PAISA (trough-distorted), MOTILALOFS (reported EPS swings with mark-to-market gains; sensitivity row). Move measured over the same window as Groww's own median (12-May-2026 to 30-Sep-2026: trailing P/E at the 30-Sep close vs each peer's median of Screener's P/E series since 12-May-2026). Capital-market (CDSL, CAMS, KFINTECH) and AMC (HDFCAMC, NAM-INDIA, UTIAMC, ABSLAMC) sets are sensitivity rows.",
+  "src": "Screener.in P/E series; NSE closes 30-Sep-2026 (asof-peers.js)"
+ },
+ "street": {
+  "title": "Every broker is a buyer and clusters at Rs245-255: they pay 30-38x for the growth",
+  "text": "Coverage began after the IPO quiet period: Jefferies (Buy, Rs180, 19-Dec-2025, 33x Dec-27E EPS), Motilal Oswal (Buy, Rs185, 6-Jan-2026), Kotak Securities (Buy, Rs190, 13-Jan-2026), Citi (Rs195, Jan-2026), UBS (Neutral, Rs185), JPMorgan (Overweight, Rs210, Mar-2026) and BofA (Buy, Rs235, 15-Apr-2026). JM Financial started at Sell. After the Q1FY27 results (15-Jul-2026) every house that published a dated target was a buyer at Rs245-255; JM moved from Sell to Buy.",
+  "methodText": "The brokers that disclose a method all use **P/E**: MOSL 38x FY28E EPS (Rs6.7, 15-Jul-2026), JM Financial 30x Sep-28E EPS (Rs8.3, 16-Jul-2026), Kotak ~37x Mar-28E (its Jan-2026 note) and Jefferies 33x Dec-27E (initiation). None values the AMC, the credit book or Fisdom separately. We therefore value Groww on P/E, with P/B on book and a DCF as cross-checks.",
+  "streetMultTxt": "30-38x FY28E / Sep-28E EPS (JM, MOSL)",
+  "src": "Broker PDFs and dated press reports listed per broker",
+  "estimates": [
+   { "broker": "MOSL", "date": "2026-07-15", "FY27E": { "rev": 6422.2, "pat": 3119.3, "eps": 5.0 }, "FY28E": { "rev": 8219.7, "pat": 4159.2, "eps": 6.7 }, "note": "MOSL revenue = revenue from operations (FY26 Rs4,644.6 cr), the same basis as ours" },
+   { "broker": "JM Financial", "date": "2026-07-16", "SEP28E": { "eps": 8.3 }, "note": "Sep-28E EPS from Business Today's report of the note" }
+  ],
+  "brokers": [
+   { "broker": "Motilal Oswal (MOSL)", "rating": "BUY", "tp": 250, "date": "2026-07-15", "method": "P/E", "multiple": "38x", "on": "FY28E EPS (Rs6.7)", "postQ1": true, "thesis": "'Robust YoY growth momentum; 12% PAT beat'; orders to grow >20% over FY27-28; MTF, LAS and wealth add to growth; FY27/28E EPS raised 1%/3%", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/418115f3_GROWW-20260715-MOFSL-RU-PG012.pdf" },
+   { "broker": "JM Financial", "rating": "BUY", "tp": 250, "date": "2026-07-16", "method": "P/E", "multiple": "30x", "on": "Sep-28E EPS (Rs8.3)", "postQ1": true, "low": true, "thesis": "Upgraded from Sell; FY27-29E EPS raised 4% / 6% / 11%", "src": "https://www.businesstoday.in/markets/stocks/story/groww-share-price-target-broking-revenue-improves-mtf-surge-continues-says-mofsl-543256-2026-07-16" },
+   { "broker": "Citi", "rating": "BUY", "tp": 255, "date": "2026-07-16", "method": "n.d.", "multiple": "n.d.", "on": "", "postQ1": true, "low": true, "thesis": "Target raised from Rs230; flags slower active-user growth in broking and weaker share gains", "src": "https://tradebrains.in/growws-profit-engine-accelerates-margin-expansion-triggers-fresh-analyst-upgrades/" },
+   { "broker": "JPMorgan", "rating": "OVERWEIGHT", "tp": 250, "date": "2026-07-16", "method": "n.d.", "multiple": "n.d.", "on": "", "postQ1": true, "low": true, "thesis": "EPS ahead of its estimates", "src": "https://tradebrains.in/growws-profit-engine-accelerates-margin-expansion-triggers-fresh-analyst-upgrades/" },
+   { "broker": "Jefferies", "rating": "BUY", "tp": 250, "date": "2026-07-16", "method": "P/E (initiation)", "multiple": "n.d.", "on": "", "postQ1": true, "low": true, "thesis": "~30% EPS CAGR over three years; stock at ~45x FY27E; US stocks could add 5-9% to FY28 EPS", "src": "https://tradebrains.in/growws-profit-engine-accelerates-margin-expansion-triggers-fresh-analyst-upgrades/" },
+   { "broker": "Kotak Institutional Equities", "rating": "BUY", "tp": 245, "date": "2026-07-16", "method": "P/E (Jan-2026 note: ~37x Mar-28E)", "multiple": "n.d.", "on": "", "postQ1": true, "low": true, "thesis": "Fair value Rs245 vs CMP Rs216: earnings growth, margin expansion, share gains, diversification", "src": "https://www.kotakneo.com/news/stocks/groww-billionbrains-garage-ventures-share-price-target-buy-sell-hold/" },
+   { "broker": "BofA Securities", "rating": "BUY", "tp": 235, "date": "2026-04-15", "method": "n.d.", "multiple": "n.d.", "on": "", "postQ1": false, "low": true, "thesis": "Initiation: revenue ~30% CAGR FY26-28, EPS ~35% CAGR", "src": "https://www.outlookbusiness.com/markets/groww-share-price-hits-52-week-high-jumps-7-on-bofas-bullish-call" },
+   { "broker": "UBS", "rating": "NEUTRAL", "tp": 185, "date": "2026-01", "method": "n.d.", "multiple": "n.d.", "on": "", "postQ1": false, "low": true, "stale": true, "thesis": "Initiation target (date not given in the source); Business Today (21-Apr-2026) puts the later UBS target in a Rs210-225 range without the exact figure, so not counted", "src": "https://www.businesstoday.in/markets/stocks/story/groww-shares-at-rs-150-or-rs-235-whats-next-as-stock-surges-9-526696-2026-04-21" }
+  ]
+ },
+ "critiques": [
+  "**Bull:** Groww is the largest broker by NSE active clients (28.7% in June 2026, twice Zerodha or Angel One) and still gained 115,000 net clients in a quarter when the industry lost 257,000 (Q1 letter). Its share of retail options premium rose from 7.2% to 11.0% in a year, of stocks turnover from 11.8% to 15.1%, and the MTF book grew 3.6x: each product it adds lifts revenue per user.",
+  "**Bull:** Operating leverage is visible: platform EBITDA margin 67.8% in Q1FY27 vs 55.2% a year earlier, with costs up 26% against revenue up 66% (Q1 letter, MOSL).",
+  "**Bear:** About 57% of total income is still trading fees on derivatives (equity 52.0%, commodities 4.9%). One SEBI circular (expiries, lot sizes, margins) can cut the biggest line; the Oct-2024 rules show how fast it happens.",
+  "**Bear:** Q1FY27 was flattered by war-driven volatility (CFO); July F&O premium turnover fell and stocks orders dropped ~9% QoQ (MOSL). Customer acquisition cost rose to ~Rs1,900 from ~Rs1,000 in Q4 (IPL spend).",
+  "**Bear:** Supply: the VCs that own ~58% of the company (Mar-2026) sold Rs5,326 cr of stock on the day the lock-in ended, and the one-year lock-in on promoters and pre-IPO shares ends in Nov-2026.",
+  "**Ours:** the business is excellent, but at 30-Sep the price already pays ~{{peSep}}x our Sep-28E EPS, about the multiple the stock has traded at since May; the upside depends on whether earnings keep beating."
+ ],
+ "ownership": { "asOf": "2026-06-30", "promoter": 27.14, "fii": 6.89, "dii": 10.08, "public": 54.78, "others": 1.11, "src": "Screener.in shareholding (BSE filing for the quarter ended 30-Jun-2026); named holders from AR FY26 p.98 (31-Mar-2026); 'Public' includes the VC funds (foreign companies)" },
+ "gaps": [
+  "Jun-2026 shareholding by name (Peak XV, Ribbit, YC after the May bulk deals): not read; we show Mar-2026 named holders (AR) and Jun-2026 categories (Screener).",
+  "Segment revenue in rupees is not disclosed; we derive lines from the company's income-mix percentages x total income (quarterly letters) and the AR revenue note.",
+  "Groww's FY26 revenue split of AMC and Fisdom: not disclosed (CFO: together under 2% of revenue in Q1FY27).",
+  "Kotak's post-Q1 note: only an undated KotakNeo page (CMP Rs216, the 15-Jul-2026 close). JM, Citi, JPMorgan, Jefferies targets from press reports, not the notes. UBS's latest exact target, Goldman Sachs, Bernstein, HSBC, Axis, Nuvama notes to 30-Sep-2026: not found.",
+  "NSE active clients for Jul-Sep 2026 (published after the month) not used beyond June; Q2FY27 numbers not used.",
+  "FY24 exceptional charge (Rs1,340 cr) described from Screener; we did not read the FY24 accounts or the RHP note on the US exit tax.",
+  "Jun-2026 MTF industry share uses NSE+BSE books (new basis); earlier quarters on NSE only (Q1 letter footnote)."
+ ],
+ "conflicts": [
+  "Screener FY25 revenue Rs4,061.6 cr is total income; AR FY26 comparatives give revenue from operations Rs3,901.7 cr and other income Rs159.9 cr: GROWW.patch.js uses the AR split.",
+  "EPS: Screener's FY26 EPS Rs3.32 divides profit by ~627 cr shares (all shares in issue incl. the 8.2 cr held by the employee trust); the AR's basic EPS Rs3.47 uses 599.5 cr weighted shares excluding treasury shares. We forecast on 627.4 cr shares (conservative by ~1-4%).",
+  "JM Financial's Sep-28E EPS Rs8.3 (Business Today) is far above MOSL's FY28E Rs6.7 and ours; we record it as reported."
+ ],
+ "industry": {
+  "nseJun26": [["Groww", 1.30, 28.72], ["Zerodha", 0.680, 14.96], ["Angel One", 0.663, 14.59]],
+  "industryJun26Cr": 4.54,
+  "src": "nse (Entrackr, 9-Jul-2026, NSE data)"
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "asOf": "2026-11-05",
+ "_note": "GAM Research forecast drivers for Alembic Pharmaceuticals (consolidated, ₹ crore). Minorities are tiny and negative (loss-making subsidiaries); APLLTD.patch.js sets Net Profit to Screener's 'Profit for EPS' so the engine's share count is the real 19.656 cr. One reported segment; revenue by business (India branded, US generics, ex-US generics, API) sits in businessLines and APLLTD.ctx.js checks it sums to model revenue (APLLTD.mult.js writes revenueGrowth from it). EBITDA margin is on Screener's basis (operating profit after R&D, before other income). Alembic has net debt, so the engine earns no treasury yield; other income is built from its non-FX parts. Valued on P/E, as the street does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  23.48,
+  6.727,
+  8.782
+ ],
+ "_revenueWhy": "Built by business (businessLines). FY27E: India +8% (Q1 +7%: animal health +24%, specialty +5%, acute -2%; guidance high single digit, closing the gap to the market under a new sales head); US +18% (Q1 +49% incl. one month of Bosutinib 180-day exclusivity and ~10pp of rupee; ex-Bosutinib +20-25%; guidance raised to mid-to-high teens on 4-Aug-2026; ~15 launches in Q2-Q4; exclusivity ends Nov-2026, so Q2-Q4 need only ~+8% YoY); ex-US +15% (guided ~15%; Q1 +17%; FY26 +20%); API +12% (Q1 +33% on a strong order book; guidance ~10%, 'above that'). Total +13%, a little below management's 'closer to mid-teens'. FY28E: India +9% (market ~9-10%), US +5% (Bosutinib gone and price erosion on the base, offset by ~15 launches a year and the US branded business turning positive), ex-US +13%, API +8%. FY29E: India +9%, US +7%, ex-US +12%, API +8%.",
+ "businessLines": {
+  "_why": "Revenue by business, Q4FY26 presentation p.4: India branded ₹2,458 cr, US ₹2,206 cr, ex-US ₹1,494 cr, API ₹1,187 cr = ₹7,345 cr (revenue from operations ₹7,344.90 cr, AR FY26).",
+  "base": {
+   "india": 2458,
+   "us": 2206,
+   "exUs": 1494,
+   "api": 1186.9
+  },
+  "growth": {
+   "india": [
+    11,
+    10,
+    9
+   ],
+   "us": [
+    45,
+    0,
+    7
+   ],
+   "exUs": [
+    15,
+    13,
+    12
+   ],
+   "api": [
+    20,
+    8,
+    8
+   ]
+  }
+ },
+ "ebitdaMargin": [
+  18,
+  17.5,
+  18.3
+ ],
+ "_marginWhy": "Screener basis (after R&D): 15.0% FY24, 15.1% FY25, 15.3% FY26, 15.4% in Q1FY27 (-100bp YoY: gross margin 71% vs 76% on mix, solvent costs and an ophthalmic-line shutdown; R&D 8.7% of sales; US branded launch costs). Guidance (4-Aug-2026): core business at high teens less ~150bp from the US branded launch; full-year margin flat to slightly better than FY26; R&D ₹750-800 cr. FY27E 16.0%: Bosutinib exclusivity in Q2-Q3 and Q1's operating leverage (Q1 EBITDA already ₹332 cr, ~₹1,330 cr annualised), less the Pivya ramp. FY28E 17.0%: US branded at breakeven or better and fuller plants, less the loss of Bosutinib and continued price erosion; FY29E 17.8%. Below BOBCAPS (18.1% FY28E) and the MD's ~20% over 2-3 years, because the 20% has been promised before (FY22-26: 12-17%). Each 1pp is ~₹90 cr of FY28E EBITDA (~₹3.5 of EPS).",
+ "capex": [
+  450,
+  350,
+  350
+ ],
+ "_capexWhy": "FY27 guidance ₹300-350 cr (15-May-2026: capacity, debottlenecking, replacement; 'broadly done with all our capex'). We take the top of the range and hold it for FY28-29 (no guidance), ~4% of sales vs ~6% FY24-26.",
+ "depRateOnGrossBlock": 7.8,
+ "_depWhy": "FY26 depreciation and amortisation ₹319 cr; Q1FY27 ₹98 cr (₹391 cr annualised), up on the ₹237 cr of Utility Therapeutics intangibles capitalised in Q4FY26 and amortised over ~7-8 years (CFO, 4-Aug-2026: 70-75% of the QoQ increase) plus ~₹400 cr of FY26 capex. The rate is set so that FY27E is ~₹390 cr; the engine depreciates new capex at once while CWIP (₹543 cr) is held flat.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Alembic has net debt (₹1,361 cr gross at Mar-26 against ₹203 cr of cash and bank balances; ~₹1,600 cr at Jun-26), so there is no treasury income to model: interest income was ₹0.86 cr in FY26.",
+ "otherIncome": [
+  32,
+  4.2,
+  4.2
+ ],
+ "_otherIncomeWhy": "Built from AR FY26 note 22: insurance claims ₹2.53 cr + lease rent ₹0.12 cr + profit on sale of investments ₹0.39 cr + interest ₹0.86 cr + miscellaneous ₹0.34 cr = ₹4.24 cr, held flat. Left out: the net exchange gain (₹50.17 cr in FY26, ₹23.48 cr in FY25; most of Q1FY27's ₹15 cr), which depends on the rupee and is not a recurring operating income; our rupee revenue growth already carries the currency. FY26 other income was ₹54.4 cr, so FY27E is ₹50 cr (~₹1.9 of EPS) lower; the FX-included view is a valuation sensitivity.",
+ "interest": [
+  130,
+  110,
+  95
+ ],
+ "_interestLabel": "Finance cost (working-capital and term loans, leases)",
+ "_interestWhy": "FY26 ₹93.6 cr (interest ₹89.2 cr, leases ₹4.5 cr); Q1FY27 ₹27.6 cr on ~₹1,600 cr of gross debt (receivables up with sales). The CFO expects debt back to the Mar-26 level or lower, toward ~1x EBITDA: ₹105 cr in FY27E, ₹95 cr, ₹85 cr as our free cash flow pays debt down.",
+ "taxRate": [
+  23.5,
+  24.5,
+  25
+ ],
+ "_taxWhy": "FY26 3.3% reported after a ₹101 cr one-time credit (MAT credit and regime adjustments); 18-19% before it. Alembic moved to the new 25.17% regime from FY27; Q1FY27 22.4%. Losses in the US branded subsidiary and R&D deductions keep it below the statutory rate: 22% FY27E (Q1 22.4%), 23% FY28E, 24% FY29E as the subsidiary losses shrink (MOSL ~20%).",
+ "payout": [
+  35,
+  35,
+  35
+ ],
+ "_payoutWhy": "Dividend ₹12 a share for FY26 (₹236 cr, 35% of EPS; ₹11 for FY25, 37%). We hold 35%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 18,
+  "fadeCapexPctTo": 4.5,
+  "depPctOfSales": 4.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Net debt of ~1x EBITDA, ~30-35% of sales in US generics (price erosion, FDA risk) and 16% in API; offset by a branded India franchise (one-third of sales). Beta 1.0: Ke 12.5%, used as the discount rate (the engine discounts at the cost of equity; with debt at ~8% pre-tax and ~15% of capital, WACC would be ~11.5%, so the DCF is on the conservative side).",
+  "_tgWhy": "5%: India branded ~9-10% in value, US generics flat to low single digit in dollars, API mid single digit.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~8% to 7% by FY42.",
+  "_fadeMarginWhy": "18%: a little above FY29E, below the MD's ~20% target; FY21's 27% was a COVID one-off.",
+  "_fadeCapexWhy": "Capex 4.5% of revenue (FY24-26 ~6%, FY27E ~4%); depreciation 4.5% of revenue (FY26 4.3%, FY27E ~4.7% incl. amortisation)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "US launches land on time and the base holds near the Q1FY27 run-rate after Bosutinib, Pivya scales to a profit in FY28, India human health returns to market growth under the new leadership, and the core margin reaches the ~20% the MD talks about.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1.5,
+   "fadeMarginTo": 20
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Bosutinib's exit and price erosion take US sales down in FY28, Pivya keeps losing money, India stays below market growth, API pricing weakens, and an FDA observation at one of the new plants delays launches.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -1.5,
+   "fadeMarginTo": 15
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 27.5,
+      "bull": 31.5,
+      "bear": 22
+     },
+     "why": "How the street values Alembic: P/E (BOBCAPS 21x Jun-28E EPS, Motilal Oswal 17x 12-month-forward EPS; Deven Choksey's method not seen). 27.5x Sep-28E EPS = Alembic's 25.3x median one-year-forward P/E since Apr-2021 (house forwardMedian, reported EPS; FY23 left out as a trough year) x the pharma sector factor of 1.082 (median of the nine-peer set's trailing P/E at the 30-Sep close vs their five-year medians: +8.2% for names outside the set, PLAYBOOK §7c) = 27.4x, rounded to the nearest half-turn. Bull 31.5x / bear 22x = 75th / 25th percentile (29.0x / 20.3x) x the factor. No growth, returns or own-move adjustment (sensitivity rows only)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 18.5,
+      "bull": 20.5,
+      "bear": 15
+     },
+     "why": "Cross-check. Alembic's median trailing EV/EBITDA since Apr-2021 is 17.3x (Screener); times the EV/EBITDA analogue of the sector factor (+7.5%, PLAYBOOK §7c) = 18.6x, rounded to 18.5x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) less net debt at Sep-2027. Bull 20.5x / bear 15x = 75th / 25th percentile x the factor."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at a 12.5% cost of equity, terminal growth 5%, less net debt."
+    }
+   ]
+  }
+ },
+ "_q2fy27Why": "Q2FY27 results update, as of 5-Nov-2026 (results, presentation and call on 4-Nov-2026). Changed: business growth and revenue (_q2fy27Why_revenue), EBITDA margin (_q2fy27Why_margin), FY27E other income (_q2fy27Why_otherIncome), finance cost (_q2fy27Why_interest), tax (_q2fy27Why_tax), FY27E capex (_q2fy27Why_capex). Unchanged: depreciation rate, payout, DCF inputs, scenarios, and the valuation method and multiples (27.5x Sep-28E P/E; 18.5x EV/EBITDA cross-check). The initiation drivers are in versions/2026-09-30-initiation.json.",
+ "_q2fy27Why_revenue": "Q2FY27 revenue ₹2,603 cr (+36% YoY, +21% QoQ) against ~₹2,088 cr on our path; H1 ₹4,753 cr (+31%). By business (H1 YoY): India ₹1,367 cr (+10%; Q2 +14%: specialty +17%, animal health +23%, acute flat), US ₹1,781 cr (+64%; Q2 ₹1,003 cr, +77%, of which the base portfolio without new launches +23%), ex-US ₹823 cr (+14%), API ₹782 cr (+36%, incl. CMO deliveries). Guidance raised on 4-Nov-2026: FY27 revenue +20-25% (was mid-teens), US \"up to 40%\", API \"at least high teens\", India double digits/at market, ex-US mid-teens. FY27E: India +11% (was 8%; H2 +12% on Q2's +14% exit), US +45% (was 18%): H2 ₹1,418 cr, +27% YoY and ~₹710 cr a quarter against ₹1,003 cr in Q2, i.e. the base business at Q2's +23% plus little from Bosutinib's last exclusive months (to end-Nov) and the other launches; \"up to 40%\" would need H2 at +17%, below the base business's own growth. Ex-US +15% (unchanged), API +20% (was 12%; H2 +5% as the CMO deliveries do not repeat). Total +23.5%, upper half of the guidance. FY28E: US flat (was +5%): FY27E contains Bosutinib's exclusivity sales; launches (30 in 18 months, a quarter FTF/shared day-1), DifGen (from FY28) and the branded products replace them, i.e. +13% on the H2FY27E run-rate, below management's ~10-12% growth; India +10% (was 9%, at market), ex-US +13%, API +8% unchanged. FY29E unchanged (India 9, US 7, ex-US 12, API 8).",
+ "_q2fy27Why_margin": "Screener basis (after R&D, before other income): Q2FY27 21.6% (₹562 cr; Q1 15.4%, Q2FY26 16.5%), H1 18.8%; gross margin 73.7% (Q1 71%), R&D 8% of revenue (H1 ₹407 cr, 8.6%). The CFO expects \"high teens\" for the full year with the US branded drag of 150-200 bp, and breakeven in US branded by H1FY28. FY27E 18.0% (was 16.0%): H2 17.1%, between Q1 and Q2 as Bosutinib's exclusivity ends and revenue falls back toward Q1's level. FY28E 17.5% (was 17.0%): no Bosutinib, but US branded at breakeven (+150-200 bp) and fuller plants; FY29E 18.3% (was 17.8%). Still below the ~20% management \"would like to go towards\" for FY28-29.",
+ "_q2fy27Why_otherIncome": "FY27E ₹32 cr (was ₹4.2 cr) = the H1 actual ₹30.4 cr (Q1 ₹15.3 cr, Q2 ₹15.1 cr, mostly exchange gains already booked) plus H2 at the initiation's non-FX build (₹2.1 cr). FY28-29E unchanged at ₹4.2 cr: future FX gains stay out of our forecasts, as at initiation.",
+ "_q2fy27Why_interest": "Finance cost ₹38 cr in Q2FY27 (Q1 ₹28 cr, Q2FY26 ₹24 cr; H1 ₹66 cr): borrowings ₹1,490 cr at 30-Sep-2026 (₹1,361 cr at Mar-26) as receivables rose to ₹1,896 cr (₹1,466 cr) on the new US launches; net debt ₹1,236 cr (CFO). The CFO expects the working capital to unwind over the next few quarters. FY27E ₹130 cr (was ₹105 cr; H2 ₹64 cr), FY28E ₹110 cr (was ₹95 cr), FY29E ₹95 cr (was ₹85 cr).",
+ "_q2fy27Why_tax": "Effective tax 23.7% in Q2FY27 (₹104 cr on PBT ₹438 cr), 22.4% in Q1, H1 23.3%; the CFO: Alembic has moved to the normal 25% rate from FY27 (cash tax ~18.75% with MAT credit). As the US branded subsidiary's losses shrink, the rate moves to the statutory level: 23.5% FY27E (was 22%), 24.5% FY28E (was 23%), 25% FY29E (was 24%).",
+ "_q2fy27Why_capex": "H1FY27 capex ~₹250 cr (CFO, 4-Nov-2026) against FY27 guidance of ₹300-350 cr; other intangible assets rose ₹91 cr in H1 (₹237 cr to ₹328 cr). FY27E ₹450 cr (was ₹350 cr), assuming H2 near H1's pace; FY28-29E unchanged at ₹350 cr (\"major capex cycle now behind us\": debottlenecking and line additions)."
+}

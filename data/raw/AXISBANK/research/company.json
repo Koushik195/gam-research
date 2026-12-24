@@ -1,0 +1,64 @@
+{
+ "symbol": "AXISBANK", "asOf": "2026-09-30", "name": "Axis Bank Ltd",
+ "_note": "Fact base for the AXISBANK initiation (Q1FY27 basis). Bank = STANDALONE (Screener standalone copy; consolidated kept in research/screener-consolidated.json). Every number carries src + published (all on or before 30-Sep-2026). The GAM primer page for Axis Bank showed a refresh of 13-Oct-2026, so it was not used.",
+ "sources": {
+  "q1ppt": { "what": "Press release + investor presentation, Q1FY27 (stock-exchange filing)", "src": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6c62a24e-0200-4b59-a93e-684cdb47f923.pdf", "published": "2026-07-18" },
+  "q1call": { "what": "Q1FY27 earnings call transcript (18-Jul-2026)", "src": "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/call-transcript/2026-2027/q1fy27-earnings-call.pdf", "published": "2026-07-18" },
+  "mosl": { "what": "Motilal Oswal result update (standalone financials FY23-FY28E, SOTP)", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/70e49b27_AXSB-20260718-MOFSL-RU-PG014.pdf", "published": "2026-07-18" },
+  "pl": { "what": "PL Capital result update (SOTP, standalone key financials)", "src": "https://plindia.com/ResReport/AXSB-19-7-26-PL.pdf", "published": "2026-07-19" },
+  "idirect": { "what": "ICICI Securities (ICICI Direct) result update", "src": "https://mailcontent.icicidirect.com/mailcontent/idirect_axisbank_q1fy27.pdf", "published": "2026-07-19" },
+  "citi": { "what": "Axis Bank: completion of the acquisition of Citibank's India consumer businesses", "src": "https://www.tribuneindia.com/news/business/axis-bank-completes-acquisition-of-citis-india-consumer-business-in-rs-11-603-cr-deal-484204/amp", "published": "2023-03-01" },
+  "kedaara": { "what": "Axis Finance preferential issue to Kedaara: Axis Bank's stake 100% → 94.92% (allotment 13-Jul-2026)", "src": "https://www.sahi.com/news/axis-bank-trims-axis-finance-stake-to-94-92-following-preferred-share-sale-2214-PE1_COR", "published": "2026-07-14" },
+  "kedaaraPr": { "what": "Axis Bank press release: Axis Finance ₹2,250 cr primary raise (₹1,500 cr rights from Axis Bank, ₹750 cr preferential from Kedaara)", "src": "https://www.axis.bank.in/about-us/press-releases/axis-finance-limited-announces-inr-2250-crore-primary-capital-raise-from-axis-bank-and-kedaara-capital", "published": "2026-04" },
+  "mfsl": { "what": "Max Financial Services filings as compiled in data/raw/MFSL/research/company.json (stake schedule, Axis infusions, Axis Max Life EV)", "src": "https://www.maxfinancialservices.com/static/uploads/financials/financial-results-march-31-2026.pdf", "published": "2026-05-12" }
+ },
+ "shares": { "crore": 311.10, "faceValue": 2, "src": "q1ppt p61 (share capital ₹622 cr at ₹2); PL key data 3,110.97 mn shares", "published": "2026-07-18" },
+ "annualKpis": [
+  { "fy": "FY23", "aum": 845300, "deposits": 946950, "borrowings": 186300, "netWorth": 124990, "provisions": 2880, "extraordinary": 12350, "pat": 9220, "bvps": 406.2, "abvps": 388.2, "gnpa": 2.16, "nnpa": 0.44, "nnpaCr": 3730, "nim": 3.7, "casaRatio": 47.2, "cet1": 14.0, "crar": 17.6, "roe": 17.9, "src": "mosl p11-12 (INR bn ×100; FY23 ROE and EPS in MOSL exclude the Citi one-off)" },
+  { "fy": "FY24", "aum": 965070, "deposits": 1068640, "borrowings": 196810, "netWorth": 150230, "provisions": 4060, "pat": 24860, "bvps": 486.7, "abvps": 468.8, "gnpa": 1.55, "nnpa": 0.34, "nnpaCr": 3250, "nim": 3.8, "casaRatio": 43.0, "cet1": 13.7, "crar": 16.6, "roe": 18.0, "src": "mosl p11-12" },
+  { "fy": "FY25", "aum": 1040810, "deposits": 1172950, "borrowings": 184150, "netWorth": 178620, "provisions": 7760, "pat": 26370, "bvps": 576.7, "abvps": 547.4, "gnpa": 1.33, "nnpa": 0.35, "nnpaCr": 3690, "nim": 3.70, "casaRatio": 40.8, "cet1": 14.7, "crar": 17.1, "roe": 15.9, "src": "mosl p11-12" },
+  { "fy": "FY26", "aum": 1233570, "deposits": 1335830, "borrowings": 235270, "netWorth": 204190, "provisions": 13263, "pat": 24460, "bvps": 657.0, "abvps": 625.2, "gnpa": 1.24, "nnpa": 0.39, "nnpaCr": 4790, "nim": 3.39, "casaRatio": 39.6, "cet1": 14.4, "crar": 16.4, "roe": 12.7, "src": "mosl p11-12; provisions = sum of the four FY26 quarters (q1ppt p45: 3,948 + 3,547 + 2,246 + 3,522); net NPA ₹4,790 cr at Mar-26 (q1ppt p45)" }
+ ],
+ "quarterlyKpis": [
+  { "q": "Q1FY26", "nnpaCr": 5066, "gnpaCr": 17765, "pcr": 71, "slippages": 8200, "provisions": 3948, "loanLossProv": 3900, "nim": 3.80, "src": "q1ppt p9, p45" },
+  { "q": "Q2FY26", "nnpaCr": 5114, "gnpaCr": 17308, "pcr": 70, "slippages": 5696, "provisions": 3547, "loanLossProv": 2133, "nim": 3.73, "src": "q1ppt p9, p45" },
+  { "q": "Q3FY26", "nnpaCr": 5154, "gnpaCr": 17167, "pcr": 70, "slippages": 6007, "provisions": 2246, "loanLossProv": 2307, "nim": 3.64, "src": "q1ppt p9, p45" },
+  { "q": "Q4FY26", "nnpaCr": 4790, "gnpaCr": 16084, "pcr": 70, "slippages": 4675, "provisions": 3522, "loanLossProv": 1146, "nim": 3.62, "src": "q1ppt p9, p45 (Q4 includes the ₹2,001 cr one-time 'West Asia' standard-asset provision)" },
+  { "q": "Q1FY27", "aum": 1261557, "deposits": 1372936, "borrowings": 237317, "nnpaCr": 5193, "gnpaCr": 17125, "gnpa": 1.28, "nnpa": 0.39, "pcr": 70, "slippages": 5566, "provisions": 2223, "loanLossProv": 2079, "nim": 3.46, "casaMeb": 38, "casaQab": 37, "cet1": 14.64, "crar": 16.67, "creditCost": 0.63, "costToAssets": 2.20, "lcr": 119, "src": "q1ppt p3-p9, p45" }
+ ],
+ "q1fy27": {
+  "nii": 14646, "niiYoY": 8, "otherIncome": 6735, "fees": 6156, "feesYoY": 7, "trading": 537, "misc": 42, "opex": 9722, "opexYoY": 5, "ppop": 11659, "corePpop": 11122, "provisions": 2223, "pat": 7114, "patYoY": 23, "interestIncome": 33986,
+  "advances": 1261557, "advYoY": 19, "retail": 675546, "retailYoY": 8, "sme": 151619, "smeYoY": 25, "corporate": 434392, "corporateYoY": 38, "deposits": 1372936, "depYoY": 18, "casa": 521698, "termDeposits": 851238,
+  "investments": 438955, "totalAssets": 1921966, "netWorth": 211693, "bvps": 681, "roa": 1.51, "roe": 14.16, "roeConsol": 14.52, "nim": 3.46, "nimYoYbps": -34, "nimQoQbps": -16,
+  "gnpa": 1.28, "nnpa": 0.39, "nnpaCr": 5193, "cet1": 14.64, "crar": 16.67, "borrowings": 237317, "standardBuffer": 8244, "westAsiaProv": 2001, "otherProvNotInCar": 7013, "oneTimeStdProv": 1231, "burgundyAum": 753819, "branches": 6295, "employees": "1,00,700+",
+  "subsPat": 546, "subsPatYoY": 21, "subsRoi": 41, "axisFinancePat": 244, "axisFinanceAum": 51592, "axisAmcPat": 134, "axisAmcQaaum": 369030, "axisCapitalPat": 65, "axisSecPat": 96,
+  "src": "q1ppt p2-p9, p12, p45; GNPA/NNPA %, CET1/CAR and borrowings from the same deck, p51-p55, p61", "published": "2026-07-18"
+ },
+ "guidance": [
+  { "what": "Structural NIM target of 3.8% over 12-15 months reiterated; Q1 NIM 3.46% seen as the bottom (−34bp YoY: −19bp repo cuts, −16bp mix toward corporate loans)", "src": "q1call p8-p12", "published": "2026-07-18" },
+  { "what": "Loan growth 'industry plus 300 basis points' over the medium term", "src": "q1call p13", "published": "2026-07-18" },
+  { "what": "Axis Max Life: RBI's Dec-2025 clarifications open the way to a higher stake; under internal evaluation, then the regulator ('we were always keen on having a higher stake')", "src": "q1call p12-p13 (Subrat Mohanty)", "published": "2026-07-18" },
+  { "what": "Higher provision run-rate expected in the first year of the ECL transition (from FY28)", "src": "pl p1 (management comment)", "published": "2026-07-19" }
+ ],
+ "subsidiaries": [
+  { "name": "Axis Finance (NBFC)", "stake": 94.92, "note": "AUM ₹51,592 cr (Jun-26), Q1FY27 PAT ₹244 cr (+29%); Kedaara bought 5.08% for ₹750 cr by preferential issue (allotted 13-Jul-2026) → post-money ₹14,764 cr for 100%", "src": "q1ppt p52; kedaara; kedaaraPr" },
+  { "name": "Axis AMC (75%; Schroders 25%)", "stake": 75, "note": "QAAUM ₹3,69,030 cr, AUM share 4.4%; FY26 PAT ₹596 cr; Q1FY27 PAT ₹134 cr (Q1FY26 ₹130 cr)", "src": "q1ppt p51, p53; pl p8 (30x Mar-26 PAT = ₹43/share for 75%)" },
+  { "name": "Axis Securities", "stake": 100, "note": "Q1FY27 revenue ₹410 cr, PAT ₹96 cr (+8%)", "src": "q1ppt p7" },
+  { "name": "Axis Capital", "stake": 100, "note": "Q1FY27 PAT ₹65 cr (+72%); 8 ECM deals", "src": "q1ppt p7, p54" },
+  { "name": "Axis Max Life Insurance (co-promoter)", "stake": 19.99, "note": "Group stake incl. Axis Capital and Axis Securities. Built up: 3% (subs, Mar-2021, ₹181 cr), +9.99% (Axis Bank, Apr-2021, ₹555 cr), +₹1,612 cr primary (Apr-2024) to 19.02%, +₹381 cr primary (Q1FY27) to 19.99%: total cost ~₹2,729 cr. Axis Max Life EV ₹30,415 cr at Jun-26 (MFSL Q1FY27 deck p5)", "src": "q1ppt p51; mfsl" },
+  { "name": "Axis Trustee, A.TReDS (67%), FreechargeBiz", "stake": null, "note": "Small; not valued separately (Trustee Q1 PAT ~₹25 cr; A.TReDS ~₹12 cr)", "src": "q1ppt p56-p58" }
+ ],
+ "citi": { "completed": "2023-03-01", "considerationCr": 11603, "customers": "2.4 mn", "employees": "~3,200", "what": "Citibank N.A.'s India consumer banking business and Citicorp Finance (India)'s consumer business, acquired for cash; no shares issued. The FY23 standalone profit absorbed a ₹12,350 cr one-off (MOSL 'extraordinary expense'; goodwill/intangible amortisation and related charges), so FY23 PAT fell to ₹9,220 cr; book per share kept rising (₹406 at Mar-23).", "src": "citi; mosl p11", "published": "2023-03-01" },
+ "ownership": { "asOf": "2026-06-30", "fii": 39.91, "domesticInst": 42.69, "lic": 7.87, "gdr": 3.09, "others": 6.44, "note": "LIC is classed as promoter (7.87%); no controlling shareholder", "src": "q1ppt p61" },
+ "management": [
+  { "name": "Amitabh Chaudhry", "role": "MD & CEO ", "src": "q1ppt p2" },
+  { "name": "Puneet Sharma", "role": "CFO", "src": "q1call" },
+  { "name": "Subrat Mohanty", "role": "Executive Director", "src": "q1call" },
+  { "name": "Sandeep Poddar", "role": "Company Secretary", "src": "q1ppt p1" }
+ ],
+ "governance": [
+  { "what": "No controlling promoter; board-run professional bank. LIC (promoter group) 7.87%.", "src": "q1ppt p61", "published": "2026-07-18" },
+  { "what": "Q4FY26 one-time ₹2,001 cr standard-asset provision 'West Asia'; the bank says it 'does not reflect any deterioration in asset quality'. Not drawn down at Jun-26.", "src": "q1ppt p4", "published": "2026-07-18" },
+  { "what": "RBI actions / penalties up to 30-Sep-2026 not reviewed in our sources: recorded as a gap, no claim made.", "src": "gap", "published": null }
+ ]
+}

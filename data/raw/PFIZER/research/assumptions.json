@@ -1,0 +1,177 @@
+{
+ "asOf": "2026-11-04",
+ "_note": "GAM Research forecast drivers for Pfizer Ltd (standalone; the company has no subsidiaries; FY = April-March; ₹ crore). One reported segment (pharmaceuticals), so the engine runs one revenue-growth path and one EBITDA-margin path; the business-line build (products excluding Minipress XL, Minipress XL, and services income from Pfizer group companies) sits in `businessLines` and PFIZER.ctx.js checks that it sums to model revenue. Other income = treasury yield x opening net cash (cash and bank deposits less earmarked balances and leases: ₹3,018 cr at Mar-26) + recurring non-treasury income. Forecasts carry no exceptional items (the US$13.9 mn Minipress lump sum is a memo item). Valued on P/E, as the street does.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueGrowth": [
+  6.3508,
+  5.5608,
+  8.5477
+ ],
+ "_revenueWhy": "Built by business line (see businessLines; PFIZER.ctx.js checks the sum). Products excluding Minipress XL +9.5% / +9% / +9%: Pfizer's IQVIA secondary sales grew 12.9% in MAT Jun-26 on Eliquis, Magnex, Meronem, Zavicefta and Prevenar 20, while Becosules, Gelusil and Prevenar 13 shrank; reported revenue grew 10.4% in FY26 and 8.3% in Q1FY27 (with the five Cipla brands now sold at supply prices). Minipress XL stopped on 7-Sep-2026, so FY27E keeps 43.6% of a year (159 days) and FY28E none. Services income from Pfizer group companies (₹142 cr, −7% in FY26) held flat. Total +4.6% / +5.5% / +8.5%, below ICICI Direct (~10% a year to FY28E) and close to Nirmal Bang (6.8%), both written before the Minipress exit.",
+ "businessLines": {
+  "_why": "The company reports one segment and no brand revenue. FY26 base: sale of products ₹2,377.11 cr + scrap ₹0.38 cr, sale of services ₹142.16 cr (AR FY26 note 22). Minipress XL ₹167 cr is our estimate: IQVIA MAT Jun-26 ₹233.0 cr (ICICI Direct, 29-Jul-2026) × 0.72, the ratio of Pfizer's sale of products (₹2,377 cr) to its total IQVIA sales (₹3,324 cr), which allows for trade margins and the institutional mix; products excluding Minipress = ₹2,210.49 cr.",
+  "base": {
+   "products": 2210.49,
+   "minipress": 167,
+   "services": 142.16
+  },
+  "growth": {
+   "products": [
+    11.5,
+    9,
+    9
+   ],
+   "minipress": [
+    -56.4,
+    -100,
+    0
+   ],
+   "services": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "ebitdaMargin": [
+  36.2,
+  36,
+  36
+ ],
+ "_marginWhy": "EBITDA before other income: 29.0% (FY24), 32.5% (FY25), 35.9% (FY26), 37.9% in Q1FY27 as employees fell from 1,721 (Mar-24) to 1,244 (Mar-26) and the field force for the Cipla brands was separated (employee cost −14.3% YoY in Q1FY27). The gross margin fell 173bp in Q1FY27 to 63.2%. We hold 37.0% for FY27E (Q2-Q4 without Minipress XL, a mature high-margin brand) and 36.5% from FY28E (launch spending on Prevenar 20, Nurtec, Emblaveo). ICICI Securities 36.6% FY27E, ICICI Direct 36.0-36.2%, Nirmal Bang ~35.8%.",
+ "capex": [
+  175,
+  45,
+  50
+ ],
+ "_capexWhy": "Cash capex ₹28.15 cr (FY25) and ₹25.23 cr (FY26) plus right-of-use additions (lease principal repaid ₹37-38 cr a year); one owned plant (Goa).",
+ "depRateOnGrossBlock": 4,
+ "_depWhy": "FY26 depreciation ₹57.73 cr on a gross block of ₹1,418 cr (Screener; it includes ₹527 cr of goodwill from the Wyeth merger, not depreciated) = 4.1%; Q1FY27 ₹14.3 cr (₹57 cr a year).",
+ "otherTreasury": {
+  "base": -22.37,
+  "_why": "Earmarked bank balances that are not treasury (AR FY26 note 11b): unclaimed-dividend accounts ₹15.66 cr, fixed deposit lodged as a bank guarantee for a VAT demand ₹2.86 cr, unspent CSR account ₹3.65 cr, margin money ₹0.07 cr and other balances ₹0.13 cr = ₹22.37 cr. Opening net cash = Screener cash and bank ₹3,111 cr (cash ₹102.66 cr + bank balances ₹3,008.10 cr) less ₹22.37 cr less ₹70 cr of Screener borrowings (leases ₹67.73 cr + ₹2.50 cr) = ₹3,018 cr."
+ },
+ "treasuryYield": [
+  5.8,
+  5.4,
+  5.4
+ ],
+ "_treasuryWhy": "FY26 interest on bank deposits and other balances ₹165.70 cr (AR FY26 note 23) = 5.9% of opening cash and bank (₹2,801 cr) and 5.6% of the average (₹2,956 cr), after paying ₹752 cr of dividends in Aug-2025. Deposit rates have fallen with the repo rate; the FY26 dividend (₹343 cr) was paid in Aug-2026. 5.5% on opening net cash gives ₹166 cr of treasury income in FY27E; Q1FY27 other income was ₹44.8 cr (₹179 cr a year).",
+ "otherIncome": [
+  10,
+  10,
+  10
+ ],
+ "_otherIncomeWhy": "Recurring non-treasury other income: insurance claims ₹1.18 cr and others ₹10.54 cr in FY26 (AR note 23); excludes the ₹10.53 cr interest on an income-tax refund (one-off) and the Thane rent (₹12.66 cr in FY25), which ended with the sale.",
+ "interest": [
+  12,
+  13,
+  12
+ ],
+ "_interestLabel": "Finance cost (mainly interest on lease liabilities)",
+ "_interestWhy": "FY26 ₹9.48 cr (lease interest ₹7.53 cr); Q1FY27 ₹1.5 cr. No bank borrowings.",
+ "taxRate": [
+  26,
+  26,
+  26
+ ],
+ "_taxWhy": "Effective rate 26.0% in FY26 (₹253.24 cr on ₹975.67 cr), 24.5% in FY25 (low-taxed Thane gain), 26.1% in Q1FY27; new-regime 25.17% plus disallowances.",
+ "payout": [
+  45,
+  45,
+  45
+ ],
+ "_payoutWhy": "Dividend per share ÷ EPS before exceptional items: 29% (FY24, ₹35), 121% (FY25, ₹165 incl. a special after the Thane sale), 45% (FY26, ₹75, which the MD called a higher regular dividend). ICICI Direct assumes 30%+. We assume 45% and no specials.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.8,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 7.5,
+  "fadeMarginTo": 36.5,
+  "fadeCapexPctTo": 1.6,
+  "depPctOfSales": 2,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt-free, cash-rich, India-only branded pharma and vaccines with an MNC parent: defensive earnings. 0.8 (Ke 11.3%), the same as the other pharma initiations.",
+  "_tgWhy": "6%: the Indian pharma market grows ~8% in value (IQVIA 2025-30); long-run nominal rupee growth of 6% allows for price control and the parent's routing of products.",
+  "_fadeGrowthWhy": "Revenue growth fades from 8.5% to 7.5% (legacy brands flat to low single digits; launches a rising share).",
+  "_fadeMarginWhy": "Margin held at 36.5%; launch investment absorbs operating leverage.",
+  "_fadeCapexWhy": "Capex ~1.6% of revenue incl. leases; depreciation 2.0% (FY26 2.3%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Launches (Eliquis, Prevenar 20, Zavicefta, Emblaveo, Nurtec) keep IQVIA growth in double digits, the Cipla brands grow under Cipla's larger field force, the parent routes another launch or two into the listed company and cost savings hold.",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1.5,
+   "fadeMarginTo": 38
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Legacy brands (Becosules, Gelusil, Mucaine, Prevenar 13) keep shrinking, the parent withdraws or reroutes more products (as with the Upjohn brands and Minipress XL), launches stay small in a self-pay market and price control bites.",
+   "revenueGrowthDelta": -3,
+   "marginDelta": -2,
+   "fadeMarginTo": 34.5
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 34,
+      "bull": 38.5,
+      "bear": 30
+     },
+     "why": "How the street values Pfizer: P/E (ICICI Direct 28x FY28E EPS, 29-Jul-2026; Nirmal Bang 28x Jun-28E EPS, 28-Jul-2026; ICICI Securities does not disclose its method, ~27.6x FY28E implied). 34x = Pfizer's 31.5x median one-year-forward P/E since Apr-2021 on EPS before exceptional items (the FY23 Upjohn gain, the FY25 Thane gain and the FY26 separation charge are material; house sampling and median; no trough years) times the pharma sector factor of 1.082 (Pfizer is outside the nine-company set, so the median of all nine names' trailing P/E at the 30-Sep close vs their five-year medians: +8.2%, PLAYBOOK §7c; our reproduction +8.19%) = 34.1x, rounded to the nearest half-turn. The house forwardMedian on reported EPS is 29.7x (sensitivity row). No blend with Pfizer's own de-rating (−32.5%) and no growth or returns adjustment (sensitivity rows only); the post-Apr-2023 window (28.3x, after the Upjohn exit) is a flagged sensitivity. Bull 38.5x (75th percentile 35.8x x factor); bear 30x (25th percentile 27.8x x factor)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-27E (trailing at the target date)",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "multiple": {
+      "base": 27,
+      "bull": 32,
+      "bear": 24
+     },
+     "why": "Counts net cash at face value and ignores other income. Pfizer's own trailing EV/EBITDA since Apr-2021 (market value less March cash and bank balances net of borrowings, after each August dividend, over operating EBITDA before other income) has a median of 25.2x (Screener's own series 21.5x); times the EV/EBITDA factor for names outside the set (+7.5%, PLAYBOOK §7c; our reproduction +7.46%) = 27.1x, rounded to 27x and applied to trailing EBITDA at the target date (half FY27E + half FY28E) plus net cash. Bull 32x / bear 24x (75th / 25th percentile x factor)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 15-year FCFF at an 11.3% cost of equity, terminal growth 6%, plus net cash."
+    }
+   ]
+  }
+ },
+ "_q2fy27Why_revenue": "Q2FY27 (4-Nov-2026 update): revenue ₹726.86 cr, +13.2% YoY and +11.3% QoQ, with Minipress XL sold only to 6-Sep (68 of 92 days). On our Minipress estimate (₹167 cr a year) products excluding Minipress grew ~17% YoY in Q2 and ~13% in H1 (H1 revenue ₹1,380 cr, +10.8%), against the +9.5% we had assumed; this was achieved while the four Cipla brands are now sold to Cipla at supply prices. No brand split or call: we bank H1 and assume H2 close to our original rate, so FY27E products growth goes to 11.5% (was 9.5%); FY28-29E unchanged at 9% on the higher base. Minipress (43.6% of a year in FY27E) and services (flat) unchanged.",
+ "_q2fy27Why_margin": "Q2FY27 EBITDA margin 35.9% (Q1 37.9%, Q2FY26 35.8%; H1 36.9%) against the ~36.7% the rest of FY27E needed. Gross margin fell to 59.1% (Q1 63.2%, Q2FY26 64.5%) as imported traded goods (Prevenar 20, Eliquis, hospital anti-infectives) grew and locally made Minipress XL left; lower staff (−3.4% YoY) and other expenses (−14.3% YoY) after the Cipla field-force separation held the margin flat YoY. H2 has no Minipress at all, so FY27E 36.2% (was 37.0%) and 36.0% from FY28E (was 36.5%).",
+ "_q2fy27Why_capex": "H1FY27: property, plant and equipment rose from ₹136 cr to ₹267 cr and lease liabilities from ₹68 cr to ₹194 cr (balance sheet, 30-Sep-2026): a new building lease of ~₹130 cr (the filing does not say which premises) plus ₹24 cr of cash capex. FY27E capex ₹175 cr includes it; as at initiation, leases count against net cash, so the new liability lowers treasury. The old building leases (1-6 years, ₹36 cr due within a year at Mar-26) run off, so FY28-29E capex is trimmed to ₹45 / 50 cr (was ₹50 / 55 cr) and the 4% depreciation rate is kept: the new right-of-use asset largely replaces expiring ones.",
+ "_q2fy27Why_interest": "Finance cost ₹3.35 cr in Q2FY27 (Q1 ₹1.46 cr); lease liabilities ₹194 cr at 30-Sep-2026 (₹68 cr at Mar-26). At ~7% on the larger liability: FY27E ₹12 cr (H1 ₹4.8 cr), FY28E ₹13 cr, FY29E ₹12 cr as it amortises (was ₹7 cr a year).",
+ "_q2fy27Why_treasury": "H1FY27 interest income ₹91.06 cr (cash-flow statement) = 6.0% a year on opening net cash, even after the ₹341 cr dividend paid in Aug-2026; cash and bank ₹3,170 cr at 30-Sep-2026. FY27E yield 5.8% (was 5.5%) gives other income of ~₹185 cr, the H1 run-rate; FY28-29E unchanged at 5.4% as deposits roll over at lower rates. The ₹132 cr Minipress XL lump sum (exceptional, still a receivable at 30-Sep) stays out of our forecasts."
+}

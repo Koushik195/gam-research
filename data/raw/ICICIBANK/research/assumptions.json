@@ -1,0 +1,182 @@
+{
+ "asOf": "2026-10-19",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "ICICI Bank STANDALONE on the lender engine (subsidiaries at cost inside the standalone book; valued separately in the sum of the parts, ICICIBANK.ctx.js). No bank layout in the engine: 'AUM' = net advances; Screener 'Revenue' = interest earned (loans + investments + inter-bank), so 'yield on AUM' = interest earned ÷ average advances; funding = deposits + borrowings (balancing item); Screener 'Other Income' (fees, dividends from subsidiaries, treasury) is forecast in otherIncome, not feeIncome. Mapping as in the note at the top of tools/authoring/FEDERALBNK.ctx.js. Sources: performance reviews Q4FY22, Q4FY24, Q4FY26, Q1FY27; Q1FY27 investor presentation and call (18-Jul-2026); broker notes (Jul-2026).",
+ "history": {
+  "_why": "aum = standalone net advances at March; provisions = provisions and contingencies excluding tax (standalone summary P&L in the performance reviews: Q4FY22 for FY21-FY22, Q4FY24 for FY23-FY24, Q4FY26 for FY25-FY26). Each year ties to Screener standalone PBT (Revenue − Interest − Expenses + Other Income − Depreciation).",
+  "aum": {
+   "FY21": 733729,
+   "FY22": 859020,
+   "FY23": 1019638,
+   "FY24": 1184406,
+   "FY25": 1341766,
+   "FY26": 1553893
+  },
+  "provisions": {
+   "FY21": 16214,
+   "FY22": 8641,
+   "FY23": 6666,
+   "FY24": 3643,
+   "FY25": 4683,
+   "FY26": 5380
+  },
+  "feeIncome": {
+   "FY16": 0,
+   "FY17": 0,
+   "FY18": 0,
+   "FY19": 0,
+   "FY20": 0,
+   "FY21": 0,
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 0,
+   "FY25": 0,
+   "FY26": 0
+  },
+  "_feeIncomeWhy": "Zero by design: a bank's fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned."
+ },
+ "aumGrowth": [
+  28,
+  16,
+  15
+ ],
+ "_aumGrowthWhy": "Advances +19.6% YoY and +5.0% QoQ at Jun-2026 (business banking +28%, rural +35%, corporate +18.5%, retail +12%); management: average loan growth for the year \"somewhat lower\" than Q1 (call, 18-Jul-2026). PL models 17% for FY27E, JM a ~17% loan CAGR FY26-28E. We take 17% / 16% / 15%.",
+ "yieldOnAum": [
+  11.27,
+  11.04,
+  11.09
+ ],
+ "_yieldOnAumWhy": "Interest earned (incl. investments) ÷ average advances: 12.93% FY25, 11.74% FY26, ~11.5% annualised in Q1FY27 (incl. 8bp of interest on tax refunds). 2025 repo cuts keep repricing the 57% external-benchmark book; the investment book grows slower than loans. Company NIM 4.36% Q1FY27 (4.28% ex tax refund), guided \"range bound\".",
+ "costOfFunds": [
+  4.35,
+  4.35,
+  4.4
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 4.48% FY26, ~4.39% annualised in Q1FY27; cost of deposits 4.85% Q1FY26 → 4.41% Q1FY27 (company). Term deposits (60.5% of deposits) have largely repriced; FCNR mobilisation and a rising loan-to-deposit ratio (87.5% domestic) argue against further falls.",
+ "opexPct": [
+  2.94,
+  2.7,
+  2.6
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average advances: 3.35% FY25, 3.26% FY26 (₹47,234 cr incl. ₹145 cr Labour Codes). Q1FY27 opex +10.4% YoY vs advances +19.6%; cost-to-income 38.1%. We grow opex ~10-11.5% a year (₹52,100 / 58,100 / 64,500 cr).",
+ "creditCost": [
+  0.35,
+  0.5,
+  0.5
+ ],
+ "_creditCostWhy": "Provisions ÷ average advances: 0.35% FY25, 0.37% FY26 (incl. the ₹1,283 cr RBI-directed agri provision), 0.32% Q1FY27 annualised after a large NCLT recovery. Management: \"a more normalised level ... would be around 50 bps\". FY27E 40bp (Q1 actual + 50bp for the rest); 50bp from FY28E, when expected-credit-loss provisioning starts (Stage-2 provisions; transition impact to be absorbed by existing buffers, per management). ₹13,100 cr contingency buffer not released in our numbers.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxRateWhy": "Statutory 25.17%; effective 24.3% FY26, 22.6% Q1FY27.",
+ "payout": [
+  17,
+  17,
+  17
+ ],
+ "_payoutWhy": "Dividend ₹12 per share for FY26 (17% of EPS ₹70.04); 17-18% in FY23-FY25 (Screener).",
+ "otherIncome": [
+  34400,
+  40800,
+  46650
+ ],
+ "_otherIncomeWhy": "Screener 'Other Income' = non-interest income + treasury: ₹28,507 cr FY25, ₹30,758 cr FY26 (fees ₹25,742 cr, dividends from subsidiaries ₹3,458 cr, other ₹360 cr, treasury ₹1,198 cr); Q1FY27 ₹8,576 cr (fees ₹7,286 cr +23.5%, dividends ₹1,110 cr, treasury ₹151 cr). Build: fees +15% / +14% / +14% (₹29,600 / 33,750 / 38,480 cr), dividends from subsidiaries ₹3,600 / 3,900 / 4,300 cr, treasury ₹700 / 800 / 900 cr, other ₹400-500 cr.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "_capitalWhy": "No equity raise planned; CET1 16.19% at Jun-2026. ESOP allotments (~0.2-0.3% a year) are not modelled.",
+ "valuation": {
+  "rf": 6.5,
+  "beta": 0.9,
+  "erp": 6,
+  "g": 9,
+  "sustainableRoe": 16.5,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 0.9 × 6% = 11.9% (house rf and ERP; beta 0.9 for the second-largest private bank). sustainableRoe 16.5% = standalone ROE FY24-FY26 (18.9%, 17.9%, 16.0%) and Q1FY27 17.1%, held below the FY24 peak as ECL and competition for deposits bite. g = 9% long-run book growth. Residual income fades ROE to 16.5% over 8 years, payout rising to 30%, 6% terminal growth. These value the standalone bank only (subsidiaries at cost).",
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "Sum of the parts (as P/B)",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.8994,
+      "bull": 2.2766,
+      "bear": 1.8164
+     },
+     "why": "The street's method: the standalone bank on P/ABV of FY28E/Mar-28E book plus the subsidiaries per share (PL, JM, Anand Rathi, Antique, Nirmal Bang). Our sum of the parts (ICICIBANK.ctx.js): core bank = own forward core-P/B median since Apr-2021 × the large-four set's P/B move (HDFCBANK.largeset.js), on Sep-28E standalone book less the cost of investments in subsidiaries; ICICI Pru Life at our ₹530, ICICI Lombard at our ₹2,000, ICICI AMC at our ₹3,080, ICICI Securities and the other subsidiaries at the median of PL's and JM's per-share values; 15% holding discount on all subsidiaries (PL). The lender engine has no SOTP method, so the SOTP value per share is carried as an implied multiple of standalone Sep-28E book (the same in each scenario's own book)."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B (bank only)",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) on Sep-27E standalone book; values the bank alone (subsidiaries at cost)."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income (bank only)",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Standalone book plus the present value of profit above the cost of equity, rolled forward 6 months; subsidiaries at cost."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "creditCostDelta": -0.1,
+   "yieldDelta": 0.05,
+   "sustainableRoe": 18,
+   "narrative": "Loan growth stays near 18-19% with credit cost at the FY24-26 level (~30-40bp), NIM holds; the large-bank de-rating reverses, so the core bank goes back to its own median multiple."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -3,
+   "creditCostDelta": 0.3,
+   "yieldDelta": -0.15,
+   "sustainableRoe": 15,
+   "narrative": "Business-banking and rural growth turns into slippage (credit cost ~70-80bp), margins compress with FCNR leverage and rate cuts, ECL adds to provisions; the core bank trades at its own lower quartile, cut by the same large-bank de-rating."
+  }
+ },
+ "_q2Note": "Revised 19-Oct-2026 after the Q2FY27 results (17-Oct-2026: performance review, investor presentation, earnings call). Changed drivers carry a _q2Why note; valuation method, core-bank multiple, subsidiary values and holding discount unchanged (the implied P/B moves only because the Sep-28E book changes). Previous file: versions/2026-09-30-initiation.json.",
+ "_aumGrowthQ2Why": "Was 17/16/15. Advances ₹18.32 lakh cr at Sep-2026 (+30.0% YoY, +12.3% QoQ), already above our Mar-27E ₹18.18 lakh cr: about US$18 bn of FCNR(B) deposits raised under the RBI swap facility were lent through overseas branches (overseas book ₹503 bn to ₹1,430 bn). Excluding those loans growth was 24.1% YoY / 7.3% QoQ (business banking +33.8%, domestic corporate +30.6%, retail and rural +14.8%). FY27E 28% (Mar-27E ₹19.89 lakh cr: ex-FCNR book +~4.5% a quarter in H2, FCNR-linked loans held); FY28-29E unchanged at 16% / 15% on the larger base.",
+ "_yieldOnAumQ2Why": "Was 11.35/11.25/11.25. Interest earned ÷ average advances was ~11.3% annualised in Q2 (11.5% in Q1); NIM fell to 4.18% (Q1 4.36%, 4.28% ex tax-refund interest) as the FCNR(B) balance sheet earns ~1% (overseas NIM 1.07%). Management expects further moderation in Q3 as FCNR balances are in the average for a full quarter, and a recovery from Q4 as the surplus is deployed. The yield is set so that NII is ₹1,03,470 cr in FY27E (H2 NIM ~4.1%), then ₹1,19,490 / 1,37,530 cr; cost of funds unchanged.",
+ "_opexPctQ2Why": "Was 3.09/2.96/2.85 (same rupee path). Opex +8.5% YoY in Q2 (₹12,811 cr), cost-to-income 38.4%. Rupee opex is kept at ~₹52,100 / 58,000 / 64,500 cr; the ratio falls only because the advances base is larger.",
+ "_creditCostQ2Why": "Was 0.40/0.50/0.50. Provisions ₹851 cr in Q2 (0.20% annualised), H1 0.25%; net NPA additions ₹1,213 cr (Q1 ₹2,707 cr), GNPA 1.20%, NNPA 0.30%, contingency buffer ₹13,100 cr unused. FY27E 35bp (H2 at ~45bp); FY28-29E 50bp unchanged (ECL transition).",
+ "_otherIncomeQ2Why": "Was 34,300/38,900/44,200. H1 fees ₹15,081 cr (+20%), but dividends from subsidiaries ₹1,573 cr (Q2 ₹463 cr) and a treasury loss of ₹79 cr in H1. FY27E fees ~₹31,000 cr, dividends ₹3,300 cr, treasury nil (₹34,400 cr); FY28-29E fees +15% a year (₹35,650 / 41,000 cr), dividends ₹3,900 / 4,300 cr, treasury ₹800 / 900 cr."
+}

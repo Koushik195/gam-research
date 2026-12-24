@@ -1,0 +1,215 @@
+{
+ "asOf": "2026-10-26",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "IDFC First Bank (consolidated on Screener; the subsidiary is immaterial) run through the lender engine as-is: there is no bank layout. AUM = net loans & advances incl. credit investments (bank balance-sheet slide). Fee & other income is moved from Screener's Other Income into Revenue by tools/authoring/IDFCFIRSTB.patch.js so that fees are operating income, as banks report them; Other Income keeps only treasury gains. Deposits + borrowings = funding (the balancing item). Not modelled: CASA mix, CRR/SLR, risk-weighted assets and CET1 (cited as KPIs). Sources: Q1FY27 deck and call (25-Jul-2026), Q4FY26 deck and call (25-Apr-2026), Q4FY22-Q4FY24 decks.",
+ "history": {
+  "_why": "Standalone, from the bank's investor presentations; see company.json annualKpis for sources. aum = net loans incl. credit investments at March; provisions net of the investment-loss gross-ups (FY21 ₹573 cr, FY26 ₹274 cr) so that opex = Screener expenses − provisions + depreciation ties to the reported opex; feeIncome = 'Fee & other income' excl. trading gains.",
+  "aum": {
+   "FY21": 111758,
+   "FY22": 124075,
+   "FY23": 155109,
+   "FY24": 197763,
+   "FY25": 238070,
+   "FY26": 286636
+  },
+  "provisions": {
+   "FY21": 2022,
+   "FY22": 3109,
+   "FY23": 1665,
+   "FY24": 2382,
+   "FY25": 5515,
+   "FY26": 5379
+  },
+  "feeIncome": {
+   "FY21": 1622,
+   "FY22": 2691,
+   "FY23": 4142,
+   "FY24": 5795,
+   "FY25": 6676,
+   "FY26": 7659
+  }
+ },
+ "aumGrowth": [
+  31,
+  19,
+  19
+ ],
+ "_aumGrowthWhy": "Management: ~20% loan growth ('5% QoQ, that kind of growth', Q4FY26 call; 'can grow 20% or more', Q1FY27 call). Q1FY27 loans +20.6% YoY / +5.2% QoQ; net loans on the balance sheet +21.1% YoY. FY26 +20.4%. We take 20% for FY27-28 and 19% for FY29 as CET1 (13.33%) is consumed: at ~20% growth and ~10-12% ROE the bank uses more capital than it makes.",
+ "yieldOnAum": [
+  14.59,
+  14.49,
+  14.4
+ ],
+ "_yieldOnAumWhy": "Total interest earned (loans + investments) ÷ average AUM: 15.46% FY26, 15.03% annualised in Q1FY27 (incl. ~6bp of NIM from interest on an income-tax refund). Management guides NIM down from 5.96% (5.90% adjusted) to ~5.8% for FY27 as corporate loans (+30% YoY) and prime mortgages grow faster than high-yield microfinance and consumer loans; we take ~20bp less a year.",
+ "feeIncomePct": [
+  2.81,
+  2.59,
+  2.54
+ ],
+ "_feeIncomePctWhy": "Fee & other income ÷ average AUM: 2.92% FY26, 2.89% annualised Q1FY27 (fees to average total assets 2.09% Q1FY27 vs 2.06% FY26, company). Loan origination fees are 37% of the total; card, toll and distribution fees grow with customers. Slight decline as the loan mix moves to corporate and prime loans with lower processing fees.",
+ "costOfFunds": [
+  5.95,
+  5.95,
+  5.9
+ ],
+ "_costOfFundsWhy": "Interest expense ÷ average deposits + borrowings: 6.22% FY26 on Screener's year-end balances (company cost of funds 6.00% Q4FY26, 5.96% Q1FY27). Management: 'range bound around the 6% mark'. Q1FY27 annualised on our basis ~5.94%. CASA ratio 50.8% and repo at 5.25% with no cuts assumed; small decline as the costly legacy borrowings are gone and term deposits reprice.",
+ "opexPct": [
+  7.33,
+  6.88,
+  6.6
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average AUM: 8.34% FY26 incl. the ₹646 cr fraud charge (8.09% excl.), 7.79% annualised Q1FY27. Guidance: opex growth 13-14% in FY27 vs ~20% balance-sheet growth, cost-to-income below 70% during FY27, jaws of at least ~500bp. FY27E opex ≈ ₹24,300 cr (+14% on FY26 excl. fraud). FY28-29 ~13-14% cost growth on 19-20% asset growth (retail-liabilities and card businesses moving toward break-even, company p52-53).",
+ "creditCost": [
+  1.4,
+  1.36,
+  1.32
+ ],
+ "_creditCostWhy": "Provisions ÷ average AUM: 2.05% FY26 (company 2.13% on average funded assets), 1.56% annualised Q1FY27 (company 1.53%; includes the ₹515 cr contingency provision, offset by the ₹514.8 cr CGFMU claim). FY27 guidance cut to 1.5-1.6%; we take the top end, 1.6%, then 1.5% and 1.45% as microfinance shrinks to ~2% of loans and secured/corporate loans grow (management: the bank should not run at 1.5% for long, but gives no dated guidance).",
+ "taxRate": [
+  25,
+  25.2,
+  25.2
+ ],
+ "_taxRateWhy": "Statutory 25.17%. FY26 effective 10.7% (₹174 cr income-tax refund; low PBT); Q1FY27 23.7%.",
+ "payout": [
+  10,
+  12,
+  12
+ ],
+ "_payoutWhy": "FY26 dividend ₹0.25 a share (13% of EPS ₹1.87). A bank growing 20% with CET1 at 13.3% keeps most of its profit; we assume ₹0.25-0.30 a share in FY27 and ~12% after.",
+ "minorityPct": [
+  0,
+  0,
+  0
+ ],
+ "_minorityPctWhy": "No minority interests (wholly owned subsidiary).",
+ "otherIncome": [
+  340,
+  350,
+  350
+ ],
+ "_otherIncomeWhy": "Treasury (trading) gains, the only item left in Other Income after the patch: ₹215 cr FY26 net (₹488 cr less the ₹274 cr equity loss), ₹301 cr FY25, ₹137 cr FY24 (Screener consolidated basis); Q1FY27 ₹181 cr. FY27E ₹500 cr assumes a normal rest of the year after the strong Q1; ₹350 cr after (no rate cuts assumed).",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "No equity raise announced or approved by 30-Sep-2026 (the ₹7,500 cr Warburg/ADIA CCPS were converted in FY26). On our numbers CET1 drifts down ~1pp a year; a raise in FY28-29 is likely but not in the base case.",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "base": {
+  "shares": 861.47
+ },
+ "_baseWhy": "Shares in issue at Jun-2026, 861.47 crore (Q1FY27 deck p63). Screener's FY26 PAT ÷ EPS gives ~861.5 crore, the same.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.1,
+   "opexDelta": -0.15,
+   "creditCostDelta": -0.25,
+   "sustainableRoe": 16,
+   "narrative": "Operating leverage arrives faster: loans +22%, cost growth held near 12% so opex/AUM falls ~15bp more a year, credit cost ~1.25-1.35% as the book becomes more secured; ROE ~13% by FY29 and the market pays its 2023 multiple."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -5,
+   "yieldDelta": -0.2,
+   "cofDelta": 0.15,
+   "creditCostDelta": 0.6,
+   "sustainableRoe": 11,
+   "narrative": "Unsecured stress returns (personal loans, cards, MFI) and margins compress: loans +14-15%, yield −20bp, funding +15bp, credit cost ~2.1% (FY25-FY26 level); ROE stays in single digits and the stock trades at its FY22-type trough multiple."
+  }
+ },
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.2,
+  "erp": 6,
+  "g": 10,
+  "sustainableRoe": 14,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.2 × 6% = 13.7% (house rf and ERP; beta 1.2 for a mid-size private bank with a high-yield unsecured book, a history of losses and a ~1% ROA, above Shriram's 1.15). sustainableRoe 14% = the CEO's 'structurally 1.7-1.8% ROA' (not a dated guidance) at ~8x assets/equity, haircut for the capital the bank will need to raise; g = 10% long-run book growth.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.75,
+      "bull": 1.85,
+      "bear": 1
+     },
+     "why": "The street's method: P/B or P/ABV on FY28E / Mar-28E / Jun-28E book (Motilal Oswal 1.4x Mar-28E ABV, ICICI Direct 1.55x FY28E book, Nuvama 1.4x Jun-28E ABV). House rule (bank-set note, FEDERALBNK.ctx.js): own one-year-forward P/B median since Apr-2021 (1.26x; share-issue-neutral for the 2025 CCPS, same median) × the bank set's P/B move vs its own medians at 30-Sep-2026 (+37.1%, the four usable banks FEDERALBNK, AUBANK, CUB, KARURVYSYA; IDFC First is outside the set) = 1.73x, rounded to 1.75x on Sep-28E book. Flagged: the set re-rated while IDFC First did not (−3.6% vs its own median); the all-nine-members move (+16.8%) gives 1.47x and the large-four move (−20.2%) 1.0x (sensitivity rows). Bull 1.85x = the highest forward P/B since 2021 (Sep-2023); bear 1.0x = the large-four move / FY22 trough level."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (14 − 10) ÷ (13.7 − 10) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 13.7% cost of equity, ROE fading to 14% over 8 years, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 13.5,
+      "bull": 15,
+      "bear": 10
+     },
+     "why": "Cross-check only. 13.5x = own median one-year-forward P/E since Apr-2021 excluding trough years (FY25, FY26: forward EPS below half the prior three-year peak), 13.4x rounded to the half-turn; no P/E sector factor applied (the bank set is measured on P/B). Bull 15x = median including trough years; bear 10x."
+    }
+   ]
+  }
+ },
+ "_q2Note": "Q2FY27 update (26-Oct-2026): drivers re-set to H1FY27 actuals plus an H2 path, after the bank lent ₹24,885 cr against FCNR(B) deposits through its IBU (low-spread, FD-backed loans that sit in AUM). Ratios per ₹ of AUM fall because the FCNR book adds AUM but little income, cost or risk. Old values in versions/2026-09-30-initiation.json.",
+ "_aumGrowthQ2Why": "Sep-26 net loans ₹3,43,353 cr (+30% YoY, +14% QoQ) incl. ₹24,885 cr FCNR(B)-backed loans; ex those +5.5% QoQ / +20.8% YoY. We assume +5% a quarter ex FCNR in H2 and a flat FCNR book (3-5 year deposits): Mar-27 ≈ ₹3.75 lakh cr, +31% (was +20%). FY28-29: 20% on the core book and a flat FCNR book = ~19% (was 20% / 19%). Management: loan growth \"at least 20% is clearly in visibility\" (call, 24-Oct-2026).",
+ "_yieldOnAumQ2Why": "Set so that NII = H1 actual ₹12,157 cr + H2 ₹13,070 cr (Q3 ₹6,420 cr, Q4 ₹6,650 cr: NIM back to ~5.8% by Q4 per management as excess liquidity is deployed and the repo hikes reprice the 32% repo-linked book) = FY27E ₹25,230 cr (was ₹25,304 cr). The lower yield (14.6% vs 14.95%) reflects the FCNR loans in the denominator, not lower pricing. FY28-29E NII ~3-4% above the initiation (larger core book, repo hikes, ~1% cheaper FCNR funding).",
+ "_feeIncomePctQ2Why": "Fee & other income ₹2,285 cr in Q2 (+24.5% YoY, +7.4% QoQ); H1 ₹4,413 cr. FY27E ₹9,300 cr (was ₹8,990 cr). FY28E carries a ~₹300 cr haircut for the IRDAI consultation paper on insurance commissions (management expects to offset it with the FCNR spread and repo hikes, which sit in NII). Ratio lower because of the FCNR loans in AUM.",
+ "_costOfFundsQ2Why": "Unchanged at 5.95% for FY27-28E: FCNR(B) deposits are ~1% cheaper than domestic term money, offset by repo hikes (25bp done, 25bp assumed in Dec-26 and 25bp in Apr-27 by management); CFO: FY28 cost of funds \"maybe 5 basis points\" above FY27.",
+ "_opexPctQ2Why": "Opex ₹5,942 cr in Q2 (+16% YoY, +3.7% QoQ), H1 ₹11,671 cr; +4% a quarter in H2 gives FY27E ₹24,280 cr (unchanged). FY28-29E ~+16-14% (management: opex growth ~500bp below income growth). Ratio to AUM lower only because of the FCNR loans.",
+ "_creditCostQ2Why": "Provisions ₹1,137 cr in Q2 (company credit cost 1.38% of average funded assets, 1.30% ex the ₹100 cr standard-asset provision on FCNR loans; 1.01% of total assets), H1 ₹2,281 cr. We take ₹1,175 cr a quarter in H2 (El Nino / drought watch in Maharashtra and Karnataka; ₹515 cr contingency buffer kept) = FY27E ₹4,630 cr (was ₹5,045 cr), i.e. ~1.45% of average core loans vs the 1.5-1.6% guidance. FY28-29E ~1.40% of core loans.",
+ "_otherIncomeQ2Why": "Treasury gains ₹181 cr Q1, ₹11 cr Q2 (G-sec yields rising with repo hikes); FY27E ₹340 cr (was ₹500 cr).",
+ "_taxRateQ2Why": "H1FY27 effective 24.6%; FY27E 25.0%."
+}

@@ -1,0 +1,164 @@
+{
+ "asOf": "2026-10-26",
+ "_note": "SBI Funds Management, consolidated (two wholly owned subsidiaries in Mauritius and GIFT City; 20% associate SBI Pension Funds; no minorities). Screener basis after SBIFUNDS.patch.js: revenue = revenue from operations (asset management fees from SBI Mutual Fund, PMS, advisory, offshore and AIF fees); other income = treasury income on the company's own investments plus the associate's share; EBITDA = revenue less scheme expenses, fees and commission, employee and other expenses (before depreciation and lease finance cost). EPS on 203.68 cr shares (after the 3-for-1 bonus of Dec-2025; Screener's history is already bonus-adjusted). History FY20-FY26 (Screener has no FY19 column). Q1FY27 is the last reported quarter. Forecasts carry no exceptional items.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueBuild": {
+  "_note": "Revenue = mutual-fund average AUM (AAAUM, Rs bn) x revenue yield (revenue from operations incl. PMS, advisory, offshore and AIF fees / MF AAAUM, bps). SBIFUNDS.ctx1.js checks AAAUM x yield against the model revenue (revenueGrowth below, on FY26 revenue of Rs4,389.5 cr) within 0.5%.",
+  "baseFy26": {
+   "aaumBn": 12091,
+   "yieldBps": 36.3
+  },
+  "aaumGrowthPct": [
+   9.6,
+   13,
+   13
+  ],
+  "yieldBps": [
+   36.3,
+   36.3,
+   36.2
+  ],
+  "_why": "AAAUM: FY26 Rs12,091 bn (+13.2%; MOSL initiation 31-Aug-2026 p.38). Q1FY27 MF QAAUM Rs12,609 bn, +10.6% YoY and +0.8% QoQ (deck p.26): equity-oriented Rs5,898 bn (+12.5%), passives Rs4,032 bn (+11.5%), liquid Rs1,067 bn (+14.1%), fixed income Rs1,611 bn (+0.2%), against the industry's +15% (Rs83.3 trn; call). Market share 15.1% (17.69% in Jun-2023; AMFI via Nippon's analyst-day deck p.5): SBI is losing share, mainly in passives (EPFO ETF flows) and debt. FY27E +9% (Rs13,179 bn): Q1 at Rs12,609 bn, then ~3% a quarter; MOSL Rs13,336 bn (+10.3%). FY28E +14% and FY29E +13%: a little below the industry (~15%), as equity growth (~15%, MOSL) is offset by slower passive and debt; MOSL +15.9% in FY28E, Jefferies +13% a year FY26-29E. Yield: FY26 36.3 bps (Rs4,389.5 cr on Rs12,091 bn); Q1FY27 36.4 bps annualised on QAAUM (our arithmetic: Rs1,148.7 cr standalone x 4 / Rs12,609 bn). Equity ~62 bps, arbitrage ~30, gold and silver ETFs 44-45, liquid ~11, other passives ~2 bps (call). Mix moving to equity and away from low-fee ETFs lifted the yield ~2 bps (call); we hold 36.4-36.5 bps (MOSL 37 bps blended, Jefferies 'stable').",
+  "_q2Why": "Q2FY27 (26-Oct-2026): MF QAAUM Rs13,140 bn, +4.2% QoQ and ~10% YoY (our path +3%); active Rs8,986 bn (+9% YoY), passive Rs4,154 bn (+11%), liquid +31% (call, 23-Oct-2026). FY27E AAAUM Rs13,256 bn (+9.6%, was +9%): H1 actuals plus +2.5% a quarter in Q3-Q4. FY28E cut to +13% (was +14%): equity QAAUM share fell 12 bp QoQ to 12.53% and SIP-inflow share to 12.0% from 12.65% (Equirus via IANS, 26-Oct-2026); FY29E +13% unchanged. Yield: consolidated revenue / QAAUM 36.3 bps in Q2 (Q1 36.6 on the same basis), the dip from mix (liquid +31%), not commissions (call); FY27E 36.3 bps (was 36.4), FY28E 36.3 (was 36.5), FY29E 36.2 (was 36.5) as liquid and passives outgrow equity."
+ },
+ "revenueGrowth": [
+  9.62,
+  13,
+  12.69
+ ],
+ "_revenueWhy": "From the AUM x yield build above: Rs4,797 / 5,484 / 6,197 cr. Street FY27E: MOSL Rs4,898 cr; FY28E MOSL Rs5,733 cr. Ours is ~2% below MOSL in FY27E and ~4% below in FY28E (AUM +9% / +14% vs +10% / +16%).",
+ "ebitdaMargin": [
+  78.2,
+  78.4,
+  78.7
+ ],
+ "_marginWhy": "Screener basis (revenue less scheme expenses, fees and commission, employee and other expenses). FY26 79.1%, FY25 77.1%, FY24 73.7% (patched Screener; MOSL 79.1 / 77.1 / 73.7). Q1FY27 80.2% (standalone: revenue Rs1,148.7 cr less fees Rs5.5 cr, employees Rs104.3 cr, other expenses Rs117.5 cr; deck p.25), helped by employee cost -1% YoY under the new labour codes; training costs come in Q2-Q3 (call). Opex/AUM ~7.6 bps in FY26 (MOSL 8 bps), the lowest of the large AMCs. FY27E 79.8%, FY28E 80.3%, FY29E 80.6%: operating leverage at ~10% opex growth. MOSL 79.8% / 80.8%; Emkay ~81% by FY29E.",
+ "capex": [
+  130,
+  150,
+  165
+ ],
+ "_capexWhy": "FY26 Rs55 cr, FY25 Rs162 cr, FY24 Rs61 cr (MOSL p.37 cash flow); MOSL FY27E Rs130 cr, FY28E Rs152 cr (technology, offices).",
+ "depRateOnGrossBlock": 7,
+ "_depWhy": "Depreciation Rs43.8 cr in FY26 (RHP restated consolidated PDF p.333), Q1FY27 Rs12.2 cr (+16% YoY). The rate gives ~Rs50 cr in FY27E (MOSL Rs50 cr), rising with capex.",
+ "treasuryYield": [
+  8.6,
+  7.5,
+  7.5
+ ],
+ "_treasuryWhy": "Treasury = cash + investments (Screener investments Rs5,704 cr at Mar-2026 after the Rs3,562 cr special dividend; MOSL cash and investments Rs5,813 cr; deck investments Rs6,498 cr at Jun-2026: ~80% mutual funds incl. SEBI skin-in-the-game, rest G-secs, bonds, InvITs and AIFs). Income is interest and fair-value gains (RHP: interest on debt securities Rs152 cr in FY26). Other income / average book: FY24 ~13%, FY25 ~8.8%, FY26 ~8.6% (our arithmetic on Screener). FY27E: Q1 actual Rs242 cr (consolidated) plus ~Rs110 cr a quarter (~7.5% a year) = ~Rs575 cr, ~10% of the opening book. FY28-29E 7.5%. MOSL Rs763 / 943 cr (it keeps the book larger at a 60% payout).",
+ "otherIncome": [
+  15,
+  16,
+  17
+ ],
+ "_otherIncomeWhy": "Share of profit of the 20% associate SBI Pension Funds: Rs14.3 cr in FY26, Rs14.6 cr in FY25 (RHP PDF p.333). Rs15-17 cr a year.",
+ "interest": [
+  10,
+  11,
+  12
+ ],
+ "_interestLabel": "Finance cost (lease interest)",
+ "_interestWhy": "Lease interest only (RHP: finance cost Rs9.1 cr in FY26, no borrowings). Q1FY27 Rs2.4 cr.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "FY26 23.8%, FY25 24.9%, Q1FY27 23.6% (standalone); 25% as MOSL.",
+ "payout": [
+  60,
+  60,
+  60
+ ],
+ "_payoutWhy": "FY26: Rs9.60 a share post-bonus interim (63.75% of profit, RHP PDF p.326) plus a one-time special of Rs70 a pre-bonus share (Rs3,562 cr), 179.9% in all; FY25 44%, FY24 9.8%. The board's dividend policy (5-Mar-2025) gives no ratio. 60% as MOSL; no buyback.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 76,
+  "fadeCapexPctTo": 2,
+  "depPctOfSales": 1,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A debt-free fee business whose revenue moves with equity markets: 0.9 (Ke 11.9%), as the published AMC reports (HDFCAMC, NAM-INDIA, ABSLAMC, ICICIAMC).",
+  "_tgWhy": "Long-run nominal growth of financial savings (~10%) less fee compression: 6%, as the other AMC reports.",
+  "_fadeGrowthWhy": "Revenue growth fades from 13% (FY29E) to 8% over 15 years as yields keep falling.",
+  "_fadeMarginWhy": "EBITDA margin eases from 80.6% to 76%: more alternates (whose distributor fees run through the P&L), technology spend and regulators' cuts to expense ratios.",
+  "_fadeCapexWhy": "Capex ~2% and depreciation ~1% of revenue (FY26 1.3% and 1.0%; FY25 4.5% with offices)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Equity markets and SIPs stay strong, SBI's branches sell more active equity and SIFs, and alternates (PMS, AIF, GIFT City) scale with yields edging up: revenue growth 4 points a year above our base and margin 1 point higher, on the bull multiple.",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 1
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Equity markets fall, SBI keeps losing share in passives and debt, and SEBI cuts expense ratios again: revenue growth 6 points a year below our base and margin 3 points lower, on the bear multiple.",
+   "revenueGrowthDelta": -6,
+   "marginDelta": -3,
+   "fadeMarginTo": 72
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 28,
+      "bull": 36,
+      "bear": 26.5
+     },
+     "why": "Street method (P/E on FY28E / Sep-28E). Thin own history (listed 21-Jul-2026, ~2.3 months before the as-of date): under GAM Research's tenth-batch rule the multiple is the AMC set's median forward P/E on 30-Sep-2026, derived by SBIFUNDS.ctx2.js and synced by SBIFUNDS.val.js (see the valuation chapter)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21.5,
+      "bull": 28,
+      "bear": 20
+     },
+     "why": "Cross-check: the AMC set's median forward EV/EBITDA on 30-Sep-2026 (market value less cash and investments, over FY28E EBITDA from our published models); plus investments and cash."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at Ke 11.9% (beta 0.9), 15 years, terminal growth 6%; treasury enters as net cash; a cross-check, not blended."
+    }
+   ]
+  }
+ },
+ "_q2RevenueWhy": "AAAUM x yield: Rs4,812 / 5,437 / 6,127 cr (was 4,797 / 5,484 / 6,197). FY27E growth 9.62% on FY26 Rs4,389.5 cr; FY28E 13.0%; FY29E 12.69%.",
+ "_q2MarginWhy": "Q2FY27 EBITDA margin 76.5% (Rs913 cr on Rs1,193 cr; Q1 80.1%): expenses Rs280 cr, +22% QoQ, on ~Rs50 cr of incremental spend (employee cost +Rs27-28 cr QoQ, technology, cloud and AI). CFO: ~60% of the employee increase is recurring and the Q2 employee cost is the run rate; the one-time IT/HR part moderates from Q3 (call, 23-Oct-2026). H2: Q2 expenses less ~Rs20 cr one-off, +2% a quarter gives ~78.2% in Q3-Q4, so FY27E 78.2% (was 79.8%). FY28E 78.4% and FY29E 78.7% (were 80.3% / 80.6%): costs grow ~11-12% a year with alternates, PMS, sales force and the own data centre, against revenue +13%. Operating leverage is slower than we assumed.",
+ "_q2TreasuryWhy": "Consolidated other income Rs50 cr in Q2 (Q1 Rs242 cr, Q2FY26 Rs108 cr; Screener); not explained in the release coverage we saw: mark-to-market on a fund-heavy book in a weak September for equities and bonds is our inference (peers such as ICICI AMC reported the same). FY27E treasury ~Rs497 cr (H1 Rs292 cr incl. associate, ~Rs110 cr a quarter in H2): 8.6% of the opening book (was 10%). FY28-29E 7.5% unchanged."
+}

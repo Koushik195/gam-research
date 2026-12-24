@@ -1,0 +1,2776 @@
+{
+ "symbol": "FINEORG",
+ "listing": "NSE: FINEORG · BSE: 541557",
+ "date": "30 September 2026",
+ "rating": "SELL",
+ "analysts": "GAM Research — Specialty Chemicals",
+ "cover": {
+  "headline": "A fine franchise waiting for its next plant, priced as if it were already running",
+  "lead": "Fine Organic is India's pioneer and largest maker of oleochemical-based additives (food emulsifiers, polymer slip and anti-fog agents, feed and cosmetic ingredients), debt-free with ~₹1,500 cr of cash. Every plant is full, so revenue has gone sideways since the FY23 boom (₹3,023 cr then, ₹2,366 cr in FY26) and management says volumes stay flat until its ₹700-750 cr JNPA SEZ plant starts, in the second half of FY28 at best. Q1FY27 was strong (revenue +18%, EBITDA margin 25.3%) on higher realisations, above the 18-20% margin management calls sustainable. We forecast EPS of ₹153 / ₹152 / ₹168 for FY27-29E. The house rule (own forward P/E median since April 2021, 32.1x, moved by the −30.1% five-year move of the specialty-chemicals peers) gives **22.5x** Sep-28E EPS of ₹160.05: a 12-month target of **{{dcf.tp|inr}}** ({{dcf.upside|chg}}). Rating: **SELL**. Our ratings follow the upside to our 12−month target: BUY at +15% or more, HOLD between −5% and +15%, SELL below −5%. The street (median ₹6,000, range ₹4,510-6,357) pays 28-35x FY28E for the SEZ and US growth phase; we show that as the bull case.",
+  "arguments": [
+   {
+    "h": "The franchise is real",
+    "p": "950+ direct customers in 110+ countries, the largest ~3-4% of revenue; additives used at 0.1-0.5% of the customer's product and locked in by approvals; a 19-27% EBITDA margin through two raw-material shocks; no debt."
+   },
+   {
+    "h": "But growth is on hold until FY28-29",
+    "p": "All plants run at almost full capacity. Management: \"very flat till the SEZ plant is commissioned ... even if you see some top line growth, it will be because of the price increase\". The SEZ (₹700-750 cr) is due in H2FY28; the US plant has land but no cost or start date; Malaysia (~₹54 cr revenue) was not completed by 30-Sep."
+   },
+   {
+    "h": "Q1FY27 is a price quarter",
+    "p": "Gross margin 45.4% vs 40.4% as vegetable-oil prices rose; management still calls 18-20% EBITDA sustainable. We model {{F.ebitdaMargin.0|pct}} / {{F.ebitdaMargin.1|pct}} / {{F.ebitdaMargin.2|pct}} and FY28E EPS of ₹{{F.eps.1|n0}}, below all three brokers (₹161-182)."
+   },
+   {
+    "h": "Valuation: SELL on the rule",
+    "p": "At ₹5,125 the stock trades at 33.5x FY27E and 33.7x FY28E EPS, about its own median, while six usable peers sit 30% below theirs (Fine +3.5%). The rule gives 22.5x and {{dcf.tp|inr}}; EV/EBITDA ₹4,074 and the DCF ₹2,451 support it. Bull {{scen.bull.tp|inr}} at the own median 32x."
+   }
+  ],
+  "keyRows": [
+   [
+    "Revenue (₹ cr)",
+    "sales",
+    "num"
+   ],
+   [
+    "growth",
+    "salesGrowth",
+    "chg"
+   ],
+   [
+    "EBITDA margin",
+    "ebitdaMargin",
+    "pct"
+   ],
+   [
+    "Net profit (₹ cr)",
+    "pat",
+    "num"
+   ],
+   [
+    "EPS (₹)",
+    "eps",
+    "n2"
+   ],
+   [
+    "EPS growth",
+    "epsGrowth",
+    "chg"
+   ]
+  ],
+  "flags": [
+   {
+    "k": "Accounting",
+    "v": "GREEN"
+   },
+   {
+    "k": "Governance",
+    "v": "AMBER"
+   },
+   {
+    "k": "Predictability",
+    "v": "AMBER"
+   },
+   {
+    "k": "Earnings momentum",
+    "v": "AMBER"
+   },
+   {
+    "k": "Competitive position",
+    "v": "AMBER"
+   },
+   {
+    "k": "Valuation",
+    "v": "RED"
+   }
+  ],
+  "catalysts": [
+   "Q2FY27 results (due by mid-November 2026): whether realisations and the 25% margin held as oil prices moved.",
+   "SEZ progress: capital work in progress and capex in the half-year balance sheet; any firm start date.",
+   "US plant: cost and phasing (management expected to announce them in the quarter after May-2026).",
+   "Completion and terms of the 80% Oleofine Organics (Malaysia) purchase, half of it from a promoter group company.",
+   "Vegetable-oil prices (palm, soya) and biodiesel mandates in Indonesia and Malaysia."
+  ]
+ },
+ "sections": [
+  {
+   "id": "narrative",
+   "nav": "The story in charts",
+   "kicker": "The story in 8 exhibits",
+   "title": "The story in charts",
+   "blocks": [
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Revenue: ₹1,876 cr (FY22), ₹3,023 cr (FY23 boom), ₹2,366 cr (FY26); flat volumes until the SEZ",
+       "unit": "Revenue (₹ crore)",
+       "x": "fin.labels",
+       "from": "FY20",
+       "to": "FY29E",
+       "series": [
+        {
+         "name": "Revenue",
+         "ref": "fin.sales",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in; GAM estimates"
+      },
+      {
+       "type": "line",
+       "title": "EBITDA margin: 27% (FY23) to 20% (FY26); management says 18-20% is sustainable",
+       "unit": "EBITDA margin, excl. other income (%)",
+       "x": "fin.labels",
+       "from": "FY20",
+       "to": "FY29E",
+       "series": [
+        {
+         "name": "EBITDA margin",
+         "ref": "fin.ebitdaMargin",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 10,
+       "max": 30,
+       "source": "Screener.in; GAM estimates"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Quarterly revenue: ₹694 cr in Q1FY27, the highest since Q3FY23",
+       "unit": "₹ crore",
+       "x": [
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Revenue",
+         "values": [
+          588,
+          597,
+          555,
+          625,
+          694
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in"
+      },
+      {
+       "type": "line",
+       "title": "Gross margin jumped to 45.4% in Q1FY27 on realisations",
+       "unit": "Gross margin (%)",
+       "x": [
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Gross margin",
+         "values": [
+          40.4,
+          41.6,
+          38,
+          40.3,
+          45.4
+         ],
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 30,
+       "max": 50,
+       "source": "Company decks; MOSL"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "EPS: ₹202 (FY23), ₹134-136 (FY24-26), ₹{{F.eps.2|n0}} in FY29E",
+       "unit": "EPS (₹)",
+       "x": "fin.labels",
+       "from": "FY20",
+       "to": "FY29E",
+       "series": [
+        {
+         "name": "EPS",
+         "ref": "fin.eps",
+         "fmt": "n0"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in; GAM estimates"
+      },
+      {
+       "type": "column",
+       "title": "Capex: under ₹150 cr a year in FY22-26, then the SEZ",
+       "unit": "₹ crore",
+       "x": "fin.labels",
+       "from": "FY20",
+       "to": "FY29E",
+       "series": [
+        {
+         "name": "Capex",
+         "ref": "fin.capex",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in; management guidance; GAM estimates"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Forward P/E: median 32.1x since Apr-2021; our multiple 22.5x after the sector's de-rating",
+       "unit": "Price ÷ next full-year EPS (x)",
+       "x": [
+        "2021-04-16",
+        "2021-05-21",
+        "2021-06-25",
+        "2021-07-30",
+        "2021-09-03",
+        "2021-10-08",
+        "2021-11-12",
+        "2021-12-17",
+        "2022-01-21",
+        "2022-02-25",
+        "2022-04-01",
+        "2022-05-06",
+        "2022-06-10",
+        "2022-07-15",
+        "2022-08-19",
+        "2022-09-23",
+        "2022-10-28",
+        "2022-12-02",
+        "2023-01-06",
+        "2023-02-10",
+        "2023-03-17",
+        "2023-04-21",
+        "2023-05-26",
+        "2023-06-30",
+        "2023-08-04",
+        "2023-09-08",
+        "2023-10-13",
+        "2023-11-17",
+        "2023-12-22",
+        "2024-01-25",
+        "2024-03-02",
+        "2024-04-05",
+        "2024-05-10",
+        "2024-06-14",
+        "2024-07-19",
+        "2024-08-23",
+        "2024-09-27",
+        "2024-11-01",
+        "2024-12-06",
+        "2025-01-10",
+        "2025-02-14",
+        "2025-03-21",
+        "2025-04-25",
+        "2025-05-30",
+        "2025-07-04",
+        "2025-08-08",
+        "2025-09-12",
+        "2025-10-17",
+        "2025-11-21",
+        "2025-12-26",
+        "2026-02-01",
+        "2026-03-06",
+        "2026-04-10",
+        "2026-05-15",
+        "2026-06-19",
+        "2026-07-24",
+        "2026-08-28"
+       ],
+       "series": [
+        {
+         "name": "Forward P/E",
+         "values": [
+          12.4,
+          17.3,
+          14.4,
+          14.9,
+          15.2,
+          16.9,
+          16.4,
+          19.2,
+          18.7,
+          21.2,
+          29.8,
+          32.1,
+          35.4,
+          37.3,
+          45.7,
+          52.8,
+          47.3,
+          45.4,
+          41.5,
+          35.5,
+          30.8,
+          32.3,
+          33.4,
+          36.5,
+          34.4,
+          37.2,
+          36.6,
+          32,
+          34.4,
+          34.9,
+          32.3,
+          32,
+          32.4,
+          34.4,
+          37.9,
+          40.5,
+          38.9,
+          35.7,
+          37.6,
+          32.8,
+          28.8,
+          29.2,
+          27.3,
+          30.6,
+          34.4,
+          31.6,
+          31.3,
+          29.5,
+          29.7,
+          27.5,
+          27.2,
+          28,
+          30.6,
+          30.5,
+          34.8,
+          31.8,
+          34.8
+         ],
+         "fmt": "x",
+         "thin": true
+        }
+       ],
+       "labels": "last",
+       "yearTicks": true,
+       "yearStep": 1,
+       "lines": [
+        {
+         "v": 32.1,
+         "text": "Median 32.1x"
+        },
+        {
+         "v": 22.5,
+         "text": "Our multiple: 22.5x",
+         "color": "#cf8f1f"
+        }
+       ],
+       "source": "Screener.in weekly prices (house sampling); GAM estimates FY27-29E"
+      },
+      {
+       "type": "hbar",
+       "title": "Our {{dcf.tp|inr}} vs the street (brokers standing on 30-Sep)",
+       "unit": "₹ per share; CMP ₹5,125",
+       "x": [
+        "Motilal Oswal (10-Aug)",
+        "Anand Rathi (11-Aug)",
+        "Prabhudas Lilladher (10-Aug)",
+        "GAM (base)"
+       ],
+       "series": [
+        {
+         "name": "Target",
+         "values": [
+          4510,
+          6000,
+          6357,
+          3600
+         ],
+         "fmt": "inr"
+        }
+       ],
+       "labels": "all",
+       "highlight": "GAM (base)",
+       "lines": [
+        {
+         "v": "P.last",
+         "axis": "x",
+         "text": "CMP",
+         "color": "#b4232a"
+        }
+       ],
+       "source": "Broker notes 10-11 Aug 2026; median ₹6,000; GAM Research"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "nav": "What the company does",
+   "kicker": "The business",
+   "title": "A \"technical pinch of salt\": green additives used at 0.1-0.5% of food, plastics, feed and cosmetics",
+   "blocks": [
+    {
+     "p": "Fine Organic turns vegetable oils and fats into specialty additives. A food maker uses its emulsifiers to keep bread soft and stop chocolate blooming; a film maker uses its slip and anti-fog additives so plastic bags open easily and greenhouse films stay clear; a feed maker uses its additives in place of antibiotics. The additive is a tiny share of the customer's product (typically 0.1-0.5%, the chairman says) but decides how the product performs, and the customer has to approve each grade, often after regulatory approvals as well. That makes buyers slow to switch and not very sensitive to price."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Fine Organic in numbers",
+      "head": [
+       "",
+       "Fact",
+       "Source"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "Products / customers",
+        "600+ products, 950+ direct customers, 5,400+ end users, 330+ distributors, 110+ countries; warehouses in the USA and Europe (as on 31-Mar-2026)",
+        "Investor presentation, August 2026 (Q1FY27), p.16"
+       ],
+       [
+        "Employees",
+        "930+ (31-Mar-2026); 40+ scientists and technicians in R&D",
+        "Investor presentation, August 2026 (Q1FY27), p.10, 12"
+       ],
+       [
+        "Plants",
+        "Dombivli, Ambernath, Badlapur and Patalganga (Maharashtra); all running at 'almost full capacity'; Patalganga food-additive plant expected at full capacity in FY27",
+        "Q4FY26 earnings call transcript (call held 21-May-2026; filed 26-May-2026), p.3"
+       ],
+       [
+        "Exports",
+        "Around 60% of revenue in Q1FY27; MOSL: exports ₹410 cr (+26% YoY), domestic ₹280 cr (+7%) in Q1FY27",
+        "Investor presentation, August 2026 (Q1FY27), p.23"
+       ],
+       [
+        "Largest customer",
+        "~3-4% of revenue (ICICI Direct, 2-Jan-2026)",
+        "ICICI Direct (2026-01-02)"
+       ],
+       [
+        "Competitors named by management",
+        "Palsgaard (closest; emulsifiers), Kerry (only in one line of emulsifiers); DSM 'not our peer'",
+        "Q4FY26 earnings call transcript (call held 21-May-2026; filed 26-May-2026), p.14"
+       ]
+      ],
+      "source": "Company presentations and filings as cited"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Product families (no revenue split is disclosed)",
+      "head": [
+       "Family",
+       "What it does",
+       "End uses"
+      ],
+      "wide": [
+       1,
+       2
+      ],
+      "rows": [
+       [
+        "Food additives",
+        "Emulsifiers, anti-fungal agents, beverage clouding agents, anti-crystallisers, bread improvers",
+        "Bakery, confectionery, biscuits, dairy, oils and fats, beverages"
+       ],
+       [
+        "Polymer additives",
+        "Slip and anti-block agents, anti-fog, anti-static, lubricants, processing aids, dispersants",
+        "Packaging film, bottle caps, wires and cables, agricultural film, recycled plastics"
+       ],
+       [
+        "Feed nutrition",
+        "Natural replacements for antibiotics, nutritional and anti-fungal additives (started 2018-19; now 14-15 products)",
+        "Poultry and animal feed"
+       ],
+       [
+        "Personal care (CosPha)",
+        "Emollients, emulsifiers, green surfactants",
+        "Creams, lotions, ointments"
+       ],
+       [
+        "Coatings and specialty",
+        "Wetting and dispersing agents, anti-settling and anti-corrosion additives",
+        "Paints, inks, rubber, industrial uses"
+       ]
+      ],
+      "source": "Q1FY27 investor presentation (pp. 14-15, 20); Q4FY26 call (feed nutrition)"
+     }
+    },
+    {
+     "callout": "**So what:** this is a broad, sticky, low-concentration franchise (largest customer ~3-4% of revenue) built on 50 years of oleochemistry. Its weakness is not demand but capacity and raw materials: in FY26 it sold ₹2,366 cr from plants that were already full, and its main input is a traded farm commodity."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "nav": "History & corporate actions",
+   "kicker": "History",
+   "title": "From a 1970 partnership to a 2018 listing; the next chapter is the first plants outside Maharashtra",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Milestones and what they did to the numbers",
+      "head": [
+       "When",
+       "What happened",
+       "Impact on the numbers"
+      ],
+      "wide": [
+       1,
+       2
+      ],
+      "rows": [
+       [
+        "1970",
+        "Founded as a partnership by Ramesh Shah and Prakash Kamat; first food-additive plant at Dombivli",
+        "Food emulsifiers remain the core of the business"
+       ],
+       [
+        "2002",
+        "Incorporated as Fine Organic Industries (Mumbai) Pvt Ltd",
+        "Corporate structure for later growth"
+       ],
+       [
+        "2018",
+        "IPO (offer for sale by shareholders) and listing on BSE and NSE; Screener's price history starts 6-Jul-2018",
+        "No new money raised; promoters kept 75%"
+       ],
+       [
+        "FY22",
+        "Patalganga phase 2 commissioned (gross block step-up)",
+        "Revenue +66% in FY22 and +61% in FY23 as Patalganga filled"
+       ],
+       [
+        "FY23",
+        "Record year: revenue ₹3,023 cr, EBITDA margin 27.5%, EPS ₹201.6 on post-Covid supply shortages; management: 'not a normal year', 'not a benchmark'",
+        "EBITDA ₹829 cr; it fell 36% in FY24 as prices normalised"
+       ],
+       [
+        "2024",
+        "Fire at a neighbouring facility (18-Jan-2024) damaged the Badlapur plant; claims settled by July 2026",
+        "Short disruption; ₹7 cr business-interruption insurance booked as an exceptional item in Q1FY26"
+       ],
+       [
+        "FY25-FY26",
+        "SEZ subsidiary and JNPA land lease; Fine Organics Americas LLC and South Carolina land; Dubai FZE; Oleofine (Malaysia) 80% purchase approved May-2026",
+        "Capex and cash outflows ahead of revenue; none of these plants earns before FY28"
+       ]
+      ],
+      "source": "AR FY26 (corporate history); Q1FY27 deck p.7; Q4FY26 call; Screener.in"
+     }
+    },
+    {
+     "p": "Corporate structure at 30-Sep-2026: wholly owned subsidiaries Fine Organics (USA) Inc., Fine Organics Europe BV, Fine Organic Industries (SEZ) Pvt Ltd, Fine Organics Americas LLC (the US plant) and Fine Organics FZE (Dubai); joint ventures Fine Zeelandia Pvt Ltd (bakery premixes, with the Dutch group Zeelandia) and Fine Organic Industries (Thailand) Co. Ltd, both equity-accounted (share of loss ₹3.1 cr in FY26). The 80% Oleofine Organics (Malaysia) purchase approved in May-2026 had not been completed by 30-Sep-2026."
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "nav": "Industry",
+   "kicker": "Industry",
+   "title": "Oleochemical additives: steady end-demand, volatile farm-commodity inputs, global rivals much larger",
+   "blocks": [
+    {
+     "bullets": [
+      "Oleochemical additives are made from vegetable oils and fats (palm, soya, rapeseed, coconut, castor) and replace petro-based or harmful chemicals in food, plastics, feed, cosmetics and coatings; they are used at 0.1-0.5% of the end product, so demand is not price-sensitive (chairman, Q4FY26 call).",
+      "Inputs are agricultural commodities: palm oil supply tightened as Indonesia raised biodiesel blending and Malaysia may follow; management expects vegetable-oil prices to stay high through 2027 (Q4FY26 call). Fine passes costs through on short (1-3 month) contracts since the West Asia conflict began.",
+      "Global rivals are much larger and broader (Palsgaard in emulsifiers, Kerry in one emulsifier line); in India Fine is the pioneer and largest maker of oleochemical food and polymer additives (Q1FY27 deck; ICICI Direct 2-Jan-2026 'almost monopoly in India')."
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What drives the market",
+      "head": [
+       "Driver",
+       "Direction",
+       "Why it matters for Fine"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "Packaged food and bakery growth (India, emerging markets)",
+        "Up",
+        "Emulsifier volumes; India demand \"very positive\", chairman (May-2026)"
+       ],
+       [
+        "Plastic packaging, recycling and bio-based additives",
+        "Up",
+        "Slip, anti-fog and anti-static additives; recycled resins need more additives"
+       ],
+       [
+        "Antibiotic-free animal feed",
+        "Up",
+        "Feed nutrition has grown from one product to 14-15"
+       ],
+       [
+        "Vegetable-oil prices (palm, soya) and biodiesel mandates",
+        "Up in 2026-27",
+        "Raises revenue per kg; margins depend on pass-through speed (short contracts since early 2026)"
+       ],
+       [
+        "US tariffs",
+        "Mixed",
+        "10-15% duty now \"acceptable\"; part of the reason for the US plant"
+       ]
+      ],
+      "source": "Q4FY26 call (21-May-2026); Q1FY27 deck pp. 20-21; GAM Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tailwind",
+   "nav": "Tailwind test",
+   "kicker": "Tailwind test",
+   "title": "Does the tailwind reach Fine? Demand yes; volumes no, until the SEZ starts",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Tailwind test",
+      "head": [
+       "Question",
+       "Answer",
+       "Evidence"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "Is end-demand growing?",
+        "Yes",
+        "Management: \"demand is quite stable\", customers in India \"expanding\"; Q1FY27 exports +26%"
+       ],
+       [
+        "Can Fine sell more tonnes now?",
+        "No",
+        "All plants at \"almost full capacity\"; \"my 2 years are going to be flat\"; another flat year in FY27"
+       ],
+       [
+        "Does it gain from higher prices?",
+        "Partly",
+        "Q1FY27 gross margin 45.4% vs 40.4% as realisations rose; management still calls 18-20% EBITDA sustainable"
+       ],
+       [
+        "When does new capacity arrive?",
+        "H2FY28 at best",
+        "SEZ \"sometime during FY28\", \"second half of 2028 will be possible\"; US plant 18-24 months after construction starts (not started)"
+       ],
+       [
+        "Who else benefits?",
+        "Global ingredient majors",
+        "Palsgaard, Kerry and others add capacity faster; Fine has been rationing export customers"
+       ]
+      ],
+      "source": "Q4FY26 call; Q1FY27 deck; MOSL (10-Aug-2026)"
+     }
+    },
+    {
+     "callout": "**Verdict:** the tailwind is real but Fine cannot catch it until FY28-FY29. Q1FY27 growth was price, not volume, and price gains in oleochemicals have reversed before (FY24). The investment case is therefore an execution case: build the SEZ on time, fill it, and do the same in the US."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "nav": "Competitive advantage",
+   "kicker": "Moat",
+   "title": "A narrow moat: approvals, know-how and a wide customer base; no control over input costs",
+   "blocks": [
+    {
+     "verdicts": [
+      [
+       "Process know-how and approvals",
+       "Strong",
+       "50 years in oleochemistry; customer and regulatory approvals (FDA, FSSAI, Kosher, Halal, REACH) take years; the chairman says approvals are the slowest step",
+       "Hard for a new entrant to copy quickly"
+      ],
+      [
+       "Customer spread",
+       "Strong",
+       "950+ direct customers, largest ~3-4% of revenue; products are a tiny share of the customer's cost",
+       "Hard for a new entrant to copy quickly"
+      ],
+      [
+       "Scale and cost",
+       "Moderate",
+       "Largest in India, but small next to global ingredient groups; raw materials are traded commodities",
+       "Helps, but does not protect margins in a raw-material swing"
+      ],
+      [
+       "Pricing power",
+       "Moderate",
+       "Passed through the Covid-era and 2026 oil spikes; margins still swung 19-27% in five years",
+       "Helps, but does not protect margins in a raw-material swing"
+      ],
+      [
+       "Capacity",
+       "Weak (for now)",
+       "All plants full since FY25; growth depends on executing the SEZ and US projects",
+       "Growth is capped until new plants run"
+      ]
+     ],
+     "head": [
+      "Source",
+      "Verdict",
+      "Evidence",
+      "So what"
+     ],
+     "title": "Competitive advantage scorecard",
+     "source": "Q4FY26 call; Q1FY27 deck; ICICI Direct (2-Jan-2026); Screener.in; GAM Research"
+    },
+    {
+     "callout": "**Honest verdict: a narrow moat.** Approvals, process know-how and 950+ customers make Fine's position in India very hard to attack, and it has kept a 19-27% EBITDA margin for five years through two raw-material shocks. But it is a price-taker on vegetable oils, smaller than global rivals, and its growth has been limited by its own capacity. The moat protects the franchise, not the earnings line."
+    }
+   ]
+  },
+  {
+   "id": "trajectory",
+   "nav": "Financial trajectory",
+   "kicker": "Financials",
+   "title": "One boom year, then three flat ones: revenue ₹3,023 cr in FY23 and ₹2,366 cr in FY26; EPS ₹202 then ₹136",
+   "blocks": [
+    {
+     "p": "Fine Organic's revenue grew from ₹1,038 cr in FY20 to ₹1,876 cr in FY22 as the Patalganga plant came on stream, then jumped 61% to ₹3,023 cr in FY23. That year was exceptional: after Covid, Western rivals ran short of raw materials while Fine had stocked up, so it sold more at much higher prices; the EBITDA margin (before other income) reached 27% and EPS ₹202. The chairman calls it \"not a normal year\" and \"not a benchmark\". Prices then fell back: revenue dropped 30% in FY24 and has crept up only 7% and 4% since, because every plant has been full. EBITDA fell from ₹829 cr (FY23) to ₹480 cr (FY26) and the margin to 20%, the top of the 18-20% range management calls sustainable. Profit held up better than EBITDA (₹410-417 cr in FY24-26) because interest on a growing cash pile lifted other income from ₹33 cr (FY22) to ₹124 cr (FY26), 23% of pre-tax profit."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Revenue: ₹3,023 cr in FY23, ₹2,366 cr in FY26",
+       "unit": "Revenue (₹ crore)",
+       "x": "fin.labels",
+       "from": "FY20",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "Revenue",
+         "ref": "fin.sales",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      },
+      {
+       "type": "column",
+       "title": "Net profit: ₹618 cr peak (FY23), ₹410-417 cr since",
+       "unit": "Net profit (₹ crore)",
+       "x": "fin.labels",
+       "from": "FY20",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "Net profit",
+         "ref": "fin.pat",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      }
+     ]
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "EBITDA margin: 27% in FY23, 20% in FY26 (management: 18-20% sustainable)",
+       "unit": "EBITDA margin, excl. other income (%)",
+       "x": "fin.labels",
+       "from": "FY20",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "EBITDA margin",
+         "ref": "fin.ebitdaMargin",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 10,
+       "max": 30,
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      },
+      {
+       "type": "column",
+       "title": "Other income ₹33 cr (FY22) to ₹124 cr (FY26): interest on cash",
+       "unit": "Other income (₹ crore)",
+       "x": "fin.labels",
+       "from": "FY20",
+       "to": "FY26",
+       "series": [
+        {
+         "name": "Other income",
+         "ref": "fin.otherIncome",
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Company filings, Screener.in (consolidated), GAM Research. FY26 includes the ₹7 cr insurance exceptional item (Screener)."
+      }
+     ]
+    },
+    {
+     "callout": "**Our view:** Fine is a high-quality, debt-free additive maker whose earnings have not grown for three years because it has had no room to grow. FY27 profit will rise on prices (Q1FY27: revenue +18%, EBITDA +42%), but volume growth waits for the SEZ plant in the second half of FY28. Until then, the earnings line is set by vegetable-oil prices and how fast Fine passes them on."
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "nav": "Q1FY27 & guidance",
+   "kicker": "Latest quarter",
+   "title": "Q1FY27: revenue +18%, EBITDA margin 25.3%, PAT ₹138 cr; management still guides flat volumes until the SEZ",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Q1FY27 at a glance (consolidated, ₹ crore)",
+      "head": [
+       "",
+       "Q1FY27",
+       "Q1FY26",
+       "Comment"
+      ],
+      "wide": [
+       3
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "694.2",
+        "588.4",
+        "+18% YoY, +11% QoQ; exports ~60% (+26% YoY per MOSL), domestic +7%"
+       ],
+       [
+        "Gross margin",
+        "45.4%",
+        "40.4%",
+        "Higher realisations as vegetable-oil prices rose; raw materials \"elevated\" vs FY26"
+       ],
+       [
+        "EBITDA (company)",
+        "176.0",
+        "123.6",
+        "25.3% (21.0%); above management's 18-20% \"sustainable\" range; utility costs up on fuel prices"
+       ],
+       [
+        "Other income",
+        "24.3",
+        "39.8",
+        "Q1FY26 had higher exchange gains"
+       ],
+       [
+        "Exceptional item",
+        "–",
+        "7.0",
+        "Q1FY26: Badlapur business-interruption insurance"
+       ],
+       [
+        "Share of JV profit",
+        "−1.9",
+        "−0.7",
+        "Thailand and Fine Zeelandia JVs"
+       ],
+       [
+        "Profit after tax / EPS",
+        "138.1 / ₹45.06",
+        "117.1 / ₹38.19",
+        "+18%; +26% excluding the Q1FY26 exceptional (PL adjusted PAT ₹140 cr vs ₹111 cr)"
+       ]
+      ],
+      "source": "Q1FY27 investor presentation (10-Aug-2026) pp. 23, 34; PL and MOSL result notes (10-Aug-2026)"
+     }
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Quarterly revenue: ₹555-625 cr in FY26, ₹694 cr in Q1FY27",
+       "unit": "₹ crore",
+       "x": [
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Revenue",
+         "values": [
+          588,
+          597,
+          555,
+          625,
+          694
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "all",
+       "source": "Screener.in"
+      },
+      {
+       "type": "line",
+       "title": "Gross margin: 38-42% in FY26, 45.4% in Q1FY27",
+       "unit": "Gross margin (%)",
+       "x": [
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "series": [
+        {
+         "name": "Gross margin",
+         "values": [
+          40.4,
+          41.6,
+          38,
+          40.3,
+          45.4
+         ],
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 30,
+       "max": 50,
+       "source": "Company decks (Q1FY26, Q4FY26, Q1FY27); MOSL (Q2-Q3FY26)"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What management has said (May-August 2026)",
+      "head": [
+       "Topic",
+       "What was said",
+       "In our numbers"
+      ],
+      "wide": [
+       1,
+       2
+      ],
+      "rows": [
+       [
+        "Volumes",
+        "'It's going to be very flat till the SEZ plant is commissioned ... even if you see some top line growth, it will be because of the price increase not because of any sales growth'; 'at least till 2028, definitely, the growth is not going to be there'",
+        "Revenue +{{F.salesGrowth.0|pct}} / +{{F.salesGrowth.1|pct}} / +{{F.salesGrowth.2|pct}}: price in FY27-28, SEZ volume from FY29"
+       ],
+       [
+        "Margin",
+        "'My sustainable EBITDA is 18% to 20%' (based on the last ten years)",
+        "EBITDA margin {{F.ebitdaMargin.0|pct}} / {{F.ebitdaMargin.1|pct}} / {{F.ebitdaMargin.2|pct}}"
+       ],
+       [
+        "SEZ",
+        "Investment ~₹700-750 cr, mostly phase 1 plus some base for phase 2; commercial production 'sometime during FY28', 'second half of 2028 will be possible'; first phase moves existing export products, so few new approvals; ₹192.5 cr invested in the SEZ subsidiary to date (incl. ₹65 cr of preference shares in FY26)",
+        "Capex ₹{{as.capex.0|num}} / ₹{{as.capex.1|num}} / ₹{{as.capex.2|num}} cr; first revenue late FY28"
+       ],
+       [
+        "US plant",
+        "~160 acres bought at Jonesville, South Carolina; USD1.12 mn (~₹9.6 cr) infused; all approvals received; contractors being finalised; cost to be announced 'probably within next quarter'; 18-24 months to build once started; phased, 'conservative' first phase",
+        "Not modelled (no cost or date by 30-Sep-2026)"
+       ],
+       [
+        "Malaysia",
+        "Board approved buying up to 80% of Oleofine Organics Sdn Bhd (food additives, palm-based; ~MYR23.3 mn / ~₹54 cr turnover) for ~MYR34.2 mn (~₹82.9 cr) in cash: 50% from Smoothex Chemicals Pvt Ltd, a promoter group entity, 30% from other shareholders; 'on an arm's length basis'; completion expected within three months, subject to approvals and definitive agreements",
+        "Not modelled (not completed by 30-Sep-2026)"
+       ],
+       [
+        "Other",
+        "Dubai subsidiary (AED0.2 mn); Thailand JV equity +THB22.5 mn (~₹6.2 cr), JV plant 'running at full scale', expansion deferred until the SEZ team is free; staff costs to keep rising (~15% in FY26 ex the ₹7 cr labour-code gratuity charge)",
+        "Staff costs rise faster than revenue in FY27-28E"
+       ]
+      ],
+      "source": "Q4FY26 call (21-May-2026; transcript filed 26-May-2026); Q1FY27 deck (10-Aug-2026)"
+     }
+    },
+    {
+     "callout": "**So what:** Q1FY27 was the best quarter since FY23 (highest revenue since Q3FY23, highest EBITDA since Q4FY23), but for a reason management itself does not call sustainable: realisations ran ahead of raw-material costs. We assume the margin settles back to ~21% for the rest of FY27 (FY27E {{F.ebitdaMargin.0|pct}}) and EPS of ₹{{F.eps.0|n0}}. We found no Q1FY27 call transcript: Fine holds one results call a year (the CFO also mentions a call after the AGM)."
+    }
+   ]
+  },
+  {
+   "id": "projects",
+   "nav": "Growth projects",
+   "kicker": "Capacity",
+   "title": "Three projects at once: JNPA SEZ (₹700-750 cr, H2FY28), a US plant (cost not yet set) and Oleofine in Malaysia",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Projects as they stood on 30-Sep-2026",
+      "head": [
+       "Project",
+       "Status",
+       "Money",
+       "Timing",
+       "Our treatment"
+      ],
+      "wide": [
+       1,
+       4
+      ],
+      "rows": [
+       [
+        "JNPA SEZ plant (Fine Organic Industries (SEZ) Pvt Ltd)",
+        "Land leased; contractors on board; advances released Q4FY26; CWIP ₹62.5 cr (Mar-26)",
+        "₹700-750 cr (phase 1 + base for phase 2); ₹192.5 cr invested in the subsidiary to May-2026",
+        "\"Second half of 2028 will be possible\"",
+        "Capex FY27-28E; revenue from late FY28E, first full year FY29E"
+       ],
+       [
+        "US plant (Fine Organics Americas LLC)",
+        "~160 acres at Jonesville, South Carolina; approvals received; contractors not finalised",
+        "Not announced (USD1.12 mn infused so far)",
+        "18-24 months after construction starts",
+        "Not modelled"
+       ],
+       [
+        "Oleofine Organics Sdn Bhd, Malaysia (80%)",
+        "Board approval May-2026; completion expected \"within the next 3 months\", subject to agreements; not completed by 30-Sep-2026",
+        "~MYR34.2 mn (~₹82.9 cr), cash; 50% of it from a promoter group company",
+        "Pending",
+        "Not modelled (~₹54 cr revenue, ~2% of group)"
+       ],
+       [
+        "Thailand JV expansion",
+        "Plant \"running at full scale\"; expansion deferred until the SEZ team is free",
+        "THB22.5 mn (~₹6.2 cr) equity added in FY26",
+        "After the SEZ",
+        "Equity-accounted; not modelled"
+       ]
+      ],
+      "source": "Q4FY26 call (21-May-2026); AR FY26; PL (10-Aug-2026)"
+     }
+    },
+    {
+     "callout": "**Our reading:** the SEZ alone could, on PL's 3.5x asset-turn assumption, add revenue equal to the whole of today's company at peak, but management will not give a number (\"no idea ... the prices are so volatile\"), it starts by moving existing export products, and the date has drifted (land in Gujarat was refused after a year, the chairman says). We give it first revenue at the end of FY28 and FY29E revenue of ₹3,290 cr; an on-time start and a fast fill is the bull case."
+    }
+   ]
+  },
+  {
+   "id": "capital",
+   "nav": "Capex & returns",
+   "kicker": "Capital allocation",
+   "title": "Five years of light capex and cash hoarding; now ₹700-750 cr for the SEZ and a US plant still to be priced",
+   "blocks": [
+    {
+     "p": "Over FY22-FY26 Fine generated ₹1,821 cr of operating cash and spent only ₹498 cr on capex (Screener basis) and ₹127 cr on dividends. The rest built cash and bank deposits of ~₹1,450 cr by March 2026 (more than half of net worth). That is why return on capital (Screener ROCE) fell from 65% in FY23 to 21% in FY26: the plants still earn well, but a growing share of capital is cash earning ~6-7%. The next five years look very different: the JNPA SEZ plant (₹700-750 cr, mostly phase 1), a \"world-scale\" US plant on 160 acres in South Carolina in three phases (cost not yet announced), an 80% stake in Oleofine Organics in Malaysia (~₹83 cr) and a Thailand JV expansion. Consolidated capital work in progress was still only ₹62.5 cr at March 2026: the CFO said the SEZ spending would show \"in the coming quarters\"."
+    },
+    {
+     "pair": [
+      {
+       "type": "column",
+       "title": "Operating cash ₹1,821 cr vs capex ₹498 cr in FY22-FY26",
+       "unit": "₹ crore",
+       "x": "A.labels",
+       "from": "FY20",
+       "series": [
+        {
+         "name": "Cash from operations",
+         "ref": "A.cfo",
+         "fmt": "num"
+        },
+        {
+         "name": "Capex",
+         "ref": "A.capex",
+         "fmt": "num"
+        }
+       ],
+       "labels": "none",
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      },
+      {
+       "type": "line",
+       "title": "ROCE: 65% in FY23, 21% in FY26 as cash piled up",
+       "unit": "Return on capital employed (%), Screener basis",
+       "x": [
+        "FY19",
+        "FY20",
+        "FY21",
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "series": [
+        {
+         "name": "ROCE",
+         "values": [
+          44,
+          32,
+          22,
+          39,
+          65,
+          31,
+          26,
+          21
+         ],
+         "fmt": "pct0"
+        }
+       ],
+       "labels": "all",
+       "min": 0,
+       "max": 70,
+       "source": "Screener.in"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Where the cash went, FY22-FY26 (₹ crore)",
+      "head": [
+       "",
+       "FY22-FY23",
+       "FY24-FY26",
+       "Five years"
+      ],
+      "rows": [
+       [
+        "Cash from operations",
+        "552",
+        "1,269",
+        "1,821"
+       ],
+       [
+        "Capex (Screener: CFO less free cash flow)",
+        "142",
+        "356",
+        "498"
+       ],
+       [
+        "Dividends paid",
+        "62",
+        "65",
+        "127"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Left over (into cash and deposits)**",
+         "**348**",
+         "**848**",
+         "**1,196**"
+        ]
+       },
+       [
+        "Memo: investment in the SEZ subsidiary to May-2026",
+        "",
+        "",
+        "~192.5"
+       ]
+      ],
+      "source": "Screener.in cash flow (consolidated); Q4FY26 call (SEZ subsidiary)"
+     }
+    },
+    {
+     "callout": "**The capital question:** we model capex of ₹{{as.capex.0|num}} / ₹{{as.capex.1|num}} / ₹{{as.capex.2|num}} cr (SEZ plus maintenance; no US plant until its cost is known) and an 8% payout. Free cash flow is ₹{{F.fcf.0|num}} / ₹{{F.fcf.1|num}} / ₹{{F.fcf.2|num}} cr and net cash stays above ₹1,300 cr, so funding is not the issue. Execution is: the same small promoter-led team is building the SEZ, planning the US plant and taking over Malaysia. ROE drifts to {{F.roe.1|pct0}} in FY28E before the SEZ earns."
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "nav": "Earnings quality",
+   "kicker": "Accounting",
+   "title": "Earnings quality: GREEN. Simple accounts, cash-backed profits, a growing reliance on interest income",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Earnings-quality checks",
+      "head": [
+       "Check",
+       "Finding",
+       "Flag"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "Audit",
+        "CNK & Associates LLP (statutory auditor), unmodified opinion for FY26; key audit matter: IT systems and controls",
+        "Green"
+       ],
+       [
+        "Cash conversion",
+        "Operating cash ₹1,821 cr over FY22-26 vs net profit ₹2,117 cr (86%); FY25 was weak (₹204 cr) as inventory rose, FY26 recovered (₹430 cr)",
+        "Green"
+       ],
+       [
+        "Other income",
+        "FY26 ₹116.7 cr (company): interest ₹84.9 cr, exchange gains ₹28 cr, write-backs ₹2.5 cr, service charges ₹1.2 cr (AR FY26 note 33); ~21% of pre-tax profit. TTM to Jun-2026 ₹101 cr; FY27E ₹{{F.otherIncome.0|num}} cr",
+        "Amber"
+       ],
+       [
+        "Exceptional items",
+        "₹7.0 cr insurance receipt (Q1FY26, Badlapur fire); nothing else material in FY22-26",
+        "Green"
+       ],
+       [
+        "Minorities and JVs",
+        "No minorities (subsidiaries wholly owned); JV losses ₹3.1 cr in FY26",
+        "Green"
+       ],
+       [
+        "Working capital",
+        "Inventory days 72 (FY22) to 104 (FY26): safety stocks of oils and finished goods for export",
+        "Amber"
+       ],
+       [
+        "Contingent liabilities",
+        "₹8.9 cr of tax matters in appeal (standalone, AR FY26 note 41); bank guarantees ₹7.9 cr",
+        "Green"
+       ]
+      ],
+      "source": "AR FY26 (auditor's report; notes 33, 41); Q1FY27 deck; Screener.in"
+     }
+    },
+    {
+     "callout": "**Accounting flag: GREEN.** One business, no minorities, small exceptional items, an unmodified audit and profits that turn into cash over time. Two things to watch: other income (mostly interest on ~₹1,500 cr of cash plus volatile exchange gains) is about a fifth of pre-tax profit and will shrink as the SEZ is paid for; and inventory has been rising faster than sales."
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "nav": "Balance sheet & cash",
+   "kicker": "Balance sheet",
+   "title": "No real debt, ~₹1,450 cr of cash and deposits, and inventory that rose to 104 days",
+   "blocks": [
+    {
+     "p": "At March 2026 Fine had ₹2,664 cr of net worth, ₹1,449 cr of cash and bank balances (₹188 cr cash and ₹1,261 cr bank deposits, AR FY26) and another ₹67 cr of long-dated deposits in other financial assets. Borrowings of ₹68 cr on Screener are mostly lease liabilities after new leases in FY26 (right-of-use assets rose from ₹2.6 cr to ₹22.6 cr). Working capital is heavy and getting heavier: inventory days rose from 72 (FY22) to 104 (FY26) because Fine keeps safety stocks of vegetable oils and finished goods for 110+ countries; receivables are steady at ~54 days. Contingent liabilities are small (₹8.9 cr of tax matters, standalone) and capital commitments ₹43.5 cr (standalone, AR FY26 note 41)."
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Inventory 104 days, receivables 54 days, payables 45 days",
+       "unit": "Days",
+       "x": [
+        "FY19",
+        "FY20",
+        "FY21",
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "series": [
+        {
+         "name": "Inventory days",
+         "values": [
+          50,
+          79,
+          63,
+          72,
+          91,
+          78,
+          100,
+          104
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Receivable days",
+         "values": [
+          54,
+          47,
+          52,
+          59,
+          42,
+          54,
+          54,
+          54
+         ],
+         "fmt": "num"
+        },
+        {
+         "name": "Payable days",
+         "values": [
+          30,
+          51,
+          49,
+          47,
+          36,
+          41,
+          43,
+          45
+         ],
+         "fmt": "num"
+        }
+       ],
+       "labels": "last",
+       "source": "Screener.in"
+      },
+      {
+       "type": "column",
+       "title": "Cash and investments ~₹1,490 cr; borrowings (leases) ₹68 cr",
+       "unit": "₹ crore",
+       "x": "A.labels",
+       "from": "FY20",
+       "series": [
+        {
+         "name": "Cash and investments",
+         "ref": "A.cashAndInvestments",
+         "fmt": "num"
+        },
+        {
+         "name": "Borrowings",
+         "ref": "A.borrowings",
+         "fmt": "num"
+        }
+       ],
+       "labels": "none",
+       "source": "Company filings, Screener.in (consolidated), GAM Research"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Balance sheet snapshot (₹ crore)",
+      "head": [
+       "",
+       "Mar-22",
+       "Mar-24",
+       "Mar-25",
+       "Mar-26"
+      ],
+      "rows": [
+       [
+        "Net worth",
+        "{{A.netWorth.7|num}}",
+        "{{A.netWorth.9|num}}",
+        "{{A.netWorth.10|num}}",
+        "{{A.netWorth.11|num}}"
+       ],
+       [
+        "Borrowings (mostly leases)",
+        "{{A.borrowings.7|num}}",
+        "{{A.borrowings.9|num}}",
+        "{{A.borrowings.10|num}}",
+        "{{A.borrowings.11|num}}"
+       ],
+       [
+        "Cash and bank balances",
+        "{{A.cash.7|num}}",
+        "{{A.cash.9|num}}",
+        "{{A.cash.10|num}}",
+        "{{A.cash.11|num}}"
+       ],
+       [
+        "Investments (mostly JV equity)",
+        "{{A.investments.7|num}}",
+        "{{A.investments.9|num}}",
+        "{{A.investments.10|num}}",
+        "{{A.investments.11|num}}"
+       ],
+       [
+        "Net fixed assets",
+        "{{A.fixedAssets.7|num}}",
+        "{{A.fixedAssets.9|num}}",
+        "{{A.fixedAssets.10|num}}",
+        "{{A.fixedAssets.11|num}}"
+       ],
+       [
+        "Capital work in progress",
+        "{{A.cwip.7|num}}",
+        "{{A.cwip.9|num}}",
+        "{{A.cwip.10|num}}",
+        "{{A.cwip.11|num}}"
+       ],
+       [
+        "Inventories",
+        "{{A.inventories.7|num}}",
+        "{{A.inventories.9|num}}",
+        "{{A.inventories.10|num}}",
+        "{{A.inventories.11|num}}"
+       ],
+       [
+        "Trade receivables",
+        "{{A.receivables.7|num}}",
+        "{{A.receivables.9|num}}",
+        "{{A.receivables.10|num}}",
+        "{{A.receivables.11|num}}"
+       ]
+      ],
+      "source": "Company filings, Screener.in (consolidated), GAM Research. FY25 cash excludes ₹219 cr of long-dated deposits held in other financial assets (AR FY26)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ownership",
+   "nav": "Who owns it",
+   "kicker": "Ownership",
+   "title": "Ownership: the founding families hold 75%, mutual funds ~11%; a thin free float",
+   "blocks": [
+    {
+     "p": "At Jun-2026 the promoters (the Shah and Kamat founding families and their companies) held 75.00%, domestic institutions 11.72% (mutual funds 10.70%), foreign institutions 4.27% and the public 9.01%, across 0.84 lakh holders. Promoters fixed at 75.0% (the legal maximum for a listed company) since listing. Foreign funds 3.6-5.2% (Dec-23 to Jun-26), domestic institutions 10.8-12.1%; the number of shareholders fell from 1.47 lakh (Mar-2024) to 0.84 lakh (Jun-2026) as the stock went sideways. At Mar-2026 the annual report shows promoters 63.63% plus promoter group 11.37%; no promoter shares were pledged (PL, 10-Aug-2026)."
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Promoters: 75.0% every quarter (the legal maximum)",
+       "unit": "% of shares",
+       "x": "SH.periods",
+       "series": [
+        {
+         "name": "Promoters",
+         "ref": "SH.rows.Promoters",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "min": 60,
+       "max": 80,
+       "source": "BSE shareholding pattern, Screener.in"
+      },
+      {
+       "type": "line",
+       "title": "Institutions: DIIs ~12%, FIIs ~4-5%",
+       "unit": "% of shares",
+       "x": "SH.periods",
+       "series": [
+        {
+         "name": "FIIs",
+         "ref": "SH.rows.FIIs",
+         "fmt": "pct"
+        },
+        {
+         "name": "DIIs",
+         "ref": "SH.rows.DIIs",
+         "fmt": "pct"
+        }
+       ],
+       "labels": "all",
+       "source": "BSE shareholding pattern, Screener.in"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Shareholding (%)",
+      "head": [
+       "",
+       "Jun-2025",
+       "Sep-2025",
+       "Dec-2025",
+       "Mar-2026",
+       "Jun-2026"
+      ],
+      "rows": [
+       [
+        "Promoters",
+        "75.00",
+        "75.00",
+        "75.00",
+        "75.00",
+        "75.00"
+       ],
+       [
+        "Foreign institutions",
+        "4.80",
+        "4.57",
+        "4.43",
+        "4.40",
+        "4.27"
+       ],
+       [
+        "Domestic institutions",
+        "11.94",
+        "12.02",
+        "11.80",
+        "11.65",
+        "11.72"
+       ],
+       [
+        "Public and others",
+        "8.26",
+        "8.41",
+        "8.78",
+        "8.96",
+        "9.01"
+       ]
+      ],
+      "source": "BSE shareholding pattern via Screener.in"
+     }
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "nav": "Management & governance",
+   "kicker": "Governance",
+   "title": "Governance: AMBER. Founders who run a clean, conservative company; high family pay and a related-party acquisition",
+   "blocks": [
+    {
+     "p": "Chairman Mukesh Shah (joined 1973), MD Jayen Shah, ED & CEO Tushar Shah, ED Bimal Shah, ED Nikhil Kamat; six independent directors (Prakash Apte, Mahesh Sarda, T. Parthasarathi, Kaushik Shah, Rashi Mehta; Shailendra Nadkarni from 19-May-2026, subject to AGM approval). Auditor: CNK & Associates LLP. Remuneration FY26: Mukesh, Jayen, Tushar and Bimal Shah ₹6.77 cr each (₹5.79 cr in FY25); Nikhil Kamat ₹2.64 cr: ~₹29.7 cr in total, ~8.6% of standalone PAT (₹346.4 cr) (AR FY26 note 42). The annual report puts each of the four at 68.9x the median employee's pay (₹8.5 lakh) and their rise at 18.4% in FY26, when standalone profit fell 11%."
+    },
+    {
+     "verdicts": [
+      [
+       "Execution",
+       "Good",
+       "Kept a 19-27% EBITDA margin through two raw-material shocks; designs and builds its own plants",
+       "A proven operator in India; untested abroad."
+      ],
+      [
+       "Candour",
+       "Good",
+       "Warned in advance of two flat years; calls FY23 \"not a benchmark\"; 18-20% EBITDA \"sustainable\"",
+       "Guidance is cautious and has been honest."
+      ],
+      [
+       "Disclosure",
+       "Weak",
+       "No product or market revenue split, no capacities (\"not in the interest of the company\"), one call a year",
+       "Hard for outsiders to check the growth story."
+      ],
+      [
+       "Related parties",
+       "Watch",
+       "Half of the 80% Oleofine stake (Malaysia, ~₹83 cr) to be bought from Smoothex Chemicals, a promoter group entity, \"on an arm's length basis\" (Q4FY26 call); Oleofine was already a related-party customer (₹10.3 cr of sales in FY26)",
+       "Small in money, but a promoter-to-company sale; we could not see a valuation report by 30-Sep-2026."
+      ],
+      [
+       "Pay",
+       "Watch",
+       "Four promoter executives ₹6.77 cr each (68.9x median), +18.4% in FY26; ~₹30 cr for five executive directors, ~8.6% of standalone PAT",
+       "High for the company's size and growth."
+      ],
+      [
+       "Board and audit",
+       "Adequate",
+       "Five executive (family) directors and six independents; a new independent director (former IDBI Bank ED) from May-2026; unmodified audit",
+       "Reasonable oversight; family-dominated board."
+      ],
+      [
+       "Promoter holding",
+       "Good",
+       "75.0% since listing, no pledge",
+       "Aligned, but leaves a thin free float."
+      ]
+     ],
+     "head": [
+      "Area",
+      "Verdict",
+      "Evidence",
+      "So what"
+     ],
+     "title": "Governance scorecard",
+     "source": "AR FY26 (board's report, note 42); Q4FY26 call; Q1FY27 deck; PL (10-Aug-2026)"
+    }
+   ]
+  },
+  {
+   "id": "forecasts",
+   "nav": "Our forecasts",
+   "kicker": "Earnings model",
+   "title": "Our forecasts: EPS ₹{{F.eps.0|n0}} / ₹{{F.eps.1|n0}} / ₹{{F.eps.2|n0}}; below all three brokers for FY28E",
+   "blocks": [
+    {
+     "p": "Revenue +{{F.salesGrowth.0|pct}} / +{{F.salesGrowth.1|pct}} / +{{F.salesGrowth.2|pct}}; EBITDA margin {{F.ebitdaMargin.0|pct}} / {{F.ebitdaMargin.1|pct}} / {{F.ebitdaMargin.2|pct}}; depreciation ₹{{F.dep.0|num}} / ₹{{F.dep.1|num}} / ₹{{F.dep.2|num}} cr; other income ₹{{F.otherIncome.0|num}} / ₹{{F.otherIncome.1|num}} / ₹{{F.otherIncome.2|num}} cr (6.5% on opening net cash plus ₹12-14 cr of exchange and other items); tax {{as.taxRate.0|pct}}. Shares 3.07 cr. EPS grows ~7% a year from FY26's ₹136.03, with FY28E flat because volumes are capped and the margin normalises."
+    },
+    {
+     "exhibit": {
+      "type": "rows",
+      "title": "P&L and cash flow summary (₹ crore)",
+      "from": "FY22",
+      "rowsRef": [
+       {
+        "name": "Revenue",
+        "ref": "fin.sales",
+        "hl": true
+       },
+       {
+        "name": "growth",
+        "ref": "fin.salesGrowth",
+        "fmt": "chg"
+       },
+       {
+        "name": "EBITDA (excl. other income)",
+        "ref": "fin.ebitda",
+        "hl": true
+       },
+       {
+        "name": "EBITDA margin",
+        "ref": "fin.ebitdaMargin",
+        "fmt": "pct"
+       },
+       {
+        "name": "Depreciation",
+        "ref": "fin.dep"
+       },
+       {
+        "name": "Other income",
+        "ref": "fin.otherIncome"
+       },
+       {
+        "name": "Net profit",
+        "ref": "fin.pat",
+        "hl": true
+       },
+       {
+        "name": "EPS (₹)",
+        "ref": "fin.eps",
+        "fmt": "n2"
+       },
+       {
+        "name": "EPS growth",
+        "ref": "fin.epsGrowth",
+        "fmt": "chg"
+       },
+       {
+        "name": "Capex",
+        "ref": "fin.capex"
+       },
+       {
+        "name": "Free cash flow",
+        "ref": "fin.fcf"
+       },
+       {
+        "name": "Cash (gross to FY26; net of borrowings in forecasts)",
+        "ref": "fin.treasury"
+       },
+       {
+        "name": "ROE",
+        "ref": "fin.roe",
+        "fmt": "pct"
+       }
+      ],
+      "source": "Company, Screener.in, GAM Research estimates"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "GAM vs the street (estimates standing on 30-Sep-2026)",
+      "head": [
+       "",
+       "GAM",
+       "Prabhudas Lilladher (10-Aug)",
+       "Anand Rathi (11-Aug)",
+       "Motilal Oswal (10-Aug)"
+      ],
+      "rows": [
+       [
+        "Revenue FY27E / FY28E (₹ cr)",
+        "{{F.sales.0|num}} / {{F.sales.1|num}}",
+        "2,579 / 2,966",
+        "2,691 / 3,164",
+        "2,619 / 2,881"
+       ],
+       [
+        "EPS FY27E (₹)",
+        "{{F.eps.0|n0}}",
+        "149.9",
+        "153.7",
+        "149.2"
+       ],
+       [
+        "EPS FY28E (₹)",
+        "{{F.eps.1|n0}}",
+        "181.6",
+        "171.4",
+        "160.9"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**GAM vs broker, FY28E EPS**",
+         "",
+         "**−16%**",
+         "**−11%**",
+         "**−6%**"
+        ]
+       }
+      ],
+      "source": "PL (10-Aug-2026); Motilal Oswal (10-Aug-2026); Anand Rathi (11-Aug-2026, via DSIJ)"
+     }
+    },
+    {
+     "callout": "**Where we differ.** For FY27E we are in line with the street (₹149-154). For FY28E we are below everyone (₹151-182) because we take management at its word: volumes flat until the SEZ starts late in FY28, a margin back inside the 18-20% \"sustainable\" range plus a little, and higher staff costs ahead of the new plants. PL (24% FY28E margin, +15% revenue) and Anand Rathi (+18% revenue) assume either an earlier SEZ start or that Q1FY27's realisations stick."
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "nav": "Street view",
+   "kicker": "Street",
+   "title": "The street: two Buys and a Sell standing on 30-Sep; median target ₹6,000, all on P/E",
+   "blocks": [
+    {
+     "p": "Three brokers published after the Q1FY27 results and were standing on 30-Sep-2026: Prabhudas Lilladher (Buy, ₹6,357, 10-Aug-2026, 35x FY28E EPS of ₹181.6), Anand Rathi (Buy, ₹6,000, 11-Aug-2026, 35x FY28E EPS of ₹171.4) and Motilal Oswal (Sell, ₹4,510, 10-Aug-2026, 28x FY28E EPS of ₹160.9). The median target is ₹6,000 (+17% vs the 30-Sep-2026 close of ₹5,125); the median FY28E EPS is ₹171.4. The Buys rest on the SEZ and US plants starting a new growth leg from FY28-29; the Sell on full plants, execution risk and price. ICICI Direct's 2-Jan-2026 conviction idea (Buy, ₹5,365, 22x FY29E EV/EBITDA) predates two results and is not in the median."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Critiques we take seriously",
+      "head": [
+       "Argument"
+      ],
+      "wide": [
+       0
+      ],
+      "rows": [
+       [
+        "Growth has stalled: revenue was ₹3,023 cr in FY23 and ₹2,366 cr in FY26; management itself says volumes stay flat until the SEZ starts (H2FY28 at best)."
+       ],
+       [
+        "Q1FY27's 25.3% margin is above management's own 18-20% 'sustainable' range: it came from realisations as oil prices rose, which can reverse."
+       ],
+       [
+        "Capex is leaving the comfort zone: the SEZ (₹700-750 cr), a US plant with no cost yet, Malaysia and Thailand at once, run by a small, promoter-led team (the chairman says the team is stretched)."
+       ],
+       [
+        "The Malaysian purchase buys half its 80% from a promoter group company (Smoothex Chemicals); the price (~₹83 cr for 80%, ~1.9x sales) is described as arm's length but no valuation report was published by 30-Sep-2026."
+       ],
+       [
+        "Four promoter executives were paid ₹6.77 cr each in FY26 (~₹27 cr together, ~8% of standalone profit), up 18.4% (AR FY26) while standalone profit fell 11%."
+       ],
+       [
+        "Liquidity is thin: promoters hold 75% and mutual funds ~11%, so the free float is small."
+       ]
+      ],
+      "source": "Broker notes and company filings as cited; GAM Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "valuation",
+   "nav": "Valuation",
+   "kicker": "Valuation",
+   "title": "Valuation: 22.5x Sep-28E EPS gives {{dcf.tp|inr}}; the market pays 32.0x",
+   "blocks": [
+    {
+     "h": "How the street values Fine Organic"
+    },
+    {
+     "p": "Every broker note after the Q1FY27 results values the stock on P/E on FY28E EPS (28-35x). We do the same on the earnings the market will look at in September 2027 (Sep-28E: half FY28E, half FY29E), with EV/EBITDA and a DCF as cross-checks."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "How the street values the stock",
+      "head": [
+       "Broker",
+       "Rating",
+       "Target (₹)",
+       "Method",
+       "Multiple",
+       "On",
+       "Thesis"
+      ],
+      "wide": [
+       6
+      ],
+      "rows": [
+       [
+        "Prabhudas Lilladher (10-Aug-26)",
+        "BUY",
+        "6,357",
+        "P/E",
+        "35x",
+        "FY28E",
+        "SEZ (₹700-750 cr; ~₹2,600 cr peak revenue at 3.5x asset turn) and the US plant drive growth from FY28/FY29; Q1 beat on realisations; PAT CAGR 16% FY26-28E."
+       ],
+       [
+        "Anand Rathi (11-Aug-26)",
+        "BUY",
+        "6,000",
+        "P/E",
+        "35x",
+        "FY28E",
+        "Multi-year capacity-led scale-up: SEZ from H2FY28E, US from FY29E, funded from cash and accruals; target already allows for a delay in capacity monetisation; CWIP below its estimate."
+       ],
+       [
+        "Motilal Oswal (10-Aug-26)",
+        "SELL",
+        "4,510",
+        "P/E",
+        "28x",
+        "FY28E",
+        "Strong quarter on a 500 bp gross-margin gain, but plants run near full use with no debottlenecking, new capacity may be delayed and the valuation (31x FY28E) is rich."
+       ],
+       [
+        "ICICI Direct (2-Jan-26, not in the median)",
+        "BUY",
+        "5,365",
+        "EV/EBITDA",
+        "22x",
+        "FY29E",
+        "Conviction idea: oleochemistry pedigree, near-monopoly in India, SEZ and US capex for the next leg of growth; FY29E EBITDA ₹728.6 cr."
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**GAM Research**",
+         "**SELL**",
+         "**{{dcf.tp|num}}**",
+         "**P/E**",
+         "**22.5x**",
+         "**Sep-28E**",
+         "A fine franchise, but flat volumes to FY28 and a price that ignores the sector's de-rating"
+        ]
+       }
+      ],
+      "source": "PL (10-Aug-2026) and Motilal Oswal (10-Aug-2026) reports read; Anand Rathi (11-Aug-2026) from the DSIJ summary; ICICI Direct (2-Jan-2026) report read."
+     }
+    },
+    {
+     "h": "Our target multiple: 22.5x, and why"
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Deriving the multiple (house rule, PLAYBOOK §4 and §7c)",
+      "head": [
+       "Yardstick",
+       "Evidence",
+       "What it implies"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "1. Window",
+        "Apr-2021 to 30-Sep-2026: listed in July 2018, so the full house window applies",
+        "Five and a half years"
+       ],
+       [
+        "2. Own forward P/E",
+        "Price ÷ next full-year EPS on the house sampling (57 points): median 32.1x; 25th-75th percentile 28.8-35.5x; range 12.4-52.8x; every weekly close 32.2x",
+        "**Starting point: 32.1x**"
+       ],
+       [
+        "3. Trough years",
+        "None: the lowest EPS after the FY23 peak (FY25 ₹133.89) is above half of ₹201.60. House forwardMedian 32.1x",
+        "No year excluded"
+       ],
+       [
+        "4. Turnaround or regime break?",
+        "EPS never near zero, so not a turnaround. By fiscal year of the price: FY22 16.2x, FY23 38.6x, FY24 33.8x, FY25 34.9x, FY26 29.5x, FY27 32.9x. FY22's 16x is low because those prices are divided by the one-off-like FY23 EPS (₹201.60); the window from 1-Apr-2022 gives 33.4x before its own sector move (sensitivity)",
+        "No break; sensitivity shown"
+       ],
+       [
+        "5. One-offs (§4)",
+        "Exceptional items tiny (₹7 cr insurance in FY26). FY23's windfall was trading, not accounting, so it is not removed",
+        "Reported EPS used"
+       ],
+       [
+        "6. Sector move (five-year)",
+        "Specialty-chemicals peers' trailing P/E at the 30-Sep-2026 close vs their five-year medians: SRF −29.8% (32.7x vs 46.6x); Navin Fluorine −25.1% (53.2x vs 71.0x); PI Industries −14.3% (32.4x vs 37.8x); Deepak Nitrite −30.4% (26.3x vs 37.8x); Vinati Organics −44.9% (27.0x vs 49.0x); Clean Science −35.5% (36.2x vs 56.1x); median −30.1%. Aarti, Gujarat Fluorochemicals and Atul left out as trough-distorted (as in the JUBLINGREA report)",
+        "× 0.699"
+       ],
+       [
+        "7. Growth vs the street",
+        "The brokers pay 28-35x FY28E EPS of ₹161-182; our Sep-28E EPS is ₹160.05. Fine's own trailing P/E sits +3.5% vs its five-year median: it did not de-rate with the sector",
+        "No adjustment (§7c); see sensitivities"
+       ],
+       [
+        "8. Peers",
+        "Used peers' median trailing P/E 32.6x; Fine 35.9x on trailing EPS (₹142.89)",
+        "Fine trades above the de-rated peers"
+       ],
+       [
+        "9. Returns",
+        "ROE 17-19% in FY25-26 (diluted by cash); {{F.roe.1|pct}} forecast for FY28E vs a 12.5% cost of equity",
+        "No premium added (§7c)"
+       ],
+       [
+        "10. Result (nearest half-turn)",
+        "32.1x × 0.699 = 22.4x",
+        "**22.5x Sep-28E EPS of ₹160.05**"
+       ],
+       [
+        "11. Bull / bear",
+        "Bull: the higher of the base and the own median (the sector move is negative, so the own 32x) on bull EPS. Bear: 25th-percentile forward P/E with the move (28.8x × 0.699)",
+        "32x / 20x"
+       ]
+      ],
+      "source": "Screener.in weekly prices and EPS to 30-Sep-2026; peers' weekly P/E from Screener.in scaled to the 30-Sep close; GAM estimates for FY27-29E EPS"
+     }
+    },
+    {
+     "callout": "**Why 22.5x and not the street's 28-35x.** Fine's own median (32.1x) was set while the whole specialty-chemicals sector traded at boom multiples. By 30-Sep-2026 the six usable peers sat 30% below their five-year medians; Fine had not moved (+3.5% vs its own median), so on the house rule it now looks expensive against its sector. The brokers' 35x assumes the SEZ and US plants start a new growth phase; that is the bull case (32x, the own median). The result is robust to the window: from 1-Apr-2022, which drops the low FY22 readings, the rule gives 22.5x as well."
+    },
+    {
+     "pair": [
+      {
+       "type": "line",
+       "title": "Forward P/E: median 32.1x since Apr-2021; 33.7x FY28E today",
+       "unit": "Price ÷ next full-year EPS (x)",
+       "x": [
+        "2021-04-16",
+        "2021-05-21",
+        "2021-06-25",
+        "2021-07-30",
+        "2021-09-03",
+        "2021-10-08",
+        "2021-11-12",
+        "2021-12-17",
+        "2022-01-21",
+        "2022-02-25",
+        "2022-04-01",
+        "2022-05-06",
+        "2022-06-10",
+        "2022-07-15",
+        "2022-08-19",
+        "2022-09-23",
+        "2022-10-28",
+        "2022-12-02",
+        "2023-01-06",
+        "2023-02-10",
+        "2023-03-17",
+        "2023-04-21",
+        "2023-05-26",
+        "2023-06-30",
+        "2023-08-04",
+        "2023-09-08",
+        "2023-10-13",
+        "2023-11-17",
+        "2023-12-22",
+        "2024-01-25",
+        "2024-03-02",
+        "2024-04-05",
+        "2024-05-10",
+        "2024-06-14",
+        "2024-07-19",
+        "2024-08-23",
+        "2024-09-27",
+        "2024-11-01",
+        "2024-12-06",
+        "2025-01-10",
+        "2025-02-14",
+        "2025-03-21",
+        "2025-04-25",
+        "2025-05-30",
+        "2025-07-04",
+        "2025-08-08",
+        "2025-09-12",
+        "2025-10-17",
+        "2025-11-21",
+        "2025-12-26",
+        "2026-02-01",
+        "2026-03-06",
+        "2026-04-10",
+        "2026-05-15",
+        "2026-06-19",
+        "2026-07-24",
+        "2026-08-28"
+       ],
+       "series": [
+        {
+         "name": "Forward P/E",
+         "values": [
+          12.4,
+          17.3,
+          14.4,
+          14.9,
+          15.2,
+          16.9,
+          16.4,
+          19.2,
+          18.7,
+          21.2,
+          29.8,
+          32.1,
+          35.4,
+          37.3,
+          45.7,
+          52.8,
+          47.3,
+          45.4,
+          41.5,
+          35.5,
+          30.8,
+          32.3,
+          33.4,
+          36.5,
+          34.4,
+          37.2,
+          36.6,
+          32,
+          34.4,
+          34.9,
+          32.3,
+          32,
+          32.4,
+          34.4,
+          37.9,
+          40.5,
+          38.9,
+          35.7,
+          37.6,
+          32.8,
+          28.8,
+          29.2,
+          27.3,
+          30.6,
+          34.4,
+          31.6,
+          31.3,
+          29.5,
+          29.7,
+          27.5,
+          27.2,
+          28,
+          30.6,
+          30.5,
+          34.8,
+          31.8,
+          34.8
+         ],
+         "fmt": "x",
+         "thin": true
+        }
+       ],
+       "labels": "last",
+       "yearTicks": true,
+       "yearStep": 1,
+       "lines": [
+        {
+         "v": 32.1,
+         "text": "Median 32.1x"
+        },
+        {
+         "v": 22.5,
+         "text": "Our multiple: 22.5x",
+         "color": "#cf8f1f"
+        }
+       ],
+       "source": "Screener.in weekly prices (house sampling); GAM estimates FY27-29E"
+      },
+      {
+       "type": "hbar",
+       "title": "Target and cross-checks vs the share price",
+       "unit": "₹ per share (base case)",
+       "x": [
+        "P/E (target)",
+        "EV/EBITDA",
+        "DCF (engine)",
+        "Street median target",
+        "Share price"
+       ],
+       "series": [
+        {
+         "name": "Value",
+         "values": [
+          3601,
+          4074,
+          2451,
+          6000,
+          5125
+         ],
+         "fmt": "inr"
+        }
+       ],
+       "labels": "all",
+       "highlight": "P/E (target)",
+       "source": "GAM Research"
+      }
+     ]
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Target price and cross-checks",
+      "head": [
+       "Method",
+       "Role",
+       "Basis",
+       "Multiple",
+       "Value / share (₹)",
+       "vs target",
+       "Bull (₹)",
+       "Bear (₹)"
+      ],
+      "rows": [
+       [
+        "**P/E**",
+        "**Target**",
+        "Sep-28E EPS ₹160.05",
+        "22.5x (bull 32x, bear 20x)",
+        "**{{dcf.blend.methods.0.value|num}}**",
+        "–",
+        "{{scen.bull.blend.methods.0.value|num}}",
+        "{{scen.bear.blend.methods.0.value|num}}"
+       ],
+       [
+        "EV/EBITDA",
+        "Cross-check",
+        "Sep-28E EBITDA ₹{{dcf.blend.methods.1.metric|num}} cr plus net cash",
+        "17x (bull 25x, bear 14.5x)",
+        "{{dcf.blend.methods.1.value|num}}",
+        "+13%",
+        "{{scen.bull.blend.methods.1.value|num}}",
+        "{{scen.bear.blend.methods.1.value|num}}"
+       ],
+       [
+        "DCF",
+        "Cross-check",
+        "15-year FCFF, Ke {{dcf.ke|n1}}%, g 5.5%",
+        "–",
+        "{{dcf.blend.methods.2.value|num}}",
+        "−32%",
+        "{{scen.bull.blend.methods.2.value|num}}",
+        "{{scen.bear.blend.methods.2.value|num}}"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**12-month target (rounded)**",
+         "",
+         "",
+         "",
+         "**{{dcf.tp|inr}}**",
+         "{{dcf.upside|chg}} vs CMP",
+         "{{scen.bull.tp|inr}}",
+         "{{scen.bear.tp|inr}}"
+        ]
+       }
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "callout": "**What the cross-checks tell us.** EV/EBITDA (17x Sep-28E EBITDA plus net cash: the stock's 24.8x median one-year-forward EV/EBITDA since Apr-2021, moved by the peers' −31.4% EV/EBITDA move) gives ₹4,074, +13% vs the target, because ₹1,300-1,500 cr of cash is a bigger share of value on an EV basis. The DCF gives only ₹2,451: with ~₹1,000 cr of capex over three years and a margin of ~19-20% in the long run, free cash flow is thin until the new plants fill. Today's price needs the SEZ and US plants to roughly double revenue within a decade at today's margins."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Views we did not put in the base (sensitivity rows only)",
+      "head": [
+       "View",
+       "What it changes",
+       "Value / share (₹)"
+      ],
+      "wide": [
+       0,
+       1
+      ],
+      "rows": [
+       [
+        "Window from 1-Apr-2022 (drops FY22 prices set on the FY23 spike EPS)",
+        "Own median 33.4x (every weekly close, 235 weeks) × the used peers' move over the same window (−32.1%) → 22.5x",
+        "3,600"
+       ],
+       [
+        "Last 12 months (since 1-Oct-2025)",
+        "Own median 30.4x × the used peers' 12-month move (−12.1%) → 26.5x",
+        "4,240"
+       ],
+       [
+        "Atul added back (marginal trough)",
+        "−30.4% → 22.5x",
+        "3,600"
+       ],
+       [
+        "All nine candidates (incl. trough-distorted Aarti, Fluorochem, Atul)",
+        "−29.8% → 22.5x",
+        "3,600"
+       ],
+       [
+        "Galaxy Surfactants alone (the only listed oleochemical-based ingredient maker)",
+        "−17.4% → 26.5x",
+        "4,240"
+       ],
+       [
+        "No sector move",
+        "Own median 32.1x → 32x",
+        "5,120"
+       ],
+       [
+        "Street P/E on our EPS",
+        "Motilal Oswal 28x and PL / Anand Rathi 35x on our Sep-28E EPS of ₹160.05",
+        "4,480 / 5,600"
+       ]
+      ],
+      "source": "GAM Research. Per PLAYBOOK §7c and the 1-Dec house decision, own windows, peer sub-sets and street multiples are shown, not added to the base multiple."
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Scenarios",
+      "head": [
+       "Scenario",
+       "Target",
+       "vs CMP",
+       "What has to happen"
+      ],
+      "wide": [
+       3
+      ],
+      "rows": [
+       [
+        "**Bull**",
+        "{{scen.bull.tp|inr}}",
+        "{{scen.bull.upside|chg}}",
+        "{{as.scenarios.bull.narrative}} Sep-28E EPS ₹187.40 at 32x (the own median, no sector de-rating)."
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**Base (GAM)**",
+         "{{dcf.tp|inr}}",
+         "{{dcf.upside|chg}}",
+         "Revenue {{F.sales.0|num}} / {{F.sales.1|num}} / {{F.sales.2|num}} cr; EBITDA margin {{F.ebitdaMargin.0|pct}} → {{F.ebitdaMargin.2|pct}}; 22.5x Sep-28E EPS of ₹160.05."
+        ]
+       },
+       [
+        "**Bear**",
+        "{{scen.bear.tp|inr}}",
+        "{{scen.bear.upside|chg}}",
+        "{{as.scenarios.bear.narrative}} Sep-28E EPS ₹129.10 at 20x (25th percentile, with the sector move)."
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "h": "The DCF cross-check in detail"
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "DCF summary",
+      "head": [
+       "",
+       "₹ crore / ₹ per share"
+      ],
+      "rows": [
+       [
+        "Present value of 15 years of free cash flow",
+        "{{dcf.pvExplicit|num}}"
+       ],
+       [
+        "Present value of terminal value",
+        "{{dcf.pvTv|num}}"
+       ],
+       [
+        "Enterprise value",
+        "{{dcf.ev|num}}"
+       ],
+       [
+        "Net cash at Mar-27",
+        "{{dcf.netCash|num}}"
+       ],
+       [
+        "Equity value",
+        "{{dcf.equity|num}}"
+       ],
+       [
+        "Value per share (Mar-27)",
+        "{{dcf.perShare|n1}}"
+       ],
+       {
+        "hl": true,
+        "cells": [
+         "**12-month DCF value (rolled forward 6 months at Ke)**",
+         "**₹{{dcf.blend.methods.2.value|num}}**"
+        ]
+       },
+       [
+        "Terminal value share of EV",
+        "{{dcf.tvShare|pct}}"
+       ]
+      ],
+      "source": "GAM Research. Net cash, so the cost of equity (beta 1.0) is also the WACC."
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "DCF value sensitivity (₹): cost of equity down the side, terminal growth across",
+      "grid": "dcf.sens.grid",
+      "rowsRef": "dcf.sens.waccs",
+      "colsRef": "dcf.sens.gs",
+      "corner": "Ke / g",
+      "source": "GAM Research (engine, values rounded to ₹10)"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Listed specialty-chemicals peers at the 30-Sep-2026 close",
+      "head": [
+       "Company",
+       "Market value (₹ cr)",
+       "FY26 revenue (₹ cr)",
+       "EBITDA margin",
+       "P/E (x)",
+       "vs 5-yr median",
+       "EV/EBITDA (x)",
+       "EV/EBITDA vs median",
+       "ROE"
+      ],
+      "rows": [
+       [
+        "**Fine Organic**",
+        "15,712",
+        "2,366",
+        "20.3%",
+        "35.9",
+        "+3%",
+        "22.7",
+        "+3%",
+        "16.8%"
+       ],
+       [
+        "SRF",
+        "73,291",
+        "15,787",
+        "21.6%",
+        "32.7",
+        "−30%",
+        "19.8",
+        "−26%",
+        "13.8%"
+       ],
+       [
+        "Navin Fluorine",
+        "42,310",
+        "3,314",
+        "32.6%",
+        "53.2",
+        "−25%",
+        "32.9",
+        "−19%",
+        "20.1%"
+       ],
+       [
+        "PI Industries",
+        "35,036",
+        "6,714",
+        "25.8%",
+        "32.4",
+        "−14%",
+        "18.1",
+        "−32%",
+        "12.4%"
+       ],
+       [
+        "Aarti Industries (excluded)",
+        "17,258",
+        "8,286",
+        "14.1%",
+        "33.1",
+        "−19%",
+        "16.0",
+        "−16%",
+        "7.2%"
+       ],
+       [
+        "Deepak Nitrite",
+        "20,860",
+        "7,887",
+        "12.5%",
+        "26.3",
+        "−30%",
+        "16.1",
+        "−30%",
+        "9.8%"
+       ],
+       [
+        "Atul (excluded)",
+        "17,416",
+        "6,274",
+        "16.5%",
+        "21.9",
+        "−46%",
+        "12.5",
+        "−48%",
+        "11.7%"
+       ],
+       [
+        "Vinati Organics",
+        "12,102",
+        "2,227",
+        "29.4%",
+        "27.0",
+        "−45%",
+        "16.9",
+        "−48%",
+        "14.9%"
+       ],
+       [
+        "Clean Science",
+        "8,439",
+        "957",
+        "37.2%",
+        "36.2",
+        "−35%",
+        "21.5",
+        "−42%",
+        "15.3%"
+       ],
+       [
+        "Gujarat Fluorochemicals (excluded)",
+        "48,392",
+        "4,996",
+        "24%",
+        "78.4",
+        "+41%",
+        "36.2",
+        "+27%",
+        "7.6%"
+       ],
+       [
+        "Galaxy Surfactants (sensitivity)",
+        "8,272",
+        "5,245",
+        "8.9%",
+        "22.8",
+        "−17%",
+        "13.4",
+        "−23%",
+        "10.5%"
+       ]
+      ],
+      "source": "Screener.in; trailing multiples scaled to the 30-Sep-2026 close; medians from 30-Sep-2021. Sector move (six used peers): P/E −30.1%, EV/EBITDA −31.4%."
+     }
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "nav": "Risks & honest summary",
+   "kicker": "Summary",
+   "title": "Our honest summary: a well-run franchise in a growth pause, priced as if the pause were over; SELL on the house rule",
+   "blocks": [
+    {
+     "callout": "**What you are buying:** India's pioneer and largest maker of oleochemical food and polymer additives, with 950+ customers, no debt, ~₹1,500 cr of cash and a 50-year record. You are also buying flat volumes until the SEZ starts (late FY28 at best), a margin that has swung from 19% to 27% with vegetable-oil prices, three overseas projects run by a small family team, high family pay and a related-party acquisition."
+    },
+    {
+     "callout": "**What you are paying:** 33.5x our FY27E and 33.7x FY28E EPS, close to the stock's own five-year median, while the specialty-chemicals sector trades 30% below its own. The house rule (32.1x own median × the −30.1% sector move = 22.5x Sep-28E EPS of ₹160.05) gives {{dcf.tp|inr}}, below every broker (₹4,510-6,357; median ₹6,000). Even at Motilal Oswal's 28x our EPS gives ~₹4,480; the DCF gives ₹2,451. Our ratings follow the upside to our 12−month target: BUY at +15% or more, HOLD between −5% and +15%, SELL below −5%."
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What would make us more positive",
+      "head": [
+       "Trigger",
+       "Likelihood",
+       "What we watch"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "SEZ capex visible and on time",
+        "Medium",
+        "CWIP and capex in the Sep-2026 and Mar-2027 balance sheets; any firm start date"
+       ],
+       [
+        "Margin holding above 22% as prices normalise",
+        "Low-medium",
+        "Each 1pp of EBITDA margin in FY28-29E is worth ~₹169 a share at 22.5x"
+       ],
+       [
+        "US plant cost and phasing announced with a clear return case",
+        "Medium",
+        "Management promised a figure \"within next quarter\" (May-2026)"
+       ],
+       [
+        "Sector re-rating",
+        "Low-medium",
+        "At the own median (32x, no de-rating) the base EPS gives ~₹5,120"
+       ],
+       [
+        "The share price itself",
+        "–",
+        "On a {{dcf.tp|inr}} target the rule gives BUY below ~₹3,130, HOLD up to ~₹3,790 and SELL above"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "What could make it worse",
+      "head": [
+       "Risk",
+       "Likelihood",
+       "Impact"
+      ],
+      "wide": [
+       2
+      ],
+      "rows": [
+       [
+        "Vegetable-oil prices fall and Q1's realisation gains reverse",
+        "Medium",
+        "FY24 showed revenue can fall 30% in a year when prices normalise; bear case margin ~19-20%"
+       ],
+       [
+        "SEZ delayed into FY29 or slow to fill",
+        "Medium",
+        "Bear case: Sep-28E EPS ₹129.10, target {{scen.bear.tp|inr}}"
+       ],
+       [
+        "US plant: large capex, no US operating experience",
+        "Medium",
+        "Cash and returns diluted for years; management itself expects \"initial hiccups\""
+       ],
+       [
+        "Related-party and pay decisions",
+        "Low-medium",
+        "Oleofine stake partly from a promoter company; executive pay rising faster than profit"
+       ],
+       [
+        "Liquidity",
+        "Medium",
+        "75% promoter holding, ~11% with mutual funds: sharp moves on small flows"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    },
+    {
+     "callout": "**How we would act:** SELL at ₹5,125 with a {{dcf.tp|inr}} target. We like the business and the balance sheet, and Fine has been honest about the pause. But on the house rule the stock prices in growth that only starts in FY29, at a multiple the rest of the sector no longer gets. We would turn more positive on visible SEZ progress plus a price nearer ₹3,130, or if the sector re-rates; we would turn more negative if Q1's margin proves to be a price spike, as FY23's did."
+    }
+   ]
+  },
+  {
+   "id": "statements",
+   "nav": "Annotated financials",
+   "kicker": "Appendix",
+   "title": "Annotated financials",
+   "blocks": [
+    {
+     "statement": {
+      "title": "Profit & loss, FY20–FY29E",
+      "rows": [
+       {
+        "key": "sales",
+        "name": "Revenue",
+        "flag": {
+         "type": "pct",
+         "th": 15
+        },
+        "hl": true
+       },
+       {
+        "key": "ebitda",
+        "name": "EBITDA",
+        "hl": true
+       },
+       {
+        "key": "ebitdaMargin",
+        "name": "EBITDA margin %",
+        "fmt": "pct",
+        "flag": {
+         "type": "bps",
+         "th": 300
+        }
+       },
+       {
+        "key": "dep",
+        "name": "Depreciation",
+        "flag": {
+         "type": "pct",
+         "th": 30
+        }
+       },
+       {
+        "key": "otherIncome",
+        "name": "Other income"
+       },
+       {
+        "key": "pbt",
+        "name": "Profit before tax"
+       },
+       {
+        "key": "pat",
+        "name": "Net profit",
+        "hl": true,
+        "flag": {
+         "type": "pct",
+         "th": 15
+        }
+       },
+       {
+        "key": "eps",
+        "name": "EPS (₹)",
+        "fmt": "n2"
+       },
+       {
+        "key": "cfo",
+        "name": "Cash from operations"
+       },
+       {
+        "key": "capex",
+        "name": "Capex"
+       }
+      ]
+     }
+    },
+    {
+     "statement": {
+      "quarterly": true,
+      "title": "Quarterly P&L",
+      "rows": [
+       {
+        "key": "sales",
+        "name": "Revenue",
+        "yoy": true,
+        "flag": {
+         "type": "pct",
+         "th": 10
+        },
+        "hl": true
+       },
+       {
+        "key": "ebitda",
+        "name": "EBITDA"
+       },
+       {
+        "key": "opm",
+        "name": "EBITDA margin %",
+        "fmt": "pct0"
+       },
+       {
+        "key": "otherIncome",
+        "name": "Other income"
+       },
+       {
+        "key": "dep",
+        "name": "Depreciation"
+       },
+       {
+        "key": "pat",
+        "name": "Net profit",
+        "hl": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "glossary",
+   "nav": "Glossary",
+   "kicker": "Glossary",
+   "title": "Glossary",
+   "blocks": [
+    {
+     "exhibit": {
+      "type": "table",
+      "title": "Terms used in this report",
+      "head": [
+       "Term",
+       "Meaning"
+      ],
+      "wide": [
+       1
+      ],
+      "rows": [
+       [
+        "Oleochemicals",
+        "Chemicals made from vegetable oils and animal fats (fatty acids, alcohols, esters) instead of crude oil"
+       ],
+       [
+        "Emulsifier",
+        "An additive that keeps oil and water mixed, e.g. in bread, margarine, chocolate and creams"
+       ],
+       [
+        "Slip / anti-block / anti-fog additives",
+        "Polymer additives that let plastic film slide and open easily, stop layers sticking, and keep film clear of water droplets"
+       ],
+       [
+        "SEZ / JNPA",
+        "Special Economic Zone (export-oriented, with tax and duty benefits) at the Jawaharlal Nehru Port Authority near Mumbai"
+       ],
+       [
+        "JV / equity method",
+        "Joint venture; Fine books only its share of the JV's profit or loss, not its revenue"
+       ],
+       [
+        "EBITDA margin",
+        "Operating profit before depreciation, interest, tax and other income, as a share of revenue"
+       ],
+       [
+        "Trough year",
+        "House rule: a year whose EPS is a loss or below half the highest EPS of the previous three years; left out of the own-multiple median"
+       ],
+       [
+        "Forward P/E / Sep-28E",
+        "Share price ÷ next full fiscal year's EPS; Sep-28E = half FY28E plus half FY29E"
+       ],
+       [
+        "Sector move",
+        "The median of the peers' trailing P/E at the 30-Sep-2026 close against their own five-year medians"
+       ],
+       [
+        "DCF / FCFF / WACC",
+        "Discounted cash flow; free cash flow to the firm; weighted average cost of capital"
+       ]
+      ],
+      "source": "GAM Research"
+     }
+    }
+   ]
+  }
+ ],
+ "statementNotes": {
+  "sales@FY22": "+66%: Patalganga phase 2 in use and higher oil-linked prices.",
+  "sales@FY23": "+61%: post-Covid shortages at Western rivals; Fine had stocked raw materials (chairman: \"not a normal year\").",
+  "ebitdaMargin@FY23": "27.4%: the peak; management calls 18-20% sustainable.",
+  "sales@FY24": "−30%: prices normalised; volumes capped by full plants.",
+  "pat@FY24": "−33% from the FY23 peak, but EPS (₹134) stayed above half of FY23 (₹202), so not a trough year under the house rule.",
+  "otherIncome@FY26": "₹124 cr on Screener includes the ₹7 cr insurance exceptional; company other income ₹116.7 cr (interest ₹84.9 cr, exchange gains ₹28.0 cr).",
+  "dep@FY26": "₹18 cr in Q4 after new leases and capitalised R&D, office and warehouses.",
+  "capex@FY26": "₹142 cr: R&D, warehouses, office and the start of SEZ spending.",
+  "sales@FY27E": "Price-led: Q1FY27 +18% on higher realisations; volumes flat until the SEZ.",
+  "sales@FY29E": "First full year of the JNPA SEZ plant (phase 1), at low utilisation.",
+  "capex@FY27E": "Mostly SEZ phase 1 (₹700-750 cr over FY27-28); no US plant.",
+  "sales@Q1FY27": "+18% YoY: exports +26%, domestic +7% (MOSL); realisations up with vegetable-oil prices.",
+  "opm@Q1FY27": "25%: gross margin 45.4%, above management's 18-20% EBITDA range.",
+  "otherIncome@Q1FY26": "Includes the ₹7 cr Badlapur business-interruption insurance receipt (exceptional)."
+ }
+}

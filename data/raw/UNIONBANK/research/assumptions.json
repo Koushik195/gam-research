@@ -1,0 +1,197 @@
+{
+ "asOf": "2026-10-21",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Union Bank of India (consolidated: the bank + Union Asset Management, Union Bank of India (UK), UBI Services and other 100% subsidiaries; Star Union Dai-ichi Life 25.1%, ASREC 27.3% and Andhra Pradesh Grameena Bank 35% as associates/JVs) on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis. No bank layout in the engine (mapping note at the top of tools/authoring/FEDERALBNK.ctx.js, followed here): 'AUM' = consolidated net advances; Screener 'Revenue' = interest earned (loans + investments + inter-bank), so 'yield on AUM' = interest earned ÷ average advances; funding = deposits + borrowings (balancing item); Screener 'Other Income' (fees, treasury, recoveries, interest on tax refunds) is forecast in otherIncome, not feeIncome. Sources: Q4FY26 (23-Apr-2026) and Q1FY27 (15-Jul-2026) investor presentations, Q1FY27 call (15-Jul-2026), Aug-2026 roadshow presentation (consolidated statements FY24-FY26), Screener.in (consolidated), PL and HSIE notes (Jul-2026).",
+ "history": {
+  "_why": "aum = consolidated net advances at March from the Aug-2026 roadshow presentation p.20 (US$ mn at ₹94.6626/US$ × 9.46626 → ₹ crore; ±₹5 cr from rounding): FY24 92,336, FY25 101,067, FY26 111,680 US$ mn. provisions = consolidated provisions and contingencies excluding tax, same source p.19 (US$ 720 / 822 / 468 mn); the standalone ₹ figures in the Q4FY26 deck p.12 (FY25 13,103 − 5,492 tax = 7,611; FY26 9,922 − 5,484 = 4,438) convert within ₹5 cr. FY26 opex then = Screener Expenses 33,434 − 4,430 + depreciation 1,204 = 30,208, which ties to the roadshow's consolidated operating expenses (US$3,191 mn = ₹30,207 cr). Years before FY24 are not entered (annual reports not read: gap), so history ratios start in FY25.",
+  "aum": {
+   "FY24": 874076,
+   "FY25": 956725,
+   "FY26": 1057192
+  },
+  "provisions": {
+   "FY24": 6816,
+   "FY25": 7781,
+   "FY26": 4430
+  },
+  "feeIncome": {
+   "FY16": 0,
+   "FY17": 0,
+   "FY18": 0,
+   "FY19": 0,
+   "FY20": 0,
+   "FY21": 0,
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 0,
+   "FY25": 0,
+   "FY26": 0
+  },
+  "_feeIncomeWhy": "Zero by design: a bank's fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned."
+ },
+ "aumGrowth": [
+  16,
+  14,
+  13
+ ],
+ "_aumGrowthWhy": "Management guides credit growth at 'industry plus 1%' (Q1FY27 call; ~12-13% on PL's call notes) with deposits trailing by ~2 points and the CD ratio (86%) near its ceiling ('We will not go much beyond that'). Q1FY27 gross advances +12.5% YoY; consolidated net advances +10.5% in FY26. PL models 10.5% loan CAGR FY26-28E, MOFSL 11.8%. We take 12% a year: guidance, held back by deposit growth of 3.5% YoY in Q1.",
+ "yieldOnAum": [
+  10.2,
+  10.1,
+  10.1
+ ],
+ "_yieldOnAumWhy": "Interest earned (incl. investments) ÷ average consolidated advances: 11.75% FY25, 10.61% FY26, ~10.3% annualised in Q1FY27 (₹27,427 cr ÷ ~₹10.66 lakh cr). Falls further as the 2025-26 repo cuts finish repricing (yield on advances 8.50% → 7.90% Q1FY26 → Q1FY27) and investments shrink relative to loans (CD ratio 79% → 86%). Management expects the yield on advances to 'bottom out'.",
+ "costOfFunds": [
+  4.9,
+  4.85,
+  4.85
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 5.18% FY25, 5.09% FY26, ~5.0% annualised in Q1FY27. Cost of deposits fell 5.53% → 5.05% (Q1FY26 → Q1FY27) as ~₹18-20,000 cr of bulk deposits ran off; costly Tier 2 bonds (8.7% blended) are being called. More FCNR and borrowings at the margin limit the fall.",
+ "opexPct": [
+  2.72,
+  2.68,
+  2.66
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average advances: 2.86% FY25, 3.00% FY26 (₹30,208 cr consolidated; FY26 standalone opex +5.9% included pension/gratuity actuarial charges), Q1FY27 standalone opex −0.8% YoY (cost-to-income 45.3%). Opex grows ~7-11% a year vs advances 12%; the next wage settlement (from Nov-2027) is a cost risk in FY28-29E.",
+ "creditCost": [
+  0.46,
+  0.68,
+  0.55
+ ],
+ "_creditCostWhy": "Provisions (excl. tax) ÷ average advances: 0.85% FY25, 0.44% FY26 (incl. ₹700 cr one-time standard-asset buffer), ~0.37% annualised in Q1FY27 (₹979 cr incl. ₹100 cr buffer). Underlying ~0.45-0.55% (HSIE: ~51bp FY27). On top we put the ~₹6,000 cr expected-credit-loss (ECL) shortfall management flagged for the 1-Apr-2027 transition (total ~₹11,300 cr; ~₹5,500 cr already held) through the P&L over FY27-28E: ~₹3,400 cr in FY27E, ~₹2,600 cr in FY28E. Management may instead phase it or take it to reserves: either way book value ends up about the same.",
+ "taxRate": [
+  24.5,
+  24.5,
+  24.5
+ ],
+ "_taxRateWhy": "FY26 standalone tax 22.7% of PBT (5,484 ÷ 24,181), helped by interest and adjustments on tax refunds; Q1FY27 24.1%. Statutory 25.17%; we take 24.5%.",
+ "payout": [
+  20,
+  20,
+  20
+ ],
+ "_payoutWhy": "DPS ₹5.0 on FY26 EPS ₹25.45 (Screener) = 19.6%; Screener payout 20% FY24-FY26.",
+ "minorityPct": 0,
+ "otherIncome": [
+  21500,
+  23100,
+  24900
+ ],
+ "_otherIncomeWhy": "Consolidated other income ₹21,601 cr FY26 (standalone ₹19,435 cr: fees ₹9,743, treasury ₹4,028, recoveries from written-off loans ₹3,997, interest on income-tax refunds ₹1,622), Q1FY27 ₹5,233 cr (×4 ≈ ₹20,900 cr; fee +45% YoY incl. PSLC, treasury −55%). FY27E ₹21,500 cr (fees +10%, treasury and tax-refund interest lower) rising ~7-8% a year, plus the share of associates (Star Union Dai-ichi Life etc., ₹650 cr FY26) grossed up for tax (~₹800-900 cr) because the engine has no associates line.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "The board-approved FY27 plan has ₹3,000 cr of equity (and ₹5,000 cr AT1) but nothing was launched by 30-Sep-2026 and CET1 is 16.4%; the Government already sits at 74.76%, so MPS needs no issue. We assume none (an issue near book would barely move book per share).",
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.1,
+  "erp": 6,
+  "g": 8,
+  "sustainableRoe": 14,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.1 × 6% = 13.1% (house rf and ERP; beta 1.1 as in the other PSU-bank reports: Government control and a cyclical, levered balance sheet). sustainableRoe 14%: Union earned 15-16% in FY24-FY26 helped by recoveries from written-off loans and treasury gains; with credit cost normalising and ECL, ~14% is a fair long-run level (FY28-29E 13-14%). g 8% long-run book growth. Residual income fades ROE to 14% over 8 years, payout to 30%, terminal growth 6%.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.65,
+      "bull": 0.8,
+      "bear": 0.65
+     },
+     "why": "Own share-issue-neutral forward P/B median since Apr-2021 × the PSU-bank set's move (SBIN.psuset.js, excluding Union itself); derivation in UNIONBANK.ctx.js."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 3.5,
+      "bull": 5,
+      "bear": 3.5
+     },
+     "why": "Own forward P/E median since Apr-2021 (realised EPS) × the set's P/E move; a cross-check only."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(14% − 8%) ÷ (13.1% − 8%) on Sep-27E book."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "ROE fading to 14% over 8 years, Ke 13.1%."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.1,
+   "cofDelta": -0.05,
+   "creditCostDelta": -0.2,
+   "sustainableRoe": 15.5,
+   "narrative": "Deposits recover (CASA + retail term deposits, FCNR), loans grow 14%, NIM improves as management hopes, the ECL top-up is smaller than feared and recoveries stay strong; long-run ROE 15.5%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -3,
+   "yieldDelta": -0.15,
+   "cofDelta": 0.1,
+   "creditCostDelta": 0.3,
+   "sustainableRoe": 12,
+   "narrative": "Deposit squeeze caps loans at 9% and lifts funding costs 10bp, yields fall 15bp, MSME and farm-loan stress (Maharashtra waiver) lifts credit cost by 30bp; long-run ROE 12%."
+  }
+ },
+ "_q2Why_aumGrowth": "Q2FY27: global gross advances +18.5% YoY (+5.4% QoQ), domestic +17.4%; RAM +14.7% with MSME +22%; management now guides growth \"as per system credit growth\" (~19%, call 19-Oct-2026), up from \"industry plus 1%\" at ~12-13%. H1 consolidated net advances already ~+7% on Mar-26. Deposits (+6.9% YoY) still lag, global CD ratio 88%: FCNR (US$2.25 bn), infra bonds and refinance fund the gap. We take 16% for FY27E (was 12%), 14% / 13% for FY28-29E, below system because deposits cannot keep up.",
+ "_q2Why_opexPct": "H1FY27 consolidated opex ~₹15,100 cr (Screener expenses less provisions) = ~2.76% of average advances annualised; standalone cost-to-income 46.1% in H1 (49.9% H1FY26). Faster loan growth spreads the cost base: we lower opex/avg advances by 6-7 bp a year, so rupee opex is broadly unchanged (FY27E ~₹31,000 cr).",
+ "_q2Why_creditCost": "Q2FY27 standalone provisions ex-tax ₹700 cr (credit cost 0.21%, incl. ₹200 cr ECL buffer); H1 ₹1,679 cr (0.29%). Slippage ratio 0.72%, SMA above ₹5 cr at a post-merger low. ECL: management now puts the transition impact at ~₹5,500 cr, of which ₹1,000 cr is already held as an additional buffer (₹700 / 100 / 200 cr in Q4FY26-Q2FY27), so ~₹4,500 cr remains (initiation: ~₹6,000 cr). FY27E: underlying ~0.35% in H2 plus ~₹1,500 cr further buffer = 0.46% (was 0.80%); FY28E: ~0.45% recurring (Stage 2 provisioning under ECL) plus the remaining ~₹3,000 cr = 0.68% (was 0.70%); FY29E 0.55% unchanged.",
+ "_q2Why_otherIncome": "H1FY27 consolidated other income ₹10,327 cr (Q2 ₹5,094 cr): fees +6.6% YoY, treasury −35% (−46% H1) as bond yields rose with the RBI hikes, recoveries from written-off accounts ₹740 cr (target ~₹3,000 cr for FY27). Run-rate ~₹20,700 cr plus the associates gross-up (~₹850 cr): FY27E ₹21,500 cr (was ₹22,300 cr), then +7-8% a year.",
+ "_q2Why_unchanged": "Cost of funds unchanged: cost of deposits fell to 5.01% but FCNR, bulk deposits and bonds fund the growth. Tax 24.5%, payout 20%, valuation method and multiples unchanged.",
+ "_q2Why_yieldOnAum": "H1FY27 consolidated interest earned ÷ average advances ~10.2% (Q2 ~10.25% annualised); domestic yield on advances held at 7.90% and NIM rose to 2.86% (2.80% Q1). The RBI has started hiking and 53-55% of loans are repo-linked, which lifts loan yields from Q3; a shrinking investment share (domestic CD ratio 84%) offsets part. +5 bp a year (was 10.15/10.05/10.05%)."
+}

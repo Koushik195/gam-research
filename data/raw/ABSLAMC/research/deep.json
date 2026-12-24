@@ -1,0 +1,137 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "amc": [
+   "HDFCAMC",
+   "NAM-INDIA",
+   "UTIAMC"
+  ],
+  "capMkt": [
+   "CDSL",
+   "BSE",
+   "MCX",
+   "CAMS",
+   "KFINTECH"
+  ],
+  "listedRecent": [
+   "ICICIAMC",
+   "CRAMC"
+  ],
+  "note": "Base = the AMC set at the top of HDFCAMC.ctx.js without ABSLAMC (HDFCAMC, NAM-INDIA, UTIAMC), with HDFCAMC's blank Screener P/E weeks rebuilt as in NAM-INDIA.ctx2.js. ABSLAMC listed 11-Oct-2021: recently-listed rule, own window from 11-Apr-2022 (IPO months skipped) and the peers' move over the same window; the five-year move is a sensitivity row. Capital-market set (544467.ctx.js) and the set without HDFCAMC are sensitivity rows. ICICIAMC (Dec-2025) and CRAMC (Oct-2025) listed too recently. Reasons at the top of ABSLAMC.ctx.js."
+ },
+ "street": {
+  "title": "Street view: three dated targets, ₹925-1,290 (median ₹1,200); MOSL Buy on 42x FY28E core EPS, Emkay Add on a DCF",
+  "text": "We found three brokers with a dated target standing on 30-Sep-2026, two set after the Q1FY27 results (21-Jul-2026), when the stock fell to ~₹1,043. MOSL kept Buy at ₹1,290 (42x FY28E core EPS); Emkay kept Add and cut its target 4% to ₹1,200 (DCF; ~29x FY28E EPS), on higher ESOP costs. Centrum's ₹925 Buy (20x FY28E EPS) dates from January 2026, before the stock's re-rating, and is shown for completeness. BOB Capital Markets published a Q1FY27 result review on 21-Jul-2026 that we could not download. Coverage is thinner than for HDFC AMC or Nippon.",
+  "methodText": "The brokers whose method we could read use **P/E on FY28E earnings** or a DCF: MOSL 42x FY28E **core** EPS (profit before treasury income; 21-Jul-2026), Centrum 20x FY28E reported EPS (22-Jan-2026), and Emkay a DCF (12% cost of equity, 5% terminal growth) that it states implies 28.7x FY28E EPS (22-Jul-2026). Following the AMC set's published practice (HDFC AMC, Nippon Life India AMC) and the house forward median, which is built on reported EPS, we value on reported EPS and show core P/E as a sensitivity row.",
+  "streetMultTxt": "42x FY28E core EPS (MOSL), ~29x FY28E EPS implied by Emkay's DCF and 20x FY28E EPS (Centrum, January)",
+  "brokers": [
+   {
+    "broker": "MOSL",
+    "rating": "Buy",
+    "tp": 1290,
+    "date": "2026-07-21",
+    "method": "Core P/E",
+    "multiple": "42x",
+    "on": "FY28E core",
+    "thesis": "Core performance in line; 21% PAT beat on other income; flagship performance and bank empanelments to drive flows; EPS raised 4-5%",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/f5b77b36_ABSLAMC-20260721-MOFSL-RU-PG012.pdf",
+    "published": "2026-07-21"
+   },
+   {
+    "broker": "Emkay",
+    "rating": "Add",
+    "tp": 1200,
+    "date": "2026-07-22",
+    "method": "DCF",
+    "multiple": "~29x implied",
+    "on": "FY28E",
+    "thesis": "\"Yields improve; costs elevate\": ESOP costs cut margins; PAT cut 2-3%; target from ₹1,250 (Jun-27 basis)",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/1a45653a_ABSLAMC%20Q1FY27%20Result%20Update_Others.pdf",
+    "published": "2026-07-22"
+   },
+   {
+    "broker": "Centrum",
+    "rating": "Buy",
+    "tp": 925,
+    "date": "2026-01-22",
+    "method": "P/E",
+    "multiple": "20x",
+    "on": "FY28E",
+    "thesis": "Upgrade from Neutral on valuation comfort; share erosion moderating (pre-Q4FY26 note)",
+    "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-01/17691538000.65871700.pdf",
+    "published": "2026-01-22",
+    "low": true
+   },
+   {
+    "broker": "BOB Capital Markets",
+    "rating": "n.l.",
+    "tp": null,
+    "date": "2026-07-21",
+    "method": "n.d.",
+    "thesis": "Q1FY27 result review (PDF did not download: connection reset twice)",
+    "src": "https://www.barodaetrade.com/Reports/AdityaBirlaSunLifeAMC-Q1FY27ResultReview21Jul26-Research.pdf",
+    "published": "2026-07-21",
+    "low": true
+   }
+  ],
+  "estimates": [
+   {
+    "broker": "MOSL (21-Jul-2026)",
+    "FY27E": {
+     "rev": 1984,
+     "ebitda": 1142,
+     "pat": 1146,
+     "eps": 39.8,
+     "core": 28.1
+    },
+    "FY28E": {
+     "rev": 2230,
+     "ebitda": 1251,
+     "pat": 1283,
+     "eps": 44.5,
+     "core": 30.7
+    },
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/f5b77b36_ABSLAMC-20260721-MOFSL-RU-PG012.pdf",
+    "published": "2026-07-21"
+   },
+   {
+    "broker": "Emkay (22-Jul-2026)",
+    "FY27E": {
+     "rev": 2025,
+     "pat": 1114,
+     "eps": 38.5
+    },
+    "FY28E": {
+     "rev": 2247,
+     "pat": 1208,
+     "eps": 41.7
+    },
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/1a45653a_ABSLAMC%20Q1FY27%20Result%20Update_Others.pdf",
+    "published": "2026-07-22"
+   }
+  ]
+ },
+ "critiques": [
+  "ABSL is the industry's steadiest share-loser: QAAUM share 6.89% (Jun-2023) to 5.35% (Mar-2026) and 5.14% (Jun-2026); MF QAAUM grew 6% in the year to Jun-2026 against the industry's 15%.",
+  "The headline AUM is flattered by low-fee mandates: total QAAUM ₹6,279 bn (+42%) includes ₹1,898 bn of ESIC and EPFO mandates that management says earn \"very marginal\" revenue.",
+  "SIP is slipping: June-2026 SIP flows ₹10.85 bn, ~10% below March; contributing accounts 4.03 mn from 4.05 mn; new SIP registrations fell (deck, MOSL).",
+  "Costs rose faster than revenue in Q1: employee cost +26% YoY on a new ESOP plan (~₹10 cr a quarter from Jan-2026); EBITDA margin 55.6% vs 59.5% a year earlier.",
+  "Treasury income is ~17-26% of profit before tax (FY26-29E) and swings with markets (−₹32.9 cr in Q4FY26, ₹162.4 cr in Q1FY27); MOSL's Q1 \"beat\" was entirely other income, and its FY28E other income (₹527 cr) is far above ours."
+ ],
+ "gaps": [
+  "BOB Capital Markets' 21-Jul-2026 Q1FY27 result review did not download (connection reset twice, curl and fetch): target and method unknown.",
+  "No other dated broker notes found to 30-Sep-2026 (Kotak, JM, ICICI Securities, Nuvama, PL, Elara, Axis searched); an aggregator page cited a S&P Global consensus of 14 analysts, which we could not verify, so it is not used.",
+  "Quarterly QAAUM for Q2-Q3 FY26 is derived from MOSL revenue and yields (our arithmetic); the decks we read show only Q1FY26, Q4FY26 and Q1FY27.",
+  "Market share by quarter between Jun-2023 and Mar-2026 is not in the documents we read (Nippon's analyst-day deck gives Jun-23, Mar-26 and Jun-26 for the top ten).",
+  "Named non-promoter holders above 1% at Jun-2026: not found in the documents we read; we show categories.",
+  "Fund-by-fund performance: management says flagship performance improved; we have not verified it.",
+  "Revenue earned on the ESIC and EPFO mandates is not disclosed (\"very marginal\", call)."
+ ],
+ "conflicts": [
+  "Q1FY27 PAT: ₹309.5 cr consolidated (deck ₹3,095 m; Screener ₹309 cr) vs ~₹311 cr standalone in press reports; we use consolidated.",
+  "Screener's annual revenue lumps treasury income into sales (FY26 ₹2,056 cr) while the accounts show ₹1,845.0 cr; we restore the reported split (ABSLAMC.patch.js).",
+  "Yield: 43.3 bps in Q1FY27 on revenue / MF QAAUM (MOSL, Emkay 43.4 bps) vs MOSL's \"MF yield\" of ~38.7-40.3 bps on management fees only; we use revenue / QAAUM throughout.",
+  "Total AUM: ₹6,279 bn QAAUM (incl. ₹1,898 bn of mandates) vs ₹10.7 trillion closing AUM after the EPFO mandate (~₹6.08 trillion); the model uses MF AUM only.",
+  "Investments: ₹3,946 cr at Mar-2026 on Screener vs ₹4,085 cr of cash and investments in the model and ₹4,196 cr in MOSL's table; we use Screener's cash plus investments."
+ ]
+}

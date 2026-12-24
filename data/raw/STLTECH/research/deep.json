@@ -1,0 +1,205 @@
+{
+ "asOf": "2026-09-30",
+ "industry": {
+  "text": "Optical fibre is drawn from glass preforms (measured in fibre-km) and bundled into cable; connectivity products (pre-terminated trunks, MPO/MMC assemblies, FTTH kits) sit on top. Demand used to follow telecom capex (FTTH, 4G/5G backhaul, BharatNet, US BEAD) and China, so prices and margins swung: STL's EBITDA margin was 21-23% in FY18-20 and 10-13% in FY22-26 (Screener). AI data centres add a new buyer: fibre per rack rises from ~1,000 (legacy) to ~64,000 (Vera Rubin) on management's figures (3-Sep-2026 meet) and hyperscalers sign multi-year supply contracts (STL US$1.1 bn; HFCL US$1.1 bn, Mar-2026). Supply responds: Prysmian, Corning and Chinese makers are adding capacity.",
+  "src": "company.json srcs meet, q1call, icra"
+ },
+ "peers": {
+  "_rule": "Matches the telecom-equipment / optical-fibre set at the top of tools/authoring/HFCL.ctx.js (published 4-Dec-2026; TEJASNET matched it): natural set TEJASNET, HFCL, AKSHOPTFBR, ITI, VINDHYATEL, BIRLACABLE (STLTECH itself excluded); usable: VINDHYATEL only, so widened (thin-peer rule) to the cable makers brokers group the fibre names with: POLYCAB, KEI, FINCABLES. FINCABLES is read from research/screener-consolidated.json (its screener.json is now standalone; FINCABLES note in WORK-SPLIT, 10-Dec). Our own window is the turnaround window (since 1-Apr-2026), so the base sector move is the four names' EV/EBITDA at the 30-Sep-2026 close vs their medians over the same window (PLAYBOOK §7c: own window shorter than five years pairs with the same-window move). Five-year and 12-month moves, HFCL included and P/E moves are sensitivity rows.",
+  "set": [
+   "VINDHYATEL",
+   "POLYCAB",
+   "KEI",
+   "FINCABLES",
+   "HFCL",
+   "TEJASNET",
+   "BIRLACABLE",
+   "AKSHOPTFBR",
+   "ITI"
+  ],
+  "used": [
+   "VINDHYATEL",
+   "POLYCAB",
+   "KEI",
+   "FINCABLES"
+  ],
+  "excluded": {
+   "HFCL": "distorted: earnings broke upward in FY26-27 and the stock re-rated from Apr-2026 (TEJASNET.ctx.js treatment); shown as a sensitivity row",
+   "TEJASNET": "loss-making: EBITDA negative in FY26 and Q1FY27, so no EV/EBITDA or P/E",
+   "BIRLACABLE": "trough-distorted: FY25 EPS Rs1.63 vs Rs10.98 earlier (HFCL.ctx.js)",
+   "AKSHOPTFBR": "loss-maker without a usable multiple history (HFCL.ctx.js)",
+   "ITI": "loss-maker (HFCL.ctx.js)"
+  }
+ },
+ "street": {
+  "_note": "Latest note per broker standing on 30-Sep-2026; current = published after the Q1FY27 results (24-Jul-2026) and not superseded by 30-Sep. Nirmal Bang (initiated 5-Oct-2026) and Nomura (6-Oct-2026) published after the as-of date and are excluded. Broker notes were not readable directly; figures are from dated press reports.",
+  "brokers": [
+   {
+    "broker": "CLSA",
+    "date": "2026-09-21",
+    "rating": "Outperform",
+    "tp": 1400,
+    "current": true,
+    "method": "n.d.",
+    "multiple": null,
+    "on": null,
+    "thesis": "Raised 47% after the Lakshya roadmap and the Rs3,000 cr capacity plan; AI data-centre optical demand (report: multibagg.ai, 22-Sep-2026)",
+    "src": "https://www.multibagg.ai/market-pulse/articles/sterlite-tech-clsa-target-raise-cmuc3rd4a001436p53r7w6015"
+   },
+   {
+    "broker": "Nuvama",
+    "date": "2026-09-05",
+    "rating": "Buy",
+    "tp": 1100,
+    "current": true,
+    "method": "EV/EBITDA",
+    "multiple": "15x (May-2026 note)",
+    "on": "Mar-28E EBITDA (May-2026 note)",
+    "thesis": "Raised from Rs770 after Lakshya (Rs20,000 cr revenue, 27%+ margin by FY29); FY27E/FY28E EBITDA +22%/+38%, profit +29%/+40% (stockgro.club, 5-Sep-2026; Business Today, 7-Sep-2026)",
+    "src": "https://www.stockgro.club/posts/mba-investmentwala/sterlite-technologies-in-focus-after-nuvama-raises-target-af42d1bb-718a-4efe-aba3-64a7c8d034ae/"
+   },
+   {
+    "broker": "CLSA",
+    "date": "2026-08-27",
+    "rating": "Outperform",
+    "tp": 950,
+    "current": false,
+    "method": "n.d.",
+    "thesis": "Upgraded to Outperform after Q1FY27 (Rs950; Business Today 27-Jul-2026); 14-21% revenue and EBITDA CAGR FY27-29 (Trade Brains, 27-Aug-2026)",
+    "src": "https://tradebrains.in/indian-markets/data-centre-stock-to-buy-now-for-an-upside-of-more-than-40-recommended-by-clsa-12443928"
+   },
+   {
+    "broker": "Nuvama",
+    "date": "2026-08-18",
+    "rating": "Buy",
+    "tp": 770,
+    "current": false,
+    "method": "n.d.",
+    "thesis": "Post-Q1 cables note: optical-fibre revenue +115%, EBIT +631% for the group of fibre makers (Business Today, 18-Aug-2026)",
+    "src": "https://www.businesstoday.in/markets/stocks/story/sterlite-tech-kei-polycab-havells-targets-for-cables-wires-stocks-top-2-picks-549770-2026-08-18"
+   },
+   {
+    "broker": "CLSA",
+    "date": "2026-05-25",
+    "rating": "Outperform",
+    "tp": 655,
+    "current": false,
+    "method": "n.d.",
+    "thesis": "Raised from Rs405 on the US$1 bn hyperscaler order (FY27-29); 49% EBITDA CAGR (Business Today, 25-May-2026)",
+    "src": "https://businesstoday.in/markets/stocks/story/at-record-high-sterlite-technologies-shares-get-a-62-percent-price-target-hike-heres-why-533064-2026-05-25"
+   },
+   {
+    "broker": "Nuvama",
+    "date": "2026-05-01",
+    "rating": "n.d.",
+    "tp": 440,
+    "current": false,
+    "method": "EV/EBITDA",
+    "multiple": "15x",
+    "on": "Mar-28E EBITDA",
+    "thesis": "Raised from Rs280 after the Q4FY26 beat; FY27E/FY28E earnings +23%/+25% (Outlook Business, 1-May-2026)",
+    "src": "https://www.outlookbusiness.com/markets/sterlite-tech-q4-beats-estimates-nuvama-raises-target-by-57"
+   }
+  ]
+ },
+ "ownership": {
+  "asOf": "Jun-2026",
+  "promoter": 44.52,
+  "fii": 18.22,
+  "dii": 11.43,
+  "public": 25.82,
+  "shareholders": 233593,
+  "postQip": {
+   "promoter": 42.29,
+   "src": "Q1FY27 results note 5"
+  },
+  "named": [
+   [
+    "Twin Star Overseas Ltd (promoter)",
+    42.9,
+    "Mar-2026 (AR FY26); also holds 4.53 cr warrants at Rs110"
+   ],
+   [
+    "Bandhan Mutual Fund (three schemes)",
+    3.63,
+    "Mar-2026 (AR FY26: ELSS 1.33%, Value 1.23%, Flexi Cap 1.07%)"
+   ],
+   [
+    "BNP Paribas Financial Markets (ODI)",
+    1.33,
+    "Mar-2026"
+   ],
+   [
+    "LIC of India",
+    1.17,
+    "Mar-2026"
+   ],
+   [
+    "Volrado Venture Partners Fund III",
+    1,
+    "Mar-2026"
+   ]
+  ],
+  "src": "Screener.in shareholding (BSE pattern, Jun-2026); AR FY26 top-10 list"
+ },
+ "moat": {
+  "verdict": "Narrow. STL is one of few makers outside China that runs the whole chain (preform, fibre, cable, connectivity) at scale, holds 785+ patents, has hyperscaler qualifications (US Conec MMC certification) and a US plant; that wins multi-year contracts when fibre is scarce. But fibre is a commodity priced on global capacity: STL earned 10-13% EBITDA margins in FY22-26 and lost money in FY24-25 with the same plants. Integration and approvals are real but replicable by Corning, Prysmian, Fujikura, YOFC and HFCL; the moat is cost and qualification, not pricing power."
+ },
+ "critiques": [
+  "Bull (Nuvama, 5-Sep-2026): Lakshya (Rs20,000 cr revenue, 27%+ margin by FY29) is backed by an Rs18,618 cr order book and capacity +50%; estimates raised 22-38%.",
+  "Bull (CLSA, 21-Sep-2026): AI data-centre optical content per rack is rising fast; the Rs3,000 cr capex plan lets STL capture it.",
+  "Bear (GAM): fibre is a commodity; Chinese fibre prices rose sharply in 2025-26 after the 2022-24 glut (company commentary; ICRA, 6-Jul-2026, notes the US price recovery) and every past shortage invited new capacity. The 20% operating margin of Q1FY27 was 10% in FY25.",
+  "Bear (GAM): Lakshya needs ~4x revenue on ~1.5x capacity, i.e. much higher prices and a richer mix; management gives no revenue guidance and picks orders by capacity.",
+  "Bear (GAM): the US$101 mn Prysmian trade-secret award (on appeal, no provision disclosed) is ~Rs880 cr, ~Rs16 a share.",
+  "Governance (GAM): promoter warrants at Rs110 (allotted 30-Mar-2026, stock Rs186 on 27-Mar) compare with a 30-Sep price of Rs910, ~8.3x the exercise price (intrinsic value ~Rs3,600 cr against Rs498 cr payable); managerial pay above approved limits (Rs11 cr, FY26)."
+ ],
+ "stockEvents": [
+  [
+   "24-Apr-2025",
+   "Record date for the demerger of the global services business into STL Networks (1:1)"
+  ],
+  [
+   "4-Mar-2026",
+   "EGM approves 4.53 cr promoter warrants at Rs110"
+  ],
+  [
+   "29-Apr-2026",
+   "Q4FY26: revenue Rs1,441 cr, order book Rs7,309 cr"
+  ],
+  [
+   "May-2026",
+   "US$1.1 bn multi-year hyperscaler contract (FY27-29)"
+  ],
+  [
+   "3-Jul-2026",
+   "Rs1,500 cr QIP allotted at Rs583.01"
+  ],
+  [
+   "6-Jul-2026",
+   "ICRA upgrades to AA (Stable)"
+  ],
+  [
+   "24-Jul-2026",
+   "Q1FY27: revenue Rs1,910 cr (+87%), EBITDA margin 20.8%, order book Rs18,618 cr; margin guidance raised to 23%"
+  ],
+  [
+   "3-Sep-2026",
+   "Investor meet: Lakshya FY29 targets; Rs3,000 cr capex for +50% capacity"
+  ]
+ ],
+ "gaps": [
+  "CRISIL rationale (1-Sep-2026) blocked our tool (HTTP 406): not used.",
+  "Broker notes not read directly; Nuvama's and CLSA's September multiples and estimates not disclosed in the reports we found.",
+  "Date of the US$1.1 bn hyperscaler contract announcement (May-2026) not pinned to a day from a primary filing.",
+  "QIP issue expenses not disclosed in the documents read; the valuation adds the gross Rs1,500 cr.",
+  "Digital segment revenue/EBITDA for Q2-Q3FY26 not available; ONB quarterly figures from the Q3FY26 and Q1FY27 decks.",
+  "No breakdown of revenue by product (fibre vs cable vs connectivity) or realisation per fibre-km: management does not disclose them.",
+  "Prysmian appeal timing and any provision: not disclosed."
+ ],
+ "conflicts": [
+  "Data centre + enterprise share of FY26 revenue: 19% (Q4FY26 call) vs 18% (1% + 17%, Q1FY27 presentation). We use the presentation split.",
+  "Q1FY27 EBITDA: Rs397 cr / 20.8% (company, incl. other income) vs Rs385 cr / 20.2% (Screener, excl. other income); the model uses the Screener basis.",
+  "Capex: ~Rs500 cr a year (Q1FY27 call, 24-Jul) vs ~Rs1,000 cr a year (investor meet, 3-Sep); we use the later figure.",
+  "Primer page (refreshed 27-Jul-2026; orientation only) shows promoters ~44% and ~50 mn fkm drawing capacity; not used as a source."
+ ]
+}

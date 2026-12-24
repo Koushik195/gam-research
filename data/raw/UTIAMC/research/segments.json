@@ -1,0 +1,33 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated; AUM in Rs billion; yields in basis points of average AUM",
+ "_note": "UTI AMC's consolidated sale of services by business (UTI AMC standalone = UTI Mutual Fund fees + PMS; UTI International; UTI Pension Fund (NPS); UTI Alternatives; less eliminations), treasury income (fair-value gains, interest, dividends, rent on the group's own investments) and core PAT (company's normalised core PAT, before treasury income and one-offs). MF QAAUM from the decks (Q1FY26, Q4FY26, Q1FY27) and Emkay (Q2-Q3FY26). FY26 MF AAUM is the average of the four QAAUMs (our arithmetic).",
+ "src": {
+  "q4deck": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6c335331-10fb-4ef0-a5ad-09ca79f83bd3.pdf",
+  "q1deck": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6863f30e-0299-4ebc-a44d-3bcc16ecf9ee.pdf",
+  "emkay": "https://investmentguruindia.com/editorial/uploads/news-pdf/6f4717aa_UTIAM%20Q1FY27%20Result%20Update_Others.pdf"
+ },
+ "annualSrc": "Q4FY26 deck pp.13, 15 (FY25-26 split, core PAT); AR FY22, FY24, FY26 (sale of services FY21-FY26); Screener.in (other income after UTIAMC.patch.js)",
+ "annual": [
+  { "fy": "FY21", "services": 806.55 },
+  { "fy": "FY22", "services": 1118.85 },
+  { "fy": "FY23", "services": 1131.37 },
+  { "fy": "FY24", "services": 1182.06 },
+  { "fy": "FY25", "services": 1445.31, "mfFees": 1150, "pms": 30, "intl": 139, "pfl": 135, "alt": 15, "elim": -24, "treasury": 415, "corePat": 492 },
+  { "fy": "FY26", "services": 1538.92, "mfFees": 1229, "pms": 26, "intl": 127, "pfl": 153, "alt": 23, "elim": -19, "treasury": 175, "corePat": 452, "aaumBn": 3804, "mfYieldBps": 32.3 }
+ ],
+ "quarterlySrc": "Q4FY26 deck p.13 and Q1FY27 deck pp.4-15 (sale of services, MF fees, subsidiaries, normalised core PAT, market share Jun-25 / Mar-26 / Jun-26); Emkay 24-Jul-2026 exhibit 1 (QAAUM Q2-Q3FY26, other income); Q2-Q3FY26 MF fees and subsidiary revenue not split in the documents we read",
+ "quarterly": [
+  { "q": "Q1FY26", "qaaumBn": 3608.67, "services": 379.3, "mfFees": 303, "pfl": 37, "intl": 33, "treasury": 169.3, "corePat": 122, "employee": 129.2, "otherExp": 77.0, "mktSharePct": 5.00 },
+  { "q": "Q2FY26", "qaaumBn": 3784, "services": 390.0, "mfFees": null, "pfl": null, "intl": null, "treasury": 31.4, "corePat": 93, "employee": 158.8, "otherExp": 81.7, "mktSharePct": null },
+  { "q": "Q3FY26", "qaaumBn": 3938, "services": 394.7, "mfFees": null, "pfl": null, "intl": null, "treasury": 123.2, "corePat": 138, "employee": 132.7, "otherExp": 81.1, "mktSharePct": null },
+  { "q": "Q4FY26", "qaaumBn": 3884.70, "services": 374.9, "mfFees": 299, "pfl": 39, "intl": 27, "treasury": -147.6, "corePat": 99, "employee": 132.0, "otherExp": 94.4, "mktSharePct": 4.76 },
+  { "q": "Q1FY27", "qaaumBn": 3926.91, "services": 378.7, "mfFees": 304, "pfl": 42, "intl": 24, "treasury": 206.5, "corePat": 129, "employee": 121.6, "otherExp": 78.2, "mktSharePct": 4.72 }
+ ],
+ "_quarterlyNote": "Treasury = total income less sale of services (Emkay's 'other income'); Q3FY26 before the Rs108.9 cr exceptional items. Q2FY26 employee cost includes the Rs25 cr family-pension charge; Q3FY26 employee cost from the deck (Rs133 cr) with the VRS in exceptional items. Core PAT Q2FY26 = FY26 Rs452 cr less the other four quarters (our arithmetic). Other expenses include fee and commission.",
+ "kpiBlocks": [
+  ["1   AUM AND FEES", [["qaaumBn", "MF quarterly average AUM (QAAUM)", "Rs bn", 1], ["services", "Sale of services (consolidated)", "Rs cr", 1], ["mfFees", "UTI MF management fees", "Rs cr"], ["mktSharePct", "QAAUM market share", "%"]]],
+  ["2   SUBSIDIARIES", [["pfl", "UTI Pension Fund revenue", "Rs cr"], ["intl", "UTI International revenue", "Rs cr"]]],
+  ["3   COSTS AND PROFIT", [["employee", "Employee cost", "Rs cr", 1], ["otherExp", "Other expenses incl. fees", "Rs cr", 1], ["corePat", "Core PAT (company, normalised)", "Rs cr", 1], ["treasury", "Treasury income", "Rs cr", 1]]]
+ ]
+}

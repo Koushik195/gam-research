@@ -4,6 +4,10 @@
 // multiples into assumptions.json. Usage: node tools/authoring/CLEAN.js
 const fs = require('fs');
 const path = require('path');
+// As-of guard (TCS.js precedent; Team A, 24-Dec-2026): tools/publish.js runs this script before it records a results update.
+// Past the 30-Sep-2026 initiation as-of it must not rewrite initiation.json or let CLEAN.val.js re-derive the multiples
+// (that re-derivation put a target different from the Q2FY27 note into the history event on 22-Dec-2026).
+if (require.main === module && JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'raw', 'CLEAN', 'research', 'assumptions.json'), 'utf8')).asOf !== '2026-09-30') { console.log('CLEAN: model is past the initiation as-of; initiation.json and the multiples left unchanged (frozen text).'); process.exit(0); }
 const RD = path.join(__dirname, '..', '..', 'data', 'raw', 'CLEAN', 'research');
 const SCR = JSON.parse(fs.readFileSync(path.join(RD, '..', 'screener.json'), 'utf8')).tables.ratios;
 const keepR = SCR.periods.map(p => `${p.slice(4, 8)}-05-30` <= '2026-09-30' && /^Mar \d{4}$/.test(p) && +p.slice(4, 8) >= 2020);

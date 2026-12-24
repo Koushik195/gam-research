@@ -1,0 +1,132 @@
+{
+ "asOf": "2026-10-28",
+ "_note": "GAM Research forecast drivers for Star Health and Allied Insurance (standalone, Ind AS 117 basis from FY27; FY25-FY26 restated by the company on Ind AS and audited by the joint statutory auditors). Engine mapping (src/forecast.js insurer model): gwp = gross written premium on the 1/n basis; retention = insurance revenue / GWP (Ind AS insurance revenue is the earned premium, gross of reinsurance), so the engine's NWP and NEP both equal insurance revenue (earnedRatio 100); lossRatio = claims / insurance revenue; expenseRatio = (acquisition cost + net reinsurance expense + other expenses - other income + insurance finance expense) / insurance revenue, so loss + expense ratio = the company's Combined Ratio (1 - underwriting result / insurance revenue: 100.9% FY25, 98.9% FY26, 97.7% Q1FY27); otherCosts = other finance costs (sub-debt interest). Check FY26: GWP 18,606 x 96.74% = insurance revenue 17,999; claims 68.2% = 12,274; expenses 30.7% = 5,527; underwriting result 198 (company 198); investment income 1,091; PBT 1,234. Rs crore.",
+ "type": "insurer",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "base": {
+  "gwp": 18606,
+  "aum": 21007,
+  "netWorth": 9578,
+  "pat": 911,
+  "shares": 58.9
+ },
+ "gwpGrowth": [
+  17,
+  15,
+  14
+ ],
+ "_gwpWhy": "Q1FY27 GWP (1/n) +19% YoY to Rs4,287 cr and retail fresh +37%, helped by the GST exemption on individual health policies from 22-Sep-2025 (company deck Q1FY27). The GST base effect fades from Q3FY27, so FY27E +17%, then +15% / +14% (retail health market growth mid-teens; agency adding ~20k agents a quarter).",
+ "retention": [
+  94,
+  94.5,
+  95
+ ],
+ "earnedRatio": 100,
+ "_earnedWhy": "Insurance revenue / GWP (1/n) was 95.4% in FY25 and 96.7% in FY26; faster growth lowers the earned share a little. Entered as retention so that NWP = NEP = insurance revenue.",
+ "lossRatio": [
+  67.5,
+  67.7,
+  67.9
+ ],
+ "expenseRatio": [
+  29.9,
+  29.9,
+  29.7
+ ],
+ "_ratioWhy": "Claims / insurance revenue 69.8% FY25, 68.2% FY26, 67.5% Q1FY27 (Q1FY26 68.5%); we hold FY27E near Q1 and let it drift up 0.2 pt a year for medical inflation and competition. Expenses incl. insurance finance expense / insurance revenue 31.1% FY25, 30.7% FY26, 30.3% Q1FY27; scale and the EoM cap give ~0.2 pt a year of relief. Combined ratio 98.1% each year (FY26 98.9%, Q1FY27 97.7%; MOSL expected 98.1% CISR for Q1).",
+ "floatToNwp": 0.635,
+ "_floatWhy": "Investment assets Rs21,007 cr at Mar-2026 less net worth Rs9,578 cr = Rs11,429 cr of float = 0.635 x FY26 insurance revenue.",
+ "investmentYield": [
+  8.1,
+  8,
+  8
+ ],
+ "_yieldWhy": "Total return incl. equity mark-to-market (Ind AS puts it through profit): 8.3% FY24, 7.6% FY25, 5.8% FY26 (MTM loss Rs127 cr), 12.2% annualised Q1FY27 (MTM gain Rs296 cr). Management normalises at 8%. FY27E = Q1 actual Rs644 cr plus ~7.5% on the rest of the year; 8% after.",
+ "otherCosts": [
+  55,
+  55,
+  55
+ ],
+ "_otherWhy": "Other finance costs (subordinated debt interest) Rs55 cr in FY25 and FY26, Rs13 cr in Q1FY27.",
+ "taxRate": 25.5,
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "Star Health has never paid a dividend; solvency 2.05x at Mar-2026 vs the 1.5x minimum.",
+ "valuation": {
+  "method": "residual-income",
+  "basis": "Ind AS",
+  "rf": 6.5,
+  "beta": 0.9,
+  "erp": 6,
+  "sustainableRoe": 15,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "peYear": "FY28E",
+  "_why": "Cost of equity 11.9% (6.5% + 0.9 x 6%). Ind AS ROE 9.5% FY25, 10.0% FY26 (normalised 10.1% / 13.1%); 22.3% annualised in Q1FY27 with MTM gains. Sustainable 15%: ICICI Lombard-like underwriting is not assumed.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 23.5,
+      "bull": 34,
+      "bear": 15.5
+     },
+     "why": "The street's method (MOSL 25x FY28E Ind AS; JM 22x Ind AS FY28E; Emkay residual income = 22.4x FY28E). House rule: own one-year-forward P/E on normalised Ind AS EPS since 1-Jul-2022 (recently-listed window, 223 weekly closes), median 26.7x, x the insurer set's move over the same window (ICICI Lombard, GIC Re, SBI Life: median -11.3%) = 23.7x, rounded to 23.5x. Bull / bear = own 75th / 25th percentile (38.5x / 17.6x) x the same move."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Intrinsic value on Ind AS book and a 15% sustainable ROE (Emkay values Star Health on residual income)."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "gwpGrowthDelta": 3,
+   "combinedRatioDelta": -1,
+   "sustainableRoe": 17,
+   "narrative": "Retail health keeps growing near 20% after the GST cut, the combined ratio improves on H1FY27's 97.9% towards ~96.5% and costs fall faster; the market goes back to paying the upper end of Star Health's post-listing range."
+  },
+  "bear": {
+   "label": "Bear",
+   "gwpGrowthDelta": -4,
+   "combinedRatioDelta": 1.5,
+   "sustainableRoe": 13,
+   "narrative": "Medical inflation and price caps for seniors push the claims ratio back towards 70%, growth slows to ~11-13%, and the stock stays at the ~16x forward multiple it has traded on since Apr-2025."
+  }
+ },
+ "_q2Note": "Q2FY27 update (28-Oct-2026): from Q2FY27 the company discontinued the insurance finance (significant financing component) treatment and restated prior periods: insurance revenue ~1% lower (FY26 17,832 vs 17,999), loss ratio FY26 68.8% (was 68.2%), expense ratio 30.1% (was 30.7%), CISR and underwriting result unchanged (98.9%, Rs198 cr; Q2FY27 deck p.6). Drivers below are on the restated basis.",
+ "_retentionQ2Why": "Restated insurance revenue / GWP: 95.8% FY26; H1FY27 insurance revenue Rs9,930 cr on GWP Rs9,562 cr, but ~50% of fresh retail is now multi-year (call, 28-Oct-2026), so a growing share of premium is earned over 2-3 years. Run-rate H2 earned premium of ~Rs5,250 cr a quarter gives ~Rs20,450 cr for FY27E = 94% of GWP; 94.5% / 95% after as the multi-year share stabilises.",
+ "_ratioQ2Why": "H1FY27 (restated basis): loss ratio 68.6% (H1FY26 70.8%), expense ratio 29.2% (29.5%), CISR 97.9% (100.3%); Q2 CISR 98.0% (Q2FY26 100.9%), the fifth straight quarter of improvement. H2 is seasonally lighter on claims and heavier on expenses (FY26: H2 loss ratio ~66.9%, expenses ~30.6%). FY27E combined ratio 97.4% (initiation 98.1% on the old basis, 98.1% restated), then 97.6% as medical inflation and the proposed expense-of-management limits bite. Loss cost held to mid-single digits vs earned premium ~+10% (CFO, call).",
+ "_yieldQ2Why": "H1FY27 investment income Rs911 cr (MTM gain Rs229 cr for H1, i.e. ~Rs67 cr MTM loss in Q2); Q2 yield 4.9% annualised. H2 at ~7.5% on ~Rs23,000 cr gives FY27E ~Rs1,780 cr (initiation Rs1,883 cr). Debt is held to maturity, equity ~14% (internal cap ~15%); rising G-sec yields lift reinvestment rates (CIO, call), so 8% from FY28E unchanged."
+}

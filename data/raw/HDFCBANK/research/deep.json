@@ -1,0 +1,50 @@
+{
+ "symbol": "HDFCBANK",
+ "asOf": "2026-09-30",
+ "_note": "Street, peers, ownership, gaps and conflicts as they stood on 30-Sep-2026.",
+ "street": {
+  "_method": "Every broker note we found values HDFC Bank as a sum of the parts: the standalone bank on P/ABV of FY28E / Mar-28E (core) adjusted book, 2.0-2.1x, plus the listed and unlisted subsidiaries per share, less a holding discount (Motilal Oswal and ICICI Direct 20%, PL 10%). Subsidiaries add ₹118-128 per share after the discount. We follow it: standalone bank on P/B of Sep-28E book (net NPA is ₹12,357 cr, ~2% of book, so P/B ≈ P/ABV) plus subsidiaries less 20%.",
+  "brokers": [
+   { "broker": "Motilal Oswal", "date": "2026-07-19", "rating": "Buy", "tp": 1050, "method": "SOTP: P/ABV + subs", "multiple": "2.1x", "on": "FY28E ABV", "subsPerShare": 128, "holdingDiscount": 20, "thesis": "Loan growth gaining traction, NIM dipped 12bp QoQ to 3.26%; LDR to moderate to ~92-93% by FY28E; FY28E RoA/RoE 1.84%/14.7%; EPS ₹53.0/62.4 FY27-28E; subs: HDB 2.4x Mar-28E NW, HSL 17x PAT, HDFC Life 1.8x EV, ERGO 24x PAT, AMC 38x PAT", "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/HDFCB-20260719-MOFSL-RU-PG014.pdf", "published": "2026-07-19" },
+   { "broker": "Prabhudas Lilladher", "date": "2026-07-19", "rating": "Buy", "tp": 1040, "method": "SOTP: P/core ABV + subs", "multiple": "2.1x", "on": "Mar-28E core ABV", "subsPerShare": 146, "holdingDiscount": 10, "thesis": "Soft quarter: core PPoP 1.6% below estimate on NII/fees; NIM cut 7/3bp for FY27/28E to 3.3%/3.4%; multiple trimmed to 2.1x from 2.2x (TP from ₹1,100); EPS ₹54.3/62.6 FY27-28E; HDFC Life and HDB at market, AMC 36x, ERGO 40x and HSL 30x Mar-26 PAT", "src": "https://plindia.com/ResReport/HDFCB-19-7-26-PL.pdf", "published": "2026-07-19" },
+   { "broker": "ICICI Direct", "date": "2026-07-19", "rating": "Buy", "tp": 1000, "method": "SOTP: P/ABV + subs", "multiple": "2.0x", "on": "FY28E ABV", "subsPerShare": 118, "holdingDiscount": 20, "thesis": "Advances ~13% CAGR FY27-28E; ₹40-50k cr of >7% borrowings to be replaced by deposits; RoA ~1.8%; Chairman appointment eases the overhang, MD & CEO reappointment awaited; TP cut from ₹1,050; PAT ₹82,609/92,649 cr FY27-28E", "src": "https://dsijpub.s3.ap-south-1.amazonaws.com/productAttachment/BrokerRecommendation/idirect_hdfcbank_q1fy27.pdf", "published": "2026-07-19" }
+  ],
+  "subsByBroker": {
+   "_note": "Per share, before the holding discount (₹). ERGO and HSL are unlisted: we use the median of these three.",
+   "HDFC ERGO": { "Motilal Oswal": 10, "Prabhudas Lilladher": 11, "ICICI Direct": 6 },
+   "HDFC Securities": { "Motilal Oswal": 20, "Prabhudas Lilladher": 17, "ICICI Direct": 12 },
+   "HDB Financial": { "Motilal Oswal": 33, "Prabhudas Lilladher": 29, "ICICI Direct": 35 },
+   "HDFC Life": { "Motilal Oswal": 49, "Prabhudas Lilladher": 40, "ICICI Direct": 48 },
+   "HDFC AMC": { "Motilal Oswal": 49, "Prabhudas Lilladher": 48, "ICICI Direct": 45 }
+  }
+ },
+ "peers": { "_note": "Large-four set note at the top of tools/authoring/HDFCBANK.ctx.js; numbers computed in HDFCBANK.largeset.js (standalone copies in research/largeset/<SYM>/). Mid-size set (FEDERALBNK.bankset.js) as a sensitivity row." },
+ "events": [
+  { "date": "2023-07-01", "event": "Merger of HDFC Ltd into HDFC Bank effective; equity rises from ₹2.80 lakh cr (Mar-23) to ₹4.40 lakh cr (Mar-24), advances from ₹16.0 to ₹24.8 lakh cr", "src": "ar26 p.238-239", "published": "2026-07-15" },
+  { "date": "2025-07-02", "event": "HDB Financial Services lists after its IPO (bank sold ₹10,000 cr in the OFS at ₹740; gain ₹9,128 cr in Q1FY26); stake 74.12%", "src": "q1res note 12; ar26", "published": "2026-07-18" },
+  { "date": "2025-08-28", "event": "1:1 bonus shares allotted (767.7 cr shares)", "src": "q1res note 6", "published": "2026-07-18" },
+  { "date": "2025-09-26", "event": "DFSA Decision Notice: DIFC branch barred from new clients", "src": "ar26", "published": "2026-07-15" },
+  { "date": "2026-03-18", "event": "Part-time Chairman Atanu Chakraborty resigns; Keki Mistry interim Chairman from 19-Mar with RBI approval", "src": "ar26 p.14", "published": "2026-07-15" },
+  { "date": "2026-06-16", "event": "Bank subscribes ₹1,000 cr of HDFC Life shares on a preferential basis; stake 50.54%", "src": "q1res note 13", "published": "2026-07-18" },
+  { "date": "2026-06-26", "event": "External law firms' findings: the resignation statement and its implications 'not substantiated by the record reviewed and witness interviews'", "src": "ar26 p.14", "published": "2026-07-15" },
+  { "date": "2026-07-18", "event": "Q1FY27: PAT ₹19,060 cr (+5%; +9.8% adjusted), NIM 3.26%, GNPA 1.17%; Rajiv Kumar welcomed as the new Chairman; MD & CEO reappointment with the Board", "src": "q1res; q1ppt; q1call", "published": "2026-07-18" }
+ ],
+ "ownership": { "asOf": "Jun-2026", "fii": 41.82, "dii": 41.75, "government": 0.18, "public": 16.27, "promoter": 0, "shareholders": 4532753, "src": "Screener.in shareholding (BSE filings)" },
+ "critiques": [
+  "Prabhudas Lilladher (19-Jul-2026): core revenue quality recovering slowly; retail share of loans fell from 53% to 49% YoY, so loan yields fall faster than funding costs; multiple cut to 2.1x.",
+  "ICICI Direct (19-Jul-2026): leadership transition and MD & CEO reappointment remain key monitorables; slower funding-cost normalisation could keep margins under pressure.",
+  "Our own: ROE has stepped down from 16-17% before the merger to ~14%, with borrowings still ~11% of liabilities; the stock is priced for that (1.9x trailing book, the lowest in the window), so the question is whether ROE recovers."
+ ],
+ "gaps": [
+  "Only three dated broker notes with methods were found (all 19-Jul-2026); our web-search budget ran out during the work. The street median rests on three targets.",
+  "HDFC ERGO and HDFC Securities are unlisted: valued at the median of the three brokers' per-share values (₹10 and ₹17 before the discount), not our own models.",
+  "Core P/B history: unlisted subsidiaries (ERGO, HSL, HDB before its Jul-2025 listing) are deducted at today's value scaled by the bank's book per share (no market price exists).",
+  "Q2FY27 (Sep-2026 quarter) is excluded: published 18-Oct-2026, after the as-of date. Screener's Sep-2026 columns are not used.",
+  "Annual report FY26 publication date taken as 15-Jul-2026 (latest possible for the 5-Aug-2026 AGM); the PDF carries no date."
+ ],
+ "conflicts": [
+  "Book value per share: Screener (capital + reserves, ₹375.4 at Jun-2026) vs the bank's reported net worth (₹5,66,201 cr, ₹367.6 per share) — the reported net worth deducts items such as intangibles/DTA. We use Screener's series throughout (as all bank reports do).",
+  "PL's NIM (3.4%, on interest-earning assets) vs the bank's 3.26% on total assets; both are company/broker definitions, we quote the bank's.",
+  "Q1FY26 one-offs (HDB IPO gain ₹9,128 cr, floating ₹9,000 cr and contingent ₹1,700 cr provisions, tax write-back ₹1,144 cr) make FY26 reported growth misleading: we show the adjusted figures where the bank does."
+ ]
+}

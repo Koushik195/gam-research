@@ -1,0 +1,168 @@
+{
+ "asOf": "2026-10-28",
+ "_note": "GAM Research drivers for Max Financial Services, consolidated, Rs crore, profit after minorities (MFSL.patch.js). We do not build an insurer model: the consolidated P&L of a life insurer (premiums and investment income in, benefits and reserve changes out) says little about its value. These forecasts feed only the statements. The target is a sum of the parts on Axis Max Life's embedded value (EV) at the listed insurers' P/EV, less MFSL's own median holding-company discount (MFSL.ctx.js).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "evGrowth": 17,
+ "_evGrowthWhy": "Axis Max Life's EV growth a year before new capital. EV rose 19.8%, 14.7%, 19.9%, 21.0% and 14.6% in FY22-FY26 excluding Axis's Rs1,612 cr infusion (mean 18.0%); FY26 was cut by the GST and labour-code hit (Rs310 cr) and Rs714 cr of non-operating variances. Operating return on EV was 18.7% in FY26 and 14.9% (annualised) in Q1FY27. The three broker notes we read have FY28E EV 17.7-18.9% above FY27E. We use 17%, no dividends out of the insurer and no further capital in.",
+ "segments": [
+  {
+   "key": "life",
+   "name": "Consolidated revenue (Axis Max Life net premium plus investment income)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Operating margin",
+   "base": 47674,
+   "growth": [
+    15,
+    14,
+    14
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    1.1,
+    1.1,
+    1.1
+   ],
+   "hist": {
+    "driver": "revenue",
+    "revenue": "revenue",
+    "adjEbitda": "opProfit"
+   },
+   "_why": "FY26 revenue Rs47,674 cr (+3%: weak investment income); Q1FY27 Rs14,970 cr (+17%; gross premium +19%, APE +15%). We use +12% in FY27E (investment income swings with markets) and +14% after, below the ~16-17% APE growth the brokers we read expect.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Operating profit is what is left after benefits and the change in policy reserves: 1.0% of revenue in FY25, 0.4% in FY26 (GST hit), 1.1% in Q1FY27. We hold 1.1%.",
+   "_q2Why": "FY27E revenue growth 12% -> 15%: H1FY27 consolidated revenue Rs26,571 cr (+17%), Q2 Rs11,601 cr (+18%); gross written premium +17% and renewals +18% in H1. FY28-29E unchanged at 14%. Operating margin kept at 1.1% (H1 1.1%)."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Holding-company costs (inside consolidated expenses)",
+ "_unallocWhy": "MFSL's own costs (ten employees, the manager's pay of Rs1.89 cr, listing and legal) are already in consolidated expenses.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  5,
+  5,
+  5
+ ],
+ "_capexWhy": "Axis Max Life's branch and IT capex is small against its Rs2 lakh cr balance sheet; Screener shows fixed assets flat at ~Rs610 cr for four years.",
+ "depRateOnGrossBlock": 0.5,
+ "_depWhy": "Depreciation was Rs2-3 cr a year in FY24-FY26 on ~Rs610 cr of fixed assets (Screener; most of the insurer's depreciation sits in its policyholders' account). 0.5% keeps it there.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Investment income on policyholders' and shareholders' funds is inside revenue; the engine's treasury line here is net assets after policy liabilities, which earn no separate yield.",
+ "otherIncome": [
+  -65,
+  -75,
+  -85
+ ],
+ "_otherIncomeWhy": "Other income of about Rs20 cr a year (FY26 Rs23 cr) less minorities, because the engine has no minority line: Axis's ~20% of Axis Max Life's profit, Rs85 / 95 / 105 cr (FY26 Rs21.6 cr, FY25 Rs76 cr).",
+ "interest": [
+  145,
+  145,
+  145
+ ],
+ "_interestWhy": "Interest on Axis Max Life's subordinated debt (Rs1,858 cr at Mar-26): Rs112 cr in FY26, Rs36 cr in Q1FY27. About Rs485 cr was called on 31-Jul-2026 and is to be re-raised.",
+ "taxRate": [
+  12,
+  12,
+  12
+ ],
+ "_taxWhy": "12.4% of profit before tax in FY26, 9.8% in FY25 (life insurers pay 14.56% on the shareholders' surplus).",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "MFSL has paid no dividend since FY17; it received Rs14 cr from Axis Max Life in FY26.",
+ "otherTreasury": {
+  "base": -181618,
+  "_why": "Moves Axis Max Life's policyholders' funds and other liabilities (Rs1,91,795 cr) less other assets excluding cash (Rs10,177 cr) out of working capital (BAJAJHLDNG/JSWHL precedent): the policy liabilities are matched by the Rs1,86,014 cr of investments, so the engine's treasury becomes net assets (~Rs4,700 cr) and forecast cash flow is not driven by revenue growth times a -381% working-capital ratio."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Peers' P/EV and Axis Max Life's EV as in the base case, but MFSL keeps the premium to the listed insurers it had on 30-Sep-2026 (a discount of −14%), as if the planned merger into Axis Max Life had already closed the gap for good.",
+   "segments": {
+    "life": {
+     "growthDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Peers' P/EV and EV as in the base case; the discount returns to 25%, its median from Jun-2021 to Sep-2024, before MFSL re-rated against the listed insurers.",
+   "segments": {
+    "life": {
+     "growthDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Axis Max Life: 80.01% of Jun-27E EV at the listed insurers' median P/EV",
+    "adj": {
+     "base": 48323.6,
+     "bull": 48323.6,
+     "bear": 48323.6
+    },
+    "metricLabel": "80.01% x EV Rs35,366 cr (Sep-26 Rs31,437 cr rolled nine months at 17%) x 1.71x (median of HDFC Life 1.71x, SBI Life 1.99x, ICICI Pru 1.21x on 30-Sep-2026; unchanged)",
+    "note": "Unlisted; marked at the listed private insurers' P/EV, as listed stakes are marked at market in our holdco reports."
+   },
+   {
+    "name": "Holding-company cash",
+    "adj": {
+     "base": 8,
+     "bull": 8,
+     "bear": 8
+    },
+    "metricLabel": "Standalone liquid funds, Mar-26",
+    "note": "No borrowings at the holding company."
+   },
+   {
+    "name": "Less: holding-company discount",
+    "adj": {
+     "base": -6766.4,
+     "bull": 6766.4,
+     "bear": -12082.9
+    },
+    "metricLabel": "Discount x look-through value Rs48,332 cr (base 14%, bull -14%, bear 25%)",
+    "note": "Median of MFSL's own discount at 22 points, quarter-ends Jun-2021 to Jun-2026 plus 30-Sep-2026 (see Valuation)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts on embedded value",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Every broker that discloses a method values MFSL on Axis Max Life's embedded value (P/EV or appraisal value) times its stake, less a holding-company discount; so does our house holding-company rule."
+    }
+   ]
+  }
+ },
+ "_q2Why": "Q2FY27 results update (28-Oct-2026): consolidated revenue growth for FY27E raised to 15% (H1 +17%); EV rebased on the reported Sep-26 EV (Rs31,437 cr) and rolled to Jun-27E at the unchanged 17%; valuation method, peer P/EV (1.71x) and 14% discount unchanged.",
+ "_evGrowthQ2Why": "Kept at 17%: H1FY27 operating return on EV was 17.3% annualised (FY26 18.7%), with Rs216 cr of negative non-operating (interest-rate) variance; EV +17% YoY to Rs31,437 cr at Sep-26, 0.6% below our 17%-a-year path from Jun-26 (Rs31,633 cr)."
+}

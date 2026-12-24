@@ -1,0 +1,193 @@
+{
+ "asOf": "2026-10-29",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Bandhan Bank (standalone; no subsidiaries) on the lender engine with Screener's bank rows, as set out in the bank-set note at the top of tools/authoring/FEDERALBNK.ctx.js: AUM = closing net advances; interest income = Screener Revenue (interest earned on loans AND investments); funding = deposits + borrowings (balancing item); Screener Other Income (fees, distribution, treasury, recoveries) forecast as the engine's otherIncome in ₹ cr. Not modelled: CASA, CRR/SLR, risk-weighted assets, CET1/CRAR, GNPA/NNPA (cited as KPIs). Sources: Q1FY27 presentation (21-Jul-2026) and call; Q4FY26 presentation (28-Apr-2026) and call; Q4FY23-Q4FY25 presentations; Screener.in standalone statements.",
+ "history": {
+  "_why": "aum = closing net advances (balance sheet 'Advances'); provisions = P&L 'Provision (Std. + NPA)' from the results. Both from the company's Q4 presentations. FY21 and earlier not captured (history ratios start FY22). Screener Expenses = operating expenses excl. depreciation + provisions; tie-out: FY26 ₹7,396 cr + ₹4,130 cr = ₹11,526 cr.",
+  "aum": {
+   "FY22": 93975,
+   "FY23": 104757,
+   "FY24": 121140,
+   "FY25": 131990,
+   "FY26": 150100
+  },
+  "provisions": {
+   "FY22": 7885,
+   "FY23": 4198,
+   "FY24": 3700,
+   "FY25": 3770,
+   "FY26": 4130
+  },
+  "src": {
+   "FY26": "Q4FY26 presentation p32-33 (28-Apr-2026)",
+   "FY24-FY25": "Q4FY25 presentation p31-32 (30-Apr-2025)",
+   "FY22-FY23": "Q4FY23 presentation p21-22 (19-May-2023)"
+  }
+ },
+ "aumGrowth": [
+  14,
+  15,
+  15
+ ],
+ "_aumGrowthWhy": "FY27 guidance ~14% (EEB micro-loans +5-10%, non-EEB +20%+; Q1FY27 call 21-Jul-2026); Q1FY27 gross advances +16.4% YoY, net advances +1.1% QoQ (Q1 is the seasonally weakest quarter). FY26 net advances +13.7%. JM Financial (22-Jul-2026) forecasts 14.9% / 15.0% for FY27E/FY28E. We take 14% then 15% as the secured books (housing, wholesale, retail) keep compounding at 20%+ and EEB settles at ~33% of the book.",
+ "yieldOnAum": [
+  14.9,
+  14.85,
+  14.75
+ ],
+ "_yieldOnAumWhy": "Interest earned (loans + investments) ÷ average net advances: 16.5% FY25, 15.38% FY26, 14.93% annualised in Q1FY27 (₹5,631 cr). It overstates the loan yield because ~₹38,000 cr of investments earn interest too (company-reported loan yield 12.2% in Q1FY27). Falls ~10bp a year as the secured share rises (56.8% at Jun-26 from 51.1% a year earlier) and EEB shrinks to ~33% of the book; MFI rate hikes in FY26 hold FY27 near the Q1 run-rate.",
+ "feeIncomePct": 0,
+ "_feeIncomePctWhy": "Bank layout: fees sit in Screener Other Income, forecast in otherIncome below (FEDERALBNK bank-set note §3).",
+ "costOfFunds": [
+  6.05,
+  6.05,
+  6
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 6.33% FY26; 6.05% annualised in Q1FY27 (₹2,710 cr on ~₹1,79,500 cr). Company cost of funds 6.4% (Q1FY27, excl. capital). Management: deposit competition has intensified and the benefit of FY26 repo cuts is coming through slowly; costlier bulk deposits are being cut. Small decline as retail deposits (74% of the total) and CASA (29.4%) grow faster.",
+ "opexPct": [
+  5.6,
+  5.35,
+  5.15
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average net advances: 5.03% FY25, 5.46% FY26, 5.75% annualised in Q1FY27 (₹2,170 cr incl. a ₹61 cr one-off gratuity provision; ~5.6% without it). Management had planned opex at 4.2% of assets for FY27 and is already at 4.3% (tech cost +65% YoY); JM says tech spending stays high for ~18 months. We hold FY27 at the Q1 underlying rate and let operating leverage bring it down 20-25bp a year as advances grow 15% and cost growth slows to ~10-11%.",
+ "creditCost": [
+  1.8,
+  1.75,
+  1.6
+ ],
+ "_creditCostWhy": "Provisions ÷ average net advances: 2.85% FY25, 2.93% FY26, 1.80% annualised in Q1FY27 (₹680 cr). Company credit cost 3.0% FY26, 2.0% Q4FY26, 1.8% Q1FY27 (on gross advances incl. standard provisions); guidance 1.6-1.8% for FY27 (JM Financial, 22-Jul-2026). EEB credit cost fell to 3.3% in Q1; the EEB stress pool (SMA1+SMA2+NPA) fell to ₹3,980 cr from ₹5,770 cr a year earlier. We take the top of the guided range for FY27 (weak monsoon, energy prices) and a gradual decline as the secured share rises.",
+ "taxRate": [
+  25.5,
+  25.3,
+  25.3
+ ],
+ "_taxRateWhy": "Statutory 25.17%; effective 29.5% FY26 (non-deductible items on a small PBT), 25.6% in Q1FY27.",
+ "payout": [
+  10,
+  10,
+  12
+ ],
+ "_payoutWhy": "Dividend ₹1.50 a share for FY24, FY25 and FY26 (₹242 cr a year; Screener cash flow): 11% of FY24 EPS, 9% of FY25, 20% of the depressed FY26 EPS. We keep ₹1.50 for FY27 (~10% of EPS) and lift it a little as ROA recovers.",
+ "otherIncome": [
+  2850,
+  3150,
+  3550
+ ],
+ "_otherIncomeWhy": "Screener Other Income (fees, third-party distribution, treasury, ARC releases and recoveries): ₹2,967 cr FY25 (incl. ₹536 cr CGFMU claims and ₹52 cr Assam government claims, one-offs), ₹2,734 cr FY26 (incl. ₹301 cr treasury gains), ₹604 cr Q1FY27 (Q1FY26 ₹726 cr had ~₹250 cr treasury gains; ex-treasury +22% YoY). Build: core fee income (processing fees ₹854 cr, third-party ₹549 cr, service charges ₹402 cr, ARC fees ₹60 cr, others ₹338 cr = ₹2,203 cr FY26) growing ~15-16% with advances and cross-sell, plus ₹230-280 cr a year of recoveries and ARC releases (₹230 cr FY26, falling as the written-off pool shrinks) and ~₹200 cr of treasury gains (₹301 cr FY26, ₹24 cr Q1FY27). FY27E ₹2,950 cr = 1.84% of average advances (1.94% FY26).",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "No equity raise planned: CRAR 18.2% and CET1 17.5% at Jun-26 (incl. profit), 'significant capacity to support future business growth' (Q1FY27 call).",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.2,
+  "erp": 6,
+  "g": 8,
+  "sustainableRoe": 13,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.2 × 6% = 13.7% (house rf and ERP; beta 1.2 for a mono-regional micro-lender with two credit cycles in five years, above the mid-size bank average). sustainableRoe 13% = ROE at the ~1.4% ROA management now hopes to reach (exit-FY27 guide 1.2-1.4%) on ~9x assets to equity; Bandhan earned 11-12% in FY24-FY25 and 4.8% in FY26. g = 8% long-run book growth. Residual income fades ROE to 13% over 8 years, payout to 30%, 6% terminal growth.",
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 2.1,
+      "bull": 2.7,
+      "bear": 1.3
+     },
+     "why": "House rule (PLAYBOOK §4/§7b; FEDERALBNK bank-set note; LENDER-NOTES: no trough years for P/B): own one-year-forward P/B median since Apr-2021 from forwardMedianPb, all dates, 1.5x × the mid-size bank set's P/B move vs its own medians, +37.1% (FEDERALBNK, AUBANK, CUB, KARURVYSYA; Bandhan is outside the set as distorted) = 2.06x → 2.1x on Sep-28E book. Removing the FY26 trough year (1.6x → 2.2x, ₹450) is a sensitivity row only. Bull 2.7x = pre-break window (Apr-2021 to Mar-2024) 2.0x × 1.371; bear 1.3x = post-break window (since Apr-2024, all dates) 1.0x × the set's same-window move +26.8%. Both windows are untrimmed. The rule ignores Bandhan's own de-rating (−34% vs its median): flagged; see the valuation chapter for the value we would underwrite."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (13 − 8) ÷ (13.7 − 8) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 13.7% cost of equity, ROE fading to 13%, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 10,
+      "bull": 12,
+      "bear": 8
+     },
+     "why": "Cross-check only. JM Financial's 1.2x FY28E book ÷ its FY28E EPS ₹20.5 ≈ 11x; we use 10x, the street's implied multiple on a 1.2x book and 12% ROE."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.15,
+   "opexDelta": -0.1,
+   "creditCostDelta": -0.3,
+   "sustainableRoe": 15,
+   "narrative": "Micro-loan cycle normalises: advances +16/17/17%, yield +15bp as EEB growth returns, opex 10bp lower, credit cost ~1.3-1.5%; ROA reaches the old 1.6-1.8% ambition by FY29 and long-run ROE 15%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -4,
+   "yieldDelta": -0.3,
+   "cofDelta": 0.2,
+   "creditCostDelta": 0.9,
+   "sustainableRoe": 10,
+   "narrative": "Another micro-loan stress round (weak monsoon, energy shock, over-leverage in the east): advances +10/11/11%, yield −30bp, funding 20bp dearer, credit cost ~2.5-2.7% (FY25-FY26 levels); ROA stuck below 1%, long-run ROE 10%; the market keeps valuing Bandhan at its post-2024 ~1x book."
+  }
+ },
+ "_q2Note": "Q2FY27 results update (29-Oct-2026): changed drivers carry a _q2Why note; the initiation wording above each is kept as published. Old file: research/versions/2026-09-30-initiation.json.",
+ "_aumGrowthQ2Why": "Unchanged at 14/15/15%. Net advances rose only 3.0% in H1 (₹1,50,100 cr to ₹1,54,600 cr; +14.9% YoY), but management reaffirmed ~14% for FY27 on 28-Oct-2026 and FY26 shows the H2 skew (+11.5% Sep-25 to Mar-26). EEB decline arrested (flat QoQ, 8-10% H2 growth targeted); non-EEB +19.8% YoY. Risk flagged: deposits +9.2% YoY lag loans.",
+ "_yieldOnAumQ2Why": "FY27 kept (Q2 annualised 15.0% on average net advances, H1 15.0%). FY28-29 +5bp: 49% of loans are repo-linked and reprice from the first day of the next quarter, so the Oct-2026 25bp repo hike adds ~10-11bp from Jan-2027 (Q2 call); MFI rates unchanged.",
+ "_costOfFundsQ2Why": "FY27 kept: Q2 interest expended ₹2,793 cr (company cost of funds 6.4%, flat QoQ); the model already carries H2 interest above the Q2 run-rate. FY28-29 +10bp: the rate cycle has turned (repo +25bp, CD rates rising), SA balances ran off after the rate cut (CASA 26.7%, −269bp QoQ) and bulk deposits rose ₹4,300 cr.",
+ "_creditCostQ2Why": "FY27 kept at 1.8% (Q2 1.87% annualised on average net advances, company 1.8% for Q1, Q2 and H1). FY28-29 +15bp/+10bp: expected-credit-loss provisioning starts 1-Apr-2027; management estimates the transition at ~₹2,200 cr (through capital, five-year amortisation) and an ongoing flow impact of 15-20bp (Q2 call). EEB collection efficiency 99.3% and the DPD pool −17% QoQ argue against more.",
+ "_otherIncomeQ2Why": "H1FY27 other income ₹1,309 cr was +2.9% YoY (Q2 ₹705 cr, +29% YoY on processing fees +30% and third-party +26%; H1FY26 had ₹251 cr more treasury gains). FY27E cut ₹100 cr (H2 +12% YoY was needed, now +6%). FY28-29 cut ₹200-250 cr for the IRDAI draft cap on bancassurance commissions (third-party income ~₹620 cr a year; management: a headwind it cannot be insulated from, impact not yet sized)."
+}

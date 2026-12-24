@@ -1,0 +1,265 @@
+{
+ "asOf": "2026-11-05",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "JM Financial (consolidated) on the lender engine, as of 30-Sep-2026 (Q1FY27 basis). JM is a mixed group: investment banking and institutional equities (CACM), Private Markets (wholesale/bespoke/real-estate credit and the ARC), Wealth and Asset Management, Affordable Home Loans, treasury. The engine has one loan book: 'AUM' = consolidated balance-sheet Loans (AR); interest income = the P&L interest line; everything else in Screener revenue (fees and commission, brokerage, fair-value and ARC gains, other operating income) is forecast as feeIncomePct of average loans, which is a calibration device, not an economic driver: the drivers are set so that profit matches our segment build (JMFINANCIL.ctx1.js checks it, within Rs5 cr). Profit attributable from Screener 'Profit for EPS'. Valuation = sum of the parts (street method), carried into the engine as an implied multiple of Sep-28E book by tools/authoring/JMFINANCIL.sotp.js (ABCAPITAL precedent).",
+ "history": {
+  "_why": "Closing loans, impairment and the fee/other-operating part of revenue from the consolidated statements (AR FY25 and FY26); see company.json annualKpis.",
+  "aum": {
+   "FY24": 15062.91,
+   "FY25": 9917.58,
+   "FY26": 9832.15
+  },
+  "provisions": {
+   "FY24": 577.23,
+   "FY25": 424.74,
+   "FY26": -237.17
+  },
+  "feeIncome": {
+   "FY24": 2230.41,
+   "FY25": 2481.71,
+   "FY26": 2570.84
+  },
+  "src": "AR FY26 p.157; AR FY25 consolidated statements"
+ },
+ "build": {
+  "_note": "Segment operating PAT after NCI (Rs crore), company basis. FY26 actual (Q4FY26 deck p.11): CACM 347, Private Markets 552 (543 operating), Wealth 132, Asset Management -50 (-30 after NCI in the call), Home Loans 76 (74 operating), Treasury and others 67; total 1,133 operating, 1,202 reported. Q1FY27: 32 / 228 / 19 / -5 (deck: -7 incl. NCI) / 17 / 1 = 292.",
+  "segPat": {
+   "cacm": [
+    340,
+    370,
+    410
+   ],
+   "pm": [
+    495,
+    520,
+    560
+   ],
+   "wm": [
+    105,
+    140,
+    175
+   ],
+   "am": [
+    -27,
+    -15,
+    -5
+   ],
+   "hl": [
+    90,
+    115,
+    145
+   ],
+   "tr": [
+    0,
+    20,
+    25
+   ]
+  },
+  "_cacmWhy": "Q1FY27 Rs32 cr (lack of primary issues); July transaction revenue improved; 60 filed IPOs ~Rs1.5 lakh cr; management expects H2 better than H1 and needs 7-8 months' visibility (Q4 call). FY27E Rs270 cr = Q1 32 + ~Rs80 cr a quarter; FY28E Rs370 cr (FY26 level +7%), FY29E Rs410 cr. FY25 Rs322 cr, FY26 Rs347 cr.",
+  "_pmWhy": "Q1FY27 Rs228 cr (one of the best ARC quarters: >Rs2,000 cr gross resolutions, group share of cash flows >Rs1,200 cr; NCI Rs79 cr). FY27E Rs560 cr = Q1 + ~Rs110 cr a quarter; recoveries guided Rs250-300 cr a year FY26-28. FY28E Rs520 cr: non-core book runs off, real estate shrinks, bespoke grows 15-20%; FY29E Rs560 cr. ROE ~8% on ~Rs6,600 cr capital (FY26 8.3%).",
+  "_wmWhy": "Q1FY27 Rs19 cr (market volatility; RM headcount 1,004 after hiring); FY26 Rs132 cr; management: hiring phase over, focus on productivity. FY27E Rs105 cr, FY28E Rs150 cr, FY29E Rs185 cr (wealth loans +43% YoY, recurring AUM +7%).",
+  "_amWhy": "Mutual fund AMC (59.5% owned) loss-making: FY26 -Rs30 cr after NCI (call) / -Rs50 cr (deck, before NCI split); Q1FY27 -Rs5 cr. Breakeven by FY29E as AIF launches add fees.",
+  "_hlWhy": "AUM +28% YoY to Rs3,715 cr in Q1FY27, disbursements +87%; FY26 PAT Rs74-76 cr (+45%). +22-26% a year.",
+  "_trWhy": "Treasury and others: FY26 Rs67 cr, Q1FY27 Rs1 cr (Q1FY26 Rs47 cr); lower surplus cash after dividends. Rs20/35/40 cr.",
+  "total": [
+   1003,
+   1150,
+   1310
+  ],
+  "_q2Why": "Q2FY27 (deck p.20, call 5-Nov-2026), segment PAT after NCI: CACM 127, Private Markets 77, Wealth 30, Asset Management -10, Home Loans 18, Treasury and others -2; total 240 (H1 531). Changes: CACM FY27E 270 -> 340; Private Markets FY27E 560 -> 495; Wealth FY28-29E 150/185 -> 140/175; Asset Management -22/-12/0 -> -27/-15/-5; Treasury 20/35/40 -> 0/20/25. Home Loans unchanged (H1 35 = +28% YoY; FY27E 90 needs H2 +17% on H2FY26 47).",
+  "_q2CacmWhy": "H1FY27 Rs158 cr (Q2 Rs127 cr, 4x QoQ; 26 ECM deals of ~Rs83,000 cr, #1 in IPOs + QIPs). Filed pipeline Rs1.3 lakh cr across 48 transactions; management expects to complete a large part in five-six months; October \"decent\"; Rs40-50 cr of fees lost to smaller deal sizes in Q2. Management called 15% growth \"very reasonable\" for FY27 (~Rs400 cr), which would need H2 nearly double H2FY26 (Rs128 cr); we assume H2FY27E ~Rs182 cr (Q2 pace less the deal-size cuts) -> FY27E Rs340 cr, about flat on FY26. FY28-29E unchanged (Rs370/410 cr): guidance of 15-20% growth peak-to-peak is already in them.",
+  "_q2PmWhy": "H1FY27 Rs305 cr; Q2 Rs77 cr (flat YoY, below our ~Rs110 cr a quarter: no large ARC resolution in the quarter and a mark-to-market loss on the Gokaldas Exports stake). A large ARC account resolved in NCLT in October (Rs330-340 cr of liquidity; part of the gain already in fair value). H2FY27E ~Rs190 cr -> FY27E Rs495 cr (was Rs560 cr). FY28-29E unchanged: standard loans +22% YoY, disbursements doubled, leverage to rise from 0.8x, offset by a smaller SR book (~Rs2,000 cr after the October resolution).",
+  "_q2WmWhy": "H1FY27 Rs49 cr (Q2 Rs30 cr); wealth broke even in September but management now sees full-year profitability in FY28, three to four quarters later than planned, and recruitment resumes from early FY28. FY27E Rs105 cr kept; FY28-29E trimmed to Rs140/175 cr.",
+  "_q2AmWhy": "Q2 loss Rs10 cr after NCI (H1 Rs14 cr); MF average AUM Rs13,500 cr (Q2FY26 Rs14,902 cr), SIP book Rs87 cr a month (Q1 Rs90 cr). First close of the Pre-IPO fund (Rs700 cr) helps from H2, but the MF needs \"a bit more time\" to break even and an SIF launches early next year. -27/-15/-5.",
+  "_q2TrWhy": "Treasury and others: Q2 -Rs2 cr, H1 -Rs1 cr (H1FY26 Rs65 cr, H2FY26 Rs2 cr): surplus cash is being deployed into private-markets loans (segment cash Rs3,077 cr -> Rs1,691 cr in Q2) and paid out as dividends. 0/20/25."
+ },
+ "aumGrowth": [
+  20,
+  15,
+  14
+ ],
+ "_aumGrowthWhy": "Loan book (balance sheet) Rs9,832 cr at Mar-26; company loan AUM +6.2% in Q1FY27 (Rs10,280 to Rs10,920 cr). Bespoke +15-20%, wealth loans/MTF ~15%, home loans +25%, real estate and non-core running off (Q1 call). Weighted ~10-13%.",
+ "yieldOnAum": [
+  16.2,
+  15.6,
+  15.2
+ ],
+ "_yieldOnAumWhy": "Interest income / average loans: 16.7% FY26 (Rs1,652 cr incl. interest on ~Rs4,400 cr of bank deposits and on the bespoke/real-estate book at ~14%; FY25 15.1% on a shrinking book). Mix shifts to home loans (13.1%) and MTF (~13.5% incl. broking yield).",
+ "feeIncomePct": [
+  24.56,
+  22.93,
+  22.01
+ ],
+ "_feeIncomePctWhy": "Calibration: non-interest revenue (fees, brokerage, fair-value and ARC gains) / average loans was 26.0% in FY26 (Rs2,571 cr) and 19.7% in FY25. It is set so that revenue and profit match the segment build; fee growth comes from CACM recovery, wealth and the ARC.",
+ "costOfFunds": [
+  8.7,
+  8.6,
+  8.5
+ ],
+ "_costOfFundsWhy": "Finance cost / average borrowings: 8.6% FY26 (Rs999 cr), Q1FY27 ~8.6% annualised (Rs247 cr). Home-loan cost of funds 8.4% (Q1 deck p.20).",
+ "opexPct": [
+  18.68,
+  17.03,
+  16.08
+ ],
+ "_opexPctWhy": "Operating costs incl. fee/commission expense and depreciation / average loans: 19.2% FY26 (Rs1,896 cr). Employee cost flat YoY in Q1FY27 (Rs297 cr). Costs grow ~8-10% a year, slower than revenue as wealth hiring is done.",
+ "creditCost": [
+  0.2,
+  0.6,
+  0.6
+ ],
+ "_creditCostWhy": "Impairment / average loans: 4.3% FY25 (Rs425 cr), -2.4% FY26 (Rs237 cr write-back on resolutions), Q1FY27 Rs13 cr. Non-core book still to run down; home-loan credit cost 0.6% (Q1 deck p.29). 0.4% FY27E, 0.6% after.",
+ "taxRate": [
+  24,
+  25,
+  25
+ ],
+ "_taxRateWhy": "FY26 25.5% (Rs404 cr on Rs1,580 cr), Q1FY27 19% (ARC gains). FY25 22.6% incl. a one-off Rs39 cr deferred-tax credit.",
+ "minorityPct": [
+  9,
+  7,
+  7
+ ],
+ "_minorityPctWhy": "NCI is now mostly the ARC (81.8% owned) and the AMC (59.5%): FY26 ~0% (losses in AMC offset ARC), Q1FY27 21% of PAT (Rs77 cr on ARC resolutions). 12% FY27E, 7% after.",
+ "payout": [
+  35,
+  40,
+  40
+ ],
+ "_payoutWhy": "FY26 DPS Rs3.25 (26% of EPS); Rs5.95/share paid or proposed over the last five quarters (Q1 deck p.4); management raised payouts but says NBFC payout rules cap them (Q1 call).",
+ "otherIncome": [
+  90,
+  45,
+  50
+ ],
+ "_otherIncomeWhy": "Screener other income: Rs17 cr FY26 (after Rs132 cr moved to revenue and the -Rs21 cr labour-code exceptional), Rs43 cr FY25; Q1FY27 Rs24 cr.",
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 3,
+   "feeDelta": 2,
+   "creditCostDelta": -0.2,
+   "sustainableRoe": 15,
+   "narrative": "IPO window reopens in H2FY27 (60 filed IPOs execute), wealth productivity improves, ARC recoveries stay strong; ROE reaches the mid-teens."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -4,
+   "feeDelta": -2,
+   "creditCostDelta": 0.6,
+   "sustainableRoe": 10,
+   "narrative": "Primary markets stay shut through FY28, wealth stays sub-scale, legacy real-estate and SR resolutions disappoint (write-downs); ROE stays near 9-10%."
+  }
+ },
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.2,
+  "erp": 6,
+  "g": 6,
+  "sustainableRoe": 13,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 40,
+  "rollForwardMonths": 6,
+  "_why": "Cost of equity 13.7% (beta 1.2: capital-market earnings plus wholesale credit). Long-run ROE 13% (group 11.7% FY26, management's aim is the mid-teens; Private Markets below the teens). The target is the sum of the parts (the street's method); the engine has no SOTP for lenders, so the value per share is carried as an implied multiple of Sep-28E book (written by tools/authoring/JMFINANCIL.sotp.js).",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "Sum of the parts (as implied P/B)",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E book",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.0917,
+      "bull": 1.5008,
+      "bear": 0.8056
+     },
+     "why": "SOTP value per share expressed as a multiple of Sep-28E book: fee businesses on P/E (13.5x), Private Markets and home loans on justified P/B, treasury at book, on Sep-2026 segment books grown to Sep-2027. Set by tools/authoring/JMFINANCIL.update-Q2FY27.js (initiation: JMFINANCIL.sotp.js)."
+    },
+    {
+     "key": "pe",
+     "name": "Group P/E (own median x set move)",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 13.5,
+      "bull": 17,
+      "bear": 11.5
+     },
+     "why": "Own one-year-forward P/E median since Apr-2021 x the broking-and-wealth set's move; checked in JMFINANCIL.ctx."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(13 - 6) / (13.7 - 6) on Sep-27E book."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus profits above a 13.7% cost of equity, ROE fading to 13%."
+    }
+   ]
+  }
+ },
+ "bs": {
+  "loansPctOfAum": [
+   162.81,
+   157.35,
+   152.82
+  ],
+  "liquidityPctOfAum": [
+   52.55,
+   45.7,
+   40.08
+  ],
+  "fixedPctOfAum": [
+   6.7,
+   5.9,
+   5.24
+  ],
+  "otherLiabPctOfAum": [
+   28.82,
+   25.8,
+   23.27
+  ]
+ },
+ "_bsWhy": "Balance sheet as % of closing loans. JM carries large non-loan assets (FY26: investments incl. security receipts Rs6,209 cr, bank balances Rs4,396 cr, receivables Rs1,431 cr, other financial assets Rs2,727 cr) that do not grow with the loan book: we hold investments ~Rs6,200 cr, fixed assets ~Rs800 cr and other liabilities ~Rs4,000-4,200 cr flat in rupees and let other assets grow ~5% a year, so total assets reach ~Rs27,600 / 29,400 / 31,600 cr and borrowings (the balancing item) ~Rs12,300 / 13,300 / 14,700 cr (FY26 Rs11,635 cr). Holding the FY26 ratios instead would add ~Rs3,700 cr of borrowings by FY29E and understate profit by ~Rs200 cr.",
+ "_q2AumGrowthWhy": "Loans grew faster than our 10% in H1: standard loans (private markets, wealth, home loans on book) Rs10,270 cr at Sep-2026, +23% YoY; private-markets standard loans +18% QoQ to Rs4,748 cr on Rs977 cr of disbursements; wealth loans +30% YoY; home-loan AUM +30%. Management guides ~20% for private-markets loans, 20-25% wealth, 25-30% home loans. 20/15/14%.",
+ "_q2OpexWhy": "Operating costs incl. fee/commission expense and depreciation, ex impairment: H1FY27 ~Rs999 cr (Q1 509, Q2 490). Held in rupees at ~Rs2,020 / 2,160 / 2,335 cr (FY27-29E) as the loan book grows faster; the % of average loans falls because costs do not scale with loans.",
+ "_q2CofWhy": "Finance cost H1FY27 Rs505 cr on ~Rs11,500 cr of average borrowings: ~8.8% annualised (our 8.4%). 8.7/8.6/8.5%.",
+ "_q2CreditCostWhy": "H1FY27 impairment a net write-back of Rs2 cr (Q1 +Rs13 cr, Q2 -Rs15 cr); non-core book to run down in 9-12 months. FY27E 0.2% (was 0.4%); 0.6% after, unchanged.",
+ "_q2MinorityWhy": "NCI H1FY27 Rs65 cr on Rs597 cr of PAT (11%): Q1 +Rs77 cr on ARC resolutions, Q2 -Rs12 cr (AMC and ARC losses shared). FY27E 9% (was 12%); 7% after.",
+ "_q2PayoutWhy": "Interim DPS Rs1.65 (+10% on Rs1.50); management hopes the final grows similarly (FY26 final Rs1.75), so FY27E DPS ~Rs3.6, a ~35% payout (was 40%). 40% after, unchanged.",
+ "_q2OtherIncomeWhy": "Screener other income Rs24 cr in each of Q1 and Q2FY27 (H1 Rs48 cr). FY27E Rs90 cr (was Rs40 cr).",
+ "_q2FeeWhy": "Calibration (as at initiation): set so that attributable profit matches the revised segment build (Rs1003 / 1150 / 1310 cr). Rupee fee income is little changed; the % falls because average loans are higher.",
+ "_q2BsWhy": "Sep-2026 balance sheet (deck p.7): total Rs25,734 cr (Mar-26 Rs26,537 cr), borrowings Rs11,328 cr, other liabilities incl. SR holders Rs3,136 cr: non-loan assets fell ~Rs2,100 cr in H1 as cash went into loans. Re-based so non-loan assets are ~Rs14,400 cr at Mar-27E (investments ~Rs6,200 cr and fixed assets ~Rs800 cr flat, other assets +5% a year after) and other liabilities ~Rs3,400-3,600 cr; borrowings (the balancing item) rise as private markets resumes borrowing."
+}

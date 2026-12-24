@@ -1,0 +1,165 @@
+{
+ "asOf": "2026-10-23",
+ "_note": "Nippon Life India AMC, consolidated (AIF, Singapore and GIFT City subsidiaries are small; non-MF businesses ~8% of gross revenue per the Q1FY27 call). Screener basis after NAM-INDIA.patch.js: revenue = revenue from operations (management, PMS and advisory fees); other income = treasury income on the company's own investments plus small items; EBITDA = revenue less fee/commission, employee and other expenses (before depreciation and lease finance cost). EPS on Screener's share count (~63.8 cr; 63.81 cr in issue at Mar-2026, AR FY26). Q1FY27 is the last reported quarter. Forecasts carry no exceptional items (the SEBI Yes Bank AT-1 settlement reported in the press in Apr-2026 was not confirmed by the company by 30-Sep-2026; no provision, see governance).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueBuild": {
+  "_note": "Revenue = mutual-fund average AUM (AAAUM, Rs bn) x revenue yield (consolidated revenue from operations / MF AAAUM, bps; includes ~8% non-MF fees). NAM-INDIA.ctx1.js checks AAAUM x yield against the model revenue (revenueGrowth below, applied to FY26 revenue of Rs2,708.7 cr) within 0.5%.",
+  "baseFy26": {
+   "aaumBn": 6738,
+   "yieldBps": 40.2
+  },
+  "aaumGrowthPct": [
+   15.3,
+   16,
+   15
+  ],
+  "yieldBps": [
+   40.3,
+   39,
+   37.8
+  ],
+  "_why": "AAAUM: FY26 Rs6,738 bn (+24.8%; MOSL 22-Jul-2026 p.8). Q1FY27 QAAUM Rs7,515 bn (+23% YoY, +3.7% QoQ; deck p.10), already 11.5% above the FY26 average. FY27E +16% (Rs7,816 bn): Q1 actual, then about +2.5% a quarter from SIP and ETF flows (annualised systematic book Rs446 bn) and flat markets; MOSL has +19.5%. FY28E +16%, FY29E +15%: industry QAAUM grew 15% in the year to Jun-2026 (AMFI via deck p.5) and NAM gained 54 bps of share in that year (8.49% to 9.04%); we assume share gains slow. Yield: FY26 40.2 bps (Rs2,708.7 cr on Rs6,738 bn); Q1FY27 40.8 bps (MOSL); management guides a 1-2 bps fall a year in the blended yield as schemes grow into lower BER slabs (Q1FY27 call, CFO). We take 40.3 bps in FY27E (Q1 high, then the passive and ETF mix grows) and -1.2/-1.3 bps a year after (MOSL MF yield 39.9 / 38.7 bps).",
+  "_q2Why": "Q2FY27 (22-Oct-2026): MF QAAUM Rs7,871 bn (+4.7% QoQ, our path +2.5%), but closing MF AUM Rs7,540 bn was 4% below the quarter average after the Sep sell-off (deck p.9). We assume Q3/Q4 QAAUM ~Rs7,750 / 7,950 bn: FY27E AAAUM Rs7,772 bn, +15.3% (was +16%); FY28-29E growth kept. Yield: Q2 40.4 bps on the Screener basis (Q1 40.8; management: telescopic pricing as equity schemes grow, regulatory change all in Q1); H2 ~40.0 / 39.8 bps, so FY27E stays ~40.3 bps; FY28-29E unchanged at 39.0 / 37.8."
+ },
+ "revenueGrowth": [
+  15.5,
+  12.4,
+  11.5
+ ],
+ "_revenueWhy": "From the AUM x yield build above: Rs3,150 / 3,536 / 3,941 cr. Street FY27E: MOSL Rs3,248 cr, ICICI Direct Rs3,170 cr, PL Rs3,122 cr, Axis Rs3,260 cr; FY28E Rs3,643-3,781 cr. Our FY28E is 3-7% lower on slower AUM growth and a faster yield fall.",
+ "ebitdaMargin": [
+  65.8,
+  65.3,
+  65.4
+ ],
+ "_marginWhy": "Screener basis. FY26 66.3%, FY25 64.6%, Q1FY27 66.2% (opex Rs259 cr, +19% YoY). Guidance (Q1FY27 call, CFO): operating expenses ex-ESOP to grow 18-20% a year for 6-8 quarters on technology, brand and digital; ESOP charge ~Rs60 cr in FY27 (FY26 Rs43.0 cr, AR note 20) and falling after. FY27E opex Rs1,090 cr (ex-ESOP Rs871 cr x 1.19 + Rs60 cr ESOP), FY28E +14%, FY29E +11% (guided pace eases after 6-8 quarters, ESOP falls): margin 65.4% / 64.9% / 65.0%. Below MOSL (67.0% / 67.3%) because our revenue is lower and we take the cost guidance at face value.",
+ "capex": [
+  70,
+  70,
+  75
+ ],
+ "_capexWhy": "FY26 Rs87 cr, FY27E Rs73 cr (MOSL); FY25 Rs570 cr included the new corporate office (Rs517 cr building, AR FY26 PDF p.255 fixed-asset note, standalone, FY25 addition). Rs70-75 cr a year.",
+ "depRateOnGrossBlock": 4.6,
+ "_depWhy": "Depreciation Rs40.3 cr in FY26 (AR FY26 note 21; Rs21.6 cr right-of-use, Rs17.6 cr PP&E incl. the new office); Q1FY27 Rs12.0 cr (+42% YoY). The rate gives ~Rs50 cr in FY27E (MOSL Rs55 cr) on a gross block that includes the Rs517 cr office building.",
+ "treasuryYield": [
+  8.3,
+  7,
+  7
+ ],
+ "_treasuryWhy": "Treasury = cash + investments (Screener: investments Rs3,767 cr at Mar-2026). Company investment book Rs4,052 cr at Mar-2026 and Rs4,527 cr at Jun-2026: 72% debt schemes, 15-16% equity schemes (seed capital, much in small and mid caps), 9-10% FDs and tax-free bonds, 4% AIFs and others (deck p.36). Income is mostly mark-to-market (AR note 19: gains on investments Rs179.2 cr of Rs224.3 cr in FY26). FY22-26 other income / average book ~5-11% (median ~7.6%). FY27E: Q1 actual Rs170 cr plus ~Rs63 cr a quarter (6.5% a year) = ~Rs360 cr, 9.2% of the opening book. FY28-29E 7%.",
+ "otherIncome": [
+  -88,
+  9,
+  9
+ ],
+ "_otherIncomeWhy": "Non-treasury items in AR FY26 note 19: miscellaneous income Rs9.3 cr (FY25 Rs2.5 cr). Rs9 cr a year.",
+ "interest": [
+  7,
+  7.5,
+  8
+ ],
+ "_interestLabel": "Finance cost (lease interest)",
+ "_interestWhy": "Lease interest only (Screener 'borrowings' Rs75 cr = lease liabilities). FY26 Rs7.0 cr, Q1FY27 Rs1.6 cr.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "FY26 22.5% (Q4 16.4% on MTM losses), FY25 24.1%, Q1FY27 24.3%; 25% as MOSL.",
+ "payout": [
+  90,
+  90,
+  90
+ ],
+ "_payoutWhy": "FY26 Rs21.50 a share (interim Rs9 + final Rs12.50) = 90% of EPS; FY22-26 72-99% (Screener, realigned). 90%; no buyback.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 62,
+  "fadeCapexPctTo": 1.5,
+  "depPctOfSales": 1.4,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A debt-free fee business whose revenue moves with equity markets: 0.9 (Ke 11.9%), as HDFCAMC and CAMS.",
+  "_tgWhy": "Long-run nominal growth of financial savings (~10%) less fee compression: 6%, as HDFCAMC.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~11% (FY29E) to 8% over 15 years as AUM growth slows and yields keep falling.",
+  "_fadeMarginWhy": "EBITDA margin eases from 64.4% to 62%: a lower-yield passive mix and regulators' steady cuts to expense ratios.",
+  "_fadeCapexWhy": "Capex ~1.5% and depreciation ~1.4% of revenue (FY26 3.2% and 1.5%, the office purchase now behind)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Equity markets rise, SIP and ETF flows keep compounding and NAM keeps gaining 40-50 bps of share a year as it has since 2020; yields fall only 1 bp a year: revenue growth 4 points a year above our base and margin 1.5 points higher, on the bull multiple.",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 1.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "A market fall cuts equity AUM, SEBI cuts expense ratios again, the bullion-ETF boom reverses and cost growth of 18-20% runs on: revenue growth 6 points a year below our base and margin 3 points lower, on the bear multiple.",
+   "revenueGrowthDelta": -6,
+   "marginDelta": -3,
+   "fadeMarginTo": 58
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 29,
+      "bull": 33,
+      "bear": 18.5
+     },
+     "why": "Street method (P/E on FY28E / Sep-28E). Multiple derived by NAM-INDIA.ctx2.js and synced by NAM-INDIA.val.js: own one-year-forward P/E median since Apr-2021 (forwardMedian, 27.5x) x the AMC set's five-year trailing P/E move (+6.0%: median of HDFC AMC -11.5% with its blank Screener weeks rebuilt, UTI AMC +6.0%, Aditya Birla Sun Life AMC +30.7%) = 29.2x, nearest half-turn 29x. Bull / bear: own 75th / 25th percentile x the same move. Reported EPS incl. treasury income; core P/E is a sensitivity row."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 20,
+      "bull": 24,
+      "bear": 14.5
+     },
+     "why": "Cross-check: own forward EV/EBITDA median since Apr-2021 (21.3x) x the AMC set's five-year EV/EBITDA move (-5.2%, UTI AMC; HDFC AMC on Screener's series with blank weeks dropped) = 20.2x, nearest half-turn 20x; plus investments and cash."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at Ke 11.9% (beta 0.9), 15 years, terminal growth 6%; treasury enters as net cash; a cross-check, not blended."
+    }
+   ]
+  }
+ },
+ "_revenueQ2Why": "AUM x yield after Q2: Rs3,129 / 3,516 / 3,919 cr (was 3,150 / 3,536 / 3,941), -0.6% to -0.7%.",
+ "_marginQ2Why": "Q2 opex (Screener basis) Rs258 cr, flat QoQ; H1 Rs517 cr (+16% YoY). Management kept the 18-20% cost-growth guidance (Q2 call, Deputy CFO), with AIF hiring adding cost over 3-6 quarters; ESOP charge ~Rs58 cr for FY27. We take FY27E opex Rs1,070 cr (H2 +18% YoY; was Rs1,090 cr), then +14% / +11%: margin 65.8% / 65.3% / 65.4% (+40-50 bp).",
+ "_treasuryQ2Why": "Q2 other income only Rs23 cr (Q1 Rs170 cr) on MTM losses as bond yields rose 44 bp and equities fell; book Rs4,098 cr at Sep-2026 after the final dividend. FY27E treasury ~Rs326 cr (H1 Rs193 cr + ~Rs67 cr a quarter): 8.3% of the opening book (was 9.2%).",
+ "_otherIncomeQ2Why": "FY27E includes the Rs96.8 cr SEBI settlement (Yes Bank AT-1 matter: Rs89.1 cr fee reversal incl. interest + Rs7.7 cr regulatory costs), shown by the company as an exceptional item and by Screener in other income: Rs9 cr less Rs96.8 cr. One-off; FY28-29E unchanged."
+}

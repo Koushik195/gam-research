@@ -1,0 +1,199 @@
+{
+ "asOf": "2026-10-19",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Yes Bank (Screener consolidated; subsidiary YES Securities is small: FY26 consolidated PAT ₹3,512 cr vs standalone ₹3,476 cr) on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis. No bank layout in the engine (bank-set note at the top of FEDERALBNK.ctx.js): AUM = net advances; 'yield' = all interest earned (advances, investments incl. RIDF/PSL-shortfall deposits, balances) ÷ average advances; funding = deposits + borrowings (balancing item); core fees, treasury and interest on tax refunds sit in Other Income (otherIncome, ₹ cr); CASA, CRR/SLR, RWA, CET1 and the deferred tax asset are not modelled (cited as KPIs). Sources: Q1FY27 results presentation and call (18-Jul-2026), Q4FY26 presentation (18-Apr-2026), Q4FY25 and Q4FY23 presentations for history. The ₹16,000 cr enabling capital-raise resolution is NOT in the base case (no issue launched by 30-Sep-2026).",
+ "history": {
+  "_why": "aum = net advances at March (standalone; consolidated advances are the same). provisions = non-tax provisions and contingencies (standalone, net of security-receipt write-backs). FY21 advances not captured (gap).",
+  "aum": {
+   "FY20": 171443,
+   "FY22": 181052,
+   "FY23": 203269,
+   "FY24": 227799,
+   "FY25": 246188,
+   "FY26": 273445
+  },
+  "provisions": {
+   "FY22": 1480,
+   "FY23": 2220,
+   "FY24": 1886,
+   "FY25": 1086,
+   "FY26": 912
+  },
+  "src": {
+   "aum": "Q4FY23 presentation PDF p5 (Mar-20), PDF p17 (Mar-22, Mar-23); Q4FY25 presentation PDF p20 (Mar-24, Mar-25); Q4FY26 presentation PDF p5 (Mar-26)",
+   "provisions": "Q4FY23 presentation PDF p16 (FY22-FY23: total provisions less tax); Q4FY25 presentation PDF p19 (FY24-FY25: total provisions less tax); Q4FY26 presentation PDF p5 (FY26)"
+  }
+ },
+ "aumGrowth": [
+  19,
+  14,
+  14
+ ],
+ "_aumGrowthWhy": "Advances +11.1% in FY26 and +18.3% YoY at Jun-26 (+4.3% QoQ), but the CFO says part of the corporate growth is 'transitional and shorter tenure' and underlying growth on average balances is '15% to 16%'; the CEO targets 'a little above' the industry, 'maybe 15% to 17%' (Q1FY27 call). Retail (45% of loans) grew only 6.9% while disbursements rose 27.5%. CET1 of 14.0% covers about four quarters of growth (CFO). We take 16% / 16% / 15%.",
+ "yieldOnAum": [
+  11.4,
+  11.35,
+  11.4
+ ],
+ "_yieldOnAumWhy": "All interest earned ÷ average net advances: 11.63% FY26 (₹30,208 cr consolidated on ₹2,59,817 cr), 11.5% annualised in Q1FY27 (₹8,054 cr) after the Dec-2025 repo cut reached loan yields (yield on advances 9.1% vs 9.9% a year earlier). Two offsets keep the ratio roughly flat from here: the run-down of low-yielding RIDF/PSL-shortfall deposits (₹27,449 cr, 5.9% of assets; management target <5% within a year) and retail disbursements growing 25-30% (call); corporate growth dilutes. 11.45% / 11.4% / 11.4%.",
+ "costOfFunds": [
+  5.35,
+  5.2,
+  5.15
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average deposits + borrowings: 5.52% FY26 (₹20,450 cr), ~5.5% annualised in Q1FY27. The bank's cost of deposits fell from 5.9% (Q1FY26) to 5.4% (Q1FY27) after SA and TD rate cuts; term deposits reprice with a lag, CASA is 32.7%, and rating upgrades (Moody's Ba1, CARE AA+, ICRA AA, S&P BB+) cheapen wholesale money. Management targets NIM 'north of 3%' by FY28 (2.7% in Q1FY27), which needs ~30bp off funding costs. Deposit competition is 'intense' (CEO), so we take only part of it: 5.3% / 5.15% / 5.1% (our NII ÷ advances rises ~30bp by FY29E).",
+ "opexPct": [
+  4.05,
+  3.95,
+  3.85
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average advances: 4.34% FY26 (₹11,287 cr consolidated = Screener expenses + depreciation − ₹912 cr provisions), 4.2% annualised in Q1FY27. Opex grew only 4.6% in FY26 and 4.1% YoY in Q1FY27 while income grew 11%; cost-to-income fell from 71.3% (FY25) to 62.8% (Q1FY27). Branch additions (82 in FY26), technology (IT +18% YoY) and PSLC purchases continue, so costs grow ~10-11% a year against ~16% loan growth: 4.15% / 3.95% / 3.8% (bank-style cost-to-income ~60% → ~55%).",
+ "creditCost": [
+  0.42,
+  0.6,
+  0.65
+ ],
+ "_creditCostWhy": "Provisions ÷ average advances: 0.35% FY26 and 0.56% annualised in Q1FY27, both NET of write-backs on security receipts from the 2022 J.C. Flowers ARC sale (₹1,559 cr in FY26, ₹86 cr in Q1FY27; guidance ₹800-1,000 cr for FY27). Provisions on NPAs alone ran at ₹507 cr in Q1FY27 (~0.7% annualised). As the SR pool runs off, the net cost converges on the gross: 0.5% FY27E, 0.6% FY28E, 0.65% FY29E (below the gross run-rate because GNPA is 1.3%, retail slippages are at a 10-quarter low and recoveries continue). RBI's expected-credit-loss rules from Apr-2027 are not modelled (transition impact not disclosed).",
+ "taxRate": [
+  21,
+  25,
+  25
+ ],
+ "_taxRateWhy": "Effective tax 24% FY26 (consolidated), 18% in Q1FY27 (₹238 cr on ₹1,309 cr standalone). Yes Bank books tax at ~25% and uses its deferred tax asset to pay less cash tax (CFO: DTA unwind adds to CET1). 24% FY27E, 25% after.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend since FY19 (Screener payout 0% FY21-FY26; an investor on the Q1FY27 call: 'you have not paid any dividends'). Management is conserving CET1 (14.0%) and has an enabling resolution to raise equity, so we assume none to FY29E.",
+ "minorityPct": [
+  0,
+  0,
+  0
+ ],
+ "_minorityPctWhy": "YES Securities is wholly owned; Screener's Profit for EPS equals net profit.",
+ "otherIncome": [
+  7850,
+  8750,
+  9850
+ ],
+ "_otherIncomeWhy": "Screener Other Income = core fees + treasury gains + interest on tax refunds (+ YES Securities in consolidated). FY26: ₹7,084 cr consolidated (standalone ₹6,759 cr = core fees ₹5,947 cr + treasury/tax-refund ₹813 cr); Q1FY27 ₹1,870 cr consolidated (standalone core fees ₹1,506 cr, +18.7% YoY; treasury/tax refunds ₹292 cr). Built as core fees +15% / +14% / +14% (₹6,840 / 7,800 / 8,890 cr), treasury and other ₹700 / 600 / 600 cr, and ~₹310-360 cr from consolidation; rounded to ₹7,850 / 8,750 / 9,850 cr.",
+ "capitalRaise": [
+  -6298,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "Shareholders refreshed an enabling resolution to raise up to ₹16,000 cr (Q1FY27 call: 'only refreshing that enabling resolution'); the CFO says CET1 of 14% is enough for 'the next 4 quarters of growth' and a raise would come 'in the 13% handle'. No issue was launched by 30-Sep-2026, so none in the base; it is a risk to per-share numbers (see report).",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "_newSharesWhy": "Share count 3,136 cr (FY26 Profit for EPS ÷ EPS; capital ₹6,276 cr at ₹2 face value); 3,139 cr at Jun-26 (ESOPs).",
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.15,
+  "erp": 6,
+  "g": 8,
+  "sustainableRoe": 11,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.15 × 6% = 13.4% (house rf and ERP; beta 1.15 as for RBL Bank: a mid-size bank that failed in 2020, now anchored by SMBC at 24.9% but without a promoter). sustainableRoe 11%: ROA ~1.1-1.2% (management: 'around 1%' in FY27, NIM 'north of 3%' by FY28) on ~9.5x assets to equity. g = 8% long-run book growth.",
+  "blend": {
+   "round": 0.5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.6,
+      "bull": 1.8,
+      "bear": 1.15
+     },
+     "why": "The street's method (JM Financial 1.1x FY28E P/BV, Nomura 1.1x Mar-28F book, ICICI Securities P/ABV, Goldman Sachs P/B). 1.6x = own one-year-forward P/B median since 1-Apr-2022 (1.17x; turnaround rule: losses in FY20-FY21, window from the April after the first full profit year FY22; series neutral to the Dec-2022 Carlyle/Advent issue and the FY25 warrant conversion) × the bank set's move over the same window (+39.4%: FEDERALBNK, AUBANK, CUB, KARURVYSYA vs their medians since Apr-2022; set note in FEDERALBNK.ctx.js), to the nearest 0.05x. Bull 1.8x = own 75th percentile × the same move; bear 1.15x = own median with no sector factor. The rule lands far above every broker; the value we would underwrite (last 12 months × same-window move, 1.25x) is shown on the cover."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the cost of equity, ROE fading to 11%, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 14,
+      "bull": 15,
+      "bear": 13
+     },
+     "why": "Cross-check only. 14x = own one-year-forward P/E median since 1-Apr-2025 (forward EPS FY26 onward, after EPS left the near-zero range of FY22-FY24); 25th-75th percentile 13-15x; the bank set has no P/E move, so no sector factor."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 3,
+   "cofDelta": -0.15,
+   "creditCostDelta": -0.15,
+   "sustainableRoe": 13,
+   "narrative": "SMBC lifts the franchise: cheaper wholesale and foreign-currency funding, Japanese-corporate business, loans +18-19%, NIM toward the guided 3%+ and credit cost ~0.5%; long-run ROE 13%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -4,
+   "yieldDelta": -0.15,
+   "cofDelta": 0.1,
+   "creditCostDelta": 0.35,
+   "sustainableRoe": 9,
+   "narrative": "Deposit competition keeps funding dear, corporate growth dilutes yields, security-receipt gains dry up and retail credit costs rise toward 1%; ROE stays ~7-8%, long-run 9%."
+  }
+ },
+ "_q2Note": "Q2FY27 update (19-Oct-2026): results 17-Oct-2026, call 17-Oct-2026; Supreme Court AT1 judgment of 15-Oct-2026. Changed: aumGrowth, yieldOnAum, costOfFunds, opexPct, creditCost, taxRate, capitalRaise. Valuation method and multiples unchanged.",
+ "_q2AumGrowthWhy": "Advances ₹3,09,510 cr at Sep-26 (+23.7% YoY, +8.6% QoQ), of which ~₹15,000-18,000 cr are foreign-currency term loans funded by FCNR(B) deposits under the RBI swap window (ex these +17.6% YoY, +3.2% QoQ). Sep-26 is already 98% of our old Mar-27E. FY27E 19% (Mar-27 ~₹3,25,000 cr). FY28-29E cut to 14%: pro forma CET1 is 11.4% after the AT1 judgment and management says it can grow ~11% without consuming capital (15% RWA growth costs 30-40bp of CET1), so growth is now capital-constrained.",
+ "_q2YieldWhy": "NIM fell to 2.6% (Q1 2.7%) on the FCNR(B)-funded foreign-currency loans (low spread). Q3 NIM guided similar to Q2 with a slight negative bias; Q4 benefits from RIDF run-down (₹8,000 cr in H2) and loan repricing from November. FY27E and FY28E trimmed 5bp as the FCNR book stays in the mix; FY29E unchanged.",
+ "_q2CofWhy": "Cost of funds 5.7% / cost of deposits 5.5% in Q2 (company). The AT1 principal (₹8,415 cr) moves from reserves to borrowings (CFO); its coupon is well above our average cost of funds, and deposit growth (+19.5% YoY) leaned on term and FCNR(B) money (CASA ratio 30.0% from 32.7%). +5bp in each year.",
+ "_q2OpexWhy": "Opex +14.2% YoY (standalone ₹3,026 cr; cost-to-income 64.3%). The FCNR-funded loans add balance sheet with little cost, so opex ÷ advances is cut 10bp in FY27E; FY28-29E roughly unchanged in rupees as loan growth is cut.",
+ "_q2CreditWhy": "H1 provisions ₹711 cr (Q2 ₹317 cr, −24% YoY) after ₹395 cr of security-receipt gains in Q2; slippages ₹1,035 cr (1.3% annualised, from 2.0%), GNPA 1.2%, NNPA 0.2%, PCR 80.5%. FY27E cut to 0.42% (H2 provisions ~₹540 cr); FY28-29E unchanged as SR write-backs run off.",
+ "_q2TaxWhy": "Effective tax 18% in Q1 and 21% in Q2 (Screener consolidated); FY27E 21%.",
+ "_q2CapitalWhy": "Supreme Court judgment of 15-Oct-2026 upheld the Bombay High Court order quashing the 2020 write-down of ₹8,415 cr of AT1 bonds. Not booked in Q2 (auditors qualified the review), but the bank published a pro forma: net worth ₹46,970 cr against ₹53,268 cr reported (−₹6,298 cr, i.e. the principal net of tax), CET1 11.4% vs 13.7%, total CAR unchanged at 14.5%. We book that ₹6,298 cr reduction in FY27E net worth (entered here as a negative equity flow; the principal becomes borrowings). Coupon arrears for 2020-26, if payable, are not quantified by the bank and are NOT modelled (risk). No equity raise in the base: the CFO said there is no immediate need."
+}

@@ -1,0 +1,4085 @@
+{
+ "symbol": "AIIL",
+ "event": {
+  "date": "2026-11-04",
+  "type": "results-update",
+  "basisQuarter": "Q2FY27",
+  "rating": "SELL",
+  "ruleRating": "SELL",
+  "tp": 340,
+  "bull": 590,
+  "bear": 240,
+  "price": 515.95,
+  "priceDate": "2026-11-04",
+  "upside": -34.1,
+  "method": "Sum of the parts (book plus own median premium)",
+  "rule": {
+   "buy": 15,
+   "sell": -5
+  },
+  "estimates": {
+   "years": [
+    "FY27E",
+    "FY28E",
+    "FY29E"
+   ],
+   "sales": [
+    3199.4,
+    2844.5,
+    3236.5
+   ],
+   "ebitda": [
+    2639.4,
+    2204.5,
+    2536.5
+   ],
+   "pat": [
+    2089.1,
+    1678.5,
+    1947.2
+   ],
+   "eps": [
+    24.6,
+    19.8,
+    22.9
+   ]
+  },
+  "change": {
+   "rating": "maintained",
+   "from": "SELL",
+   "tpFrom": 310,
+   "tpChangePct": 9.7
+  },
+  "note": "Q2FY27: book +8.1% QoQ to Rs18,724 cr on OCI gains; PAT Rs418 cr beats our Rs244 cr path; TP 310->340 on the 30-Sep book, SELL retained"
+ },
+ "initiation": {
+  "symbol": "AIIL",
+  "listing": "NSE: AIIL · BSE: 539177",
+  "date": "30 September 2026",
+  "rating": "SELL",
+  "analysts": "GAM Research — Financials & Holding companies",
+  "cover": {
+   "headline": "A fund with a ticker, priced at 2.7x its book: SELL",
+   "lead": "Authum owns a ₹17,316 cr book (30-Jun-2026): mostly listed and unlisted shares at fair value, plus a ₹3,595 cr credit book built from the Reliance finance companies. That is ₹203.9 a share. The stock trades at ₹546.6, a **168% premium**. No broker covers it, so we apply our holding-company rule: book adjusted by the stock's own median since 2021, a 54% premium (1.54x book). That gives **{{dcf.tp|inr}} ({{dcf.upside|chg}}): we initiate with SELL.** The answer hangs on the window: since mid-2024 the median is 160% (₹530, a HOLD). The value we would underwrite is about 2.0x book, ₹410: still a SELL. Bull {{scen.bull.tp|inr}}; bear {{scen.bear.tp|inr}}.",
+   "arguments": [
+    {
+     "h": "The premium is new and rests on one family",
+     "p": "From 2021 to early 2024 the stock traded near book (median premium 7.8%). Since mid-2024 the market has paid 1.8-3.1x for the promoter family's record. The book did compound more than ten-fold, but nothing guarantees the next five years."
+    },
+    {
+     "h": "The profit that built the book is running out",
+     "p": "FY24-FY26 profit leaned on recoveries from the Reliance books (₹1,779 cr in FY26 alone); the acquired book is down to ₹275 cr. FY26 total comprehensive income was ₹−54 cr. From here the book grows only with markets and new lending."
+    },
+    {
+     "h": "Promoter-group concentration, as the filings word it",
+     "p": "The promoter holds 65.3% directly and her company Mentor Capital 3.5%; Mentor Capital lent ₹3,047 cr in FY26, holds ₹2,050 cr of preference shares and may lend up to ₹5,000 cr more. A family director is interim CFO. The Enforcement Directorate \"has initiated inquiry\" into pre-acquisition transactions of the Reliance entities."
+    },
+    {
+     "h": "A good book is not a cheap stock",
+     "p": "The investment book (₹147 a share) is real and marked to market. Paying 2.7x for it means paying ₹343 a share for future skill. A 10% fall in the listed holdings takes about ₹972 cr off book."
+    }
+   ],
+   "keyRows": [
+    [
+     "Revenue (₹ cr)",
+     "sales",
+     "num"
+    ],
+    [
+     "growth",
+     "salesGrowth",
+     "chg"
+    ],
+    [
+     "Net profit (₹ cr)",
+     "pat",
+     "num"
+    ],
+    [
+     "EPS (₹)",
+     "eps",
+     "n1"
+    ],
+    [
+     "Book value / share (₹)",
+     "bvps",
+     "num"
+    ],
+    [
+     "ROE",
+     "roe",
+     "pct"
+    ]
+   ],
+   "flags": [
+    {
+     "k": "Accounting",
+     "v": "AMBER"
+    },
+    {
+     "k": "Predictability",
+     "v": "RED"
+    },
+    {
+     "k": "Earnings momentum",
+     "v": "AMBER"
+    },
+    {
+     "k": "Competitive position",
+     "v": "AMBER"
+    },
+    {
+     "k": "Valuation",
+     "v": "RED"
+    },
+    {
+     "k": "Governance",
+     "v": "RED"
+    }
+   ],
+   "catalysts": [
+    "Q2FY27 results (due by mid-November 2026): book value at 30-Sep after the Jul-Sep market move.",
+    "The 28-Sep-2026 AGM vote on borrowing up to ₹5,000 cr from Mentor Capital and on the independent directors.",
+    "Appointment of a permanent CFO; any progress in the Enforcement Directorate inquiry or the SAT appeal against the SEBI order on OEDL.",
+    "Broader coverage and index inclusion after the NSE listing, which could sustain the premium."
+   ]
+  },
+  "sections": [
+   {
+    "id": "narrative",
+    "nav": "The story in charts",
+    "kicker": "The story in 8 exhibits",
+    "title": "The story in charts",
+    "blocks": [
+     {
+      "pair": [
+       {
+        "type": "waterfall",
+        "title": "Our target: book value plus a 54% premium",
+        "unit": "₹ per share (base case)",
+        "x": [
+         "Investment book",
+         "Credit book",
+         "ARC",
+         "Rental",
+         "Minorities",
+         "Premium",
+         "Value"
+        ],
+        "series": [
+         {
+          "name": "₹/share",
+          "values": [
+           147,
+           42,
+           15,
+           1,
+           0,
+           110,
+           315
+          ]
+         }
+        ],
+        "source": "Q1FY27 results (segment net assets, 30-Jun-2026); GAM Research"
+       },
+       {
+        "type": "line",
+        "title": "Price to book: 1.5x median since 2021, 2.7x now",
+        "unit": "Price ÷ book value at quarter-end (x)",
+        "x": [
+         "Jun-21",
+         "Sep-21",
+         "Dec-21",
+         "Mar-22",
+         "Jun-22",
+         "Sep-22",
+         "Dec-22",
+         "Mar-23",
+         "Jun-23",
+         "Sep-23",
+         "Dec-23",
+         "Mar-24",
+         "Jun-24",
+         "Sep-24",
+         "Dec-24",
+         "Mar-25",
+         "Jun-25",
+         "Sep-25",
+         "Dec-25",
+         "Mar-26",
+         "Jun-26",
+         "Sep-26"
+        ],
+        "series": [
+         {
+          "name": "P/B",
+          "values": [
+           0.58,
+           0.99,
+           1.07,
+           1,
+           0.88,
+           1.19,
+           1.09,
+           0.97,
+           1.29,
+           1.2,
+           2,
+           1.19,
+           1.79,
+           2.25,
+           2.16,
+           2,
+           2.67,
+           3.09,
+           3.06,
+           2.8,
+           2.54,
+           2.68
+          ],
+          "fmt": "x"
+         }
+        ],
+        "labels": "last",
+        "lines": [
+         {
+          "v": 1.54,
+          "text": "Base 1.5x",
+          "color": "#cf8f1f"
+         }
+        ],
+        "source": "Screener.in weekly closes; company filings; GAM Research"
+       }
+      ]
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Book value per share rose more than ten-fold in five years",
+        "unit": "Book value per share at quarter-end (₹, bonus-adjusted)",
+        "x": [
+         "Jun-21",
+         "Sep-21",
+         "Dec-21",
+         "Mar-22",
+         "Jun-22",
+         "Sep-22",
+         "Dec-22",
+         "Mar-23",
+         "Jun-23",
+         "Sep-23",
+         "Dec-23",
+         "Mar-24",
+         "Jun-24",
+         "Sep-24",
+         "Dec-24",
+         "Mar-25",
+         "Jun-25",
+         "Sep-25",
+         "Dec-25",
+         "Mar-26",
+         "Jun-26",
+         "Sep-26"
+        ],
+        "series": [
+         {
+          "name": "Book",
+          "values": [
+           22,
+           27,
+           32,
+           37,
+           32,
+           42,
+           41,
+           40,
+           53,
+           81,
+           99,
+           122,
+           129,
+           151,
+           158,
+           173,
+           197,
+           192,
+           188,
+           173,
+           204,
+           204
+          ],
+          "fmt": "num"
+         }
+        ],
+        "labels": "none",
+        "source": "Company filings; GAM Research (FY22 quarters interpolated)"
+       },
+       {
+        "type": "column",
+        "title": "The price rose far more",
+        "unit": "Share price at quarter-end (₹, bonus-adjusted)",
+        "x": [
+         "Jun-21",
+         "Sep-21",
+         "Dec-21",
+         "Mar-22",
+         "Jun-22",
+         "Sep-22",
+         "Dec-22",
+         "Mar-23",
+         "Jun-23",
+         "Sep-23",
+         "Dec-23",
+         "Mar-24",
+         "Jun-24",
+         "Sep-24",
+         "Dec-24",
+         "Mar-25",
+         "Jun-25",
+         "Sep-25",
+         "Dec-25",
+         "Mar-26",
+         "Jun-26",
+         "Sep-26"
+        ],
+        "series": [
+         {
+          "name": "Price",
+          "values": [
+           13,
+           26,
+           34,
+           37,
+           28,
+           50,
+           45,
+           39,
+           68,
+           97,
+           198,
+           145,
+           231,
+           341,
+           342,
+           346,
+           524,
+           593,
+           577,
+           486,
+           518,
+           547
+          ],
+          "fmt": "num"
+         }
+        ],
+        "labels": "none",
+        "source": "Screener.in weekly closes; NSE close 30-Sep-2026"
+       }
+      ]
+     },
+     {
+      "pair": [
+       {
+        "type": "hbar",
+        "title": "What decides the rating: which history you believe",
+        "unit": "Value under each premium to book, ₹; price ₹547",
+        "x": [
+         "8% (bear: before the re-rating)",
+         "54% (base: median since 2021)",
+         "160.3% (since Jun-2024)",
+         "168% (today)"
+        ],
+        "series": [
+         {
+          "name": "Value",
+          "values": [
+           220,
+           310,
+           530,
+           550
+          ],
+          "fmt": "inr"
+         }
+        ],
+        "labels": "all",
+        "highlight": "54% (base: median since 2021)",
+        "lines": [
+         {
+          "v": "P.last",
+          "axis": "x",
+          "text": "Price",
+          "color": "#b4232a"
+         }
+        ],
+        "source": "GAM Research"
+       },
+       {
+        "type": "stacked",
+        "title": "What one share holds, and what it costs (₹)",
+        "unit": "₹ per share",
+        "x": [
+         "Book, 30-Jun-2026",
+         "Price, 30-Sep-2026"
+        ],
+        "series": [
+         {
+          "name": "Investment book",
+          "values": [
+           147,
+           0
+          ],
+          "fmt": "num"
+         },
+         {
+          "name": "Credit, ARC and rental",
+          "values": [
+           57,
+           0
+          ],
+          "fmt": "num"
+         },
+         {
+          "name": "Price",
+          "values": [
+           0,
+           547
+          ],
+          "fmt": "num"
+         }
+        ],
+        "labels": "none",
+        "source": "Q1FY27 results; GAM Research"
+       }
+      ]
+     },
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Income in FY26 came mostly from recoveries on the Reliance books",
+        "unit": "₹ crore, FY26 (company revenue mix)",
+        "x": [
+         "Investment income",
+         "Interest",
+         "Recoveries and write-backs",
+         "Fees and other"
+        ],
+        "series": [
+         {
+          "name": "FY26",
+          "values": [
+           164,
+           552,
+           1779,
+           86
+          ],
+          "fmt": "num"
+         }
+        ],
+        "labels": "all",
+        "source": "Corporate presentation, May 2026 (p. 25)"
+       },
+       {
+        "type": "hbar",
+        "title": "Our target against the price",
+        "unit": "₹ per share",
+        "x": [
+         "GAM bear",
+         "GAM base",
+         "GAM bull",
+         "Share price",
+         "Book value (Jun-26)"
+        ],
+        "series": [
+         {
+          "name": "₹/share",
+          "values": [
+           220,
+           310,
+           550,
+           546.6,
+           204
+          ],
+          "fmt": "inr"
+         }
+        ],
+        "labels": "all",
+        "highlight": "GAM base",
+        "source": "GAM Research"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "business",
+    "nav": "What it owns",
+    "kicker": "The business",
+    "title": "An NBFC that is really a listed investment book, with a credit business built from the Reliance wreckage",
+    "blocks": [
+     {
+      "p": "Authum Investment & Infrastructure is an RBI-registered NBFC, incorporated in 1982 and controlled since FY2019-20 by Mrs. Alpana Dangi and her company Mentor Capital. It reports four segments: **investments** (₹13,117 cr at March 2026: ₹10,694 cr of \"flow\" holdings, mostly listed mid and large caps, and ₹2,423 cr of strategic stakes such as 43.7% of Prataap Snacks and 46.8% of Nitco), **lending** (₹4,364 cr, of which ₹3,928 cr is new credit and ₹275 cr the run-off of the books bought from Reliance Commercial Finance and Reliance Home Finance), an **asset reconstruction company** (India SME ARC, bought in June 2025) and a small **rental** business. It has 357 employees."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "What Authum owns, 30-Jun-2026 (segment net assets)",
+       "head": [
+        "Part",
+        "What it is",
+        "Value (₹ cr)",
+        "₹ / share",
+        "Share of book",
+        "Basis"
+       ],
+       "wide": [
+        1,
+        5
+       ],
+       "rows": [
+        [
+         "**Investment book**",
+         "Listed equities (~78%) and unlisted equities, funds and debt (~22%), net of liabilities booked to the segment",
+         "12,459",
+         "147",
+         "72.0%",
+         "Fair value"
+        ],
+        [
+         "**Credit book**",
+         "Secured and unsecured loans, credit substitutes, PTCs, acquired run-off",
+         "3,595",
+         "42",
+         "20.8%",
+         "Amortised cost less ECL"
+        ],
+        [
+         "**ARC**",
+         "India SME Asset Reconstruction (subsidiary)",
+         "1,232",
+         "15",
+         "7.1%",
+         "Book"
+        ],
+        [
+         "**Rental**",
+         "Investment property",
+         "65",
+         "1",
+         "0.4%",
+         "Book"
+        ],
+        [
+         "**Minorities**",
+         "Non-controlling interest",
+         "−36",
+         "−0",
+         "-0.2%",
+         "Book"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Owners' book value**",
+          "Net worth to Authum's shareholders",
+          "**17,316**",
+          "**204**",
+          "100%",
+          "Price ₹546.6 = 2.7x"
+         ]
+        }
+       ],
+       "source": "Q1FY27 results (segment note; owners' equity); FY26 annual report (portfolio composition)"
+      }
+     },
+     {
+      "p": "**The investment book is the business.** It is 72% of segment assets and most of the value. Holdings are concentrated and often activist: near-control blocks in Prataap Snacks and Nitco (debt converted to equity at ₹93 a share in October 2024), MIRC Electronics (Onida), and positions the company describes in renewable energy, water and oil services, long steel, the largest stock exchange, biologics, tower infrastructure and small arms. The largest single holding is about 10% of the portfolio (company presentation, May 2026). Authum does not publish the full list with share counts."
+     },
+     {
+      "callout": "**In plain terms:** buying Authum is buying a concentrated, family-run investment book and a distressed-credit platform, at the price the market sets for the family's record. You do not choose the holdings and cannot see all of them."
+     }
+    ]
+   },
+   {
+    "id": "history",
+    "nav": "History",
+    "kicker": "History & corporate actions",
+    "title": "From a dormant shell to a ₹17,000 cr balance sheet in six years",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Milestones",
+       "head": [
+        "When",
+        "What happened",
+        "What it did to the numbers"
+       ],
+       "wide": [
+        1,
+        2
+       ],
+       "rows": [
+        [
+         "FY2019-20",
+         "Mrs. Alpana Dangi and Mentor Capital acquire control",
+         "Net worth ₹420 cr at Mar-2020"
+        ],
+        [
+         "FY21-FY22",
+         "Portfolio built in listed and unlisted equities; rights issue in 2021",
+         "Net worth ₹1,432 cr (Mar-21), ₹3,121 cr (Mar-22)"
+        ],
+        [
+         "14-Oct-2022",
+         "Reliance Commercial Finance becomes a subsidiary (RBI prudential-framework resolution plan); with it, the business assets of Reliance Home Finance",
+         "FY23 exceptional (bargain-purchase) income ₹4,286 cr in consolidated profit"
+        ],
+        [
+         "1-Oct-2023",
+         "RCFL's lending business moves into Authum by scheme; RCFL renamed Open Elite Developers",
+         "Comparatives restated; FY24 recoveries ₹2,051 cr"
+        ],
+        [
+         "Sep/Oct-2024",
+         "Prataap Snacks stake bought from Peak XV funds; Nitco debt converted into equity",
+         "Strategic stakes ₹2,428 cr at Mar-25"
+        ],
+        [
+         "Jun-2025",
+         "India SME Asset Reconstruction Company acquired",
+         "ARC book ₹348 cr at Mar-26"
+        ],
+        [
+         "FY26",
+         "₹2,050 cr of redeemable preference shares issued to Mentor Capital; CRISIL upgrades to A (Stable) in Oct-2025",
+         "Borrowings ₹3,598 cr at Mar-26 (Screener)"
+        ],
+        [
+         "14-Jan-2026",
+         "4:1 bonus issue",
+         "Shares 16.98 crore to 84.92 crore of Re1"
+        ],
+        [
+         "23-Apr-2026",
+         "NSE listing (symbol AIIL); previously BSE only",
+         "Wider access; FIIs 14.3% at Jun-2026"
+        ]
+       ],
+       "source": "FY26 annual report (pp. 4-5, 30); corporate presentation May 2026; quarterly results; Screener.in"
+      }
+     },
+     {
+      "callout": "**What the history means for value:** most of the growth in book came from two kinds of event, the RCFL acquisition accounting and recoveries (FY23-FY26), and big market years (FY24-FY25). Neither repeats on a schedule."
+     }
+    ]
+   },
+   {
+    "id": "industry",
+    "nav": "Holding companies",
+    "kicker": "Industry",
+    "title": "Holding companies usually trade below their assets; Authum trades at 2.7 times",
+    "blocks": [
+     {
+      "p": "A holding company owns shares in other companies. Its own shareholders cannot sell those shares or force a payout, so the market normally prices it below what it owns: no control for minorities, dividends only partly passed on, tax on any sale, and the risk that cash serves the promoter family before minorities. In our library the four investment holdcos trade 10-76% below their look-through value."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Investment holding companies in our library, 30-Sep-2026",
+       "head": [
+        "Company",
+        "Discount to look-through value",
+        "Our base discount",
+        "Our target (₹)"
+       ],
+       "rows": [
+        [
+         "Tata Investment Corporation",
+         "10.4%",
+         "22%",
+         "540"
+        ],
+        [
+         "Bajaj Holdings & Investment",
+         "50.2%",
+         "54%",
+         "9,970"
+        ],
+        [
+         "JSW Holdings",
+         "68.2%",
+         "73%",
+         "9,630"
+        ],
+        [
+         "TVS Holdings",
+         "75.6%",
+         "68%",
+         "15,870"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Authum (book = look-through value)**",
+          "**-168.1%** (a 168.1% premium)",
+          "**-54%**",
+          "**{{dcf.tp|num}}**"
+         ]
+        }
+       ],
+       "source": "GAM Research published reports (as of 30-Sep-2026); negative = premium"
+      }
+     },
+     {
+      "p": "Those four hold stakes in their own group's operating companies and pass on dividends. Authum is different in two ways that the market prices: it **trades** its book actively (gains realised and recycled every year) and it **buys distressed assets**, so buyers pay for the family's record of compounding rather than for a fixed basket. The closest Indian comparison is a listed private fund, and India has none of size."
+     },
+     {
+      "callout": "**What this means here:** a holdco discount is the norm; a premium is a bet that the manager will keep beating the market. Between 2021 and early 2024 the market priced Authum near book (0.6-1.3x at most quarter-ends). Since mid-2024 it has paid 1.8-3.1x."
+     }
+    ]
+   },
+   {
+    "id": "tailwind",
+    "nav": "Tailwind test",
+    "kicker": "Tailwind test",
+    "title": "Does the market tailwind reach Authum? Yes, directly; and so does any downturn",
+    "blocks": [
+     {
+      "p": "Indian listed equities had a strong run from 2021 to 2024 and a weaker FY26. Authum's book follows them with leverage of a kind: concentrated, mid-cap-heavy positions. FY25 total comprehensive income was ₹4,368 cr; FY26 was ₹−54 cr as OCI on shares lost ₹1,985 cr; Q1FY27 added ₹2,594 cr. The second tailwind, cheap distressed books, has been the larger driver of profit: recoveries were ₹1,779 cr in FY26 against an acquired book that is now down to ₹275 cr."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Tailwind test",
+       "head": [
+        "Tailwind",
+        "Reaches Authum?",
+        "Evidence"
+       ],
+       "wide": [
+        2
+       ],
+       "rows": [
+        [
+         "Rising Indian equity markets",
+         "Yes, fully",
+         "Book moves with listed prices; Q1FY27 OCI +₹1,483 cr"
+        ],
+        [
+         "Distressed-asset resolution (IBC, RBI framework)",
+         "Yes, but lumpy",
+         "RCFL/RHFL recoveries ₹2,051 cr (FY24), ₹1,145 cr (FY25), ₹1,779 cr (FY26); run-off book now small"
+        ],
+        [
+         "Credit growth in NBFC lending",
+         "Partly",
+         "Fresh credit ₹3,928 cr at Mar-26 from ₹1,554 cr a year earlier; lending income ₹228 cr in Q1FY27"
+        ],
+        [
+         "ARC consolidation",
+         "Early",
+         "India SME ARC bought Jun-2025; ARC book ₹348 cr at Mar-26"
+        ]
+       ],
+       "source": "Corporate presentation May 2026; FY26 and Q1FY27 results"
+      }
+     },
+     {
+      "callout": "**Verdict:** the tailwind reaches Authum in both directions. It is a geared bet on Indian mid-cap equities plus a run-off of recoveries that is ending. Neither is a steady earnings stream."
+     }
+    ]
+   },
+   {
+    "id": "investments",
+    "nav": "The investment book",
+    "kicker": "Segment: investments",
+    "title": "The investment book: ₹13,117 cr, 78% listed, concentrated and partly activist",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Investment book at 31-Mar (₹ crore)",
+       "head": [
+        "",
+        "Mar-23",
+        "Mar-24",
+        "Mar-25",
+        "Mar-26"
+       ],
+       "rows": [
+        [
+         "Flow investments (listed, tradable, funds)",
+         "3,544",
+         "8,779",
+         "10,213",
+         "10,694"
+        ],
+        [
+         "Strategic investments",
+         "—",
+         "—",
+         "2,428",
+         "2,423"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Total**",
+          "**3,544**",
+          "**8,779**",
+          "**12,641**",
+          "**13,117**"
+         ]
+        }
+       ],
+       "source": "Corporate presentation May 2026 (p. 23)"
+      }
+     },
+     {
+      "p": "At March 2026, 78% of the book was listed equity and 22% unlisted equity and other investments (FY26 annual report). Strategic stakes are large and illiquid: 43.66% of Prataap Snacks (about ₹790 cr invested), 46.8% of Nitco (from a debt conversion), and MIRC Electronics (₹132 cr invested in FY26). Authum also lends to some of these companies (bill discounting with Nitco ₹43 cr at Mar-26). Exits realised ₹1,797 cr of profit in FY25 and ₹156 cr in FY26."
+     },
+     {
+      "p": "In Q1FY27 the investment segment earned ₹1,249 cr through profit and the shares held through OCI gained ₹1,748 cr before tax. Segment net assets were ₹12,459 cr at 30-Jun-2026."
+     },
+     {
+      "callout": "**Our view:** the record is strong and the company shows it (MOIC tables, exit gains). But the book is concentrated, illiquid at the top, and partly valued by management. A minority shareholder cannot see the full list, which makes the premium a bet on people rather than on assets."
+     }
+    ]
+   },
+   {
+    "id": "credit",
+    "nav": "The credit book",
+    "kicker": "Segment: lending",
+    "title": "The credit book: clean on paper, small, and moving from recoveries to new lending",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Credit book and asset quality (₹ crore)",
+       "head": [
+        "",
+        "Mar-25",
+        "Mar-26"
+       ],
+       "rows": [
+        [
+         "Loans and credit substitutes",
+         "2,163",
+         "4,364"
+        ],
+        [
+         "of which fresh credit (NBFC and ARC)",
+         "1,554",
+         "3,928"
+        ],
+        [
+         "of which acquired run-off and PTCs",
+         "609",
+         "436"
+        ],
+        [
+         "Term loans, gross (stage 1-3)",
+         "2,303",
+         "2,273"
+        ],
+        [
+         "Stage 3 (gross NPA)",
+         "222",
+         "251"
+        ],
+        [
+         "ECL on stage 3",
+         "207",
+         "237"
+        ],
+        [
+         "Net stage 3",
+         "15",
+         "15"
+        ],
+        [
+         "CRAR",
+         "54.16%",
+         "69.3%"
+        ],
+        [
+         "Written off in the year",
+         "285",
+         "160"
+        ]
+       ],
+       "source": "FY26 annual report (note 50, capital note); corporate presentation May 2026 (pp. 23, 26)"
+      }
+     },
+     {
+      "p": "Stage-3 loans are 94% provided, so net NPAs are only ₹15 cr. The book that matters for the future is the fresh credit: ₹3,928 cr of secured and structured loans, credit substitutes and the ARC book, grown from ₹1,554 cr in a year. In Q1FY27 lending earned ₹228 cr and credit impairment was ₹70 cr, a reminder that new lending carries real credit cost. Funding is mostly promoter money (inter-corporate deposits and preference shares from Mentor Capital) plus ₹495 cr of bank lines; CRISIL rates the bank debt A (Stable)."
+     },
+     {
+      "callout": "**Our view:** a competent special-situations lender, but too small to carry the valuation: the credit book is about a fifth of assets and its biggest profits (recoveries) are behind it. We value it at book."
+     }
+    ]
+   },
+   {
+    "id": "moat",
+    "nav": "Competitive advantage",
+    "kicker": "Competitive advantage",
+    "title": "Competitive advantage: a person and a network, not a franchise",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Competitive advantage scorecard",
+       "head": [
+        "Source of advantage",
+        "Evidence",
+        "Score"
+       ],
+       "wide": [
+        1
+       ],
+       "rows": [
+        [
+         "Investment skill",
+         "Net worth ₹420 cr (Mar-20) to ₹14,728 cr (Mar-26); FY25 exits ₹1,797 cr profit; best FY26 exit 14.8x MOIC (company figures)",
+         "STRONG"
+        ],
+        [
+         "Distressed-asset deal access",
+         "RCFL/RHFL bought under an RBI resolution plan; Nitco debt bought from an ARC and converted; India SME ARC acquired",
+         "MODERATE"
+        ],
+        [
+         "Cost of funds",
+         "Promoter money (ICDs, preference shares) and A-rated bank lines; no deposit franchise",
+         "WEAK"
+        ],
+        [
+         "Scale and brand in lending",
+         "25+ branches and ~450 people inherited from RCFL; fresh book ₹3,928 cr",
+         "WEAK"
+        ],
+        [
+         "Durability",
+         "Depends on the promoter family's judgment; no disclosed succession or investment-committee process outside the family",
+         "WEAK"
+        ]
+       ],
+       "source": "FY26 annual report; corporate presentation May 2026; GAM Research"
+      }
+     },
+     {
+      "callout": "**Verdict: no moat in the usual sense.** The edge is the family's skill and network in concentrated and distressed investing. That is real but not owned by the company, cannot be bought by minorities except through this stock, and is not protected against a bad market or a key-person event."
+     }
+    ]
+   },
+   {
+    "id": "trajectory",
+    "nav": "Income and profit",
+    "kicker": "Financials",
+    "title": "Profit is a scoreboard for the market and for recoveries, not a spread",
+    "blocks": [
+     {
+      "p": "Consolidated profit to owners was ₹1,931 cr in FY26 (EPS ₹22.7), less than half of FY25's ₹4,241 cr. The company's own revenue split shows why: investment income through profit fell from ₹2,663 cr to ₹164 cr, while **recoveries and provision write-backs on the loan books bought from the Reliance group** were ₹1,779 cr, two-thirds of FY26 income. Interest on the credit book was ₹552 cr. Below the profit line, shares held through other comprehensive income (OCI) lost ₹1,985 cr after tax (FY26 OCI), so total comprehensive income was **₹−54 cr**: book value barely moved in FY26."
+     },
+     {
+      "pair": [
+       {
+        "type": "stacked",
+        "title": "Segment income: investment gains collapsed in FY26, lending income was mostly recoveries",
+        "unit": "₹ crore (segment revenue, total income)",
+        "x": [
+         "FY25",
+         "FY26"
+        ],
+        "series": [
+         {
+          "name": "Investment activity",
+          "values": [
+           2272,
+           1276
+          ],
+          "fmt": "num"
+         },
+         {
+          "name": "Lending activity",
+          "values": [
+           2328,
+           1350
+          ],
+          "fmt": "num"
+         },
+         {
+          "name": "Rental and ARC",
+          "values": [
+           13,
+           28
+          ],
+          "fmt": "num"
+         }
+        ],
+        "labels": "none",
+        "source": "Audited results FY26; Q1FY26 results (FY25 column)"
+       },
+       {
+        "type": "column",
+        "title": "EPS: about ₹50 for three years, then ₹22.7 in FY26",
+        "unit": "EPS (₹, per Re1 share, bonus-adjusted)",
+        "x": "fin.labels",
+        "from": "FY23",
+        "series": [
+         {
+          "name": "EPS",
+          "ref": "fin.eps",
+          "fmt": "n1"
+         }
+        ],
+        "labels": "all",
+        "source": "Screener.in; GAM estimates FY27-29E"
+       }
+      ]
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Quarterly segment income and what reached reserves (₹ crore, consolidated)",
+       "head": [
+        "",
+        "Q1FY26",
+        "Q2FY26",
+        "Q3FY26",
+        "Q4FY26",
+        "Q1FY27"
+       ],
+       "rows": [
+        [
+         "Investment activity",
+         "502",
+         "342",
+         "262",
+         "169",
+         "1,249"
+        ],
+        [
+         "Lending activity",
+         "717",
+         "257",
+         "207",
+         "168",
+         "228"
+        ],
+        [
+         "Rental and ARC",
+         "5",
+         "10",
+         "8",
+         "5",
+         "8"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Net profit**",
+          "**943**",
+          "**767**",
+          "**161**",
+          "**58**",
+          "**1,108**"
+         ]
+        },
+        [
+         "Other comprehensive income (mostly shares)",
+         "1,040",
+         "−1,191",
+         "−499",
+         "−1,348",
+         "1,483"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Total comprehensive income (owners)**",
+          "**1,983**",
+          "**−424**",
+          "**−338**",
+          "**−1,288**",
+          "**2,594**"
+         ]
+        }
+       ],
+       "source": "Quarterly results Q1FY26-Q1FY27 (Q2FY26 segments derived as FY26 less the other three quarters)"
+      }
+     },
+     {
+      "p": "**Q1FY27 (June 2026).** Profit ₹1,108 cr (EPS ₹13.1), up 18% on ₹943 cr a year ago, almost all from the investment book (₹1,249 cr of segment income) as share prices rose. Lending income was ₹228 cr; finance cost ₹64 cr, three times a year ago, now that the company borrows from its promoter company and has issued preference shares. Credit impairment was ₹70 cr. OCI added ₹1,483 cr, so book value rose ₹2,594 cr in one quarter to ₹17,316 cr (₹203.9 a share)."
+     },
+     {
+      "callout": "**So what:** a 10% move in the listed part of the investment book changes value by about ₹972 cr, about half a year of FY26 profit. The recoveries that carried FY25-FY26 profit are running down (acquired book ₹275 cr at Mar-26). That is why we value Authum on its book and the price the market pays for it, and use P/E only as a cross-check."
+     }
+    ]
+   },
+   {
+    "id": "capital",
+    "nav": "Capital and funding",
+    "kicker": "Capital allocation",
+    "title": "Capital: no dividends, recycled gains, and a promoter company that now lends ₹5,000 cr of headroom",
+    "blocks": [
+     {
+      "p": "Authum pays no dividend (none declared for FY23-FY26) and has never bought back shares. Gains are recycled: FY25 exits realised ₹1,797 cr of profit and FY26 ₹156 cr (best exit 14.8x invested capital, company figures). In FY26 it bought a debt-buyout platform (India SME ARC), Primetek Pens (ex-BIC Cello) and a sports-gaming company, and lent ₹1,957 cr of new loans."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Moves that changed the numbers",
+       "head": [
+        "When",
+        "Move",
+        "Effect"
+       ],
+       "wide": [
+        1,
+        2
+       ],
+       "rows": [
+        [
+         "2022-10-14",
+         "Reliance Commercial Finance (RCFL) became a subsidiary under an RBI prudential-framework resolution plan; FY23 consolidated other income includes ₹4,286 cr exceptional income (bargain purchase)",
+         "q1fy24 limited review report; cp26 p.25"
+        ],
+        [
+         "2023-10-01",
+         "Effective date of the scheme transferring RCFL's lending business to Authum; RCFL renamed Open Elite Developers (OEDL); comparatives restated under Ind AS 8",
+         "q3fy25 notes; q1fy27 note 3"
+        ],
+        [
+         "2024-09-26",
+         "Acquired about 42.3% of Prataap Snacks from Peak XV / Sequoia funds; 43.66% at Mar-26 for about ₹790 cr invested",
+         "cp26 p.13"
+        ],
+        [
+         "2024-10",
+         "Nitco: converted about ₹1,040 cr of acquired consortium debt into equity at ₹93 a share; 46.8% fully diluted",
+         "cp26 p.13"
+        ],
+        [
+         "2025-06-17",
+         "India SME Asset Reconstruction Company became a subsidiary",
+         "q1fy27 p.11"
+        ],
+        [
+         "FY26",
+         "Issued 2,05,00,000 redeemable preference shares at ₹1,000 (₹2,050 cr) to Mentor Capital (promoter company); counted as Tier 2 capital, not net worth",
+         "ar26 (Board's report; AGM notice RPT table); cp26 p.5"
+        ],
+        [
+         "2026-01-14",
+         "Bonus issue 4:1: 67,93,80,400 shares allotted; shares 84,92,25,500 of Re1",
+         "q1fy27 note 5/9"
+        ],
+        [
+         "2026-04-23",
+         "Listed on the NSE (AIIL); previously BSE only",
+         "NSE symbol AIIL on all filings from Apr-2026 (q1fy27 cover letter)"
+        ]
+       ],
+       "source": "Company filings (sources in the last column)"
+      }
+     },
+     {
+      "p": "**Funding now leans on the promoter.** Borrowings and payables rose from ₹1,398 cr to ₹4,445 cr in FY26: ₹2,122 cr of redeemable preference shares (₹2,050 cr issued to Mentor Capital, the promoter's company), ₹541 cr of inter-corporate deposits from Mentor Capital, ₹495 cr of bank lines and ₹178 cr set aside for creditors who dissented from the RCFL resolution plan. The notice for the 28-Sep-2026 AGM sought shareholders' approval to borrow up to ₹5,000 cr from Mentor Capital until the 2027 AGM. Leverage is still low (debt-to-equity 0.23x, CRAR 69.3%)."
+     },
+     {
+      "callout": "**Verdict on capital allocation: effective for the family, opaque for minorities.** The record of buying distressed assets cheaply and recycling gains is real. But minorities get no cash, and the group's own company is both the main lender and a holder of preference capital. Terms are said to be at arm's length; we have no way to check them."
+     }
+    ]
+   },
+   {
+    "id": "quality",
+    "nav": "Earnings quality",
+    "kicker": "Earnings quality",
+    "title": "Earnings quality: three profit lines that tell three different stories",
+    "blocks": [
+     {
+      "p": "Authum's profit swings for reasons that are not about the business year. FY23 consolidated profit (₹4,304 cr) was almost entirely the ₹4,286 cr exceptional bargain-purchase gain on RCFL. FY24-FY26 profits leaned on recoveries and provision write-backs on the acquired books (₹2,051 cr, ₹1,145 cr, ₹1,779 cr). Gains on shares are split: some go through profit, most through OCI, which never reaches EPS. And standalone and consolidated figures differ because the RCFL acquisition accounting sits only in the consolidated accounts."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Accounting points we checked",
+       "head": [
+        "Item",
+        "What the filings say",
+        "Our read"
+       ],
+       "wide": [
+        1,
+        2
+       ],
+       "rows": [
+        [
+         "Stakes above 20% not consolidated",
+         "Prataap Snacks, Nitco, MIRC Electronics and Katra Phytochem are held at fair value, not as associates; management says there is no intention to exercise significant influence (auditors' emphasis of matter)",
+         "Book reflects market prices; but Authum lends to and works with some of these companies"
+        ],
+        [
+         "Restatement",
+         "While giving effect to the scheme of arrangement by one of the subsidiary (Open Elite and Developers Limited) in audited financials for the year ended 31st Marc…",
+         "Small (₹5.86 cr) but the second restatement linked to the RCFL scheme"
+        ],
+        [
+         "Unlisted holdings",
+         "22% of the investment book; level-3 fair values estimated by management",
+         "The biggest judgment in the book"
+        ],
+        [
+         "Subsidiary going concern",
+         "OEDL (ex-RCFL): accumulated loss ₹903 cr, negative net owned funds; prepared as a going concern on the parent's comfort",
+         "Parent support is a call on Authum's capital"
+        ],
+        [
+         "Interim CFO",
+         "Whole-time director Mr. Amit Dangi made interim CFO on 25-Aug-2026 while a search runs",
+         "No independent finance head at the as-of date"
+        ]
+       ],
+       "source": "Q1FY27 results (notes 4-7, limited review reports); FY26 annual report; board outcome 25-Aug-2026"
+      }
+     },
+     {
+      "callout": "**Accounting flag: AMBER.** Nothing in the filings is qualified, and the auditors' review conclusions are unmodified. But profit has been dominated by one-offs, the main assets are marked by price or by management, and the finance function is run by a family director for now."
+     }
+    ]
+   },
+   {
+    "id": "balance",
+    "nav": "Balance sheet",
+    "kicker": "Balance sheet",
+    "title": "The balance sheet: ₹13,117 cr of investments and ₹4,364 cr of loans at March 2026; book ₹17,316 cr at June",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Consolidated, 31 March (₹ crore)",
+       "head": [
+        "",
+        "Mar-23",
+        "Mar-24",
+        "Mar-25",
+        "Mar-26"
+       ],
+       "rows": [
+        [
+         "Investments (flow and strategic)",
+         "3,544",
+         "8,779",
+         "12,641",
+         "13,117"
+        ],
+        [
+         "Loans and credit substitutes",
+         "2,252",
+         "1,680",
+         "2,163",
+         "4,364"
+        ],
+        [
+         "Cash, property and other",
+         "1,104",
+         "1,162",
+         "1,283",
+         "1,730"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Net worth (owners)**",
+          "**3,416**",
+          "**10,345**",
+          "**14,689**",
+          "**14,722**"
+         ]
+        },
+        [
+         "Net worth per share (₹, 84.92 crore shares)",
+         "40.2",
+         "121.8",
+         "173.0",
+         "173.4"
+        ],
+        [
+         "Borrowings and payables",
+         "3,483",
+         "1,276",
+         "1,398",
+         "4,445"
+        ]
+       ],
+       "source": "Corporate presentation, May 2026 (pp. 23-24); Q1FY27 results (Mar-26 net worth as restated)"
+      }
+     },
+     {
+      "p": "Listed shares are carried at market and unlisted ones at management's fair-value estimates; the >20% stakes in Prataap Snacks, Nitco, MIRC Electronics and Katra Phytochem are also held at fair value, not equity-accounted (the auditors draw attention to this). So book value is close to what the holdings are worth. Net deferred tax is only ₹8 cr (Mar-26) because tax losses from the Reliance books offset tax on unrealised gains. At ₹546.6 the stock trades at 2.7x the June 2026 book of ₹203.9 a share."
+     },
+     {
+      "callout": "**Solvency is not the issue; valuation is.** Third-party debt is under ₹500 cr and CRAR is 69.3%. The risk is the price paid for a marked-to-market book, and how much of that book (22% unlisted) rests on management's own estimates."
+     }
+    ]
+   },
+   {
+    "id": "ownership",
+    "nav": "Who owns it",
+    "kicker": "Ownership",
+    "title": "Ownership: the promoter family holds 68.8%; foreign funds doubled their stake in 2025; Indian funds own almost none",
+    "blocks": [
+     {
+      "pair": [
+       {
+        "type": "column",
+        "title": "Promoter holding stepped down from 75% to 69% in the Sep-2025 quarter",
+        "unit": "Promoter holding (%)",
+        "x": "SH.periods",
+        "series": [
+         {
+          "name": "Promoters",
+          "ref": "SH.rows.Promoters",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "ends",
+        "min": 60,
+        "max": 80,
+        "source": "BSE/NSE shareholding patterns via Screener.in"
+       },
+       {
+        "type": "line",
+        "title": "Foreign funds rose to 14%; domestic institutions stay near zero",
+        "unit": "% of shares",
+        "x": "SH.periods",
+        "series": [
+         {
+          "name": "FIIs",
+          "ref": "SH.rows.FIIs",
+          "fmt": "pct"
+         },
+         {
+          "name": "DIIs",
+          "ref": "SH.rows.DIIs",
+          "fmt": "pct"
+         }
+        ],
+        "labels": "last",
+        "source": "BSE/NSE shareholding patterns via Screener.in"
+       }
+      ]
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Who owns Authum, 30-Jun-2026",
+       "head": [
+        "Holder",
+        "% of shares",
+        "Note"
+       ],
+       "wide": [
+        2
+       ],
+       "rows": [
+        [
+         "Alpana Sanjay Dangi (promoter)",
+         "65.3%",
+         ""
+        ],
+        [
+         "Mentor Capital Ltd (promoter company)",
+         "3.5%",
+         ""
+        ],
+        [
+         "Nexpact Ltd",
+         "3.6%",
+         ""
+        ],
+        [
+         "Setu Securities Pvt Ltd",
+         "3.2%",
+         ""
+        ],
+        [
+         "Fidelity Securities Fund: Fidelity Blue Chip Growth Fund",
+         "3.0%",
+         ""
+        ],
+        [
+         "Vivek Prithviraj Kothari",
+         "1.6%",
+         ""
+        ],
+        [
+         "Calypso Global Investment Fund",
+         "1.5%",
+         ""
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Promoter and promoter group**",
+          "**68.81%**",
+          "No pledge; Sanjay, Divy and Druhi Dangi listed with no shares"
+         ]
+        },
+        [
+         "Foreign portfolio investors",
+         "14.28%",
+         "Up from 7.9% in Jun-2025"
+        ],
+        [
+         "Mutual funds",
+         "0.16%",
+         "Almost none"
+        ],
+        [
+         "Public and others",
+         "16.7%",
+         "37,689 shareholders"
+        ]
+       ],
+       "source": "Shareholding pattern at 30-Jun-2026 (company website, Reg 31); Screener.in history"
+      }
+     },
+     {
+      "p": "The promoter group's holding was 74.95% at June 2025 and 68.79% at September 2025, while foreign holdings rose from 7.94% to 14.11%. We did not find the disclosure that explains the change in the documents we read, so we do not call it a sale."
+     },
+     {
+      "callout": "**Promoter-group concentration is the defining fact.** One individual, Mrs. Alpana Dangi, holds 65.3% and her company Mentor Capital 3.51%. Mentor Capital is also the main lender and the holder of ₹2,050 cr of preference shares. The free float is 31%, and Indian institutions own 0.2% of it."
+     }
+    ]
+   },
+   {
+    "id": "governance",
+    "nav": "Management & governance",
+    "kicker": "Governance",
+    "title": "Management and governance: family-controlled, promoter-funded, with legacy investigations around the acquired books",
+    "blocks": [
+     {
+      "p": "Promoter: Mrs. Alpana Sanjay Dangi (65.30% directly) and Mentor Capital Ltd (3.51%), a core investment company she controls. Whole-time directors: Mr. Amit Dangi (Whole Time Director; also interim CFO from 25-Aug-2026); Mr. Divy Dangi (Whole Time Director, son of the promoter, promoter group). Mr. Akash Suri, CEO & Whole Time Director (ex Genpact, HSBC India, YES Bank, JC Flowers ARC). Auditors: Maharaj N R Suresh & Co LLP and APAS & Co LLP (joint). Shown in the promoter group with no shares (SHP Jun-2026); the annual report quotes investee founders crediting 'Sanjay Dangi' with the investments (e.g. Bharat Wire Ropes) but lists him as neither director nor KMP."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Governance scorecard",
+       "head": [
+        "Area",
+        "Evidence (as worded in the filings)",
+        "Score"
+       ],
+       "wide": [
+        1
+       ],
+       "rows": [
+        [
+         "Promoter-group concentration",
+         "Promoter group 68.81%; two of the whole-time directors are family; the interim CFO is a family director. \"the Board of Directors ... approved the appointment of Mr. Amit K Dangi as the Interim Chief Financial Officer (in addition to his role as Whole-time Director),…\" (board outcome, 25-Aug-2026)",
+         "RED"
+        ],
+        [
+         "Related-party funding",
+         "\"approval of the Members is being sought to enter into material related party transactions with Mentor Capital Limited such that the aggregate value ... does not exceed the limit of Rs 5000.20 crores ... Availing / Borrowings and repayment and payment of Interest ... FY 2025-26: Loan Taken 3047.20, L…\" (AGM notice, FY26 annual report)",
+         "RED"
+        ],
+        [
+         "Investigations around the acquired books",
+         "\"With regard to the acquisition of Reliance Commercial Finance Ltd. and assets of Reliance Home Finance Ltd. by Authum ... the Enforcement Directorate has initiated inquiry for the certain transactions of these entities prior to the acquisitions. The company has submitted all requisite documents to the authorities and continue to…\" (Q1FY27 results, note 3)",
+         "AMBER"
+        ],
+        [
+         "Regulatory orders in the group",
+         "On OEDL (ex-RCFL): \"SEBI vide its order dated August 22, 2024 has levied a penalty amounting to Rs 25 crores on the Company and further restrained the Company from accessing the securities market ... for a period of 5 years ... the Company has filed …\" The order arose in the matter of Reliance Home Finance, before Authum's acquisition. Also: \"In respect of the matters reported in ADT-4 under section 143(12) of the Companies Act in June 2019 by the then auditors, the matters is still pending…\"",
+         "AMBER"
+        ],
+        [
+         "Investee relationships",
+         "Stakes above 20% in four companies are not treated as associates; Authum also lends to Nitco and its group (related-party note)",
+         "AMBER"
+        ],
+        [
+         "Disclosure",
+         "Quarterly results with segment data, a yearly presentation and MOIC tables; no conference calls, no full holdings list",
+         "AMBER"
+        ],
+        [
+         "Payout to minorities",
+         "No dividend for FY23-FY26; no buyback",
+         "AMBER"
+        ]
+       ],
+       "source": "Q1FY27 results (20-Jul-2026); FY26 annual report and AGM notice (25-Aug-2026); board outcome 25-Aug-2026; shareholding pattern Jun-2026"
+      }
+     },
+     {
+      "p": "The annual report quotes investee founders crediting Mr. Sanjay Dangi, who is in the promoter group with no shares, for Authum's investments; he holds no board seat or listed management role. Key-person dependence therefore sits with someone outside the formal governance structure. We did not review regulatory records of individuals outside the board for this report (see data gaps); nothing here should be read as a finding about any person."
+     },
+     {
+      "callout": "**Verdict: RED.** None of the matters above is a finding against Authum itself, and the inquiries relate to the Reliance entities before Authum bought them. But a family that controls 69%, funds the company, runs its finances for now and is not represented by an independent CFO leaves minorities relying on trust. That is a reason the market priced this stock near book until 2024."
+     }
+    ]
+   },
+   {
+    "id": "forecasts",
+    "nav": "Our forecasts",
+    "kicker": "Forecasts",
+    "title": "Our forecasts: EPS of ₹{{F.eps.0|n1}} / ₹{{F.eps.1|n1}} / ₹{{F.eps.2|n1}} in FY27-29E",
+    "blocks": [
+     {
+      "p": "No broker publishes estimates for Authum, so there is no consensus to compare with. Our forecasts do not set the target; they feed the P/E and P/B cross-checks and the statements. They assume an average year for gains booked through profit and no OCI gains, so forecast book value understates what a good market would add."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "What drives the forecast",
+       "head": [
+        "Block",
+        "FY27-29E",
+        "Why"
+       ],
+       "wide": [
+        2
+       ],
+       "rows": [
+        [
+         "**Investment income (dividends, gains through profit)**",
+         "+53% / -23% / +10%",
+         "FY26 ₹1,276 cr, FY25 ₹2,272 cr (segment revenue). Q1FY27 alone was ₹1,249 cr as listed shares rose in Apr-Jun 2026. FY27E ₹1,950 cr = Q1 plus about ₹230 cr a quarter (the FY26 Q2-Q4 average was ₹258 cr). FY28E ₹1,500 cr, about 10% of the ₹15,000 cr book we expect (dividends plus a normal year of gains through profit), FY29E +10%. We do not forecast markets: these numbers are a placeholder for an average year."
+        ],
+        [
+         "**Lending, ARC and rental income**",
+         "-25% / +18% / +18%",
+         "FY26 ₹1,338 cr and FY25 ₹2,308 cr were swollen by recoveries on the acquired Reliance books (₹1,807 cr in Q4FY25 alone). Q1FY27 run-rate ₹237 cr a quarter (lending ₹228 cr, rental and ARC ₹8 cr) on a fresh credit book of ₹3,580 cr and ARC book of ₹348 cr at Mar-26. FY27E ₹1,000 cr (run-rate plus some recoveries), then +18% a year with the credit and ARC books."
+        ],
+        [
+         "**Costs and impairment**",
+         "₹600 cr / ₹640 cr / ₹700 cr",
+         "FY26 ₹308 cr (total expenses ₹536 cr less finance cost ₹199 cr and depreciation ₹30 cr), helped by write-backs. Q1FY27 ₹161 cr, of which impairment ₹70 cr, staff ₹21 cr, other ₹59 cr. FY27E ₹600 cr, rising with the credit book."
+        ],
+        [
+         "**Finance cost**",
+         "₹260 cr / ₹290 cr / ₹320 cr",
+         "FY26 finance cost ₹199 cr; Q1FY27 ₹64 cr (₹257 cr annualised) on borrowings of ₹3,598 cr at Mar-26 (including ₹2,050 cr of redeemable preference shares issued in FY26). Rising with the credit book."
+        ],
+        [
+         "**Tax and payout**",
+         "12% / 0%",
+         "FY26 8.8%, Q1FY27 11.1% (consolidated). Losses carried forward from the Reliance books keep it low; 12%. No dividend declared for FY23-FY26 in the filings we read; the company keeps its capital to invest."
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Consolidated forecasts (₹ crore)",
+       "head": [
+        "",
+        "FY26",
+        "FY27E",
+        "FY28E",
+        "FY29E"
+       ],
+       "rows": [
+        [
+         "Revenue",
+         "2,614",
+         "{{F.sales.0|num}}",
+         "{{F.sales.1|num}}",
+         "{{F.sales.2|num}}"
+        ],
+        [
+         "Operating profit",
+         "2,105",
+         "{{F.ebitda.0|num}}",
+         "{{F.ebitda.1|num}}",
+         "{{F.ebitda.2|num}}"
+        ],
+        [
+         "Other income",
+         "40",
+         "{{F.otherIncome.0|num}}",
+         "{{F.otherIncome.1|num}}",
+         "{{F.otherIncome.2|num}}"
+        ],
+        [
+         "Profit before tax",
+         "2,115",
+         "{{F.pbt.0|num}}",
+         "{{F.pbt.1|num}}",
+         "{{F.pbt.2|num}}"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Net profit**",
+          "**1,931**",
+          "**{{F.pat.0|num}}**",
+          "**{{F.pat.1|num}}**",
+          "**{{F.pat.2|num}}**"
+         ]
+        },
+        [
+         "EPS (₹)",
+         "22.7",
+         "{{F.eps.0|n1}}",
+         "{{F.eps.1|n1}}",
+         "{{F.eps.2|n1}}"
+        ],
+        [
+         "Book value per share (₹, no OCI)",
+         "173.4",
+         "{{F.bvps.0|n1}}",
+         "{{F.bvps.1|n1}}",
+         "{{F.bvps.2|n1}}"
+        ]
+       ],
+       "source": "Screener.in and FY26 results; GAM estimates"
+      }
+     },
+     {
+      "callout": "**Profit is not the point.** A 10% move in the listed holdings is worth more than our whole FY28E profit. Our FY27E book (₹{{F.bvps.0|n1}}) is below the actual June 2026 book (₹203.9) because the Q1 OCI gain is not in the engine's forecast."
+     }
+    ]
+   },
+   {
+    "id": "street",
+    "nav": "Street view & critiques",
+    "kicker": "Street view",
+    "title": "The street: no broker covers Authum",
+    "blocks": [
+     {
+      "p": "We found no broker research on Authum dated on or before 30-Sep-2026: no initiation, no target, no estimates. The stock traded only on the BSE until its NSE listing on 23-Apr-2026, has 0.16% mutual-fund ownership and a 31% free float; sell-side coverage has not followed. With no street method to follow, the method is the market's own reference point and our house rule for holding companies: book value (which here is the look-through value, because investments are carried at fair value) adjusted by the stock's own median premium or discount since Apr-2021."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "What we checked",
+       "head": [
+        "Source",
+        "What we found"
+       ],
+       "wide": [
+        1
+       ],
+       "rows": [
+        [
+         "trendlyne.com",
+         "No research reports listed for AIIL (nothing dated on or before 30-Sep-2026)"
+        ],
+        [
+         "www.authum.com",
+         "No analyst meet transcripts or conference-call recordings for FY26 or Q1FY27; corporate presentations only"
+        ],
+        [
+         "www.screener.in",
+         "Concall section lists presentations only; no transcripts"
+        ]
+       ],
+       "source": "Only material dated on or before 30-Sep-2026 is used"
+      }
+     },
+     {
+      "h": "What the bears and bulls would argue"
+     },
+     {
+      "bullets": [
+       "**Bear:** before mid-2024 the market priced Authum at about book; at that median (7.8% premium) it is worth about ₹220.",
+       "**Bear:** FY24-FY26 profit rested on recoveries from the Reliance books, which are nearly exhausted; FY26 total comprehensive income was negative.",
+       "**Bear:** promoter concentration, promoter funding, a family interim CFO and inquiries around the acquired books leave minorities relying on trust.",
+       "**Bull:** since June 2024 the market has paid 1.8-3.1x book (median 160.3% premium); if that holds, it is worth about ₹530.",
+       "**Bull:** book value per share has compounded more than ten-fold in five years; few managers in India have such a record.",
+       "**Bull:** the NSE listing (Apr-2026) and rising foreign ownership widen the buyer base; a fresh credit book and an ARC add steadier income."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "valuation",
+    "nav": "Valuation",
+    "kicker": "Valuation",
+    "title": "Valuation: book value plus a 54% premium gives {{dcf.tp|inr}}",
+    "blocks": [
+     {
+      "h": "Method"
+     },
+     {
+      "p": "No broker covers Authum, so there is no street method to follow. The market's own reference is book value: investments are carried at fair value and loans at cost less expected losses, so book is the look-through value of what Authum owns. We therefore use our **holding-company rule** (as for Bajaj Holdings and Tata Investment): the look-through value, here owners' book at 30-Jun-2026 built from the segment net assets, adjusted by the median of the stock's own discount to that value since April 2021. For Authum the \"discount\" has mostly been a **premium**. We considered the lender model (P/B on Sep-28E book, as for other NBFCs) and use it only as a cross-check: lending is a fifth of assets, and forecasting book means forecasting the stock market. No cash-flow valuation: the cash Authum generates says little about what its book is worth."
+     },
+     {
+      "h": "Step 1: the parts"
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Sum of the parts (base case)",
+       "head": [
+        "Part",
+        "Value (₹ cr)",
+        "₹ / share",
+        "Basis"
+       ],
+       "wide": [
+        3
+       ],
+       "rows": [
+        [
+         "**Investment book, net**",
+         "{{dcf.parts.0.value|num}}",
+         "{{dcf.parts.0.perShare|num}}",
+         "Investment-activity assets ₹16,208 cr less liabilities ₹3,749 cr, 30-Jun-2026; listed shares at market, unlisted at fair value"
+        ],
+        [
+         "**Credit book, net**",
+         "{{dcf.parts.1.value|num}}",
+         "{{dcf.parts.1.perShare|num}}",
+         "Lending-activity assets ₹4,168 cr less liabilities ₹573 cr, 30-Jun-2026"
+        ],
+        [
+         "**ARC (India SME Asset Reconstruction), net**",
+         "{{dcf.parts.2.value|num}}",
+         "{{dcf.parts.2.perShare|num}}",
+         "ARC assets ₹1,948 cr less liabilities ₹715 cr, 30-Jun-2026"
+        ],
+        [
+         "**Rental business, net**",
+         "{{dcf.parts.3.value|num}}",
+         "{{dcf.parts.3.perShare|num}}",
+         "Rental assets ₹285 cr less liabilities ₹220 cr, 30-Jun-2026"
+        ],
+        [
+         "**Less: non-controlling interest**",
+         "{{dcf.parts.4.value|num}}",
+         "{{dcf.parts.4.perShare|num}}",
+         "₹38 cr at Mar-26 less the ₹2.29 cr Q1FY27 loss; parts then sum to owners' equity of ₹17,315.75 cr"
+        ],
+        [
+         "**Plus: premium to book**",
+         "{{dcf.parts.5.value|num}}",
+         "{{dcf.parts.5.perShare|num}}",
+         "Premium × owners' book ₹17,315.75 cr (base 54%, bull 168%, bear 8%)"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Equity value / target (rounded)**",
+          "**{{dcf.equity|num}}**",
+          "**{{dcf.tp|num}}**",
+          "Price ₹{{P.last|n1}}: {{dcf.upside|chg}}"
+         ]
+        }
+       ],
+       "source": "Q1FY27 results (segment note, owners' equity); GAM Research"
+      }
+     },
+     {
+      "p": "Owners' book was ₹17,316 cr at 30-Jun-2026 (₹203.9 a share): ₹14,722 cr at March plus ₹2,594 cr of Q1 total comprehensive income. Authum does not publish its holdings with share counts, so unlike Tata Investment we cannot re-price the book to the 30-Sep close; the sensitivity table shows what a 10% move in the listed holdings does. The market value on 30-Sep-2026 was ₹46,419 cr, 2.68x that book."
+     },
+     {
+      "h": "Step 2: the premium, from the stock's own history"
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Price to book at each quarter-end (₹ crore)",
+       "head": [
+        "Quarter-end",
+        "Price (₹)",
+        "Owners' book",
+        "Market value",
+        "P/B",
+        "Premium",
+        "How the book is built"
+       ],
+       "rows": [
+        [
+         "Jun-21",
+         "12.68",
+         "1,854",
+         "1,077",
+         "0.58x",
+         "-41.9%",
+         "Interpolated (FY22 scans)"
+        ],
+        [
+         "Sep-21",
+         "26.42",
+         "2,277",
+         "2,244",
+         "0.99x",
+         "-1.4%",
+         "Interpolated (FY22 scans)"
+        ],
+        [
+         "Dec-21",
+         "33.97",
+         "2,699",
+         "2,885",
+         "1.07x",
+         "6.9%",
+         "Interpolated (FY22 scans)"
+        ],
+        [
+         "Mar-22",
+         "36.86",
+         "3,121",
+         "3,130",
+         "1.00x",
+         "0.3%",
+         "Audited March"
+        ],
+        [
+         "Jun-22",
+         "28.35",
+         "2,738",
+         "2,408",
+         "0.88x",
+         "-12.1%",
+         "Standalone + TCI"
+        ],
+        [
+         "Sep-22",
+         "50.15",
+         "3,564",
+         "4,259",
+         "1.19x",
+         "19.5%",
+         "Standalone + TCI"
+        ],
+        [
+         "Dec-22",
+         "44.57",
+         "3,479",
+         "3,785",
+         "1.09x",
+         "8.8%",
+         "Standalone + TCI"
+        ],
+        [
+         "Mar-23",
+         "38.95",
+         "3,416",
+         "3,308",
+         "0.97x",
+         "-3.2%",
+         "Audited March"
+        ],
+        [
+         "Jun-23",
+         "67.74",
+         "4,469",
+         "5,753",
+         "1.29x",
+         "28.7%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Sep-23",
+         "96.52",
+         "6,845",
+         "8,197",
+         "1.20x",
+         "19.7%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Dec-23",
+         "197.62",
+         "8,382",
+         "16,782",
+         "2.00x",
+         "100.2%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Mar-24",
+         "145.06",
+         "10,345",
+         "12,319",
+         "1.19x",
+         "19.1%",
+         "Audited March"
+        ],
+        [
+         "Jun-24",
+         "231.45",
+         "10,956",
+         "19,655",
+         "1.79x",
+         "79.4%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Sep-24",
+         "340.82",
+         "12,862",
+         "28,943",
+         "2.25x",
+         "125.0%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Dec-24",
+         "341.58",
+         "13,424",
+         "29,008",
+         "2.16x",
+         "116.1%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Mar-25",
+         "346.09",
+         "14,689",
+         "29,391",
+         "2.00x",
+         "100.1%",
+         "Audited March"
+        ],
+        [
+         "Jun-25",
+         "524.10",
+         "16,694",
+         "44,508",
+         "2.67x",
+         "166.6%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Sep-25",
+         "593.10",
+         "16,317",
+         "50,368",
+         "3.09x",
+         "208.7%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Dec-25",
+         "576.66",
+         "16,001",
+         "48,971",
+         "3.06x",
+         "206.1%",
+         "Consolidated + TCI"
+        ],
+        [
+         "Mar-26",
+         "485.90",
+         "14,722",
+         "41,264",
+         "2.80x",
+         "180.3%",
+         "Audited March"
+        ],
+        [
+         "Jun-26",
+         "518.00",
+         "17,316",
+         "43,990",
+         "2.54x",
+         "154.0%",
+         "Consolidated + TCI"
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Sep-26**",
+          "**546.60**",
+          "**17,316**",
+          "**46,419**",
+          "**2.68x**",
+          "**168.1%**",
+          "**NSE close; Jun-26 book**"
+         ]
+        },
+        {
+         "hl": true,
+         "cells": [
+          "**Median, 22 points**",
+          "",
+          "",
+          "",
+          "**1.54x**",
+          "**54.1%**",
+          ""
+         ]
+        }
+       ],
+       "source": "Screener.in weekly closes (BSE, bonus-adjusted; last close on or before the quarter-end) and NSE close 30-Sep-2026; 84.92 crore shares; book from audited March balance sheets plus quarterly total comprehensive income as filed (standalone to Dec-2022, consolidated owners from Mar-2023; non-TCI movements spread over the year). Positive = premium"
+      }
+     },
+     {
+      "p": "The history has two halves. From June 2021 to March 2024 the stock traded at 0.6-1.3x book (one quarter-end at 2.0x; median premium 7.8%). From June 2024 it has traded at 1.8-3.1x (median 160.3%). Over the whole window the median is 54.1%: **we use 54%**, as the rule requires, which gives {{dcf.tp|inr}}. Because the halves do not overlap, the median falls in the gap between them: the 22-point median is the average of a 29% and a 79% reading, and small changes to the window move it a lot (28.7% without today's point, 100.1% without the interpolated FY22 points)."
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "Premium to book at each quarter-end since June 2021",
+        "unit": "Premium to owners' book (%)",
+        "x": [
+         "Jun-21",
+         "Sep-21",
+         "Dec-21",
+         "Mar-22",
+         "Jun-22",
+         "Sep-22",
+         "Dec-22",
+         "Mar-23",
+         "Jun-23",
+         "Sep-23",
+         "Dec-23",
+         "Mar-24",
+         "Jun-24",
+         "Sep-24",
+         "Dec-24",
+         "Mar-25",
+         "Jun-25",
+         "Sep-25",
+         "Dec-25",
+         "Mar-26",
+         "Jun-26",
+         "Sep-26"
+        ],
+        "series": [
+         {
+          "name": "Premium",
+          "values": [
+           -41.9,
+           -1.4,
+           6.9,
+           0.3,
+           -12.1,
+           19.5,
+           8.8,
+           -3.2,
+           28.7,
+           19.7,
+           100.2,
+           19.1,
+           79.4,
+           125,
+           116.1,
+           100.1,
+           166.6,
+           208.7,
+           206.1,
+           180.3,
+           154,
+           168.1
+          ],
+          "fmt": "pct"
+         }
+        ],
+        "labels": "last",
+        "lines": [
+         {
+          "v": 54,
+          "text": "Base 54%",
+          "color": "#cf8f1f"
+         }
+        ],
+        "source": "GAM Research. Weekly values are not possible: book is published quarterly"
+       },
+       {
+        "type": "hbar",
+        "title": "What each premium is worth",
+        "unit": "₹ per share (30-Jun-2026 book)",
+        "x": [
+         "8% (bear)",
+         "54% (base)",
+         "100% (2.0x, our view)",
+         "160.3% (since Jun-2024)",
+         "168% (today, bull)"
+        ],
+        "series": [
+         {
+          "name": "Value",
+          "values": [
+           220,
+           310,
+           410,
+           530,
+           550
+          ],
+          "fmt": "inr"
+         }
+        ],
+        "labels": "all",
+        "highlight": "54% (base)",
+        "lines": [
+         {
+          "v": "P.last",
+          "axis": "x",
+          "text": "Price",
+          "color": "#b4232a"
+         }
+        ],
+        "source": "GAM Research"
+       }
+      ]
+     },
+     {
+      "p": "**Judged against today.** At 168.1% the stock sits close to its post-2024 median. What changed in 2024 was real (a ten-fold rise in book since 2021, the NSE listing in April 2026, foreign buyers), but so is what did not change: family control, promoter funding and a book that falls when markets fall. **Regime-break flag:** if the market keeps paying the post-2024 premium, the stock is worth about ₹530 (HOLD). **The value we would underwrite is about 2.0x book, ₹410**, the market's floor since the re-rating; that is still a SELL."
+     },
+     {
+      "h": "Step 3: what changes the rating"
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Sensitivity: HOLD needs a value above ₹519; BUY above ₹629",
+       "head": [
+        "If instead…",
+        "Value (₹)",
+        "vs price",
+        "Rating",
+        "Changes it?",
+        "Note"
+       ],
+       "wide": [
+        5
+       ],
+       "rows": [
+        [
+         "**Base case**",
+         "310",
+         "−43.3%",
+         "SELL",
+         "No",
+         "Median of 22 points since Jun-2021, 54%"
+        ],
+        [
+         "Premium stays at today's 168.1%",
+         "550",
+         "+0.6%",
+         "HOLD",
+         "**Yes**",
+         "Nothing changes: today's price, rounded"
+        ],
+        [
+         "Since Jun-2024 (10 points): median 160.3%",
+         "530",
+         "−3.0%",
+         "HOLD",
+         "**Yes**",
+         "**Regime-break flag.** The market has paid 1.8x book or more at every quarter-end since mid-2024"
+        ],
+        [
+         "About 2.0x book (low end of the post-2024 range)",
+         "410",
+         "−25.0%",
+         "SELL",
+         "No",
+         "The value we would underwrite: the market's floor since the re-rating, not its average"
+        ],
+        [
+         "Median before the re-rating, 7.8% (Jun-2021 to Mar-2024)",
+         "220",
+         "−59.8%",
+         "SELL",
+         "No",
+         "Used in the bear case"
+        ],
+        [
+         "Without the three interpolated FY22 points (19 points): 100.1%",
+         "410",
+         "−25.0%",
+         "SELL",
+         "No",
+         "The median sits in a gap between 29% and 79%; dropping estimated points moves it a lot"
+        ],
+        [
+         "21 quarter-ends only (no 30-Sep-2026 point): 28.7%",
+         "260",
+         "−52.4%",
+         "SELL",
+         "No",
+         "Same gap, the other way"
+        ],
+        [
+         "Holdco discount of 20%",
+         "160",
+         "−70.7%",
+         "SELL",
+         "No",
+         "The cut we use for listed stakes inside operating companies"
+        ],
+        [
+         "Listed holdings +10% from June (premium at base)",
+         "330",
+         "−39.6%",
+         "SELL",
+         "No",
+         "About ₹972 cr; we cannot re-price the book to 30-Sep (no holdings list)"
+        ],
+        [
+         "Listed holdings −10% from June",
+         "300",
+         "−45.1%",
+         "SELL",
+         "No",
+         "Market move"
+        ]
+       ],
+       "source": "GAM Research. One input changed at a time, the rest at base"
+      }
+     },
+     {
+      "callout": "**How firm is the SELL?** It turns to HOLD only if the market's premium settles above 154.7% (2.55x book), that is, only on the post-2024 history. A BUY needs 3.08x book, a level reached at only 1 of 22 quarter-ends. We publish the rule's answer and say plainly that it rests on whether the 2021-24 history still counts."
+     },
+     {
+      "h": "Step 4: cross-checks on P/E and lender-style P/B"
+     },
+     {
+      "pair": [
+       {
+        "type": "line",
+        "title": "Price to next-year book since April 2021",
+        "unit": "Forward P/B (x)",
+        "x": [
+         "2021-04-01",
+         "2021-04-09",
+         "2021-04-16",
+         "2021-04-23",
+         "2021-04-30",
+         "2021-05-07",
+         "2021-05-14",
+         "2021-05-21",
+         "2021-05-28",
+         "2021-06-04",
+         "2021-06-11",
+         "2021-06-18",
+         "2021-06-25",
+         "2021-07-02",
+         "2021-07-09",
+         "2021-07-16",
+         "2021-07-23",
+         "2021-07-30",
+         "2021-08-06",
+         "2021-08-13",
+         "2021-08-20",
+         "2021-08-27",
+         "2021-09-03",
+         "2021-09-09",
+         "2021-09-17",
+         "2021-09-24",
+         "2021-10-01",
+         "2021-10-08",
+         "2021-10-14",
+         "2021-10-22",
+         "2021-10-29",
+         "2021-11-04",
+         "2021-11-12",
+         "2021-11-18",
+         "2021-11-26",
+         "2021-12-03",
+         "2021-12-10",
+         "2021-12-17",
+         "2021-12-24",
+         "2021-12-31",
+         "2022-01-07",
+         "2022-01-14",
+         "2022-01-21",
+         "2022-01-28",
+         "2022-02-04",
+         "2022-02-11",
+         "2022-02-18",
+         "2022-02-25",
+         "2022-03-04",
+         "2022-03-11",
+         "2022-03-17",
+         "2022-03-25",
+         "2022-04-01",
+         "2022-04-08",
+         "2022-04-13",
+         "2022-04-22",
+         "2022-04-29",
+         "2022-05-06",
+         "2022-05-13",
+         "2022-05-20",
+         "2022-05-27",
+         "2022-06-03",
+         "2022-06-10",
+         "2022-06-17",
+         "2022-06-24",
+         "2022-07-01",
+         "2022-07-08",
+         "2022-07-15",
+         "2022-07-22",
+         "2022-07-29",
+         "2022-08-05",
+         "2022-08-12",
+         "2022-08-19",
+         "2022-08-26",
+         "2022-09-02",
+         "2022-09-09",
+         "2022-09-16",
+         "2022-09-23",
+         "2022-09-30",
+         "2022-10-07",
+         "2022-10-14",
+         "2022-10-21",
+         "2022-10-28",
+         "2022-11-04",
+         "2022-11-11",
+         "2022-11-18",
+         "2022-11-25",
+         "2022-12-02",
+         "2022-12-09",
+         "2022-12-16",
+         "2022-12-23",
+         "2022-12-30",
+         "2023-01-06",
+         "2023-01-13",
+         "2023-01-20",
+         "2023-01-27",
+         "2023-02-03",
+         "2023-02-10",
+         "2023-02-17",
+         "2023-02-24",
+         "2023-03-03",
+         "2023-03-10",
+         "2023-03-17",
+         "2023-03-24",
+         "2023-03-31",
+         "2023-04-06",
+         "2023-04-13",
+         "2023-04-21",
+         "2023-04-28",
+         "2023-05-05",
+         "2023-05-12",
+         "2023-05-19",
+         "2023-05-26",
+         "2023-06-02",
+         "2023-06-09",
+         "2023-06-16",
+         "2023-06-23",
+         "2023-06-30",
+         "2023-07-07",
+         "2023-07-14",
+         "2023-07-21",
+         "2023-07-28",
+         "2023-08-04",
+         "2023-08-11",
+         "2023-08-18",
+         "2023-08-25",
+         "2023-09-01",
+         "2023-09-08",
+         "2023-09-15",
+         "2023-09-22",
+         "2023-09-29",
+         "2023-10-06",
+         "2023-10-13",
+         "2023-10-20",
+         "2023-10-27",
+         "2023-11-03",
+         "2023-11-12",
+         "2023-11-17",
+         "2023-11-24",
+         "2023-12-01",
+         "2023-12-08",
+         "2023-12-15",
+         "2023-12-22",
+         "2023-12-29",
+         "2024-01-05",
+         "2024-01-12",
+         "2024-01-20",
+         "2024-01-25",
+         "2024-02-02",
+         "2024-02-09",
+         "2024-02-16",
+         "2024-02-23",
+         "2024-03-02",
+         "2024-03-07",
+         "2024-03-15",
+         "2024-03-22",
+         "2024-03-28",
+         "2024-04-05",
+         "2024-04-12",
+         "2024-04-19",
+         "2024-04-26",
+         "2024-05-03",
+         "2024-05-10",
+         "2024-05-18",
+         "2024-05-24",
+         "2024-05-31",
+         "2024-06-07",
+         "2024-06-14",
+         "2024-06-21",
+         "2024-06-28",
+         "2024-07-05",
+         "2024-07-12",
+         "2024-07-19",
+         "2024-07-26",
+         "2024-08-02",
+         "2024-08-09",
+         "2024-08-16",
+         "2024-08-23",
+         "2024-08-30",
+         "2024-09-06",
+         "2024-09-13",
+         "2024-09-20",
+         "2024-09-27",
+         "2024-10-04",
+         "2024-10-11",
+         "2024-10-18",
+         "2024-10-25",
+         "2024-11-01",
+         "2024-11-08",
+         "2024-11-14",
+         "2024-11-22",
+         "2024-11-29",
+         "2024-12-06",
+         "2024-12-13",
+         "2024-12-20",
+         "2024-12-27",
+         "2025-01-03",
+         "2025-01-10",
+         "2025-01-17",
+         "2025-01-24",
+         "2025-02-01",
+         "2025-02-07",
+         "2025-02-14",
+         "2025-02-21",
+         "2025-02-28",
+         "2025-03-07",
+         "2025-03-13",
+         "2025-03-21",
+         "2025-03-28",
+         "2025-04-04",
+         "2025-04-11",
+         "2025-04-17",
+         "2025-04-25",
+         "2025-05-02",
+         "2025-05-09",
+         "2025-05-16",
+         "2025-05-23",
+         "2025-05-30",
+         "2025-06-06",
+         "2025-06-13",
+         "2025-06-20",
+         "2025-06-27",
+         "2025-07-04",
+         "2025-07-11",
+         "2025-07-18",
+         "2025-07-25",
+         "2025-08-01",
+         "2025-08-08",
+         "2025-08-14",
+         "2025-08-22",
+         "2025-08-29",
+         "2025-09-05",
+         "2025-09-12",
+         "2025-09-19",
+         "2025-09-26",
+         "2025-10-03",
+         "2025-10-10",
+         "2025-10-17",
+         "2025-10-24",
+         "2025-10-31",
+         "2025-11-07",
+         "2025-11-14",
+         "2025-11-21",
+         "2025-11-28",
+         "2025-12-05",
+         "2025-12-12",
+         "2025-12-19",
+         "2025-12-26",
+         "2026-01-02",
+         "2026-01-09",
+         "2026-01-16",
+         "2026-01-23",
+         "2026-02-01",
+         "2026-02-06",
+         "2026-02-13",
+         "2026-02-20",
+         "2026-02-27",
+         "2026-03-06",
+         "2026-03-13",
+         "2026-03-20",
+         "2026-03-27",
+         "2026-04-02",
+         "2026-04-10",
+         "2026-04-17",
+         "2026-04-24",
+         "2026-04-30",
+         "2026-05-08",
+         "2026-05-15",
+         "2026-05-22",
+         "2026-05-29",
+         "2026-06-05",
+         "2026-06-12",
+         "2026-06-19",
+         "2026-06-25",
+         "2026-07-03",
+         "2026-07-10",
+         "2026-07-17",
+         "2026-07-24",
+         "2026-07-31",
+         "2026-08-07",
+         "2026-08-14",
+         "2026-08-21",
+         "2026-08-28",
+         "2026-09-04",
+         "2026-09-11",
+         "2026-09-18",
+         "2026-09-25",
+         "2026-09-30"
+        ],
+        "series": [
+         {
+          "name": "Forward P/B",
+          "values": [
+           0.16,
+           0.15,
+           0.15,
+           0.15,
+           0.15,
+           0.17,
+           0.18,
+           0.19,
+           0.21,
+           0.23,
+           0.26,
+           0.29,
+           0.32,
+           0.35,
+           0.44,
+           0.57,
+           0.69,
+           0.88,
+           0.75,
+           0.78,
+           0.77,
+           0.75,
+           0.7,
+           0.69,
+           0.65,
+           0.66,
+           0.64,
+           0.81,
+           0.87,
+           0.93,
+           0.92,
+           0.89,
+           0.8,
+           0.79,
+           0.79,
+           0.77,
+           0.84,
+           0.96,
+           0.87,
+           0.84,
+           0.96,
+           0.92,
+           0.85,
+           0.88,
+           0.86,
+           0.89,
+           0.83,
+           0.75,
+           0.76,
+           0.74,
+           0.73,
+           0.92,
+           0.29,
+           0.3,
+           0.31,
+           0.3,
+           0.29,
+           0.27,
+           0.24,
+           0.26,
+           0.26,
+           0.26,
+           0.25,
+           0.24,
+           0.23,
+           0.24,
+           0.25,
+           0.24,
+           0.24,
+           0.24,
+           0.23,
+           0.24,
+           0.25,
+           0.26,
+           0.29,
+           0.33,
+           0.4,
+           0.4,
+           0.41,
+           0.41,
+           0.41,
+           0.37,
+           0.36,
+           0.36,
+           0.42,
+           0.37,
+           0.37,
+           0.4,
+           0.38,
+           0.39,
+           0.31,
+           0.37,
+           0.34,
+           0.34,
+           0.35,
+           0.32,
+           0.3,
+           0.3,
+           0.28,
+           0.27,
+           0.34,
+           0.32,
+           0.31,
+           0.32,
+           0.32,
+           0.24,
+           0.22,
+           0.25,
+           0.25,
+           0.25,
+           0.25,
+           0.25,
+           0.31,
+           0.33,
+           0.37,
+           0.4,
+           0.39,
+           0.39,
+           0.41,
+           0.45,
+           0.42,
+           0.43,
+           0.48,
+           0.55,
+           0.55,
+           0.53,
+           0.55,
+           0.54,
+           0.53,
+           0.52,
+           0.56,
+           0.68,
+           0.76,
+           0.92,
+           0.89,
+           0.87,
+           0.84,
+           0.82,
+           0.83,
+           0.81,
+           0.91,
+           0.89,
+           0.95,
+           1.14,
+           1.12,
+           1.11,
+           1.13,
+           1.09,
+           1.06,
+           0.98,
+           0.93,
+           1.04,
+           0.99,
+           0.98,
+           0.85,
+           0.89,
+           0.84,
+           0.89,
+           0.85,
+           0.87,
+           0.99,
+           0.96,
+           0.88,
+           1.01,
+           1,
+           0.95,
+           1.22,
+           1.29,
+           1.3,
+           1.34,
+           1.3,
+           1.29,
+           1.17,
+           1.21,
+           1.21,
+           1.63,
+           1.6,
+           1.98,
+           1.95,
+           1.9,
+           1.94,
+           1.95,
+           1.97,
+           2.08,
+           2.08,
+           2.11,
+           1.86,
+           1.94,
+           1.9,
+           1.81,
+           1.79,
+           1.82,
+           1.91,
+           2.11,
+           1.96,
+           1.97,
+           2.25,
+           2.15,
+           2.02,
+           2.03,
+           1.96,
+           2.08,
+           1.89,
+           1.76,
+           1.63,
+           1.74,
+           1.69,
+           1.79,
+           2,
+           1.73,
+           1.65,
+           1.81,
+           1.77,
+           1.84,
+           1.79,
+           2.2,
+           2.28,
+           2.44,
+           2.56,
+           2.51,
+           2.65,
+           2.69,
+           2.63,
+           2.69,
+           2.88,
+           2.81,
+           2.83,
+           2.92,
+           2.97,
+           3.06,
+           3.31,
+           3.17,
+           3.21,
+           3.24,
+           3.04,
+           3.27,
+           3.38,
+           3.24,
+           3.11,
+           2.98,
+           2.87,
+           2.84,
+           2.74,
+           2.77,
+           2.71,
+           2.68,
+           2.98,
+           2.96,
+           3.12,
+           3.12,
+           3.24,
+           2.67,
+           2.53,
+           2.59,
+           2.49,
+           2.59,
+           2.47,
+           2.22,
+           2.43,
+           2.52,
+           2.49,
+           1.97,
+           2.07,
+           2.16,
+           2.28,
+           2.21,
+           2.32,
+           2.37,
+           2.4,
+           2.25,
+           2.17,
+           2.49,
+           2.55,
+           2.43,
+           2.46,
+           2.41,
+           2.68,
+           2.49,
+           2.53,
+           2.8,
+           2.65,
+           2.59,
+           2.56,
+           2.44,
+           2.55,
+           2.62,
+           2.62,
+           2.56
+          ],
+          "fmt": "x",
+          "thin": true
+         }
+        ],
+        "labels": "last",
+        "yearTicks": true,
+        "yearStep": 1,
+        "lines": [
+         {
+          "v": 0.9,
+          "text": "Median 0.92x"
+         }
+        ],
+        "source": "Screener.in prices; March books (company); GAM estimates FY27-29E"
+       },
+       {
+        "type": "table",
+        "title": "Target and cross-checks",
+        "head": [
+         "Method",
+         "Role",
+         "Basis",
+         "Value (₹)",
+         "Bull (₹)",
+         "Bear (₹)"
+        ],
+        "rows": [
+         [
+          "**Book plus premium**",
+          "**Target**",
+          "Premium 54% (bull 168%, bear 8%)",
+          "**{{dcf.blend.methods.0.value|num}}**",
+          "{{scen.bull.blend.methods.0.value|num}}",
+          "{{scen.bear.blend.methods.0.value|num}}"
+         ],
+         [
+          "P/E",
+          "Cross-check only",
+          "3x × Sep-28E EPS ₹19.6 (own median 3.18x; bull 20x, bear 0.5x)",
+          "{{dcf.blend.methods.1.value|num}}",
+          "{{scen.bull.blend.methods.1.value|num}}",
+          "{{scen.bear.blend.methods.1.value|num}}"
+         ],
+         [
+          "P/B, lender rule",
+          "Cross-check only",
+          "0.9x × Sep-28E book ₹223.7 (own forward median 0.92x; bull 2.15x, bear 0.4x)",
+          "{{dcf.blend.methods.2.value|num}}",
+          "{{scen.bull.blend.methods.2.value|num}}",
+          "{{scen.bear.blend.methods.2.value|num}}"
+         ],
+         {
+          "hl": true,
+          "cells": [
+           "**12-month target (rounded)**",
+           "",
+           "{{dcf.upside|chg}} vs price",
+           "**{{dcf.tp|inr}}**",
+           "{{scen.bull.tp|inr}}",
+           "{{scen.bear.tp|inr}}"
+          ]
+         }
+        ],
+        "source": "GAM Research"
+       }
+      ]
+     },
+     {
+      "p": "Both cross-checks give less than the target, and both are weak evidence. The P/E median (3.18x) is low because FY23-FY25 EPS of about ₹50 included the RCFL bargain-purchase gain and recoveries, against prices of ₹30-350. The forward P/B median (0.92x) is low because book grew two- to three-fold a year in FY22-FY24, so next-year book was far above the price at the time; and our forecast book adds no OCI gains. What they agree on: nothing in Authum's own history before mid-2024 supports today's price."
+     },
+     {
+      "h": "Scenarios"
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Bull, base and bear",
+       "head": [
+        "Case",
+        "Target",
+        "vs price",
+        "What has to be true"
+       ],
+       "wide": [
+        3
+       ],
+       "rows": [
+        [
+         "**Bull**",
+         "{{scen.bull.tp|inr}}",
+         "{{scen.bull.upside|chg}}",
+         "Book value stays at its 30-Jun-2026 level and the market keeps paying today's 2.68x book (a 168% premium), as it has done since mid-2024."
+        ],
+        {
+         "hl": true,
+         "cells": [
+          "**Base**",
+          "{{dcf.tp|inr}}",
+          "{{dcf.upside|chg}}",
+          "Book stays at its 30-Jun-2026 level; premium at its 54% median since 2021."
+         ]
+        },
+        [
+         "**Bear**",
+         "{{scen.bear.tp|inr}}",
+         "{{scen.bear.upside|chg}}",
+         "Book value stays at its 30-Jun-2026 level and the premium returns to 8%, the median before the re-rating (Jun-2021 to Mar-2024)."
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Value by listed holdings and premium (₹ a share)",
+       "head": [
+        "Premium",
+        "Listed −20%",
+        "−10%",
+        "At 30-Jun",
+        "+10%",
+        "+20%"
+       ],
+       "rows": [
+        [
+         "8%",
+         "200",
+         "210",
+         "220",
+         "230",
+         "240"
+        ],
+        [
+         "54%",
+         "280",
+         "300",
+         "310",
+         "330",
+         "350"
+        ],
+        [
+         "100%",
+         "360",
+         "380",
+         "410",
+         "430",
+         "450"
+        ],
+        [
+         "160%",
+         "470",
+         "500",
+         "530",
+         "560",
+         "590"
+        ],
+        [
+         "168%",
+         "490",
+         "520",
+         "550",
+         "580",
+         "610"
+        ]
+       ],
+       "source": "GAM Research; credit, ARC and other assets at book"
+      }
+     }
+    ]
+   },
+   {
+    "id": "risks",
+    "nav": "Risks & honest summary",
+    "kicker": "Summary",
+    "title": "Our honest summary: an exceptional record, a family-run book, and a price that assumes the record continues",
+    "blocks": [
+     {
+      "callout": "**What you are buying:** for each share, ₹147 of investments (78% listed at Mar-26), ₹42 of loans and ₹15 of ARC and property, at 30-Jun-2026 book, controlled 68.8% by one family."
+     },
+     {
+      "callout": "**What you are paying:** ₹546.6, or 2.68x that book. The median since 2021 is 1.54x; before mid-2024 it was about 1.08x."
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "What would make it worse",
+       "head": [
+        "Risk",
+        "Likelihood",
+        "What it does"
+       ],
+       "wide": [
+        2
+       ],
+       "rows": [
+        [
+         "The premium returns to the 2021-24 level",
+         "Medium",
+         "Value ₹220 (−59.8%)"
+        ],
+        [
+         "A 20% fall in mid-cap prices",
+         "Medium",
+         "Book −₹1,944 cr; at today's premium ₹490"
+        ],
+        [
+         "A governance or regulatory event (ED inquiry, related-party terms)",
+         "Low to medium",
+         "The market priced Authum near book when trust was lower; a premium can vanish fast"
+        ],
+        [
+         "Credit losses on the new book",
+         "Medium",
+         "Q1FY27 impairment ₹70 cr against ₹228 cr of lending income"
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     },
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "What would prove us wrong",
+       "head": [
+        "Trigger",
+        "Likelihood",
+        "Why it matters"
+       ],
+       "wide": [
+        2
+       ],
+       "rows": [
+        [
+         "The post-2024 premium lasts",
+         "Medium",
+         "At 160% the stock is worth ₹530: HOLD. This is the regime-break risk to our view"
+        ],
+        [
+         "Another ₹2,500 cr quarter like Q1FY27",
+         "Medium",
+         "Book +15%: at the base premium ₹360; at the post-2024 premium ₹610"
+        ],
+        [
+         "A large exit or distressed deal at a big gain",
+         "Medium",
+         "The company has done this before (FY25 exits ₹1,797 cr)"
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     },
+     {
+      "h": "How we would act"
+     },
+     {
+      "bullets": [
+       "**Rating: SELL, target {{dcf.tp|inr}} ({{dcf.upside|chg}}).** Our ratings follow the upside to our 12−month target: BUY at +15% or more, HOLD between −5% and +15%, SELL below −5%.",
+       "**The value we would underwrite is ₹410 (2.0x book).** Even on the floor of the post-2024 range, the stock is a SELL.",
+       "**If you want the family's record, size it as a high-risk position.** It is a one-family fund with no independent CFO and no dividend.",
+       "**What would change the rating:** on our target, HOLD if the price falls below ₹330, BUY below ₹270. At today's price, HOLD needs a premium above 155% to be the norm."
+      ]
+     },
+     {
+      "exhibit": {
+       "type": "tiles",
+       "title": "The case in five numbers",
+       "tiles": [
+        {
+         "k": "Price to book",
+         "v": "2.68x",
+         "d": "1.54x median since 2021"
+        },
+        {
+         "k": "Book per share",
+         "v": "₹203.9",
+         "d": "30-Jun-2026"
+        },
+        {
+         "k": "Promoter group",
+         "v": "68.8%",
+         "d": "plus the main lender"
+        },
+        {
+         "k": "FY26 total comprehensive income",
+         "v": "₹−54 cr",
+         "d": "profit ₹1,931 cr, OCI −₹1,985 cr"
+        },
+        {
+         "k": "Target",
+         "v": "{{dcf.tp|inr}}",
+         "d": "bull {{scen.bull.tp|inr}} · bear {{scen.bear.tp|inr}}"
+        }
+       ],
+       "source": "GAM Research"
+      }
+     }
+    ]
+   },
+   {
+    "id": "statements",
+    "nav": "Annotated financials",
+    "kicker": "Appendix",
+    "title": "Annotated financials",
+    "blocks": [
+     {
+      "p": "Consolidated, FY23 onward (FY15-FY22 were standalone years of a much smaller company and are left out). Revenue is the NBFC layout: interest, dividends, gains on investments booked through profit, recoveries on acquired loans, fees and rent. Fair-value changes on equity investments held through other comprehensive income (OCI) go to reserves, not profit, so profit and book value move apart. \"Expenses\" include credit impairment and, in FY24, large write-backs. Forecast net worth adds profit only: it assumes no change in share prices and no OCI."
+     },
+     {
+      "statement": {
+       "title": "Profit & loss, FY23–FY29E",
+       "rows": [
+        {
+         "key": "sales",
+         "name": "Revenue (interest, investment income, recoveries, fees, rent)",
+         "flag": {
+          "type": "pct",
+          "th": 40
+         },
+         "hl": true
+        },
+        {
+         "key": "ebitda",
+         "name": "Operating profit (before finance cost)",
+         "hl": true
+        },
+        {
+         "key": "ebitdaMargin",
+         "name": "Operating margin %",
+         "fmt": "pct",
+         "flag": {
+          "type": "bps",
+          "th": 800
+         }
+        },
+        {
+         "key": "otherIncome",
+         "name": "Other income (FY23: bargain-purchase gain)"
+        },
+        {
+         "key": "pbt",
+         "name": "Profit before tax"
+        },
+        {
+         "key": "pat",
+         "name": "Net profit",
+         "hl": true,
+         "flag": {
+          "type": "pct",
+          "th": 30
+         }
+        },
+        {
+         "key": "eps",
+         "name": "EPS (₹)",
+         "fmt": "n1"
+        },
+        {
+         "key": "netWorth",
+         "name": "Net worth (book value)"
+        },
+        {
+         "key": "bvps",
+         "name": "Book value per share (₹)",
+         "fmt": "n1"
+        },
+        {
+         "key": "cfo",
+         "name": "Cash from operations"
+        }
+       ]
+      }
+     },
+     {
+      "statement": {
+       "quarterly": true,
+       "title": "Quarterly P&L",
+       "rows": [
+        {
+         "key": "sales",
+         "name": "Revenue",
+         "yoy": true,
+         "flag": {
+          "type": "pct",
+          "th": 40
+         },
+         "hl": true
+        },
+        {
+         "key": "ebitda",
+         "name": "Operating profit"
+        },
+        {
+         "key": "opm",
+         "name": "Operating margin %",
+         "fmt": "pct0"
+        },
+        {
+         "key": "otherIncome",
+         "name": "Other income"
+        },
+        {
+         "key": "pat",
+         "name": "Net profit",
+         "hl": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "glossary",
+    "nav": "Glossary",
+    "kicker": "Appendix",
+    "title": "Glossary",
+    "blocks": [
+     {
+      "exhibit": {
+       "type": "table",
+       "title": "Terms used in this report",
+       "head": [
+        "Term",
+        "What it means"
+       ],
+       "wide": [
+        1
+       ],
+       "rows": [
+        [
+         "NBFC",
+         "Non-banking financial company: a lender or investment company registered with the RBI that does not take public deposits."
+        ],
+        [
+         "Book value (net worth)",
+         "What the company owns less what it owes, here with investments at market or estimated value."
+        ],
+        [
+         "Price to book (P/B)",
+         "Market value ÷ book value. 1.0x = the market pays exactly book."
+        ],
+        [
+         "Premium / discount to book",
+         "P/B − 1. Holding companies usually trade at a discount; Authum trades at a premium."
+        ],
+        [
+         "Other comprehensive income (OCI)",
+         "Gains and losses, such as changes in the value of shares held, that go to reserves rather than profit."
+        ],
+        [
+         "Total comprehensive income (TCI)",
+         "Profit plus OCI: the change in book value before dividends and capital moves."
+        ],
+        [
+         "Fair value (level 3)",
+         "A value estimated by the company when there is no market price."
+        ],
+        [
+         "Stage 3 / ECL",
+         "Loans in default and the expected credit loss provided against them."
+        ],
+        [
+         "ARC",
+         "Asset reconstruction company: buys bad loans from banks and NBFCs to recover them."
+        ],
+        [
+         "MOIC",
+         "Multiple of invested capital: what an investment returned ÷ what it cost."
+        ],
+        [
+         "Bargain-purchase gain",
+         "A gain booked when assets are bought for less than their fair value (here, RCFL in FY23)."
+        ],
+        [
+         "Regime break",
+         "A lasting change in how the market prices a stock, which makes old history a poor guide."
+        ],
+        [
+         "Sep-28E",
+         "Half of our FY28E and half of our FY29E figures."
+        ]
+       ],
+       "source": "GAM Research"
+      }
+     }
+    ]
+   }
+  ],
+  "statementNotes": {
+   "otherIncome@FY23": "Mostly the ₹4,286 cr exceptional (bargain-purchase) gain on acquiring Reliance Commercial Finance.",
+   "pat@FY23": "Almost all one-off: the RCFL bargain-purchase gain.",
+   "sales@FY24": "Recoveries and write-backs ₹2,051 cr on the acquired books; investment income ₹1,803 cr.",
+   "pat@FY24": "Expenses were negative (provision write-backs).",
+   "sales@FY25": "Investment income ₹2,663 cr (exits realised ₹1,797 cr of profit); recoveries ₹1,145 cr.",
+   "sales@FY26": "Investment income fell to ₹164 cr; recoveries ₹1,779 cr; interest ₹552 cr.",
+   "pat@FY26": "Profit to owners ₹1,931 cr, but OCI −₹1,985 cr: total comprehensive income −₹54 cr.",
+   "netWorth@FY26": "Flat: profit offset by the fall in shares held through OCI.",
+   "pat@Q1FY27": "Investment segment income ₹1,249 cr; OCI +₹1,483 cr; book +₹2,594 cr.",
+   "sales@FY27E": "Q1 actual plus an average quarter; recoveries fade."
+  }
+ },
+ "assumptions": {
+  "asOf": "2026-11-04",
+  "_note": "GAM Research drivers for Authum Investment & Infrastructure, consolidated, Rs crore. Two income blocks: the investment book (dividends, realised gains and fair-value gains booked through profit) and the credit book with rental and ARC income. Fair-value changes on equity designated through OCI go straight to reserves, so EPS and our forecast book leave out most of what the portfolio earns. The target is a sum of the parts (segment net assets at 30-Jun-2026, i.e. book value) plus the stock's own median premium to book since Jun-2021 (PLAYBOOK section 4 holdco rule); these forecasts feed only the P/E and P/B cross-checks and the statements.",
+  "years": [
+   "FY27E",
+   "FY28E",
+   "FY29E"
+  ],
+  "segments": [
+   {
+    "key": "inv",
+    "name": "Investment income (dividends, gains through profit)",
+    "driverLabel": "Revenue",
+    "marginLabel": "Contribution",
+    "base": 1276,
+    "growth": [
+     61.4,
+     -27.2,
+     10
+    ],
+    "revPct": [
+     100,
+     100,
+     100
+    ],
+    "marginPct": [
+     100,
+     100,
+     100
+    ],
+    "hist": {
+     "driver": "invRev",
+     "revenue": "invRev",
+     "adjEbitda": "invRev"
+    },
+    "_why": "FY26 Rs1,276 cr, FY25 Rs2,272 cr (segment revenue). Q1FY27 alone was Rs1,249 cr as listed shares rose in Apr-Jun 2026. FY27E Rs1,950 cr = Q1 plus about Rs230 cr a quarter (the FY26 Q2-Q4 average was Rs258 cr). FY28E Rs1,500 cr, about 10% of the Rs15,000 cr book we expect (dividends plus a normal year of gains through profit), FY29E +10%. We do not forecast markets: these numbers are a placeholder for an average year.",
+    "_revWhy": "Driver is revenue itself.",
+    "_marginWhy": "Costs are shown separately below.",
+    "_q2Why": "Q2FY27 (4-Nov-2026): investment revenue Rs349 cr in Q2 (our path Rs230 cr), Rs1,598 cr in H1. FY27E now Rs2,060 cr = H1 plus Rs230 cr a quarter in H2 (was Rs1,950 cr). FY28E held at Rs1,500 cr (an average year on a ~Rs15,000 cr book), FY29E +10%."
+   },
+   {
+    "key": "lend",
+    "name": "Lending, ARC and rental income",
+    "driverLabel": "Revenue",
+    "marginLabel": "Contribution",
+    "base": 1338,
+    "growth": [
+     -14.8,
+     18,
+     18
+    ],
+    "revPct": [
+     100,
+     100,
+     100
+    ],
+    "marginPct": [
+     100,
+     100,
+     100
+    ],
+    "hist": {
+     "driver": "lendRev",
+     "revenue": "lendRev",
+     "adjEbitda": "lendRev"
+    },
+    "_why": "FY26 Rs1,338 cr and FY25 Rs2,308 cr were swollen by recoveries on the acquired Reliance books (Rs1,807 cr in Q4FY25 alone). Q1FY27 run-rate Rs237 cr a quarter (lending Rs228 cr, rental and ARC Rs8 cr) on a fresh credit book of Rs3,580 cr and ARC book of Rs348 cr at Mar-26. FY27E Rs1,000 cr (run-rate plus some recoveries), then +18% a year with the credit and ARC books.",
+    "_revWhy": "Driver is revenue itself.",
+    "_marginWhy": "Costs are shown separately below.",
+    "_q2Why": "Q2FY27: lending, rental and ARC revenue Rs332 cr ex other income (Q1 Rs223 cr), helped by the first ARC exits and higher lending income (lending segment result Rs237 cr vs Rs98 cr in Q1). FY27E Rs1,140 cr = H1 Rs555 cr plus Rs290 cr a quarter (was Rs1,000 cr); +18% a year after."
+   }
+  ],
+  "unallocated": [
+   560,
+   640,
+   700
+  ],
+  "_unallocLabel": "Operating costs and credit impairment (consolidated)",
+  "_unallocWhy": "FY26 Rs308 cr (total expenses Rs536 cr less finance cost Rs199 cr and depreciation Rs30 cr), helped by write-backs. Q1FY27 Rs161 cr, of which impairment Rs70 cr, staff Rs21 cr, other Rs59 cr. FY27E Rs600 cr, rising with the credit book.",
+  "esop": [
+   0,
+   0,
+   0
+  ],
+  "capex": [
+   30,
+   30,
+   30
+  ],
+  "_capexWhy": "Offices, branches and investment property; Rs30 cr a year (fixed assets Rs783 cr at Mar-26, mostly property).",
+  "depRateOnGrossBlock": 5.5,
+  "_depWhy": "FY26 depreciation Rs30 cr; Q1FY27 Rs11 cr (annualised about Rs45 cr) on about Rs780 cr of fixed assets.",
+  "treasuryYield": [
+   0,
+   0,
+   0
+  ],
+  "_treasuryWhy": "The engine's treasury line holds the investment book (Rs15,473 cr at Mar-26); what it earns is the investment income in revenue, so no separate yield.",
+  "otherIncome": [
+   40,
+   50,
+   55
+  ],
+  "_otherIncomeWhy": "FY26 Rs45 cr (Rs40 cr on Screener), Q1FY27 Rs16 cr: interest on deposits and sundry items. Held about flat.",
+  "interest": [
+   250,
+   290,
+   320
+  ],
+  "_interestWhy": "FY26 finance cost Rs199 cr; Q1FY27 Rs64 cr (Rs257 cr annualised) on borrowings of Rs3,598 cr at Mar-26 (including Rs2,050 cr of redeemable preference shares issued in FY26). Rising with the credit book.",
+  "taxRate": [
+   12,
+   12,
+   12
+  ],
+  "_taxWhy": "FY26 8.8%, Q1FY27 11.1% (consolidated). Losses carried forward from the Reliance books keep it low; 12%.",
+  "payout": [
+   0,
+   0,
+   0
+  ],
+  "_payoutWhy": "No dividend declared for FY23-FY26 in the filings we read; the company keeps its capital to invest.",
+  "otherTreasury": {
+   "base": 2064,
+   "_why": "Moves Rs2,946 cr of other assets (loans and receivables) less Rs882 cr of other liabilities (Mar-26) out of working capital, so forecast cash flow is not distorted by lines that do not move with revenue (BAJAJHLDNG / TATAINVEST precedent)."
+  },
+  "scenarios": {
+   "bull": {
+    "label": "Bull",
+    "narrative": "Book value stays at its 30-Jun-2026 level and the market keeps paying today's 2.68x book (a 168% premium), as it has done since mid-2024.",
+    "segments": {
+     "inv": {
+      "growthDelta": 15
+     }
+    }
+   },
+   "bear": {
+    "label": "Bear",
+    "narrative": "Book value stays at its 30-Jun-2026 level and the premium returns to 8%, the median before the re-rating (Jun-2021 to Mar-2024).",
+    "segments": {
+     "inv": {
+      "growthDelta": -25
+     }
+    }
+   }
+  },
+  "valuation": {
+   "method": "sotp",
+   "round": 10,
+   "parts": [
+    {
+     "name": "Investment book, net",
+     "adj": {
+      "base": 14988.19,
+      "bull": 14988.19,
+      "bear": 14988.19
+     },
+     "metricLabel": "Investment-activity assets Rs18,584 cr less liabilities Rs3,595 cr, 30-Sep-2026; listed shares at market, unlisted at fair value",
+     "note": "Q2FY27 results (3-Nov-2026), segment note."
+    },
+    {
+     "name": "Credit book, net",
+     "adj": {
+      "base": 3104.34,
+      "bull": 3104.34,
+      "bear": 3104.34
+     },
+     "metricLabel": "Lending-activity assets Rs3,720 cr less liabilities Rs615 cr, 30-Sep-2026",
+     "note": "Q2FY27 results, segment note."
+    },
+    {
+     "name": "ARC (India SME Asset Reconstruction), net",
+     "adj": {
+      "base": 615.58,
+      "bull": 615.58,
+      "bear": 615.58
+     },
+     "metricLabel": "ARC assets Rs633 cr less liabilities Rs18 cr, 30-Sep-2026",
+     "note": "Subsidiary since 17-Jun-2025; first exits in Q2FY27."
+    },
+    {
+     "name": "Rental business, net",
+     "adj": {
+      "base": 59.89,
+      "bull": 59.89,
+      "bear": 59.89
+     },
+     "metricLabel": "Rental assets Rs283 cr less liabilities Rs223 cr, 30-Sep-2026",
+     "note": "Q2FY27 results, segment note."
+    },
+    {
+     "name": "Less: non-controlling interest",
+     "adj": {
+      "base": -44.1,
+      "bull": -44.1,
+      "bear": -44.1
+     },
+     "metricLabel": "Non-controlling interest Rs44.10 cr at 30-Sep-2026; parts then sum to owners equity of Rs18,723.89 cr",
+     "note": "Q2FY27 results, balance sheet."
+    },
+    {
+     "name": "Plus: premium to book",
+     "adj": {
+      "base": 10110.9,
+      "bull": 31456.14,
+      "bear": 1497.91
+     },
+     "metricLabel": "Premium x owners book Rs18,723.89 cr at 30-Sep-2026 (base 54%, bull 168%, bear 8%; unchanged)",
+     "note": "Median of the stock's own price-to-book at 22 points, quarter-ends Jun-2021 to Jun-2026 plus 30-Sep-2026 (see Valuation)."
+    }
+   ],
+   "blend": {
+    "round": 10,
+    "methods": [
+     {
+      "key": "sotp",
+      "name": "Sum of the parts (book plus own median premium)",
+      "method": "sotp",
+      "role": "primary",
+      "why": "Investments and loans are carried at or near their value, so book value is the look-through value. No broker covers the stock; our house holding-company rule is the look-through value adjusted by the stock's own median discount (here a premium) since Apr-2021."
+     },
+     {
+      "key": "pe",
+      "name": "P/E on consolidated EPS",
+      "method": "pe",
+      "role": "cross-check",
+      "year": "Sep-28E",
+      "roll": [
+       "FY28E",
+       "FY29E",
+       0.5
+      ],
+      "multiple": {
+       "base": 3,
+       "bull": 20,
+       "bear": 0.5
+      },
+      "why": "Own median price to next-year EPS since Apr-2021 (288 weekly closes; 3.2x, rounded to 3.0x), 25th and 75th percentiles as bear and bull (0.7x, 19.9x). Very weak: FY23-FY25 EPS of about Rs50 included a Rs4,289 cr bargain-purchase gain and large recoveries, against prices of Rs30-350."
+     },
+     {
+      "key": "pb",
+      "name": "P/B on Sep-28E book (lender-style)",
+      "method": "pb",
+      "role": "cross-check",
+      "year": "Sep-28E",
+      "roll": [
+       "FY28E",
+       "FY29E",
+       0.5
+      ],
+      "multiple": {
+       "base": 0.9,
+       "bull": 2.15,
+       "bear": 0.4
+      },
+      "why": "Own median price to next-year book since Apr-2021 (the lender rule in PLAYBOOK 7b; 0.92x, rounded to 0.9x), quartiles 0.39x and 2.15x as bear and bull. Weak: book grew 2-3x a year in FY22-FY24, so realised forward book makes the past look cheap; our forecast book adds profit only, no OCI gains."
+     }
+    ]
+   },
+   "_q2Why": "Q2FY27: method and premium unchanged (54% = median of the stock own price-to-book since Jun-2021; one more quarter does not move it). Only the book rolls from 30-Jun-2026 (Rs17,316 cr) to 30-Sep-2026 (Rs18,724 cr), up 8.1% on Rs984 cr of OCI fair-value gains and Rs417 cr of profit."
+  },
+  "_unallocQ2Why": "Q2FY27 operating costs and impairment Rs114 cr (impairment Rs44 cr; Q1 Rs160 cr with Rs70 cr impairment). H1 Rs274 cr; FY27E Rs560 cr (was Rs600 cr), FY28-29E unchanged.",
+  "_interestQ2Why": "Q2FY27 finance cost Rs62 cr (Q1 Rs64 cr); H1 Rs126 cr. Borrowings fell to Rs3,231 cr at Sep-26 (Rs3,303 cr at Mar-26) after Rs245 cr of repayments. FY27E Rs250 cr (was Rs260 cr).",
+  "_otherIncomeQ2Why": "Q2FY27 other income Rs4.6 cr, H1 Rs20.7 cr; FY27E Rs40 cr (was Rs50 cr)."
+ },
+ "update": {
+  "symbol": "AIIL",
+  "quarter": "Q2FY27",
+  "date": "2026-11-04",
+  "resultDate": "2026-11-03",
+  "price": 515.95,
+  "priceDate": "2026-11-04",
+  "rating": "SELL",
+  "tp": 340,
+  "upside": -34.1,
+  "bull": 590,
+  "bear": 240,
+  "prev": {
+   "rating": "SELL",
+   "tp": 310,
+   "date": "2026-09-30",
+   "price": 546.6,
+   "bull": 550,
+   "bear": 220
+  },
+  "title": "Book up 8% on market gains; profit beats a low bar. Target to ₹340 on the higher book, still SELL",
+  "verdict": "A beat on our path (PAT ₹418 cr vs our ₹244 cr), but the number that drives value is book: ₹18,724 cr, +8.1% QoQ. Target rises 10% to ₹340 (54% premium to the 30-Sep book, unchanged); at ₹515.95 the stock is 34% above it: SELL.",
+  "takeaways": [
+   "Revenue from operations ₹681 cr (+12.6% YoY, −54% QoQ after Q1's ₹1,249 cr investment gains). Investment income ₹349 cr against our ₹230 cr; lending, ARC and rental ₹332 cr (our ₹259 cr), with the first ARC exits and lending income up 40% QoQ.",
+   "PAT ₹418 cr (−46% YoY on a Q2FY26 helped by a ₹255 cr deferred-tax credit) and EPS ₹4.92 vs our ₹2.87. Impairment fell to ₹44 cr (Q1 ₹70 cr); finance cost ₹62 cr. Total comprehensive income ₹1,402 cr: ₹984 cr of the quarter's gains went through OCI, not profit.",
+   "Owners' book ₹18,724 cr (₹220.5/share), up ₹1,408 cr QoQ; the investment segment's net assets rose to ₹14,988 cr while the net lending book shrank to ₹3,104 cr. Borrowings ₹3,231 cr, cash and bank ₹1,005 cr.",
+   "What changed: only the book. We keep the 54% median premium (method unchanged) and roll the SOTP to 30-Sep net assets: ₹340 (was ₹310). FY27E PAT +14% on H1 actuals; the stock at 2.34x book still prices in the 168% premium of the bull case."
+  ],
+  "results": {
+   "head": [
+    "",
+    "Q2FY27A",
+    "GAM est.",
+    "Var. vs GAM",
+    "Consensus",
+    "Var. vs cons.",
+    "Q2FY26",
+    "YoY",
+    "Q1FY27",
+    "QoQ"
+   ],
+   "rows": [
+    {
+     "k": "Revenue from operations (₹ cr)",
+     "a": 680.86,
+     "e": 489,
+     "c": null,
+     "y": 604.91,
+     "q": 1471.95,
+     "f": "n0"
+    },
+    {
+     "k": "  Investment income (₹ cr)",
+     "a": 348.63,
+     "e": 230,
+     "c": null,
+     "y": 342.06,
+     "q": 1248.95,
+     "f": "n0"
+    },
+    {
+     "k": "  Lending, ARC and rental (₹ cr)",
+     "a": 332.22999999999996,
+     "e": 259,
+     "c": null,
+     "y": 262.85,
+     "q": 223,
+     "f": "n0"
+    },
+    {
+     "k": "Opex incl. impairment (₹ cr)",
+     "a": 113.69,
+     "e": null,
+     "c": null,
+     "y": 22.39999999999999,
+     "q": 159.99,
+     "f": "n0"
+    },
+    {
+     "k": "Finance cost (₹ cr)",
+     "a": 61.88,
+     "e": null,
+     "c": null,
+     "y": 42.49,
+     "q": 64.36,
+     "f": "n0"
+    },
+    {
+     "k": "PBT (₹ cr)",
+     "a": 493.79,
+     "e": 277.3,
+     "c": null,
+     "y": 539.22,
+     "q": 1250.02,
+     "f": "n0"
+    },
+    {
+     "k": "PAT (₹ cr)",
+     "a": 418,
+     "e": 244.024,
+     "c": null,
+     "y": 767.33,
+     "q": 1111.26,
+     "f": "n0"
+    },
+    {
+     "k": "EPS (₹)",
+     "a": 4.92,
+     "e": 2.8734856198312873,
+     "c": null,
+     "y": 9.036,
+     "q": 13.09,
+     "f": "n2"
+    },
+    {
+     "k": "Owners' book value (₹ cr)",
+     "a": 18723.89,
+     "e": 17559.774,
+     "c": null,
+     "y": null,
+     "q": 17315.75,
+     "f": "n0"
+    },
+    {
+     "k": "Book value per share (₹)",
+     "a": 220.48170943146098,
+     "e": 206.77375207556358,
+     "c": null,
+     "y": null,
+     "q": 203.90026645573226,
+     "f": "n1"
+    }
+   ],
+   "note": "GAM est. = the quarterly path implied by the initiation: investment income ₹230 cr, lending/ARC/rental ₹259 cr, opex incl. impairment ₹147 cr and finance cost ₹65 cr (cost rows: actual ₹114 cr and ₹62 cr, both below our path, so no beat/miss tag), tax 12%, no OCI. No broker covers Authum: no consensus. Q2FY26 EPS adjusted for the 4:1 bonus of Jan-2026 (reported ₹45.18). Q1FY27 PAT as restated for the ISARC consolidation correction (reported ₹1,108 cr); Q1 book as reported at 30-Jun-2026. Book value excludes non-controlling interest; Q2FY26 book not disclosed for the quarter.",
+   "src": [
+    {
+     "t": "Authum Q2FY27 unaudited standalone and consolidated results with segment note and limited review report, board meeting 3-Nov-2026 (filed with BSE/NSE 3-Nov-2026, 20:45 IST)",
+     "url": "https://www.authum.com/admin/uploads/OutcomeBM03112026.pdf"
+    },
+    {
+     "t": "Screener.in quarterly results and daily closing prices (consolidated)",
+     "url": "https://www.screener.in/company/AIIL/consolidated/"
+    }
+   ]
+  },
+  "ops": {
+   "verticals": [
+    [
+     "Revenue: Investment (₹349 cr)",
+     -72.1,
+     1.9
+    ],
+    [
+     "Revenue: Lending (₹321 cr)",
+     40.4,
+     24.9
+    ],
+    [
+     "Revenue: ARC (₹12 cr)",
+     95.2,
+     111.9
+    ],
+    [
+     "Revenue: Rental (₹4 cr)",
+     -11.3,
+     -4.7
+    ],
+    [
+     "Total income (₹685 cr)",
+     -53.9,
+     12.6
+    ]
+   ],
+   "geos": [
+    [
+     "Result: Investment (₹257 cr)",
+     -77.6,
+     -14.6
+    ],
+    [
+     "Result: Lending (₹237 cr)",
+     142.4,
+     1.4
+    ],
+    [
+     "Result: ARC (₹5.7 cr)",
+     24.3,
+     35.9
+    ],
+    [
+     "Result: Rental (₹0.5 cr)",
+     -71.3,
+     52.9
+    ],
+    [
+     "Segment PBT (₹500 cr)",
+     -60.1,
+     -7.2
+    ]
+   ],
+   "kpis": [
+    [
+     "Owners' book value (₹ cr)",
+     "18,724",
+     "17,316",
+     "+8.1% QoQ: OCI ₹984 cr (equity fair-value gain ₹1,177 cr pre-tax) plus profit ₹417 cr"
+    ],
+    [
+     "Book value per share (₹)",
+     "220.5",
+     "203.9",
+     "P/B 2.34x at ₹515.95 (2.68x at initiation)"
+    ],
+    [
+     "Total comprehensive income, owners (₹ cr)",
+     "1,402",
+     "2,594",
+     "Q2FY26: (424); what the book actually earned"
+    ],
+    [
+     "Investment segment assets (₹ cr)",
+     "18,584",
+     "17,079",
+     "Net of liabilities ₹14,988 cr (₹13,338 cr)"
+    ],
+    [
+     "Lending segment assets (₹ cr)",
+     "3,720",
+     "4,168",
+     "Net ₹3,104 cr (₹3,595 cr): repayments ran ahead of new loans"
+    ],
+    [
+     "ARC segment assets (₹ cr)",
+     "633",
+     "358",
+     "Net ₹616 cr; first ARC exits in the quarter"
+    ],
+    [
+     "Impairment on financial instruments (₹ cr)",
+     "43.5",
+     "69.7",
+     "Q2FY26: write-back of ₹20.3 cr"
+    ],
+    [
+     "Borrowings incl. pref. shares (₹ cr)",
+     "3,231",
+     "3,303 (Mar-26)",
+     "Debt/owners' equity 0.17x; cash and bank ₹1,005 cr (₹484 cr at Mar-26)"
+    ],
+    [
+     "H1 cash flow: investments sold, net (₹ cr)",
+     "1,548",
+     "(1,865) H1FY26",
+     "Net gain on sale of investments ₹737 cr in H1; operating cash flow (₹747 cr)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "Authum Q2FY27 unaudited standalone and consolidated results with segment note and limited review report, board meeting 3-Nov-2026 (filed with BSE/NSE 3-Nov-2026, 20:45 IST)",
+     "url": "https://www.authum.com/admin/uploads/OutcomeBM03112026.pdf"
+    }
+   ]
+  },
+  "quotes": [
+   {
+    "who": "Notes to the Q2FY27 results (note 6)",
+    "text": "In respect of India SME Asset Reconstruction Company Limited, a subsidiary, the errors in application of consolidation principles have been rectified and consequent adjustments as required under Ind AS 8 ... have been disclosed.",
+    "src": "Authum Q2FY27 unaudited standalone and consolidated results with segment note and limited review report, board meeting 3-Nov-2026 (filed with BSE/NSE 3-Nov-2026, 20:45 IST)"
+   },
+   {
+    "who": "Notes to the Q2FY27 results (note 5)",
+    "text": "The Enforcement Directorate has initiated inquiry for the certain transactions of these entities prior to the acquisitions ... This has no impact on the company's ongoing operation and financial performance.",
+    "src": "Authum Q2FY27 unaudited standalone and consolidated results with segment note and limited review report, board meeting 3-Nov-2026 (filed with BSE/NSE 3-Nov-2026, 20:45 IST)"
+   },
+   {
+    "who": "Notes to the Q2FY27 results (note 7, Open Elite Developers)",
+    "text": "As at 30th September, 2026, the Company has accumulated loss of Rs 902.35 crores resulting in negative net owned funds ... in view of the comfort provided by the Holding company ... prepared on a going concern basis.",
+    "src": "Authum Q2FY27 unaudited standalone and consolidated results with segment note and limited review report, board meeting 3-Nov-2026 (filed with BSE/NSE 3-Nov-2026, 20:45 IST)"
+   },
+   {
+    "who": "Notes to the Q2FY27 results (note 4)",
+    "text": "The investments is of strategic nature and there is no intention to exercise control or have significant influence or participate in the management or affairs of these companies.",
+    "src": "Authum Q2FY27 unaudited standalone and consolidated results with segment note and limited review report, board meeting 3-Nov-2026 (filed with BSE/NSE 3-Nov-2026, 20:45 IST)"
+   }
+  ],
+  "view": [
+   "For a holding company that marks most of its equity book through OCI, the profit line tells us little: Q2 profit beat our path because realised gains and lending income ran ahead, yet two-thirds of the quarter's value creation (₹984 cr of ₹1,402 cr) sat in OCI. Book value rose 8.1% in one quarter: the portfolio keeps compounding, which is the bull argument, and it is real.",
+   "The SELL case is unchanged: the stock pays 2.34x book on our 4-Nov price (2.68x at initiation), against a 54% median premium (1.54x) over five years, which itself spans a 2024-26 re-rating. The fall from ₹547 to ₹516 since initiation and the 8% rise in book have narrowed the gap, from −43% to −34%, but not closed it. Governance items in the notes (ED inquiry into the acquired Reliance entities, a Rs902 cr loss in subsidiary OEDL, an Ind AS 8 restatement at ISARC, four holdings of more than 20% kept out of associate accounting) argue against paying a premium.",
+   "Estimates: FY27E investment income ₹2,060 cr (H1 ₹1,598 cr plus ₹230 cr a quarter) and lending/ARC/rental ₹1,140 cr; opex ₹560 cr, finance cost ₹250 cr. FY27E PAT rises 14% to ₹2,089 cr; FY28-29E rise 9% only because the lending base is higher. We still do not forecast market gains: FY28E investment income is held at ₹1,500 cr, an average year."
+  ],
+  "valuation": {
+   "rows": [
+    [
+     "Sum of the parts (primary)",
+     "30-Sep-2026 segment net assets ₹18,724 cr (owners) + 54% premium",
+     340
+    ],
+    [
+     "P/E (cross-check)",
+     "3x Sep-28E EPS ₹21.3",
+     64
+    ],
+    [
+     "P/B (cross-check)",
+     "0.9x Sep-28E BVPS ₹229.3",
+     206
+    ]
+   ],
+   "text": "Method and premium unchanged: book value (investment book ₹14,988 cr, credit ₹3,104 cr, ARC ₹616 cr, rental ₹60 cr, less NCI ₹44 cr) plus the stock's own 54% median premium to book since Jun-2021. Only the book rolls from 30-Jun to 30-Sep-2026. Target ₹340 (was ₹310), -34% vs the 4-Nov-2026 close of ₹515.95 (₹527.55 on 3-Nov, before the results). The P/E and P/B cross-checks stay very weak (no OCI in forecast EPS or book).",
+   "scen": [
+    [
+     "Bear",
+     240,
+     "8% premium, the pre-2024 median: 1.08x 30-Sep book"
+    ],
+    [
+     "Base",
+     340,
+     "54% median premium: 1.54x book"
+    ],
+    [
+     "Bull",
+     590,
+     "168% premium (2.68x book), as paid at initiation"
+    ]
+   ]
+  },
+  "risks": [
+   "Upside risk to a SELL: the equity book keeps compounding (book +8% in Q2 alone) and the market holds a 2x+ premium.",
+   "A sharp fall in mid- and large-cap stocks cuts book directly: listed shares are carried at market.",
+   "Governance and legal: ED inquiry into pre-acquisition Reliance transactions; SEBI order on OEDL (SAT hearing 30-Nov-2026); ISARC restatement.",
+   "Credit: the net lending book shrank to ₹3,104 cr; recoveries on the written-off Reliance books are lumpy.",
+   "Low free float and promoter control; related-party transactions with promoter entities."
+  ],
+  "estimates": {
+   "years": [
+    "FY27E",
+    "FY28E",
+    "FY29E"
+   ],
+   "rows": [
+    {
+     "k": "Revenue (₹ cr)",
+     "old": [
+      2955.8,
+      2687.4,
+      3050.9
+     ],
+     "neu": [
+      3199.4399999999996,
+      2844.4614719999995,
+      3236.5213535999997
+     ],
+     "f": "n0"
+    },
+    {
+     "k": "EBITDA (₹ cr)",
+     "old": [
+      2355.8,
+      2047.4,
+      2350.9
+     ],
+     "neu": [
+      2639.4399999999996,
+      2204.4614719999995,
+      2536.5213535999997
+     ],
+     "f": "n0"
+    },
+    {
+     "k": "EBITDA margin (%)",
+     "old": [
+      79.70092699100074,
+      76.18516037806057,
+      77.05595070307123
+     ],
+     "neu": [
+      82.4969369639687,
+      77.50013468981871,
+      78.37184051879076
+     ],
+     "f": "pct",
+     "bp": true
+    },
+    {
+     "k": "PAT (₹ cr)",
+     "old": [
+      1839.5,
+      1540.3,
+      1783.9
+     ],
+     "neu": [
+      2089.1199999999994,
+      1678.4868953599994,
+      1947.2475911679999
+     ],
+     "f": "n0"
+    },
+    {
+     "k": "EPS (₹)",
+     "old": [
+      21.660889083367426,
+      18.137682769834655,
+      21.00617561066548
+     ],
+     "neu": [
+      24.600269965667053,
+      19.764891801184394,
+      22.929662457267977
+     ],
+     "f": "n1"
+    }
+   ],
+   "drivers": [
+    [
+     "Investment income (₹ cr)",
+     [
+      1952,
+      1503,
+      1654
+     ],
+     [
+      2059,
+      1499,
+      1649
+     ]
+    ],
+    [
+     "Lending, ARC, rental (₹ cr)",
+     [
+      1004,
+      1184,
+      1397
+     ],
+     [
+      1140,
+      1345,
+      1587
+     ]
+    ],
+    [
+     "Opex incl. impairment (₹ cr)",
+     [
+      600,
+      640,
+      700
+     ],
+     [
+      560,
+      640,
+      700
+     ]
+    ],
+    [
+     "Finance cost (₹ cr)",
+     [
+      260,
+      290,
+      320
+     ],
+     [
+      250,
+      290,
+      320
+     ]
+    ]
+   ]
+  },
+  "asOfNote": "Written with information public by the close on 4-Nov-2026: the 3-Nov-2026 results (standalone and consolidated, segment note, balance sheet, cash flow), results-day news, and the 4-Nov closing price (Screener.in daily series). Authum holds no earnings call; its November 2026 presentation (filed 8-Nov) is not used.",
+  "sources": [
+   {
+    "t": "Authum Q2FY27 unaudited standalone and consolidated results with segment note and limited review report, board meeting 3-Nov-2026 (filed with BSE/NSE 3-Nov-2026, 20:45 IST)",
+    "url": "https://www.authum.com/admin/uploads/OutcomeBM03112026.pdf"
+   },
+   {
+    "t": "Authum consolidated results for the quarter ended 30-Sep-2026 (company website copy)",
+    "url": "https://www.authum.com/admin/uploads/Financial%20Result%20Sept%202026.pdf"
+   },
+   {
+    "t": "Capital Market / JM Financial Services results-day report: consolidated net profit down 45.59% YoY to Rs417.29 cr",
+    "url": "https://www.jmfinancialservices.in/market-news-and-insights/1744139"
+   },
+   {
+    "t": "Screener.in quarterly results and daily closing prices (consolidated)",
+    "url": "https://www.screener.in/company/AIIL/consolidated/"
+   }
+  ]
+ }
+}

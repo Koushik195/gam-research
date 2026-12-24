@@ -47,7 +47,10 @@ function resolveX(spec) {
 function resolveSeries(spec, x, idx) {
   return (spec.series || []).map((s, k) => {
     let vals;
-    if (s.values) vals = s.values;
+    // Explicit values are aligned to the full x-axis: when `from`/`to` trims the axis, trim them the same way
+    // (values already cut to the window are used as they are). Fixed 24-Dec-2026: 29 reports' ROCE and
+    // working-capital charts showed early years' values against later years' labels.
+    if (s.values) vals = s.values.length === resolveX(spec).length && idx.length < s.values.length ? idx.map(i => s.values[i]) : s.values;
     else if (s.ref) vals = get(s.ref) || [];
     else if (s.fn) { const f = new Function('i', 'x', 'g', `return (${s.fn});`); vals = resolveX(spec).map((_, i) => { try { const v = f(i, x, get); return isNum(v) ? v : null; } catch { return null; } }); }
     if (s.ref || s.fn) vals = idx.map(i => vals[i]);

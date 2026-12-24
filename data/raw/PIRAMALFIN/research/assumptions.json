@@ -1,0 +1,205 @@
+{
+ "asOf": "2026-10-21",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Piramal Finance (consolidated, merged with Piramal Enterprises from 16-Sep-2025) lender model, as of 30-Sep-2026 on a Q1FY27 basis. History in the model is FY25-FY26 only: Screener's earlier columns belong to DHFL / Piramal Capital & Housing Finance, not to PEL's shareholders (tools/authoring/PIRAMALFIN.patch.js). AUM = consolidated AUM (retail + Wholesale 2.0 + legacy). Company documents could not be fetched; figures are from dated broker notes reproducing them (Motilal Oswal 27-Apr and 17-Jul-2026, Arihant 30-Apr and 17-Jul-2026, Emkay 17-Jul-2026) and Screener.in. Revised 21-Oct-2026 for Q2FY27 (results and call 19-Oct-2026): see the _q2Why notes.",
+ "history": {
+  "_why": "aum = consolidated AUM at March (Motilal Oswal 27-Apr-2026 p10; FY26 ₹1,01,230 cr also Arihant 30-Apr-2026 p3). provisions = provisions and write-offs (Motilal Oswal p9: FY25 ₹1,074 cr, FY26 ₹2,608 cr incl. ~₹1,168 cr on the legacy book in Q4). feeIncome = Screener revenue less interest income (Motilal Oswal p9: FY25 ₹8,909 cr, FY26 ₹11,121 cr): fees, direct-assignment gains, insurance and other operating income.",
+  "aum": {
+   "FY24": 68846,
+   "FY25": 80689,
+   "FY26": 101230
+  },
+  "provisions": {
+   "FY25": 1074,
+   "FY26": 2608
+  },
+  "feeIncome": {
+   "FY25": 1466,
+   "FY26": 782
+  },
+  "src": {
+   "aum": "Motilal Oswal 4QFY26 update p10 (27-Apr-2026)",
+   "provisions": "Motilal Oswal 4QFY26 update p9",
+   "interestIncome": "Motilal Oswal 4QFY26 update p9"
+  }
+ },
+ "base": {
+  "shares": 22.67,
+  "_why": "226.7m shares outstanding (Emkay 17-Jul-2026 p1; equity capital ₹45.2 cr at ₹2 face value, Arihant). Screener's FY26 Profit for EPS ÷ EPS gives 22.66 cr."
+ },
+ "aumGrowth": [
+  25,
+  21,
+  20
+ ],
+ "_aumGrowthWhy": "Guidance ~25% AUM growth for FY27 (27-Apr and 16-Jul-2026), 'confident' after Q1 (+25% YoY, +6% QoQ); path to ₹1.5 lakh cr by FY28 (~22% a year from FY27E). Growth book +32% while the ₹2,450 cr legacy book runs off and Wholesale 2.0 repayments are high. Brokers: Motilal Oswal ~26% CAGR FY26-28E, Emkay 24.6% / 23.9% / 23.5%. We take guidance for FY27E and fade to 21% / 20% as the base passes ₹1.5 lakh cr and capital binds (Tier 1 18.85%).",
+ "yieldOnAum": [
+  12.2,
+  12.25,
+  12.3
+ ],
+ "_yieldOnAumWhy": "Interest income ÷ average AUM: 11.8% FY25, 12.2% FY26; Q1FY27 11.9% annualised (₹3,086 cr on ₹1.04 lakh cr). Disbursement yields exceed book yields (more unsecured, gold, micro-loans; unsecured AUM +45% YoY to 20% of AUM; management targets +400-500bp of unsecured mix); the low-yield legacy book is gone. Motilal Oswal's yield on loans 12.3% / 12.4% FY27-28E. We add ~20bp over two years.",
+ "feeIncomePct": [
+  1,
+  0.9,
+  0.9
+ ],
+ "_feeIncomePctWhy": "Revenue other than interest ÷ average AUM: 1.8% FY25, 0.86% FY26 (insurance-partner change and one-offs), 1.04% in Q1FY27 annualised despite fewer direct assignments (DA, 'a pinch hitter'). Motilal Oswal other operating income FY27E ₹1,027 cr (~0.9%). We hold 1.0%. IRDAI's Sep-2026 consultation on loan-linked insurance commissions is a risk to part of it.",
+ "costOfFunds": [
+  8.6,
+  8.4,
+  8.3
+ ],
+ "_costOfFundsWhy": "Interest expense ÷ average Screener borrowings: 8.76% FY26; Q1FY27 8.55% annualised (company cost of borrowing 8.80%, Q4FY26 8.84%). AA+ upgrades (CRISIL, ICRA, CARE) are expected to cut borrowing cost 50-80bp over 2-3 years as liabilities reprice; incremental long-term cost ~8.4%. We take ~30bp off by FY29E, less than guidance, as policy rates were expected to rise in late 2026.",
+ "opexPct": [
+  3.3,
+  3.05,
+  2.9
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average AUM: 4.6% FY25, 3.4% FY26 (incl. the ₹590 cr investment-property write-off in depreciation; ~2.75% without it), 3.38% in Q1FY27 annualised. Retail opex/AUM fell from ~6.5% to 3.5% in 13 quarters; management expects another 40-50bp over 4-5 quarters while adding ~130 gold branches. We take 3.15% / 2.95% / 2.85% (Motilal Oswal ~3.1% / 2.8% of average assets).",
+ "creditCost": [
+  1.5,
+  1.55,
+  1.55
+ ],
+ "_creditCostWhy": "Provisions ÷ average AUM: 1.3% FY25, 2.9% FY26 (incl. ~₹1,168 cr of Q4 legacy provisions funded by the Imaging and Shriram Life gains). Q1FY27: 1.77% annualised (company 1.8%; growth business 1.6%; legacy book now ₹2,450 cr). Motilal Oswal models ~1.7% for FY27-28E. We take 1.7% in FY27E (some legacy provisioning; early bounces among IT-salaried borrowers), then 1.6% / 1.55% as the legacy book is gone and gold rises in the mix, offset by more unsecured.",
+ "taxRate": [
+  2,
+  2,
+  2
+ ],
+ "_taxRateWhy": "Assessed tax losses ₹24,600 cr; ~₹16,000 cr of future profit tax-protected until ~2032 (Motilal Oswal 27-Apr-2026 p6). FY26 tax was a ₹123 cr credit and Q1FY27 a ₹18 cr credit; Motilal Oswal models 0%. Our FY27-29E PBT adds up to well under ₹16,000 cr. The fade to a full ~25% tax after ~2032 is in the residual-income and justified-P/B long-run ROE, not here.",
+ "payout": [
+  15,
+  15,
+  15
+ ],
+ "_payoutWhy": "FY26 dividend ~₹11 a share (Screener payout 17%; Motilal Oswal yield 0.6%); FY25 ₹11 on EPS of ₹21.5. Motilal Oswal implies ~₹25 for FY27E (1.2% yield). Growth needs capital, so we hold 15%.",
+ "minorityPct": 0,
+ "otherIncome": [
+  540,
+  620,
+  680
+ ],
+ "_otherIncomeWhy": "Non-operating income = share of associates and JVs (Shriram General Insurance stake, Pramerica Life JV) + other income. Q1FY27: associates ₹99 cr + other ₹61 cr = ₹160 cr (Screener 'other income' incl. associates). Motilal Oswal: associates ₹189 cr FY26, ₹208 cr FY27E. We take ~₹155 cr a quarter growing ~10% a year; no exceptional gains (FY26's ₹1,326 cr Imaging and Shriram Life gains do not recur).",
+ "depShareOfOpex": 6.5,
+ "_depShareOfOpexWhy": "Depreciation ÷ opex: 5.7% FY25; Q1FY27 ₹56 cr of ₹879 cr (6.4%). FY26 (29%) included the ₹590 cr write-off, so it is not used.",
+ "capitalRaise": [
+  2100,
+  1750,
+  0
+ ],
+ "newShares": [
+  0.9953,
+  0.8294,
+  0
+ ],
+ "_capitalRaiseWhy": "Done before 30-Sep-2026: QIP of 99,52,606 shares at ₹2,110 (₹2,100 cr), opened 24-Aug, allotted 31-Aug-2026; paid-up capital ₹45.34 cr → ₹47.33 cr (Angel One, 31-Aug-2026). Approved: preferential issue of up to 82,94,000 warrants at ₹2,110 (₹1,750 cr) to promoter-group Nithyam Realty, 25% payable on subscription, convertible within 18 months; board 24-Aug, shareholders 19-Sep-2026 (multibagg.ai, 19-Sep-2026). Together ₹3,850 cr against the ₹4,000 cr plan. We put the QIP in FY27E and the warrants (shares and full cash) in FY28E, assuming full conversion; the 25% upfront cash (~₹438 cr) in FY27 is a timing difference we ignore.",
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.2,
+  "erp": 6,
+  "g": 10,
+  "sustainableRoe": 13,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 35,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.2 × 6% = 13.7% (house rf and ERP; beta 1.2 for a diversified NBFC with a wholesale past and an AA+ rating, between Cholamandalam/L&T Finance and Poonawalla). Long-run ROE 13%: ~2.6% ROA × ~5x assets to equity, with tax rising to ~25% after the tax shield ends (~2032): a fully taxed 2.5% ROA is ~1.9%. g = 10%.",
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.2,
+      "bull": 1.4,
+      "bear": 0.95
+     },
+     "why": "The street's method (Emkay 1.4x Jun-28E book, Arihant 1.5x FY29E adjusted book, Motilal Oswal 1.6x Mar-28E book for the lending business in a sum of the parts). 1.2x = the stock's own one-year-forward P/B median since its 7-Nov-2025 listing (1.32x on every weekly close; the turnaround rule would start the window on 1-Apr-2025, but no earlier listed price exists in our data) × the nine-lender set's P/B move over the same window (−10.2%), rounded to 0.05x. Bull 1.4x = the 75th percentile since listing; bear 0.95x = the low since listing (rounded to 0.05x). Applied to Sep-28E book."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the cost of equity, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 13.5,
+      "bull": 18,
+      "bear": 13
+     },
+     "why": "Cross-check only. 13.5x = own forward P/E median since listing (16.2x) × the set's P/E move over the same window (−15.8%), rounded to a half-turn; tax-free profits until ~2032 flatter P/E."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 3,
+   "yieldDelta": 0.15,
+   "cofDelta": -0.2,
+   "opexDelta": -0.15,
+   "creditCostDelta": -0.25,
+   "sustainableRoe": 15,
+   "narrative": "Guidance delivered and then some: AUM +28% / 24% / 23%, AA+ cuts funding cost faster, opex/AUM falls another ~50bp, credit cost ~1.4%; ROA approaches 3% (tax-free) by FY29E and the market pays a premium for a clean retail lender."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -7,
+   "yieldDelta": -0.2,
+   "cofDelta": 0.25,
+   "creditCostDelta": 0.75,
+   "sustainableRoe": 11,
+   "narrative": "Credit cycle turns on the young unsecured, MSME and salaried books (IT-sector bounces spread), credit cost ~2.4%, growth slows to the mid-teens and funding cost rises; ROE stays in single digits."
+  }
+ },
+ "_yieldOnAumQ2Why": "Q2FY27 interest income ₹3,358 cr = 12.2% of average AUM annualised (Q1 12.2% on the restated ₹3,174 cr), despite one more day in the quarter (CEO: ~11 bp). FY27E raised 10 bp to H1's level; FY28-29E unchanged.",
+ "_costOfFundsQ2Why": "Interest expense ÷ average Screener borrowings: Q1 8.55%, Q2 8.68% annualised (company cost of borrowing 8.79%). The RBI has begun hiking; management expects the stock cost of borrowing to be similar or lower over 12 months as ₹37,500 cr of older long-term debt matures (incremental long-term cost 8.46%). H1 is ~15 bp above our FY27E, so we raise FY27-29E by 15 / 5 / 5 bp.",
+ "_opexPctQ2Why": "Company opex ₹921 cr in Q2 (₹889 cr in Q1): 3.35% / 3.42% of average AUM annualised, so H1 is ~3.38% against our 3.15% for the year. Retail opex/AUM keeps falling (3.48%, −5 bp QoQ; management in Q1: another 40-50 bp over 4-5 quarters) but the company is adding gold (100 → 200 branches by Mar-27) and rural branches. FY27E 3.3% (+15 bp), FY28E 3.05% (+10 bp), FY29E 2.9% (+5 bp).",
+ "_creditCostQ2Why": "Q2 provisions ₹302 cr = 1.10% of average AUM annualised (Q1 1.75%), helped by ₹90 cr of legacy recoveries; growth-business credit cost 1.5% (Q1 1.6%), retail 90+ at 0.7%. H1 1.42%. The legacy book is down to ₹1,673 cr with ₹459 cr of ECL against it. FY27E cut to 1.5% (H2 at ~1.6% on the growth book); FY28E 1.55% (was 1.6%) as unsecured rises to ~21% of AUM; FY29E unchanged.",
+ "_feeIncomePctQ2Why": "Q2 unchanged for FY27E. New evidence: management estimates the IRDAI consultation (23-Sep-2026), if implemented from 1-Apr-2027, cuts insurance commissions by 18-24 bp of FY28 ROA gross, partly recouped through its 50% Pramerica Life stake and lower sales incentives. We take 10 bp off FY28-29E fees (net effect).",
+ "_otherIncomeQ2Why": "H1 non-operating income ₹255 cr (Screener: Q1 ₹160 cr, Q2 ₹95 cr); associates fell to ₹37 cr in Q2 (Alternatives a ₹12 cr loss, Pramerica Life ₹49 cr). FY27E cut to ₹540 cr (H2 ~₹140 cr a quarter), FY28-29E by ₹60 cr each.",
+ "_taxRateQ2Why": "Q2 carried a ₹35 cr tax charge (6% of PBT; H1 net ₹17 cr, 1.7%), tax at subsidiaries outside the DHFL-loss shield. We put 2% in FY27-29E (was 0%); the shield on the lender itself is unchanged."
+}

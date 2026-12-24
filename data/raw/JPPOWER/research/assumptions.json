@@ -1,0 +1,265 @@
+{
+ "asOf": "2026-10-21",
+ "_note": "GAM Research forecast drivers for Jaiprakash Power Ventures (consolidated, ₹ crore). One segment: power generation (Nigrie 1,320 MW, Bina 500 MW, Vishnuprayag 400 MW). Segment revenue = saleable units (MU) × revenue per kWh; EBITDA = units × EBITDA per kWh (the build in `powerBuild`, checked against the model in JPPOWER.ctx.js). Forecasts carry no one-offs: the ₹193.63 cr coal-mine provision booked in Q1FY27 and the ₹511 cr NARCL settlement disclosed on 19-Sep-2026 are outside FY27E; the settlement is deducted in the valuation. EPS is on the 685.35 cr shares in issue (JPPOWER.patch.js); the ₹3,805.53 cr CCCPs are a claim deducted in the valuation. Valued on EV/EBITDA (house method for private thermal producers; no broker covers the stock).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "power",
+   "name": "Power generation (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 5563,
+   "growth": [
+    3.1584,
+    -5.9717,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    35.1229,
+    30.7895,
+    30.7895
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "ebitdaScr"
+   },
+   "_why": "Revenue = saleable units × revenue per kWh (see powerBuild). FY27E ₹5,711 cr: 14,100 MU (FY26 14,145 MU: Nigrie PLF 88.8%, Bina 75.2%, hydro 1,516 MU) at ₹4.05/kWh (FY26 ₹3.93; Q1FY27 revenue +12% YoY on the merchant-price spike, then FY26-like Q2-Q4). FY28E-FY29E ₹5,609 cr: 14,200 MU at ₹3.95 as exchange prices normalise with solar additions.",
+   "_marginWhy": "EBITDA per kWh: ₹1.65 (FY24), 1.43 (FY25), 0.97 (FY26, incl. ~₹100 cr one-offs: doubtful advances ₹57 cr, FGD foreclosure ₹42 cr). Q1FY27 EBITDA ₹759 cr (43% margin). FY27E ₹1.25/kWh = Q1 + ~₹1,000 cr for Q2-Q4 (FY25 ₹1,064 cr, FY26 ₹766 cr). FY28E-FY29E ₹1.17/kWh, midway between FY25 and FY26 underlying (~₹1.04): about half the output is merchant, and Nigrie's coal must be bought once the Amelia mine is surrendered (cost not disclosed; we assume no net change, a risk both ways).",
+   "_q2fy27Why": "Q2FY27: revenue ₹1,512 cr (+5.1% YoY), EBITDA ₹657 cr (43.4% margin; Q2FY26 ₹471 cr, 32.7%) as IEX day-ahead prices averaged ₹5.7/kWh (+46% YoY; September ₹7.3, +105%). H1 EBITDA ₹1,416 cr. FY27E EBITDA = H1 + H2 ₹600 cr (initiation's H2 path ₹513 cr, FY25 H2 ₹678 cr; September's price argues for more, winter demand and solar additions for less) = ₹2,016 cr, ₹1.43/kWh on an unchanged 14,100 MU (was ₹1.25). FY28-29E ₹1.17/kWh unchanged: the case rests on exchange prices normalising as solar grows, which one quarter neither proves nor disproves. Revenue is now on the company's net presentation (Q1 restated: ₹51.67 cr of other expenses netted against revenue; Q2 other expenses ₹30 cr vs ₹85 cr a year ago): ₹0.15/kWh lower from FY27E H2, EBITDA unaffected. FY27E revenue = H1 ₹3,236 cr + H2 ~₹2,500 cr = ₹4.07/kWh; FY28-29E ₹3.80/kWh (₹3.95 gross)."
+  }
+ ],
+ "powerBuild": {
+  "_note": "Fleet build: saleable units (MU) × revenue per kWh = segment revenue; units × EBITDA per kWh = segment EBITDA. Checked in JPPOWER.ctx.js.",
+  "base": {
+   "fy": "FY26",
+   "salesMu": 14145.21,
+   "revenue": 5563,
+   "ebitda": 1367
+  },
+  "salesMu": [
+   14100,
+   14200,
+   14200
+  ],
+  "revPerKwh": [
+   4.07,
+   3.8000000000000003,
+   3.8000000000000003
+  ],
+  "ebitdaPerKwh": [
+   1.4295,
+   1.17,
+   1.17
+  ],
+  "revenue": [
+   5738.7,
+   5396,
+   5396
+  ],
+  "ebitda": [
+   2015.6,
+   1661.4,
+   1661.4
+  ],
+  "_muWhy": "Nigrie ~88% PLF (FY26 88.8%, FY25 80.9%), Bina ~74% (MPPMCL's restricted schedules), Vishnuprayag ~1,550 MU (average hydrology; FY25 1,589, FY26 1,516). No new capacity: none is under construction.",
+  "_q2fy27Why": "See segments[0]._q2fy27Why. Initiation: ₹/kWh revenue 4.05 / 3.95 / 3.95, EBITDA 1.25 / 1.17 / 1.17."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated items (none: segment EBITDA = consolidated operating EBITDA)",
+ "_unallocWhy": "Captive coal is eliminated inside the power segment; cement grinding is idle (FY26 segment loss ₹42 cr incl. other income) and is inside the per-kWh EBITDA.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "_esopWhy": "No share-based pay.",
+ "capex": [
+  100,
+  150,
+  150
+ ],
+ "_capexWhy": "Maintenance only: no project under construction; CWIP ₹184 cr at Mar-26; the FGD contract was foreclosed (category-C exemption). Gross block rose only ₹27 cr in FY26 (Screener schedule).",
+ "depRateOnGrossBlock": 2.6,
+ "_depWhy": "FY26 depreciation ₹472.80 cr on gross block ₹18,314 cr = 2.58% (Q1FY27 ₹117.26 cr, ₹469 cr a year).",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Interest on deposits is built into other income below.",
+ "otherIncome": [
+  180,
+  215,
+  240
+ ],
+ "_otherIncomeWhy": "FY26 other income ₹228 cr (interest on ~₹2,000 cr of deposits and margin money ~₹140 cr, late-payment surcharge and sundry items). Q1FY27 ₹30.73 cr before the ₹193.63 cr exceptional. FY27E ₹170 cr (deposits fall by the ₹511 cr NARCL payment), then ₹190/210 cr as cash rebuilds. Exceptional items are not forecast.",
+ "interest": [
+  350,
+  305,
+  270
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "FY26 ₹374.93 cr; Q1FY27 ₹102.12 cr. Borrowings ₹3,391 cr at Mar-26 fall by ~₹350-400 cr a year of scheduled repayments (₹377 cr in FY26).",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxWhy": "New regime (s.115BAA, 25.17%) adopted from FY26; MAT credit reversed and deferred tax re-measured in Q1FY27 (q1 note 9).",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "No dividend ('non-availability of distributable profits', ar26 §4); cash goes to debt repayment and the NARCL settlement; lenders' recompense claim pending.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 2,
+  "years": 10,
+  "fadeGrowthTo": 2,
+  "fadeMarginTo": 28,
+  "fadeCapexPctTo": 4,
+  "depPctOfSales": 8.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Debt is small (net debt ~₹900 cr at Mar-26; the CCCPs are equity-like), so the rate is close to the cost of equity: beta 1.0 → 12.5% (merchant exposure, governance and contingent-claim overhang).",
+  "_tgWhy": "2%: the thermal units are 12-14 years old (Bina 2012-13, Nigrie 2014-15) and the hydro PPA runs to ~2037; no new capacity is planned.",
+  "_fadeWhy": "Growth fades to 2% and margin to 28% over ten years; capex rises to 4% of revenue for life extension."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Merchant prices stay near Q1FY27 levels and Adani Power's coal sourcing and scheduling lift Nigrie and Bina: EBITDA ~₹1.4/kWh (FY24-25 levels) and the market pays its upper-quartile multiple.",
+   "fadeMarginTo": 32,
+   "segments": {
+    "power": {
+     "growthDelta": 2,
+     "marginDelta": 4
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Exchange prices fall back to FY26 levels, Nigrie's coal costs rise after the mine surrender and Bina's schedules stay erratic: EBITDA ~₹1.0/kWh, at the lower-quartile multiple.",
+   "fadeMarginTo": 24,
+   "segments": {
+    "power": {
+     "growthDelta": -2,
+     "marginDelta": -5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Power generation (consolidated)",
+    "seg": "power",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 9.5,
+     "bull": 12,
+     "bear": 9
+    },
+    "note": "Own one-year-forward EV/EBITDA from 1-Apr-2024 (turnaround rule: EPS near zero in FY22-FY23, ₹2.05 before exceptional items in FY24, the first full year at the new level; EV = market value of 685.35 cr shares + borrowings + the ₹3,806 cr CCCPs − cash − investments at the latest published March balance sheet; forward operating EBITDA before other income): median 10.7x (130 weekly closes), × the ten Power names' EV/EBITDA move over the same window (NTPC +0.0%, POWERGRID +6.1%, TATAPOWER −11.3%, JSWENERGY −21.6%, NHPC −6.5%, TORNTPOWER −11.1%, NLCINDIA −12.8%, SJVN −38.9%, CESC −13.4%, NAVA +7.5%; median −11.2%) = 9.5x → 9.5x (bull 12x = 75th percentile 13.7x × move; bear 9x = 25th percentile 9.9x × move)."
+   },
+   {
+    "name": "Less: net debt at Sep-27E",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings less cash and investments (model)",
+    "note": "Model forecast"
+   },
+   {
+    "name": "Less: CCCPs (convert at the market price)",
+    "adj": {
+     "base": -3806,
+     "bull": -3806,
+     "bear": -3806
+    },
+    "metricLabel": "0.01% compulsorily convertible preference shares ₹3,805.53 cr (ar26 note 19)",
+    "note": "They convert into as many shares as ₹3,806 cr buys at the price of the day, so their claim on equity is fixed in rupees: a debt-like deduction. The company's EPS instead counts them as 225.7 cr shares at ₹16.86."
+   },
+   {
+    "name": "Less: NARCL settlement",
+    "adj": {
+     "base": -511,
+     "bull": -511,
+     "bear": -511
+    },
+    "metricLabel": "₹511 cr full and final settlement of the JAL corporate-guarantee claim (agreed Sep-2026; provided as an exceptional item in Q2FY27, payable on conditions)",
+    "note": "Booked in the Q2FY27 P&L but unpaid at 30-Sep-2026 and outside our cash-flow forecast, so deducted here."
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (sum of the parts)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "No broker has covered the stock since 2015, so the method is the house method for private thermal producers (Adani Power, Nava): operating EBITDA on Sep-28E × 9.5x, less net debt at Sep-27E, the ₹3,806 cr CCCPs (a fixed-rupee claim) and the ₹511 cr NARCL settlement. Own one-year-forward EV/EBITDA from 1-Apr-2024 (turnaround rule: EPS near zero in FY22-FY23, ₹2.05 before exceptional items in FY24, the first full year at the new level; EV = market value of 685.35 cr shares + borrowings + the ₹3,806 cr CCCPs − cash − investments at the latest published March balance sheet; forward operating EBITDA before other income): median 10.7x (130 weekly closes), × the ten Power names' EV/EBITDA move over the same window (NTPC +0.0%, POWERGRID +6.1%, TATAPOWER −11.3%, JSWENERGY −21.6%, NHPC −6.5%, TORNTPOWER −11.1%, NLCINDIA −12.8%, SJVN −38.9%, CESC −13.4%, NAVA +7.5%; median −11.2%) = 9.5x → 9.5x (bull 12x = 75th percentile 13.7x × move; bear 9x = 25th percentile 9.9x × move)."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 12.5,
+      "bull": 13.5,
+      "bear": 11.5
+     },
+     "why": "Own one-year-forward P/E from 1-Apr-2024 on EPS before exceptional items (685.35 cr shares; trough forward years FY23 and FY26 left out): median 15.0x, × the ten names' P/E move over the same window (−15.2%): 12.5x Sep-28E EPS (bull 13.5x, bear 11.5x)."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows from three ageing plants with no growth capex support the primary value; 12.5% discount rate."
+    }
+   ]
+  }
+ },
+ "_q2fy27Note": "Revised for the Q2FY27 results (19-Oct-2026), as of 2026-10-21. Changed: FY27E EBITDA per kWh, revenue per kWh (net presentation), other income, finance cost, FY27E capex; valuation note on NARCL. Unchanged: volumes, FY28-29E EBITDA per kWh, tax, depreciation, DCF, scenarios, multiples. Forecasts still carry no one-offs (H1's ₹705 cr of exceptional items and ₹115 cr deferred-tax credit are outside them).",
+ "_q2fy27OiWhy": "Q2FY27: other income ₹67.2 cr; H1 ₹98 cr incl. interest ₹56 cr and a ₹37.5 cr fair-value gain on investments (cash-flow statement). Cash and bank ₹2,880 cr at 30-Sep-2026 (₹2,009 cr at Mar-26) plus investments ₹521 cr. FY27E = H1 + ~₹40 cr a quarter = ₹180 cr (was ₹170 cr); FY28-29E ₹215 / 240 cr (was ₹190 / 210 cr) on the larger cash balance after the ₹511 cr NARCL payment.",
+ "_q2fy27InterestWhy": "Q2FY27: finance cost ₹83.8 cr (Q1 ₹102.1 cr) after ₹351 cr of short-term borrowings repaid in H1; borrowings ₹3,237 cr at 30-Sep-2026 (₹3,380 cr at Mar-26). FY27E = H1 ₹185.9 cr + ~₹82 cr a quarter = ₹350 cr (was ₹365 cr); FY28-29E ₹305 / 270 cr (was ₹320 / 280 cr): the Q2 rate (~10%) on scheduled repayments of ~₹350 cr a year.",
+ "_q2fy27CapexWhy": "H1FY27 capex ₹18.3 cr (cash-flow statement); no project under construction. FY27E ₹100 cr (was ₹150 cr); FY28-29E unchanged.",
+ "_q2fy27ValWhy": "Method and multiples unchanged (9.5x Sep-28E EV/EBITDA, bull 12x, bear 9x; P/E 12.5x and DCF as cross-checks): one quarter does not change the own-history and peer-move evidence behind them. The NARCL settlement was provided as a ₹511 cr exceptional item in Q2FY27 (note 3) but was unpaid at 30-Sep-2026 (payable on conditions) and is outside our cash-flow forecast, so it is still deducted."
+}

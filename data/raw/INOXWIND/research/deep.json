@@ -1,0 +1,296 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated",
+ "industry": {
+  "demand": "India added a record 6.05 GW of wind in FY26 (cumulative 56.09 GW at Mar-2026, AR FY26 MD&A) and ~1.4 GW in Q1FY27 (57.4 GW at Jun-2026, Q1FY27 presentation, 7-Aug-2026), against ~100 GW targeted for 2030. Management expects 8-10 GW a year of wind additions (Q4FY26 call, 2-Jun-2026; Q1FY27 call, 12-Aug-2026).",
+  "drivers": "Wind generates in the evening peak that solar misses, so FDRE/round-the-clock and hybrid tenders need it; C&I (captive and group-captive) demand; the ALMM list of approved turbine models and makers favours local manufacturers; repowering of old sub-1 MW sites.",
+  "risks": "Execution bottlenecks (land, right of way, grid connectivity at customer sites); payment delays from PSU customers; Q1FY27 renewable tenders were 9.34 GW, of which wind only 2.35 GW (Q1FY27 presentation); solar-plus-storage is taking a growing share of open tenders, which made Nuvama cautious on wind beyond FY28 (Business Today, 11-Jun-2026); Chinese-origin 5 MW+ platforms with lower cost per MWh.",
+  "competition": "Suzlon (SUZLON; FY26 revenue Rs16,732 cr, ~6.1 GW order book) is the leader; global OEMs with Indian plants (Siemens Gamesa, Envision, Senvion, Adani Wind) compete for utility orders. Inox Wind's capacity is ~2,500 MW a year; it has supplied 1,700+ turbines (~3.4 GW) in India (Q1FY27 presentation).",
+  "src": "AR FY26 (3-Sep-2026); Q1FY27 presentation (7-Aug-2026) and call (12-Aug-2026); Q4FY26 call (2-Jun-2026); Business Today (11-Jun-2026)"
+ },
+ "peers": {
+  "set": [
+   "CGPOWER",
+   "THERMAX",
+   "LT",
+   "CUMMINSIND",
+   "KPIL",
+   "TRITURBINE"
+  ],
+  "electrical": [
+   "CGPOWER",
+   "THERMAX"
+  ],
+  "reSubset": [
+   "SUZLON",
+   "WAAREEENER",
+   "PREMIERENE"
+  ],
+  "excluded": {
+   "SUZLON": "loss-distorted inside the window (losses FY20, FY22; FY21/FY23 profits from restructuring gains; DTA credits FY25-FY26); shown as a sensitivity row",
+   "WAAREEENER": "listed Oct-2024 (solar modules): no five-year history; sensitivity only",
+   "PREMIERENE": "listed Sep-2024 (solar cells/modules): no five-year history; sensitivity only",
+   "ABB": "Screener P/E series broken before Dec-2025 (BHEL.ctx.js)",
+   "SIEMENS": "energy demerger, 18-month year and a one-off distort the EPS series (BHEL.ctx.js)",
+   "POWERINDIA": "trough-distorted: FY23 EPS below half of FY22 (BHEL.ctx.js)",
+   "GVT&D": "loss-distorted: losses FY22-FY23 (BHEL.ctx.js)",
+   "SCHNEIDER": "FY21 loss, FY22 EPS Rs1.16 (BHEL.ctx.js)",
+   "BHEL": "loss/trough-distorted (FY21 loss, FY24 EPS Rs0.81)",
+   "KEC": "trough-distorted: FY23 EPS Rs6.85 (BHEL.ctx.js)",
+   "ENRIN": "listed Jun-2025"
+  },
+  "closest": "The natural peers are the other wind / renewable-equipment makers, but none has a usable five-year P/E history: Suzlon is loss- and one-off-distorted and Waaree and Premier listed in 2024. Under the thin-peer rule the set is widened, as for Suzlon, to the electrical-equipment / capital-goods set written at the top of BHEL.ctx.js (CG Power, Thermax, L&T, Cummins India, Kalpataru Projects, Triveni Turbine); the RE-equipment names and the electrical subset are sensitivity rows.",
+  "src": "tools/authoring/BHEL.ctx.js (final set, 04-Dec-2026); tools/authoring/SUZLON.ctx.js"
+ },
+ "street": {
+  "summary": "Six brokers had a published target standing on 30-Sep-2026: five Buy and one Add, all based on P/E of FY28E EPS (19-20x where disclosed), some valuing the service arm separately. Targets run from Rs88 (JM Financial, after Q1) to Rs123 (Nuvama, June); the median is Rs103. Motilal Oswal and JM Financial cut their targets twice, after the weak Q4FY26 and again after Q1FY27; Nuvama cut its FY27-28 EPS by about a third in June. Four of the six targets date from before the Q1FY27 results, so the median is probably out of date. Axis Direct dropped coverage on 27-May-2026.",
+  "src": "Broker notes and press reports listed per broker",
+  "brokers": [
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-08-08",
+    "rating": "Buy",
+    "tp": 92,
+    "prior": 110,
+    "method": "P/E",
+    "multiple": "20x",
+    "on": "FY28E",
+    "eps": {
+     "FY28E": 4.6
+    },
+    "thesis": "Q1 revenue 15% and adj. PAT 48% below estimates; cut FY27/28E revenue 8%/10%; still sees execution of a 4.4 GW order book and the Inox Green O&M build-out",
+    "src": "https://askfuzz.ai/discover/news/investment-ideas/motilal-oswal-sets-inox-wind-target-at-92"
+   },
+   {
+    "broker": "JM Financial",
+    "date": "2026-08-10",
+    "rating": "Add",
+    "tp": 88,
+    "prior": 101,
+    "method": "P/E (SOTP)",
+    "multiple": "20x WTG + 10x O&M",
+    "on": "FY28E (Mar-28)",
+    "eps": {
+     "FY27E": 4.7,
+     "FY28E": 6.1
+    },
+    "thesis": "Pre-Q1 (30-May): SOTP of WTG at 20x Mar-28 EPS Rs4.6 (Rs92) plus O&M at 10x Rs0.92 (Rs9); execution 900/1,100 MW in FY27E/28E with 'high downside risk'; working capital 415 days. Cut to Rs88 after Q1.",
+    "src": "https://www.businesstoday.in/markets/stocks/story/suzlons-peer-stock-tanks-6-as-q1-net-profit-drops-34-target-prices-548278-2026-08-10"
+   },
+   {
+    "broker": "Nuvama",
+    "date": "2026-06-01",
+    "rating": "Buy",
+    "tp": 123,
+    "prior": null,
+    "method": "P/E + DCF (O&M)",
+    "multiple": "20x",
+    "on": "FY28E",
+    "eps": null,
+    "thesis": "Cut FY27E/28E EPS 33%/34% after Q4; execution 1.4/1.75 GW; cautious on wind orders beyond FY28 as solar-plus-storage gains (11-Jun); Buy reaffirmed 8-Jul. Post-Q1 update not found.",
+    "src": "https://businesstoday.in/markets/stocks/story/inox-wind-shares-slump-8-after-q4-earnings-miss-what-brokerages-are-saying-now-534192-2026-06-01"
+   },
+   {
+    "broker": "ICICI Securities",
+    "date": "2026-06-01",
+    "rating": "Buy",
+    "tp": 120,
+    "prior": null,
+    "method": "P/E",
+    "multiple": null,
+    "on": "FY28E",
+    "eps": null,
+    "thesis": "Q4FY26 update; multiple and EPS not in the sources read on or before 30-Sep-2026",
+    "src": "https://trendlyne.com/research-reports/stock/1627/INOXWIND/inox-wind-ltd"
+   },
+   {
+    "broker": "Systematix",
+    "date": "2026-07-12",
+    "rating": "Buy",
+    "tp": 109,
+    "prior": null,
+    "method": "P/E",
+    "multiple": null,
+    "on": "FY28E",
+    "eps": null,
+    "thesis": "Q1FY27 preview: soft quarter expected on site readiness; rating and target kept",
+    "src": "https://www.businesstoday.in/markets/stocks/story/suzlon-energy-inox-wind-share-price-targets-q1-results-preview-542270-2026-07-12"
+   },
+   {
+    "broker": "HDFC Securities (retail)",
+    "date": "2026-06-07",
+    "rating": "Buy",
+    "tp": 97,
+    "prior": null,
+    "method": "P/E",
+    "multiple": "19x",
+    "on": "FY28E",
+    "eps": {
+     "FY27E": 4,
+     "FY28E": 5.1
+    },
+    "thesis": "Base Rs97 at 19x FY28E, bull Rs104 at 21x; FY27E/28E revenue Rs6,846 / 8,110 cr, EBITDA Rs1,350 / 1,728 cr, APAT Rs694 / 873 cr",
+    "src": "https://static.hdfcsky.com/research/reports/019ea0b7413a77f7823bf73ca50d3178.pdf"
+   }
+  ],
+  "older": [
+   [
+    "Axis Direct",
+    "2026-05-27",
+    "Coverage terminated (previously Buy, Rs130, Feb-2026)"
+   ],
+   [
+    "Motilal Oswal",
+    "2026-05-30",
+    "Buy, Rs110 (from Rs150 in Feb-2026)"
+   ],
+   [
+    "JM Financial",
+    "2026-05-30",
+    "Add, Rs101 (SOTP; Business Standard broker tips PDF)"
+   ]
+  ]
+ },
+ "ownership": {
+  "holdersAsOf": "2026-06-30",
+  "categoriesPct": {
+   "promoter": 44.18,
+   "fii": 14.53,
+   "dii": 10.02,
+   "public": 31.28
+  },
+  "shareholders": 515129,
+  "categoriesMar26": {
+   "inoxLeasingFinance": 27.71,
+   "devanshTrademart": 8.62,
+   "aryavardhanTrading": 5.99,
+   "mutualFunds": 10.21,
+   "fpi": 14.61,
+   "residentIndividuals": 19.31,
+   "bodiesCorporate": 8.33
+  },
+  "trend": "Promoters 52.87% (Mar-2024) to 48.27% (Jun-2024) and 44.18% from the Jun-2025 quarter, when Inox Wind Energy (the listed promoter holding company) merged in and its public shareholders received Inox Wind shares; FIIs 9.5% to 14.5%, DIIs ~10%; shareholders 1.17 lakh (Mar-2024) to 5.15 lakh (Jun-2026). Institutional investors named in the Q1FY27 presentation include Capital Research, BlackRock, ICICI Prudential AMC, Bandhan MF, Nippon MF, Bajaj Life, PNB MetLife, Matthews, HDFC MF and Motilal Oswal MF.",
+  "pledge": "Not disclosed in the sources read (gap)",
+  "src": "Screener.in (BSE shareholding pattern, Jun-2026); AR FY26 corporate governance report (pattern at 31-Mar-2026); Q1FY27 presentation (7-Aug-2026)"
+ },
+ "moat": [
+  [
+   "Local manufacturing and ALMM listing",
+   "Moderate",
+   "One of two listed Indian turbine makers with its own nacelle, hub, blade and tower plants (~2,500 MW a year); the ALMM list shuts out unlisted imported models from utility bids."
+  ],
+  [
+   "O&M annuity (Inox Green)",
+   "Moderate",
+   "Inox Green services Inox's own fleet plus the acquired Wind World (~4.5 GW) portfolio; contracts are long, fees escalate ~5% a year; 51.13% owned, so ~half of the profit leaks to minorities."
+  ],
+  [
+   "Group projects arm and captive orders",
+   "Mixed",
+   "Inox Clean / Inox Renewable Solutions develop projects and place orders (a 1.5 GW MOU in Jun-2026, 500 MW firm): a source of volume, and of related-party exposure."
+  ],
+  [
+   "Technology",
+   "Weak-Moderate",
+   "Licensed designs (AMSC, W2E partners); a 3.3 MW platform today and a 4.X MW platform launching, behind global 5-6 MW machines."
+  ],
+  [
+   "Balance sheet / cash cycle",
+   "Weak",
+   "Receivables 353 days, Rs1,536 cr overdue more than a year; FY26 operating cash flow -Rs598 cr; each growth year needs fresh capital."
+  ]
+ ],
+ "critiques": [
+  [
+   "Missed guidance again: FY26 total income Rs4,569 cr against '>Rs5,000 cr' guided in Feb-2026; Q1FY27 revenue -1% YoY while FY27 is guided at +75%.",
+   "Q3FY26 call (13-Feb-2026); Q1FY27 presentation"
+  ],
+  [
+   "Earnings quality: FY26 other income Rs172 cr includes a Rs128 cr fair-value gain on fund units tied to Inox Green's acquisitions; FY25 had an Rs84 cr sundry write-back; a Rs164 cr high-seas sale to a related party in Q4FY26.",
+   "AR FY26 notes 28, 46; JM Financial (30-May-2026)"
+  ],
+  [
+   "Cash does not follow profit: receivables Rs4,250 cr (97% of revenue), operating cash flow -Rs598 cr in FY26; the company's own gearing note shows net debt Rs1,886 cr, not the 'net cash' of presentations.",
+   "AR FY26 cash flow and capital-management note"
+  ],
+  [
+   "The audited EPS (Rs2.65) is on profit before minorities; owners' EPS is Rs2.39 (weighted) / Rs2.34 (year-end shares).",
+   "AR FY26 statement of profit and loss"
+  ],
+  [
+   "MW execution is no longer disclosed (from Q4FY26), making order-book burn hard to track.",
+   "Q4FY26 and Q1FY27 presentations"
+  ],
+  [
+   "The auditor's report carries four emphasis-of-matter paragraphs (guarantees and loans in SECI SPVs, unbilled O&M revenue, and others).",
+   "AR FY26 independent auditor's report"
+  ],
+  [
+   "Inox Wind has given a Rs180.5 cr corporate guarantee to a bank against a loan taken by Inox Clean, a group company that is also a customer (sales of Rs224 cr in FY26).",
+   "AR FY26 standalone note 49(c) and AGM notice"
+  ],
+  [
+   "The allowance for doubtful receivables rose Rs276 cr in FY26 (Rs403 cr to Rs679 cr), while the other-expenses note shows a charge of Rs136 cr, including Rs26 cr on vendor advances. The difference is not explained in the notes we read.",
+   "AR FY26 consolidated notes 14, 35 and 40"
+  ],
+  [
+   "By our arithmetic 45-51% of the 4.4 GW order book comes from group companies: 500 MW (management, Inox Clean) to 750 MW (JM Financial) in the May book, plus the 1.5 GW Inox Clean agreement, of which 1 GW is not firm. The company publishes no split.",
+   "Q4FY26 call (29-May-2026); JM Financial (30-May-2026); Q1FY27 presentation; GAM arithmetic"
+  ]
+ ],
+ "stockEvents": [
+  [
+   "Apr-2023",
+   "Rs24-26 (weekly closes, bonus-adjusted) as losses narrowed"
+  ],
+  [
+   "2024",
+   "3:1 bonus issue; stock from ~Rs130 (Apr-2024) on order wins and the return to profit"
+  ],
+  [
+   "20-Sep-2024",
+   "Peak of Rs250.7 (weekly close)"
+  ],
+  [
+   "Jun-2025",
+   "Inox Wind Energy merged in (effective 13-Jun-2025); stock ~Rs170"
+  ],
+  [
+   "Aug-2025",
+   "Rights issue at Rs120, allotted 21-Aug-2025; stock ~Rs140"
+  ],
+  [
+   "Feb-2026",
+   "FY26 guidance moved from MW to revenue; stock from ~Rs105 to Rs92"
+  ],
+  [
+   "May-2026",
+   "Q4FY26 miss (results 29-May); Axis Direct drops coverage; targets cut; stock ~Rs93"
+  ],
+  [
+   "28-Aug-2026",
+   "Low of Rs71.8 (weekly close) after Q1FY27 (revenue -1%, PAT -34%)"
+  ],
+  [
+   "30-Sep-2026",
+   "Close Rs69.51"
+  ]
+ ],
+ "gaps": [
+  "Company primer (GAM NSE-750 site) shows a refresh date of 13-Oct-2026, after the as-of date: not used at all.",
+  "Nuvama's and ICICI Securities' post-Q1FY27 targets were not found in sources dated on or before 30-Sep-2026; their June targets are used. ICICI Securities' multiple and EPS were not found.",
+  "JM Financial's post-Q1 (Rs88) estimates and multiple were not reported; its 30-May SOTP is described.",
+  "MW executed per quarter is not disclosed from Q4FY26; FY26 MW are JM Financial estimates.",
+  "Segment revenue and margin (turbines vs O&M) are not reported (one segment, AR FY26 note 45); Inox Green's FY26 revenue is taken from JM Financial (30-May-2026).",
+  "Promoter pledge status at Jun-2026 not found.",
+  "Inox Wind Energy-era (pre-merger) share counts are as Screener reports them; the forward-P/E history uses Screener's EPS series as restated.",
+  "AR FY26: the Rs276 cr rise in the expected-credit-loss allowance is not reconciled to the Rs136 cr P&L charge in the notes read. The voting result on the Rs500 cr Inox Clean deposit limit (2026 AGM) was not read."
+ ],
+ "conflicts": [
+  "FY26 EPS: audited statement Rs2.65 (pre-minority profit Rs449 cr / weighted shares); owners' weighted EPS Rs2.39; model Rs2.34 (owners' Rs405 cr on 172.82 cr year-end shares, house practice).",
+  "FY26 EBITDA: company Rs1,232 cr (includes other income, excludes ECL and one-time charges) vs Screener Rs891 cr (20.3%). Model uses Screener.",
+  "Net cash vs net debt: presentations show net cash after treasury investments; AR FY26 capital-management note shows net debt Rs1,886 cr (incl. TReDS and interest-bearing advances).",
+  "Minorities at Mar-2025: Rs559 cr in AR FY25 vs Rs1,004 cr as restated in AR FY26 (merger restatement); the EV history uses the AR FY26 figure.",
+  "Capex (may not be like for like; scope of the management figure not stated): management ~Rs200 cr for FY26 (Q3FY26 call) vs Rs649 cr of consolidated PPE purchases in the audited FY26 cash flow statement (parent Rs95 cr). Model uses Rs450 / 400 / 400 cr."
+ ]
+}

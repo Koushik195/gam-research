@@ -1,0 +1,46 @@
+{
+ "_note": "Bagmane Prime Office REIT: street, peers, ownership, gaps. As of 30-Sep-2026.",
+ "street": {
+  "_note": "Seven brokers are listed as covering the REIT on its website (Axis Capital, B&K Securities, HDFC Securities, IIFL Capital, Investec, JM Financial, Kotak Institutional Equities); all were IPO intermediaries. No rating or target price from any of them, dated on or before 30-Sep-2026, could be found in public sources. Only IPO notes without targets are public.",
+  "rows": [
+   { "broker": "SBI Securities (IPO note)", "date": "2026-05-01", "rating": "Not rated", "tp": null, "method": "Payout yield at the Rs100 issue price on the FOD projections: 6.2% / 6.4% / 6.9% / 7.5% for FY27-FY30", "src": "https://www.sbisecurities.in/fileserver/research/reports/Bagmane%20Prime%20Office%20REIT%20_IPO%20Note.pdf" },
+   { "broker": "Ventura (IPO note)", "date": "2026-05-04", "rating": "Subscribe", "tp": null, "method": "not shown", "src": "https://trendlyne.com/research-reports/stock/bagmane/" },
+   { "broker": "Chittorgarh (IPO review)", "date": "2026-05", "rating": "Not rated", "tp": null, "method": "none", "src": "https://www.chittorgarh.com/ipo_review/bagmane-reit/5054/" }
+  ],
+  "median": null,
+  "methodEvidence": [
+   { "broker": "BOB Capital on Brookfield India REIT", "date": "2026-08-12", "method": "15.4x one-year-forward P/DPU (i.e. a forward distribution yield of 6.5%)", "src": "https://www.barodaetrade.com/Reports/BIRET-Q1FY27ResultReview12Aug26-Research.pdf" },
+   { "broker": "Nuvama on Embassy and Mindspace", "date": "2025-12", "method": "DCF of cash flows, target on par with forward NAV (8% cap rate)", "src": "https://www.business-standard.com/markets/news/nuvama-reiterates-buy-on-embassy-reit-here-s-why-growth-looks-strong-125120400085_1.html" },
+   { "broker": "JM Financial on Mindspace", "date": "2025-12", "method": "DCF (NAV-based)", "src": "https://www.business-standard.com/markets/news/mindspace-reit-s-acquisition-value-accretive-says-nuvama-retains-buy-125120200093_1.html" }
+  ],
+  "afterAsOf": "Coverage published after 30-Sep-2026 (not used): initiations in Q3FY27; the REIT's own Sep-2026 NAV. Excluded by the as-of rule."
+ },
+ "peers": {
+  "set": ["EMBASSY", "MINDSPACE", "BIRET", "KRT"],
+  "names": { "EMBASSY": "Embassy Office Parks REIT", "MINDSPACE": "Mindspace Business Parks REIT", "BIRET": "Brookfield India Real Estate Trust", "KRT": "Knowledge Realty Trust", "NXST": "Nexus Select Trust" },
+  "why": "The four listed office REITs, the set the FOD itself names as industry peers (p.416). Nexus Select Trust is a retail (mall) REIT: sensitivity row only. KRT listed Aug-2025 but trades through the whole window, so it is usable. Self excluded.",
+  "prices": "Screener.in daily closes (REITs trade in NSE's RR series, which data/market/closes/2026-09-30.json does not carry)"
+ },
+ "ownership": { "asOf": "post-IPO (May-2026), computed from the FOD", "see": "company.json ownershipPostIpo" },
+ "moat": "Campus-style Grade A+ parks in Bengaluru's two best micro-markets (ORR and SBD City: 6% vacancy against 11.4% for the city, per JLL via the call), 98.7% committed occupancy, GCC-heavy tenants with long expansion histories (Amazon, Google, Texas Instruments, Qualcomm, Nvidia, Samsung). Weakness: one city, a few large tenants, and an 18% gap to market rent that only closes as leases expire.",
+ "critiques": [
+  "Single-city concentration: 100% Bengaluru; a slowdown in technology GCC hiring would hit all six parks together.",
+  "Distribution growth to FY28 rests on Cosmos leasing (1.0 msf under construction, no pre-leasing disclosed at Jun-2026) and on renewals at market rent.",
+  "Rising debt: the projections fund Rs3,322 cr of capex in FY27-FY29 with debt, so interest at the REIT rises from Rs145 cr to Rs290 cr a year.",
+  "Sponsor control: the sponsor group holds about 83% of units; free float is about 17%; related-party services and the ROFO pipeline need watching.",
+  "Hotels (607 keys) are a new asset class for an office REIT; management now says completion at the back end of 2029, later than the FY29 start in the projections."
+ ],
+ "gaps": [
+  "No broker target price on or before 30-Sep-2026 found in public sources (seven covering brokers' reports are institutional-only).",
+  "Combined accounts for the full year FY26 were never published: FY26 in the model is a GAM pro-forma (nine months to Dec-2025 x 4/3).",
+  "No REIT balance sheet at 30-Jun-2026 is published (first half-yearly accounts come in November 2026): the Mar-2026 balance sheet is a GAM pro-forma built from the FOD and the Q1 deck; deferred tax at REIT level unknown (left out).",
+  "NDCF for Q1FY27 not disclosed (the statutory quarter covers 8-May to 30-Jun-2026); the distribution of Rs1.50 covers the full quarter.",
+  "Jun-2026 unitholding pattern not retrieved; ownership is computed from the FOD.",
+  "Exact NSE close: the REIT RR series is not in the as-of closes file; Screener's daily close (Rs108.48) is used for 30-Sep-2026.",
+  "Peers' own FY28 DPU estimates are not in our data; the peer move uses price only (forward DPU held constant inside the window, which lies wholly in FY27)."
+ ],
+ "conflicts": [
+  "Listing date: the Q1 deck says 14-May-2026 (first Screener close the same day); some IPO sites said 15-May. We use 14-May-2026.",
+  "NAV: FOD p.416 gives Rs108.49 a unit (Dec-2025); an IPO note quotes Rs109.13. We use the FOD figure."
+ ]
+}

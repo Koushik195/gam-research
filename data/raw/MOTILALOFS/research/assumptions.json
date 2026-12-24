@@ -1,0 +1,220 @@
+{
+ "asOf": "2026-10-30",
+ "_note": "Motilal Oswal Financial Services (MOFSL), consolidated, Screener basis (revenue includes interest income of the margin-funding and home-loan books and the treasury book's fair-value gains; MTM losses can sit in expenses). We forecast on the company's own split (deck): operating PAT by segment (Asset & Private Wealth Management, Wealth Management, Capital Markets, Housing Finance) plus the treasury book's return, and convert to Screener's lines in MOTILALOFS.val.js. EPS on 60.17 cr shares (FY26 profit for EPS / EPS). Q1FY27 is the last reported quarter.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "build": {
+  "_note": "Deck-basis operating build (Rs crore, post-minority). MOTILALOFS.ctx1.js checks that the model's PAT equals this build within Rs2 cr.",
+  "segPat": {
+   "apwm": [
+    1580,
+    1900,
+    2260
+   ],
+   "wm": [
+    700,
+    780,
+    865
+   ],
+   "cm": [
+    330,
+    360,
+    395
+   ],
+   "hfc": [
+    165,
+    205,
+    250
+   ],
+   "interco": [
+    5,
+    0,
+    0
+   ]
+  },
+  "_segWhy": "FY26 segment operating PAT (Q4FY26 deck p.17, quarters summed): Asset & PWM Rs1,166 cr, Wealth Management Rs728 cr, Capital Markets Rs336 cr, Housing Finance Rs159 cr, total Rs2,360 cr after inter-company adjustments (-Rs29 cr). Q1FY27 (deck p.17): Rs335 / 161 / 76 / 32 cr, total Rs609 cr (+14% YoY). Asset & PWM: AUM +31% YoY to Rs2.12 lakh cr, PWM AUM +37%, PAT +46% YoY: FY27E Rs1,450 cr (+24%; Q2-Q4 ~Rs372 cr a quarter), +20% and +19% after (UBS: AUM +21% a year FY26-29E). Wealth Management: Q1 -7% YoY (Q1FY26 had Rs72 cr of lumpy secondary-transaction revenue), broking market share 7.6%; management expects retail broking to recover in FY27: Rs680 cr (-7%), then +12% and +11%. Capital Markets: Q1 -25% YoY; Rs320 cr, +9% and +10%. Housing Finance: AUM +23% to Rs6,164 cr, book to double in two to three years (management, Q1 call): Rs165 cr, Rs205 cr, Rs250 cr. Inter-company adjustments -Rs20 cr a year. Operating PAT +10% / +17% / +16% (UBS: earnings +22% a year FY26-29E; ICICI Securities core PAT Rs2,400 cr FY27E, Rs2,900 cr FY28E).",
+  "opTaxPct": 24.2,
+  "_opTaxWhy": "FY26 operating PAT Rs2,360 cr on operating PBT Rs3,113 cr = 24.2% (deck p.16); Q1FY27 Rs609 / 792 = 23.1%.",
+  "costIncomePct": [
+   48,
+   48,
+   48
+  ],
+  "_costWhy": "Operating costs / net revenue: FY26 47.3% (2,794 / 5,908 restated 5,914), Q1FY27 48.5% (746 / 1,538). Used only to rebuild net revenue for Screener's revenue line; it does not move PAT.",
+  "expenseToNetRev": 0.947,
+  "_expenseWhy": "Screener's Q1FY27 expenses Rs1,456 cr / deck net revenue Rs1,538 cr = 0.947: Screener's expenses carry deck costs (Rs746 cr) plus commissions, the treasury book's costs and other items the deck nets off revenue. Moves revenue and margin lines only, not PBT.",
+  "treasury": {
+   "bookJun26": 10482,
+   "q1Pat": 664,
+   "postTaxReturnPct": 8,
+   "taxPct": 10,
+   "bookSep26": 11346,
+   "h1Pat": 1027
+  },
+  "_treasuryWhy": "Treasury investments Rs10,482 cr at Jun-2026 at market (cost Rs8,616 cr; Q1FY27 deck p.45), Rs8,797 cr at Mar-2026. Q1FY27 treasury profit in the P&L: Screener profit for EPS Rs1,273 cr less operating PAT Rs609 cr = Rs664 cr (the deck's Rs904 cr includes OCI). After Q1 we assume 8% a year after tax and funding cost on the opening book, well below the 17-18% XIRR the company reports since FY14, because MTM gains cannot be forecast (FY26 -Rs317 cr, FY25 +Rs465 cr, FY24 +Rs1,093 cr incl. OCI). No reinvestment of operating profit is assumed in the book. Tax on treasury gains ~10% (FY24 deck p.33: treasury PBT Rs984 cr, PAT Rs906 cr = 8%).",
+  "hfc": {
+   "netWorthMar26": 1550
+  },
+  "_hfcWhy": "Housing Finance allocated net worth Rs1,550 cr at Mar-2026 (Q4FY26 deck p.19), Rs1,585 cr at Jun-2026 (Q1FY27 deck p.19). Book grows by HFC PAT (no dividend from the subsidiary assumed).",
+  "payoutOfOpPatPct": 20,
+  "_payoutWhy": "Policy: average dividend payout ~20% of operating PAT (Q4FY25 deck p.9; Q4FY24 deck p.7). FY26 payout 19% of reported EPS (Screener, re-aligned). Payout below is 20% of operating PAT as a share of reported PAT.",
+  "_q2Why": "Q2FY27 (29-Oct-2026 deck p.15): segment operating PAT Asset & PWM Rs416 cr (+43% YoY; incl. Rs106 cr of AMC variable additional return, CFO on the 30-Oct call), Wealth Management Rs175 cr, Capital Markets Rs85 cr, Housing Finance Rs36 cr; operating PAT Rs718 cr (+29% YoY, +18% QoQ) vs our ~Rs662 cr path. H1FY27: Rs751 / 336 / 161 / 68 cr, operating PAT Rs1,327 cr; inter-company +Rs11 cr (was -Rs20 cr a year in our model). Asset & PWM: average AMC AUM Rs2.01 lakh cr in Q2 is 28% above the FY26 average, net active MF flows back above Rs2,000 cr a month (Sep, Oct), and management expects PWM H2 PAT \"much higher\" than H1: H2 at ~Rs415 cr a quarter, FY27E Rs1,580 cr (was 1,450), then +20% / +19% (unchanged growth). Wealth Management: Q2 Rs175 cr with ADTO share back to 7.9% and the MTF book +56%: FY27E Rs700 cr (was 680), +11% after. Capital Markets: H1 Rs161 cr, IB fees +39% QoQ: Rs330 cr (was 320), +9% / +10%. Housing Finance unchanged (H1 Rs68 cr; Q4 seasonally strongest). Inter-company: FY27E +Rs5 cr (H1 +Rs11 cr), zero after. Operating PAT FY27-29E Rs2,780 / 3,245 / 3,770 cr (was 2,595 / 3,035 / 3,531), +7%.",
+  "_q2TreasuryWhy": "Treasury book Rs11,346 cr at Sep-2026 (deck p.42; Rs10,482 cr at Jun-2026). H1FY27 treasury profit in the P&L: Screener profit for EPS Rs1,273 cr + Rs1,081 cr less operating PAT Rs609 cr + Rs718 cr = Rs1,027 cr (deck incl. OCI: Rs904 cr + Rs353 cr). FY27E treasury = H1 actual + 8% a year on the Sep-26 book for H2; FY28-29E 8% a year, unchanged. The update uses MOTILALOFS.update-Q2FY27.val.js (bookSep26, h1Pat); bookJun26 / q1Pat are the initiation inputs, kept for its record."
+ },
+ "revenueGrowth": [
+  48.93,
+  10.78,
+  15.51
+ ],
+ "_revenueWhy": "Screener-basis revenue derived from the build (MOTILALOFS.val.js): EBITDA + expenses. Not a driver in itself.",
+ "ebitdaMargin": [
+  52.19,
+  49.62,
+  49.33
+ ],
+ "_marginWhy": "Derived from the build: EBITDA = PBT + finance cost + depreciation - Screener other income.",
+ "capex": [
+  150,
+  160,
+  170
+ ],
+ "_capexWhy": "Fixed assets Rs769 cr net at Mar-2026 (Screener), Rs874 cr at Jun-2026 (deck p.46) with CWIP Rs115 cr (offices). Rs150-170 cr a year for technology, branches and offices.",
+ "depRateOnGrossBlock": 8,
+ "_depWhy": "Depreciation Rs111 cr in FY26, Q1FY27 Rs30 cr (Screener). Set so the rate on Screener's gross block gives ~Rs120-145 cr a year.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryYieldWhy": "Borrowings (Rs21,794 cr at Jun-2026) exceed cash and investments outside the treasury book, so the engine's treasury is net debt and earns nothing; the treasury book's return is in the build above.",
+ "otherIncome": [
+  35,
+  35,
+  35
+ ],
+ "_otherIncomeWhy": "Screener's other income (FY26 Rs42 cr, of which Rs35 cr normal; TTM Rs33 cr).",
+ "interest": [
+  1900,
+  2250,
+  2600
+ ],
+ "_interestLabel": "Finance cost (margin-funding, home-loan and group borrowings)",
+ "_interestWhy": "FY26 Rs1,336 cr; Q1FY27 Rs414 cr (Screener) with borrowings Rs21,794 cr at Jun-2026 and the margin-funding book +55% YoY. Rs1,750 cr in FY27E, about +16% a year after. Netted inside deck operating PBT, so it moves revenue and EBITDA, not PBT.",
+ "taxRate": [
+  19.82,
+  21.41,
+  21.57
+ ],
+ "_taxWhy": "Derived blend: operating PBT at 24.2% and treasury gains at ~10% (MOTILALOFS.val.js).",
+ "payout": [
+  13.08,
+  15.5,
+  15.75
+ ],
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1.2,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 9,
+  "fadeMarginTo": 50,
+  "fadeCapexPctTo": 1.5,
+  "depPctOfSales": 1.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "Broking, AMC flows and treasury marks all move with equity markets, and the group borrows to fund margin loans: 1.2 (Ke 13.7%).",
+  "_tgWhy": "Financialisation of household savings compounding faster than GDP: 6%.",
+  "_limitWhy": "The engine treats the margin-funding and home-loan books as working capital that grows with revenue and nets borrowings in the equity bridge; it also capitalises our 8% treasury return as if it were operating cash. Cross-check only."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Markets rise, SIP and PMS flows stay strong and retail broking recovers: operating PAT 10% above our base, the bull multiple (own 75th percentile x the same peer move), treasury at book",
+   "revenueGrowthDelta": 3,
+   "marginDelta": 1
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "A market fall cuts AUM, flows, broking volumes and deal fees: operating PAT 15% below our base, the bear multiple (own 25th percentile x the same peer move), and the treasury book 15% below its value",
+   "revenueGrowthDelta": -4,
+   "marginDelta": -1.5
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Operating businesses ex-housing finance: P/E on Sep-28E operating PAT",
+    "adj": {
+     "base": 39360,
+     "bull": 64944,
+     "bear": 15334
+    },
+    "metricLabel": "Sep-28E operating PAT ex-HFC Rs3,280 cr x 12x (bull Rs3,608 cr x 18x; bear Rs2,788 cr x 5.5x)",
+    "note": "Asset & Private Wealth Management, Wealth Management (broking, distribution, margin funding) and Capital Markets. Multiple = own forward ex-treasury P/E median since Apr-2021 x broking-and-wealth set move (see Valuation)."
+   },
+   {
+    "name": "Motilal Oswal Home Finance: P/B on Sep-28E book",
+    "adj": {
+     "base": 2454,
+     "bull": 2454,
+     "bear": 2454
+    },
+    "metricLabel": "Sep-28E book Rs2,045 cr x 1.2x",
+    "note": "Street method for the lending arm (ICICI Securities 1.2x book)."
+   },
+   {
+    "name": "Treasury investments at book (30-Sep-2027E)",
+    "adj": {
+     "base": 12254,
+     "bull": 12254,
+     "bear": 10416
+    },
+    "metricLabel": "Sep-26 book Rs11,346 cr grown at 8% to Sep-27 = Rs12,254 cr x 1.0 (bear: 15% lower)",
+    "note": "Own-capital investments in MOFSL's funds and others, at market (ICICI Securities: 1.0x)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Sum of the parts",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Street method: every broker that discloses one (ICICI Securities, UBS) values MOFSL by segment, with the treasury book at book value and home finance on P/B."
+    },
+    {
+     "key": "pe",
+     "name": "P/E on reported EPS",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 15,
+      "bull": 17.5,
+      "bear": 6.5
+     },
+     "why": "Cross-check on reported EPS (incl. an 8% treasury return): own one-year-forward reported P/E median since Apr-2021 (12.9x, every fifth week) x the broking-and-wealth set move (+17.6%) = 15x; bull/bear from own p75/p25. Not the target method: treasury marks make reported EPS swing."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at Ke 13.7% (beta 1.2), 15 years, terminal growth 6%; cross-check only."
+    }
+   ]
+  }
+ },
+ "_q2InterestWhy": "Finance cost Q2FY27 Rs476 cr (Q1 Rs414 cr; Screener), borrowings Rs26,842 cr at Sep-2026 (Rs21,255 cr at Mar-2026; deck p.43) with the group MTF book +56% YoY: Rs1,900 cr in FY27E (was 1,750), +18% / +16% after. Moves Screener revenue and EBITDA, not PBT."
+}

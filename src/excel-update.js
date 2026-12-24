@@ -18,7 +18,10 @@ function addUpdateSheet(wb, M, contents) {
 
   title(`${U.quarter}: actual vs GAM estimate and consensus`);
   put(U.results.head, { bold: true, white: true, fill: NAVY });
-  const pctOrBp = (a, b, bp, pp) => (a == null || b == null ? null : pp ? a - b : bp ? (a - b) * 100 : a / b - 1);
+  // % change is not meaningful across zero or off a near-zero base (as on the update page): leave the cell 'n.m.'.
+  // Same rule as public/update.js: change against |base|, so a smaller loss reads as an improvement.
+  const chg = (a, b) => { if (a == null || b == null) return null; const r = b ? (a - b) / Math.abs(b) : Infinity; return a * b < 0 || !(Math.abs(r) < 5) ? 'n.m.' : r; };
+  const pctOrBp = (a, b, bp, pp) => (a == null || b == null ? null : pp ? a - b : bp ? (a - b) * 100 : chg(a, b));
   for (const x of U.results.rows) {
     const nf = x.f === 'n2' ? '#,##0.00' : x.f === 'pct' ? '0.0' : '#,##0;(#,##0)';
     const vf = x.pp ? '0.0" pp";(0.0" pp")' : x.bp ? '0" bp";(0" bp")' : '0.0%;(0.0%)';
@@ -31,7 +34,7 @@ function addUpdateSheet(wb, M, contents) {
   put(['', ...U.estimates.years.flatMap(y => [`${y} old`, `${y} new`, 'Change'])], { bold: true, white: true, fill: NAVY });
   for (const x of U.estimates.rows) {
     const nf = x.f === 'n0' ? '#,##0;(#,##0)' : '0.0;(0.0)', cf = x.bp ? '0" bp";(0" bp")' : '0.0%;(0.0%)';
-    put([x.k, ...U.estimates.years.flatMap((_, i) => [x.old[i], x.neu[i], x.bp ? (x.neu[i] - x.old[i]) * 100 : x.neu[i] / x.old[i] - 1])], { fmt: [null, nf, nf, cf, nf, nf, cf, nf, nf, cf] });
+    put([x.k, ...U.estimates.years.flatMap((_, i) => [x.old[i], x.neu[i], x.bp ? (x.neu[i] - x.old[i]) * 100 : chg(x.neu[i], x.old[i])])], { fmt: [null, nf, nf, cf, nf, nf, cf, nf, nf, cf] });
   }
   for (const d of U.estimates.drivers) put([d[0], ...U.estimates.years.flatMap((_, i) => [d[1][i], d[2][i], null])], { f: '0.00' });
   r++;

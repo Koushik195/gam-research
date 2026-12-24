@@ -1,0 +1,196 @@
+{
+ "asOf": "2026-10-26",
+ "_note": "UTI Asset Management, consolidated (UTI AMC standalone = UTI Mutual Fund and PMS; subsidiaries UTI Pension Fund (NPS), UTI International, UTI Alternatives, UTI HART, UTI Investments America). Screener basis after UTIAMC.patch.js: revenue = sale of services (management fees); other income = treasury income on the group's own investments (fair-value gains, interest, dividends, rent) plus small items (FY26 also carries the Rs108.9 cr exceptional items); EBITDA = sale of services less employee, fee/commission and other expenses; net profit = profit to owners (minorities from two consolidated AIFs ended in Q3FY26). EPS on Screener's share count (~12.85 cr; 12.85 cr in issue at Mar-2026). Q1FY27 is the last reported quarter. Forecasts carry no exceptional items and no minorities.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "revenueBuild": {
+  "_note": "Revenue = UTI MF fees (MF average AUM x MF fee yield) + PMS + UTI Pension Fund + UTI International + UTI Alternatives - eliminations (Rs crore). UTIAMC.ctx1.js checks the build against the model revenue (revenueGrowth below on FY26 revenue of Rs1,538.9 cr) within 0.5%.",
+  "baseFy26": {
+   "aaumBn": 3804,
+   "mfFees": 1229,
+   "yieldBps": 32.3,
+   "pms": 26,
+   "pfl": 153,
+   "intl": 127,
+   "alt": 23,
+   "elim": -19
+  },
+  "aaumGrowthPct": [
+   5,
+   12,
+   12
+  ],
+  "yieldBps": [
+   31.2,
+   30.7,
+   30.2
+  ],
+  "pms": [
+   17,
+   18,
+   19
+  ],
+  "pfl": [
+   178,
+   203,
+   230
+  ],
+  "intl": [
+   96,
+   101,
+   106
+  ],
+  "alt": [
+   32,
+   36,
+   40
+  ],
+  "elim": [
+   -12,
+   -12,
+   -13
+  ],
+  "_why": "MF AAUM: FY26 Rs3,804 bn (average of QAAUM Rs3,609 / 3,784 / 3,938 / 3,885 bn; decks and Emkay 24-Jul-2026). Q1FY27 QAAUM Rs3,927 bn (+8.8% YoY, +1.1% QoQ; market share 4.72% from 5.00%). FY27E +7% (Rs4,070 bn): Q1 actual, then ~1.6% a quarter (SIP book Rs2,502 cr a quarter, redemptions in flexi cap); FY28-29E +12%, slightly below the industry's ~15% (share loss continues but slows). MF fee yield (MF fees / MF AAUM): FY26 32.3 bps, Q1FY27 31.0 bps (Rs304 cr); passive (ETFs and index, ~46% of QAAUM at ~8 bps) keeps growing faster than active equity (72-73 bps): 30.9 / 30.4 / 29.9 bps. PMS Rs4 cr in Q1 (EPFO mandate revised). UTI Pension Fund +14% a year (NPS AUM +13%; Rs42 cr in Q1, +14%). UTI International Rs24 cr in Q1 (-27%): Rs98 cr, then +5%. UTI Alternatives Rs6 cr in Q1: Rs26 / 30 / 34 cr. Eliminations Rs1 cr in Q1.",
+  "_q2Why": "Q2FY27 (results 23-Oct-2026, deck pp.5-8, 15): MF QAAUM Rs4,023 bn (+2.5% QoQ, +6.3% YoY) against our path of Rs3,990 bn (+1.6% QoQ); the industry grew 13.1% YoY, so share fell again to 4.61% (4.72% in Q1, 4.91% a year ago). MF fees Rs319 cr, a 31.7 bps yield (Q1 31.0; our 30.9; Q2 has one more day than Q1). But the 30-Sep closing MF AUM was Rs3,862 bn, 4% below the Q2 average, and NIFTYBEES closed 26-Oct at Rs259.40 against Rs258.50 on 30-Sep (NSE bhavcopies): the second half starts lower. FY27E MF AAUM +5% (Rs3,994 bn; was +7%): H1 average Rs3,975 bn, Q3 ~Rs3,950 bn, Q4 ~Rs4,040 bn. Yield 31.2 / 30.7 / 30.2 bps (was 30.9 / 30.4 / 29.9): H1 averaged ~31.4 bps; passive (ETFs and index +15.6% YoY, now 47% of QAAUM) still dilutes ~0.5 bp a year. Subsidiaries: UTI Pension Fund Rs45 cr in Q2 (+18% YoY; H1 Rs87 cr): Rs178 / 203 / 230 cr (was 174 / 199 / 225); UTI Alternatives Rs9 cr (H1 Rs15 cr; AUM Rs4,045 cr, +52% YoY): Rs32 / 36 / 40 cr (was 26 / 30 / 34); UTI International Rs24 cr (flat QoQ; AUM Rs16,063 cr): Rs96 / 101 / 106 cr (was 98 / 103 / 108); PMS Rs5 cr (H1 Rs9 cr): Rs17 / 18 / 19 cr; eliminations Rs4 cr in Q2: Rs-12 / -12 / -13 cr. Build: MF fees Rs1,246 / 1,373 / 1,513 cr; revenue Rs1,557 / 1,719 / 1,895 cr."
+ },
+ "revenueGrowth": [
+  1.19,
+  10.41,
+  10.22
+ ],
+ "_revenueWhy": "From the build above: Rs1,564 / 1,727 / 1,902 cr. Street FY27E: Emkay Rs1,648 cr, Prabhudas Lilladher Rs1,608 cr; FY28E Rs1,807-1,826 cr. Ours is 3-5% lower on slower MF AUM growth (we keep the market-share loss) and a lower UTI International run-rate.",
+ "ebitdaMargin": [
+  44.9,
+  45.6,
+  46.7
+ ],
+ "_marginWhy": "Screener basis (sale of services less employee, fee and other expenses). FY26 42.2% (incl. the Rs25 cr family-pension charge in Q2), FY25 48.2%, Q1FY27 46.9% (employee Rs122 cr after the VRS, other Rs78 cr). Guidance (Q1FY27 call, CFO): employee cost ~Rs130 cr a quarter consolidated (Rs95 cr standalone); other expenses +8-10% on FY26 (Rs333 cr); UTI Pension Fund to more than double its headcount over 12-18 months. FY27E opex Rs887 cr (employee Rs520 cr, other Rs363 cr, fees Rs4 cr), FY28E +9%, FY29E +8%: margin 43.3% / 44.0% / 45.1%. Below Emkay (46.6-49.4%) because we take the cost guidance at face value and our revenue is lower.",
+ "capex": [
+  50,
+  50,
+  55
+ ],
+ "_capexWhy": "Cash capex FY26 Rs41 cr, FY25 Rs50 cr (Screener cash flow: CFO less FCF); technology and offices. We assume Rs50 / 50 / 55 cr (UTI Pension Fund expansion, digital).",
+ "depRateOnGrossBlock": 7,
+ "_depWhy": "Depreciation Rs51 cr in FY26 (incl. right-of-use assets), Rs13 cr in Q1FY27. A 7% rate on gross block gives Rs51 / 55 / 58 cr (Emkay Rs60-70 cr; PL Rs46-49 cr).",
+ "treasuryYield": [
+  8.14,
+  7.5,
+  7.5
+ ],
+ "_treasuryWhy": "Treasury = Screener cash + investments less lease liabilities. Investment book Rs3,988 cr at Mar-2026 and Rs4,671 cr at Jun-2026 before the Rs40 final dividend (~Rs514 cr): UTI MF schemes Rs3,141 cr (liquid, debt and arbitrage Rs2,237 cr, hybrid Rs464 cr, equity Rs441 cr), offshore funds Rs603 cr, G-secs and bonds Rs310 cr, FDs Rs391 cr, venture funds and other equity Rs226 cr (Q1FY27 deck p.18). Treasury income (fair-value gains, interest, dividends): FY26 Rs159 cr (Q4 a Rs176 cr fair-value loss), FY25 Rs400 cr, FY24 ~Rs555 cr; part of FY24-26 belonged to the minorities in the two consolidated AIFs. FY27E: Q1 actual Rs202 cr plus ~Rs72 cr a quarter (~7% a year) = ~Rs418 cr, ~9.75% of the opening book (Rs433 cr with rent). FY28-29E 7.5% (FY22-26 median of treasury income over the book ~8%; PL assumes 8%).",
+ "otherIncome": [
+  15,
+  15,
+  16
+ ],
+ "_otherIncomeWhy": "Rental income Rs15 cr a year (FY26 Rs15 cr; Q1FY27 Rs4 cr, deck p.13).",
+ "interest": [
+  13,
+  13,
+  14
+ ],
+ "_interestLabel": "Finance cost (lease interest)",
+ "_interestWhy": "Lease interest only (Screener 'borrowings' Rs141 cr = lease liabilities). FY26 Rs13 cr, Q1FY27 Rs3 cr.",
+ "taxRate": [
+  23,
+  24,
+  24
+ ],
+ "_taxWhy": "FY26 27.5% (VRS and exceptional items), FY25 22.7%, Q1FY27 20.1% (fair-value gains taxed at capital-gains rates); Emkay 23.3% / 25.0%, PL 22%.",
+ "payout": [
+  85,
+  85,
+  85
+ ],
+ "_payoutWhy": "Management: payout 'in excess of 95%' of standalone profit (Q1FY27 call). Standalone profit is ~80-90% of consolidated profit (FY26 Rs540 cr vs Rs404 cr consolidated owners'; FY25 Rs654 cr vs Rs731 cr): 85% of consolidated EPS, as Emkay (85%); FY25 84%, FY26 127%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.9,
+  "terminalGrowth": 5,
+  "years": 15,
+  "fadeGrowthTo": 7,
+  "fadeMarginTo": 45,
+  "fadeCapexPctTo": 2,
+  "depPctOfSales": 2.5,
+  "rollForwardMonths": 6,
+  "_betaWhy": "A debt-free fee business whose revenue moves with markets: 0.9 (Ke 11.9%), as HDFCAMC and NAM-INDIA.",
+  "_tgWhy": "Long-run growth of financial savings less fee compression and continued share loss: 5% (Emkay 5%), one point below HDFC AMC and Nippon.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~10% (FY29E) to 7% over 15 years.",
+  "_fadeMarginWhy": "EBITDA margin held at ~45%: passive mix and fee cuts offset operating leverage.",
+  "_fadeCapexWhy": "Capex ~2% and depreciation ~2.5% of revenue (FY26 2.7% and 3.3%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Fund performance turns, flexi-cap redemptions stop and UTI holds its share; markets rise and pension AUM compounds: revenue growth 4 points a year above our base and margin 2 points higher, on the bull multiple.",
+   "revenueGrowthDelta": 4,
+   "marginDelta": 2
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Share loss continues at the FY26 pace, equity markets fall, SEBI cuts expense ratios again and costs run above guidance: revenue growth 6 points a year below our base and margin 3 points lower, on the bear multiple.",
+   "revenueGrowthDelta": -6,
+   "marginDelta": -3,
+   "fadeMarginTo": 40
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 21.5,
+      "bull": 25,
+      "bear": 18
+     },
+     "why": "Primary, as for HDFC AMC and Nippon Life India AMC: own one-year-forward P/E median since Apr-2021 (16.4x, house forwardMedian on reported EPS) x the AMC set's five-year trailing P/E move (+29.8%: HDFC AMC rebuilt, Nippon, ABSL) = 21.3x -> 21.5x. Bull / bear: the same, scaled by the 75th / 25th percentile of the normalised-EPS forward P/E over its median (UTIAMC.ctx1.js). Written by UTIAMC.val.js."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 16.5,
+      "bull": 21.5,
+      "bear": 13.5
+     },
+     "why": "Cross-check: own forward EV/EBITDA median (12.7x; EV = market value less investments and cash net of leases) x the AMC set's EV/EBITDA move (+30.0%) = 16.5x; bull / bear own 75th / 25th percentile x the same move. Written by UTIAMC.val.js."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at Ke 11.9% (beta 0.9), 15 years, terminal growth 5%; treasury enters as net cash; a cross-check, not blended."
+    }
+   ]
+  }
+ },
+ "_q2RevenueWhy": "From the revised build: Rs1,557.2 / 1,719.4 / 1,895.1 cr (was Rs1,564 / 1,727 / 1,902 cr), growth 1.19 / 10.41 / 10.22% on FY26 Rs1,538.9 cr. H1FY27 sale of services Rs777 cr (+1% YoY); H2E Rs780 cr.",
+ "_q2MarginWhy": "Q2FY27 EBITDA Rs190 cr on Rs398 cr, margin 47.7% (Q1 46.9%, Q2FY26 37.9% incl. the Rs25 cr family-pension charge); our path was 41.4% (opex ~Rs226 cr: employee ~Rs130 cr as guided, other ~Rs95 cr to reach the guided +8-10% on FY26's Rs333 cr). Actual opex Rs208 cr: employee Rs128 cr (in line with the guidance), other Rs79 cr (H1 Rs157 cr, -1% YoY), fees Rs1 cr (deck p.13). We no longer assume the +8-10% rise in other expenses: FY27E other Rs340 cr (H2 +5% YoY on H2FY26's Rs175 cr), employee Rs512 cr (H1 Rs250 cr + ~Rs131 cr a quarter; UTI Pension Fund hiring continues), fees Rs6 cr: opex Rs858 cr (was Rs887 cr), then +9% / +8% as before (Rs935 / 1010 cr). Margin 44.9 / 45.6 / 46.7% (was 43.3 / 44.0 / 45.1%); H2FY27E 42.4%, below H1's 47.3% on seasonally higher other expenses.",
+ "_q2TreasuryWhy": "Q2FY27 treasury income about Rs-3 cr: a Rs15 cr net loss on fair-value changes (booked in expenses) against Rs12 cr of interest and dividends; no fair-value gain (Q1 Rs187 cr; Q2FY26 Rs14 cr; deck p.13). Our path was ~Rs72 cr. Investments Rs4,329 cr at 30-Sep: MF schemes Rs2,805 cr, offshore funds Rs600 cr, FDs Rs383 cr, bonds and G-secs Rs306 cr, AIFs and other equity Rs235 cr; 23% equity, 10% hybrid, 67% debt and liquid (deck p.18). FY27E: H1 ~Rs199 cr plus ~Rs75 cr a quarter in H2 (~7% a year on ~Rs4,300 cr) = ~Rs349 cr, 8.14% of the opening book of ~Rs4,287 cr (was 9.75%, ~Rs418 cr). FY28-29E 7.5% unchanged.",
+ "_asOfWhy": "Q2FY27 results update dated 26-Oct-2026, the first trading day after the 23-Oct-2026 results (filed in the evening). Initiation assumptions are in research/versions/2026-09-30-initiation.json. Valuation method and multiple unchanged."
+}

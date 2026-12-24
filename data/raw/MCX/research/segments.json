@@ -1,0 +1,35 @@
+{
+ "asOf": "2026-09-30",
+ "units": "Rs crore unless stated; average daily turnover (ADT) in Rs crore, single side",
+ "_note": "MCX is a single-segment company (commodity derivatives exchange incl. its clearing corporation). The drivers are futures ADT and options premium ADT, charged per Rs1 lakh of turnover; options notional ADT is shown for scale but is not the fee base. Revenue and PAT are consolidated (Screener / company).",
+ "src": {
+  "deckQ1": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8b3113f2-04dd-4505-a328-48aa659b87c0.pdf",
+  "deckQ4": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/159926e7-8f51-49ed-b2e4-91a396ce779c.pdf",
+  "deckQ3": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1c91c5ca-8903-4898-a7ac-08d3e9d4e60c.pdf",
+  "deckQ2": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b347d835-fb18-4184-b399-4caaea21ff3a.pdf",
+  "hsie": "https://www.hdfcsec.com/hsl.docs//HSIE%20Results%20Daily%20-%2006%20Aug%2026%20-%20HSIE-202608060635507620183.pdf",
+  "mosl": "https://investmentguruindia.com/editorial/uploads/news-pdf/d26ea447_MCX-20260805-MOFSL-RU-PG012.pdf"
+ },
+ "annualSrc": "ADT: Q4FY26 deck p.7 and Q1FY27 deck p.6 (FY24-26); revenue and PAT: Screener.in (consolidated); transaction fees FY25-26: AR FY26 note 24",
+ "annual": [
+  { "fy": "FY21", "rev": 391, "pat": 225 },
+  { "fy": "FY22", "rev": 367, "pat": 143 },
+  { "fy": "FY23", "rev": 514, "pat": 149 },
+  { "fy": "FY24", "rev": 684, "pat": 83, "futAdt": 19636, "optNotionalAdt": 89243, "optPremiumAdt": 1698 },
+  { "fy": "FY25", "rev": 1113, "pat": 560, "futAdt": 27153, "optNotionalAdt": 191909, "optPremiumAdt": 3131, "txnFees": 961.80 },
+  { "fy": "FY26", "rev": 2302, "pat": 1332, "futAdt": 64407, "optNotionalAdt": 471641, "optPremiumAdt": 6534, "txnFees": 2090.96 }
+ ],
+ "quarterlySrc": "ADT: Q2FY26 deck pp.9-10, Q3FY26 deck p.25, Q1FY27 deck p.9 (Q4FY26 and Q1FY26 columns); fee split: MOSL 5-Aug-2026 (Q1FY26 ~Rs3.4 bn at 68:32), Q4FY26 call (Rs242/569 cr), HSIE 6-Aug-2026 (Rs1.6/4.86 bn); revenue and PAT: Screener.in",
+ "quarterly": [
+  { "q": "Q1FY26", "rev": 373, "pat": 203, "futAdt": 40547, "optNotionalAdt": 270228, "optPremiumAdt": 4245, "futFees": 109, "optFees": 231 },
+  { "q": "Q2FY26", "rev": 374, "pat": 197, "futAdt": 41758, "optNotionalAdt": 369512, "optPremiumAdt": 4096 },
+  { "q": "Q3FY26", "rev": 666, "pat": 401, "futAdt": 84472, "optNotionalAdt": 665665, "optPremiumAdt": 7104 },
+  { "q": "Q4FY26", "rev": 889, "pat": 530, "futAdt": 90200, "optNotionalAdt": 575387, "optPremiumAdt": 10628, "futFees": 242, "optFees": 569 },
+  { "q": "Q1FY27", "rev": 702, "pat": 413, "futAdt": 59674, "optNotionalAdt": 989691, "optPremiumAdt": 9086, "futFees": 160, "optFees": 486 }
+ ],
+ "kpiBlocks": [
+  ["1   TURNOVER", [["futAdt", "Futures ADT", "Rs cr", 1], ["optPremiumAdt", "Options premium ADT", "Rs cr", 1], ["optNotionalAdt", "Options notional ADT", "Rs cr", 1]]],
+  ["2   FEES", [["futFees", "Futures transaction fees", "Rs cr"], ["optFees", "Options transaction fees", "Rs cr"], ["rev", "Revenue from operations", "Rs cr", 1]]],
+  ["3   PROFIT", [["pat", "Net profit", "Rs cr", 1, "rev"]]]
+ ]
+}

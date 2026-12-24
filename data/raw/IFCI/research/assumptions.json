@@ -1,0 +1,202 @@
+{
+ "asOf": "2026-11-13",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "IFCI consolidated lender model as of 30-Sep-2026 (Q1FY27 basis). IFCI is a run-off lender (no new loans since FY22; Gross NPA 95.68% of a ~Rs3,680 cr book at Jun-26) wrapped around a 52.86% stake in Stock Holding Corporation of India (SHCIL), which held ~4.44% of NSE. 'AUM' here = consolidated earning assets (cash + other bank balances + loans + investments; AR FY26 consolidated balance sheet), because loans are only ~5% of assets and the income comes mainly from SHCIL's fees, NSE dividends and treasury. NSE listed on BSE on 24-Sep-2026 (IPO Rs1,785; close Rs1,763.05 on 30-Sep-2026): the NSE stake, carried at fair value through OCI, is re-marked in FY27E (see aumGrowth and capitalRaise).",
+ "base": {
+  "shares": 269.4314331,
+  "_why": "2,69,43,14,331 equity shares of Rs10 (AR FY26 note 25; paid-up Rs2,694.31 cr in the Q1FY27 results). No allotment in FY26 or Q1FY27. Engine default (profit for EPS ÷ EPS) would give ~270 from Screener's rounded EPS."
+ },
+ "history": {
+  "_why": "aum = consolidated earning assets: cash and cash equivalents + bank balances other than cash + loans (net of impairment) + investments, from the consolidated balance sheets (AR FY26 p204: Mar-26 815.55 + 6,286.59 + 1,193.86 + 15,080.61; Mar-25 659.91 + 4,855.45 + 1,361.30 + 15,322.75; AR FY25: Mar-24 1,298.10 + 3,748.28 + 1,363.15 + 8,677.93). The FY25 jump is mostly the NSE stake marked up through OCI (FVTOCI equity gain Rs7,156.75 cr). provisions = consolidated 'Impairment on financial instruments' (write-backs negative). feeIncome = Screener revenue less AR interest income (dividends, rent, SHCIL's fees and commission, fair-value gains, sale of products and services).",
+  "aum": {
+   "FY24": 15087.46,
+   "FY25": 22199.41,
+   "FY26": 23376.61
+  },
+  "provisions": {
+   "FY24": -294.28,
+   "FY25": -224.85,
+   "FY26": 260.7
+  },
+  "feeIncome": {
+   "FY24": 1434,
+   "FY25": 1528,
+   "FY26": 1617
+  },
+  "src": {
+   "FY26": "AR FY26 consolidated balance sheet and P&L (pp204-206)",
+   "FY25": "AR FY26 (restated comparatives) and AR FY25",
+   "FY24": "AR FY25 consolidated balance sheet and P&L (Board's report financial summary)"
+  }
+ },
+ "aumGrowth": [
+  32.6,
+  3,
+  3
+ ],
+ "_aumGrowthWhy": "FY27E = +3% organic (SHCIL cash build-up and treasury, offset by the run-off of IFCI's own loans: consolidated loans fell from Rs1,361 cr to Rs1,194 cr in FY26) plus the re-mark of the NSE stake: SHCIL held ~4.44% of NSE's 247.5 cr shares (~10.99 cr shares; Business Today 17-Sep-2026; NSE RHP via HDFC Sky) carried at Rs14,184 cr of FVTOCI equity at Mar-26 (~Rs1,291 per NSE share; AR FY26 note 8). At NSE's 30-Sep-2026 close of Rs1,763.05 (Screener, BSE 544937) the stake is worth ~Rs19,375 cr: +Rs5,190 cr of assets (the 61.875 lakh shares SHCIL sold in the IPO at Rs1,785 become cash, still inside earning assets). FY28-29E +3% organic; no further NSE price change is assumed.",
+ "yieldOnAum": [
+  1.839,
+  1.621,
+  1.574
+ ],
+ "_yieldOnAumWhy": "Interest income ÷ average earning assets: 3.67% FY24 (on a smaller, pre-re-mark base), 2.64% FY25, 2.02% FY26; Q1FY27 interest income Rs113.28 cr (annualised ~Rs453 cr). We hold interest income at ~Rs450 cr a year (IFCI's loan interest shrinks; SHCIL's bank deposits and the IPO cash earn more), so the ratio falls because the base is larger after the NSE re-mark. Note: IFCI books interest on Stage 3 loans and writes the same amount off (Rs93.01 cr FY26, Rs18.90 cr Q1FY27); no profit effect.",
+ "feeIncomePct": [
+  4.874,
+  4.466,
+  4.49
+ ],
+ "_feeIncomePctWhy": "Dividends, rent, SHCIL fees and commission, fair-value gains and sales ÷ average earning assets: 9.5% FY24, 8.2% FY25, 7.1% FY26 (Rs1,617 cr, incl. Rs390 cr of dividends, mostly NSE's, Rs240 cr fair-value gains and Rs108 cr sale of products). Q1FY27 was weak (revenue −20% YoY: fair-value loss Rs26 cr, lower sale of services). We take ~Rs1,440 / 1,500 / 1,560 cr (recurring fees and NSE dividends, fair-value gains at about half FY26's), i.e. 5.5% / 5.1% / 5.1% of the larger base.",
+ "costOfFunds": [
+  11.5,
+  11.5,
+  11.5
+ ],
+ "_costOfFundsWhy": "Finance cost ÷ average Screener borrowings (debt securities + borrowings + subordinated debt): 11.8% FY25 (Rs535 cr), 11.5% FY26 (Rs416 cr on ~Rs3,620 cr). IFCI's legacy bonds carry high coupons and it cannot refinance cheaply with a negative CRAR; Q1FY27 finance cost Rs103.75 cr. Held at 11.5%.",
+ "opexPct": [
+  3.31,
+  2.956,
+  2.962
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation (Screener expenses less impairment, plus depreciation) ÷ average earning assets: Rs922 cr in FY26 (4.05%), Rs1,002 cr FY25. Q1FY27 ~Rs203 cr (annualised ~Rs813 cr). We take Rs900 / 930 / 960 cr (wage revisions at SHCIL, +3% a year); the ratio falls only because the asset base is larger after the re-mark.",
+ "creditCost": [
+  0,
+  0.08,
+  0.08
+ ],
+ "_creditCostWhy": "Consolidated impairment: write-backs of Rs294 cr (FY24) and Rs225 cr (FY25), a Rs261 cr charge in FY26 (standalone Rs279 cr), a Rs44.6 cr write-back in Q1FY27. Gross NPAs Rs3,521.81 cr (95.68%) at Jun-26 are mostly provided; RBI-norm provisions exceed Ind AS by Rs51.67 cr. FY27E nil (Q1 write-back offsets later charges); ~Rs24 cr a year after.",
+ "taxRate": [
+  23,
+  23,
+  23
+ ],
+ "_taxRateWhy": "Consolidated tax ÷ PBT: 68% FY24 and 53% FY25 (deferred-tax-asset write-downs at IFCI), 17.1% FY26, 37% Q1FY27. SHCIL pays ~25%; IFCI standalone pays little on its small profit. 20% assumes no further DTA write-down.",
+ "payout": [
+  0,
+  0,
+  0
+ ],
+ "_payoutWhy": "IFCI has not paid a dividend since FY16 (Screener) and its standalone other equity is negative (−Rs908.80 cr at Mar-26; standalone net worth Rs1,785.51 cr) with CRAR at −17.58%. Dividends in the consolidated cash flow (Rs149 cr FY26) are SHCIL's, mostly to its minority shareholders.",
+ "minorityPct": [
+  52,
+  52,
+  52
+ ],
+ "_minorityPctWhy": "Non-controlling interest ÷ consolidated profit: 57% FY24, 51% FY25, 58.4% FY26 (Rs253.84 cr of Rs434.71 cr; FY26 owners' share was depressed by IFCI's own Rs279 cr impairment), 44.4% Q1FY27. Outside shareholders own 47.14% of SHCIL (PAT Rs526 cr FY26, AOC-1), i.e. ~Rs245 cr a year; at our FY27E PAT that is ~50%; 52% allows for weaker standalone profit.",
+ "otherIncome": [
+  55,
+  40,
+  40
+ ],
+ "_otherIncomeWhy": "Screener other income (non-operating, incl. exceptional items): Rs130 cr FY24, Rs40 cr FY25, Rs46 cr FY26, Rs31 cr in Q1FY27 alone; ~Rs40 cr a year.",
+ "capitalRaise": [
+  3338,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "Not cash: the owners' share of the NSE re-mark, which goes through OCI into equity (the engine has no OCI line). Rs5,190 cr gain × (1 − 14.95% deferred tax on listed long-term gains) × IFCI's 52.86% = Rs2,333 cr. The other 47.14% goes to non-controlling interest and the tax to deferred tax (both inside 'other liabilities'). No new shares.",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "bs": {
+  "loansPctOfAum": 9.9,
+  "liquidityPctOfAum": 95.9,
+  "fixedPctOfAum": 5.1,
+  "otherLiabPctOfAum": [
+   60.43,
+   61.17,
+   61.9
+  ],
+  "_why": "Balance sheet as % of closing earning assets. FY26 actual: total assets 113.7% of earning assets, other liabilities (incl. Rs6,560 cr non-controlling interest and Rs1,011 cr deferred tax) 60.3%. The NSE re-mark adds Rs5,190 cr of investments but no other assets, and adds ~Rs2,081 cr to non-controlling interest and ~Rs776 cr to deferred tax, so we reset total assets to ~110.9% of earning assets (other assets and fixed assets flat in rupees) and other liabilities to 59.4%; borrowings (the balancing item) then stay near FY26's ~Rs3,500 cr instead of jumping.",
+  "_q2Why": "Other liabilities (incl. non-controlling interest, deferred tax and SHCIL client balances) set so that borrowings, the balancing item, stay near the Sep-26 level of Rs3,145 cr (debt securities 2,792.56 + borrowings 76.33 + subordinated debt 276.12; Rs468.55 cr of subordinated debt was repaid in H1). IFCI cannot raise new debt with a negative CRAR (-18.42%) and has issued none since FY22; the initiation let the plug drift up to Rs4,000 cr. The re-mark adds ~Rs944 cr to non-controlling interest and ~Rs352 cr to deferred tax."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "feeDelta": 0.3,
+   "creditCostDelta": -0.1,
+   "sustainableRoe": 5,
+   "narrative": "Group consolidation advances (SHCIL merged into IFCI, RBI and NCLT approvals), legacy recoveries write back provisions, SHCIL's fees grow faster with market activity; long-run ROE 5%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -2,
+   "feeDelta": -0.4,
+   "creditCostDelta": 0.3,
+   "sustainableRoe": 2.5,
+   "narrative": "Consolidation stalls, more legacy write-offs (credit cost ~0.4%), fee income falls with a weaker market and NSE dividends are cut; long-run ROE 2%."
+  }
+ },
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.1,
+  "erp": 6,
+  "g": 2,
+  "sustainableRoe": 3.5,
+  "terminalGrowth": 2,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 0,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.1 × 6% = 13.1% (house rf and ERP; beta 1.1 as for HUDCO: government-owned, but a loss history and a stock that trades on policy news). Long-run ROE 3.5%: our FY27-29E ROE is ~2% on a book swollen by the NSE re-mark; the core earns well below its cost of equity. g 2% (book grows slowly with no payout and low ROE). The justified P/B and residual income therefore value IFCI's earnings, not its assets; the NAV cross-check in the report values the assets.",
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.9,
+      "bull": 1.1,
+      "bear": 0.8
+     },
+     "why": "No broker covers IFCI (none found in dated notes to 30-Sep-2026); the market and the primers read it on price to book, the yardstick for lenders and the government financiers it sits with. A holdco discount to look-through value (PLAYBOOK §4) cannot be rebuilt for past dates: NSE and SHCIL were unlisted until 24-Sep-2026, so we use the closest rule-based form (own forward P/B × set move) and show net asset value as the cross-check (DLF/IRB precedent). Turnaround rule: owners' losses in FY19-FY23, FY24 the first full profit year, so the own window starts 1-Apr-2024. IFCI's one-year-forward P/B since then (every weekly close + the 30-Sep close; prices made issue-neutral for the Apr-2024 and Feb-2025 GoI allotments): median 1.46x (131 points; 25th-75th percentile 1.29-1.82x) × the government financiers' (PFC, REC, IRFC, HUDCO, IREDA) P/B move against their own medians over the same window (−38.7%) = 0.89x → 0.9x Sep-28E book (bull 1.1x, bear 0.8x = percentiles × the same move). Book includes the NSE stake at the 30-Sep-2026 close."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (3.5 − 2) ÷ (13.1 − 2) ≈ 0.14x book at Sep-27E: on its own earnings IFCI is worth a fraction of book."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 13.1% cost of equity (negative here), ROE fading to 3.5% over 8 years, no payout, 2% terminal growth."
+    }
+   ]
+  }
+ },
+ "_q2Note": "Revised 13-Nov-2026 for the Q2FY27 results (filed with BSE/NSE on 12-Nov-2026 after market hours). Each changed driver has a _<driver>Q2Why. The initiation values are in versions/2026-09-30-initiation.json. Method and multiple (0.9x Sep-28E P/B) unchanged.",
+ "_aumGrowthQ2Why": "Sep-26 actual earning assets Rs25,449 cr (cash 782 + bank balances 4,196 + loans 1,175 + investments 19,296; NSE stake marked at the 30-Sep close, as we assumed: owners' OCI Rs2,489 cr in H1 vs our Rs2,333 cr). To Mar-27E we add (1) the NSE re-mark from the 30-Sep close of Rs1,763.05 to the 13-Nov close of Rs1,990.05 on ~10.37 cr shares (10.99 cr less the 61.875 lakh sold in the IPO) = +Rs2,354 cr, and (2) ~Rs3,200 cr of cash that sat outside earning assets or left seasonally at Sep-26: the IPO proceeds (other financial assets +Rs1,201 cr in H1) and SHCIL's March client balances (bank balances were Rs2,091 cr higher at Mar-26 than at Sep-26). FY27E ~Rs31,000 cr (+32.6%; was +25.2% to Rs29,268 cr); FY28-29E +3% organic, no further NSE price change.",
+ "_yieldOnAumQ2Why": "Interest income Rs126.15 cr in Q2 (Q1 113.28; Q2FY26 89.36), H1 Rs239.43 cr (+23.5% YoY); H2 runs higher (FY26: H2 Rs266.5 cr vs H1 193.8) and the IPO cash earns from Q3. FY27E Rs500 cr (H1 239 + H2 ~261), FY28-29E Rs510 cr (was Rs450 / 452 / 450 cr). Includes ~Rs20 cr a quarter of Stage 3 interest that IFCI books and writes off in the same quarter (Rs19.72 cr in Q2; note 4): no profit effect.",
+ "_feeIncomePctQ2Why": "Revenue other than interest was Rs606.9 cr in Q2 and Rs820.7 cr in H1: NSE and other dividends Rs400.8 cr (Q2 Rs389.9 cr), SHCIL fees and commission Rs326.0 cr (+10% YoY), sale of products and services Rs137.0 cr, rent Rs27.6 cr, and a fair-value LOSS of Rs70.6 cr (Rs58.7 cr of it at IFCI standalone) where we had assumed gains of ~Rs120 cr a year. FY27E Rs1,325 cr = H1 + H2 ~Rs505 cr (fees ~Rs340 cr, products/services ~Rs130 cr, rent ~Rs30 cr, no fair-value gains). FY28-29E Rs1,405 / 1,455 cr (was 1,500 / 1,560): fees +5% a year, NSE dividend on the ~10.37 cr shares left after the IPO sale (~Rs368 cr at FY26's ~Rs35.5 a share), no fair-value gains.",
+ "_opexPctQ2Why": "Rupee opex unchanged (Rs900 / 930 / 960 cr): H1 Rs436.2 cr (Q2 Rs232.9 cr incl. depreciation and fee expense; Q1 203.3), so H2 needs ~Rs232 cr a quarter, the Q2 run-rate. The ratio falls only because the asset base is larger.",
+ "_otherIncomeQ2Why": "H1 other income Rs31.7 cr plus an exceptional gain of Rs8.1 cr (Q2 Rs7.45 cr) = Rs39.8 cr, already the full-year Rs40 cr we had; FY27E Rs55 cr, FY28-29E unchanged.",
+ "_taxRateQ2Why": "H1 tax Rs126.7 cr on PBT Rs510.3 cr = 24.8% (Q2 22.0% with a Rs8.9 cr deferred-tax credit at IFCI; Q1 37.2%). SHCIL, which earns most of the profit, pays ~25%. 23% (was 20%).",
+ "_capitalRaiseQ2Why": "Not cash: owners' equity moves that bypass profit (the engine has no OCI line). Owners' equity was Rs11,406.10 cr at Sep-26 (filing) against Rs8,944 cr at Mar-26: +Rs182.66 cr H1 profit, +Rs2,489.15 cr OCI (mostly the NSE re-mark, owners' share) and about -Rs210 cr of other movements not itemised in the results, i.e. Rs2,279 cr outside profit. Plus the re-mark to the 13-Nov NSE close: Rs2,354 cr x (1 - 14.95% deferred tax) x 52.86% = Rs1,058 cr. Total Rs3,338 cr (was Rs2,333 cr). No new shares."
+}

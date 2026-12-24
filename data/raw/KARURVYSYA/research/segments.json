@@ -1,0 +1,37 @@
+{
+ "symbol": "KARURVYSYA",
+ "asOf": "2026-09-30",
+ "_note": "Gross advances by business vertical, ₹ cr. Source: Q1FY27 presentation p15-18 (advance mix and retail portfolio, Jun-25 / Mar-26 / Jun-26), published 20-Jul-2026. KVB groups Commercial (MSME and business banking), Retail (personal banking) and Agriculture as 'RAM'. Gold (jewel) loans sit inside Agriculture (agri gold) and Retail (non-agri gold): ₹31,368 cr, 30% of advances at Jun-2026 (p18). KVB does not publish a P&L by vertical: the model has one advances line.",
+ "src": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=09347CDE-A818-4BFE-BC0F-9C61A31BBB11-171725.pdf",
+ "published": "2026-07-20",
+ "keys": ["commercial", "retail", "agri", "corporate"],
+ "names": { "commercial": "Commercial (MSME, business banking)", "retail": "Retail (personal banking)", "agri": "Agriculture (incl. agri gold)", "corporate": "Corporate" },
+ "quarterly": [
+  { "q": "Q1FY26", "commercial": 32311, "retail": 22543, "agri": 21708, "corporate": 12812, "total": 89374 },
+  { "q": "Q4FY26", "commercial": 34279, "retail": 26197, "agri": 24784, "corporate": 13494, "total": 98754 },
+  { "q": "Q1FY27", "commercial": 36459, "retail": 27770, "agri": 26095, "corporate": 14356, "total": 104680 }
+ ],
+ "retail": {
+  "_note": "Retail portfolio, ₹ cr (q1ppt p16): Jun-25 / Mar-26 / Jun-26.",
+  "rows": [
+   ["Loans against property", 6583, 9222, 10041],
+   ["Housing loans", 8232, 8163, 8120],
+   ["Jewel loans (non-agri)", 4240, 5560, 6252],
+   ["Consumer credit (BNPL)", 822, 798, 812],
+   ["Deposit loans", 773, 683, 811],
+   ["Vehicle loans", 982, 816, 775],
+   ["Personal loans", 222, 253, 250],
+   ["Education loans", 142, 131, 128],
+   ["Other retail", 547, 571, 581]
+  ],
+  "total": [22543, 26197, 27770]
+ },
+ "gold": {
+  "_note": "Jewel-loan book (q1ppt p18): agri gold ₹23,894 cr (LTV 63.7%), non-agri ₹7,474 cr (LTV 56.8%); total ₹31,368 cr, +27% YoY, LTV 62.1%; SMA 30+ 0.06%; held at ≤30% of advances for five years.",
+  "agri": 23894, "nonAgri": 7474, "total": 31368, "ltv": 62.06, "growth": 27, "shareOfAdvances": 30
+ },
+ "deposits": {
+  "_note": "Deposits at Jun-2026 (q1ppt p13): demand ₹10,891 cr, savings ₹22,885 cr, term ₹88,811 cr; CASA 27.55%. 80% of term deposits are below ₹5 cr (p14).",
+  "mix": { "Current": 8.9, "Savings": 18.7, "Term": 72.4 }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "asOf": "2026-11-05",
+ "_note": "GAM Research forecast drivers for MCX (Multi Commodity Exchange of India), consolidated (exchange + MCX Clearing Corporation, 100%), Rs crore, FY26 base. Single business: revenue = transaction fees (futures turnover x fee rate + options premium turnover x fee rate) + other operating revenue (income from margin money, connectivity, data, warehouse). The build in revenueBuild is checked against model revenue in MCX.ctx1.js. Other income = treasury yield on shareholders' own cash only: otherTreasury removes clearing members' margins, the Core SGF and other third-party money from Screener's cash and investments.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "revenueBuild": {
+  "_note": "Transaction fees = futures ADT (Rs cr) x trading days x futures fee rate + options premium ADT x trading days x options fee rate; plus other operating revenue. MCX.ctx1.js checks the build against model revenue (revenueGrowth applied to FY26 revenue of Rs2,302 cr) within 0.5%.",
+  "days": [
+   250,
+   250,
+   250
+  ],
+  "futuresAdt": [
+   60600,
+   65450,
+   70690
+  ],
+  "premiumAdt": [
+   9850,
+   11230,
+   12800
+  ],
+  "futRatePerCr": 0.0000435,
+  "optRatePerCr": 0.000875,
+  "otherOpRev": [
+   225,
+   245,
+   265
+  ],
+  "fy26": {
+   "futuresAdt": 64407,
+   "premiumAdt": 6534,
+   "notionalAdt": 471641,
+   "transactionFees": 2090.96,
+   "otherOpRev": 211.04,
+   "revenue": 2302
+  },
+  "_why": "Fee rates are implied by reported revenue: futures Rs242 cr (Q4FY26, call 11-May-2026) and ~Rs160 cr (Q1FY27, HSIE 6-Aug-2026) on futures ADT of Rs90,200 cr and Rs59,674 cr over ~61-62 trading days = Rs4.3-4.4 per Rs1 lakh of turnover (both sides); options Rs569 cr and ~Rs486 cr on premium ADT of Rs10,628 cr and Rs9,086 cr = Rs86-88 per Rs1 lakh of premium. We use Rs4.35 and Rs87.5. Volumes: FY27E futures ADT Rs58,000 cr (Q1 Rs59,674 cr after Rs90,200 cr in the volatility spike of Q4FY26) and premium ADT Rs8,700 cr (Q1 Rs9,086 cr; HSIE: July premium ADT 4% below the Q1 average; UBS: August month-to-date transaction revenue Rs9.9 cr a day). FY28-29E: futures +8% a year (FY24-26 +82% a year, inflated by record bullion prices), premium +14% a year (options participation, FPI access to index and non-cash-settled contracts approved by SEBI's board on 24-Sep-2026, new metal and index products) against HSIE's +25% FY26-29E. Other operating revenue (FY26 Rs211 cr, of which income from margin money Rs154.6 cr; Q1FY27 float income ~Rs30 cr) grows with margins held.",
+  "_q2Why": "Q2FY27 (results 3-Nov-2026): futures ADT Rs62,819 cr (Q1 Rs59,674 cr), options premium ADT Rs10,291 cr (Q1 Rs9,086 cr; notional Rs12.0 lakh cr), H1 Rs61,280 cr and Rs9,698 cr (investor presentation, 4-Nov-2026). Fee rates unchanged: ~64 trading days x (62,819 x Rs4.35 + 10,291 x Rs87.5 per Rs1 lakh) = Rs751 cr of transaction fees + ~Rs49 cr other = Rs800 cr reported. H2 assumed at futures Rs60,000 cr and premium Rs10,000 cr a day (slightly below Q2; management: \"a new baseline\" but no guidance; volumes track bullion volatility), giving FY27E Rs60,600 / 9,850 cr (was 58,000 / 8,700). FY28-29E growth unchanged at +8% futures and +14% premium a year, on the higher base."
+ },
+ "revenueGrowth": [
+  32,
+  12.3,
+  12.3
+ ],
+ "_revenueWhy": "From the build above: Rs2,759 / 3,096 / 3,474 cr. Street FY27E/FY28E: MOSL Rs2,934 / 3,265 cr (5-Aug-2026), ICICI Securities Rs2,948 / 3,324 cr (7-Aug-2026), HSIE Rs2,883 / 3,390 cr (6-Aug-2026); we are 4-9% lower, mostly on futures volumes after Q4FY26's bullion spike.",
+ "ebitdaMargin": [
+  73.5,
+  72.5,
+  73
+ ],
+ "_marginWhy": "Screener basis (revenue from operations less employee, licence, technology, SGF contribution and other costs). FY26 71.3%, Q4FY26 74.8%, Q1FY27 70.4% (employee cost +28% incl. a one-off of 8-9% of the increase; SGF contribution Rs54 cr). Costs ~Rs205 cr a quarter for the rest of FY27 (Rs814 cr for the year), +12% in FY28E and +10% in FY29E (technology, people, SGF contributions that rise with open interest): 70.5% / 70.5% / 71.0%. HSIE 71.3 / 72.7%, MOSL 71.3 / 69.5%.",
+ "capex": [
+  130,
+  140,
+  150
+ ],
+ "_capexWhy": "Gross block +Rs69 cr in FY26 (Screener) plus intangibles under development; MOSL's FY27-28E capex ~Rs132 / 137 cr. Technology capacity (>3 bn transactions a day, scalable to >6 bn) and the coal exchange: Rs130 / 140 / 150 cr.",
+ "depRateOnGrossBlock": 13,
+ "_depWhy": "Depreciation Rs78.0 cr in FY26 on an average gross block of Rs595 cr = 13.1%; Q1FY27 Rs20.7 cr (Rs83 cr annualised). 13%.",
+ "otherTreasury": {
+  "base": -3003.9,
+  "_why": "Screener's cash (Rs2,537 cr) and investments (Rs2,949 cr) at Mar-2026 include money that is not shareholders': trading margins from members Rs2,301.1 cr, the Core Settlement Guarantee Fund Rs1,367.3 cr, statutory remittances collected (stamp duty, GST) Rs408.1 cr, members' and settlement bankers' deposits Rs129.8 cr (current Rs47.8 + Rs23.0 cr, non-current Rs56.4 + Rs2.6 cr), the Investor Service Fund Rs29.0 cr and IPF payable Rs6.3 cr (Rs4,241.6 cr in all; AR FY26 consolidated notes 16, 17, 20, 21, PDF pp.164-165). Screener also leaves out bank deposits over 12 months held in other financial assets (Rs1,297.7 cr, note 5) and counts the associate (Rs60.0 cr) as an investment. Net: +1,297.7 - 4,241.6 - 60.0 = -Rs3,003.9 cr, leaving own net cash of ~Rs2,482 cr (equity Rs2,848 cr less fixed and intangible assets Rs447 cr and the associate, plus net payables: ~Rs2,470 cr cross-check). HSIE also values MCX on core PAT plus 'net cash ex-SGF'."
+ },
+ "treasuryYield": [
+  6.5,
+  6.5,
+  6.5
+ ],
+ "_treasuryWhy": "Investment income Rs117.0 cr in FY26 (interest on PSU and state bonds and deposits Rs86.1 cr + target-maturity funds Rs13.0 cr + fair-value gains Rs30.9 cr; AR FY26 note 25) on average own funds of ~Rs1,950 cr = ~6.0%; Q1FY27 other income Rs49.8 cr (incl. mark-to-market gains; MOSL est. Rs40 cr). 6.5% on own net cash.",
+ "otherIncome": [
+  10,
+  10,
+  10
+ ],
+ "_otherIncomeWhy": "Non-investment other income Rs10.1 cr in FY26 (AR FY26 note 25). Total FY27E ~Rs172 cr vs Q1 annualised Rs199 cr and MOSL Rs188.5 cr.",
+ "interest": [
+  1,
+  1,
+  1
+ ],
+ "_interestLabel": "Finance cost (lease interest)",
+ "_interestWhy": "No borrowings; lease interest Rs0.36 cr in FY26, Rs0.16 cr in Q1FY27.",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxWhy": "Effective tax 21.2% in FY26 (Rs358.8 cr on Rs1,690.3 cr), 21.0% in Q1FY27; the associate's share is small. 21.5% (MOSL 22%).",
+ "payout": [
+  15,
+  15,
+  15
+ ],
+ "_payoutWhy": "FY26 dividend Rs8 a share = 15.3% of EPS of Rs52.22 (AR FY26, record date 28-Aug-2026); FY25 Rs6 (split-adjusted) = 27%. No stated policy; 15%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeGrowthTo": 8,
+  "fadeMarginTo": 66,
+  "fadeCapexPctTo": 3,
+  "depPctOfSales": 2.8,
+  "rollForwardMonths": 6,
+  "_betaWhy": "No debt, so the cost of equity is the discount rate. Revenue depends on commodity volatility and retail trading, more cyclical than custody or fund fees: beta 1.0 (Ke 12.5%) against 0.9 used for NSDL and HDFC AMC.",
+  "_tgWhy": "Commodity derivatives participation should keep growing faster than nominal GDP for a long time; 6% after 15 years.",
+  "_fadeGrowthWhy": "Revenue growth fades from ~12% (FY29E) to 8% by year 15.",
+  "_fadeMarginWhy": "EBITDA margin eases from 71% to 66%: competition from NSE and BSE and regulators push fees down over time.",
+  "_fadeCapexWhy": "Capex ~4% of revenue now, 3% later; depreciation 2.8% of revenue (FY26 3.4%)."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Volatility in bullion and energy stays high, FPIs and institutions arrive after SEBI's September 2026 decision and new metal and index options scale: revenue growth 7 points a year above our base and margin 1.5 points higher, on the bull multiple.",
+   "revenueGrowthDelta": 7,
+   "marginDelta": 1.5
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Volatility fades, the RBI's bank-guarantee rules cut proprietary trading, NSE wins share in energy options or SEBI curbs retail options: revenue growth 10 points a year below our base and margin 3 points lower, on the bear multiple.",
+   "revenueGrowthDelta": -10,
+   "marginDelta": -3,
+   "fadeMarginTo": 60
+  }
+ },
+ "valuation": {
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 23.5,
+      "bull": 35.5,
+      "bear": 16
+     },
+     "why": "Derived in MCX.ctx2.js (synced by MCX.val.js)."
+    },
+    {
+     "key": "ev",
+     "name": "EV/EBITDA",
+     "method": "evEbitda",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 18,
+      "bull": 28.5,
+      "bear": 12.5
+     },
+     "why": "Derived in MCX.ctx2.js (synced by MCX.val.js). Cross-check only; EV on own net cash."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Two-stage FCFF at Ke 12.5% (beta 1.0), 15 years, terminal growth 6%; own net cash only (client money and the SGF excluded); a cross-check, not blended."
+    }
+   ]
+  }
+ },
+ "_q2RevenueWhy": "From the revised build: Rs3,039 / 3,413 / 3,834 cr (was 2,759 / 3,096 / 3,474). H1FY27 revenue Rs1,502 cr already 54% of our old FY27E.",
+ "_q2MarginWhy": "Q2FY27 Screener-basis margin 76.4% (costs Rs189 cr; H1 Rs397 cr) because SEBI's August 2026 SGF circular (Z-score stress multiple cut from 10 to 5) removed the Core SGF contribution: Rs25 cr in Q2 vs Rs54 cr in Q1, covering only IPF/ISF and regulatory fees. CFO (call 4-Nov-2026): no SGF top-up needed \"for a couple of quarters\"; IT costs (+25% QoQ, new capacity) and CME crude licence fees (linked to volumes) are recurring. H2 costs ~Rs200 cr a quarter: FY27E ~Rs800 cr, 73.5%. FY28E costs +15% (SGF contributions restart, technology, people): 72.5%; FY29E 73.0% (was 70.5 / 70.5 / 71.0).",
+ "_q2TaxWhy": "Q2FY27 tax 28.9% (Rs185 cr on Rs641 cr) included Q1's catch-up: MCXCCL now provides tax after the SEBI SGF circular and the company re-estimated its annual effective rate; H1 is ~25% (CFO, call 4-Nov-2026: \"going forward ... closer to 25%\"). 25% for FY27-29E (was 21.5%)."
+}

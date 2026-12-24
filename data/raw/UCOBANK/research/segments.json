@@ -1,0 +1,49 @@
+{
+  "symbol": "UCOBANK",
+  "asOf": "2026-09-30",
+  "_note": "Gross advances by book (₹ crore). Domestic RAM (retail, agriculture, MSME) and corporate & others from the Q4FY26 presentation p8 (Mar-25, Mar-26) and the Q1FY27 presentation p9 (Jun-25, Mar-26, Jun-26); overseas advances from Q4FY26 p33 and Q1FY27 p7. Net advances (the model's AUM) are gross advances less NPA provisions.",
+  "lines": [
+    { "key": "retail", "name": "Retail (home, vehicle, personal, gold and other)" },
+    { "key": "agri", "name": "Agriculture" },
+    { "key": "msme", "name": "MSME" },
+    { "key": "corporate", "name": "Corporate & others (domestic)" },
+    { "key": "overseas", "name": "Overseas branches" }
+  ],
+  "annual": [
+    { "fy": "FY25", "retail": 54255, "agri": 29575, "msme": 38783, "corporate": 72861, "overseas": 24511, "total": 219985, "src": "Q4FY26 presentation p8, p33" },
+    { "fy": "FY26", "retail": 68697, "agri": 37336, "msme": 46291, "corporate": 82060, "overseas": 28368, "total": 262752, "src": "Q4FY26 presentation p8, p33 (overseas 28,368; total gross advances 2,62,752 p6)" }
+  ],
+  "quarterly": [
+    { "q": "Q1FY26", "retail": 56195, "agri": 29961, "msme": 39771, "corporate": 74051, "overseas": 25123, "total": 225101, "src": "Q1FY27 presentation p7, p9" },
+    { "q": "Q4FY26", "retail": 68697, "agri": 37336, "msme": 46291, "corporate": 82060, "overseas": 28368, "total": 262752, "src": "Q1FY27 presentation p7, p9" },
+    { "q": "Q1FY27", "retail": 71549, "agri": 38952, "msme": 47244, "corporate": 86742, "overseas": 28281, "total": 272768, "src": "Q1FY27 presentation p7, p9" }
+  ],
+  "retailMix": {
+    "src": "Q1FY27 presentation p10",
+    "rows": [
+      { "line": "Home loans", "Q1FY26": 28835, "Q4FY26": 33329, "Q1FY27": 34596 },
+      { "line": "Vehicle loans", "Q1FY26": 5282, "Q4FY26": 8034, "Q1FY27": 8739 },
+      { "line": "Personal loans", "Q1FY26": 2504, "Q4FY26": 2710, "Q1FY27": 2645 },
+      { "line": "Pool (bought-out retail pools)", "Q1FY26": 6489, "Q4FY26": 7447, "Q1FY27": 7125 },
+      { "line": "Others (gold, education, other retail)", "Q1FY26": 13085, "Q4FY26": 17177, "Q1FY27": 18444 }
+    ]
+  },
+  "segmentNpa": {
+    "src": "Q4FY26 presentation p33 (Mar-26, gross NPA ₹ cr and % of the portfolio)",
+    "rows": [
+      { "line": "Retail", "npa": 473, "pct": 0.69 }, { "line": "Agriculture", "npa": 3488, "pct": 9.34 },
+      { "line": "MSME", "npa": 1618, "pct": 3.49 }, { "line": "Corporate", "npa": 112, "pct": 0.14 }, { "line": "Overseas", "npa": 0, "pct": 0 }
+    ]
+  },
+  "otherIncome": {
+    "src": "Q4FY25 presentation p21 (FY24-FY25), Q4FY26 presentation p21 (FY26), Q1FY27 presentation p23",
+    "rows": [
+      { "period": "FY24", "fees": 1137, "twoRecovery": 1487, "treasury": 642, "total": 3266 },
+      { "period": "FY25", "fees": 1382, "twoRecovery": 2624, "treasury": 400, "total": 4406 },
+      { "period": "FY26", "fees": 1733, "twoRecovery": 1327, "treasury": 399, "total": 3459 },
+      { "period": "Q1FY26", "fees": 374, "twoRecovery": 425, "treasury": 198, "total": 997 },
+      { "period": "Q1FY27", "fees": 505, "twoRecovery": 1018, "treasury": 163, "total": 1686 }
+    ]
+  },
+  "kpiBlocks": []
+}

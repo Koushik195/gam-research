@@ -1,0 +1,195 @@
+{
+ "asOf": "2026-10-27",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Bank of Maharashtra (Screener consolidated = the bank + The Maharashtra Executor & Trustee Co.; immaterial) on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis. No bank layout in the engine (mapping note at the top of tools/authoring/FEDERALBNK.ctx.js, followed here): 'AUM' = net advances; Screener 'Revenue' = interest earned (advances + investments + inter-bank), so 'yield on AUM' = interest earned ÷ average net advances; funding = deposits + borrowings (balancing item); Screener 'Other Income' (fees, treasury, recoveries from written-off accounts) is forecast in otherIncome, not feeIncome. FY24 tax moved out of Screener Expenses by MAHABANK.patch.js. Sources: AR FY26 (06-Jun-2026), Q4FY24 investor presentation, Q1FY27 results (10-Jul-2026), FY27 guidance, HSIE (21-Apr-2026).",
+ "history": {
+  "_why": "aum = net advances at March: FY20-FY24 'Total Advances (Net of Provision)' in the Q4FY24 investor presentation five-year balance sheet; FY25 ₹2,36,084 cr (goodreturns, 25-Apr-2025); FY26 ₹2,88,104 cr (Angel One / Arihant, 20-Apr-2026). provisions = provisions and contingencies excluding income tax: FY23-FY24 Q4FY24 deck p.12 (₹2,654 / ₹3,646 cr); FY25-FY26 AR FY26 p.162 (₹3,799.24 / ₹3,806.51 cr total less income-tax provision ₹202.69 / ₹838.05 cr). Each year ties to Screener PBT within ₹25 cr (the subsidiary).",
+  "aum": {
+   "FY20": 86872,
+   "FY21": 102405,
+   "FY22": 131170,
+   "FY23": 171221,
+   "FY24": 200240,
+   "FY25": 236084,
+   "FY26": 288104
+  },
+  "provisions": {
+   "FY23": 2654,
+   "FY24": 3646,
+   "FY25": 3597,
+   "FY26": 2968
+  },
+  "feeIncome": {
+   "FY16": 0,
+   "FY17": 0,
+   "FY18": 0,
+   "FY19": 0,
+   "FY20": 0,
+   "FY21": 0,
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 0,
+   "FY25": 0,
+   "FY26": 0
+  },
+  "_feeIncomeWhy": "Zero by design: a bank's fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned."
+ },
+ "aumGrowth": [
+  23,
+  17,
+  15
+ ],
+ "_aumGrowthWhy": "Management guides 18% advances growth for FY27 (Q4FY26 call, reaffirmed after Q1FY27; Multibagg 10-Jul-2026); Q1FY27 gross advances +26.9% YoY; net advances grew 17.9% FY25 and 22.0% FY26. HSIE models an 18% CAGR FY26-28E. But deposits grew only 12.9% YoY in Q1FY27 (guidance 14-15%) and the CD ratio is 88.8%, so loan growth must slow toward deposit growth plus bond funding: 18% / 16% / 15%.",
+ "_q2AumGrowthWhy": "Q2FY27 (27-Oct-2026): net advances ₹3,25,641 cr at Sep-26, +30.2% YoY and +13.0% over Mar-26 in six months, so FY27E rises to 23% (was 18%): H2 adds ~9% (the CFO's ₹23,000 cr pipeline, ~₹10,000 cr to disburse by Mar-27; the FCNR window has closed). FY28E 17% (was 16%), FY29E 15% unchanged; deposits +21.5% YoY (19% ex-FCNR) and CD ratio 87.5% leave room. Sources: results press release / Business Today 26-Oct-2026; call 26-Oct-2026 (Sovrenn); HSIE via Business Today 27-Oct-2026.",
+ "yieldOnAum": [
+  10.7,
+  10.55,
+  10.5
+ ],
+ "_yieldOnAumWhy": "Interest earned (incl. investments) ÷ average net advances: 11.44% FY25, 11.17% FY26 (Screener interest ₹29,282 cr; average advances ₹2,62,094 cr), ~10.9% annualised in Q1FY27 (₹8,035 cr). Yield on advances fell from 8.95% (Q3FY26) to 8.57% (Q1FY27) as repo-linked loans repriced after the 2025 rate cuts; the investment book (₹1.0 lakh cr) yields less than loans and shrinks relative to advances.",
+ "costOfFunds": [
+  4.3,
+  4.25,
+  4.25
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 4.36% FY25 and FY26. Cost of deposits 4.47% (Q3FY26) → 4.38% (Q1FY27). CASA ~52% (FY26) keeps it the lowest among PSU banks; borrowings rose to ₹35,234 cr (Mar-26) and a ₹10,000 cr infrastructure-bond plan for FY27 (Multibagg 21-Apr-2026) adds dearer money as loans outgrow deposits.",
+ "opexPct": [
+  2.2,
+  2.18,
+  2.16
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average net advances: 2.67% FY25, 2.43% FY26 (₹6,378 cr = NII + other income − operating profit ₹10,826 cr), ~2.3% annualised in Q1FY27 (operating profit ₹3,117 cr). Cost-to-income 37.1% FY26 vs guidance below 40%; ~200 branches a year (2,815 at Jun-26 vs 2,641) and PSU wage settlements keep opex growing ~14-15%.",
+ "_q2OpexPctWhy": "Q2FY27: H1 opex ₹3,396 cr (Q1 ₹1,681 cr, Q2 ₹1,715 cr = Screener expenses less provisions), cost-to-income 33.7% (35.0% in Q1). FY27E opex/avg advances cut to 2.20% (was 2.32%) and 2.18% / 2.16% for FY28-29E (was 2.28% / 2.24%): faster loan growth spreads costs, but ~200 branches a year and the wage settlement keep H2 opex ~8% above H1.",
+ "creditCost": [
+  1,
+  1.1,
+  1.1
+ ],
+ "_creditCostWhy": "Provisions (excl. tax) ÷ average net advances: 1.65% FY25, 1.13% FY26; Q1FY27 ~₹840 cr (₹1,097 cr incl. tax less ~₹257 cr tax) ≈ 1.1% annualised, after a ₹250 cr release from the COVID buffer (₹760 cr left). Guidance ~1% credit cost; HSIE expects agri/MSME stress to rise (farm-loan waivers). We take 1.15% / 1.15% / 1.1% (no further buffer releases assumed).",
+ "_q2CreditCostWhy": "Q2FY27: provisions excl. tax ₹654 cr (Q1 ₹841 cr), of which a ₹500 cr prudential ECL buffer (₹750 cr in all) and ~₹600 cr standard-asset provision funded from the ₹1,200 cr Maharashtra loan-waiver receipt; NPA provisions only ₹120 cr; GNPA 1.25%, NNPA 0.12%. H1 ≈ 1.0% of average advances. FY27E 1.0% (was 1.15%); FY28-29E 1.1% (was 1.15% / 1.1%) for the Apr-2027 ECL transition and agri stress.",
+ "taxRate": [
+  15,
+  21,
+  25
+ ],
+ "_taxRateWhy": "Effective tax 3.5% FY25, 10.7% FY26 (current tax charged for the first time in FY26: ₹855 cr; DTA on accumulated losses nil; 115BAA regime, AR FY26 p.170-171), ~11% in Q1FY27. With accumulated tax losses used up, tax should move toward the 25.17% statutory rate; HSIE expects normalisation. Timing is not guided: our phasing 15% / 21% / 25% is an assumption (gap).",
+ "payout": [
+  22,
+  22,
+  22
+ ],
+ "_payoutWhy": "Dividends: DPS ₹1.40 FY24 (24% payout), FY25 21% (Screener, realigned), FY26 ₹2.20 (interim ₹1.00 + final ₹1.20) = 24% of EPS. Management describes the policy as 15% of profit (Multibagg 21-Apr-2026) — conflicting; we take 22% and keep capital for 16-18% growth.",
+ "otherIncome": [
+  4500,
+  5000,
+  5650
+ ],
+ "_otherIncomeWhy": "Screener 'Other Income' = fees, commission, treasury gains, forex and recoveries from written-off accounts: ₹3,476 cr FY25, ₹3,538 cr FY26; Q1FY27 ₹1,029 cr (+25% YoY). FY24 split: fee-based ₹1,582 cr, recoveries ₹986 cr, treasury and other the rest (Q4FY24 deck). We grow fees with the book (~16-18%) and hold recoveries and treasury roughly flat: ₹4,250 / 4,850 / 5,500 cr (FY27E ≈ Q1 run-rate × 4 + 3%).",
+ "_q2OtherIncomeWhy": "Q2FY27: other income ₹1,129 cr (H1 ₹2,158 cr), with ₹737 cr of write-off recoveries (Q1 ₹305 cr; guidance ₹1,300-1,500 cr a year for 4-5 years). FY27E ₹4,500 cr (was ₹4,250 cr), FY28-29E ₹5,000 / 5,650 cr (was ₹4,850 / 5,500 cr): fees grow with the larger book; ICICI Securities flags ₹800-900 cr of one-off gains in Q2, so H2 is not annualised from Q2.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "No equity issue to 30-Sep-2026. The board-approved ₹5,000 cr FY27 raise awaited government approval (Q1FY27 call): not in the base. If issued at the 30-Sep price it would add ~63 cr shares (~8%) and ~₹1.5 to FY28E book per share (report, capital chapter).",
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.1,
+  "erp": 6,
+  "g": 10,
+  "sustainableRoe": 17,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.1 × 6% = 13.1% (house rf and ERP; beta 1.1 for a government-controlled bank with a high-beta trading history and OFS overhang). sustainableRoe 17%: FY26 ROE 23% was earned at a 10.7% tax rate; at the full 25% rate and ~1.1% credit cost, ROA settles near 1.4-1.5% on ~12x leverage. g = 10% long-run book growth. Residual income fades ROE to 17% over 8 years, payout rising to 30%, 6% terminal growth.",
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.15,
+      "bull": 1.35,
+      "bear": 0.95
+     },
+     "why": "The street's method (P/ABV on FY28E / Mar-28E book: HSIE 1.5x, Systematix 1.5x in Apr-2026). 1.15x = own forward P/B median since Apr-2021 (1.11x, share-issue-neutral for the Jul-2021, Jun-2023 and Oct-2024 QIPs; 1.08x as written) × the PSU-bank set's P/B move vs own medians (+2.6%: ten PSU banks; Bank of Maharashtra excluded as self, Central Bank and UCO Bank as distorted; SBIN.psuset.js). Bull 1.35x = own upper quartile (1.33x) × the move; bear 0.95x = own lower quartile (0.92x) × the move."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) = (17 − 10) ÷ (13.1 − 10) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the 13.1% cost of equity, ROE fading to 17%, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 4.5,
+      "bull": 5.5,
+      "bear": 4
+     },
+     "why": "Cross-check only. 4.5x = own forward P/E median since Apr-2021 (5.6x, no trough years) × the same set's P/E move vs own medians (−16.6%). Bull = upper quartile × move; bear = lower quartile × move."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.1,
+   "opexDelta": -0.05,
+   "creditCostDelta": -0.25,
+   "sustainableRoe": 19,
+   "narrative": "Growth holds at the guided 18%+ (20/18/17%), NIM stays near 3.8% as CASA holds above 50%, credit cost stays near FY26's ~0.9% as the COVID buffer absorbs agri stress; long-run ROE 19%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -4,
+   "yieldDelta": -0.25,
+   "cofDelta": 0.15,
+   "creditCostDelta": 0.5,
+   "sustainableRoe": 14,
+   "narrative": "Agri and MSME stress (farm-loan waivers, HSIE's worry) lifts credit cost to ~1.6%, deposit shortfall forces dearer bond funding (+15bp) and slower growth (14/12/11%), yields fall 25bp; long-run ROE 14%."
+  }
+ },
+ "_q2Note": "Q2FY27 results update (asOf 27-Oct-2026): drivers changed are aumGrowth, opexPct, creditCost and otherIncome (_q2…Why notes). Yield, cost of funds, tax, payout, valuation method and the 1.15x Sep-28E P/B multiple are unchanged: NIM rose (3.97% reported, +12 bp QoQ, 3-4 bp from income-tax refunds) but the engine's yield already sits at the H1 run-rate, and one quarter does not change the P/B evidence. Initiation file copied to scratch before the change."
+}

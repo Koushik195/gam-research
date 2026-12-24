@@ -23,10 +23,10 @@ const DATA = path.join(__dirname, '..', 'data');
 const CLOSE_FILE = path.join(DATA, 'market', 'latest-close.json');
 const FUND_FILE = path.join(DATA, 'market', 'fundamentals.json');
 const SHARE_FILE = path.join(DATA, 'market', 'share-changes.json');
-const FUND_VERSION = 3;                                       // bump when buildFund changes
+const FUND_VERSION = 4;                                       // bump when buildFund changes
 const NSE_URL = d => `https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_${d}_F_0000.csv.zip`;
 const BSE_URL = d => `https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_${d}_F_0000.CSV`;
-const NSE_SERIES = ['EQ', 'BE', 'BZ', 'SM', 'ST'];          // equity series; EQ wins when a stock has two
+const NSE_SERIES = ['EQ', 'BE', 'BZ', 'SM', 'ST', 'RR', 'IV'];   // equity series, then REIT (RR) and InvIT (IV) units; EQ wins when a stock has two
 const readJson = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
 const isNum = v => typeof v === 'number' && Number.isFinite(v);
 const r1 = v => (isNum(v) ? Math.round(v * 10) / 10 : null);
@@ -134,10 +134,24 @@ function buildFund(sym) {
   const backToBack = per.length >= 4 && gap(-4, -3) === 3 && gap(-3, -2) === 3 && gap(-2, -1) === 3;
   const fits = shares ? eps.every((e, i) => !isNum(np[i]) || Math.abs(e * shares) <= 20 * Math.abs(np[i]) + 100) : true;
   const yoy = a => (Array.isArray(a) && a.length >= 5 && gap(-5, -1) === 12 ? rel(a.at(-1), a.at(-5)) : null);
+  // A quarter missing from the chain (common for recent listings): bridge from the last fiscal year instead,
+  // TTM = FY EPS + this year's reported quarters − the same quarters a year earlier (all reported EPS).
+  const ttmChain = backToBack && fits && eps.length === 4 && eps.every(isNum) ? r2(eps.reduce((s, v) => s + v, 0)) : null;
+  let ttmBridge = null;
+  if (ttmChain == null && mi(per.at(-1)) != null) {
+    const lastM = mi(per.at(-1)), fyEnd = lastM - ((lastM % 12) - 2 + 12) % 12;       // the latest March at or before the last quarter
+    const an = R.tables?.['profit-loss'], aIdx = (an?.periods || []).findIndex(p => mi(p) === fyEnd && !/TTM/.test(p));
+    const aEps = aIdx >= 0 ? (an.rows['EPS in Rs'] || [])[aIdx] : null;
+    const qAt = m => { const i = per.findIndex(p => mi(p) === m); return i < 0 ? null : { e: (rows['EPS in Rs'] || [])[i], n: (rows['Net Profit'] || [])[i] }; };
+    const cur = [], prev = [];
+    for (let m = fyEnd + 3; m <= lastM; m += 3) { cur.push(qAt(m)); prev.push(qAt(m - 12)); }
+    const ok = q => q && isNum(q.e) && (!shares || !isNum(q.n) || Math.abs(q.e * shares) <= 20 * Math.abs(q.n) + 100);
+    if (isNum(aEps) && cur.every(ok) && prev.every(ok)) ttmBridge = r2(aEps + cur.reduce((t, q) => t + q.e, 0) - prev.reduce((t, q) => t + q.e, 0));
+  }
   const A = readJson(path.join(dir, 'research', 'assumptions.json'));
   return {
     shares, fetchPrice: px, fetchDate: (R.fetchedAt || '').slice(0, 10), basis: R.basis || null,
-    ttmEps: backToBack && fits && eps.length === 4 && eps.every(isNum) ? r2(eps.reduce((s, v) => s + v, 0)) : null,
+    ttmEps: ttmChain ?? ttmBridge, ttmBasis: ttmChain != null ? 'four quarters' : ttmBridge != null ? 'fiscal-year bridge' : null,
     quarter: q?.periods?.at(-1) || null, bvps: numIn(top['Book Value']), roce: numIn(top.ROCE), screenerPe: numIn(top['Stock P/E']),
     salesYoY: r1(yoy(rows.Sales || rows.Revenue)), profitYoY: r1(yoy(rows['Net Profit'])),
     lender: A?.type === 'lender',

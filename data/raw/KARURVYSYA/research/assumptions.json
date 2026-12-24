@@ -1,0 +1,213 @@
+{
+ "asOf": "2026-10-16",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Karur Vysya Bank (standalone; no subsidiaries) on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis, mapped per the bank-set note at the top of FEDERALBNK.ctx.js (CUB precedent). AUM = net advances; funding (deposits + borrowings) is the balancing item, so cost of funds = interest expended ÷ average (deposits + borrowings); fees, treasury and recoveries from written-off loans stay in Screener's Other Income and are forecast here as otherIncome in ₹ cr. CASA, CRR/SLR, risk-weighted assets and CET1 are not modelled (company KPIs only). Share data bonus-adjusted (1:5 bonus, record date 26-Aug-2025). Sources: Q1FY27 presentation (20-Jul-2026) and call transcript (24-Jul-2026); Q4FY26 presentation (May-2026); Q4FY19/FY23/FY24/FY25 presentations; FY18 and FY21 annual reports; Screener.in.",
+ "history": {
+  "_why": "aum = net advances at March: FY17-FY18 FY18 annual report balance sheet (₹40,907.72 cr, ₹44,800.15 cr); FY19 Q4FY19 presentation (₹48,581 cr); FY20-FY21 FY21 annual report (₹46,098.11 cr, ₹50,363.51 cr); FY22-FY23 Q4FY23 presentation; FY24 Q4FY24; FY25-FY26 Q4FY26 presentation. provisions = provisions and contingencies other than tax = company operating profit (10-year table, Q4FY26 presentation p50) less profit before tax; checked against the reported 'Total provisions (excl. tax)' for FY19 (₹1,388 cr), FY22 (₹699 cr), FY23 (₹1,039 cr), FY24 (₹729 cr), FY25 (₹622 cr) and FY26 (₹755 cr, incl. ₹163 cr prudential provision for sectors exposed to the West Asia conflict). These tie to Screener's Expenses (opex excl. depreciation + provisions): FY26 opex ₹2,948 cr − depreciation ₹127 cr + ₹755 cr = ₹3,576 cr = Screener. No feeIncome history: on Screener a bank's revenue is interest earned only.",
+  "aum": {
+   "FY17": 40908,
+   "FY18": 44800,
+   "FY19": 48581,
+   "FY20": 46098,
+   "FY21": 50364,
+   "FY22": 54661,
+   "FY23": 63134,
+   "FY24": 73667,
+   "FY25": 84005,
+   "FY26": 98191
+  },
+  "provisions": {
+   "FY15": 472,
+   "FY16": 391,
+   "FY17": 688,
+   "FY18": 1273,
+   "FY19": 1389,
+   "FY20": 1489,
+   "FY21": 757,
+   "FY22": 699,
+   "FY23": 1039,
+   "FY24": 729,
+   "FY25": 621,
+   "FY26": 755
+  },
+  "src": {
+   "aum": "FY18 and FY21 annual reports (balance sheet); Q4FY19, Q4FY23, Q4FY24, Q4FY26 presentations (balance sheet)",
+   "provisions": "Q4FY26 presentation p50 (operating profit) less Screener PBT; Q4FY19 p20, Q4FY23 p24, Q4FY25 p24, Q4FY26 p24 (provisions breakup)"
+  }
+ },
+ "base": {
+  "shares": 96.64,
+  "_why": "966.36 mn shares after the 1:5 bonus (record date 26-Aug-2025): PL Q1FY27 note (21-Jul-2026) p1; share capital ₹193 cr at ₹2 face value (Q1FY27 presentation p9). Screener FY26 profit ₹2,510 cr ÷ EPS ₹25.97 = 96.65 cr. No equity issued by 30-Sep-2026."
+ },
+ "aumGrowth": [
+  20,
+  18,
+  16
+ ],
+ "_aumGrowthWhy": "Guidance: credit growth 1-2% above the industry for the rest of FY27 (MD, Q1FY27 call); Q1 front-loaded (+6% QoQ, +17% YoY) and 'should not be considered as an indicator for the full year growth at the same tempo'. FY24-FY26 net advances grew 17%, 14%, 17%. Industry ~14-16%. We take 17% / 16% / 15% (PL 17% / 16%).",
+ "yieldOnAum": [
+  12,
+  11.9,
+  11.75
+ ],
+ "_yieldOnAumWhy": "Interest earned (incl. on ~₹29,000 cr of investments) ÷ average net advances: 12.28% FY25, 12.16% FY26, Q1FY27 annualised 11.96% (₹3,049 cr × 4 ÷ ₹1,01,145 cr). Yield on advances 10.01% in Q1 (9.86% FY26) incl. ₹24.6 cr of one-off interest recovery; management expects a ~10bp fall in Q2 on competition and retention, partly offset by investment yields rising toward 7% (6.83% in Q1). We let our yield fall ~10-15bp a year.",
+ "costOfFunds": [
+  5.42,
+  5.5,
+  5.5
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings): 5.56% FY25 (₹5,418 cr), 5.54% FY26 (₹6,136 cr), Q1FY27 annualised 5.36% (₹1,627 cr × 4 ÷ ₹1,21,477 cr). Cost of deposits 5.45% in Q1 (+4bp QoQ); management expects +5-10bp in Q2 as term-deposit rates rise. Held at 5.45%.",
+ "opexPct": [
+  2.95,
+  2.9,
+  2.85
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average net advances: 3.65% FY25 (₹2,877 cr), 3.24% FY26 (₹2,948 cr, +2%), Q1FY27 annualised 3.04% (₹769 cr incl. ₹47 cr of extra retirement-benefit provision as discount rates fell). Management plans 50 new branches and more staff in FY27 and guides cost-to-income at 45-50% (FY26 42.96% ex one-offs). FY27E ≈ ₹3,300 cr (+12%); then ~7bp a year of operating leverage.",
+ "creditCost": [
+  0.45,
+  0.55,
+  0.6
+ ],
+ "_creditCostWhy": "Provisions and contingencies ÷ average net advances: 0.92% FY24, 0.79% FY25, 0.83% FY26 (incl. ₹163 cr prudential provision for West Asia-exposed sectors), Q1FY27 annualised 0.36% (₹90 cr). Slippages guided below 1% of the book; GNPA below 1.5%. ECL from 1-Apr-2027: management expects a limited transition impact (total provisions ~1.7% of advances) but cannot yet indicate the steady-state cost. We take 0.55% for FY27 and 0.60% for FY28-29E (PL: provisions ₹637 cr / ₹800 cr ≈ 0.6%). The one-time ECL transition is not modelled (gap).",
+ "taxRate": [
+  25,
+  25,
+  25
+ ],
+ "_taxRateWhy": "Effective tax 25.0% FY25, 24.4% FY26, 24.9% Q1FY27 (₹250 cr on ₹1,006 cr PBT). 25% (PL 25.1%).",
+ "payout": [
+  11,
+  11,
+  11
+ ],
+ "_payoutWhy": "FY26 dividend 130% on ₹2 face value = ₹2.60 a share ≈ ₹251 cr = 10% of FY26 profit (Q4FY26 presentation p50; Screener payout 10%); PL forecasts DPS ₹3.2 / ₹3.6 for FY27-28E (~11%).",
+ "otherIncome": [
+  1900,
+  2000,
+  2130
+ ],
+ "_otherIncomeWhy": "Built, not plugged: core fees ₹634 / 747 / 868 / 965 / 1,050 cr FY22-FY26 (Q1FY27 ₹270 cr, +8% YoY) growing 11% / 13% / 12.5% = ₹1,165 / 1,315 / 1,480 cr; recoveries from written-off accounts ₹103 cr in Q1 (₹216 cr in Q4FY26), aimed at ₹500-600 cr for FY27 incl. the interest part booked in NII, with the written-off pool shrinking ~20% a year (analyst on the Q1 call): ₹450 / 380 / 320 cr; treasury ₹38 cr in Q1: ₹150 / 160 / 170 cr; other (sale of assets, SR recoveries, misc.) ₹135 / 145 / 160 cr. FY27E ₹1,900 cr vs ₹2,084 cr in FY26 and ₹2,079 cr in the four quarters to Jun-2026; PL ₹2,013 / 2,193 cr.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "No equity raise: CRAR 18.61%, Tier-I 17.98% at Jun-2026 (Q1FY27 presentation p11).",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 1,
+  "terminalGrowth": 6
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull: growth at the top of guidance, margins hold above 4%",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.1,
+   "creditCostDelta": -0.1,
+   "sustainableRoe": 19,
+   "narrative": "Loans grow ~2 points faster (gold, LAP and MSME keep their pace), NIM holds near the 4%+ of the last four quarters instead of the 3.7-3.8% guide, and credit cost stays near FY27's low run-rate as SMA stays at ~0.2%."
+  },
+  "bear": {
+   "label": "Bear: write-off recoveries fade, margins revert, ECL raises provisions",
+   "aumGrowthDelta": -4,
+   "yieldDelta": -0.2,
+   "creditCostDelta": 0.35,
+   "sustainableRoe": 14,
+   "narrative": "Recoveries from the written-off pool run out, deposit competition and repo cuts take NIM to the guided 3.7% or below, ECL lifts steady-state provisions toward 1% of loans, and growth slows to the low teens (gold-price fall or MSME stress from the West Asia conflict)."
+  },
+  "_q2Why": "Bull sustainable ROE 19% (was 18.5%) in line with the base +1pt; bear unchanged."
+ },
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1,
+  "erp": 6,
+  "g": 8,
+  "sustainableRoe": 17,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.0 × 6% = 12.5% (same as CUB). Sustainable ROE 16%: FY27-29E model ROE ~17%; company ROE 13.1% (FY23), 16.0%, 16.3%, 17.8% (FY26), 20.2% (Q1FY27, helped by low provisions); PL 18.1% / 17.2% for FY27-28E with 'core' ROE 16.5% / 15.8%; we haircut for fading write-off recoveries and ECL. g = 8% for the justified P/B.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 1.4,
+      "bull": 1.65,
+      "bear": 1.05
+     },
+     "why": "House rule: own one-year-forward P/B median since Apr-2021 1.05x (every weekly close, unrounded book; the 5th-week house series rounds it to 1.0x) × the bank set's P/B move +31.7% (Federal Bank, AU SFB, City Union at 30-Sep-2026 vs their own medians since Apr-2021; KVB excluded; IDFC First, RBL, Bandhan, IndusInd, Yes excluded as distorted per FEDERALBNK.ctx.js) = 1.38x → 1.4x on Sep-28E book. Flagged regime break: KVB's ROE stepped from ~5% (FY21) to ~17% (FY24) and its forward P/B from ~0.4x (2021-22) to 1.6x; since Apr-2024 the same rule gives 1.6x (sensitivity, on the cover). Bull 1.65x = own 75th percentile 1.27x × the same move; bear 1.05x = own median, no sector move."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 7.5,
+      "bull": 9,
+      "bear": 6
+     },
+     "why": "Own one-year-forward P/E median since Apr-2021 6.2x (forwardMedian; no trough years) × the same three banks' trailing P/E move +18.0% = 7.3x → 7.5x on Sep-28E EPS. Bull 9x = 75th percentile 7.6x × the move; bear 6x = own median, no move."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(sustainable ROE − g) ÷ (Ke − g) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "15 years, ROE fading to the sustainable level over 8 years, payout rising to 30%, terminal growth 6%."
+    }
+   ]
+  },
+  "_q2Why": "Q2FY27: sustainable ROE 17% (was 16%) for the justified P/B and residual-income cross-checks: ROE 20.5% and ROA 2.10% in Q2 with write-off recoveries down to 0.21% of assets (from 0.65-0.9% earlier); management guides ROA ~2% and NIM 4%+ (was 3.7-3.8%). The primary method and its 1.4x Sep-28E P/B are unchanged: the house rule (own median since Apr-2021 × the bank set's move) has the same inputs, and one quarter does not change that evidence."
+ },
+ "_q2Note": "Q2FY27 results update (16-Oct-2026, trading day after the 15-Oct-2026 results and call): drivers revised below with _q2Why notes; the initiation values are in history.json / versions/2026-09-30-initiation.json.",
+ "_aumGrowthQ2Why": "Q2FY27: gross advances +7% QoQ / +20% YoY to ₹1,11,589 cr (net ₹1,11,015 cr, +13% YTD); management raised FY27 credit-growth guidance to 18-20% (was 1-2% above the industry). FY27E 20% (was 17%): H1 already +13%. FY28E 18% (was 16%), FY29E 16% (was 15%) as the new branches mature.",
+ "_yieldOnAumQ2Why": "Q2FY27: interest earned ÷ average net advances 12.0% annualised (₹3,235 cr; Q1 11.96%), yield on advances 10.09% (+8bp QoQ) ex ₹28 cr one-off. RBI raised the repo rate 25bp in October; 57% of the book is EBLR (working capital repriced the next day), offset by gold-loan repricing being complete and corporate loans at ~9%. FY27E 12.0% (was 11.85%: H1 ran at ~12.0%), FY28E 11.9% (+20bp), FY29E 11.75% (+15bp): the repo hike lifts EBLR yields while pricing competition (management) trims ~10-15bp a year.",
+ "_costOfFundsQ2Why": "Q2FY27: cost of deposits 5.49% (+4bp QoQ), interest expended ÷ average funding ~5.44% annualised. Management expects funding costs under upward pressure from RBI tightening and deposit competition after 2-3 months. FY27E 5.42% (was 5.45%; H1 ~5.40%, H2 ~5.45%); FY28E-29E 5.50% (+5bp) as term deposits reprice after the hike. Net: spread on our basis −8bp in FY28E, consistent with NIM drifting from 4.26% toward the guided 4%+.",
+ "_opexPctQ2Why": "Q2FY27: opex ₹770 cr (flat QoQ; +2% YoY), cost-to-income 39.85%; management guides cost-to-income below 45% for the next two quarters, with the 50-branch plan mostly done by December. FY27E opex ≈ ₹3,190 cr (was ₹3,303 cr; H2 ~₹825 cr a quarter), ratio 2.95% (was 3.10%) and −5bp a year after.",
+ "_creditCostQ2Why": "Q2FY27: provisions ₹118 cr incl. ₹25 cr floating (0.43% annualised; H1 ₹208 cr), slippages ₹123 cr (0.44% annualised), GNPA 0.69%, NNPA 0.18%, SMA-2 0.11%. Management: existing floating, contingency and restructuring buffers (non-NPA provisions ~1.65% of advances) should absorb the ECL transition. FY27E 0.45% (was 0.55%), FY28E 0.55% (was 0.60%) for the first ECL year, FY29E unchanged at 0.60%.",
+ "_otherIncomeQ2Why": "Q2FY27: other income ₹435 cr (fees ₹290 cr +15% YoY; others ₹145 cr incl. ₹79 cr write-off recoveries, −44% YoY). H1 ₹877 cr; Q4 is seasonally the strongest (₹616 cr in Q4FY26). Unchanged at ₹1,900 / 2,000 / 2,130 cr."
+}

@@ -1,0 +1,199 @@
+{
+ "asOf": "2026-11-03",
+ "_note": "GAM Research drivers for Bagmane Prime Office REIT (consolidated, Rs crore). No REIT layout in the engine: the P&L is modelled on the accounting basis (segments = offices and solar; hotels open after FY29E), and distributions per unit (DPU) are built from the manager's projected NDCF in tools/authoring/BAGMANE.val.js, which also writes 'payout' (DPU x 340 crore units / model profit) and the valuation adjustments. Valuation = Sep-28E DPU / target forward distribution yield, carried as a manual SOTP line.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "office",
+   "name": "Office parks",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 2509.1,
+   "growth": [
+    13.698,
+    9.037,
+    8.51
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    84.673,
+    85.186,
+    84.702
+   ],
+   "hist": {
+    "driver": "officeRev",
+    "revenue": "officeRev",
+    "adjEbitda": "officeEbitda"
+   },
+   "_why": "FY26 base is GAM pro-forma (Rs2,509 cr). FY27E Rs2,829 cr = the manager's projection (FOD p.386): Q1FY27 office revenue Rs702 cr (+15% y/y) runs at about Rs2,806 cr a year before Cosmos Ceres and Aurora (1.0 msf) open in Q3-Q4 FY27, and management says it will meet the FY27 projection. FY28E Rs3,086 cr and FY29E Rs3,360 cr: the projection less Rs45 cr and Rs30 cr because no pre-leasing of the 1.0 msf was disclosed by Jun-2026 (projected Cosmos revenue jumps Rs241 cr to Rs414 cr to Rs549 cr); we assume lease-up about six months later. Existing leases escalate 15% every three years; renewals capture the 18% gap to market rent.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "EBITDA (after property costs and REIT/manager fees) 84.8% in FY27E, the projection's 85% (NOI margin 90%; Q1FY27 office NOI margin 89.9%). Our lower revenue in FY28-29E is taken at an 85% incremental margin.",
+   "_q2Why": "Q2FY27 (3-Nov-2026): FY27E +Rs23.5 cr for the one-time construction-services and commission income booked at BWTC in Q2 (NOI Rs16.8 cr). FY28E/FY29E: Cosmos Ceres and Aurora are now 60% pre-leased (0.6 msf signed in Q2 at Rs158-172 psf vs the valuer's Rs157), so we halve the lease-up haircut we took at initiation (now Rs20 cr and Rs15 cr below the manager's projection, from Rs45 cr and Rs30 cr): 40% of the 1.0 msf is still unlet.",
+   "_q2MarginWhy": "Incremental revenue taken at 85% EBITDA margin (one-off at 68%, its reported NOI less fees). Management guides NOI margin of 88-90% (Q2: 89%), consistent with our 84.7-85.2% EBITDA margin after the 3.5% property-management fee."
+  },
+  {
+   "key": "solar",
+   "name": "Solar parks",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 81.5,
+   "growth": [
+    90.184,
+    26.838,
+    0
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    80.157,
+    79.044,
+    67.243
+   ],
+   "hist": {
+    "driver": "solarRev",
+    "revenue": "solarRev",
+    "adjEbitda": "solarEbitda"
+   },
+   "_why": "91.9 MW (DC) operating; Chitradurga 72.5 MW due by Q2FY27 (33.25 MW installed at Jun-2026). Rs179 / 197 / 197 cr = the projection (FOD p.386); Q1FY27 solar revenue Rs32 cr (+57% y/y, Yadgir).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "80% / 79% / 67%: the projection; the FY29 drop is in the manager's numbers (FOD p.386).",
+   "_q2Why": "Chitradurga (72.5 MW DC) was due by Q2FY27; the Q2 deck now shows it completing in Q3FY27 (\"final stages of commissioning\", CFO). H1 solar revenue Rs59 cr (Q2 Rs27 cr, monsoon). FY27E cut to Rs155 cr from Rs179 cr (about one quarter of Chitradurga output in Q4); FY28E unchanged at the projection's Rs197 cr."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocWhy": "Trust-level costs are inside the projected segment EBITDA (group EBITDA FY27 Rs2,545 cr vs offices + solar Rs2,543 cr; the gap is under Rs2 cr).",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  1330,
+  1161,
+  831
+ ],
+ "_capexWhy": "The projection (FOD p.398): construction and upgrade capex Rs1,330 / 1,161 / 831 cr (Cosmos, two hotels, solar, upgrades), all funded by new debt. Balance cost at Jun-2026: Cosmos Rs290 cr, hotels Rs840 cr (Q1 deck pp.24-25).",
+ "depRateOnGrossBlock": 3.45,
+ "_depWhy": "Statutory Q1FY27 depreciation Rs187 cr for 54 days (8-May to 30-Jun) = about Rs1,264 cr a year on assets carried near their IPO value; 3.45% of average gross block gives Rs1,263 / 1,304 / 1,338 cr. Depreciation does not reduce distributions.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero: the REIT is in net debt; interest income is in otherIncome.",
+ "otherIncome": [
+  13,
+  14,
+  16
+ ],
+ "_otherIncomeWhy": "The projection's interest income Rs13.3 / 14.4 / 16.1 cr (FOD p.398). Q1FY27 statutory other income Rs14 cr for 54 days included interest on IPO money held before deployment.",
+ "interest": [
+  160,
+  227,
+  332
+ ],
+ "_interestWhy": "Projection (FOD p.398): REIT-level interest Rs145 / 218 / 290 cr plus SPV interest Rs15 / 10 / 42 cr, as debt rises with capex from Rs2,300 cr at Jun-2026 (7.4% average cost, all floating).",
+ "taxRate": [
+  27,
+  27,
+  27
+ ],
+ "_taxWhy": "SPV income tax. In the projection, cash from operations is Rs297 cr below EBITDA in FY27 (tax and working capital); on our accounting profit before tax of about Rs1,100 cr that is about 27%. The combined accounts show 33% (FY25) on a much smaller depreciation charge; the statutory Q1FY27 rate (62%) is distorted by the 54-day period and deferred tax. Any benefit from the tax change discussed on the Q1 call is excluded, as management excluded it.",
+ "payout": [
+  253.77,
+  231.41,
+  238.22
+ ],
+ "_payoutWhy": "Written by BAGMANE.val.js: payout = our DPU x 340 crore units / model profit. Distributions exceed accounting profit because depreciation (about Rs1,260 cr a year) is not a cash cost and capex is debt-funded.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.75,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 84,
+  "fadeCapexPctTo": 5,
+  "depPctOfSales": 7,
+  "_betaWhy": "11.0% WACC: unit cost of equity about 11.5% (REIT yields of 6-6.5% plus 5% growth) on about 90% of capital and post-tax debt of about 5.5% (7.4% x 0.73) on 10%. The valuer used a 13.5% cost of equity and 7.75% cost of debt for its asset DCF (FOD p.622).",
+  "_tgWhy": "5%: contractual escalations of 15% every three years (4.8% a year) plus market rent growth of about 5% a year (FOD p.396); no new development after the explicit period.",
+  "_fadeGrowthWhy": "From about 9% in FY29E to 6% by year 10 as Cosmos fills and the hotels open (FY30), then escalations only.",
+  "_fadeMarginWhy": "84%: offices at 85%, hotels at 25% once open (projection FY30).",
+  "_fadeCapexWhy": "5% of revenue: maintenance and upgrades once Cosmos and the hotels are built (FY30 projection: Rs271 cr, 6% of revenue).",
+  "_depWhy": "7% of revenue as the tax-deductible depreciation (combined FY26 pro-forma: Rs182 cr on Rs2,591 cr), not the larger accounting charge on IPO values."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Cosmos leases on the projection's schedule, renewals capture more of the 18% gap to market rent, the tax change adds to distributions, and the market prices the REIT at the low end of its own forward yield range since June (25th percentile) after the REIT-set move.",
+   "segments": {
+    "office": {
+     "growthDelta": 1.5,
+     "marginDelta": 0.3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Technology GCC demand in Bengaluru slows, Cosmos takes a year longer to fill, renewals come in below market rent, and the market asks for the high end of the forward yield range (75th percentile) after the REIT-set move.",
+   "segments": {
+    "office": {
+     "growthDelta": -2.5,
+     "marginDelta": -0.5
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Distributions: Sep-28E DPU ÷ target forward distribution yield",
+    "adj": {
+     "base": 37146.14,
+     "bull": 39061.07,
+     "bear": 34250.55
+    },
+    "metricLabel": "Sep-28E DPU Rs6.61 × 340 crore units ÷ 6.05% (bull 5.95%, bear 6.20%)",
+    "note": "Own one-year-forward distribution yield (FY28E DPU Rs6.35 ÷ daily close, 15-Jun to 30-Sep-2026, 76 days; listing month skipped): median 5.98%, × the office-REIT set's move over the same window (yield at 30-Sep vs own median: EMBASSY +1.06%, MINDSPACE −1.19%, BIRET +1.25%, KRT +1.97%; median +1.15%) = 6.044% → 6.05% (to 0.05 pp). Sep-28E DPU Rs6.57 ÷ 6.05% = Rs108.7. Bull 5.95% (25th percentile 5.90% × move) on bull DPU; bear 6.20% (75th percentile 6.11% × move) on bear DPU.",
+    "_q2Why": "Q2FY27 (3-Nov-2026): method and target yields unchanged (6.05% base, set at initiation from the own forward-yield history and the office-REIT set's move); five weeks on, only the DPU path changes. The 3-Nov close of Rs105.47 is a 6.0% FY28E yield, inside the range we used."
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "Forward distribution yield (Sep-28E DPU)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "The street values office REITs on forward distribution yield (P/DPU) or a DCF of distributions tied to NAV; no broker target on Bagmane was public by 30-Sep-2026. House rule for REITs: Own one-year-forward distribution yield (FY28E DPU Rs6.35 ÷ daily close, 15-Jun to 30-Sep-2026, 76 days; listing month skipped): median 5.98%, × the office-REIT set's move over the same window (yield at 30-Sep vs own median: EMBASSY +1.06%, MINDSPACE −1.19%, BIRET +1.25%, KRT +1.97%; median +1.15%) = 6.044% → 6.05% (to 0.05 pp). Sep-28E DPU Rs6.57 ÷ 6.05% = Rs108.7. Bull 5.95% (25th percentile 5.90% × move) on bull DPU; bear 6.20% (75th percentile 6.11% × move) on bear DPU."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF (free cash flow to firm)",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Ten-year free cash flow to the firm at an 11.0% WACC, 5% terminal growth, less net debt."
+    }
+   ]
+  }
+ },
+ "_payoutQ2Why": "Q2FY27 update: payout = revised DPU Rs6.16 / 6.39 / 6.83 x 340 crore units / model profit (written by BAGMANE.update-Q2FY27.js --prep)."
+}

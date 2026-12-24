@@ -1,0 +1,375 @@
+{
+ "symbol": "PINELABS",
+ "asOf": "2026-09-30",
+ "units": "₹ crore unless stated",
+ "peers": {
+  "_note": "House peer set for the EV/EBITDA move (PLAYBOOK §4/§7c, thin-peer rule), identical to the published POLICYBZR set: the internet-platform names NAUKRI and INDIAMART, widened with the fee-based capital-market platforms CDSL, CAMS, KFINTECH. Moves are measured over the same window as our own (14-May-2026 to 30-Sep-2026, recently-listed rule) against each name's Screener weekly series. Distortion test as settled in the 21-Dec notes: loss years, or P/E above 100x, inside the window.",
+  "set": [
+   "NAUKRI",
+   "INDIAMART",
+   "CDSL",
+   "CAMS",
+   "KFINTECH",
+   "PAYTM",
+   "POLICYBZR",
+   "ETERNAL",
+   "NYKAA",
+   "SWIGGY",
+   "BSE",
+   "MCX"
+  ],
+  "used": [
+   "NAUKRI",
+   "INDIAMART",
+   "CDSL",
+   "CAMS",
+   "KFINTECH"
+  ],
+  "usedPe": [
+   "NAUKRI",
+   "INDIAMART",
+   "CDSL",
+   "CAMS",
+   "KFINTECH"
+  ],
+  "platforms": [
+   "NAUKRI",
+   "INDIAMART"
+  ],
+  "capmkt": [
+   "CDSL",
+   "CAMS",
+   "KFINTECH"
+  ],
+  "sensitivity": [
+   "PAYTM",
+   "POLICYBZR",
+   "BSE",
+   "MCX"
+  ],
+  "excluded": {
+   "PAYTM": "the closest payments business, but its P/E ran 110-146x in the window (profit only from FY26): fails the >100x test; its EV/EBITDA (57-79x) would pass, so a \"with Paytm\" row is shown",
+   "POLICYBZR": "P/E 110-124x in the window (fails the >100x test) and a stock-specific shock: IRDAI's 23-Sep-2026 draft on distribution commissions cut its multiple ~40% in the last week of the window; shown with Paytm as a sensitivity row",
+   "ETERNAL": "EV/EBITDA up to 108x and P/E above 700x in the window; distorted",
+   "NYKAA": "EV/EBITDA up to 123x and P/E above 350x in the window; distorted",
+   "SWIGGY": "loss-making (negative EBITDA); no multiple history",
+   "BSE": "an exchange, outside the published platform set (POLICYBZR, CAMS, MCX notes); passes the test in this window, so shown as a sensitivity row",
+   "MCX": "as BSE"
+  },
+  "paytmNote": "PAYTM (One97 Communications) is the listed business closest to Pine Labs and the name brokers compare it with (UBS: Pine Labs at a 45% discount to Paytm on FY28E EV/EBIT, 9-Mar-2026). It fails the settled P/E test in our window, so it is a sensitivity row; including it raises the move from about −10.6% to about −8.9%. Team A has not built a PAYTM report; we read its screener.json (fetched 24-Nov-2026) only."
+ },
+ "street": {
+  "methodSummary": "Ten brokers had a view standing on 30-Sep-2026. Five disclose a method in the notes we found: three use a forward enterprise multiple (Motilal Oswal 25x FY28E EV/EBITDA; Morgan Stanley 28x FY28E EV/EBITDA at its Dec-2025 initiation; Jefferies 24x Sep-28E EV/EBIT) and two a DCF (Emkay, ICICI Securities). Counted by dated note the DCF leads (5 of 9 notes with a method), but four of the five are Emkay repeating itself; Emkay's own DCF implied 19-24x FY28E EV/EBITDA.",
+  "consensus": "Eight Buy, two Neutral/Equal-weight, no Sell among the latest views (mean ₹225.5, median ₹230). No dated consensus EPS on or before 30-Sep-2026 was found.",
+  "brokers": [
+   {
+    "broker": "Emkay Global",
+    "date": "2025-11-20",
+    "rating": "Reduce",
+    "tp": 210,
+    "prev": null,
+    "method": "DCF",
+    "multiple": "implied 24.2x",
+    "on": "FY28E",
+    "thesis": "Initiation: strong enterprise-POS proposition but rising competition (QR/soundbox, banks); 28.1x FY28E EV/EBITDA, 56.4x P/E looked expensive",
+    "src": "Business Standard broker report PDF https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2025-11/17636287980.55992200.pdf",
+    "latest": false
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2025-12-23",
+    "rating": "Buy",
+    "tp": 300,
+    "prev": null,
+    "method": "EV/EBITDA",
+    "multiple": "32x",
+    "on": "Dec-27E",
+    "thesis": "Initiation: dominant niches (70-75% of closed-loop card issuance, 90-95% of in-store credit-card EMI); FY25-28E revenue CAGR 23%, adjusted EBITDA margin 15% to 27%",
+    "src": "Tradingpedia 23-Dec-2025 https://www.tradingpedia.com/2025/12/23/brokerage-views-split-on-pine-labs-valuation-as-stock-advances",
+    "latest": false
+   },
+   {
+    "broker": "Morgan Stanley",
+    "date": "2025-12-23",
+    "rating": "Equal-weight",
+    "tp": 260,
+    "prev": null,
+    "method": "EV/EBITDA",
+    "multiple": "28x",
+    "on": "FY28E",
+    "thesis": "Initiation: fairly priced; FY28E revenue ₹3,810 cr (19% CAGR), adjusted EBITDA margin 25%; top-10 clients 29% of revenue",
+    "src": "Tradingpedia 23-Dec-2025 (as above)",
+    "latest": false
+   },
+   {
+    "broker": "JPMorgan",
+    "date": "2026-04-08",
+    "rating": "Neutral",
+    "tp": 165,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Initiation: in-store leadership, FY26-28E revenue ~17% CAGR; lowest target on the street",
+    "src": "Whalesbook 8-Apr-2026",
+    "latest": false
+   },
+   {
+    "broker": "ICICI Securities",
+    "date": "2026-06-16",
+    "rating": "Buy",
+    "tp": 210,
+    "prev": null,
+    "method": "DCF",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Initiation: diversified business, operating leverage",
+    "src": "Trendlyne 16-Jun-2026 https://trendlyne.com/posts/5693208/",
+    "latest": false
+   },
+   {
+    "broker": "Emkay Global",
+    "date": "2026-07-30",
+    "rating": "Buy",
+    "tp": 190,
+    "prev": 225,
+    "method": "DCF",
+    "multiple": "implied 19.3x",
+    "on": "FY28E",
+    "thesis": "Post-Q1: contribution margin hit by IAP mix; FY27/28E EBITDA cut 14%/11%, PAT cut 22%/14%",
+    "src": "InvestmentGuruIndia 30-Jul-2026",
+    "latest": false
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2026-07-30",
+    "rating": "Buy",
+    "tp": 180,
+    "prev": 185,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Post-Q1 trim (aggregator)",
+    "src": "multibagg.ai (aggregator)",
+    "latest": false
+   },
+   {
+    "broker": "JPMorgan",
+    "date": "2026-07-30",
+    "rating": "Neutral",
+    "tp": 145,
+    "prev": 155,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Post-Q1 cut (aggregator)",
+    "src": "multibagg.ai (aggregator)",
+    "latest": false
+   },
+   {
+    "broker": "UBS",
+    "date": "2026-03-09",
+    "rating": "Buy",
+    "tp": 250,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Initiation: B2B model simpler to scale than B2C peers; 45% discount to Paytm on FY28E EV/EBIT unwarranted",
+    "src": "Trade Brains 9-Mar-2026",
+    "latest": true
+   },
+   {
+    "broker": "Morgan Stanley",
+    "date": "2026-05-26",
+    "rating": "Equal-weight",
+    "tp": 245,
+    "prev": 260,
+    "method": "n.d. (EV/EBITDA at initiation)",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Q4 slightly below estimates; good operating leverage and cash conversion",
+    "src": "Zee Business 26-May-2026",
+    "latest": true
+   },
+   {
+    "broker": "Axis Capital",
+    "date": "2026-05-27",
+    "rating": "Buy",
+    "tp": 230,
+    "prev": 250,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Post-Q4 (aggregator only; no news article found)",
+    "src": "multibagg.ai (aggregator)",
+    "latest": true
+   },
+   {
+    "broker": "Citi",
+    "date": "2026-07-29",
+    "rating": "Buy (reported as Accumulate)",
+    "tp": 215,
+    "prev": 235,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Post-Q1 cut; earlier: FY26-28E revenue CAGR 18.5%, adjusted EBITDA margin 21% / 26% / 30%",
+    "src": "Inc42 29/30-Jul-2026; Trade Brains (Apr/Jun-2026)",
+    "latest": true
+   },
+   {
+    "broker": "ICICI Securities",
+    "date": "2026-07-30",
+    "rating": "Buy",
+    "tp": 210,
+    "prev": 210,
+    "method": "DCF",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Good Q1: growth across affordability, DCP base, mid-market/online and international",
+    "src": "Trendlyne 30-Jul-2026 https://trendlyne.com/posts/5757196/",
+    "latest": true
+   },
+   {
+    "broker": "Investec",
+    "date": "2026-08-27",
+    "rating": "Buy",
+    "tp": 200,
+    "prev": null,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Initiation: merchant-payments leadership; growing higher-margin value-added services",
+    "src": "StockGro 27-Aug-2026",
+    "latest": true
+   },
+   {
+    "broker": "Jefferies",
+    "date": "2026-09-16",
+    "rating": "Buy",
+    "tp": 235,
+    "prev": 180,
+    "method": "EV/EBIT",
+    "multiple": "24x",
+    "on": "Sep-28E",
+    "thesis": "UPI MDR of 0.4% above ₹2,000 adds ~₹160 cr of revenue by FY28E (~20% of FY28E EBIT/PAT)",
+    "src": "GoodReturns 16-Sep-2026",
+    "latest": true
+   },
+   {
+    "broker": "Emkay Global",
+    "date": "2026-09-16",
+    "rating": "Buy",
+    "tp": 230,
+    "prev": 190,
+    "method": "DCF + value of UPI MDR",
+    "multiple": "–",
+    "on": "FY28E",
+    "thesis": "FY28E UPI MDR revenue ₹155 cr (P2M GTV ₹3 lakh cr, 86% above ₹2,000, ~6 bp retained)",
+    "src": "Business Today 16-Sep-2026",
+    "latest": true
+   },
+   {
+    "broker": "JPMorgan",
+    "date": "2026-09-18",
+    "rating": "Neutral",
+    "tp": 190,
+    "prev": 145,
+    "method": "n.d.",
+    "multiple": "–",
+    "on": "–",
+    "thesis": "Single-source (Investing.com consensus page); if rejected, JPMorgan's latest is ₹145 (30-Jul)",
+    "src": "Investing.com consensus page",
+    "latest": true
+   },
+   {
+    "broker": "Motilal Oswal",
+    "date": "2026-09-21",
+    "rating": "Buy",
+    "tp": 250,
+    "prev": null,
+    "method": "EV/EBITDA",
+    "multiple": "25x",
+    "on": "FY28E",
+    "thesis": "Initiation: FY26-28E revenue / adjusted EBITDA / PAT CAGR 24% / 46% / 129%; adjusted EBITDA margin 28.7% in FY28E; UPI MDR a benefit",
+    "src": "Business Today 21-Sep-2026",
+    "latest": true
+   }
+  ]
+ },
+ "industry": {
+  "structure": "India's digital payments are dominated by UPI: about 86% of payment volume but under 10% of value in H2CY25, against cards with a much larger share of value (RBI Payment System Report, published 18-May-2026). Card machines in India fell ~2.6% half on half to 114.8 lakh in H2CY25 while UPI QR codes rose 7.8%. Credit cards outstanding grew ~27% a year CY21-25 to 11.6 crore.",
+  "mdr": "Merchant discount rate (MDR) has been zero on UPI and RuPay debit cards since Jan-2020; the government pays banks and apps an incentive instead (₹2,000 cr budgeted for FY27, ₹2,196 cr FY26 revised; Business Standard 1-Feb-2026). On 15-Sep-2026 NPCI announced a 0.4% MDR on merchant UPI payments above ₹2,000, capped at ₹300, from 15-Oct-2026; small merchants (up to ₹1 lakh a month on QR) are exempt and the split between banks, apps and aggregators was still to be settled (Business Today, Entrackr 15/16-Sep-2026). Card MDR is up to 0.9% on non-RuPay debit cards and typically 1.5-2.5% on credit cards.",
+  "competition": "In-store: Paytm (1.57 crore merchant device subscriptions; Q1FY27 revenue ₹2,448 cr, Paytm results 20-Jul-2026), PhonePe (47 mn merchants, ~92 lakh devices, DRHP Jan-2026), Razorpay (Ezetap), Mswipe, Innoviti, Worldline and bank acquirers. Online: Razorpay, PayU, Cashfree, Paytm. Pine Labs' niches: 70-75% of closed-loop card issuance and 90-95% of in-store credit-card EMI (Jefferies initiation, Dec-2025).",
+  "src": "RBI Payment System Report Dec-2025 (pub. 18-May-2026); Business Standard 1-Feb-2026; Business Today / Entrackr 15-16 Sep-2026; Paytm Q1FY27 release 20-Jul-2026; PhonePe DRHP coverage (YourStory Jan/Mar-2026)",
+  "published": "2026-09-16"
+ },
+ "ownership": {
+  "categories": {
+   "fii": 9.49,
+   "dii": 24.82,
+   "mf": 21.25,
+   "public": 65.69
+  },
+  "categoriesMar26": {
+   "fii": 4.8,
+   "dii": 11.81,
+   "mf": 8.88,
+   "public": 83.39
+  },
+  "trend": "After the six-month lock-in ended in May-2026, pre-IPO investors sold through block deals (Madison India, Alpha Wave, Actis in Jun-2026; Mastercard its whole 4.3% at ~₹188 on 22-Sep-2026) and domestic funds bought: DIIs rose from 11.8% (Mar-26) to 24.8% (Jun-26), mutual funds from 8.9% to 21.3%. \"Public\" in the pattern includes the foreign venture investors (Peak XV, Temasek's Macritchie, PayPal and others), as there is no promoter.",
+  "src": "BSE shareholding pattern Jun-2026 via Screener.in and Trendlyne; AR FY26 note 17(d); Business Today 22-Sep-2026",
+  "published": "2026-09-22"
+ },
+ "stockEvents": [
+  {
+   "date": "2025-11-14",
+   "event": "Listed at ₹221 issue price; first close ₹250.9"
+  },
+  {
+   "date": "2026-03-31",
+   "event": "Fell to ~₹156 as fintech and new-age stocks de-rated"
+  },
+  {
+   "date": "2026-05-13",
+   "event": "Pre-IPO lock-in ended; block sales followed; low ₹137.9 in May"
+  },
+  {
+   "date": "2026-07-29",
+   "event": "Fell up to 5.6% after Q1FY27 (profit −67% q/q)"
+  },
+  {
+   "date": "2026-09-16",
+   "event": "UPI MDR announced (15-Sep); stock fell ~7.7% the next day after a run-up"
+  },
+  {
+   "date": "2026-09-22",
+   "event": "Mastercard sold its 4.3% in a block (~₹188); stock +6%"
+  }
+ ],
+ "moat": "Pine Labs' edge is distribution and integration rather than a network effect: it is wired into large retailers' billing, brands' EMI schemes and banks' offer engines, so the terminal is a gateway to flow revenue (EMI subvention, offers, loyalty) that a QR sticker cannot earn. Qwikcilver gives it most of India's closed-loop gift-card issuance. Against that, the terminal itself is a commodity, UPI (free for most payments) dominates volume, and large competitors (Paytm, PhonePe) give devices away in the small-merchant market.",
+ "critiques": [
+  "Contribution margin fell from 77.9% to 72.3% in a year as low-margin prepaid distribution grew fastest; growth is getting cheaper to buy but less profitable.",
+  "UPI is 70%+ of Pine Labs' offline POS transactions and mostly carries no MDR; the new 0.4% fee above ₹2,000 is untested and the split with banks unsettled.",
+  "Heavy depreciation on owned devices and a ₹152 cr ESOP charge mean reported profit is far below the adjusted EBITDA brokers value.",
+  "Customer concentration: top-10 clients were ~29-31% of revenue (RHP); large enterprise and OMC contracts can be re-tendered.",
+  "Pre-IPO investors still own a large slice and have been selling in blocks since May-2026; the IPO priced below the 2022 private round."
+ ],
+ "gaps": [
+  "Segment revenue for FY23-FY24 and quarters before Q1FY26 not found in the documents read.",
+  "Tax cost of the Singapore-to-India flip not disclosed in sources read.",
+  "Full RHP auditor remarks (adverse opinions on restated FY23-25) not read; only the abridged prospectus summary.",
+  "Named holders at Jun-2026 not verified from the filing (Mar-26 holders from the AR used).",
+  "Methods for UBS, JPMorgan, Citi, Axis and Investec not disclosed in the coverage found; Axis target only from an aggregator; JPMorgan 18-Sep ₹190 single-source.",
+  "No dated consensus EPS on or before 30-Sep-2026 found.",
+  "Gross block and device count not disclosed; depreciation modelled on the engine's gross-block rate.",
+  "POS market share by acquirer: no reliable dated 2026 source."
+ ],
+ "conflicts": [
+  "JPMorgan: ₹190 Neutral on 18-Sep-2026 (Investing.com only) vs ₹145 on 30-Jul (aggregator); the median is ₹230 either way.",
+  "Citi's 29-Jul rating reported as \"Accumulate\" (Inc42), not a Citi rating; treated as Buy.",
+  "FY26 finance cost ₹83 cr (presentation p.20) vs ₹84 cr (p.23); exceptional items ₹3 cr vs ₹8 cr on the two pages.",
+  "Screener FY26 other income ₹133 cr vs the company's ₹84 cr (the company excludes liabilities written back)."
+ ]
+}

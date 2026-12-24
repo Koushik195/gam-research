@@ -1,0 +1,239 @@
+{
+ "asOf": "2026-11-03",
+ "_note": "GAM Research forecast drivers for Mindspace Business Parks REIT (consolidated, Rs crore). Engine used with a custom REIT method: segment port is the whole portfolio (revenue and EBITDA); segment dist is a memo line with no revenue or EBITDA whose driver is distributions to unitholders, built in MINDSPACE.ctx.js from EBITDA less cash tax, interest and minorities plus working-capital/other NDCF adjustments, and synced here (node tools/authoring/MINDSPACE.ctx.js --sync). The valuation is a one-part sum of the parts: Sep-28E distributions x P/DPU (1 / distribution yield). Profit is profit to unitholders: minorities are carried in the tax line (taxRate = tax + minorities as % of PBT). Payout = distributions / profit, so the model pays out the same cash it distributes.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "port",
+   "name": "Portfolio (rent, maintenance, facility management, power)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 3216,
+   "growth": [
+    26.5,
+    13,
+    11.4
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    76,
+    76.8,
+    77.2
+   ],
+   "hist": {
+    "driver": "portRev",
+    "revenue": "portRev",
+    "adjEbitda": "portEbitda"
+   },
+   "_why": "FY27E +23.8%: a full year of the two Chennai parks bought in Q1 (Commerzone Pallikaranai 2.6 msf; One Radial 2.6 msf) and the sponsor assets bought in Jan-2026, on top of Q1FY27 revenue of Rs946 cr (Screener; Rs3,784 cr annualised, with the Chennai parks in for only part of the quarter). FY28E +14.6% and FY29E +11.4%: 4.7 msf of FY27 deliveries leasing up, the 1.45 msf of vacant Chennai space filling (management: by Mar-2027) and leases re-priced at expiry (in-place rent Rs81 vs market Rs96.8 psf pm; Hyderabad 39.7% below market).",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "EBITDA margin 75.8% in FY26 and 75.5% in Q1FY27 (Screener). 75.5% in FY27E (the Chennai parks, 55% economically occupied, carry full costs), then 76.5% / 77% as occupancy rises from 90.7% committed towards management's ~97% and as the low-margin power and facility-management income shrinks in the mix.",
+   "_q2Why": "Q2FY27 (3-Nov-2026): revenue Rs1,006 cr (Screener; company Rs1,009.9 cr, +29.8% YoY), H1 Rs1,952 cr. H2 at Rs1,040 / 1,075 cr (3.2 msf of FY27 deliveries, like-to-like committed occupancy 96.1%, re-leasing spread 24% in Q2) gives FY27E Rs4,067 cr: growth 26.5% (was 23.8%). FY28E growth trimmed to 13.0% (was 14.6%) because more of the lease-up now lands in FY27; FY28E revenue is still 0.8% above our initiation. FY29E 11.4% unchanged.",
+   "_q2MarginWhy": "EBITDA margin 76.3% in Q2 (Screener), 75.9% in H1, above the 75.5% we had for FY27E. 76.0% / 76.8% / 77.2% (+50 / +30 / +20 bp): the Chennai parks fill (75.6% committed) faster than we assumed."
+  },
+  {
+   "key": "dist",
+   "name": "Distributions to unitholders (memo: no revenue, no EBITDA)",
+   "driverLabel": "Distributions",
+   "marginLabel": "EBITDA",
+   "base": 1516,
+   "growth": [
+    18.4357,
+    9.8487,
+    10.2972
+   ],
+   "revPct": [
+    0,
+    0,
+    0
+   ],
+   "marginPct": [
+    0,
+    0,
+    0
+   ],
+   "hist": {
+    "driver": "dist",
+    "revenue": "distZero",
+    "adjEbitda": "distZero"
+   },
+   "_why": "Built, not assumed: EBITDA less cash tax, interest and minorities' share plus NDCF working-capital and other adjustments (MINDSPACE.ctx.js). Distributions Rs1,790 / 2,001 / 2,185 cr; DPU Rs27.04 / 30.23 / 33.01 on 66.20 cr units. FY26 calibration: our bridge leaves Rs61.5 cr unexplained against Rs1,516 cr distributed (4%); Q1FY27 Rs-15.8 cr against Rs441.5 cr. Management distributes 96-97% of NDCF.",
+   "_revWhy": "Memo line: distributions are not revenue.",
+   "_marginWhy": "Memo line: no EBITDA.",
+   "_q2Why": "Rebuilt with the same bridge (MINDSPACE.ctx.js) on the revised EBITDA and interest: distributions Rs1,795 / 1,972 / 2,175 cr (was 1,790 / 2,001 / 2,185); DPU Rs27.12 / 29.79 / 32.86 on 66.20 cr units. Q2FY27 check: Screener EBITDA Rs768 cr x (1 - 12.5% + 11%) - Rs307 cr interest - ~Rs12 cr minorities = Rs438 cr vs Rs441.5 cr declared (1% gap). H1 Rs883 cr leaves Rs912 cr for H2 (Rs456 cr a quarter, +3% on Q2)."
+  }
+ ],
+ "reit": {
+  "cashTaxPct": [
+   12.5,
+   11.5,
+   11
+  ],
+  "wcAdjPct": [
+   11,
+   9,
+   7
+  ],
+  "minorities": [
+   50,
+   70,
+   90
+  ],
+  "units": 66.1993482,
+  "_why": "Cash tax 12.5% / 11.5% / 11% of EBITDA (13.8% in FY26, 12.5% in Q1FY27): SPVs move from the 35% bracket to 28.6% under the amended law (CFO, Q1FY27 call; not yet quantified, so we take only part). Working-capital and other NDCF adjustments 11% / 9% / 7% of EBITDA (12.1% in FY26 and 11.7% in Q1FY27 of Screener EBITDA, counting the gap between Screener and company EBITDA; tapered because not all of these items recur). Minorities Rs50 / 70 / 90 cr: 49% of One Radial's cash flow as it leases up. Units 66,19,93,482 (30-Jun-2026), held flat."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocWhy": "Nil.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  5300,
+  1700,
+  1600
+ ],
+ "_capexWhy": "FY27E Rs5,300 cr: the two Chennai acquisitions closed in Q1 (net debt rose Rs3,832 cr in the quarter after the May-2026 unit issue) plus about Rs1,700 cr of construction. FY28E-FY29E Rs1,700 / 1,600 cr: the balance of Rs5,415 cr of approved capex on 10.2 msf under construction and future (Q1FY27 presentation). No further acquisitions assumed.",
+ "depRateOnGrossBlock": 1.67,
+ "_depWhy": "Depreciation at 1.67% of gross block, the FY26 rate on average gross block (Rs479 cr on Rs28,652 cr, Screener): investment property depreciated over long lives.",
+ "otherTreasury": {
+  "base": -1620,
+  "label": "Minorities: Rs750 cr at book (Mar-2026) + our estimate of 49% of One Radial equity (Rs870 cr), treated like debt"
+ },
+ "_otherTreasuryWhy": "Minorities treated as debt in the DCF: Rs750 cr at book (Mar-2026) plus our estimate of 49% of One Radial's equity, Rs870 cr (49% x (Rs3,000 cr price for 100% - Rs1,223 cr Radial debt)); the price split was not disclosed.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Zero: the REIT is in net debt; interest on deposits is in otherIncome.",
+ "otherIncome": [
+  100,
+  90,
+  90
+ ],
+ "_otherIncomeWhy": "Interest on deposits and investments; Rs50 cr in FY26 net of fair-value items. Rs100 / 90 / 90 cr on lower cash after the acquisitions.",
+ "interest": [
+  1200,
+  1400,
+  1530
+ ],
+ "_interestWhy": "Gross debt Rs17,644 cr at 7.42% (Jun-2026) is Rs1,309 cr a year; less interest capitalised on construction (CFO: about half the year on assets delivered) gives Rs1,120 cr in FY27E (Q1FY27 Rs256 cr). Rs1,330 / 1,480 cr as construction is funded with debt and capitalisation stops; cost held at 7.4-7.5% (58% of debt matures FY27-FY29).",
+ "taxRate": [
+  16,
+  35,
+  34
+ ],
+ "_taxWhy": "Tax plus minorities as % of PBT (Screener profit for EPS is after minorities): 44% in FY26. 38% / 35% / 34% as SPVs move to the 28.6% regime and deferred tax on fair-value items settles. Profit matters here only for the payout line.",
+ "payout": [
+  149.3,
+  189.42,
+  176.51
+ ],
+ "_payoutWhy": "Payout = our distributions / profit to unitholders (202.6% / 188.9% / 176.5%), so the model's cash dividends equal the distributions we forecast. REITs distribute cash flow, not profit: depreciation is not deducted from NDCF.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.5,
+  "terminalGrowth": 4.5,
+  "years": 10,
+  "fadeGrowthTo": 5.5,
+  "fadeMarginTo": 78,
+  "fadeCapexPctTo": 12,
+  "depPctOfSales": 13,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts free cash flow to the firm at one rate, so we set it to Mindspace's WACC: cost of equity 11.3% (beta 0.8, the bottom of the house 0.8-1.1 range: contracted rent from multinational tenants), post-tax cost of debt 5.6% (7.42% less tax at the SPVs), net debt 32% of enterprise value at 30-Sep-2026 (Rs15,405 cr net debt; Rs33,143 cr market value). WACC = 0.68 x 11.3% + 0.32 x 5.6% = 9.5%, so beta 0.5 gives 6.5% + 0.5 x 6% = 9.5%. As for EMBASSY.",
+  "_tgWhy": "Contracted escalations and India's nominal growth support rents; older buildings need refurbishment: 4.5% nominal, as for Embassy.",
+  "_fadeGrowthWhy": "Revenue growth fades to 5.5% by year 10: escalations plus some new space on land already owned.",
+  "_fadeCapexWhy": "Capex falls to 12% of revenue once the current pipeline is built."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "Occupancy reaches 97% by Mar-2027, Hyderabad leases re-price towards Rs120-130 psf pm and the tax change lifts NDCF: distributions grow 3 points a year faster and units trade at 17.5x DPU (the 75th percentile of their own history, adjusted for the REIT set).",
+   "fadeMarginTo": 79,
+   "segments": {
+    "port": {
+     "growthDelta": 2,
+     "marginDelta": 0.5
+    },
+    "dist": {
+     "growthDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "Chennai lease-up slips, rates rise on the 58% of debt that matures in three years and technology tenants (36% of rent) shed space: distributions grow 4 points a year slower and units trade at 15.5x DPU (the 25th percentile, adjusted).",
+   "fadeMarginTo": 76,
+   "segments": {
+    "port": {
+     "growthDelta": -3,
+     "marginDelta": -1
+    },
+    "dist": {
+     "growthDelta": -4
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 5,
+  "parts": [
+   {
+    "name": "Distributions to unitholders, Sep-28E",
+    "seg": "dist",
+    "field": "driver",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E distributions (Â½ FY28E + Â½ FY29E) Ã— P/DPU",
+    "multiple": {
+     "base": 16,
+     "bull": 17.5,
+     "bear": 15.5
+    },
+    "note": "16x = own one-year-forward P/DPU median since 1-Apr-2021 (15.60x, 288 weekly points, DPU before the Rs0.77 FY25 tax refund) x (1 + 2.1%), the median move of Embassy -0.2% and Brookfield 4.4% (trailing P/DPU at 30-Sep-2026 against five-year median), rounded to the half-turn. Bull 17.5x and bear 15.5x: 75th and 25th percentiles x the same move."
+   }
+  ],
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "P/DPU (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Unitholders own a distribution stream: price per unit of distribution is how REITs are bought, sold and compared. Sep-28E = half FY28E + half FY29E."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Cross-check only: free cash flow to the firm at a 9.5% WACC. Not blended into the target."
+    }
+   ]
+  }
+ },
+ "_q2InterestWhy": "Q2 finance cost Rs307 cr (Q1 Rs256 cr): gross debt Rs18,400 cr at 7.43% (Rs1,100 cr NCDs at 7.52% in Q2) with less interest capitalised. H1 Rs563 cr; H2 at ~Rs318 cr a quarter gives Rs1,200 cr in FY27E (was Rs1,120 cr). FY28E/FY29E Rs1,400 / 1,530 cr (was 1,330 / 1,480): the 3.2 msf delivered in H2FY27 stops capitalisation sooner.",
+ "_q2TaxWhy": "Q2 tax was a net credit (Screener tax -37% of PBT, Rs479 cr profit to unitholders): deferred tax written back as SPVs move to the new regime. H1 tax is negative; H2 at ~35% gives ~16% for FY27E (was 38%). Book tax only; cash tax, which drives distributions, is unchanged at 12.5% of EBITDA. Profit matters here only for the payout line.",
+ "_q2PayoutWhy": "Payout re-synced to distributions / profit (149.3% / 189.4% / 176.5%): FY27E profit is higher on the Q2 deferred-tax credit, which is not cash."
+}

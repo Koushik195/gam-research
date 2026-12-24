@@ -1,0 +1,207 @@
+{
+ "asOf": "2026-11-02",
+ "type": "lender",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "_note": "Bank of Baroda (consolidated: the bank + IndiaFirst Life 64.9%, BOBCARD, Baroda BNP Paribas AMC 50.1%, BOB Capital Markets, Nainital Bank, overseas subsidiaries; India Infradebt and RRBs as associates) on the lender engine, as of 30-Sep-2026 on a Q1FY27 basis. No bank layout in the engine: 'AUM' = consolidated net advances; Screener 'Revenue' = interest earned (loans + investments + inter-bank), so 'yield on AUM' = interest earned ÷ average advances; funding = deposits + borrowings (balancing item); Screener 'Other Income' (fees, treasury, recoveries) is forecast in otherIncome, not feeIncome. Mapping note at the top of tools/authoring/FEDERALBNK.ctx.js (used for the PSU set too, SBIN.ctx.js). Sources: consolidated pages of the Q4FY22, Q4FY24, Q4FY26 and Q1FY27 presentations to analysts, Q1FY27 analyst-meet transcript (24-Jul-2026), broker notes (25-28 Jul-2026).",
+ "history": {
+  "_why": "aum = consolidated loans & advances at March (consolidated balance sheet in the analyst decks: Q4FY22 for FY21-FY22, Q4FY24 p.36 for FY23-FY24, Q4FY26 p.45 for FY25-FY26). provisions = consolidated 'Provisions' (provisions and contingencies excluding tax: operating profit − provisions = PBT on the same page).",
+  "aum": {
+   "FY21": 723242,
+   "FY22": 797281,
+   "FY23": 963652,
+   "FY24": 1088983,
+   "FY25": 1237240,
+   "FY26": 1440458
+  },
+  "provisions": {
+   "FY21": 16876,
+   "FY22": 14118,
+   "FY23": 9627,
+   "FY24": 11743,
+   "FY25": 10280,
+   "FY26": 11303
+  },
+  "src": {
+   "FY25-FY26": "Q4FY26 presentation to analysts p.45 (consolidated)",
+   "FY23-FY24": "Q4FY24 presentation to analysts p.36 (consolidated)",
+   "FY21-FY22": "Q4FY22 presentation to analysts (consolidated)"
+  },
+  "feeIncome": {
+   "FY16": 0,
+   "FY17": 0,
+   "FY18": 0,
+   "FY19": 0,
+   "FY20": 0,
+   "FY21": 0,
+   "FY22": 0,
+   "FY23": 0,
+   "FY24": 0,
+   "FY25": 0,
+   "FY26": 0
+  },
+  "_feeIncomeWhy": "Zero by design: a bank's fees sit in Screener Other Income (forecast in otherIncome), so Screener Revenue = interest earned."
+ },
+ "aumGrowth": [
+  15,
+  13,
+  13
+ ],
+ "_aumGrowthWhy": "Guidance 12-14% for FY27 (kept on 24-Jul-2026 despite 17.4% YoY global growth at Jun-2026; consolidated advances −0.9% QoQ as corporate loans were cut 6.5%). FY26 consolidated advances +16.4%, FY22-FY26 CAGR 15.9%. We take the top of the guided range for FY27E and 13% after (deposits guided at 10-12%, domestic CD ratio already 83% vs an 84-86% ceiling).",
+ "yieldOnAum": [
+  9.8,
+  9.7,
+  9.7
+ ],
+ "_yieldOnAumWhy": "Interest earned ÷ average consolidated advances: 10.03% FY26 (₹1,34,298 cr), 9.79% annualised in Q1FY27 (₹35,115 cr). Standalone yield on advances fell from 8.09% (Q1FY26) to 7.37% (Q1FY27) as repo-linked loans repriced after the 2025 cuts; the bank is exiting low-yield corporate loans. We take 9.70% in FY27E and 9.60% after as the floating book finishes repricing.",
+ "costOfFunds": [
+  4.67,
+  4.63,
+  4.63
+ ],
+ "_costOfFundsWhy": "Interest expended ÷ average (deposits + borrowings), consolidated: 4.71% FY26 (₹81,860 cr), 4.63% annualised in Q1FY27. Standalone cost of deposits fell from 5.05% to 4.66% in a year and 12bp QoQ; term deposits still repricing down, but bulk deposits (+37% YoY) and a falling CASA ratio (37.7%) limit the gain. We take 4.62% FY27E and 4.55% after.",
+ "opexPct": [
+  2.71,
+  2.66,
+  2.62
+ ],
+ "_opexPctWhy": "Operating expenses incl. depreciation ÷ average advances, consolidated: 2.89% FY26 (₹38,717 cr), 2.63% annualised in Q1FY27 (₹9,433 cr; Q1 carries lower employee provisions). Opex grew 5.4% in FY26 against 16% loan growth; IT spend >₹4,000 cr a year. We let opex grow ~9-11% a year.",
+ "creditCost": [
+  0.68,
+  0.88,
+  0.88
+ ],
+ "_creditCostWhy": "Consolidated provisions (all heads, excl. tax and the NMC exceptional) ÷ average advances: 0.77% FY25, 0.84% FY26, 0.75% annualised in Q1FY27. Guidance: credit cost below 0.6% (standalone NPA definition; 0.29% in Q1FY27), slippage 1.0-1.25%. ECL from FY28: management expects the run-rate credit cost to rise 15-20bp; PL adds ~12bp to FY28E. We add 13bp from FY28E.",
+ "taxRate": [
+  25.2,
+  25.2,
+  25.2
+ ],
+ "_taxRateWhy": "Statutory 25.17%; FY26 consolidated effective 21.9% (₹5,468 cr on ₹24,945 cr), Q1FY27 28.7% on the exceptional-depressed base. The NMC settlement was tax-deductible (₹5,680 cr pre-tax, ₹4,250 cr after tax).",
+ "payout": [
+  22,
+  22,
+  22
+ ],
+ "_payoutWhy": "FY26 dividend ₹8.50 a share on standalone EPS ₹38.7 (22%); FY25 ₹8.35 on ₹37.9 (22%). PSU banks pay ~20-25%; capital needs (ECL, growth) argue against more.",
+ "otherIncome": [
+  20600,
+  26620,
+  29010
+ ],
+ "_otherIncomeWhy": "Screener 'Other Income' for the bank = fees, commissions, forex, treasury gains, recoveries from written-off accounts, dividends and subsidiaries' insurance and fee income; Screener also nets exceptional items into it (Q1FY27 ₹522 cr = ₹6,202 cr non-interest income − ₹5,680 cr NMC settlement). Consolidated non-interest income ₹24,080 cr FY25, ₹22,527 cr FY26, ₹6,202 cr Q1FY27 (+12% YoY consolidated; standalone fees −20%, treasury −60%, recoveries from written-off accounts +59%). FY27E = ₹23,580 cr (+5%) less the ₹5,680 cr NMC exceptional, FY28E +8%, FY29E +9% (fees were cut to win large loans: PL, 25-Jul-2026). Each year also carries ~₹1,050-1,250 cr pre-tax-equivalent for the share of associates' profit (₹593 cr FY26, ₹267 cr Q1FY27; RRBs and India Infradebt), which Screener adds below tax and the engine has no line for.",
+ "capitalRaise": [
+  0,
+  0,
+  0
+ ],
+ "_capitalRaiseWhy": "No equity issue since 2021 (paid-up capital ₹1,036 cr Mar-2021 to Jun-2026). Management plans ₹8,500 cr of equity 'over a medium term outlook... up to March 2028' but says there is no immediate requirement (24-Jul-2026); the street does not model it in the notes we saw. Shown as a sensitivity, not in the base.",
+ "newShares": [
+  0,
+  0,
+  0
+ ],
+ "valuation": {
+  "rf": 6.5,
+  "beta": 1.1,
+  "erp": 6,
+  "g": 8,
+  "sustainableRoe": 13,
+  "terminalGrowth": 6,
+  "years": 15,
+  "fadeYears": 8,
+  "payoutTo": 30,
+  "rollForwardMonths": 6,
+  "_why": "Ke = 6.5% + 1.1 × 6% = 13.1% (house rf and ERP; beta 1.1 for a government-controlled bank with policy-lending, wage and pension risks). sustainableRoe 13%: consolidated ROE on Screener book was 15.1-16.7% in FY23-FY25 and 12.7% in FY26; we forecast 10-12% for FY27-29E (NMC settlement, ECL credit cost); management guides 15-16% (standalone, on its lower book definition). 13% sits between. g = 8% long-run book growth. Residual income fades ROE to 13% over 8 years, payout rising to 30%, 6% terminal growth.",
+  "blend": {
+   "round": 5,
+   "methods": [
+    {
+     "key": "pb",
+     "name": "P/B",
+     "method": "pb",
+     "role": "primary",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 0.7,
+      "bull": 0.8,
+      "bear": 0.7
+     },
+     "why": "The street's method (P/ABV of FY28E / Mar-28E adjusted book: Motilal Oswal, Prabhudas Lilladher and Anand Rathi all 0.9x, on the bank's own standalone book definition). 0.7x = own one-year-forward P/B median since Apr-2021 (0.69x on consolidated Screener book; no share issue in the window) × the PSU-bank set's P/B move vs own medians (+3.8%: SBIN, PNB, CANBK, UNIONBANK, INDIANB, BANKINDIA, IOB, MAHABANK, IDBI, J&KBANK; Bank of Baroda excluded as self; CENTRALBK, UCOBANK excluded as distorted per SBIN.psuset.js) = 0.72x, rounded to 0.05x. Bull 0.8x = own upper quartile (0.77x) × the same move; bear 0.7x = own median, no re-rating."
+    },
+    {
+     "key": "jpb",
+     "name": "Justified P/B",
+     "method": "jpb",
+     "role": "cross-check",
+     "year": "Sep-27E",
+     "roll": [
+      "FY27E",
+      "FY28E",
+      0.5
+     ],
+     "why": "(ROE − g) ÷ (Ke − g) on book at the 12-month target date."
+    },
+    {
+     "key": "ri",
+     "name": "Residual income",
+     "method": "ri",
+     "role": "cross-check",
+     "why": "Book plus the present value of profit above the cost of equity, ROE fading to 14%, rolled forward 6 months."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 5,
+      "bull": 6,
+      "bear": 3.5
+     },
+     "why": "Cross-check only. 5x = own forward P/E median since Apr-2021 (5.4x) × the set's P/E move vs own medians (-9.3%). Bull = upper quartile (6.6x) × move; bear = lower quartile (3.7x) × move (the move is negative, so the median alone would sit above the base)."
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "aumGrowthDelta": 2,
+   "yieldDelta": 0.1,
+   "opexDelta": -0.05,
+   "creditCostDelta": -0.15,
+   "sustainableRoe": 14.5,
+   "narrative": "Loan growth stays at Q1's 16-17% pace (+2 points), the exit from low-yield corporate loans lifts yields 10bp, credit cost stays near FY27's level despite ECL (−15bp), fees recover; long-run ROE 14.5%."
+  },
+  "bear": {
+   "label": "Bear",
+   "aumGrowthDelta": -3,
+   "yieldDelta": -0.15,
+   "cofDelta": 0.1,
+   "creditCostDelta": 0.3,
+   "sustainableRoe": 11,
+   "narrative": "Deposit competition (bulk deposits +37%) lifts funding costs 10bp while yields fall 15bp, growth slows to 10-11%, ECL and a corporate cycle lift credit cost ~30bp; long-run ROE 11%."
+  }
+ },
+ "_q2AumGrowthWhy": "Q2FY27 (30-Oct-2026): consolidated advances ₹15,24,547 cr, +5.8% in H1 (+18.3% YoY global gross, incl. ~₹60,500 cr of loans self-leveraged against BOB Legend FCNR(B) deposits); guidance raised to 13-15% (from 12-14%), deposits 11-13%; MSME and mid-corporate demand \"strong for December and also for March\". FY27E raised to the top of the new range; FY28-29E unchanged.",
+ "_q2YieldWhy": "H1FY27 interest earned ÷ average consolidated advances = 9.73% annualised (Q2 9.9%). RBI raised the repo on 5-Oct-2026: 38% of the book is repo-linked and reset 25bp higher, and sub-MCLR corporate loans were repriced (MD & CEO, 30-Oct-2026). +10bp FY27E, +10bp FY28-29E.",
+ "_q2CofWhy": "Cost of deposits rose to 4.91% (Q1 4.87%) and will follow the rate cycle with a lag; FCNR(B) money is low-cost in rupee terms after the swap but bulk deposits re-price. +5bp FY27E, +8bp FY28-29E, leaving NIM modestly up, in line with management's \"upward bias\" within 2.75-2.95%.",
+ "_q2OpexWhy": "H1 consolidated opex ₹19,883 cr (Q2 ₹10,450 cr, +7.2% YoY); the rupee opex path is unchanged, so the ratio falls with the faster loan growth.",
+ "_q2CreditWhy": "H1 consolidated provisions ₹6,104 cr incl. ~₹1,600 cr prudential/contingency provisions made from the NSE gain (standalone credit cost 0.55% reported, 0.18% before them); slippage 0.69%, SMA-1/2 0.06%. FY27E lowered to the H1 run-rate plus normal H2 (~₹10,600 cr). FY28-29E unchanged: ECL adds 20-25bp net (management), partly covered by the ~₹2,500 cr floating and the new prudential buffer.",
+ "_q2OtherIncomeWhy": "Q2 Screener other income ₹8,763 cr includes ~₹3,680 cr from the NSE stake (₹1,349 cr realised plus revaluation; operating profit ex-NSE ₹7,749 cr standalone). FY27E = H1 ₹9,285 cr (net of the Q1 NMC exceptional) + associates (H1 ₹420 cr) + H2 at the Q2 core run-rate (~₹5,300 cr a quarter plus associates). FY28-29E unchanged: the core run-rate supports them."
+}

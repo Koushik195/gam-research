@@ -1,0 +1,43 @@
+{
+ "symbol": "CREDITACC",
+ "asOf": "2026-09-30",
+ "_note": "AUM by product (₹ crore). GL = group loans (income-generation loans + other life-cycle loans to group borrowers); RF = retail finance (individual business loans + other life-cycle loans, secured business loans, affordable housing loans, two-wheeler loans). Annual FY24-FY25 from the Q4FY25 presentation p27 (GL = total less RF); FY26 and quarters from the Q1FY27 presentation p41. States from the Q1FY27 presentation p6 and the Q4FY25 presentation p13.",
+ "lines": [
+  { "key": "igl", "name": "Income-generation group loans" },
+  { "key": "oll", "name": "Other life-cycle group loans" },
+  { "key": "ibl", "name": "Individual business loans (+ other life-cycle)" },
+  { "key": "sbl", "name": "Secured business loans" },
+  { "key": "ahl", "name": "Affordable housing loans" },
+  { "key": "tw", "name": "Two-wheeler loans" }
+ ],
+ "annual": [
+  { "fy": "FY24", "gl": 26006, "rf": 708, "total": 26714, "src": "q4fy25ppt p27" },
+  { "fy": "FY25", "gl": 24405, "rf": 1543, "total": 25948, "src": "q4fy25ppt p27" },
+  { "fy": "FY26", "gl": 24227, "rf": 5362, "total": 29590, "igl": 22557, "oll": 1670, "ibl": 4816, "sbl": 287, "ahl": 244, "tw": 15, "src": "q1ppt p41" }
+ ],
+ "quarterly": [
+  { "q": "Q1FY26", "gl": 24272, "rf": 1784, "total": 26055, "igl": 23113, "oll": 1159, "ibl": 1386, "sbl": 250, "ahl": 134, "tw": 14 },
+  { "q": "Q2FY26", "gl": 23035, "rf": 2869, "total": 25904, "igl": 22079, "oll": 956, "ibl": 2437, "sbl": 256, "ahl": 164, "tw": 12 },
+  { "q": "Q3FY26", "gl": 22826, "rf": 3740, "total": 26566, "igl": 21837, "oll": 989, "ibl": 3259, "sbl": 267, "ahl": 200, "tw": 14 },
+  { "q": "Q4FY26", "gl": 24227, "rf": 5362, "total": 29590, "igl": 22557, "oll": 1670, "ibl": 4816, "sbl": 287, "ahl": 244, "tw": 15 },
+  { "q": "Q1FY27", "gl": 24061, "rf": 6258, "total": 30319, "igl": 21751, "oll": 2310, "ibl": 5669, "sbl": 296, "ahl": 272, "tw": 20 }
+ ],
+ "ticket": { "_note": "Average outstanding per borrower (₹ '000), q1ppt p41", "head": ["Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"], "gl": [54.5, 55.5, 57.1, 62.3, 62.6], "rf": [162.6, 99.6, 92.9, 101.8, 103.3], "total": [57.1, 58.3, 60.4, 67.0, 68.1] },
+ "states": {
+  "_note": "Share of AUM and PAR (Jun-2026): q1ppt p6. Karnataka share at Mar-2025: q4fy25ppt p13.",
+  "head": ["State", "AUM share Jun-26", "PAR 0-90 Jun-26", "PAR 90+ Jun-26", "PAR 90+ Mar-26"],
+  "rows": [["Karnataka", 29.3, 0.7, 1.6, 2.8], ["Maharashtra", 21.7, 0.7, 1.3, 2.0], ["Tamil Nadu", 17.5, 0.8, 1.4, 2.0], ["Madhya Pradesh", 8.4, 1.0, 1.9, 2.7], ["Bihar", 4.9, 0.9, 2.1, 3.3], ["Others", 18.2, 0.6, 1.1, 1.7], ["Total", 100, 0.7, 1.5, 2.3]],
+  "karnatakaMar25": 31.1
+ },
+ "creditCostBridge": {
+  "_note": "₹ crore; q1ppt p9. Credit cost = new ECL provisions + write-off impact (write-off less ECL reversed).",
+  "head": ["Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"],
+  "newPar": [268.7, 222.0, 123.0, 101.5], "eclRate": [45.3, 36.9, 94.5, 0], "writeOffImpact": [211.7, 83.7, 117.9, 111.0], "total": [525.7, 342.6, 335.3, 212.5], "writeOff": [682.9, 258.9, 334.3, 364.0], "eclPct": [4.06, 4.26, 3.81, 3.20]
+ },
+ "stages": { "_note": "Q1FY27, q1ppt p9 (EAD ₹ cr)", "s1": { "ead": 29366.2, "pct": 97.5, "ecl": 1.63 }, "s2": { "ead": 99.8, "pct": 0.3, "ecl": 57.4 }, "s3": { "ead": 655.6, "pct": 2.2, "ecl": 65.4 }, "total": { "ead": 30121.7, "ecl": 3.20 } },
+ "vintage": { "_note": "AUM by borrower vintage with the company, q1ppt p10", "head": ["Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"], "lt3": [55, 53, 51, 49, 48], "y3to6": [20, 20, 20, 22, 24], "gt6": [25, 27, 28, 29, 28] },
+ "kpiBlocks": [
+  { "title": "AUM by product (₹ crore)", "head": ["Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"], "rows": [["Group loans", 24272, 23035, 22826, 24227, 24061], ["Retail finance", 1784, 2869, 3740, 5362, 6258], ["Total AUM", 26055, 25904, 26566, 29590, 30319]] },
+  { "title": "Asset quality (%)", "head": ["Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"], "rows": [["GNPA", 4.70, 3.65, 4.04, 3.17, 2.18], ["NNPA", 1.78, 1.26, 1.36, 1.12, 0.76], ["ECL provision", 4.62, 4.06, 4.26, 3.81, 3.20]] }
+ ]
+}

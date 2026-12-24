@@ -1,0 +1,286 @@
+{
+ "asOf": "2026-11-03",
+ "_note": "GAM Research forecast drivers for Trident (consolidated, Rs crore). One consolidated segment, built from the four reported segments in `lineBuild` (gross segment revenue less inter-segment yarn sales); TRIDENT.val.js syncs the build into the segment growth and TRIDENT.ctx.js checks it against the model. EBITDA is operating profit before other income (Screener basis; the company's EBITDA adds other income of Rs60-75 cr). No minorities. Valued on EV/EBITDA on Sep-28E less net debt (incl. leases, with the TGCL stake at book) at Sep-27E.",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "segments": [
+  {
+   "key": "consol",
+   "name": "Textiles and paper (consolidated)",
+   "driverLabel": "Revenue",
+   "marginLabel": "EBITDA",
+   "base": 6701,
+   "growth": [
+    2.4261,
+    7.1408,
+    5.9389
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    16.3,
+    15,
+    15
+   ],
+   "hist": {
+    "driver": "sales",
+    "revenue": "sales",
+    "adjEbitda": "screenerEbitda"
+   },
+   "_why": "Revenue = the segment build in lineBuild (filled by TRIDENT.val.js).",
+   "_marginWhy": "Operating margin before other income (Screener): 21.7% (FY22), 15.0% (FY23), 13.8% (FY24), 12.8% (FY25), 13.0% (FY26) and 16.8% in Q1FY27 (8.6% at the trough in Q3FY26). Q1 was lifted by yarn: yarn EBIT margin 15.3% against 6.1% in FY26, which Crisil (25-Aug-2026) puts down to better realisations and a 'large inventory benefit'; towel EBIT margin was only 5.3%. Crisil expects 15-16% for FY27, CARE (7-Sep-2026) ~14-15% in the medium term, MOFSL 14.0% / 14.5% for FY27-28E, JM Financial 13.1% / 13.3%. FY27E 14.5% = Q1 at 16.8% and ~13.8% for the other three quarters; FY28E 14.5% (yarn spread back to normal, bed-linen utilisation up from 47%); FY29E 14.8%. All well below the 18-22% of FY17-FY22.",
+   "_q2MarginWhy": "Operating margin before other income (Screener basis): Q2FY27 18.25% (Q1 16.8%, Q2FY26 12.0%), H1 17.5%; company-basis EBITDA incl. other income 19.4%. The quarter was carried by yarn (segment EBIT margin 18.8%, Q2FY26 5.1%) while towels earned 5.7% and paper 11.9% (Q1 17.6%). FY27E 14.5% -> 16.3% = H1 at 17.5% and ~15.0% in H2 as the yarn spread narrows in the new cotton season. FY28E 14.5% -> 15.0%, FY29E 14.8% -> 15.0%: the lower cost base (employee and other costs flat or down YoY) stays; yarn returns towards normal. FY27E is above Crisil's 15-16% (Aug-2026) after H1; all years stay below the 18-22% of FY17-FY22."
+  }
+ ],
+ "lineBuild": {
+  "_why": "Gross segment revenue as reported (NSE integrated filings; FY26: yarn Rs3,524 cr, towel Rs2,585 cr, bedsheets Rs987 cr, paper and chemicals Rs1,040 cr, inter-segment Rs1,435 cr). Inter-segment sales are yarn sold to the towel and bedsheet units: 40.7% of yarn revenue in FY26 and 42.6% in Q1FY27; we hold 41%.",
+  "interPctOfYarn": [
+   44,
+   43,
+   43
+  ],
+  "lines": [
+   {
+    "key": "yarn",
+    "name": "Yarn (incl. sales to own units)",
+    "fy26": 3524.4,
+    "growth": [
+     8,
+     5,
+     4
+    ],
+    "_why": "FY26 -2.5%; Q1FY27 +5.8% YoY on better realisations. Spinning runs near capacity (CARE: utilisation healthy), so growth is price and mix plus the pull from more towels and sheets. MOFSL has 6% a year over FY26-28.",
+    "_q2Why": "FY27E 6% -> 8%. H1FY27 yarn revenue Rs1,973 cr, +8.1% YoY (Q2 Rs1,019 cr, +10.3% YoY, +6.8% QoQ; 2-Nov-2026 results filing (consolidated segment revenue)). H2 at +8% on H2FY26's Rs1,699 cr. FY28-29E unchanged: Budhni runs at 94% (Reg 30 disclosure, 2-Nov-2026) and the new spindles are outside our numbers."
+   },
+   {
+    "key": "towel",
+    "name": "Towels (bath linen)",
+    "fy26": 2584.5,
+    "growth": [
+     -7,
+     6,
+     6
+    ],
+    "_why": "FY26 -1.9% under the 50% US duty; Q1FY27 +1.3% YoY (Rs639 cr). The base is low for the rest of the year (Q3-Q4 FY26 Rs621 cr and Rs601 cr). Utilisation was 63% in FY26 (CARE), so volume is not capped. The duty has been 10% since February 2026. MOFSL assumes 16% a year for home textiles; we assume about half of that until orders show it.",
+    "_q2Why": "FY27E +8% -> -7%; FY28-29E 9%/8% -> 6%/6%. Towels fell to Rs571 cr in Q2 (-21.1% YoY, -10.6% QoQ), the lowest of the last six quarters; H1 Rs1,209 cr, -11.2% YoY (2-Nov-2026 results filing (consolidated segment revenue)). H2 assumed ~2% below H2FY26 (Rs1,222 cr). No call was held, so the company has not explained the fall; we assume a slower recovery."
+   },
+   {
+    "key": "bed",
+    "name": "Bed sheets (bed linen)",
+    "fy26": 987.3,
+    "growth": [
+     20,
+     12,
+     10
+    ],
+    "_why": "FY26 -26% (Rs1,339 cr to Rs987 cr): the US duty and a slow ramp of the expanded plant; utilisation 47% (CARE). Q1FY27 -2% YoY at Rs303 cr, but Q2-Q4 FY26 averaged Rs226 cr a quarter, so holding Rs280-290 cr a quarter gives +15%. Even FY29E (Rs1,399 cr) is only 4% above FY25.",
+    "_q2Why": "FY27E +15% -> +20%. Bed sheets Rs311 cr in Q2 (+19.2% YoY, +2.8% QoQ); H1 Rs614 cr, +7.6% YoY on a high Q1FY26 base (2-Nov-2026 results filing (consolidated segment revenue)). H2 at ~Rs285 cr a quarter, below the Q1-Q2 run-rate, against Rs208 cr a quarter in H2FY26. Loom utilisation 58% (Reg 30 disclosure)."
+   },
+   {
+    "key": "paper",
+    "name": "Paper and chemicals",
+    "fy26": 1039.7,
+    "growth": [
+     10,
+     5,
+     5
+    ],
+    "_why": "FY26 +2.9%; Q1FY27 +14.5% YoY (Rs297 cr, the same as Q4FY26). The mill is full (175,000 tonnes a year), so growth is price and mix. Realisations are under pressure (CARE). MOFSL has 7% a year in one place and 2% in another.",
+    "_q2Why": "FY27E +8% -> +10%. Paper and chemicals Rs288 cr in Q2 (+16.6% YoY, -3.2% QoQ); H1 Rs585 cr, +15.5% YoY (2-Nov-2026 results filing (consolidated segment revenue)). H2 held near H2FY26 (+5%) because Q2 segment EBIT margin fell to 11.9% (Q1 17.6%): realisations are weak. Mill utilisation 81% (Reg 30)."
+   }
+  ],
+  "revenue": [
+   6864,
+   7354,
+   7790
+  ],
+  "_q2InterWhy": "Inter-segment sales (yarn to own towel and sheet units) were 46.1% of yarn revenue in Q2FY27 and 44.4% in H1 (40.7% in FY26): 44% for FY27E, 43% after (was 41%)."
+ },
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "None",
+ "_unallocWhy": "Not used: the segment is the whole company on Screener's basis.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  200,
+  200,
+  200
+ ],
+ "_capexWhy": "FY26 capex Rs316 cr and FY25 Rs230 cr (cash-flow statements). CARE (7-Sep-2026): 'no major capex plans in the near term' and routine capex of ~Rs150-200 cr a year; Crisil (25-Aug-2026) says the same. We use the top of that range. A large expansion would be on top of this and is a named risk in both rating notes.",
+ "depRateOnGrossBlock": 3.45,
+ "_depWhy": "Depreciation fell from Rs366 cr (FY25) to Rs317 cr (FY26) and ran at Rs70 cr in Q1FY27 (Rs281 cr a year). The rate is set so that FY27E is about Rs283 cr, rising with Rs200 cr of capex a year.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "A net borrower on Screener's basis (borrowings incl. leases Rs1,829 cr against cash Rs633 cr and the Rs258 cr TGCL stake at Mar-26); other income is built directly.",
+ "otherIncome": [
+  75,
+  76,
+  85
+ ],
+ "_otherIncomeWhy": "FY26: other income Rs74.1 cr (interest income Rs56.2 cr on ~Rs790 cr of cash and deposits, ~7%; the rest insurance claims, asset-sale gains and sundry items) plus Rs7.9 cr share of TGCL's profit = Rs82 cr on Screener. FY25 Rs60 cr. Q1FY27 Rs16.6 cr (other income Rs16.4 cr + associate Rs0.2 cr). FY27E Rs70 cr = Q1 plus ~Rs17.8 cr a quarter; FY28E Rs76 cr and FY29E Rs85 cr as cash builds (interest ~Rs58-68 cr, TGCL ~Rs5-8 cr, other ~Rs9 cr).",
+ "interest": [
+  118,
+  105,
+  95
+ ],
+ "_interestLabel": "Finance cost",
+ "_interestWhy": "Rs130 cr (FY25), Rs114 cr (FY26, after Rs48.5 cr of interest subsidy), Rs30 cr in Q1FY27, on gross debt of ~Rs1,800 cr. Repayments are Rs140-200 cr a year (CARE); we assume working-capital debt falls with free cash flow.",
+ "taxRate": [
+  26,
+  25.5,
+  25.5
+ ],
+ "_taxWhy": "Tax was 27.5% of PBT in FY26 and 26.9% in Q1FY27 (21.9% in FY25, helped by adjustments). The statutory rate is 25.2%; we allow a little above it.",
+ "payout": [
+  43,
+  45,
+  45
+ ],
+ "_payoutWhy": "An interim dividend of Rs0.50 a share for FY27 (Rs255 cr) was declared with the FY26 results on 19-May-2026 and has been paid: 48% of FY27E profit. FY26 was also Rs0.50 (68% of profit); FY22-FY25 Rs0.36 a share (22-52%). We hold Rs0.50-0.55 a share, about 45%. MOFSL assumes 49%.",
+ "dcf": {
+  "rf": 6.5,
+  "erp": 6,
+  "beta": 0.97,
+  "terminalGrowth": 5,
+  "years": 10,
+  "fadeGrowthTo": 6,
+  "fadeMarginTo": 14,
+  "fadeCapexPctTo": 3.5,
+  "depPctOfSales": 3.6,
+  "rollForwardMonths": 6,
+  "_betaWhy": "The engine discounts at rf + beta x ERP. Cost of equity ~12.8% (beta ~1.05 for a cotton-and-export cyclical with five customers providing 60-65% of home-textile sales); net debt is ~8% of enterprise value at the 30-Sep price at ~6% after tax, so WACC is ~12.3%; beta 0.97 gives 12.3%.",
+  "_tgWhy": "Bottom of the house 5-6% range: mature products (towels, sheets, copier paper).",
+  "_fadeGrowthWhy": "Revenue growth fades from ~7% to 6%: revenue grew 6.0% a year over FY20-FY26, almost all of it in FY22.",
+  "_fadeMarginWhy": "14%: between the FY23-FY26 average on Screener's basis (13.6%) and the 14.8% we assume for FY29E.",
+  "_fadeCapexWhy": "Capex ~3.5% of revenue: above the Rs150-200 cr maintenance level (2.5-3%) to allow for some growth capex; depreciation ~3.6%."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "The 10% US duty holds or falls under a trade agreement, towel and bed-linen plants fill (63% and 47% utilised in FY26), the UK and EU agreements bring new programmes and the cotton-yarn spread stays wide: margins reach 16-16.5%, still below FY22, and the market pays the stock's own forward median with the sector move:",
+   "fadeMarginTo": 15.5,
+   "segments": {
+    "consol": {
+     "growthDelta": 2,
+     "marginDelta": 1.5
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "The US duty on India rises again or rivals get better terms, retailers push the cost back, the Q1 yarn gain reverses with cotton, paper realisations keep falling and export incentives (8-9% of export revenue) are cut: margins stay near FY25-26 levels (12.5-13%), and the stock trades at its lower-quartile multiple:",
+   "fadeMarginTo": 12.5,
+   "segments": {
+    "consol": {
+     "growthDelta": -3,
+     "marginDelta": -2
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 1,
+  "parts": [
+   {
+    "name": "Consolidated EBITDA (textiles and paper)",
+    "seg": "consol",
+    "field": "adjEbitda",
+    "year": "Sep-28E",
+    "roll": [
+     "FY28E",
+     "FY29E",
+     0.5
+    ],
+    "metricLabel": "Sep-28E EBITDA (½ FY28E + ½ FY29E) × EV/EBITDA",
+    "multiple": {
+     "base": 23.5,
+     "bull": 23.5,
+     "bear": 17
+    },
+    "note": "Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value on 509.6 cr shares + net debt incl. leases on Screener's basis; forward EBITDA before other income; no year is a trough under the rule: FY23, FY24 and FY25 EBITDA were 62%, 62% and 59% of the FY22 peak, above the 50% line): median 19.99x, × the textile set's move vs five-year medians (KPR Mill +15.6%, Vardhman Textiles +14.4%, Arvind +40.6%, Filatex India +18.8%; median +17.2%; Trident itself and trough-distorted Welspun Living excluded) = 23.43x → 23.5x (bull 23.5x; bear 17x = 25th percentile 14.4x × move). Flag: the median rests on 17-23x multiples paid before April 2025; the stock has traded at 11-15x since."
+   },
+   {
+    "name": "Less: net debt at Sep-27E (incl. leases; cash and the TGCL stake at book inside)",
+    "netCash": true,
+    "roll": [
+     "FY27E",
+     "FY28E",
+     0.5
+    ],
+    "metricLabel": "½ Mar-27E + ½ Mar-28E: borrowings incl. leases less cash and investments",
+    "note": "Model forecast"
+   },
+   {
+    "key": "expansion",
+    "name": "Expansion programme approved in principle (Rs4,650 cr): at cost",
+    "adj": {
+     "base": 0,
+     "bull": 0,
+     "bear": -2325
+    },
+    "metricLabel": "Zero NPV in base and bull; bear: half the cost written off (returns like the FY22-26 expansion)",
+    "note": "Outside the forecasts (capex, debt, revenue). Base and bull assume it earns its cost of capital; bear assumes it earns about half of it, as the Rs1,900 cr of gross block added after FY21 did (EBITDA no higher than in FY19)."
+   }
+  ],
+  "blend": {
+   "round": 1,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "EV/EBITDA (Sep-28E)",
+     "method": "sotp",
+     "role": "primary",
+     "why": "The street is split: MOFSL (the later note) uses 12x FY28E EV/EBITDA, JM Financial 28x FY28E P/E; EV/EBITDA is also how brokers value Welspun Living, the closest peer. Sep-28E EBITDA × 23.5x, less net debt incl. leases at Sep-27E. Own one-year-forward EV/EBITDA since Apr-2021 (EV = market value on 509.6 cr shares + net debt incl. leases on Screener's basis; forward EBITDA before other income; no year is a trough under the rule: FY23, FY24 and FY25 EBITDA were 62%, 62% and 59% of the FY22 peak, above the 50% line): median 19.99x, × the textile set's move vs five-year medians (KPR Mill +15.6%, Vardhman Textiles +14.4%, Arvind +40.6%, Filatex India +18.8%; median +17.2%; Trident itself and trough-distorted Welspun Living excluded) = 23.43x → 23.5x (bull 23.5x; bear 17x = 25th percentile 14.4x × move). Flag: the median rests on 17-23x multiples paid before April 2025; the stock has traded at 11-15x since."
+    },
+    {
+     "key": "pe",
+     "name": "P/E",
+     "method": "pe",
+     "role": "cross-check",
+     "year": "Sep-28E",
+     "roll": [
+      "FY28E",
+      "FY29E",
+      0.5
+     ],
+     "multiple": {
+      "base": 33,
+      "bull": 33,
+      "bear": 26.5
+     },
+     "why": "Cross-check (JM Financial's method): own one-year-forward P/E since Apr-2021 (FY24, FY25 left out as trough years: EPS below half of FY22's ₹1.64): median 28.1x, × the textile set's P/E move vs five-year medians (+17.8%): 33x Sep-28E EPS. Bear = 25th percentile × move."
+    },
+    {
+     "key": "dcf",
+     "name": "DCF",
+     "method": "dcf",
+     "role": "cross-check",
+     "why": "Tests whether cash flows support the price: 10-year FCFF at 12.3%, terminal growth 5%, margin fading to 14%, less net debt."
+    }
+   ]
+  }
+ },
+ "_q2OtherIncomeWhy": "FY27E Rs70 cr -> Rs75 cr: H1 Rs39.4 cr on Screener's basis (other income Rs34.0 cr + Rs5.4 cr share of TGCL's profit; Q2 alone Rs22.7 cr), H2 ~Rs18 cr a quarter. FY28-29E unchanged.",
+ "_q2InterestWhy": "FY27E Rs115 cr -> Rs118 cr: H1 finance cost Rs62.5 cr (Q2 Rs32.5 cr, up QoQ although borrowings fell from Rs1,768 cr at Mar-26 to Rs1,368 cr at Sep-26); H2 ~Rs28 cr a quarter on lower debt. FY28-29E unchanged (the expansion and its debt are outside our numbers).",
+ "_q2TaxWhy": "FY27E 26.5% -> 26.0%: H1 tax 25.6% of PBT (Q1 26.9%, Q2 24.5% with a larger tax-free TGCL share).",
+ "_q2PayoutWhy": "FY27E 48% -> 43%: the Rs0.50 a share interim dividend (Rs255 cr, paid in H1) on the higher FY27E profit.",
+ "_q2CapexWhy": "Unchanged at Rs200 cr a year (H1 cash capex Rs102 cr). On 2-Nov-2026 the board approved in principle a Rs4,650 cr expansion (Budhni +99,840 spindles Rs1,022 cr by Dec-27; sheeting +336 looms Rs1,018 cr by Jan-28; paper +28 TPD Rs296 cr by Mar-28; 80 MW wind-solar Rs654 cr by Oct-28; Dhar 199,680-spindle yarn plant Rs1,660 cr by Sep-29; internal accruals and/or debt; Reg 30 disclosure). It is outside our capex, debt and revenue until orders and funding are disclosed; the valuation carries it at cost (zero NPV), with half its cost written off in the bear case.",
+ "_q2ValuationWhy": "Method and multiple unchanged (23.5x Sep-28E EV/EBITDA less net debt at Sep-27E; P/E and DCF cross-checks). One line added for the expansion programme: zero in base and bull, -Rs2,325 cr (half its cost) in bear."
+}

@@ -1,0 +1,169 @@
+{
+ "asOf": "2026-10-14",
+ "_note": "GAM Research drivers for ICICI Prudential Life Insurance (renamed ICICI Life Insurance), standalone, Rs crore. We do not build an insurer model: a life insurer's P&L (premiums and investment income in, benefits and reserve changes out) says little about its value. These forecasts feed only the statements. The target is embedded value (EV) rolled forward to Mar-2027 times our derived P/EV (ICICILIFE.ctx.js): own median P/EV since Jun-2021 x the life set's move excluding ICICI Pru (HDFCLIFE.ctx.js life-set note).",
+ "years": [
+  "FY27E",
+  "FY28E",
+  "FY29E"
+ ],
+ "roll": [
+  "FY28E",
+  "FY29E",
+  0.5
+ ],
+ "evGrowth": 12.5,
+ "_evGrowthWhy": "EV growth over the 12 months to Mar-2027. Operating return on EV (RoEV) was 14.1% in FY24, 13.1% in FY25 and 11.9% in FY26 (persistency variance -Rs264 cr; company decks); average 13.0%. Dividends take about 0.4% of EV a year (Rs1.7 a share on 144.9 crore shares) and we assume no economic variance. Brokers' FY27E EV is 11.6-14.4% above Mar-26 (PL Rs59,156 cr, HSIE Rs60,490 cr, Elara Rs60,644 cr, the last two assuming FY26's -Rs778 cr economic variance reverses). We use 12.5%: Mar-26 EV Rs52,989 cr to Rs59,613 cr at Mar-27.",
+ "evGrowthBull": 14,
+ "evGrowthBear": 10,
+ "multBull": 1.5,
+ "multBear": 1.1,
+ "segments": [
+  {
+   "key": "life",
+   "name": "Revenue (net premium plus policyholders' investment income)",
+   "driverLabel": "Revenue",
+   "marginLabel": "Operating margin",
+   "base": 63467,
+   "growth": [
+    9,
+    11,
+    11
+   ],
+   "revPct": [
+    100,
+    100,
+    100
+   ],
+   "marginPct": [
+    2.5,
+    2.5,
+    2.5
+   ],
+   "hist": {
+    "driver": "revenue",
+    "revenue": "revenue",
+    "adjEbitda": "opProfit"
+   },
+   "_why": "FY26 revenue Rs63,467 cr (-10%: investment income on unit-linked funds fell with markets; total premium +8.5% to Rs53,125 cr). Q1FY27 Rs28,513 cr (+12%; total premium +14.5%). PL Capital expects net premium +11.4% in FY27E and +9.9% in FY28E; we use +11% a year with a normal investment-income year.",
+   "_revWhy": "Driver is revenue itself.",
+   "_marginWhy": "Operating profit is the residual after benefits and reserve changes: 2.1% of revenue in FY25, 2.3% in FY26, 1.0% in Q1FY27 (Q1 is seasonally the weakest). We use 2.4%.",
+   "_q2Why": "FY27E revenue growth cut to 9% from 11%: H1FY27 revenue Rs40,544 cr was +8.6% YoY (Q2 +0.8%) as weak equity markets cut investment income on unit-linked funds, although total premium grew 15.3%. FY28-29E unchanged at 11%.",
+   "_q2MarginWhy": "Operating margin 2.5% (was 2.4%): Q2FY27 3.2% and H1 1.7% against 0.9%/-0.1% a year ago; the protection-led mix (VNB margin 26.0% in H1) and the lower cost ratio ex-GST (18.3%, -30 bp) support a slightly higher residual."
+  }
+ ],
+ "unallocated": [
+  0,
+  0,
+  0
+ ],
+ "_unallocLabel": "Unallocated",
+ "_unallocWhy": "None: one business.",
+ "esop": [
+  0,
+  0,
+  0
+ ],
+ "capex": [
+  200,
+  220,
+  240
+ ],
+ "_capexWhy": "Gross block rose from about Rs1,768 cr (Mar-24) to Rs1,845 cr (Mar-25) and fixed assets to Rs1,378 cr (Mar-26) with Rs133-144 cr of depreciation a year, so capex runs at about Rs200 cr (offices, IT).",
+ "depRateOnGrossBlock": 7.5,
+ "_depWhy": "Depreciation Rs144 cr in FY26 (Rs133 cr in FY25) on a gross block of about Rs1,900-2,000 cr; 7.5% keeps it near Rs150-170 cr.",
+ "treasuryYield": [
+  0,
+  0,
+  0
+ ],
+ "_treasuryWhy": "Investment income on policyholders' and shareholders' funds is inside revenue and other income; the engine's treasury here is net assets after policy liabilities, which earn no separate yield.",
+ "otherIncome": [
+  400,
+  430,
+  460
+ ],
+ "_otherIncomeWhy": "Other income on Screener is the shareholders' account as Screener maps it: Rs230 cr in FY25 and Rs239 cr in FY26 (FY20-FY24 Rs1,300-3,200 cr were mapped differently, and FY24 includes a Rs724 cr item Screener tags as exceptional). Q1FY27 Rs176 cr. We use Rs300 / 330 / 360 cr.",
+ "interest": [
+  0,
+  0,
+  0
+ ],
+ "_interestWhy": "Screener shows no interest line: the coupon on Rs2,595 cr of subordinated debt (re-raised ~Rs1,200 cr in Nov-2025, FY26 deck p14) sits inside expenses.",
+ "taxRate": [
+  15,
+  15,
+  15
+ ],
+ "_taxWhy": "Life insurers pay 14.56% on the shareholders' surplus. Effective rate 25% in FY23, 17% in FY24, 25% in FY25, -3% in FY26 (a deferred-tax credit in Q4FY26) and 18% in Q1FY27. We use 15%.",
+ "payout": [
+  15,
+  15,
+  15
+ ],
+ "_payoutWhy": "Dividend 10% of EPS in FY25 and 15% in FY26 (Screener, re-aligned in ICICILIFE.patch.js).",
+ "otherTreasury": {
+  "base": -291801,
+  "_why": "Moves policyholders' funds and other liabilities (Rs3,01,607 cr at Mar-26) less other assets excluding cash (Rs10,944 cr - Rs1,138 cr) out of working capital (MFSL / SBILIFE precedent): policy liabilities are matched by the Rs3,07,369 cr of investments, so the engine's treasury becomes net assets after the Rs2,595 cr of sub-debt (about Rs14,100 cr, equal to the Rs15,533 cr net worth less fixed assets) and forecast cash flow is not driven by revenue growth times a -460% working-capital ratio."
+ },
+ "scenarios": {
+  "bull": {
+   "label": "Bull",
+   "narrative": "ICICI Pru re-rates to where SBI Life sits against its own history (-27.5% against its median rather than -41.0%): 1.50x. EV grows 14% to Mar-2027 as the protection-led margin gain holds and the Prudential overhang clears without a discount.",
+   "segments": {
+    "life": {
+     "growthDelta": 3
+    }
+   }
+  },
+  "bear": {
+   "label": "Bear",
+   "narrative": "ICICI Pru de-rates as far as HDFC Life has (-45.5% against its own median): 1.10x. EV grows only 10% as expense-of-management or first-year commission caps squeeze new-business value and persistency stays weak; Prudential sells about 12% of the company into the market.",
+   "segments": {
+    "life": {
+     "growthDelta": -3
+    }
+   }
+  }
+ },
+ "valuation": {
+  "method": "sotp",
+  "round": 10,
+  "parts": [
+   {
+    "name": "Embedded value at 30-Sep-2026 (Rs56,669 cr) at 1.30x",
+    "adj": {
+     "base": 73669.7,
+     "bull": 85003.5,
+     "bear": 62335.9
+    },
+    "metricLabel": "EV Rs56,669 cr x 1.30x (base; bull 1.50x, bear 1.10x)",
+    "note": "Sep-26 EV published with the H1FY27 results (13-Oct-2026); was Mar-26 EV Rs52,989 cr at initiation."
+   },
+   {
+    "name": "EV growth to 31-Mar-2027 at 1.30x",
+    "adj": {
+     "base": 4468.8,
+     "bull": 5755.4,
+     "bear": 3042.5
+    },
+    "metricLabel": "Half a year at 12.5% EV growth (bull 14%, bear 10%) x the same multiple",
+    "note": "Mar-2027 EV is the latest the market will know at our 12-month target date. Mar-27E EV Rs60,107 cr (initiation Rs59,613 cr)."
+   }
+  ],
+  "blend": {
+   "round": 10,
+   "methods": [
+    {
+     "key": "sotp",
+     "name": "P/EV on Mar-27E embedded value",
+     "method": "sotp",
+     "role": "primary",
+     "why": "Every broker that discloses a method values ICICI Pru Life on embedded value (1.3-1.5x FY28E P/EV, or appraisal value that works out the same); our multiple is derived by the house rule (life-set note in HDFCLIFE.ctx.js)."
+    }
+   ]
+  }
+ },
+ "_q2Note": "Q2FY27 results update, 14-Oct-2026 (results and call 13-Oct-2026). Valuation method (P/EV on Mar-27E EV) and the 1.30x multiple unchanged; the EV base moves from Mar-26 (Rs52,989 cr) to the reported Sep-26 EV (Rs56,669 cr), rolled at the same 12.5% a year for the remaining half year. Initiation file kept in the version snapshot (versions/2026-09-30-initiation.json).",
+ "_q2EvGrowthWhy": "Unchanged at 12.5% a year. H1FY27 EV rose 6.9% (Rs52,989 cr to Rs56,669 cr, ~14% annualised, after the dividend); management gave no H1 EV walk, so we do not extrapolate the H1 pace (part may be economic variance) and keep the operating-RoEV-based 12.5% for H2.",
+ "_q2OtherIncomeWhy": "Shareholders' other income Rs240 cr in H1FY27 (Q1 Rs176 cr, Q2 Rs64 cr); we raise FY27E to Rs400 cr (was 300) and FY28-29E to Rs430 / 460 cr. With the higher margin, FY27E PAT rises ~8%: H1 PAT Rs760 cr (+26.5%) is ~45% of the new FY27E, in line with H1's 38-40% share in FY25-26 plus a stronger Q3."
+}

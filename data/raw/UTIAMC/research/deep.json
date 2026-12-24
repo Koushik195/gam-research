@@ -1,0 +1,152 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "amc": [
+   "HDFCAMC",
+   "NAM-INDIA",
+   "ABSLAMC"
+  ],
+  "capMkt": [
+   "CDSL",
+   "BSE",
+   "MCX",
+   "CAMS",
+   "KFINTECH"
+  ],
+  "listedRecent": [
+   "ICICIAMC",
+   "CRAMC"
+  ],
+  "note": "Base = the AMC set at the top of HDFCAMC.ctx.js without UTIAMC (HDFCAMC, NAM-INDIA, ABSLAMC), as NAM-INDIA.ctx.js. Screener's HDFCAMC P/E series is blank from Oct-2021 to Apr-2023 (82 of 261 weeks); we rebuild those weeks as price / trailing EPS exactly as NAM-INDIA.ctx2.js does and show Screener's gappy median as a sensitivity. The median move is Nippon's either way. Capital-market set (544467.ctx.js) and the set without HDFCAMC are sensitivity rows. ICICIAMC (Dec-2025) and CRAMC (Oct-2025) listed too recently."
+ },
+ "street": {
+  "title": "Street view: five brokers, two HOLDs; median ₹1,080, mostly on core earnings plus the investment book",
+  "text": "Five brokers had a dated target standing on 30-Sep-2026; four were set after the Q1FY27 results (22-Jul-2026), when the stock traded at ~₹904. Three say Buy or Add (MOSL ₹1,080, ICICI Securities ₹1,040, Emkay ₹1,200) and two Hold (Prabhudas Lilladher ₹975 after Q1; BOB Capital Markets ₹1,117 after Q4FY26). All cut targets through 2026 (MOSL ₹1,400 in Jan, ₹1,270 in Apr, ₹1,080 in Jul) as market share kept slipping. The common thread: cheap on core earnings and cash, but share loss in active equity has to stop first.",
+  "methodText": "Brokers value UTI on **core earnings, with the ~₹4,300 cr investment book counted separately or through a DCF**. Prabhudas Lilladher uses 13x Mar-28E core EPS plus cash (24-Jul-2026); MOSL used 24x FY28E core EPS in April (its July note is known to us only from Trendlyne's listing); Emkay uses a DCF (12% cost of equity, 5% terminal growth), which it says implies 18x FY28E reported EPS. ICICI Securities and BOB Capital Markets are known only from listings. We follow the AMC set's published practice (HDFC AMC, Nippon Life India AMC): **P/E on reported Sep-28E EPS**, the basis of the house forward median, with core P/E plus investments (the PL form) as the first sensitivity. For UTI the choice matters more than for the other AMCs: treasury income is ~35-45% of profit in a normal year, so the reviewer may prefer the core-plus-cash form (see the sensitivity table).",
+  "streetMultTxt": "13x Mar-28E core EPS plus cash (PL), 24x FY28E core EPS (MOSL, April) and a DCF implying 18x FY28E EPS (Emkay)",
+  "brokers": [
+   {
+    "broker": "MOSL",
+    "rating": "Buy",
+    "tp": 1080,
+    "date": "2026-07-23",
+    "method": "Core P/E",
+    "multiple": "24x (Apr note)",
+    "on": "FY28E core",
+    "thesis": "\"Lower opex and higher other income lead to PAT beat\" (title); target cut from ₹1,270 (24-Apr-2026, 24x FY28E core EPS)",
+    "src": "https://trendlyne.com/research-reports/stock/305194/UTIAMC/uti-asset-management-company-ltd",
+    "published": "2026-07-23",
+    "low": true
+   },
+   {
+    "broker": "Emkay",
+    "rating": "Add",
+    "tp": 1200,
+    "date": "2026-07-24",
+    "method": "DCF",
+    "multiple": "~18x implied",
+    "on": "FY28E",
+    "thesis": "Yields stable after BER (passed to distributors), opex improves; revenue estimates cut 2-3%; Jun-27E target",
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/6f4717aa_UTIAM%20Q1FY27%20Result%20Update_Others.pdf",
+    "published": "2026-07-24"
+   },
+   {
+    "broker": "Prabhudas Lilladher",
+    "rating": "Hold",
+    "tp": 975,
+    "date": "2026-07-24",
+    "method": "Core P/E + cash",
+    "multiple": "13x",
+    "on": "Mar-28E core",
+    "thesis": "Core beat on revenue and lower opex; weak equity performance drives share loss; re-rating needs opex stability and fund performance",
+    "src": "https://plindia.com/ResReport/UTIAM-24-7-26-PL.pdf",
+    "published": "2026-07-24"
+   },
+   {
+    "broker": "ICICI Securities",
+    "rating": "Buy",
+    "tp": 1040,
+    "date": "2026-07-27",
+    "method": "n.d.",
+    "thesis": "\"Stable cost outlook, attractive valuations lead to upgrade; fund performance improvement key\" (title)",
+    "src": "https://trendlyne.com/research-reports/stock/305194/UTIAMC/uti-asset-management-company-ltd",
+    "published": "2026-07-27",
+    "low": true
+   },
+   {
+    "broker": "BOB Capital Markets",
+    "rating": "Hold",
+    "tp": 1117,
+    "date": "2026-04-24",
+    "method": "n.d.",
+    "thesis": "\"Continued market share loss, more growth drivers required\" (title; its 23-Jul-2026 Q1 note did not download)",
+    "src": "https://trendlyne.com/research-reports/stock/305194/UTIAMC/uti-asset-management-company-ltd",
+    "published": "2026-04-24",
+    "low": true
+   }
+  ],
+  "estimates": [
+   {
+    "broker": "Emkay (24-Jul-2026)",
+    "FY27E": {
+     "rev": 1647.8,
+     "ebitda": 768.5,
+     "pat": 817.5,
+     "eps": 63.5,
+     "core": 41.5
+    },
+    "FY28E": {
+     "rev": 1825.8,
+     "ebitda": 870.5,
+     "pat": 877.7,
+     "eps": 68.2,
+     "core": 45.9
+    },
+    "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/6f4717aa_UTIAM%20Q1FY27%20Result%20Update_Others.pdf",
+    "published": "2026-07-24"
+   },
+   {
+    "broker": "Prabhudas Lilladher (24-Jul-2026)",
+    "FY27E": {
+     "rev": 1608.4,
+     "pat": 760.6,
+     "eps": 59.2,
+     "core": 38.7
+    },
+    "FY28E": {
+     "rev": 1807.1,
+     "pat": 871.3,
+     "eps": 67.8,
+     "core": 46.2
+    },
+    "src": "https://plindia.com/ResReport/UTIAM-24-7-26-PL.pdf",
+    "published": "2026-07-24"
+   }
+  ]
+ },
+ "critiques": [
+  "Share loss is structural, not cyclical: QAAUM share fell from 5.00% to 4.72% in a year and active equity QAAUM shrank (−0.3%) while the industry grew 15%; management itself says flow share must exceed stock share to reach its 2031 goal (Q1FY27 call).",
+  "Treasury income makes reported EPS a poor guide: it swung from +₹169 cr (Q1FY26) to −₹148 cr (Q4FY26) to +₹207 cr (Q1FY27); brokers value core earnings and add the book. A reported-EPS multiple pays a P/E for cash.",
+  "Cheap for a reason: no promoter, four state-owned financial institutions as sponsors (~45%) and no single owner in charge, and a large foreign holder; strategy by committee and no buyback despite cash at ~38% of market value (DSP's question on the Q1 call).",
+  "Costs were reset by the VRS, but UTI Pension Fund plans to double its headcount and other expenses are guided +8-10%: operating leverage may be modest.",
+  "Passive (ETFs and index, ~46% of QAAUM; the company does not say how much is institutional) earns ~8 bps: AUM growth there adds little revenue.",
+  "HDFC Mutual Fund lifting its stake to 5.28% (Sep-2026) and the 2022 Tata talks keep a control-change option alive; we put no value on it."
+ ],
+ "gaps": [
+  "MOSL's 23-Jul-2026 note (target ₹1,080) and ICICI Securities' 27-Jul-2026 note (₹1,040) are known only from Trendlyne's listing (PDFs need a login): ratings and targets only; MOSL's method is taken from its 24-Apr-2026 note (24x FY28E core EPS, investmentguruindia).",
+  "BOB Capital Markets' 23-Jul-2026 Q1 review (barodaetrade.com) did not download (connection reset twice): its standing view is the 24-Apr-2026 Hold ₹1,117 from Trendlyne's listing.",
+  "Q2FY26 and Q3FY26 MF fees and subsidiary revenue are not split in the documents we read; quarterly market share only for Jun-25, Mar-26 and Jun-26.",
+  "MF annual average AUM before FY26 was not in the documents we read; FY26 is our average of four quarterly figures (₹3,804 bn; PL shows ₹3,838 bn).",
+  "AMFI monthly data for Jul-Aug 2026 (UTI's share after Q1) not checked.",
+  "MD & CEO pay for FY26 was not read from the annual report's remuneration annexure (the extracted table was not legible).",
+  "The equity-only QAAUM market share on the Q1FY27 deck chart could not be read reliably from the extracted text; we quote total and ETF/index shares only.",
+  "Exact date of T. Rowe Price's 2010 stake purchase and the 2020 IPO price are from the company's history and listing records we did not re-read; the report states the year only."
+ ],
+ "conflicts": [
+  "FY23 sale of services: AR FY24's MD&A prints ₹1,137.37 cr and an increase of ₹50.69 cr to ₹1,182.06 cr, which implies ₹1,131.37 cr; 87.70% of total income (₹1,290.09 cr) is ₹1,131.4 cr. We use ₹1,131.37 cr.",
+  "FY26 MF AAUM: our average of the four QAAUMs is ₹3,804 bn; Prabhudas Lilladher shows ₹3,838 bn. We use ours (yield 32.3 bps on MF fees).",
+  "FY26 EPS: Screener ₹31.44 (profit to owners on its share count) vs ₹31.51 basic / ₹31.41 diluted in the accounts; we use Screener's.",
+  "Payout: management speaks of >95% of standalone profit; on consolidated EPS FY26's ₹40 is 127% and FY25's ₹48 is 84%. We model 85% of consolidated EPS.",
+  "Employee count: the deck shows 1,277 (UTI AMC) and the call 1,512 (consolidated, incl. UTI Pension Fund and Alternatives); AR FY26 shows 1,248 at Mar-2026 (standalone)."
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "asOf": "2026-09-30",
+ "peers": {
+  "self": "STARHEALTH",
+  "base": ["ICICIGI", "GICRE", "SBILIFE"],
+  "nonLife": ["ICICIGI", "GICRE"],
+  "life": ["SBILIFE"],
+  "sens": ["NIVABUPA", "GODIGIT", "LICI", "NIACL", "HDFCLIFE", "ICICILIFE"],
+  "excluded": {
+   "NIACL": "trailing P/E 100-158x from 11-Nov-2022 to 10-Feb-2023, inside our window (FY22 trough EPS Rs1.18)",
+   "GODIGIT": "listed 23-May-2024: no history over our window; P/E above 100x into 2025",
+   "NIVABUPA": "listed 14-Nov-2024: no history over our window",
+   "HDFCLIFE": "trailing P/E 102-105x in Jun/Jul-2023, inside our window",
+   "ICICILIFE": "trailing P/E above 100x until Jan-2025",
+   "LICI": "listed 17-May-2022; Screener's P/E series starts only in Feb-2023, short of our window"
+  },
+  "note": "Non-life set note at the top of tools/authoring/STARHEALTH.ctx.js (written first for NIACL and GICRE). Two usable non-life names, so the set is widened to the listed life insurers under the thin-peer rule."
+ },
+ "street": {
+  "brokers": [
+   { "broker": "Motilal Oswal", "rating": "Buy", "tp": 770, "method": "P/E", "multiple": "25x", "on": "FY28E (Ind AS)", "patFY27E": 1662, "patFY28E": 1814, "thesis": "Q1 operating performance 9% ahead of estimates; CISR 97.0% vs 98.1% expected; retail growth and claims control drive earnings.", "date": "2026-07-30", "src": "https://trendlyne.com/posts/5760865/revenue-in-line-9-beat-on-operating-performance", "postQ1": true },
+   { "broker": "Emkay Global", "rating": "Buy", "tp": 700, "method": "Residual income", "multiple": "implies 22.4x P/E, 3.2x P/B FY28E", "on": "Jun-27E", "epsFY27E": 25.2, "epsFY28E": 31.3, "thesis": "Claims ratio -100 bp YoY to 67.5%; repricing, fraud control and wellness; mid-to-high-teens ROE ambition; watch the seasonal Q2 claims ratio.", "date": "2026-07-31", "src": "https://investmentguruindia.com/editorial/uploads/news-pdf/46cddb9b_STARHEAL%20Q1FY27%20Result%20Update_Others.pdf", "postQ1": true },
+   { "broker": "Nomura", "rating": "Buy", "tp": 700, "method": null, "multiple": null, "on": null, "thesis": "Q1FY27 profit beat; target raised to Rs700 from Rs675 (press summary; method not visible).", "date": "2026-07-31", "dateNote": "about 31-Jul-2026; exact date not shown", "src": "https://www.tradingview.com/news/moneycontrol:0bc6e388c094b:0-star-health-q1-profit-beats-estimates-nomura-raises-target-price-to-rs-700-maintains-buy/", "postQ1": true, "low": true },
+   { "broker": "JM Financial", "rating": "Buy", "tp": 650, "method": "P/E", "multiple": "29x IGAAP (22x Ind AS)", "on": "FY28E", "epsIgaapFY28E": 22, "epsIndAsFY28E": 30, "thesis": "Top insurance pick; Q4FY26 claims ratio 64.8% beat; claims ratio to 66.5% by FY29E; growth could approach 20%.", "date": "2026-04-29", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-04/17775397990.03929700.pdf", "postQ1": false },
+   { "broker": "ICICI Securities", "rating": "Buy", "tp": 644, "method": null, "multiple": null, "on": null, "thesis": "Better balance of growth and profitability; FY26 IFRS combined ratio -230 bp; normalised PAT (8% yield) +49%.", "date": "2026-05-03", "src": "https://trendlyne.com/posts/5625417/strong-improvement-in-underwriting-results-coupled-with-volume-tailwinds-boosts-earnings-growth-outlook", "postQ1": false, "low": true },
+   { "broker": "Jefferies", "rating": "Buy", "tp": 650, "method": null, "multiple": null, "on": null, "thesis": "Operational recovery; loss ratio -130 bp YoY to 71.5% in Q2FY26.", "date": "2025-10-30", "src": "https://www.businesstoday.in/markets/stocks/story/jhunjhunwala-stock-star-health-up-21-in-6-months-heres-why-brokerages-see-more-upside-500168-2025-10-30", "postQ1": false, "low": true },
+   { "broker": "Geojit BNP Paribas", "rating": "Accumulate", "tp": 510, "method": "P/B", "multiple": "3.4x", "on": "FY27E book (IGAAP)", "thesis": "Digital momentum and GST tailwind; pre-Ind AS.", "date": "2026-01-06", "src": "https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-01/17678646940.58696400.pdf", "postQ1": false, "low": true }
+  ],
+  "title": "The street: seven Buys or Accumulates; the two post-Q1 notes that show a method value it on P/E or residual income on Ind AS FY28E earnings",
+  "consensusNote": "No dated consensus EPS on or before 30-Sep-2026 was found. A third-party page (S&P Global data, 24 analysts, mean target ~Rs619) was seen only in a search snippet: not used."
+ },
+ "critiques": [
+  "Ind AS makes reported profit swing with the equity market: Q4FY26 showed a Rs55 cr loss on a Rs558 cr mark-to-market hit, Q1FY27 a Rs296 cr gain. The company's own normalised profit (8% yield) was Rs1,222 cr in FY26 vs Rs911 cr reported.",
+  "Ind AS also lifts profit structurally versus IGAAP (FY26 Rs911 cr vs Rs557 cr), mainly by deferring acquisition costs (+Rs633 cr in FY26). Cash and solvency (still IGAAP-based, 2.05x) do not change.",
+  "Claims inflation and regulation: senior citizens are ~20% of the book; IRDAI rules on price increases for seniors, the hospital associations' 2025 cashless dispute and the claim-practice show-cause notice of Dec-2024 all cap pricing power.",
+  "Trust: the 2024 data leak (~3.1 crore customers) and the highest complaint count among insurers at the Ombudsman in FY24.",
+  "Overhang: WestBridge (~40% via Safecrop) reportedly began an exit process in Jul-2026; the company declined to comment."
+ ],
+ "gaps": [
+  "No Q1FY27 call transcript was on file (presentation only); Q1 commentary comes from the deck and broker summaries.",
+  "Ind AS figures exist only for FY24 (profit, KPI table), FY25 and FY26; FY24 Ind AS net worth, revenue and expense split were not disclosed, so FY24 appears with profit only.",
+  "Named holders at Jun-2026 come from press reports of the Jun-2026 transmission and the WestBridge exit story; the BSE shareholding pattern itself (category totals) is from Screener.",
+  "ICICI Securities: a later report says it cut its target 'from Rs690', implying an unlocated note between May and Sep-2026; we use its dated 3-May-2026 Rs644. Jefferies: latest dated note found is Oct-2025.",
+  "Nomura's method and exact date are not visible (press summary)."
+ ],
+ "conflicts": [
+  "Two loss-ratio definitions: the KPI table uses net incurred claims / net earned premium (FY26 68.7%, combined 98.8%); the Ind AS statement uses claims / insurance revenue (FY26 68.2%, CISR 98.4%, Combined Ratio 98.9% incl. insurance finance expense). We model the statement basis.",
+  "GWP: 1/n basis Rs18,606 cr FY26 (deck chart) vs Rs20,384 cr 'n' basis (AR). We model 1/n.",
+  "Underwriting result FY26: Rs198 cr (Q1FY27 deck, Ind AS statement) vs Rs206 cr (FY26 deck KPI table). We use Rs198 cr.",
+  "EPS: Screener FY26 Rs9.47 (IGAAP); AR FY26 Ind AS EPS Rs15.49 basic, Rs15.48 diluted. History in our P/E work uses Ind AS profit / Screener share count."
+ ]
+}
