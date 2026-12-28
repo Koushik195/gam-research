@@ -15,7 +15,15 @@ const stamp = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 's
 
 const write = (rel, data) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); };
 async function get(p, binary) {
-  const r = await fetch(APP + p);
+  // One retry on a dropped connection: after a long synchronous step (building the Quarterly Movement data and the
+  // live-ranked filter tags) the app has closed its idle keep-alive socket, and the first request on it is reset.
+  let r;
+  for (let k = 0; ; k++) {
+    try { r = await fetch(APP + p); break; } catch (e) {
+      if (k < 1 && /ECONNRESET|UND_ERR_SOCKET|EPIPE/.test(e.cause?.code || '')) continue;
+      throw new Error(`${p}: ${e.message} (${e.cause?.code || e.cause?.message || 'no detail'})`);
+    }
+  }
   if (!r.ok) throw new Error(`${p}: HTTP ${r.status}`);
   return binary ? Buffer.from(await r.arrayBuffer()) : r.text();
 }
