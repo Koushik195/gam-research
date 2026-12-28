@@ -12,6 +12,13 @@ header.site{background:var(--navy);color:#fff;padding:14px 28px;display:flex;jus
 .brand img{height:38px}
 .brand .name{font-family:Georgia,serif;font-size:20px}.brand .name b{color:var(--gold)}
 .brand .tag{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+/* The four main sections, side by side in one bar under the header, on every page. Not sticky, so the
+   sticky offsets below (table heads, report contents) still measure from the header alone. */
+nav.mainnav{display:flex;flex-wrap:wrap;background:var(--navy2);padding:0 16px;border-bottom:2px solid var(--gold)}
+nav.mainnav a{color:#cfd6e4;text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.03em;padding:12px 22px 9px;border-bottom:3px solid transparent;white-space:nowrap}
+nav.mainnav a:hover{color:#fff;background:rgba(255,255,255,.05)}
+nav.mainnav a.on{color:var(--gold2);border-bottom-color:var(--gold);background:rgba(255,255,255,.06)}
+@media print{nav.mainnav{display:none!important}}
 .hsearch{flex:1;max-width:420px;position:relative}
 .hsearch input{width:100%;padding:8px 12px;border-radius:7px;border:1px solid var(--navy3);background:var(--navy2);color:#fff;font-size:13px}
 .hsearch .dd{position:absolute;top:38px;left:0;right:0;background:#fff;color:var(--ink);border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.25);max-height:360px;overflow:auto;display:none}
