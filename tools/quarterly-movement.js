@@ -1,4 +1,5 @@
-// Quarterly Movement: YoY growth of revenue, operating profit (EBITDA) and PAT for every published company,
+// Quarterly Movement: YoY growth of revenue, operating profit (EBITDA) and PAT for every published company in
+// the current BSE-500 list (data/universe.json),
 // quarter by quarter (latest first), plus the operating margin. Layout follows GAM Research's
 // "Claude AI Tool.xlsx" template (companies down, quarters across, FY header over its quarters,
 // red-yellow-green colour scale per company row).
@@ -59,7 +60,7 @@ const IND = {
   'IT - Hardware': 'Information Technology', 'IT - Services': 'Information Technology', 'IT - Software': 'Information Technology',
   'Entertainment': 'Media, Entertainment & Publication', 'Media': 'Media, Entertainment & Publication',
   'Printing & Publication': 'Media, Entertainment & Publication', 'Ferrous Metals': 'Metals & Mining',
-  'Metals & Minerals Trading': 'Metals & Mining', 'Minerals & Mining': 'Metals & Mining', 'Non - Ferrous Metals': 'Metals & Mining',
+  'Metals & Minerals Trading': 'Metals & Mining', 'Minerals & Mining': 'Metals & Mining', 'Diversified Metals': 'Metals & Mining', 'Non - Ferrous Metals': 'Metals & Mining',
   'Gas': 'Oil, Gas & Consumable Fuels', 'Oil': 'Oil, Gas & Consumable Fuels', 'Petroleum Products': 'Oil, Gas & Consumable Fuels',
   'Consumable Fuels': 'Oil, Gas & Consumable Fuels', 'Power': 'Power', 'Realty': 'Realty',
   'Commercial Services & Supplies': 'Services', 'Transport Infrastructure': 'Services', 'Transport Services': 'Services',
@@ -117,8 +118,10 @@ function sectorOf(sym, WS = workSplitSectors(), M = readJson(path.join(DATA, 'mo
 // Home-page filter tags: NSE sector and size for every company in the BSE-500 list. Size is the rank by market
 // cap in the whole list (SEBI's split by rank: 1-100 large, 101-250 mid, 251 on small), ranked before any include
 // filter so the website's subset keeps the full-list ranks.
+// Ranks use today's market cap (latest close x shares, the same live figures the home page shows), so companies
+// added to the list after the 23-Oct snapshot, which carry no snapshot market cap, rank on the same basis.
 function universeTags(opts = {}) {
-  const U = readJson(path.join(DATA, 'universe.json'));
+  const U = require('../src/live-market.js').applyUniverse(readJson(path.join(DATA, 'universe.json')));
   const WS = workSplitSectors();
   const inc = opts.include ? new Set(opts.include) : null;
   const mc = c => c['Mar Cap Rs.Cr.'] ?? -1;
@@ -127,13 +130,14 @@ function universeTags(opts = {}) {
     if (inc && !inc.has(c.symbol)) return;
     tags[c.symbol] = { sector: sectorOf(c.symbol, WS), size: i < 100 ? 'Large' : i < 250 ? 'Mid' : 'Small', rank: i + 1 };
   });
-  return { built: new Date().toISOString(), mcapAsOf: U.fetchedAt, sizeRule: 'Market-cap rank in the BSE-500 list: 1-100 large, 101-250 mid, 251 on small', tags };
+  return { built: new Date().toISOString(), mcapAsOf: U.prices?.date || U.fetchedAt, sizeRule: 'Market-cap rank in the BSE-500 list: 1-100 large, 101-250 mid, 251 on small', tags };
 }
 
-// opts.include: only these symbols (the website export passes the companies it publishes).
+// opts.include: only these symbols (the website export passes the companies it publishes). Without it, the
+// companies in the current BSE-500 list (data/universe.json), so stocks that left the index drop off the page.
 function build(opts = {}) {
   const WS = workSplitSectors();
-  const inc = opts.include ? new Set(opts.include) : null;
+  const inc = new Set(opts.include || readJson(path.join(DATA, 'universe.json')).companies.map(c => c.symbol));
   const syms = fs.readdirSync(path.join(DATA, 'raw')).filter(s => (!inc || inc.has(s)) && readJson(path.join(DATA, 'raw', s, 'research', 'history.json'))?.events?.length);
   const latestCounts = {};
   const rows = [];
