@@ -38,4 +38,10 @@ Decided 23-Dec-2026: P/E stays on reported EPS. Note: Screener's own P/E leaves 
 
 ## Website
 
-The website is a static copy, so it shows the closes from its last export. A daily refresh there needs a daily deploy.
+The website is a static copy. Its reports, targets and ratings change only with a full deploy (`node tools/deploy-pages.js`). Its prices are refreshed every trading evening by `tools/publish-prices.js` (added 31-Dec-2026):
+
+- **What it changes:** on the Initiating Coverage and Quarterly Update list pages, the price, market cap, P/E, P/B, upside and the rule-now rating, with the formulas above. It also restates a target after a bonus or split. It never changes a target or a published rating; it stops if one would change. Nothing else on the website is touched. The page note reads "prices: exchange close of <date>, updated each trading evening".
+- **How:** it keeps its own clone of the gh-pages branch in `C:\Users\Gam\gam-research-pages` and resets it to the live website each run. It edits `api/coverage.json`, `api/universe.json` and the price note in `index.html` and `library/index.html`, then makes one normal commit and push (no force). If a full deploy lands in between, it retries once on top of that deploy. It runs from the code in this repo, not from the running app, so it works even when the app is closed. Because it starts from the live website copy, it never publishes unreleased work from this folder.
+- **When:** the Windows task "GAM Research daily prices" runs Mon–Fri from 18:00 to 23:00 IST every hour, and Tue–Sat at 09:30 in case the PC was off the evening before. It does nothing until a newer exchange file is out (NSE publishes the bhavcopy around 18:00–19:00 IST).
+- **Log:** `logs/daily-prices.log`. **Run by hand:** `node tools/publish-prices.js` (add `--dry-run` to see the changes without pushing). **Turn off:** `Disable-ScheduledTask -TaskName 'GAM Research daily prices'`.
+- **Report pages** keep the price of their own date. That is the price the rating was set on.
